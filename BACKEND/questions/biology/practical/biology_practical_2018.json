@@ -1,0 +1,177 @@
+{
+  "year": 2018,
+  "status": "complete",
+  "notes": [
+    "Question 5 (Section B theory) and the solutions to practical Q2 and Q4 are not in the photos.",
+    "Items with a 'review_flag' need a quick check against the book."
+  ],
+  "practical_set": [
+    {
+      "number": 1,
+      "section": "A (All candidates)",
+      "parts": [
+        {
+          "label": "a",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "Name the habitat of each of specimens A and B.",
+              "answer": {
+                "Specimen A (Mosquito larva)": "Swamps, stagnant pools",
+                "Specimen B (Maggot)": "Decaying organic matter, e.g. faeces/excreta"
+              }
+            },
+            {
+              "label": "ii",
+              "text": "Name the adult stage into which each of specimens A and B would develop.",
+              "answer": {
+                "Specimen A": "Adult mosquito",
+                "Specimen B": "Adult housefly"
+              }
+            },
+            {
+              "label": "iii",
+              "text": "Name the Phylum and Class common to the adult stages of specimens A and B.",
+              "answer": {
+                "Phylum": "Arthropoda",
+                "Class": "Insecta"
+              }
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "text": "State three observable features of biological significance in (i) Specimen A, (ii) Specimen B",
+          "answer": {
+            "Specimen A": [
+              "Presence of siphon for gaseous exchange",
+              "Presence of spiracles for breathing",
+              "Presence of antennae for sensitivity",
+              "Soft body that allows for wriggling"
+            ],
+            "Specimen B": [
+              "Possession of anterior hook/mandible for tearing food",
+              "Soft body that allows for wriggling/movement"
+            ]
+          }
+        },
+        {
+          "label": "c",
+          "text": "(i) State four observable structural differences between specimens A and B. (ii) State three observable structural similarities between specimens A and B.",
+          "answer": null,
+          "note": "Solution not visible in the photos."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "section": "B (All candidates)",
+      "text": "Study specimens C, D and E and answer questions 2(a) to 2(c).",
+      "parts": [
+        {
+          "label": "a",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "Name the organism from which each of specimens C, D and E are obtained"
+            },
+            {
+              "label": "ii",
+              "text": "State the function common to specimens C, D and E."
+            },
+            {
+              "label": "iii",
+              "text": "State three observable features which adapt specimen C to its function."
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "State two observable structural similarities in specimens C and D."
+            },
+            {
+              "label": "ii",
+              "text": "State three observable structural differences between specimens C and D."
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "text": "Make a drawing, 6 cm to 8 cm long of specimen C and label fully."
+        }
+      ],
+      "answer": null,
+      "note": "Solution not visible in the photos."
+    },
+    {
+      "number": 4,
+      "section": "C (For Candidates in Nigeria)",
+      "text": "Study specimens K and L, and answer questions 4(a) to 4(f).",
+      "parts": [
+        {
+          "label": "a",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "Name the floral parts of specimen K."
+            },
+            {
+              "label": "ii",
+              "text": "Indicate the number of floral parts in each whorl of specimen K."
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "Name the sex of specimen K"
+            },
+            {
+              "label": "ii",
+              "text": "Give one reason for the answer in 4(b)(i)"
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "What is the symmetry of specimen K?"
+            },
+            {
+              "label": "ii",
+              "text": "Give one reason for the answer in 4(c)(i)"
+            }
+          ]
+        },
+        {
+          "label": "d",
+          "text": "Name one pollinating agent of each of specimens K and L."
+        },
+        {
+          "label": "e",
+          "text": "State four observable differences between specimens K and L."
+        },
+        {
+          "label": "f",
+          "text": "Make a drawing 8 cm - 10 cm long of the longitudinal section of specimen K and label fully."
+        }
+      ],
+      "answer": null,
+      "note": "Solution not visible in the photos."
+    }
+  ],
+  "questions_in_set": 3
+}

@@ -1,0 +1,716 @@
+{
+  "exam": "WASSCE",
+  "subject": "General Mathematics 1 (Objective Test)",
+  "year": 2008,
+  "session": "June",
+  "type": "objective",
+  "total_questions": 50,
+  "questions": [
+    {
+      "number": 1,
+      "question": "If x % of 240 equals 12, find x.",
+      "options": {
+        "A": "x = 1",
+        "B": "x = 3",
+        "C": "x = 5",
+        "D": "x = 7"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "x = 5",
+      "book_key": "C"
+    },
+    {
+      "number": 2,
+      "question": "Evaluate ((3.2)² - (4.8)²)/(3.2 + 4.8)",
+      "options": {
+        "A": "-0.80",
+        "B": "-1.60",
+        "C": "-10.24",
+        "D": "-12.80"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "-1.60",
+      "book_key": "B"
+    },
+    {
+      "number": 3,
+      "question": "Find the product of 0.0409 and 0.0021 leaving your answer in the standard form.",
+      "options": {
+        "A": "8.6 × 10^-6",
+        "B": "8.6 × 10^-5",
+        "C": "8.6 × 10^4",
+        "D": "8.6 × 10^5"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "8.6 × 10^-5",
+      "book_key": "B"
+    },
+    {
+      "number": 4,
+      "question": "Simplify: √50 + 10/√2",
+      "options": {
+        "A": "10",
+        "B": "10√2",
+        "C": "20",
+        "D": "20√2"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "10√2",
+      "book_key": "B"
+    },
+    {
+      "number": 5,
+      "question": "P naira invested for 4 years at r % simple interest per annum yields 0.36P naira interest. Find the value of r.",
+      "options": {
+        "A": "1 1/9",
+        "B": "1 4/9",
+        "C": "9",
+        "D": "11"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "9",
+      "book_key": "C",
+      "note": "Options A and B are small in the photo, so the fractions are a best reading. r = 9 matches option C and the book key."
+    },
+    {
+      "number": 6,
+      "question": "Convert 42 (base five) to a base three numeral.",
+      "options": {
+        "A": "201 (base 3)",
+        "B": "210 (base 3)",
+        "C": "211 (base 3)",
+        "D": "222 (base 3)"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "211 (base 3)",
+      "book_key": "C"
+    },
+    {
+      "number": 7,
+      "question": "A trader bought 100 tubers of yam at 5 for N350.00. She sold them in sets of 4 for N290.00. Find her gain percent.",
+      "options": {
+        "A": "3.6%",
+        "B": "3.5%",
+        "C": "3.4%",
+        "D": "2.5%"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "3.6%",
+      "book_key": "A"
+    },
+    {
+      "number": 8,
+      "question": "If p - 2g + 1 = g + 3p and p - 2 = 0, find g.",
+      "options": {
+        "A": "-2",
+        "B": "-1",
+        "C": "1",
+        "D": "2"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "-1",
+      "book_key": "B"
+    },
+    {
+      "number": 9,
+      "question": "Simplify: (1/x + 1/y)/(x + y)",
+      "options": {
+        "A": "1/(x + y)",
+        "B": "1/(xy)",
+        "C": "x + y",
+        "D": "xy"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "1/(xy)",
+      "book_key": "B"
+    },
+    {
+      "number": 10,
+      "question": "Simplify: ∛(27x³y⁹)",
+      "options": {
+        "A": "9xy³",
+        "B": "3xy⁶",
+        "C": "3xy³",
+        "D": "9y³"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "3xy³",
+      "book_key": "C"
+    },
+    {
+      "number": 11,
+      "question": "Given that x = 2 and y = -1/4, evaluate (x²y - 2xy)/5",
+      "options": {
+        "A": "0",
+        "B": "1/5",
+        "C": "1",
+        "D": "2"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "0",
+      "book_key": "A"
+    },
+    {
+      "number": 12,
+      "question": "Factorize 5y² + 2ay - 3a².",
+      "options": {
+        "A": "(a - y)(5y - 3a)",
+        "B": "(y - a)(5y - 3a)",
+        "C": "(y - a)(5y + 3a)",
+        "D": "(y + a)(5y - 3a)"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "(y + a)(5y - 3a)",
+      "book_key": "D"
+    },
+    {
+      "number": 13,
+      "question": "If 4y is 9 greater than the sum of y and 3x, by how much is y greater than x?",
+      "options": {
+        "A": "3",
+        "B": "6",
+        "C": "9",
+        "D": "12"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "3",
+      "book_key": "A"
+    },
+    {
+      "number": 14,
+      "question": "If p = (3/5)√(q/r), express q in terms of p and r.",
+      "options": {
+        "A": "(9/25)pr²",
+        "B": "(9/25)p²r",
+        "C": "(9/25)p²r",
+        "D": "(9/25)pr²"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "(9/25)p²r",
+      "book_key": "B",
+      "note": "From p = (3/5)√(q/r): q = (25/9)p²r. The options as printed in the photo show 9/25 (not 25/9), and B and C are identical. The book's worked answer is q = 25p²r/9, Ans = B, so B is kept.",
+      "needs_review": true
+    },
+    {
+      "number": 15,
+      "question": "Simplify: (2x² - 5x - 12)/(4x² - 9)",
+      "options": {
+        "A": "(x + 4)/(2x + 3)",
+        "B": "(x + 4)/(2x - 3)",
+        "C": "(x - 4)/(2x + 3)",
+        "D": "(x - 4)/(2x - 3)"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "(x - 4)/(2x - 3)",
+      "book_key": "D"
+    },
+    {
+      "number": 16,
+      "question": "In the diagram, ∠QPR = 90°. If q² = 25 - r², find the value of p.",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "image": "/questions/mathematics/images/2008/q16.jpg",
+      "answer": "C",
+      "answer_text": "5",
+      "book_key": "C"
+    },
+    {
+      "number": 17,
+      "question": "POR is a sector of a circle centre O, radius 4 cm. If ∠POR = 30°, find, correct to 3 significant figures, the area of sector POR. [Take π = 22/7]",
+      "options": {
+        "A": "4.19 cm²",
+        "B": "8.38 cm²",
+        "C": "10.5 cm²",
+        "D": "20.9 cm²"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "4.19 cm²",
+      "book_key": "A"
+    },
+    {
+      "number": 18,
+      "question": "If the volume of a cube is 343 cm³, find the length of its side.",
+      "options": {
+        "A": "3 cm",
+        "B": "6 cm",
+        "C": "7 cm",
+        "D": "8 cm"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "7 cm",
+      "book_key": "C"
+    },
+    {
+      "number": 19,
+      "question": "In the diagram, PQRS is a rhombus. |PR| = 10 cm and |QS| = 24 cm. Calculate the perimeter of the rhombus.",
+      "options": {
+        "A": "34 cm",
+        "B": "52 cm",
+        "C": "56 cm",
+        "D": "96 cm"
+      },
+      "image": "/questions/mathematics/images/2008/q19.jpg",
+      "answer": "B",
+      "answer_text": "52 cm",
+      "book_key": "B"
+    },
+    {
+      "number": 20,
+      "question": "In the diagram, |PQ| = |QR| and |PR| = |RS| = |SP|. Calculate the size of ∠QRS.",
+      "options": {
+        "A": "150°",
+        "B": "120°",
+        "C": "90°",
+        "D": "60°"
+      },
+      "image": "/questions/mathematics/images/2008/q20.jpg",
+      "answer": "C",
+      "answer_text": "90°",
+      "book_key": "C"
+    },
+    {
+      "number": 21,
+      "question": "In the figure shown, PQS is a straight line. What is the value of ∠PRQ?",
+      "options": {
+        "A": "128°",
+        "B": "108°",
+        "C": "98°",
+        "D": "78°"
+      },
+      "image": "/questions/mathematics/images/2008/q21.jpg",
+      "answer": "D",
+      "answer_text": "78°",
+      "book_key": "D"
+    },
+    {
+      "number": 22,
+      "question": "In the diagram, PQ // RS, QU // PT and ∠PSR = 42°. Find angle x.",
+      "options": {
+        "A": "84°",
+        "B": "48°",
+        "C": "42°",
+        "D": "32°"
+      },
+      "image": "/questions/mathematics/images/2008/q22.jpg",
+      "answer": "C",
+      "answer_text": "42°",
+      "book_key": "C"
+    },
+    {
+      "number": 23,
+      "question": "The angles of a quadrilateral are (x + 10)°, 2y°, 90° and (100 - y)°. Find y in terms of x.",
+      "options": {
+        "A": "y = 160 + x",
+        "B": "y = 100 + x",
+        "C": "y = 160 - x",
+        "D": "y = x - 100"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "y = 160 - x",
+      "book_key": "C"
+    },
+    {
+      "number": 24,
+      "question": "In the figure |PX| = |XQ|, PQ // YZ and XY // QR. What is the ratio of the area of XYZQ to the area of ΔYZR?",
+      "options": {
+        "A": "1 : 2",
+        "B": "2 : 1",
+        "C": "1 : 3",
+        "D": "3 : 1"
+      },
+      "image": "/questions/mathematics/images/2008/q24.jpg",
+      "answer": "B",
+      "answer_text": "2 : 1",
+      "book_key": "B"
+    },
+    {
+      "number": 25,
+      "question": "In the diagram, O is the centre of the circle and PQRS is a cyclic quadrilateral. Find the value of x.",
+      "options": {
+        "A": "25°",
+        "B": "65°",
+        "C": "115°",
+        "D": "130°"
+      },
+      "image": "/questions/mathematics/images/2008/q25.jpg",
+      "answer": "B",
+      "answer_text": "65°",
+      "book_key": "B"
+    },
+    {
+      "number": 26,
+      "question": "If x° is obtuse, which of the following is true?",
+      "options": {
+        "A": "x > 90",
+        "B": "180 < x < 270",
+        "C": "x < 90",
+        "D": "90 < x < 180"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "90 < x < 180",
+      "book_key": "D"
+    },
+    {
+      "number": 27,
+      "question": "If tan x = 1, evaluate sin x + cos x, leaving your answer in the surd form.",
+      "options": {
+        "A": "2√2",
+        "B": "(1/2)√2",
+        "C": "√2",
+        "D": "2"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "√2",
+      "book_key": "C"
+    },
+    {
+      "number": 28,
+      "question": "If cos (x + 25)° = sin 45°, find the value of x.",
+      "options": {
+        "A": "20",
+        "B": "30",
+        "C": "45",
+        "D": "60"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "20",
+      "book_key": "A"
+    },
+    {
+      "number": 29,
+      "question": "The graph below shows the rainfall pattern of a town in a year. What is the average monthly rainfall?",
+      "options": {
+        "A": "2.70 cm",
+        "B": "2.71 cm",
+        "C": "2.72 cm",
+        "D": "2.78 cm"
+      },
+      "image": "/questions/mathematics/images/2008/q29.jpg",
+      "answer": "B",
+      "answer_text": "2.71 cm",
+      "book_key": "B",
+      "note": "Reading the bars gives about 0.5, 1, 2, 3, 4, 4, 4.5, 3, 5, 5, 0.5 and 0 cm for the 12 months (total 32.5 cm), which gives 2.708 cm."
+    },
+    {
+      "number": 30,
+      "question": "If 2^n = 128, find the value of (2^(n-1))(5^(n-2)).",
+      "options": {
+        "A": "5(10⁶)",
+        "B": "2(10⁶)",
+        "C": "5(10⁵)",
+        "D": "2(10⁵)"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "2(10⁵)",
+      "book_key": "D"
+    },
+    {
+      "number": 31,
+      "question": "If x ∝ (45 + ½y), which of the following is true?",
+      "options": {
+        "A": "x varies directly as y",
+        "B": "x varies inversely as y",
+        "C": "x is partly constant and partly varies as y",
+        "D": "x varies jointly as 45 and directly as y"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "x is partly constant and partly varies as y",
+      "book_key": "C"
+    },
+    {
+      "number": 32,
+      "question": "Simplify log√8/(log 4 - log 2)",
+      "options": {
+        "A": "2/3",
+        "B": "(1/2) log 2",
+        "C": "3/2",
+        "D": "log 2"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "3/2",
+      "book_key": "C"
+    },
+    {
+      "number": 33,
+      "question": "Every staff in an office owns either a Mercedes and/or a Toyota car. 20 own Mercedes, 15 own Toyota and 5 own both. How many staff are there in the office?",
+      "options": {
+        "A": "25",
+        "B": "30",
+        "C": "35",
+        "D": "45"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "30",
+      "book_key": "B"
+    },
+    {
+      "number": 34,
+      "question": "A train travels 60 km in M minutes. If its average speed is 400 km per hour, find the value of M.",
+      "options": {
+        "A": "15",
+        "B": "12",
+        "C": "10",
+        "D": "9"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "9",
+      "book_key": "D"
+    },
+    {
+      "number": 35,
+      "question": "An arc of a circle, radius 14 cm, is 18.33 cm long. Calculate, correct to the nearest degree, the angle which the arc subtends at the centre of the circle. [Take π = 22/7]",
+      "options": {
+        "A": "11°",
+        "B": "20°",
+        "C": "22°",
+        "D": "75°"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "75°",
+      "book_key": "D"
+    },
+    {
+      "number": 36,
+      "question": "What is the length of an edge of a cube whose total surface area is X cm² and whose volume is X/2 cm³?",
+      "options": {
+        "A": "3",
+        "B": "6",
+        "C": "9",
+        "D": "12"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "3",
+      "book_key": "A"
+    },
+    {
+      "number": 37,
+      "question": "XY is a chord of circle centre O and radius 7 cm. The chord XY, which is 8 cm long, subtends an angle of 120° at the centre of the circle. Calculate the perimeter of the minor segment. [Take π = 22/7]",
+      "options": {
+        "A": "14.67 cm",
+        "B": "22.67 cm",
+        "C": "29.33 cm",
+        "D": "37.33 cm"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "22.67 cm",
+      "book_key": "B"
+    },
+    {
+      "number": 38,
+      "question": "If the perimeter of ΔPQR in the diagram is 24 cm, what is the area of ΔPRS?",
+      "options": {
+        "A": "19.5 cm²",
+        "B": "15.0 cm²",
+        "C": "13.0 cm²",
+        "D": "9.3 cm²"
+      },
+      "image": "/questions/mathematics/images/2008/q38.jpg",
+      "answer": "B",
+      "answer_text": "15.0 cm²",
+      "book_key": "B"
+    },
+    {
+      "number": 39,
+      "question": "If p = 1/2 and 1/(p - 1) = 2/(p + x), find the value of x.",
+      "options": {
+        "A": "-2½",
+        "B": "-1½",
+        "C": "1½",
+        "D": "2½"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "-1½",
+      "book_key": "B"
+    },
+    {
+      "number": 40,
+      "question": "Find the quadratic equation whose roots are c and -c.",
+      "options": {
+        "A": "x² + c² = 0",
+        "B": "x² - c² = 0",
+        "C": "x² + 2cx + c² = 0",
+        "D": "x² - 2cx + c² = 0"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "x² - c² = 0",
+      "book_key": "B"
+    },
+    {
+      "number": 41,
+      "question": "Solve the inequality 1 - 2x < -1/3.",
+      "options": {
+        "A": "x < 2/3",
+        "B": "x < -2/3",
+        "C": "x > 2/3",
+        "D": "x > -2/3"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "x > 2/3",
+      "book_key": "C"
+    },
+    {
+      "number": 42,
+      "question": "For what range of values of x is ½x + 2 ≥ 2x - 1?",
+      "options": {
+        "A": "x ≤ 2",
+        "B": "x ≥ 2",
+        "C": "x ≤ 3",
+        "D": "x ≥ 3"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "x ≤ 2",
+      "book_key": "A"
+    },
+    {
+      "number": 43,
+      "question": "Which of the number lines below best represents the inequality -3 ≤ x < 4?",
+      "options": {
+        "A": "Number line A",
+        "B": "Number line B",
+        "C": "Number line C",
+        "D": "Number line D"
+      },
+      "image": "/questions/mathematics/images/2008/q43.jpg",
+      "answer": "C",
+      "answer_text": "Number line C",
+      "book_key": "C",
+      "note": "The options are number-line pictures (see the image). The book key is C: a filled dot at -3 and an open dot at 4."
+    },
+    {
+      "number": 44,
+      "question": "In the diagram, PX is a tangent to the circle and RST is an equilateral triangle. Calculate ∠PTS.",
+      "options": {
+        "A": "60°",
+        "B": "90°",
+        "C": "120°",
+        "D": "150°"
+      },
+      "image": "/questions/mathematics/images/2008/q44.jpg",
+      "answer": "C",
+      "answer_text": "120°",
+      "book_key": "C"
+    },
+    {
+      "number": 45,
+      "question": "In the diagram, ∠QPR = 60°, ∠PQR = 50°, ∠QRS = 2x°, ∠SRP = 3x° , ∠UQP = y° and RS // TU. Calculate y.",
+      "options": {
+        "A": "102°",
+        "B": "78°",
+        "C": "70°",
+        "D": "60°"
+      },
+      "image": "/questions/mathematics/images/2008/q45.jpg",
+      "answer": "A",
+      "answer_text": "102°",
+      "book_key": "B",
+      "note": "In ΔPQR, ∠PRQ = 180 - 60 - 50 = 70°, so 5x = 70 and x = 14 (the book writes x = 24, an arithmetic slip). Since RS // TU, 2x + y + 50 = 180, so y = 180 - 28 - 50 = 102°. The book key (B, 78°) comes from its slip."
+    },
+    {
+      "number": 46,
+      "question": "In the diagram, find the size of the angle marked a°.",
+      "options": {
+        "A": "60°",
+        "B": "80°",
+        "C": "120°",
+        "D": "160°"
+      },
+      "image": "/questions/mathematics/images/2008/q46.jpg",
+      "answer": "B",
+      "answer_text": "80°",
+      "book_key": "B"
+    },
+    {
+      "number": 47,
+      "question": "Given the sets A = {2, 4, 6, 8} and B = {2, 3, 5, 9}, use the information to answer questions 47 - 49.\nIf a number is selected at random from set B, what is the probability that the number is prime?",
+      "options": {
+        "A": "1",
+        "B": "3/4",
+        "C": "1/2",
+        "D": "1/4"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "3/4",
+      "book_key": "B"
+    },
+    {
+      "number": 48,
+      "question": "Given the sets A = {2, 4, 6, 8} and B = {2, 3, 5, 9}, use the information to answer questions 47 - 49.\nIf a number is picked at random from each of the two sets, what is the probability that their product is odd?",
+      "options": {
+        "A": "1",
+        "B": "3/4",
+        "C": "1/4",
+        "D": "0"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "0",
+      "book_key": "D"
+    },
+    {
+      "number": 49,
+      "question": "Given the sets A = {2, 4, 6, 8} and B = {2, 3, 5, 9}, use the information to answer questions 47 - 49.\nIf a number is picked at random from each of the two sets, what is the probability that their difference is 6 or 7?",
+      "options": {
+        "A": "1/256",
+        "B": "1/16",
+        "C": "1/8",
+        "D": "1/2"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "1/8",
+      "book_key": "C"
+    },
+    {
+      "number": 50,
+      "question": "Find the mean deviation of these numbers: 10, 12, 14, 15, 17, 19.",
+      "options": {
+        "A": "2.5",
+        "B": "2.6",
+        "C": "2.7",
+        "D": "2.8"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "2.5",
+      "book_key": "A"
+    }
+  ]
+}

@@ -1,0 +1,3610 @@
+[
+ {
+  "year": 2011,
+  "status": "partial",
+  "notes": [
+   "2011 Paper 1 Practical (questions and solutions) (book pages 142-144)",
+   "2011 practical: answers continue on p.144 (urban disposal of sewage, importance of refuse to farmers) - partly cut at the bottom of the photo."
+  ],
+  "total_questions": 3,
+  "practical_set": [
+   {
+    "number": 1,
+    "parts": [
+     {
+      "number": "1(a)",
+      "type": "practical",
+      "question": "Study specimens A, B, C and D. Copy and complete the table: specimen, part modified to form specimen, mode of propagation, stored material.",
+      "question_source": "visible_in_book (p.142)",
+      "answer": {
+       "format": "table",
+       "columns": [
+        "Specimen",
+        "Part modified to form specimen",
+        "Mode of propagation",
+        "Stored material"
+       ],
+       "rows": [
+        [
+         "A (cactus plant)",
+         "Stem",
+         "Stem cutting",
+         "Water"
+        ],
+        [
+         "B (onion bulb with roots)",
+         "Bulb",
+         "Natural vegetative propagation",
+         "Sugar"
+        ],
+        [
+         "C (rhizome of ginger)",
+         "Stem/root (Rhizome)",
+         "Natural vegetative propagation",
+         "Food reserves oil and starch"
+        ],
+        [
+         "D (carrot)",
+         "Root",
+         "Natural vegetative propagation",
+         "Glucose"
+        ]
+       ]
+      },
+      "source_page": "p142-143"
+     },
+     {
+      "number": "1(b)",
+      "type": "practical",
+      "question": "In a tabular form state four observable differences between specimens A and C.",
+      "question_source": "visible_in_book (p.142)",
+      "answer": {
+       "format": "table",
+       "columns": [
+        "Specimen A (cactus plant)",
+        "Specimen C (rhizome of ginger)"
+       ],
+       "rows": [
+        [
+         "Has succulent stem.",
+         "Does not have succulent stem"
+        ],
+        [
+         "Greenish in colour/chlorophyllous",
+         "Brownish in colour/non-chlorophyllous"
+        ],
+        [
+         "Presence of spines.",
+         "Absence of spines"
+        ],
+        [
+         "Lacks scale leaves",
+         "Presence of scale leaves"
+        ],
+        [
+         "Lack adventitious roots",
+         "Has adventitious roots."
+        ]
+       ]
+      },
+      "source_page": "p143",
+      "notes": "Book lists five differences; question asks for four."
+     },
+     {
+      "number": "1(c)",
+      "type": "practical",
+      "question": "Crush a small portion of specimen D and divide into three parts: (i) iodine test, (ii) NaOH + 1% copper(II) sulphate test, (iii) smear on filter paper for 5 minutes. Record test, observation, inference.",
+      "question_source": "visible_in_book (p.142)",
+      "answer": {
+       "format": "table",
+       "columns": [
+        "Test",
+        "Observation",
+        "Inference"
+       ],
+       "rows": [
+        [
+         "(i) Portion of D and two drops of iodine solution",
+         "Blue-black colour obtained",
+         "Presence of starch confirmed"
+        ],
+        [
+         "(ii) Portions of D plus 1ml of water, add a few drops of NaOH solution and 1% copper sulphate",
+         "No colour change",
+         "Protein absent"
+        ],
+        [
+         "(iii) Crush and smear a portion of D on the filter paper and leave for five(5) minutes",
+         "Paper stained orange",
+         "Fat absent"
+        ]
+       ]
+      },
+      "source_page": "p143",
+      "notes": "Results copied as printed in the book."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "parts": [
+     {
+      "number": "2(a)(i)",
+      "type": "practical",
+      "question": "What class of organisms do specimens E and F belong to?",
+      "question_source": "visible_in_book (p.142)",
+      "answer": "Specimens E (cockroach) and F (soldier termite) belong to the class Insecta",
+      "source_page": "p143"
+     },
+     {
+      "number": "2(a)(ii)",
+      "type": "practical",
+      "question": "State three similarities between specimens E and F.",
+      "question_source": "visible_in_book (p.142)",
+      "answer": [
+       "Both have three body divisions (head, thorax and abdomen)",
+       "Both have three pairs of legs.",
+       "Both have segmented bodies.",
+       "Both are covered with exo-skeleton",
+       "Both have a pair of antannae"
+      ],
+      "source_page": "p143"
+     },
+     {
+      "number": "2(a)(iii)",
+      "type": "practical",
+      "question": "In a tabular form, state three differences between specimens E and F.",
+      "question_source": "visible_in_book (p.142)",
+      "answer": {
+       "format": "table",
+       "columns": [
+        "Specimen E (Cockroach)",
+        "Specimen F (Soldier termite)"
+       ],
+       "rows": [
+        [
+         "Has small mandibles.",
+         "Has prominent mandibles"
+        ],
+        [
+         "Has a small head",
+         "Has a large head"
+        ],
+        [
+         "Eyes present.",
+         "Eyes absent"
+        ],
+        [
+         "Wings present",
+         "Wings absent"
+        ]
+       ]
+      },
+      "source_page": "p143"
+     },
+     {
+      "number": "2(b)(i)",
+      "type": "practical",
+      "question": "State two ways in which specimen E is of economic importance.",
+      "question_source": "visible_in_book (p.142)",
+      "answer": [
+       "It is a disease carrier/vector.",
+       "It destroys books/furnitures.",
+       "It destroys foodstuff.",
+       "It destroys clothes."
+      ],
+      "source_page": "p143"
+     },
+     {
+      "number": "2(b)(ii)",
+      "type": "practical",
+      "question": "State two ways in which specimen F is of economic importance.",
+      "question_source": "visible_in_book (p.142)",
+      "answer": [
+       "Destruction of wooden structures/books/clothes/leather.",
+       "Destruction of crops/plants",
+       "Serves as source of protein/food/feed",
+       "Application of insecticide in its control is expensive.",
+       "Aids soil aeration through tunnelling."
+      ],
+      "source_page": "p143"
+     },
+     {
+      "number": "2(c)(i)",
+      "type": "practical",
+      "question": "State one observable feature each of specimens E and F and how these features adapt the specimens against predation.",
+      "question_source": "visible_in_book (p.142)",
+      "answer": {
+       "Specimen E (Cockroach)": [
+        "Possession of antennae which are sensitive to touch and used to perceive odour and vibrations.",
+        "Presence of legs for running and climbing",
+        "Presence of wings for flight.",
+        "Dorso-ventrally flat body to pass through crevices."
+       ],
+       "Specimen F (Soldier termite)": [
+        "Possession of large jaws for offensive and defensive.",
+        "Presence of legs for movement"
+       ]
+      },
+      "source_page": "p143"
+     },
+     {
+      "number": "2(c)(ii)",
+      "type": "practical",
+      "question": "Name the habitats of specimens E and F.",
+      "question_source": "visible_in_book (p.142)",
+      "answer": {
+       "Specimen E": "Dark corners crevices shelves/cupboards/cartons containing food stuff or books/dirty places/toilet.",
+       "Specimen F": "Mound/termitarium"
+      },
+      "source_page": "p143"
+     },
+     {
+      "number": "2(d)",
+      "type": "practical",
+      "question": "Remove all the wings of specimen E. Make a drawing 8-10 cm long of the dorsal view of specimen E and label fully.",
+      "question_source": "visible_in_book (p.142)",
+      "answer": {
+       "diagram": "Dorsal view of specimen E (cockroach)",
+       "labels": [
+        "Head",
+        "Eye",
+        "Prothorax",
+        "Mesothorax",
+        "Metathorax",
+        "Heart",
+        "Abdomen",
+        "Spiracle",
+        "Hind leg",
+        "Cercus",
+        "Anal style"
+       ]
+      },
+      "source_page": "p143",
+      "image": "images/2011_cockroach_dorsal_view_diagram.png"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "parts": [
+     {
+      "number": "3(a)",
+      "type": "practical",
+      "question": "Name the type of refuse in specimens: (i) J; (ii) K.",
+      "question_source": "visible_in_book (p.142)",
+      "answer": {
+       "J": "Garbage, Paper, Polythene, Plastics, Tincans",
+       "K": "Dissolved and suspended solids, oily water, micro-organisms"
+      },
+      "source_page": "p143"
+     },
+     {
+      "number": "3(b)(i)",
+      "type": "practical",
+      "question": "List three animal vectors of disease causing organisms that breed on each of specimens J and K.",
+      "question_source": "visible_in_book (p.142)",
+      "answer": {
+       "J (Refuse)": [
+        "Flies/houseflies",
+        "rats",
+        "cockroach",
+        "mosquitoes"
+       ],
+       "K (Sewage)": [
+        "Houseflies",
+        "Mosquitoes"
+       ]
+      },
+      "source_page": "p143"
+     },
+     {
+      "number": "3(b)(ii)",
+      "type": "practical",
+      "question": "Name four diseases each caused by the animal vectors associated with each of specimens J and K.",
+      "question_source": "visible_in_book (p.142)",
+      "answer": {
+       "J": [
+        "Cholera",
+        "Diarrhoea",
+        "Dysentery",
+        "Malaria",
+        "Food poisoning"
+       ],
+       "K": [
+        "Diarrhoea",
+        "Dysentery",
+        "Cholera",
+        "Typhoid",
+        "Malaria"
+       ]
+      },
+      "source_page": "p143"
+     },
+     {
+      "number": "3(c)",
+      "type": "practical",
+      "question": "Name one method of disposal of each of specimens J and K in: (i) rural areas; (ii) urban areas.",
+      "question_source": "visible_in_book (p.142)",
+      "answer": {
+       "J": {
+        "Rural": [
+         "Throwing away into distant open land to decay.",
+         "Burning in dumpsites.",
+         "Compositing."
+        ],
+        "Urban": [
+         "Dumping in isolated areas far from human habitation.",
+         "Recycling to produce useful items.",
+         "Taking away by agencies to dumpsites at the outskirt of the town where refuse is burnt or used for land filling.",
+         "Burning in incinerators"
+        ]
+       },
+       "K": {
+        "Rural": [
+         "Pit latrines",
+         "Surface latrines",
+         "Bucket latrines",
+         "Flush toilets/water system toilets"
+        ],
+        "Urban": [
+         "Water closet/water flushing system",
+         "Municipal treatment process",
+         "Proper drainage from homes through a network of gutters into a flowing river or the ocean."
+        ]
+       }
+      },
+      "source_page": "p143-144",
+      "notes": "K urban list continues at the top of the next page (p.144)."
+     },
+     {
+      "number": "3(d)(i)",
+      "type": "practical",
+      "question": "State four effects of improper disposal of specimen K.",
+      "question_source": "visible_in_book (p.142)",
+      "answer": [
+       "Flies and mosquitoes will breed abundantely, thereby posing health danger.",
+       "Flies spread pathogenic microbes in the sewage to man.",
+       "Offensive odours are produced",
+       "Reduces oxygen in water.",
+       "Destructiion of fish and other lifeforms.",
+       "Contaminates water bodies and make them unfit for human use."
+      ],
+      "source_page": "p144"
+     },
+     {
+      "number": "3(d)(ii)",
+      "type": "practical",
+      "question": "In a tabular form, state five differences between specimens J and K.",
+      "question_source": "visible_in_book (p.142)",
+      "answer": {
+       "format": "table",
+       "columns": [
+        "Specimen J (Refuse)",
+        "Specimen K (Sewage)"
+       ],
+       "rows": [
+        [
+         "Contains solid waste.",
+         "Contains liquid waste"
+        ],
+        [
+         "Contains papers",
+         "Does not contain paper"
+        ],
+        [
+         "Does not contain oily water.",
+         "Contains oily water"
+        ],
+        [
+         "Does not contain dissolved and suspended solids",
+         "Contains dissolved and suspended solids"
+        ],
+        [
+         "Contains both biodegradables and non-biodegradables",
+         "Contains only biodegradables"
+        ]
+       ]
+      },
+      "source_page": "p144"
+     },
+     {
+      "number": "3(d)(iii)",
+      "type": "practical",
+      "question": "Outline one way in which specimen J is of importance to farmers.",
+      "question_source": "visible_in_book (p.142)",
+      "answer": "Compositing - Making of decaying plants and vegetables into compost to improve soil fertility.",
+      "source_page": "p144",
+      "notes": "Printed spelling 'Compositing' = composting. Text below it is cut off by the photo edge."
+     }
+    ]
+   }
+  ],
+  "questions_in_set": 3
+ },
+ {
+  "year": 2013,
+  "status": "fragment",
+  "notes": [
+   "Practical solutions (continuation, likely 2013 Paper 1) (book pages 158)",
+   "2013 objective: only Q1 and the diagram for Q2-3 are visible; 2015 objective: only Q1 (options partly cut)."
+  ],
+  "total_questions": 1,
+  "practical_set": [
+   {
+    "number": "unnumbered",
+    "parts": [
+     {
+      "number": "(a)(ii)",
+      "type": "practical",
+      "question": "Specimens used for protection.",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "Specimen L": "Skin of a goat/sheep/cow",
+       "Specimen M": "Quill feather",
+       "Specimen N": "Shell of a snail"
+      },
+      "source_page": "p158"
+     },
+     {
+      "number": "(a)(iii)",
+      "type": "practical",
+      "question": "Specimens used for movement.",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "Specimen M": "feather (quill)",
+       "Specimen S": "Hind wing of a cockroach"
+      },
+      "source_page": "p158"
+     },
+     {
+      "number": "(b)",
+      "type": "practical",
+      "question": "Observable features with reasons (for reproduction / for movement).",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "For reproduction": {
+        "Specimen P (Irish potato)": "Presence of buds/eyes; for sprouting to produce new shoot",
+        "Specimen Q (twig of Hibiscus/Bougainvillea)": "Had buds, for sprouting",
+        "Specimen R (cutting of cassava)": "Has buds, for sprouting"
+       },
+       "For movement": {
+        "Specimen M (quill feather)": "Flat and air-tight for flight",
+        "Specimen S (hind wing of cockroach)": "Light and flexible for flight"
+       }
+      },
+      "source_page": "p158",
+      "notes": "Printed text for R reads 'for sprouting for movement'; the 'For movement' heading appears to start a new group."
+     },
+     {
+      "number": "(c)(i)",
+      "type": "practical",
+      "question": "Similarities between specimens P and R.",
+      "question_source": "inferred_from_answer",
+      "answer": [
+       "Both specimens have buds for reproduction",
+       "Both are stems",
+       "Both have lenticels"
+      ],
+      "source_page": "p158"
+     },
+     {
+      "number": "(c)(ii)",
+      "type": "practical",
+      "question": "Difference between specimens P and R.",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "format": "table",
+       "columns": [
+        "Specimen P (Irish Potato)",
+        "Specimen R (Cutting of Cassava)"
+       ],
+       "rows": [
+        [
+         "Buds buried in tuber",
+         "Buds protrude from the stem"
+        ],
+        [
+         "Buds covered with scale leaves",
+         "Buds not covered with scale leaves"
+        ],
+        [
+         "Stores food",
+         "Does not store food"
+        ]
+       ]
+      },
+      "source_page": "p158"
+     },
+     {
+      "number": "(d)(i)",
+      "type": "practical",
+      "question": "Adaptation of specimen M (quill feather) to its function.",
+      "question_source": "inferred_from_answer",
+      "answer": [
+       "Vane is stiff to enable it withstand air pressure during flight",
+       "Vane is broad, to provide a large surface area for air lift",
+       "Vane is made up of barbs interlocked by barbules, providing air-tight surface for flight",
+       "The quill is light and hollow, for bouyancy",
+       "It is water-proof, to prevent birds from getting wet/soaked."
+      ],
+      "source_page": "p158"
+     },
+     {
+      "number": "(d)(ii)",
+      "type": "practical",
+      "question": "Arrange specimens in increasing order of complexity.",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "order": "S → N → M → L",
+       "as_organisms": "Cockroach → Snail → Bird → Goat/sheep/cow"
+      },
+      "source_page": "p158"
+     }
+    ]
+   }
+  ],
+  "questions_in_set": 1
+ },
+ {
+  "year": 2014,
+  "status": "partial",
+  "notes": [
+   "2014 Paper 1 Practical solutions (Section A, all candidates) (book pages 164 (questions p.161))",
+   "Question text for 2014 theory and practical solutions now comes from the book's own question pages (p.160-161); earlier 'inferred' wording was replaced.",
+   "2014 Paper 1 Practical Q3 (specimens H, J, K, Ghana only) has questions but no solutions in these photos.",
+   "2014 objective: printed answer key is complete (Q1-50). Q3, Q5 and Q12 keys look doubtful (see key_note). Q13 option A is cut off in the photo."
+  ],
+  "total_questions": 3,
+  "practical_set": [
+   {
+    "number": 1,
+    "parts": [
+     {
+      "number": "1(a)(i)",
+      "type": "practical",
+      "question": "1(a)(i) Classify specimen A into its division and class.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": {
+       "Division": "Tracheophyta",
+       "Class": "Angiospermae"
+      },
+      "source_page": "p164"
+     },
+     {
+      "number": "1(a)(ii)",
+      "type": "practical",
+      "question": "1(a)(ii) State three observable features of specimen A which are characteristics of the class mentioned in 1(a)(i) above.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "Presence of true roots",
+       "Presence of true stem",
+       "Well developed leaves"
+      ],
+      "source_page": "p164"
+     },
+     {
+      "number": "1(b)(i)",
+      "type": "practical",
+      "question": "1(b) State the relationship between specimens A and: (i) Specimen B; (ii) Specimen C; (iii) Specimen D.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": {
+       "B": "Male flower",
+       "C": "Female flower",
+       "D": "Grain/fruit of specimen A at maturity."
+      },
+      "source_page": "p164"
+     },
+     {
+      "number": "1(c)(i)",
+      "type": "practical",
+      "question": "1(c)(i) From your observations of specimens B and C, what type of plant is specimen A?",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": "Specimen A is a monoecious plant.",
+      "source_page": "p164"
+     },
+     {
+      "number": "1(c)(ii)",
+      "type": "practical",
+      "question": "1(c)(ii)-(iii) Suggest the agent of pollination of specimen B; state two reasons for the answer.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "The male and female flowers are found on the same plant.",
+       "The male and female flowers are borne on separate parts of the plant."
+      ],
+      "source_page": "p164",
+      "notes": "Book labels these reasons as (c)(ii) but they justify the answer 'monoecious'; the question asks for pollination agent in (c)(ii)-(iii) (answer not given in book)."
+     },
+     {
+      "number": "1(d)",
+      "type": "practical",
+      "question": "1(d) Classify specimen D fully according to origin and structure.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": {
+       "Fruit": "True fruit",
+       "Structure": "Simple fruit",
+       "Dry fruit": "Indehiscent fruit"
+      },
+      "source_page": "p164",
+      "notes": "Figure shown beside this answer: female flower/inflorescence of a maize plant (labels: style, bract, peduncle)."
+     },
+     {
+      "number": "1(e)",
+      "type": "practical",
+      "question": "1(e) Make a drawing 8cm - 10cm long of specimen C and label fully.",
+      "question_source": "visible_in_book (p.161)",
+      "answer": {
+       "diagram": "Female flower/inflorescence of a maize plant",
+       "labels": [
+        "style",
+        "bract",
+        "peduncle"
+       ]
+      },
+      "source_page": "p164",
+      "image": "images/2014_maize_female_inflorescence.png"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "parts": [
+     {
+      "number": "2(a)(i)",
+      "type": "practical",
+      "question": "2(a)(i) State the class to which each of specimens E and F belong.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": {
+       "E": "Mammalia",
+       "F": "Aves"
+      },
+      "source_page": "p164"
+     },
+     {
+      "number": "2(a)(ii)",
+      "type": "practical",
+      "question": "2(a)(ii) List four observable features each of specimens E and F.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "Presence of hair or fur on the skin",
+       "Presence of mammary glands",
+       "Presence of external ear or pinnae",
+       "Body division into four parts; head, neck, trunk and tail."
+      ],
+      "source_page": "p164"
+     },
+     {
+      "number": "2(a)(iii)",
+      "type": "practical",
+      "question": "2(a)(ii) (continued) List four observable features each of specimens E and F.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "Presence of wings covered with feathers",
+       "Mouth parts modified to form beak",
+       "Presence of scales on the neck",
+       "Presence of limbs with five digits."
+      ],
+      "source_page": "p164",
+      "notes": "Printed as in book (scales are on the legs/shanks in real fowl). Book's answer numbering differs slightly from the question numbering."
+     },
+     {
+      "number": "2(b)(i)",
+      "type": "practical",
+      "question": "2(b)(i) Classify specimen G into its phylum and class.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": {
+       "Phylum": "Arthropoda",
+       "Class": "Insecta"
+      },
+      "source_page": "p164"
+     },
+     {
+      "number": "2(b)(ii)",
+      "type": "practical",
+      "question": "2(b)(ii) State four observable features of specimen G.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "It has three body divisions - head, thorax and abdomen",
+       "Presence of a pair of antennae",
+       "Presence of a pair of compound eyes",
+       "Presence of two pair of wings."
+      ],
+      "source_page": "p164"
+     },
+     {
+      "number": "2(b)(iii)",
+      "type": "practical",
+      "question": "2(b)(iii) Name one habitat of specimen G.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": "Nest made of mud",
+      "source_page": "p164"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "parts": [
+     {
+      "number": "4(a)(i)",
+      "type": "practical",
+      "question": "4(a)(i) State the habitats of specimens L, M and N.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": {
+       "L (grass species)": "Open grassland/farm/forest/field/garden.",
+       "M (grasshopper)": "Grassland/farm/field/garden.",
+       "N (mushroom)": "Decaying organic matter/substrate."
+      },
+      "source_page": "p164"
+     },
+     {
+      "number": "4(a)(ii)",
+      "type": "practical",
+      "question": "4(a)(ii) State the modes of nutrition of specimens L, M and N.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": {
+       "L": "Autotrophic/holophytic/photosynthetic",
+       "M": "Heterotrophic",
+       "N": "Saprophytic"
+      },
+      "source_page": "p164"
+     },
+     {
+      "number": "4(a)(iii)",
+      "type": "practical",
+      "question": "4(a)(iii) Explain how each of specimens L and M are adapted to their modes of feeding.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": {
+       "L": [
+        "Thin/flat blade to facilitate diffusion of gases",
+        "Green colour/chlorophyll; to absorb sunlight for photosynthesis",
+        "Large surface area; to absorb maximum sunlight",
+        "Presence of veins; for transport of water/manufactured food."
+       ],
+       "M": [
+        "Mouthparts adapted for feeding on vegetation/biting and chewing.",
+        "Mouthparts consist of an upper lip or labrum, above the mouth.",
+        "A pair of powerful mandibles on each side of the mouth, with their outer edges toothed and serrated, used for cutting and crushing food.",
+        "A pair of first maxillae, beside the mouth, each equiped with a sensory palp. The maxillae are used together with mandible to cut and crush food. The palps contain nerve endings sensitive to chemicals and touch.",
+        "A lower lip or labium, below the mouth, formed from the joining of the two bases of the second maxillae."
+       ]
+      },
+      "source_page": "p164"
+     },
+     {
+      "number": "4(b)(i)",
+      "type": "practical",
+      "question": "4(b)(i) Describe briefly the relationship that exists among specimens L, M and N.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": {
+       "explanation": "In an ecosystem, (L) absorbs energy from the sun and manufactures organic substances (food) using carbon dioxide, water and mineral salts. L, is therefore a producer. M is a consumer which depends on the producer for its food, to get energy. It gives out carbon dioxide used in photosynthesis by L. L gives out oxygen which is used by M in respiration. When L and M die, they are acted upon by N, a decomposer to release mineral salts/elements into the ecosystem.",
+       "food_chain": "L → M → N",
+       "roles": {
+        "L": "Producer",
+        "M": "Consumer",
+        "N": "Decomposer"
+       }
+      },
+      "source_page": "p164"
+     },
+     {
+      "number": "4(b)(ii)",
+      "type": "practical",
+      "question": "4(b)(ii) State two ways in which specimen M is of economic importance.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "For food/as a source of protein",
+       "Destruction of crops/vegetation/pest"
+      ],
+      "source_page": "p164"
+     },
+     {
+      "number": "4(b)(iii)",
+      "type": "practical",
+      "question": "4(b)(iii) State one way in which specimen M can be controlled.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "Use of pesticides/insecticides",
+       "Biological control/use of predators",
+       "Laying of poison bait."
+      ],
+      "source_page": "p164"
+     }
+    ]
+   }
+  ],
+  "questions_in_set": 3
+ },
+ {
+  "year": 2015,
+  "status": "fragment",
+  "notes": [
+   "Practical solutions (tail end, probably 2015 Paper 1) (book pages 172)",
+   "2013 objective: only Q1 and the diagram for Q2-3 are visible; 2015 objective: only Q1 (options partly cut).",
+   "Fragments at the right page edges (crocodile diagram, cell-division diagrams, 2015 questions 2-13, row 8 'nuchal crest' table fragment on p.150) are cut off and not extracted."
+  ],
+  "total_questions": 1,
+  "practical_set": [
+   {
+    "number": "unnumbered",
+    "parts": [
+     {
+      "number": "(d)(i)",
+      "type": "practical",
+      "question": "Differences between the cross sections of specimen T (orange) and V (tomato).",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "format": "table",
+       "columns": [
+        "Specimen T (Orange)",
+        "Specimen V (Tomato)"
+       ],
+       "rows": [
+        [
+         "Few or no seeds",
+         "many seeds present"
+        ],
+        [
+         "Bigger/larger seeds",
+         "smaller seeds present"
+        ],
+        [
+         "Epicarp/mesocarp are hard",
+         "Epicarp/mesocarp are soft/juicy"
+        ]
+       ]
+      },
+      "source_page": "p172",
+      "notes": "Item label inferred; top of the answer is on the previous page."
+     },
+     {
+      "number": "(d)(ii)",
+      "type": "practical",
+      "question": "Observable similarities between the cross section of specimens T (orange) and V (tomato).",
+      "question_source": "inferred_from_answer",
+      "answer": [
+       "Both have fused epicarp and mesocarp",
+       "Both have seeds/berry",
+       "Both have succulent endocarp"
+      ],
+      "source_page": "p172"
+     },
+     {
+      "number": "(e)",
+      "type": "practical",
+      "question": "Observable differences between specimens Xi and Xii.",
+      "question_source": "visible_heading",
+      "answer": {
+       "format": "table",
+       "columns": [
+        "Xi",
+        "Xii"
+       ],
+       "rows": [
+        [
+         "No node present",
+         "Node present"
+        ],
+        [
+         "No internode",
+         "Internode present"
+        ],
+        [
+         "Scale leaf/bark absent",
+         "Scale leaf/bark present"
+        ],
+        [
+         "White wood",
+         "Brown/Green stem"
+        ]
+       ]
+      },
+      "source_page": "p172"
+     },
+     {
+      "number": "(e)(ii)",
+      "type": "practical",
+      "question": "Difference to be noted (after planting).",
+      "question_source": "visible_heading",
+      "answer": "Xii will germinate while Xi will not germinate/will decay",
+      "source_page": "p172"
+     },
+     {
+      "number": "(e)(iii)",
+      "type": "practical",
+      "question": "Reason.",
+      "question_source": "visible_heading",
+      "answer": "Xii possess auxillary buds that will make germinate but they were removed in Xi.",
+      "source_page": "p172"
+     }
+    ]
+   }
+  ],
+  "questions_in_set": 1
+ },
+ {
+  "year": 2016,
+  "status": "partial",
+  "notes": [
+   "2016 Paper 1 Practical Section A (questions only) (book pages 175)",
+   "2016 objective: questions 21-45 are on p.173 which was not photographed; only their answer-key letters are recorded (question_source = not_in_photos).",
+   "2016 practical: only the questions are in the photos; solutions are on the next page(s)."
+  ],
+  "total_questions": 3,
+  "practical_set": [
+   {
+    "number": 1,
+    "parts": [
+     {
+      "number": "1(a)(i)",
+      "type": "practical",
+      "question": "Cut a piece of specimen A, place it on the white tile. Add a few drops of iodine solution. Record the observation and result in a tabular form.",
+      "question_source": "visible_in_book (p.175)",
+      "answer": null,
+      "source_page": "p175",
+      "notes": "Question only; solution not in the photos."
+     },
+     {
+      "number": "1(a)(ii)",
+      "type": "practical",
+      "question": "Squeeze few drops of specimen E on another clean white tile provided, add a few drops of iodine solution. Record the observation and result in a tabular form.",
+      "question_source": "visible_in_book (p.175)",
+      "answer": null,
+      "source_page": "p175"
+     },
+     {
+      "number": "1(b)",
+      "type": "practical",
+      "question": "(i) State two observable differences between specimen A and B. (ii) Suggest two factors that are likely to be responsible for the state of specimen B. (iii) With the aid of a hand lens/magnifying lens, observe specimen B and name an organism likely to be growing on it. (iv) State the mode of feeding of the organism growing on specimen B.",
+      "question_source": "visible_in_book (p.175)",
+      "answer": null,
+      "source_page": "p175"
+     },
+     {
+      "number": "1(c)",
+      "type": "practical",
+      "question": "(i) Make a diagram 6cm - 8cm long of specimen C and label fully. (ii) State one function each of any three parts labelled.",
+      "question_source": "visible_in_book (p.175)",
+      "answer": null,
+      "source_page": "p175"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "parts": [
+     {
+      "number": "2",
+      "type": "practical",
+      "question": "Study specimen H, K, L and M and answer questions 2(a) to 2(e). (a) Name the location of each of specimen H, K and M in the body of a mammal. (b)(i) Name the fluid in specimen L; (ii) State two functions of the fluid named in 2(b)(i); (iii) Which of the other specimen is specimen L associated with? (c)(i) State two observable differences between specimens H and K; (ii) State two observable features of specimen K that adapt it to its function. (d) State one biological importance each of specimen K and M. (e) Make a drawing, 8cm - 10cm long of specimen M and label fully.",
+      "question_source": "visible_in_book (p.175)",
+      "answer": null,
+      "source_page": "p175"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "parts": [
+     {
+      "number": "4 (Section C, Nigeria and The Gambia)",
+      "type": "practical",
+      "question": "(a)(i) Name the habitats of each of specimen S, U and W. (ii) Name the class to which each of specimens S, U and W belong.",
+      "question_source": "visible_in_book (p.175)",
+      "answer": null,
+      "source_page": "p175",
+      "notes": "Question text cut off at the bottom of the page; continues on p.176."
+     }
+    ]
+   }
+  ],
+  "questions_in_set": 3
+ },
+ {
+  "year": 2017,
+  "status": "complete",
+  "notes": [
+   "Section A theory Q5 and practical Q3 are not in the photos.",
+   "Items with a 'review_flag' need a quick check against the book."
+  ],
+  "practical_set": [
+   {
+    "number": 1,
+    "section": "A (All candidates)",
+    "parts": [
+     {
+      "label": "a",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "Name the phylum to which specimens C and E belong",
+        "answer": "Arthropoda (C = Butterfly, E = Grasshopper)"
+       },
+       {
+        "label": "ii",
+        "text": "State two reasons for the answer in 1(a)(i)",
+        "answer": [
+         "They have metameric segmented bodies",
+         "They have jointed appendages",
+         "Presence of chitinous exoskeleton"
+        ],
+        "note": "Book lists three; any two required."
+       }
+      ]
+     },
+     {
+      "label": "b",
+      "text": "State three observable structural differences between the following specimens.",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "C and D",
+        "answer_table": {
+         "headers": [
+          "C (Butterfly)",
+          "D (Caterpillar)"
+         ],
+         "rows": [
+          [
+           "Wings present",
+           "Wings absent"
+          ],
+          [
+           "Proboscis present",
+           "Mandibles are present"
+          ],
+          [
+           "Legs are longer",
+           "Legs are shorter"
+          ],
+          [
+           "Claspers are absent",
+           "Claspers are present"
+          ]
+         ]
+        }
+       },
+       {
+        "label": "ii",
+        "text": "C and E",
+        "answer_table": {
+         "headers": [
+          "C (Butterfly)",
+          "E (Grasshopper)"
+         ],
+         "rows": [
+          [
+           "Wing is membranous",
+           "Less membranous wings"
+          ],
+          [
+           "Presence of proboscis",
+           "Presence of mandibles"
+          ],
+          [
+           "Hindlimbs/legs smaller",
+           "Hindlimbs/legs larger and elongated"
+          ]
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "label": "c",
+      "text": "What is the relationship between specimens C and D?",
+      "answer": "Specimen C (Butterfly) is the adult/imago of D (Caterpillar); specimen D (Caterpillar) is the larval stage of C (Butterfly)."
+     },
+     {
+      "label": "d",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "Name the habitat of specimen D.",
+        "answer": "Garden/citrus leaves/vegetables/leaves/fruits/green plants."
+       },
+       {
+        "label": "ii",
+        "text": "State two ways in which specimen D is adapted to its habitat.",
+        "answer": [
+         "Presence of mandibles for chewing",
+         "It has three pairs of true legs with claws, for locomotion",
+         "It has claspers for attachment to vegetation/twig",
+         "It has osmeterium as defence mechanism, which emits foul smell to scare away predators"
+        ],
+        "note": "Book lists four; any two required."
+       }
+      ]
+     },
+     {
+      "label": "e",
+      "text": "Make a drawing, 8cm - 10cm long of the dorsal view of specimen C and label fully.",
+      "answer": "Diagram of the dorsal view of specimen C (Butterfly)",
+      "image": "images/2017_prac_1e_butterfly_dorsal.jpg",
+      "image_labels": [
+       "Antenna",
+       "Head",
+       "Fore-wings",
+       "Compound eye",
+       "Thorax",
+       "Abdomen",
+       "Hind-wings",
+       "Jointed leg"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "section": "A (All candidates)",
+    "parts": [
+     {
+      "label": "intro",
+      "text": "Study specimens F and G carefully and answer questions 2(a) and 2(b)."
+     },
+     {
+      "label": "a",
+      "text": "State three observable features of biological importance in:",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "Specimen F",
+        "answer": [
+         "Main root/tap root/swollen/root tuber",
+         "Part of main root tapering",
+         "Presence of foliage leaves",
+         "Presence of short stem (green)"
+        ],
+        "specimen": "Carrot"
+       },
+       {
+        "label": "ii",
+        "text": "Specimen G",
+        "answer": [
+         "Swollen stem/stem tuber",
+         "Presence of buds/'eyes'",
+         "Presence of lenticels",
+         "Presence of scale leaves"
+        ],
+        "specimen": "Irish potato"
+       }
+      ]
+     },
+     {
+      "label": "b",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "Classify specimens F and G as either stem tuber or root tuber.",
+        "answer": {
+         "Specimen F (Carrot)": "Root tuber",
+         "Specimen G (Irish potato)": "Stem tuber"
+        }
+       },
+       {
+        "label": "ii",
+        "text": "Give two reasons each for the answer in 2(b)(i).",
+        "answer": {
+         "Specimen F (Carrot)": [
+          "Swollen tap root",
+          "Presence of lateral roots",
+          "Has a reduced stem (above the swollen tap root)"
+         ],
+         "Specimen G (Irish potato)": [
+          "Swollen stem/tuber",
+          "Presence of bud(s)/'eye'",
+          "Presence of lenticels",
+          "Presence of scale leaves"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "label": "intro2",
+      "text": "Study specimens H and J and answer questions 2(c) to 2(e)."
+     },
+     {
+      "label": "c",
+      "text": "Classify specimens H and J into the class to which both belong.",
+      "answer": "Insecta"
+     },
+     {
+      "label": "d",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "State four observable differences between specimens H and J.",
+        "answer_table": {
+         "headers": [
+          "H (Adult mosquito)",
+          "J (Adult cockroach)"
+         ],
+         "rows": [
+          [
+           "Smaller in size",
+           "Big/larger in size"
+          ],
+          [
+           "Shorter antennae",
+           "Longer antennae"
+          ],
+          [
+           "Absence of hard hing wing",
+           "Presence of hard hing wing"
+          ],
+          [
+           "A pair of wings",
+           "Two pairs of wings"
+          ]
+         ]
+        },
+        "note": "'hing wing' as printed (probably 'hind wing')."
+       },
+       {
+        "label": "ii",
+        "text": "State four observable similarities between specimens H and J.",
+        "answer": [
+         "Presence of a pair of compound eyes",
+         "Body is divided into three divisions (head, thorax and abdomen)",
+         "Presence of a pair of antennae",
+         "They have segmented body",
+         "Presence of jointed appendages"
+        ],
+        "note": "Book lists five; any four required."
+       }
+      ]
+     },
+     {
+      "label": "e",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "State the feeding habits of each of specimens H and J.",
+        "answer": {
+         "Specimen H (Adult mosquito)": "Piercing and sucking",
+         "Specimen J (Adult cockroach)": "Biting and chewing"
+        }
+       },
+       {
+        "label": "ii",
+        "text": "Name two observable features used for feeding in specimen J.",
+        "answer": [
+         "Mandibles",
+         "Maxillae",
+         "Labium",
+         "Labrum"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "section": "C (For candidates in Nigeria, Sierra Leone, The Gambia and Liberia)",
+    "parts": [
+     {
+      "label": "intro",
+      "text": "Study specimen R and answer questions 4(a) to 4(c)."
+     },
+     {
+      "label": "a",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "Name the phylum of specimen R.",
+        "answer": "Annelida (Specimen R = Earthworm)"
+       },
+       {
+        "label": "ii",
+        "text": "State two reasons for the answer in 4(a)(i)",
+        "answer": [
+         "Presence of metameric segmentation",
+         "It is metamerically symmetrical",
+         "Body is long and cylindrical"
+        ],
+        "note": "Book lists three; any two required."
+       },
+       {
+        "label": "iii",
+        "text": "State the habitat of specimen R.",
+        "answer": [
+         "Under decaying leaves",
+         "Wet/moist soil",
+         "In open savanna/beneath the tall grasses",
+         "In the forest in decaying tree stumps"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "b",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "State two structural features that adapt specimen R to its habitat.",
+        "answer": [
+         "Bristle-like chaetae/setae for locomotion",
+         "Moist skin for gaseous exchange",
+         "Pointed anterior for burrowing into the soil"
+        ],
+        "note": "Book lists three; any two required."
+       },
+       {
+        "label": "ii",
+        "text": "State three ways in which specimen R is of economic importance.",
+        "answer": [
+         "It aerates the soil",
+         "It enriches/improves soil fertility",
+         "Used as bait for fishing",
+         "As food for some birds"
+        ],
+        "note": "Book lists four; any three required."
+       }
+      ]
+     },
+     {
+      "label": "c",
+      "text": "Make a drawing, 8cm - 10cm long of the dorsal view of specimen R and label fully.",
+      "answer": "Diagram of the dorsal view of specimen R (Earthworm)",
+      "image": "images/2017_prac_4c_earthworm_dorsal.jpg",
+      "image_labels": [
+       "Prostomium",
+       "Mouth",
+       "Chaetae",
+       "Female opening",
+       "Male opening",
+       "Segments",
+       "Clitellum",
+       "Anus",
+       "Pygidium"
+      ]
+     },
+     {
+      "label": "intro2",
+      "text": "Study specimens S and T and answer questions 4(d) to 4(e)."
+     },
+     {
+      "label": "d",
+      "text": "What type of fruits are specimens S and T?",
+      "answer": {
+       "Specimen S (Unripe mango fruit)": "Drupe",
+       "Specimen T (Tomato fruit)": "Berry"
+      }
+     },
+     {
+      "label": "e",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "State four observable difference between specimens S and T.",
+        "answer_table": {
+         "headers": [
+          "S (Unripe mango fruit)",
+          "T (Tomato fruit)"
+         ],
+         "rows": [
+          [
+           "Green in colour",
+           "Red/yellow in colour"
+          ],
+          [
+           "One-seeded",
+           "Many-seeded"
+          ],
+          [
+           "Fibrous mesocarp",
+           "Succulent mesocarp"
+          ]
+         ]
+        },
+        "note": "Only three differences are printed in the book."
+       },
+       {
+        "label": "ii",
+        "text": "State three observable similarities between specimens S and T.",
+        "answer": [
+         "Both are fruits",
+         "Both have seeds",
+         "Both have three layers - epicarp, mesocarp and endocarp"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "questions_in_set": 3
+ },
+ {
+  "year": 2018,
+  "status": "complete",
+  "notes": [
+   "Question 5 (Section B theory) and the solutions to practical Q2 and Q4 are not in the photos.",
+   "Items with a 'review_flag' need a quick check against the book."
+  ],
+  "practical_set": [
+   {
+    "number": 1,
+    "section": "A (All candidates)",
+    "parts": [
+     {
+      "label": "a",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "Name the habitat of each of specimens A and B.",
+        "answer": {
+         "Specimen A (Mosquito larva)": "Swamps, stagnant pools",
+         "Specimen B (Maggot)": "Decaying organic matter, e.g. faeces/excreta"
+        }
+       },
+       {
+        "label": "ii",
+        "text": "Name the adult stage into which each of specimens A and B would develop.",
+        "answer": {
+         "Specimen A": "Adult mosquito",
+         "Specimen B": "Adult housefly"
+        }
+       },
+       {
+        "label": "iii",
+        "text": "Name the Phylum and Class common to the adult stages of specimens A and B.",
+        "answer": {
+         "Phylum": "Arthropoda",
+         "Class": "Insecta"
+        }
+       }
+      ]
+     },
+     {
+      "label": "b",
+      "text": "State three observable features of biological significance in (i) Specimen A, (ii) Specimen B",
+      "answer": {
+       "Specimen A": [
+        "Presence of siphon for gaseous exchange",
+        "Presence of spiracles for breathing",
+        "Presence of antennae for sensitivity",
+        "Soft body that allows for wriggling"
+       ],
+       "Specimen B": [
+        "Possession of anterior hook/mandible for tearing food",
+        "Soft body that allows for wriggling/movement"
+       ]
+      }
+     },
+     {
+      "label": "c",
+      "text": "(i) State four observable structural differences between specimens A and B. (ii) State three observable structural similarities between specimens A and B.",
+      "answer": null,
+      "note": "Solution not visible in the photos."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "section": "B (All candidates)",
+    "text": "Study specimens C, D and E and answer questions 2(a) to 2(c).",
+    "parts": [
+     {
+      "label": "a",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "Name the organism from which each of specimens C, D and E are obtained"
+       },
+       {
+        "label": "ii",
+        "text": "State the function common to specimens C, D and E."
+       },
+       {
+        "label": "iii",
+        "text": "State three observable features which adapt specimen C to its function."
+       }
+      ]
+     },
+     {
+      "label": "b",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "State two observable structural similarities in specimens C and D."
+       },
+       {
+        "label": "ii",
+        "text": "State three observable structural differences between specimens C and D."
+       }
+      ]
+     },
+     {
+      "label": "c",
+      "text": "Make a drawing, 6 cm to 8 cm long of specimen C and label fully."
+     }
+    ],
+    "answer": null,
+    "note": "Solution not visible in the photos."
+   },
+   {
+    "number": 4,
+    "section": "C (For Candidates in Nigeria)",
+    "text": "Study specimens K and L, and answer questions 4(a) to 4(f).",
+    "parts": [
+     {
+      "label": "a",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "Name the floral parts of specimen K."
+       },
+       {
+        "label": "ii",
+        "text": "Indicate the number of floral parts in each whorl of specimen K."
+       }
+      ]
+     },
+     {
+      "label": "b",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "Name the sex of specimen K"
+       },
+       {
+        "label": "ii",
+        "text": "Give one reason for the answer in 4(b)(i)"
+       }
+      ]
+     },
+     {
+      "label": "c",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "What is the symmetry of specimen K?"
+       },
+       {
+        "label": "ii",
+        "text": "Give one reason for the answer in 4(c)(i)"
+       }
+      ]
+     },
+     {
+      "label": "d",
+      "text": "Name one pollinating agent of each of specimens K and L."
+     },
+     {
+      "label": "e",
+      "text": "State four observable differences between specimens K and L."
+     },
+     {
+      "label": "f",
+      "text": "Make a drawing 8 cm - 10 cm long of the longitudinal section of specimen K and label fully."
+     }
+    ],
+    "answer": null,
+    "note": "Solution not visible in the photos."
+   }
+  ],
+  "questions_in_set": 3
+ },
+ {
+  "year": 2020,
+  "status": "complete",
+  "notes": [
+   "Theory Q5 (and any Part II questions) and Practical Q3 are not in the photos."
+  ],
+  "practical_set": [
+   {
+    "number": 1,
+    "paper": "Paper 3 Practical",
+    "part": "I (for all candidates)",
+    "topic": "Food tests and fungi",
+    "intro": "Study specimens A, C and D and answer questions 1(a) to 1(f).",
+    "specimens": {
+     "A": "Clayey soil",
+     "B": "A solution of egg albumen",
+     "C": "Freshly plucked mushroom",
+     "D": "Giant land snail",
+     "E": "Transverse section of ripe pawpaw fruit",
+     "F": "Transverse section of ripe tomato fruit",
+     "G": "Fresh pod of cowpea plant",
+     "H": "Complete, green pod of pride of Barbados plant",
+     "P": "Potassium permanganate solution",
+     "Q": "Granulated sugar",
+     "R": "5-day old boiled egg/rotten egg with shell intact",
+     "S": "Lime/lemon juice"
+    },
+    "parts": [
+     {
+      "label": "(a)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "Place two drops of specimen B on a white tile and add two drops of iodine solution. Complete the table with the test, observation and inference.",
+        "answer": {
+         "test": "Two drops of iodine solution was added to two drops of specimen B on a white tile",
+         "observation": "Brown/yellow colour remains unchanged/no visible reaction",
+         "inference": "Starch absent"
+        }
+       },
+       {
+        "label": "(ii)",
+        "question": "Put 5ml of specimen B into a test tube and add 2ml of sodium hydroxide solution followed by three drops of copper (II) tetraoxosulphate (VI) solution and shake. Complete the table with the test, observation and inference.",
+        "answer": {
+         "test": "5 ml of specimen B was put into a test tube + 2 ml of sodium hydroxide solution + 3 drops of copper(II) tetraoxosulphate(VI) solution and then shaken",
+         "observation": "Violet or purple colour was formed",
+         "inference": "Protein present"
+        }
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "Give the name of each of the tests in 1(a)(i) and 1(a)(ii).",
+      "answer": {
+       "(i)": "Iodine test/Test for starch",
+       "(ii)": "Biuret test/Test for protein"
+      }
+     },
+     {
+      "label": "(c)",
+      "question": "State two ways by which specimen C is of economic importance.",
+      "answer": [
+       "It is used as food/source of food",
+       "It facilitates decay",
+       "It facilitates cycling of nutrient",
+       "It is used in the manufacture of drugs/medicines",
+       "Its cultivation provides employment/source of income"
+      ],
+      "marking_note": "Any two."
+     },
+     {
+      "label": "(d)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "Name the kingdom to which specimen C belongs.",
+        "answer": "Fungi/Mycota"
+       },
+       {
+        "label": "(ii)",
+        "question": "State three reasons for the answer in 1(d)(i).",
+        "answer": [
+         "It is filamentous",
+         "It possesses hypha/mycelia",
+         "Presence of chitin/glucans/protein",
+         "Absence of chlorophyll",
+         "Heterotrophic/Saprophytic mode of nutrition",
+         "Asexual reproduction by means of spores/conjugation"
+        ],
+        "marking_note": "Any three."
+       },
+       {
+        "label": "(iii)",
+        "question": "Name four organisms that belong to the same kingdom as specimen C.",
+        "answer": [
+         "Puffball",
+         "Toadstool",
+         "Mucor/Mould",
+         "Yeast",
+         "Aspergillus",
+         "Smut",
+         "Penicillium",
+         "Puccinia/black rust",
+         "Rhizopus",
+         "Bracket fungus"
+        ],
+        "marking_note": "Any four."
+       }
+      ]
+     },
+     {
+      "label": "(e)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "Name the phylum to which specimen D belongs.",
+        "answer": "Mollusca"
+       },
+       {
+        "label": "(ii)",
+        "question": "State three reasons for the answer in 1(e)(i).",
+        "answer": [
+         "Possession of a mantle",
+         "Possession of a soft body mass/viscera hump and muscular foot",
+         "Body divided into head, viscera hump and muscular foot",
+         "Possession of shell",
+         "Possession of tentacles",
+         "Possession of muscular foot"
+        ],
+        "marking_note": "Any three."
+       }
+      ]
+     },
+     {
+      "label": "(f)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "Explain briefly the role of specimen C in nutrient cycling.",
+        "answer": "It is a decomposer; it releases nutrients into the soil which plants absorb for growth."
+       },
+       {
+        "label": "(ii)",
+        "question": "What is the mode of nutrition of specimen C?",
+        "answer": "Saprophytic"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "paper": "Paper 3 Practical",
+    "part": "II",
+    "topic": "Fruits (specimens E, F, H)",
+    "intro": "Study specimens E, F and H and answer questions 2(a) to 2(f).",
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "What types of fruits are specimens E, F and H?",
+      "answer": {
+       "E (pawpaw fruit)": "Berry",
+       "F (tomato fruit)": "Berry",
+       "H (pod of pride of Barbados)": "Legume"
+      }
+     },
+     {
+      "label": "(b)",
+      "question": "Name the type of placentation possessed by each of specimens E and F.",
+      "answer": {
+       "E": "Parietal",
+       "F": "Axile"
+      }
+     },
+     {
+      "label": "(c)",
+      "question": "Name one agent of dispersal each of specimens E, F and H.",
+      "answer": {
+       "E": "Human, birds, squirrels",
+       "F": "Human, birds",
+       "H": "Explosive mechanism"
+      }
+     },
+     {
+      "label": "(d)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "Explain briefly how specimen E is dispersed.",
+        "answer": "When ripe, the epicarp is brightly coloured. This attracts humans and other animals to consume its succulent parts (mesocarp and endocarp). The seeds are then discarded or planted in the case of human."
+       },
+       {
+        "label": "(ii)",
+        "question": "State two types of nutrients present in specimen E.",
+        "answer": [
+         "Water",
+         "Protein",
+         "Carbohydrate",
+         "Vitamins",
+         "Mineral salts",
+         "Riboflavin"
+        ],
+        "marking_note": "Any two."
+       }
+      ]
+     },
+     {
+      "label": "(e)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "Name the colour of specimen H.",
+        "answer": "Green"
+       },
+       {
+        "label": "(ii)",
+        "question": "State the significance of the colour.",
+        "answer": "It shows that the fruit contains chlorophyll."
+       }
+      ]
+     },
+     {
+      "label": "(f)",
+      "question": "Using the scalpel/blunt knife provided, cut open specimen H along the line of split from one side only.",
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "Name the type of placentation found in specimen H.",
+        "answer": "Marginal"
+       },
+       {
+        "label": "(ii)",
+        "question": "Make a drawing, 6cm to 8cm long of the two split halves of specimen H while still joined at one length and label fully.",
+        "answer": "Diagram of the longitudinal section of specimen H (pod of pride of Barbados); labels: remains of style, pericarp/fruit wall, seed, seed chamber, suture, placenta, remains of calyx, fruit stalk.",
+        "answer_image": "images/2020_pr_q2f_pod_answer.png"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "paper": "Paper 3 Practical",
+    "part": "III (for candidates in Nigeria and Gambia)",
+    "topic": "Diffusion and fingerprints",
+    "intro": "Study specimens P, Q and R and answer questions 4(a) to 4(d).",
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Use the information below to complete the following table. (i) Add two drops of specimen P into a beaker containing water, leave it undisturbed and note the time it takes to completely disperse in water. (ii) Add a levelled teaspoonful of specimen Q into another beaker containing water, stir for one second and note the time it takes to completely dissolve. (iii) Cut open specimen R and note the time the odour was perceived. (iv) Give the medium of spread for each of the tests in 4(a)(i) to 4(a)(iii).",
+      "answer": [
+       {
+        "specimen": "P",
+        "test": "2 drops of specimen P + water",
+        "observation_time_seconds": "5 - 10",
+        "medium_of_spread": "liquid/water",
+        "sense_organ": "Eye(s)"
+       },
+       {
+        "specimen": "Q",
+        "test": "levelled teaspoonful of specimen Q + water",
+        "observation_time_seconds": "300 - 1800",
+        "medium_of_spread": "liquid/water",
+        "sense_organ": "Eye(s)"
+       },
+       {
+        "specimen": "R",
+        "test": "specimen R was cut open",
+        "observation_time_seconds": "0.1 - 2",
+        "medium_of_spread": null,
+        "sense_organ": "Nose",
+        "note": "Medium of spread is blank in the printed solution."
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "Name the biological phenomenon that occurred in 4(a)(iii).",
+      "answer": "Diffusion"
+     },
+     {
+      "label": "(c)",
+      "question": "State two factors each that will increase the rate of the phenomenon named in 4(b) for each of the activities in 4(a)(i), (ii) and (iii).",
+      "answer": {
+       "(i)": [
+        "Decreased concentration of the potassium permanganate",
+        "Shaking or stirring",
+        "Increase in temperature"
+       ],
+       "(ii)": [
+        "Increase in temperature",
+        "Shaking and stirring",
+        "Grinding/increasing the surface area of specimen Q to reduce the molecular size",
+        "Reduced quantity of specimen Q"
+       ],
+       "(iii)": [
+        "Increased air current/breeze",
+        "Increased temperature/heat",
+        "Increased quantity of specimen R"
+       ]
+      },
+      "marking_note": "Any two per activity."
+     },
+     {
+      "label": "(d)",
+      "question": "Gently place your thumb on the inked stamp pad provided.",
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "Neatly thumbprint clearly showing the pattern in the box below.",
+        "answer": "Thumbprint",
+        "answer_image": "images/2020_pr_q4d_thumbprint.png"
+       },
+       {
+        "label": "(ii)",
+        "question": "Name the type of pattern in the fingerprint in the thumbprint above.",
+        "answer": "Whorl",
+        "note": "Printed in the book as 'Name of protein of fingerprint - Whorl'."
+       },
+       {
+        "label": "(iii)",
+        "question": "List three other types of fingerprints.",
+        "answer": [
+         "Loop",
+         "Arch",
+         "Contour",
+         "Double loop"
+        ]
+       },
+       {
+        "label": "(iv)",
+        "question": "State three advantages of fingerprints.",
+        "answer": [
+         "For crime detection",
+         "It provides accountability/biometric proof",
+         "It is used for securing of documents",
+         "It is easy to use",
+         "It uses small/little storage space",
+         "It is used for personal identification and validation on documents",
+         "It is highly accurate and cannot be forged",
+         "It is unique and non-transferrable"
+        ],
+        "marking_note": "Any three."
+       },
+       {
+        "label": "(v)",
+        "question": "What type of variation is fingerprint?",
+        "answer": "Discontinuous/Morphological"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "questions_in_set": 3
+ },
+ {
+  "year": 2021,
+  "status": "complete",
+  "notes": [
+   "The loose fragment from page 202 (diffusion and fingerprint answers) belongs to the 2020 practical paper and now lives in biology_2020.json.",
+   "Questions 3 and the specimen photographs are not in the photos; question 1(b)(i) answer diagram shown in images."
+  ],
+  "practical_set": [
+   {
+    "number": 1,
+    "paper": "Paper 3 Practical",
+    "part": "I (for all candidates)",
+    "topic": "Vertebrae (specimens A, B, C)",
+    "intro": "Study specimens A, B and C and answer questions 1(a) to 1(c).",
+    "specimen_images": null,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "Name the part of the body where specimens A, B and C would be found in a mammal.",
+        "answer": {
+         "A": "Neck region",
+         "B": "Thoracic/chest region",
+         "C": "Upper abdominal region/upper abdomen"
+        }
+       },
+       {
+        "label": "(ii)",
+        "question": "State one function each of specimens A, B and C.",
+        "answer": {
+         "A (Cervical vertebra)": [
+          "It supports the head",
+          "It protects the blood vessels",
+          "It protects the spinal cord",
+          "It serves as passage for the spinal cord",
+          "It provides surface for attachment of neck muscles"
+         ],
+         "B (Thoracic vertebra)": [
+          "It provides point of attachment for chest muscles",
+          "It articulates with rib bones",
+          "It protects the passage of spinal cord"
+         ],
+         "C (Lumbar vertebra)": [
+          "It bears the weight of the body",
+          "It permits bending/sideways movement/rotation of the body",
+          "It provides surface for attachment of the muscles",
+          "It protects the spinal/passage of spinal cord"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "Make a drawing, 6cm to 8cm long of the anterior view of specimen C and label fully.",
+        "answer": "Diagram of the anterior view of specimen C (Lumbar vertebra); labels: metapophysis, neural spine, neural arch, neural canal, centrum, transverse process.",
+        "answer_image": "images/2021_pr_q1_lumbar_vertebra_answer.png"
+       },
+       {
+        "label": "(ii)",
+        "question": "State one function each of four of the parts labelled in 1(b)(i).",
+        "answer": {
+         "Neural spine": "For attachment of (abdominal and back) muscles",
+         "Transverse process": "For attachment of muscles",
+         "Neural arch": [
+          "Protection of the spinal cord",
+          "For muscle attachment"
+         ],
+         "Centrum": "It provides mechanical support",
+         "Neural canal": [
+          "It encloses or houses the spinal cord",
+          "It serves as passage for the spinal cord"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "Mention the total number of each of specimens A, B and C in adult humans.",
+        "answer": {
+         "A / Cervical vertebra": 7,
+         "B / Thoracic vertebra": 12,
+         "C / Lumbar vertebra": 5
+        }
+       },
+       {
+        "label": "(ii)",
+        "question": "Name two other vertebrae in humans.",
+        "answer": [
+         "Sacral vertebra/Sacrum",
+         "Caudal vertebra/Coccyx"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "paper": "Paper 3 Practical",
+    "part": "II",
+    "topic": "Seed germination (beakers D, E, F, G)",
+    "intro": "Beakers D, E, F and G contain seeds that have been sown for seven days. Carefully remove one seed/seedling from each of the beakers labelled D, E, F and G and place each on the corresponding white tile labelled D, E, F and G. Study them and answer questions 2(a) to 2(c).",
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Observe the soils and seed/seedling then record the observation and result on the table below.",
+      "answer": [
+       {
+        "beaker": "D",
+        "observations": [
+         "Cotyledons split open",
+         "Emergence of radicle/presence of epicotyl",
+         "Presence of foliage/leaves/stem/hypocotyl and epicotyl",
+         "Moist soil"
+        ],
+        "result": "Germination occurred"
+       },
+       {
+        "beaker": "E",
+        "observations": [
+         "Seeds/cotyledons are separate",
+         "The seeds/cotyledons are brown",
+         "The seeds/cotyledons are decaying",
+         "The seeds/cotyledons have no testa",
+         "The seeds have no embryo/plumule and radicle",
+         "Moist soil"
+        ],
+        "result": "No germination"
+       },
+       {
+        "beaker": "F",
+        "observations": [
+         "The seeds are brown",
+         "Testa intact",
+         "The seeds are smooth",
+         "The seeds are soft",
+         "Moist soil/oil present"
+        ],
+        "result": "No germination"
+       },
+       {
+        "beaker": "G",
+        "observations": [
+         "The seeds are intact",
+         "The seeds have brown/white testa",
+         "The seeds are hard",
+         "The soil is dry"
+        ],
+        "alternative_observations": [
+         "Radicle/root present",
+         "Cotyledon split",
+         "Plumule present",
+         "The soil is dry"
+        ],
+        "result": "Delayed/slow germination"
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "Name one condition for germination that was likely absent in the beakers labelled E, F and G.",
+        "answer": {
+         "E": "Viable seed",
+         "F": "Oxygen/viable seed",
+         "G": "Moisture/water"
+        }
+       },
+       {
+        "label": "(ii)",
+        "question": "Give two reasons for the result in beaker D.",
+        "answer": [
+         "All the conditions - water/moisture, oxygen/air, suitable temperature/warmth and viable seed necessary for germination were present",
+         "It served as the control experiment"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": "Make a drawing, 8cm to 10cm long of one seed/seedling obtained from the beaker labelled D and label fully.",
+      "answer": "Labels: growing point/terminal bud, foliage leaf, epicotyl, cotyledon, hypocotyl/stem, taproot, lateral/secondary root, root hair.",
+      "answer_image": "images/2021_pr_q2_seedling_answer.png"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "paper": "Paper 3 Practical",
+    "part": "III",
+    "topic": "Insects: specimen L (mosquito) and M (butterfly)",
+    "intro": "Study specimens L and M and answer questions 4(a) to 4(e).",
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Classify each of specimens L and M into its:",
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "Phylum;",
+        "answer": {
+         "L": "Arthropoda",
+         "M": "Arthropoda"
+        }
+       },
+       {
+        "label": "(ii)",
+        "question": "Class.",
+        "answer": {
+         "L": "Insecta",
+         "M": "Insecta"
+        }
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "State three observable features of members of the class of specimen L.",
+        "answer": [
+         "Exoskeleton of chitin",
+         "Three body divisions (Head, Thorax and Abdomen)",
+         "Three pairs of jointed walking legs",
+         "A pair of compound eyes",
+         "Presence of wings",
+         "Spiracles present",
+         "A pair of jointed antennae",
+         "Segmented abdomen",
+         "Three thoracic segments"
+        ]
+       },
+       {
+        "label": "(ii)",
+        "question": "Name three other classes of the Phylum to which specimen L belongs.",
+        "answer": [
+         "Crustacea",
+         "Chilopoda",
+         "Diplopoda",
+         "Arachnida"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "State two ways each by which specimens L and M are of economic importance.",
+        "answer": {
+         "L (mosquito)": [
+          "It is a vector/transmits diseases",
+          "Its buzzing noise disturbs (sleep)",
+          "It causes pains and discomfort through its bites"
+         ],
+         "M (butterfly)": [
+          "It has aesthetic value/used as ornament",
+          "It pollinates flowers",
+          "It destroys (citrus) fruits by feeding on them"
+         ]
+        }
+       },
+       {
+        "label": "(ii)",
+        "question": "State five ways by which specimen L can be controlled.",
+        "answer": [
+         "Sleeping under nets (to prevent adult mosquito bites)",
+         "Clearing the bushes around the house (to eliminate places where mosquitoes hide and breed)",
+         "Removing all stagnant water bodies around the house (to prevent mosquitoes from breeding)",
+         "Using/spraying insecticides in the room/around the houses (to kill adult mosquitoes)",
+         "Using mosquito repellants (to prevent adult mosquitoes from biting)"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(d)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "State five observable differences between specimens L and M.",
+        "answer": [
+         {
+          "L (Mosquito)": "Eye spot absent on wings",
+          "M (Butterfly)": "Eye spot present on wings"
+         },
+         {
+          "L (Mosquito)": "Antennae are feathery",
+          "M (Butterfly)": "Antennae are not feathery"
+         },
+         {
+          "L (Mosquito)": "Nervure absent on wings",
+          "M (Butterfly)": "Nervure present on wings"
+         },
+         {
+          "L (Mosquito)": "Antennae are tapered",
+          "M (Butterfly)": "Antennae are club-shaped"
+         },
+         {
+          "L (Mosquito)": "Wings without colour patches",
+          "M (Butterfly)": "Wings with colour patches"
+         },
+         {
+          "L (Mosquito)": "Proboscis pointed/needle-like",
+          "M (Butterfly)": "Proboscis coiled"
+         },
+         {
+          "L (Mosquito)": "Halters present",
+          "M (Butterfly)": "Halters absent"
+         },
+         {
+          "L (Mosquito)": "One pair of wings",
+          "M (Butterfly)": "Two pairs of wings"
+         }
+        ]
+       },
+       {
+        "label": "(ii)",
+        "question": "State four observable similarities between specimens L and M.",
+        "answer": [
+         "Three body divisions (head, thorax and abdomen)",
+         "Proboscis",
+         "Wings",
+         "Three pairs of legs (six legs)",
+         "One pair of compound eyes",
+         "One pair of antennae",
+         "Exoskeleton of chitin/chitinous exoskeleton",
+         "Segmented abdomen",
+         "Three thoracic segments"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(e)",
+      "question": "Name one habitat each of specimens L and M.",
+      "answer": {
+       "L": "Houses/land/swamps/marshy areas/dark places/tall grasses/ponds/stagnant water",
+       "M": "Garden/on trees/leaves/flowers/rock surfaces/bare ground/grassland"
+      }
+     }
+    ]
+   }
+  ],
+  "questions_in_set": 3
+ },
+ {
+  "year": 2022,
+  "status": "complete",
+  "instruction": "Practical questions based on specimens A-M.",
+  "list_of_specimens": {
+   "Group I": {
+    "A": "Weevil-damaged bean seed",
+    "B": "Viable bean seed",
+    "C": "Dried maize grain soaked in water overnight",
+    "D": "Soldier termite (dead)",
+    "E": "Honey bee (dead)",
+    "F": "Muddy water (in a test tube)",
+    "G": "Lower jaw of a herbivore with teeth intact"
+   },
+   "Group II": {
+    "H": "Head of domestic fowl (complete)",
+    "J": "Quill feather",
+    "K": "Leg of domestic fowl (complete)",
+    "L": "Head of duck (complete)",
+    "M": "Leg of duck (complete)"
+   }
+  },
+  "practical_set": [
+   {
+    "number": 1,
+    "stem": "Study specimens A and C and answer questions 1(a) to 1(e).",
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Classify specimens A and C based on their life cycle.",
+      "answer": {
+       "A": "Annual/perennial",
+       "C": "Annual"
+      }
+     },
+     {
+      "label": "(b)",
+      "question": "State four observable differences between specimens A and C.",
+      "table": {
+       "columns": [
+        "Specimen A/weevil-damaged bean seed",
+        "Specimen C/maize grain"
+       ],
+       "answer_rows": [
+        [
+         "Brown/red/black in colour",
+         "White/yellow/cream in colour"
+        ],
+        [
+         "Presence of micropyle",
+         "Lacks micropyle"
+        ],
+        [
+         "Presence of one scar",
+         "Presence of two scars"
+        ],
+        [
+         "Presence of hilum",
+         "Absence of hilum"
+        ],
+        [
+         "Kidney shaped",
+         "Oblong shaped"
+        ],
+        [
+         "Presence of hole(s) on the seed",
+         "Absence of hole(s) on the seed"
+        ],
+        [
+         "Presence of testa",
+         "Presence of pericarp/fruit wall"
+        ]
+       ]
+      }
+     },
+     {
+      "label": "(c)",
+      "question": "State three ways by which the damage to specimen A could have been prevented.",
+      "answer": [
+       "Use of pesticides/fumigant/insecticides",
+       "Storage in air-tight containers",
+       "By irradiation/radiation of seeds",
+       "By freezing"
+      ]
+     },
+     {
+      "label": "(d)",
+      "question": "Name the type of germination that would be observed when specimens A and C are planted.",
+      "answer": {
+       "A": "Epigeal",
+       "C": "Hypogeal"
+      }
+     },
+     {
+      "label": "(e)",
+      "question": "Place a flat side of specimen C on the tile. Using the razor blade/scalpel/knife provided, cut through the specimen longitudinally.",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Make a drawing, 6cm to 8cm long of the cut surface of one half of specimen C and label fully.",
+        "answer": "Labelled longitudinal section of maize grain: pericarp and testa fused, endosperm, sheath of plumule, plumule, cotyledon, radicle, root cap, point of attachment to cob.",
+        "image": "images/2022_p3_q1e_maize_grain_section.png"
+       },
+       {
+        "label": "ii",
+        "question": "Add a drop of iodine solution to the cut surface of the other half of specimen C and record the activity on the table below.",
+        "table": {
+         "columns": [
+          "Test",
+          "Observation",
+          "Inference"
+         ],
+         "answer_rows": [
+          [
+           "A drop of dilute iodine solution was added on the cut surface of specimen C",
+           "Part of the endosperm turns blue-black; other parts/cotyledon turn brown",
+           "Presence of starch; absence of starch (in the other parts)"
+          ]
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "stem": "Study specimens D and E and answer questions 2(a) and 2(b). Study specimen G and answer questions 2(c) to 2(e).",
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Specimens D and E",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Name the specific habitats of each of specimens D and E.",
+        "answer": {
+         "D (soldier termite)": "Termitarium/anthill/mounds/stumps of dead trees",
+         "E (honey bee)": "Nest/hive"
+        }
+       },
+       {
+        "label": "ii",
+        "question": "State five observable structural differences between specimens D and E.",
+        "table": {
+         "columns": [
+          "Specimen D/soldier termite",
+          "Specimen E/honey bee"
+         ],
+         "answer_rows": [
+          [
+           "Big in size",
+           "Small in size"
+          ],
+          [
+           "Has big head",
+           "Has small head"
+          ],
+          [
+           "Presence of prominent or large mandible",
+           "Presence of less prominent mandible"
+          ],
+          [
+           "Blind/absence of eye",
+           "Presence of a pair of compound eyes"
+          ],
+          [
+           "Absence of sting",
+           "Presence of sting"
+          ],
+          [
+           "Absence of prong",
+           "Presence of prong"
+          ],
+          [
+           "Absence of wings",
+           "Presence of wings"
+          ]
+         ]
+        }
+       },
+       {
+        "label": "iii",
+        "question": "What is the behavioural adaptation that specimens D and E exhibit?",
+        "answer": "They are social insects"
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "State two ways by which specimen E is of economic importance.",
+      "answer": [
+       "Pollination of flowers/pollinating agent",
+       "Production of honey",
+       "Employment/commerce",
+       "Production of beeswax/wax",
+       "Their stings could lead to death",
+       "Their stings lead to allergies/anaphylactic shock/difficulty in breathing/rashes/skin irritations"
+      ],
+      "answer_note": "Marking solution lists both beneficial and harmful points."
+     },
+     {
+      "label": "(c)",
+      "question": "On the table below, name the types of teeth present in specimen G and state one function each of the types of teeth named.",
+      "table": {
+       "columns": [
+        "Types of teeth",
+        "One function of teeth"
+       ],
+       "answer_rows": [
+        [
+         "Incisor",
+         "For cutting (of vegetation)/nibbling/gnawing/biting"
+        ],
+        [
+         "Premolar",
+         "Grinding/chewing"
+        ],
+        [
+         "Molar",
+         "Grinding/chewing"
+        ]
+       ]
+      }
+     },
+     {
+      "label": "(d)",
+      "question": "Mode of feeding",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Name the mode of feeding of the organism from which specimen G was obtained.",
+        "answer": "Herbivorous/herbivore"
+       },
+       {
+        "label": "ii",
+        "question": "State three ways by which specimen G adapts its organism to the mode of feeding stated in 2(d)(i).",
+        "answer": [
+         "Presence of diastema (space between incisor and premolar) which allows food to be rolled into bolus; it also separates freshly cut food/grass from the one being chewed",
+         "Presence of sharp chisel-shaped incisors for cutting vegetation (food)/gnawing/biting",
+         "Broad/ridged surface premolars for chewing/grinding"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(e)",
+      "question": "Name two mineral elements which are needed for the proper functioning of specimen G in the body.",
+      "answer": [
+       "Calcium",
+       "Phosphorus",
+       "Magnesium",
+       "Potassium",
+       "Zinc",
+       "Iron",
+       "Fluoride",
+       "Copper",
+       "Boron"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "stem": "Study specimens H, K, L and M and answer questions 3(a) to 3(f).",
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "State two observable structural differences between",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "specimens H and L",
+        "table": {
+         "columns": [
+          "H/head of domestic fowl",
+          "L/head of duck"
+         ],
+         "answer_rows": [
+          [
+           "Beak not serrated",
+           "Serrated beak"
+          ],
+          [
+           "Presence of comb",
+           "Comb absent"
+          ],
+          [
+           "Wattle present",
+           "Wattle absent"
+          ],
+          [
+           "Pointed/cylindrical beak",
+           "Flat/broad beak"
+          ],
+          [
+           "Short/stout beak",
+           "Long beak"
+          ]
+         ]
+        }
+       },
+       {
+        "label": "ii",
+        "question": "specimens K and M",
+        "table": {
+         "columns": [
+          "K/leg of domestic fowl",
+          "M/leg of duck"
+         ],
+         "answer_rows": [
+          [
+           "Long hind digit",
+           "Short hind digit"
+          ],
+          [
+           "Unwebbed toes/digits",
+           "Webbed toes/digits"
+          ],
+          [
+           "Prominent backward digit",
+           "Reduced backward digit"
+          ],
+          [
+           "Toes strongly clawed",
+           "Toes not strongly clawed"
+          ],
+          [
+           "Claws blunt",
+           "Claws sharp"
+          ]
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "Adaptations and food",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "State two ways each by which specimens H and M adapt the organisms to their modes of life.",
+        "answer": {
+         "H": [
+          "Eye at the side of the head, to focus on food on the ground/wide vision",
+          "Short/stout beak, for picking grains/seeds from the soil/preening/courtship"
+         ],
+         "M": [
+          "Presence of scales to minimize desiccation/protection",
+          "Possession of long digits, to balance while walking on land/muddy water to obtain food",
+          "Presence of claws, for defence/scratching the ground to search for food"
+         ]
+        }
+       },
+       {
+        "label": "ii",
+        "question": "Name two types of food that the organism that possesses specimen H feeds on.",
+        "answer": [
+         "Grains/seeds",
+         "Insects",
+         "Worms",
+         "Vegetables"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": "Make a drawing, 8cm to 10cm long of specimen M and label fully.",
+      "answer": "Labelled leg of duck: feather, shank, ankle joint, foot, scale, digit, web, claw.",
+      "image": "images/2022_p3_q3c_duck_leg.png"
+     },
+     {
+      "label": "(d)",
+      "question": "Name one habitat of the organism that possesses specimen K.",
+      "answer": [
+       "Hen coop",
+       "Terrestrial/land",
+       "On a tree",
+       "Poultry farm",
+       "Homes",
+       "Cage",
+       "Farmyard"
+      ]
+     },
+     {
+      "label": "(e)",
+      "question": "Name one feeding habit of each of the organisms that possesses specimens H and L.",
+      "answer": {
+       "H": "Omnivore",
+       "L": "Filter feeding"
+      }
+     },
+     {
+      "label": "(f)",
+      "question": "State two observable similarities between specimens:",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "H and L",
+        "answer": [
+         "Beaks",
+         "Eyes",
+         "Neck",
+         "Ear openings",
+         "Feathers",
+         "Nostrils"
+        ]
+       },
+       {
+        "label": "ii",
+        "question": "K and M",
+        "answer": [
+         "Claws",
+         "Scales",
+         "Four digits (three digits pointing forward and one digit pointing backward)"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "questions_in_set": 3
+ },
+ {
+  "year": 2024,
+  "status": "complete",
+  "instruction": "Practical questions based on specimens B, D, E, F, H, K, L, M, P and Q. Physical specimens are not reproduced; identification from the marking solution is given.",
+  "practical_set": [
+   {
+    "number": 1,
+    "stem": "Study specimens B, D and E and answer questions 1(a) to 1(f).",
+    "specimen_identification": {
+     "B": "Whole liver from a domestic fowl (with greenish gall bladder attached)",
+     "D": "Gizzard",
+     "E": "Intestine"
+    },
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Name the Phylum and Class of the organism that possesses specimen D.",
+      "answer": {
+       "Phylum": "Chordata/Vertebrata",
+       "Class": "Aves"
+      }
+     },
+     {
+      "label": "(b)",
+      "question": "State three observable features of specimen B.",
+      "answer": [
+       "It is lobed/cone shaped",
+       "It is reddish/dark red in colour",
+       "It is soft but firm/spongy to touch",
+       "It has a greenish sac/gall bladder attached to it"
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": "Functions and adaptations",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Give three functions of specimen B to the organism from which it was obtained.",
+        "answer": [
+         "It stores glycogen/regulation of blood sugar level",
+         "Formation of red blood cells/erythrocytes in embryo",
+         "Deamination of proteins/excretion of nitrogenous wastes",
+         "Formation of fibrinogen",
+         "Production of heat, for maintenance",
+         "It destroys worn-out red blood cells"
+        ]
+       },
+       {
+        "label": "ii",
+        "question": "State one function each of specimens D and E to the organism from which they were obtained.",
+        "answer": {
+         "D (gizzard)": "Digestion of food/breakdown of food into smaller particles/grinds food/stores vitamins",
+         "E (intestine)": "Used for digestion/absorption of food/nutrients/production of enzymes"
+        }
+       },
+       {
+        "label": "iii",
+        "question": "Mention one adaptation each of specimens D and E to the functions stated in 1(c)(ii).",
+        "answer": {
+         "D (gizzard)": [
+          "Possession of muscular walls which contract and relax to grind food",
+          "It contains small stones/gastrolith/chitinous plates for grinding of food"
+         ],
+         "E (intestine)": [
+          "It is fairly long and has villi to create a large surface area for the absorption of food"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "label": "(d)",
+      "question": "Fluid test",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Use the office pin provided to prick the dark green structure attached to specimen B. Touch the fluid oozing from the structure with each of the red and blue litmus papers at intervals. Record the observations and inferences on the table below.",
+        "table": {
+         "columns": [
+          "Test",
+          "Observation",
+          "Inference"
+         ],
+         "answer_rows": [
+          [
+           "Red litmus paper + fluid",
+           "Fluid turns litmus paper blue",
+           "Is a base/alkaline/basic"
+          ],
+          [
+           "Blue litmus paper + fluid",
+           "Blue litmus paper remains unchanged",
+           "Base/alkaline/not acidic"
+          ]
+         ]
+        }
+       },
+       {
+        "label": "ii",
+        "question": "Give three functions of the fluid tested in 1(d)(i) to the organism that possesses it.",
+        "answer": [
+         "It neutralizes acid food from the stomach",
+         "It removes toxins/waste products",
+         "It provides alkaline medium for pancreatic enzymes to work",
+         "It emulsifies fat"
+        ],
+        "answer_note": "The book labels this answer 'Functions of bile'."
+       }
+      ]
+     },
+     {
+      "label": "(e)",
+      "question": "Systems",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Name the biological system in the body of vertebrates that specimens D and E belong to.",
+        "answer": "Digestive system"
+       },
+       {
+        "label": "ii",
+        "question": "Which of specimens B, D or E is absent in humans?",
+        "answer": "D/gizzard"
+       }
+      ]
+     },
+     {
+      "label": "(f)",
+      "question": "Feeding",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Name one mode of feeding of the organism that possesses specimen E.",
+        "answer": [
+         "Holozoic",
+         "Heterotrophic",
+         "Omnivorous"
+        ]
+       },
+       {
+        "label": "ii",
+        "question": "Name one type of food that the organism that possesses specimen D consumes.",
+        "answer": [
+         "Grains",
+         "Seeds",
+         "Insects",
+         "Worms"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "stem": "Study specimens F, H and K and answer questions 2(a) to 2(d).",
+    "specimen_identification": {
+     "F": "Ginger rhizome",
+     "H": "Leaf of Bryophyllum",
+     "K": "Cassava tuber"
+    },
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "State four functions of specimen H to the plant from which it was obtained.",
+      "answer": [
+       "It carries out photosynthesis/manufactures food",
+       "It is used for exchange of gases through the stomata",
+       "It is used for vegetative propagation/asexual reproduction",
+       "It stores water",
+       "It is used for transpiration"
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "Specimens F and K",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "State one function each of specimens F and K to the plants from which they were obtained.",
+        "answer": {
+         "F (ginger rhizome)": [
+          "It is used for vegetative propagation",
+          "It serves as food storage organ",
+          "It is used for anchorage"
+         ],
+         "K (cassava tuber)": [
+          "It is used for storage of food",
+          "It is used for anchorage"
+         ]
+        }
+       },
+       {
+        "label": "ii",
+        "question": "Give one reason each for the answers in 2(b)(i).",
+        "answer": {
+         "F (ginger rhizome)": [
+          "Rhizome located underground",
+          "Presence of buds",
+          "Presence of stored food/water"
+         ],
+         "K (cassava tuber)": [
+          "Presence of lateral roots",
+          "Presence of swollen root"
+         ]
+        }
+       },
+       {
+        "label": "iii",
+        "question": "What part of the plant is modified for the function stated in 2(b)(i)?",
+        "answer": {
+         "F": "Stem",
+         "K": "Root"
+        }
+       }
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": "Differences and similarities",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "State four observable differences between specimens F and K.",
+        "table": {
+         "columns": [
+          "F/Ginger rhizome",
+          "K/Cassava tuber"
+         ],
+         "answer_rows": [
+          [
+           "Buds present",
+           "Buds absent"
+          ],
+          [
+           "Nodes present",
+           "Nodes absent"
+          ],
+          [
+           "Internodes present",
+           "Internodes absent"
+          ],
+          [
+           "Presence of adventitious roots",
+           "Presence of lateral roots"
+          ],
+          [
+           "Smaller in size",
+           "Bigger in size"
+          ]
+         ]
+        }
+       },
+       {
+        "label": "ii",
+        "question": "State one similarity between specimens F and K.",
+        "answer": [
+         "Both are storage organs/store food",
+         "Both are swollen",
+         "Both contain carbohydrates"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(d)",
+      "question": "Make a drawing, 6cm to 8cm long of specimen H and label fully.",
+      "answer": "Drawing of a Bryophyllum leaf with labels: tip/apex, new plant, lamina/leaf blade, leaf margin, midrib, bud/leaf bud, leaf stalk/petiole, vein, serrated edge, adventitious root.",
+      "image": "images/2024_p3_q2d_bryophyllum_leaf.png"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "stem": "Study specimens L, M, P and Q and answer questions 3(a) to 3(d).",
+    "specimen_identification": {
+     "L": "Thoracic vertebra",
+     "M": "Humerus bone",
+     "P": "Femur bone",
+     "Q": "Lumbar vertebra"
+    },
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Name the region of the human body where each of specimens L and Q are located.",
+      "answer": {
+       "L (thoracic vertebra)": "Chest/thorax/thoracic region",
+       "Q (lumbar vertebra)": "Abdominal region/between thoracic and sacral vertebrae"
+      }
+     },
+     {
+      "label": "(b)",
+      "question": "Vertebrae L and Q",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "State four observable differences between specimens L and Q.",
+        "table": {
+         "columns": [
+          "L/Thoracic vertebra",
+          "Q/Lumbar vertebra"
+         ],
+         "answer_rows": [
+          [
+           "Has small centrum",
+           "Has large centrum"
+          ],
+          [
+           "Has long neural spine",
+           "Has short neural spine"
+          ],
+          [
+           "Anapophysis absent",
+           "Anapophysis present"
+          ],
+          [
+           "Has long transverse process",
+           "Has short transverse process"
+          ],
+          [
+           "Demifacets present",
+           "Demifacets absent"
+          ],
+          [
+           "Has metapophysis",
+           "Lacks metapophysis"
+          ]
+         ]
+        },
+        "answer_note": "Transcribed as printed; the metapophysis row is hard to read in the photo."
+       },
+       {
+        "label": "ii",
+        "question": "State four observable similarities between specimens L and Q.",
+        "answer": [
+         "Both possess neural spine",
+         "Both possess centrum",
+         "Both possess neural canal",
+         "Both possess transverse process",
+         "Both possess neural arch",
+         "Both possess facets"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": "Articulation",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Name two bones each that articulate with specimens M and P.",
+        "answer": {
+         "M (humerus)": [
+          "Scapula",
+          "Clavicle",
+          "Ulna"
+         ],
+         "P (femur)": [
+          "Pelvis/pelvic girdle"
+         ]
+        },
+        "answer_note": "Only part of the P answer is printed in the photographed pages."
+       },
+       {
+        "label": "ii",
+        "question": "Name one vertebra each that is located before and after each of specimens L and Q in the vertebral column.",
+        "answer": {
+         "L (thoracic vertebra)": {
+          "before": "Cervical vertebra",
+          "after": "Lumbar vertebra"
+         },
+         "Q (lumbar vertebra)": {
+          "before": "Thoracic vertebra",
+          "after": "Sacral vertebra"
+         }
+        }
+       }
+      ]
+     },
+     {
+      "label": "(d)",
+      "question": "Complete the table by using tick to indicate presence and cross (X) to indicate absence of the following features in each of specimens L, M, P and Q.",
+      "table": {
+       "columns": [
+        "Specimen",
+        "neural canal",
+        "rounded head",
+        "neural spine",
+        "long shaft"
+       ],
+       "given_in_question": "A few cells are pre-filled as examples (e.g. M rounded head tick, L neural spine tick, Q long shaft X). The printed example also shows an X for L under neural canal, which conflicts with the solution table - please check the book.",
+       "answer_rows": [
+        [
+         "L/Thoracic vertebra",
+         "tick",
+         "X",
+         "tick",
+         "X"
+        ],
+        [
+         "M/Humerus bone",
+         "(X)",
+         "tick",
+         "X",
+         "tick"
+        ],
+        [
+         "P/Femur bone",
+         "X",
+         "tick",
+         "X",
+         "tick"
+        ],
+        [
+         "Q/Lumbar vertebra",
+         "tick",
+         "X",
+         "tick",
+         "(X)"
+        ]
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "questions_in_set": 3
+ },
+ {
+  "year": 2025,
+  "status": "complete",
+  "instruction": "Practical questions based on specimens A-J. Specimens (physical items) are not reproduced; identification from the marking solution is given.",
+  "practical_set": [
+   {
+    "number": 1,
+    "stem": "Study specimens A, B and C and answer questions 1(a) to 1(g).",
+    "specimen_identification": {
+     "A": "Bean weevil",
+     "B": "Bean seed with holes",
+     "C": "A plant (leaf, stem, flower, root, seed/fruit, leaf stalk)"
+    },
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Name the:",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Phylum;",
+        "answer": "Arthropoda"
+       },
+       {
+        "label": "ii",
+        "question": "Class to which specimen A belongs.",
+        "answer": "Insecta"
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "State three reasons for the answer in 1(a)(ii).",
+      "answer": [
+       "Possession of three body divisions/possession of head, thorax and abdomen",
+       "Possession of a pair of antenna(e)",
+       "Possession of wing(s)",
+       "Presence of spiracle(s)",
+       "Possession of three pairs of jointed legs/appendages"
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": "Name the biological association between specimen A and B.",
+      "answer": "Parasitism"
+     },
+     {
+      "label": "(d)",
+      "question": "State two structural adaptations of specimen A to its habitat.",
+      "answer": [
+       "Possession of rostrum/mandible, for feeding",
+       "Possession of compound eyes, for sight",
+       "Possession of jointed antennae, for sensitivity/feeling",
+       "Possession of wings for flight"
+      ]
+     },
+     {
+      "label": "(e)",
+      "question": "State two ways of preserving specimen B.",
+      "answer": [
+       "Applying preservatives/insecticides",
+       "Storing in airtight containers/polythene bags/silos/hermetic storage",
+       "Sun-drying",
+       "Freezing"
+      ]
+     },
+     {
+      "label": "(f)",
+      "question": "Specimen B",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "State two ways by which specimen B is of economic importance.",
+        "answer": [
+         "Poor/reduced yield",
+         "It serves as source of food for man/feed for animals",
+         "It serves as a source of income",
+         "Reduced viability"
+        ],
+        "answer_note": "Marking solution lists both harmful and beneficial points."
+       },
+       {
+        "label": "ii",
+        "question": "Name the class of food of specimen B.",
+        "answer": "Protein/Carbohydrate"
+       }
+      ]
+     },
+     {
+      "label": "(g)",
+      "question": "On the table below, name five observable parts of specimen C and state one function each of the parts to the specimen.",
+      "table": {
+       "columns": [
+        "Observable parts of specimen C",
+        "Function of each of the parts to the specimen"
+       ],
+       "answer_rows": [
+        [
+         "Leaf/leaves",
+         "Photosynthesis, transpiration, guttation, gaseous exchange"
+        ],
+        [
+         "Flower(s)",
+         "Reproduction, pollination"
+        ],
+        [
+         "Stem(s)/branch(es)",
+         "Mechanical support, transport of water/mineral salts to leaves, translocation of manufactured food to other parts of the plant"
+        ],
+        [
+         "Root(s)",
+         "Absorption of water/mineral salts, anchorage/support"
+        ],
+        [
+         "Seed(s)/fruit(s)",
+         "Reproduction"
+        ],
+        [
+         "Leaf stalk(s)",
+         "Holding leaves in place"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "stem": "Study specimens E and F and answer questions 2(a) to 2(e).",
+    "specimen_identification": {
+     "E": "Pineapple fruit",
+     "F": "Orange fruit"
+    },
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Fruit types",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Name the type of fruit of specimens E and F.",
+        "answer": {
+         "E (Pineapple)": "Sorosis/compound/multiple fruit/berry",
+         "F (Orange)": "Berry/hesperidium"
+        }
+       },
+       {
+        "label": "ii",
+        "question": "Name the placentation of specimen F.",
+        "answer": "Axile"
+       },
+       {
+        "label": "iii",
+        "question": "Give one reason for the answer in 2(a)(ii).",
+        "answer": "The ovules/seeds are attached to the central axis of the inner wall of the ovary."
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "True and false fruits",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Classify each of specimens E and F as either true or false fruits.",
+        "answer": {
+         "E (Pineapple)": "False fruit",
+         "F (Orange)": "True fruit"
+        }
+       },
+       {
+        "label": "ii",
+        "question": "Give one reason each for the answers in 2(b)(i).",
+        "answer": {
+         "E (Pineapple)": "It is formed from the ovary and other floral parts",
+         "F (Orange)": "It is formed from only the ovary"
+        }
+       }
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": "Similarities and differences",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "State three observable similarities between specimens E and F.",
+        "answer": [
+         "Both have fused epicarp and mesocarp",
+         "Both have fleshy/juicy endocarp",
+         "Both have fibre",
+         "Both have two scars/remains of receptacle and fruit stalk/peduncle",
+         "Both have axile placentation"
+        ]
+       },
+       {
+        "label": "ii",
+        "question": "State three observable differences between specimens E and F.",
+        "table": {
+         "columns": [
+          "E/Pineapple",
+          "F/Orange"
+         ],
+         "answer_rows": [
+          [
+           "Rough skin",
+           "Smooth skin"
+          ],
+          [
+           "Larger in size",
+           "Smaller in size"
+          ],
+          [
+           "Crown present",
+           "Crown absent"
+          ],
+          [
+           "Seed absent",
+           "Seed present"
+          ],
+          [
+           "Skin not oily",
+           "Skin oily/oil gland"
+          ],
+          [
+           "Multiple fruit",
+           "Single fruit"
+          ]
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "label": "(d)",
+      "question": "Dispersal",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Name the mode of dispersal of specimen F.",
+        "answer": "Animals/humans"
+       },
+       {
+        "label": "ii",
+        "question": "Give one reason for the answer in 2(d)(i).",
+        "answer": "Presence of succulent/edible endocarp"
+       }
+      ]
+     },
+     {
+      "label": "(e)",
+      "question": "Make a drawing, 8cm to 10cm long of specimen F and label fully.",
+      "answer": "Drawing of a cross-section of the orange fruit with labels: epicarp/exocarp (peel/rind), mesocarp, endocarp/segment wall, seeds, placental/central core, juice vesicle/sac/pulp.",
+      "image": "images/2025_p3_q2e_orange_drawing.png"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "specimen_identification": {
+     "G": "Raw egg (clear fluid)",
+     "H": "Water",
+     "J": "Boiled egg (longitudinal section)"
+    },
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Break specimen G and empty its content carefully into a beaker. Take 3ml of the clear fluid into a test tube using the syringe provided. Add three drops of sodium hydroxide, followed by three drops of 1% copper sulphate solution into the mixture in the test tube. Shake the mixture and record the observation in the table below.",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Complete the table (Test / Observation / Inference).",
+        "table": {
+         "columns": [
+          "Test",
+          "Observation",
+          "Inference"
+         ],
+         "answer_rows": [
+          [
+           "3ml of clear fluid part of specimen G/raw egg plus three drops of sodium hydroxide/NaOH plus three drops of 1% copper(II) sulphate/CuSO4 solution plus shaking of mixture",
+           "Purple/violet colour was observed",
+           "Protein present"
+          ]
+         ]
+        }
+       },
+       {
+        "label": "ii",
+        "question": "Name the test carried out.",
+        "answer": "Biuret test"
+       },
+       {
+        "label": "iii",
+        "question": "Mention one other test that could give a positive result in the experiment.",
+        "answer": [
+         "Millon's test",
+         "Ninhydrin test",
+         "Xanthoproteic test"
+        ]
+       },
+       {
+        "label": "iv",
+        "question": "Name two other food substances that could give positive result in the experiment.",
+        "answer": [
+         "Milk",
+         "Meat",
+         "Fish",
+         "Groundnut",
+         "Cheese"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "Into specimen H, add 3 drops of sodium hydroxide followed by 3 drops of 1% copper sulphate solution. Shake the mixture and record the observation in the table below.",
+      "table": {
+       "columns": [
+        "Test",
+        "Observation",
+        "Inference"
+       ],
+       "answer_rows": [
+        [
+         "Specimen H/Water plus three drops of sodium hydroxide/NaOH plus 1% copper(II) sulphate solution plus shaking of mixture",
+         "No colour/no purple/no violet colour observed/blue colouration of water",
+         "No protein/food substance present"
+        ]
+       ]
+      },
+      "answer_note": "Inference wording is slightly unclear in the photo."
+     },
+     {
+      "label": "(c)",
+      "question": "Complete the table below (five observable parts of specimen J and one function of each).",
+      "table": {
+       "columns": [
+        "Observable parts of specimen J/longitudinal section of boiled egg",
+        "Function of each of the parts"
+       ],
+       "answer_rows": [
+        [
+         "Shell",
+         "Protects/houses the egg/prevents dehydration/desiccation"
+        ],
+        [
+         "Egg membrane/shell membrane",
+         "Protection/gaseous exchange"
+        ],
+        [
+         "Albumen/egg white",
+         "Provides nourishment for the embryo; stores food/water/provides mechanical protection to the developing embryo by absorbing shocks/impacts"
+        ],
+        [
+         "Yolk",
+         "Provides nourishment/for food storage"
+        ],
+        [
+         "Air space/air cell",
+         "For gaseous exchange"
+        ],
+        [
+         "Germinal disc/blastodisc",
+         "Develops into the embryo"
+        ]
+       ]
+      }
+     },
+     {
+      "label": "(d)",
+      "question": "Name the Kingdom, Phylum and Class of the organisms that produce specimen J.",
+      "answer": {
+       "Kingdom": "Animalia",
+       "Phylum": "Chordata",
+       "Class": "Aves"
+      }
+     },
+     {
+      "label": "(e)",
+      "question": "State two ways by which specimen J is of economic importance to humans.",
+      "answer": [
+       "Source of income/revenue for farmers/traders",
+       "Source of employment",
+       "Source of protein/food for humans/feed for animal feed/industrial products",
+       "Egg shell is used for animal feed/cleaning teeth/pots"
+      ]
+     },
+     {
+      "label": "(f)",
+      "question": "Name two habitats of the organisms that produce specimen J.",
+      "answer": [
+       "Houses",
+       "Farms/poultry farms",
+       "Forests",
+       "Wetlands",
+       "Grasslands/savannas",
+       "Deserts",
+       "Tree tops"
+      ]
+     },
+     {
+      "label": "(g)",
+      "question": "Give three examples of organisms that produce specimen J.",
+      "answer": [
+       "Chicken/fowl",
+       "Swan",
+       "Duck",
+       "Pigeon",
+       "Humming bird",
+       "Peacock",
+       "Hawk",
+       "Eagle"
+      ]
+     }
+    ]
+   }
+  ],
+  "questions_in_set": 3
+ }
+]

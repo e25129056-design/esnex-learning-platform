@@ -1,0 +1,507 @@
+{
+  "exam": "WASSCE 2018 Mathematics 2 – Essay Questions and Answers",
+  "subject": "General Mathematics",
+  "year": 2018,
+  "type": "theory",
+  "total_questions": 13,
+  "questions": [
+    {
+      "number": 1,
+      "question": "A used car was purchased at N900,000.00. Its value depreciated by 30% in the first year. In each subsequent year, the depreciation of 22% of its value at the beginning of that year. If the car was bought on 1st March, 2011, calculate, correct to the nearest hundred naira, the value of the car on 28th February, 2015.",
+      "parts": [],
+      "image": null,
+      "answer": {
+        "final": {
+          "": "N298,967.76 (≈ N299,000 to the nearest hundred naira)"
+        },
+        "working": {
+          "": [
+            "Purchase price = N900,000.00",
+            "Depreciation, year 1 = 30/100 × 900,000 = N270,000.00",
+            "Balance = N630,000.00",
+            "Depreciation, year 2 = 22/100 × 630,000 = N138,600.00; balance = N491,400.00",
+            "Depreciation, year 3 = 22/100 × 491,400 = N108,108.00; balance = N383,292.00",
+            "Depreciation, year 4 = 22/100 × 383,292 = N84,324.24; balance = N298,967.76"
+          ]
+        }
+      },
+      "note": "The book stops at N298,967.76; rounded to the nearest hundred naira this is N299,000."
+    },
+    {
+      "number": 2,
+      "question": "(a) The graph of y = 2px² − p²x − 14 passes through the point (3, 10). Find the values of p. (b) Two lines, 3y − 2x = 21 and 4y + 5x = 5, intersect at the point Q. Find the coordinates of Q.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "The graph of y = 2px² − p²x − 14 passes through the point (3, 10). Find the values of p."
+        },
+        {
+          "label": "b",
+          "text": "Two lines, 3y − 2x = 21 and 4y + 5x = 5, intersect at the point Q. Find the coordinates of Q."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "p = 4 or p = 2",
+          "b": "Q = (−3, 5)"
+        },
+        "working": {
+          "a": [
+            "10 = 2p(3)² − p²(3) − 14",
+            "10 = 18p − 3p² − 14",
+            "p² − 6p + 8 = 0",
+            "(p − 4)(p − 2) = 0",
+            "p = 4 or p = 2"
+          ],
+          "b": [
+            "3y − 2x = 21 ...(1) × 4: 12y − 8x = 84 ...(3)",
+            "4y + 5x = 5 ...(2) × 3: 12y + 15x = 15 ...(4)",
+            "(4) − (3): 23x = −69, so x = −3",
+            "3y − 2(−3) = 21, 3y = 15, y = 5"
+          ]
+        }
+      },
+      "note": "The second line is printed as '4y + 5' in the question; reconstructed as 4y + 5x = 5 from the book's working."
+    },
+    {
+      "number": 3,
+      "question": "(a) The diagonals of a rhombus are 10.2 cm and 9.3 cm long. Calculate, correct to one decimal place, the perimeter of the rhombus. (b) Given that sin x = 3/5, 0° < x < 90°, find the value of 5 cos x − 4 tan x.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "The diagonals of a rhombus are 10.2 cm and 9.3 cm long. Calculate, correct to one decimal place, the perimeter of the rhombus."
+        },
+        {
+          "label": "b",
+          "text": "Given that sin x = 3/5, 0° < x < 90°, find the value of 5 cos x − 4 tan x."
+        }
+      ],
+      "image": null,
+      "solution_image": "/questions/mathematics/images/2018/t03_a_rhombus.jpg",
+      "answer": {
+        "final": {
+          "a": "27.6 cm",
+          "b": "1"
+        },
+        "working": {
+          "a": [
+            "|XT| = ½ × 10.2 = 5.1 cm",
+            "|TY| = ½ × 9.3 = 4.65 cm",
+            "|XY|² = 5.1² + 4.65² = 47.6325, |XY| = 6.9016 cm",
+            "Perimeter = 4 × 6.9016 = 27.6064 ≈ 27.6 cm"
+          ],
+          "b": [
+            "cos x = 4/5 and tan x = 3/4",
+            "5 cos x − 4 tan x = 5(4/5) − 4(3/4) = 4 − 3 = 1"
+          ]
+        }
+      }
+    },
+    {
+      "number": 4,
+      "question": "(a) In the diagram, QOS is a diameter, ∠RQS = x° and ∠QST = (3x + 15)°. Find: (i) the value of x; (ii) ∠RSQ. (b) If 2N4 (base seven) = 15N (base nine), find the value of N.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "In the diagram, QOS is a diameter, ∠RQS = x° and ∠QST = (3x + 15)°. Find: (i) the value of x; (ii) ∠RSQ."
+        },
+        {
+          "label": "b",
+          "text": "If 2N4 (base seven) = 15N (base nine), find the value of N."
+        }
+      ],
+      "image": "/questions/mathematics/images/2018/t04_a.jpg",
+      "answer": {
+        "final": {
+          "a": "(i) x = 37.5°; (ii) ∠RSQ = 52.5°",
+          "b": "N = 4"
+        },
+        "working": {
+          "a": [
+            "∠QRS = 90° (angle in a semicircle); ∠QST is exterior to triangle QRS",
+            "3x + 15° = x + 90°",
+            "2x = 75°, x = 37.5°",
+            "∠RSQ = 180° − (3 × 37.5 + 15)° = 180° − 127.5° = 52.5°"
+          ],
+          "b": [
+            "(2 × 7²) + (N × 7) + (4 × 7⁰) = (1 × 9²) + (5 × 9) + (N × 9⁰)",
+            "102 + 7N = 126 + N",
+            "6N = 24, N = 4"
+          ]
+        }
+      },
+      "note": "The printed question text reads ∠QST = (3x − 15)°, but the diagram label and the book's working use (3x + 15)°, so (3x + 15)° is used here."
+    },
+    {
+      "number": 5,
+      "question": "(a) If the mean of m, n, s, p and q is 12, calculate the mean of (m − 4), (n − 3), (s − 6), (p − 2) and (q − 8). (b) In a community of 500 people, the 75th percentile age is 65 years while the 25th percentile age is 15 years. How many of the people are between 15 and 65 years?",
+      "parts": [
+        {
+          "label": "a",
+          "text": "If the mean of m, n, s, p and q is 12, calculate the mean of (m − 4), (n − 3), (s − 6), (p − 2) and (q − 8)."
+        },
+        {
+          "label": "b",
+          "text": "In a community of 500 people, the 75th percentile age is 65 years while the 25th percentile age is 15 years. How many of the people are between 15 and 65 years?"
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "7.4 as printed (the book's working gives 14 3/5 = 14.6)",
+          "b": "250 people"
+        },
+        "working": {
+          "a": [
+            "(m + n + s + p + q)/5 = 12, so m + n + s + p + q = 60",
+            "As printed: (60 − 4 − 3 − 6 − 2 − 8)/5 = 37/5 = 7.4",
+            "The book's working uses (m + 4), (n − 3), (s + 6), (p − 2), (q + 8): (60 + 13)/5 = 14 3/5 (accept 14.6)"
+          ],
+          "b": [
+            "75th percentile: 75/100 × 500 = 375",
+            "25th percentile: 25/100 × 500 = 125",
+            "People between 15 and 65 years = 375 − 125 = 250"
+          ]
+        }
+      },
+      "note": "Part (a): the question as printed has all minus signs, but the book's working uses +4, −3, +6, −2, +8 and gets 14.6. One of the two is a misprint; the book's final answer is 14 3/5.",
+      "needs_review": true
+    },
+    {
+      "number": 6,
+      "question": "In a road worthiness test on 240 cars, 60% passed. The number that failed had faults in Clutch, Brakes and Steering as follows: Clutch only − 28; Clutch and Steering − 14; Clutch, Steering and Brakes − 8; Clutch and Brakes − 20; Brakes and Steering only − 6. The number of cars with faults in Steering only is twice the number of cars with faults in Brakes only. (a) Draw a Venn diagram to illustrate this information. (b) How many cars had: (i) faulty Brakes? (ii) only one fault?",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Draw a Venn diagram to illustrate this information."
+        },
+        {
+          "label": "b",
+          "text": "How many cars had: (i) faulty Brakes? (ii) only one fault?"
+        }
+      ],
+      "image": null,
+      "solution_image": "/questions/mathematics/images/2018/t06_venn.jpg",
+      "answer": {
+        "final": {
+          "a": "See the Venn diagram (x = 12)",
+          "b": "(i) 38 cars; (ii) 64 cars"
+        },
+        "working": {
+          "a": [
+            "Let C = Clutch, S = Steering, B = Brakes",
+            "Cars that failed = 40/100 × 240 = 96; n(U) = 240",
+            "28 + 6 + 12 + 6 + 8 + x + 2x = 240 − 144",
+            "3x + 60 = 96, so x = 12"
+          ],
+          "b": [
+            "(i) Faulty brakes = 12 + 12 + 8 + 6 = 38",
+            "(ii) Only one fault = 28 + 12 + 2(12) = 64"
+          ]
+        }
+      },
+      "note": "The book's figure leaves the Brakes-and-Steering-only region (6) unlabelled; the working includes it."
+    },
+    {
+      "number": 7,
+      "question": "(a) Find the equation of the line passing through the points (2, 5) and (−4, −7). (b) Three ships P, Q and R are at sea. The bearing of Q from P is 030° and the bearing of P from R is 300°. If |PQ| = 5 km and |PR| = 8 km. (i) Illustrate the information in a diagram. (ii) Calculate, correct to three significant figures, the: (I) distance between Q and R; (II) bearing of R from Q.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Find the equation of the line passing through the points (2, 5) and (−4, −7)."
+        },
+        {
+          "label": "b",
+          "text": "Three ships P, Q and R are at sea. The bearing of Q from P is 030° and the bearing of P from R is 300°. If |PQ| = 5 km and |PR| = 8 km. (i) Illustrate the information in a diagram. (ii) Calculate, correct to three significant figures, the: (I) distance between Q and R; (II) bearing of R from Q."
+        }
+      ],
+      "image": null,
+      "solution_image": "/questions/mathematics/images/2018/t07_b_diagram.jpg",
+      "answer": {
+        "final": {
+          "a": "y = 2x + 1",
+          "b": "(I) |QR| = 9.43 km; (II) bearing of R from Q = 152°"
+        },
+        "working": {
+          "a": [
+            "Gradient = (−7 − 5)/(−4 − 2) = 12/6 = 2",
+            "y = mx + c; 5 = 2(2) + c, so c = 1",
+            "y = 2x + 1"
+          ],
+          "b": [
+            "Angle QPR = 90°",
+            "|QR|² = 5² + 8² = 89, |QR| = 9.434 km ≈ 9.43 km",
+            "tan x = 5/8 = 0.6250, x = 32.01°",
+            "Bearing of R from Q = 90° + 32.01° + 30° = 152.01° ≈ 152°"
+          ]
+        }
+      }
+    },
+    {
+      "number": 8,
+      "question": "(a) Lamin bought a book for N300.00 and sold it to Bola at a profit of x%. Bola then sold the same book to James at a profit of x%. If James paid N(6x + 3/4) more for the book than what Lamin paid, find the value of x. (b) Find the range of values of x which satisfies the inequality 3x − 2 < 10 + x < 2 + 5x.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Lamin bought a book for N300.00 and sold it to Bola at a profit of x%. Bola then sold the same book to James at a profit of x%. If James paid N(6x + 3/4) more for the book than what Lamin paid, find the value of x."
+        },
+        {
+          "label": "b",
+          "text": "Find the range of values of x which satisfies the inequality 3x − 2 < 10 + x < 2 + 5x."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "x = 5",
+          "b": "2 < x < 6"
+        },
+        "working": {
+          "a": [
+            "Bola pays 300(1 + x/100); James pays 300(1 + x/100)²",
+            "300(1 + x/100)² − 300 = 6x + 3/4",
+            "6x + 0.03x² = 6x + 0.75",
+            "x² = 25, x = 5 (x is a positive profit percentage)"
+          ],
+          "b": [
+            "3x − 2 < 10 + x gives 2x < 12, x < 6",
+            "10 + x < 2 + 5x gives 8 < 4x, x > 2",
+            "2 < x < 6"
+          ]
+        }
+      },
+      "note": "The book's working for (a) has several typing slips but reaches x = 5."
+    },
+    {
+      "number": 9,
+      "question": "(a) In the diagram, |PT| = 4 cm, |TS| = 6 cm and ∠SPR = 30°. Calculate, correct to the nearest whole number: (i) |SR|; (ii) the area of TQRS. (b) The lengths of two ladders, L and M are 10 m and 12 m respectively. They are placed against a wall such that each ladder makes the same angle with the horizontal ground. If the foot of L is 8 m from the foot of the wall, (i) draw a diagram to illustrate this information; (ii) calculate the height at which M touches the wall.",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "|SR|"
+        },
+        {
+          "label": "a(ii)",
+          "text": "The area of TQRS"
+        },
+        {
+          "label": "b(i)",
+          "text": "Draw a diagram to illustrate the information about the ladders."
+        },
+        {
+          "label": "b(ii)",
+          "text": "Calculate the height at which M touches the wall."
+        }
+      ],
+      "image": "/questions/mathematics/images/2018/t09_a.jpg",
+      "solution_image": "/questions/mathematics/images/2018/t09_b_diagram.jpg",
+      "answer": {
+        "final": {
+          "a(i)": "|SR| = 8 cm",
+          "a(ii)": "32 cm² (31.5 cm²)",
+          "b(i)": "See diagram",
+          "b(ii)": "7.2 m"
+        },
+        "working": {
+          "a(i)": [
+            "|TQ|² = 6² + 4² − 2 × 6 × 4 × cos 30° = 52 − 41.568 = 10.432",
+            "|TQ| = 3.2299 cm",
+            "|PS| = 10 cm; 4/10 = 3.2299/|SR|",
+            "|SR| = (10 × 3.2299)/4 = 8.07 ≈ 8 cm"
+          ],
+          "a(ii)": [
+            "Area of ΔPTQ = ½ × 4 × 6 × sin 30° = 6 cm²",
+            "4/10 = 6/(6 + |QR|), so |QR| = 9 cm and |PR| = 15 cm",
+            "Area of ΔSPR = ½ × 10 × 15 × sin 30° = 37.5 cm²",
+            "Area of TQRS = 37.5 − 6 = 31.5 ≈ 32 cm²"
+          ],
+          "b(ii)": [
+            "h² = 10² − 8² = 36, h = 6 m",
+            "By similar triangles 6/y = 10/12",
+            "y = (6 × 12)/10 = 7.2 m"
+          ]
+        }
+      },
+      "note": "The book prints the triangle's two sub-parts as (a) and (b) and the ladder question as (b); here they are labelled a(i), a(ii), b(i), b(ii). In the book, the ladder question's 'draw a diagram' answer is the figure shown as the solution image."
+    },
+    {
+      "number": 10,
+      "question": "In ΔPQS, |PQ| = 12 cm, |PS| = 5 cm, ∠SPQ = ∠PRQ = 90°. Find, correct to three significant figures, |PR|.",
+      "parts": [],
+      "image": "/questions/mathematics/images/2018/t10.jpg",
+      "answer": {
+        "final": {
+          "": "|PR| = 4.62 cm"
+        },
+        "working": {
+          "": [
+            "From ΔPSQ, |SQ|² = 5² + 12² = 169, |SQ| = 13 cm",
+            "By similar triangles, |PR|/5 = 12/13",
+            "|PR| = (5 × 12)/13 = 4.6154 cm ≈ 4.62 cm"
+          ]
+        }
+      }
+    },
+    {
+      "number": 11,
+      "question": "(a) Copy and complete the table of values for y = 2x² + x − 10 for −5 ≤ x ≤ 4. (b) Using scales of 2 cm to 1 unit on the x-axis and 2 cm to 5 units on the y-axis, draw the graph of y = 2x² + x − 10 for −5 ≤ x ≤ 4. (c) Use the graph to find the solution of: (i) 2x² + x = 10; (ii) 2x² + x − 10 = 2x.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Copy and complete the table of values for y = 2x² + x − 10 for −5 ≤ x ≤ 4."
+        },
+        {
+          "label": "b",
+          "text": "Using scales of 2 cm to 1 unit on the x-axis and 2 cm to 5 units on the y-axis, draw the graph of y = 2x² + x − 10 for −5 ≤ x ≤ 4."
+        },
+        {
+          "label": "c",
+          "text": "Use the graph to find the solution of: (i) 2x² + x = 10; (ii) 2x² + x − 10 = 2x."
+        }
+      ],
+      "table": {
+        "x": [
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "y_given": {
+          "0": -10,
+          "2": 0,
+          "-3": 5,
+          "-1": -9
+        }
+      },
+      "image": null,
+      "solution_image": "/questions/mathematics/images/2018/t11_graph.jpg",
+      "answer": {
+        "final": {
+          "a": "y = 35, 18, 5, −4, −9, −10, −7, 0, 11, 26",
+          "b": "See graph (curve and the line y = 2x)",
+          "c": "(i) x = −2.5 (±0.1) or x = 2 (±0.1); (ii) x = −2 (±0.1) or x = 2.5 (±0.1)"
+        },
+        "working": {
+          "a": [
+            "x = −5: 2(25) − 5 − 10 = 35; x = −4: 18; x = −3: 5; x = −2: −4; x = −1: −9",
+            "x = 0: −10; x = 1: −7; x = 2: 0; x = 3: 11; x = 4: 26"
+          ],
+          "c": [
+            "(i) 2x² + x = 10 is where the curve meets the x-axis: x = −2.5 or x = 2",
+            "(ii) draw y = 2x on the same axes; the intersections give x = −2 or x = 2.5"
+          ]
+        }
+      }
+    },
+    {
+      "number": 12,
+      "question": "(a) If x = (2, 3), y = (5, −2) and z = (−4, 13) (column vectors), find scalars p and q such that px + qy = z. (b) (i) Using a scale of 2 cm to 2 units on both axes, draw on a graph paper two perpendicular axes 0x and 0y for −5 < x < 5, −5 < y < 5 respectively. (ii) Draw, on the graph paper, indicating clearly the vertices and their coordinates, (I) the quadrilateral WXYZ with W(2, 3), X(4, −1), Y(−3, −4) and Z(−3, 2); (II) the image W₁X₁Y₁Z₁ of the quadrilateral WXYZ under an anticlockwise rotation of 90° about the origin where W→W₁, X→X₁, Y→Y₁ and Z→Z₁.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "If x = (2, 3), y = (5, −2) and z = (−4, 13) (column vectors), find scalars p and q such that px + qy = z."
+        },
+        {
+          "label": "b",
+          "text": "(i) Using a scale of 2 cm to 2 units on both axes, draw on a graph paper two perpendicular axes 0x and 0y for −5 < x < 5, −5 < y < 5 respectively. (ii) Draw, on the graph paper, indicating clearly the vertices and their coordinates, (I) the quadrilateral WXYZ with W(2, 3), X(4, −1), Y(−3, −4) and Z(−3, 2); (II) the image W₁X₁Y₁Z₁ of the quadrilateral WXYZ under an anticlockwise rotation of 90° about the origin where W→W₁, X→X₁, Y→Y₁ and Z→Z₁."
+        }
+      ],
+      "image": null,
+      "solution_image": "/questions/mathematics/images/2018/t12_b_answer.jpg",
+      "answer": {
+        "final": {
+          "a": "p = 3, q = −2",
+          "b": "W₁(−3, 2), X₁(1, 4), Y₁(4, −3), Z₁(−2, −3); see the plotted answer sheet"
+        },
+        "working": {
+          "a": [
+            "2p + 5q = −4 ...(1); 3p − 2q = 13 ...(2)",
+            "(1) × 3: 6p + 15q = −12 ...(3); (2) × 2: 6p − 4q = 26 ...(4)",
+            "(3) − (4): 19q = −38, q = −2",
+            "2p + 5(−2) = −4, 2p = 6, p = 3"
+          ],
+          "b": [
+            "A 90° anticlockwise rotation about the origin maps (x, y) to (−y, x)",
+            "W(2, 3) → W₁(−3, 2); X(4, −1) → X₁(1, 4); Y(−3, −4) → Y₁(4, −3); Z(−3, 2) → Z₁(−2, −3)"
+          ]
+        }
+      },
+      "note": "The book's printed text for (a) shows '2p + 55q = −4' (typo for 5q)."
+    },
+    {
+      "number": 13,
+      "question": "The frequency table shows the marks distribution of a class of 30 students in an examination. The mean mark of the distribution is 52. (a) Find the values of x and y. (b) Construct a group frequency distribution table starting with a lower class limit of 1 and a class interval of 10. (c) Draw a histogram for the distribution. (d) Use the histogram to estimate the mode.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Find the values of x and y."
+        },
+        {
+          "label": "b",
+          "text": "Construct a group frequency distribution table starting with a lower class limit of 1 and a class interval of 10."
+        },
+        {
+          "label": "c",
+          "text": "Draw a histogram for the distribution."
+        },
+        {
+          "label": "d",
+          "text": "Use the histogram to estimate the mode."
+        }
+      ],
+      "table": {
+        "Marks": [
+          10,
+          20,
+          30,
+          40,
+          50,
+          60,
+          70,
+          80,
+          90
+        ],
+        "Frequency": [
+          1,
+          1,
+          "x",
+          5,
+          "y",
+          1,
+          4,
+          3,
+          1
+        ]
+      },
+      "image": null,
+      "solution_image": "/questions/mathematics/images/2018/t13_c_histogram.jpg",
+      "answer": {
+        "final": {
+          "a": "x = 2, y = 12",
+          "b": "1–10: 1; 11–20: 1; 21–30: 2; 31–40: 5; 41–50: 12; 51–60: 1; 61–70: 4; 71–80: 3; 81–90: 1 (upper class boundaries 10.5, 20.5, ..., 90.5)",
+          "c": "See the histogram answer sheet",
+          "d": "Mode ≈ 44 (±1)"
+        },
+        "working": {
+          "a": [
+            "Total frequency: 16 + x + y = 30, so x + y = 14 ...(1)",
+            "Mean: (900 + 30x + 50y)/(16 + x + y) = 52, 900 + 30x + 50y = 52(16 + x + y), giving 11x + y = 34 ...(2)",
+            "From (1), x = 14 − y; 11(14 − y) + y = 34, so −10y = −120, y = 12 and x = 2"
+          ],
+          "d": [
+            "Modal class 41–50 (frequency 12)",
+            "Mode ≈ 40.5 + (7/18) × 10 ≈ 44"
+          ]
+        }
+      },
+      "note": "In the book's group frequency table the first frequency is printed as 11, which is a misprint for 1 (the frequencies must total 30). The solution x = 2, y = 12 is correct (check: mean = (900 + 60 + 600)/30 = 52)."
+    }
+  ]
+}

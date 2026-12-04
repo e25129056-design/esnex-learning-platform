@@ -1,0 +1,354 @@
+
+{
+  "exam": "English Language - Theory (Essay)",
+  "subject": "English Language",
+  "type": "theory",
+  "part": "essay",
+  "category": "letter",
+  "total_questions": 34,
+  "questions": [
+    {
+      "number": 1,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "Write a letter to the editor of a local newspaper on the advantages and disadvantages of tourism in your country. Be wise enough to suggest ways of stopping the negatives elements and highlight what should be done to improve the positive ones for the benefit of all.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 2,
+      "section": "Essay",
+      "category": "letter",
+      "form": "informal",
+      "question": "Your aunt wrote to you last month, informing you that she had packed out of her husband's house due to a disagreement which resulted from the early marriage of their daughter who was then fourteen years old. Write a letter to her husband, highlighting some of the problems associated with early marriage and advise him on what to do.",
+      "letter_type": "informal",
+      "image": null,
+      "answer": null,
+      "note": "Letter to the aunt's husband (your uncle), so treated as a semi-formal/informal family letter."
+    },
+    {
+      "number": 3,
+      "section": "Essay",
+      "category": "letter",
+      "form": "informal",
+      "question": "Write a letter to your father who is away, to tell him about the problems you are facing in your school and what he should do to assist you to pass your final examinations.",
+      "letter_type": "informal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 4,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "Write a letter to the managing director of GRTS to comment on some of the programmes broadcast over the air. Indicate the ones that are interesting and mention which ones you wish changed.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 5,
+      "section": "Essay",
+      "category": "letter",
+      "form": "informal",
+      "question": "Your friend has written to you to commend you for your performance in the recently concluded inter-schools athletics competition. Write a reply letter, explaining your preparation, motivation and source of inspiration. Also, outline your plans for the development of the game in the future.",
+      "letter_type": "informal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 6,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "For some years now, the government of your country has tried with little or no success to alleviate poverty. Write a letter suitable for publication in a local newspaper on the causes of poverty, and suggest how best the government can tackle its problems.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 10,
+      "section": "Essay",
+      "category": "letter",
+      "form": "informal",
+      "question": "A close friend of yours has been forced out of school to learn a trade, due to finance. Write a letter to him/her to pass on words of encouragement, including the advantages of being a skilled worker in our modern world.",
+      "letter_type": "informal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 14,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "Recently, you received a letter from your national students' union that your school would be the venue for their next congress. As the headboy or headgirl of your school, write a reply letter accepting the honour and state how you plan to host the proposed visitors.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 15,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "Write a letter to the Director of your country's public transport system to comment on its services. State some of the difficulties experienced by users, and suggest ways of improvement.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 16,
+      "section": "Essay",
+      "category": "letter",
+      "form": "informal",
+      "question": "Your elder brother living in the village has written you a letter to express his desire to move to the city to try and seek out a job. Write a reply letter, stating three reasons why he should not move to the city. State what he should do in the village to improve his situation.",
+      "letter_type": "informal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 21,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "Nowadays, people feel greatly concerned about the poor living condition of the elderly among us. Write a letter to the editor of a local newspaper, commenting on the living condition of the elderly. Suggest what should be done to improve their living condition.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 22,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "You have observed with great dismay that most of the neighbours in your area have relocated due to fear of insecurity. Write a letter to the editor of a local newspaper, highlighting the causes. State what should be done to improve the security situation in your area.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 24,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "Very recently, the government of your country embarked on a mass transit programme to help curb the problem of transportation in the country. Write a letter to the Minister of Road Transport, pointing out ways of ensuring the sustainability of the transport system.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 26,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "Sometime ago, you boarded a taxi in which you mistakenly left your luggage. Write a letter to a local radio station, describing the items lost, and state how you could be helped to recover them.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 29,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "Stray dogs now constitute a menace to people in your society. Write a letter to the minister responsible for health, on the problems caused by these dogs, and suggest what s/he should do to put the situation under control.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 31,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "Not long ago, you met a man who was interested in helping you further your education to the highest level. Write a letter to him, stating your plans for the future with regard to your career.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 32,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "There is an alarm among members of the general public about the rate at which people die in your country's central hospital, nowadays. As a concerned citizen, write a letter to the editor of a local newspaper on the causes of this, and suggest ways to remedy the situation.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 38,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "You have observed that very many students in your school are fond of speaking vernacular even within the school premises; and this has impacted negatively on their performances. As a concerned student, write a letter to your principal, highlighting at least three of the effectsand suggest how to bring the situation under control.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null,
+      "note": "The book prints \"effectsand\" (\"effects and\"); kept as printed."
+    },
+    {
+      "number": 45,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "You have observed with disappointment that mail delivery in your country is unreliable. Write a letter to the postmaster general to express your views. State what should be done to improve the situation.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 49,
+      "section": "Essay",
+      "category": "letter",
+      "form": "informal",
+      "question": "You recently received a letter from your younger brother that he wants to go to a good senior secondary school. Write a reply letter advising him on choice of school with at least three cogent reasons to make him believe you.",
+      "letter_type": "informal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 50,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "You have observed certain things about the prefects in your school. As a concerned student, write a letter to the principal of your school to highlight some of the ways they work and suggest what should be done to help them serve you better.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 51,
+      "section": "Essay",
+      "category": "letter",
+      "form": "informal",
+      "question": "A close friend of yours has invited you to spend the Christmas holiday with him. Write a reply letter, stating at least three reasons you wish to remain at home instead.",
+      "letter_type": "informal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 56,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "There have been numerous complaints about the poor performances of students in both internal and external examinations. As a concerned citizen, write a letter to the Department of State for Education on the possible reasons for this trend and suggest what needs to be done to improve the situation.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 58,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "Every year, thousands of people travel from the rural area to the urban centre for one reason or the other. Moved by this trend, write a letter to the Ministry of Internal Affairs to state why people do this. Also suggest the best way people can be made to remain in the rural area.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 61,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "You are the Secretary General of your community's Young Farmers' Club. Write a letter to the Permanent Secretary Department of State for Agriculture on the problems facing the farmers in your community. State ways of improving farming in your community.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 62,
+      "section": "Essay",
+      "category": "letter",
+      "form": "informal",
+      "question": "Supposing your sister's wedding is coming up soon. Write a letter to your close friend inviting him/her to the occasion. State what you plan to do to make the wedding a success.",
+      "letter_type": "informal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 63,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "There have been reports recently on the outbreak of diarrhoea in your area. Moved by this, write a letter to the Ministry of Health to highlight the causes of this and suggest how best the situation can be handled.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 67,
+      "section": "Essay",
+      "category": "letter",
+      "form": "informal",
+      "question": "Your uncle wrote a letter to you, expressing his desire to marry a girl who was your batchmate in school. Disappointed at this, write a letter to him, giving at least three convincing reasons (why) he should not go ahead with the planned marriage.",
+      "letter_type": "informal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 68,
+      "section": "Essay",
+      "category": "letter",
+      "form": "informal",
+      "question": "Your aunt wrote a letter to you, inviting you to her wedding. Write a reply letter, informing her about your willingness to, but give at least three reasons you cannot attend.",
+      "letter_type": "informal",
+      "image": null,
+      "answer": null,
+      "note": "The book prints \"willingness to,\" with the word missing (probably \"to attend\"); kept as printed."
+    },
+    {
+      "number": 69,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "In a recent election, your area elected a new mayor into office. As the President of your community's Youth Society, write a letter to him to outline three of the things you urgently need in your community.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 71,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "It has been observed that some teachers in your school skip lessons only to attend to their private issues. Write a letter to your principal to highlight this trend and suggest what s/he should do to bring the situation under control.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 72,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "Sometime ago, you witnessed a building gutted by fire and the properties therein lost. Write a letter to the editor of a local newspaper on the possible causes of this and suggest ways of putting a stop to it.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 73,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "Sports appear to be on the decline in your country, much to the dismay of the general public. Write a letter to the Secretary of State for Youth and Sports to point out reasons for the decline. Suggest what should be done to remedy the situation.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 74,
+      "section": "Essay",
+      "category": "letter",
+      "form": "formal",
+      "question": "Last rainy season brought great destruction to lives and properties. As a concerned citizen, write a letter to the editor of a national newspaper to highlight the problem. Also point out possible causes and state what should be done to minimize and prevent this in the future.",
+      "letter_type": "formal",
+      "image": null,
+      "answer": null
+    }
+  ]
+}

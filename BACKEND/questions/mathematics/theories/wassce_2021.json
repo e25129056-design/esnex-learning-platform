@@ -1,0 +1,604 @@
+{
+  "exam": "WASSCE 2021 Mathematics 2 – Theory Questions and Answers",
+  "subject": "General Mathematics",
+  "year": 2021,
+  "type": "theory",
+  "total_questions": 13,
+  "questions": [
+    {
+      "number": 1,
+      "question": "(a) Mr. Sarfo borrowed $25,000.00 from AFIAK Financial services at 21% simple interest per annum for 3 years. If he was able to pay back the loan in 2 years at equal yearly instalments, how much did he pay each year? (b) Two consecutive numbers are such that the sum of thrice the smaller and twice the larger is 17. Find, correct to three significant figures, the smaller number as a percentage of the sum of the two numbers.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Mr. Sarfo borrowed $25,000.00 from AFIAK Financial services at 21% simple interest per annum for 3 years. If he was able to pay back the loan in 2 years at equal yearly instalments, how much did he pay each year?"
+        },
+        {
+          "label": "b",
+          "text": "Two consecutive numbers are such that the sum of thrice the smaller and twice the larger is 17. Find, correct to three significant figures, the smaller number as a percentage of the sum of the two numbers."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "$20,375.00",
+          "b": "42.9%"
+        },
+        "working": {
+          "a": [
+            "Interest = (25000 × 3 × 21)/100 = $15,750.00",
+            "Amount paid = $(25,000 + 15,750) = $40,750.00",
+            "Amount paid per year = $40,750.00 / 2 = $20,375.00"
+          ],
+          "b": [
+            "Let the consecutive numbers be x and (x + 1)",
+            "3x + 2(x + 1) = 17",
+            "3x + 2x + 2 = 17",
+            "5x = 15",
+            "x = 3",
+            "Sum of the numbers = 3 + 4 = 7",
+            "Percentage = (3/7) × 100%",
+            "= 42.857% = 42.9%"
+          ]
+        }
+      }
+    },
+    {
+      "number": 2,
+      "question": "A man left town M at 10:00 a.m. and travelled by car to town N at an average speed of 72 km/h. He spent 2 hours for a meeting and returned to town M by bus at an average speed of 40 km/h. If the distance covered by the bus was 2 km longer than that of the car and he arrived at town M at 1:55 p.m., calculate the distance from M to N.",
+      "image": null,
+      "answer": {
+        "final": {
+          "": "48 km"
+        },
+        "working": {
+          "": [
+            "Time spent travelling = 3 hours 55 mins − 2 hours = 1 hr 55 mins (accept 1 11/12 hours)",
+            "Let x be the distance from M to N and t be the time spent by car from M to N",
+            "t = x/72",
+            "Return time = 23/12 − t",
+            "23/12 − x/72 = (x + 2)/40",
+            "(138 − x)/9 = (x + 2)/5",
+            "690 − 5x = 9x + 18",
+            "14x = 672",
+            "x = 48 km"
+          ]
+        }
+      },
+      "note": "The book's line 'Return time = (23 − t)/12' is a typeset fraction of 23/12 − t; the simplified steps above follow the book."
+    },
+    {
+      "number": 3,
+      "question": "The points X, Y and Z are located such that Y is 15 km south of X, Z is 20 km from X on a bearing of 270°. Calculate, correct to: (a) two significant figures, |YZ|; (b) the nearest degree, the bearing of Y from Z.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "two significant figures, |YZ|;"
+        },
+        {
+          "label": "b",
+          "text": "the nearest degree, the bearing of Y from Z."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "25 km",
+          "b": "127°"
+        },
+        "working": {
+          "a": [
+            "|YZ|² = 15² + 20² = 225 + 400",
+            "|YZ|² = 625",
+            "|YZ| = √625 = 25 km"
+          ],
+          "b": [
+            "tan θ = 15/20 = 0.75",
+            "θ = tan⁻¹(0.75) = 36.87°",
+            "Bearing of Y from Z = 90° + 36.87° = 126.87° = 127°"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2021/theory_q3_solution.jpg"
+    },
+    {
+      "number": 4,
+      "question": "In the diagram, AD is a diameter of a circle with centre O. If ABD is a triangle in a semi-circle and ∠OAB = 34°, find: (a) ∠OBD (b) ∠OCB",
+      "parts": [
+        {
+          "label": "a",
+          "text": "∠OBD"
+        },
+        {
+          "label": "b",
+          "text": "∠OCB"
+        }
+      ],
+      "image": "/questions/mathematics/images/2021/theory_q4.jpg",
+      "answer": {
+        "final": {
+          "a": "∠OBD = 56°",
+          "b": "∠OCB = 22°"
+        },
+        "working": {
+          "a": [
+            "∠OAB = ∠OBA = 34°",
+            "∠ABD = 90° (angle in a semi-circle)",
+            "∠OBD = ∠ABD − ∠OBA = 90° − 34° = 56°"
+          ],
+          "b": [
+            "From ΔOBC: ∠BOC + ∠OBC + ∠OCB = 180°",
+            "∠BOD = 2∠OAB = 68°",
+            "68° + 90° + ∠OCB = 180°",
+            "∠OCB = 180° − 158° = 22°"
+          ]
+        }
+      },
+      "note": "The printed question reads '(a) ∠OAB' but the book's working finds ∠OBD, so part (a) is written as ∠OBD."
+    },
+    {
+      "number": 5,
+      "question": "(a) A man shared his property among his children as follows: [table]. Represent the information on a pie chart. (b) A box contains 5 red, 3 green and 4 blue identical beads. Calculate the probability that a girl takes away two red beads, one after the other, from the box.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Represent the information on a pie chart."
+        },
+        {
+          "label": "b",
+          "text": "A box contains 5 red, 3 green and 4 blue identical beads. Calculate the probability that a girl takes away two red beads, one after the other, from the box."
+        }
+      ],
+      "table": {
+        "Child's name": [
+          "Ann",
+          "Afia",
+          "Kojo",
+          "Nuno",
+          "Akosua"
+        ],
+        "Percentage share": [
+          "5",
+          "15",
+          "10",
+          "45",
+          "25"
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "Ann 18°, Afia 54°, Kojo 36°, Nuno 162°, Akosua 90° (pie chart in solution image)",
+          "b": "5/33 (accept 0.1515)"
+        },
+        "working": {
+          "a": [
+            "Ann: 5/100 × 360° = 18°",
+            "Afia: 15/100 × 360° = 54°",
+            "Kojo: 10/100 × 360° = 36°",
+            "Nuno: 45/100 × 360° = 162°",
+            "Akosua: 25/100 × 360° = 90°",
+            "Total: 100% = 360°"
+          ],
+          "b": [
+            "P(1st red) = 5/12",
+            "P(2nd red) = 4/11",
+            "Probability (two red beads) = 5/12 × 4/11",
+            "= 5/33 (accept 0.1515)"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2021/theory_q5a_solution.jpg"
+    },
+    {
+      "number": 6,
+      "question": "(a) In a class of 80 students, 3/4 study Biology and 3/5 study Physics. If each student studies at least one of the subjects: (i) draw a venn diagram to represent this information (ii) how many students study both subjects (iii) find the fraction of the class that study Biology but not Physics. (b) Johnson and Jocatol Ltd. owned a business office with floor measuring 15 m by 8 m which was to be carpeted. The cost of carpeting was GH¢890.00 per square metre. If a total of GH¢216,120.00 was spent on painting and carpeting, how much was the cost of painting?",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "draw a venn diagram to represent this information"
+        },
+        {
+          "label": "a(ii)",
+          "text": "how many students study both subjects"
+        },
+        {
+          "label": "a(iii)",
+          "text": "find the fraction of the class that study Biology but not Physics."
+        },
+        {
+          "label": "b",
+          "text": "Johnson and Jocatol Ltd. owned a business office with floor measuring 15 m by 8 m which was to be carpeted. The cost of carpeting was GH¢890.00 per square metre. If a total of GH¢216,120.00 was spent on painting and carpeting, how much was the cost of painting?"
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a(i)": "See solution diagram (n(U) = 80, n(B) = 60, n(P) = 48)",
+          "a(ii)": "28 students",
+          "a(iii)": "2/5",
+          "b": "GH¢109,320.00"
+        },
+        "working": {
+          "a(i)": [
+            "Let x = number of students that studied both subjects",
+            "n(B) = 3/4 × 80 = 60 and n(P) = 3/5 × 80 = 48",
+            "Biology only: 60 − x; Physics only: 48 − x"
+          ],
+          "a(ii)": [
+            "60 − x + x + 48 − x = 80",
+            "x = 108 − 80",
+            "= 28"
+          ],
+          "a(iii)": [
+            "Fraction = (60 − 28)/80 = 32/80",
+            "= 2/5"
+          ],
+          "b": [
+            "Area of floor = 15 × 8 = 120 m²",
+            "Cost of carpeting = 120 × GH¢890 = GH¢106,800.00",
+            "Cost of painting = GH¢(216,120 − 106,800)",
+            "= GH¢109,320.00"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2021/theory_q6a_solution.jpg"
+    },
+    {
+      "number": 7,
+      "question": "(a) Copy and complete the table of values for the relation y = 2x² − x − 2 for −4 ≤ x ≤ 4. (b) Using a scale of 2 cm to 1 unit on the x-axis and 2 cm to 5 units on the y-axis, draw the graph of y = 2x² − x − 2 for −4 ≤ x ≤ 4. (c) On the same axes, draw the graph of y = 2x + 3. (d) Use the graph to find the: (i) roots of the equation 2x² − 3x − 5 = 0; (ii) range of values of x for which 2x² − x − 2 < 0.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Copy and complete the table of values for the relation y = 2x² − x − 2 for −4 ≤ x ≤ 4."
+        },
+        {
+          "label": "b",
+          "text": "Using a scale of 2 cm to 1 unit on the x-axis and 2 cm to 5 units on the y-axis, draw the graph of y = 2x² − x − 2 for −4 ≤ x ≤ 4."
+        },
+        {
+          "label": "c",
+          "text": "On the same axes, draw the graph of y = 2x + 3."
+        },
+        {
+          "label": "d(i)",
+          "text": "roots of the equation 2x² − 3x − 5 = 0;"
+        },
+        {
+          "label": "d(ii)",
+          "text": "range of values of x for which 2x² − x − 2 < 0."
+        }
+      ],
+      "table": {
+        "x": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "y": [
+          "",
+          "19",
+          "",
+          "",
+          "-2",
+          "",
+          "",
+          "",
+          "26"
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "y = 34, 19, 8, 1, −2, −1, 4, 13, 26",
+          "b": "Graph of y = 2x² − x − 2 (see solution image)",
+          "c": "Straight line graph of y = 2x + 3 (see solution image)",
+          "d(i)": "x = −1 ± 0.1 or 2.5 ± 0.1",
+          "d(ii)": "(−0.7 ± 0.1) < x < (1.3 ± 0.1)"
+        },
+        "working": {
+          "a": [
+            "x = −4: y = 2(16) + 4 − 2 = 34",
+            "x = −3: 19",
+            "x = −2: 8",
+            "x = −1: 1",
+            "x = 0: −2",
+            "x = 1: −1",
+            "x = 2: 4",
+            "x = 3: 13",
+            "x = 4: 26"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2021/theory_q7_solution.jpg",
+      "note": "The table's x-row is printed as −4, −3, −2, −2, 0, … in the book; the second −2 should be −1. The part (d)(ii) inequality is printed as '−x − 2 < 0' in the answer, but the question is 2x² − x − 2 < 0."
+    },
+    {
+      "number": 8,
+      "question": "(a) In ΔPQR, ∠PQR = 90°. If its area is 216 cm² and |PQ| : |QR| is 3 : 4, find |PR|. (b) The present ages of a man and his son are 47 years and 17 years respectively. In how many years would the man's age be twice that of his son?",
+      "parts": [
+        {
+          "label": "a",
+          "text": "In ΔPQR, ∠PQR = 90°. If its area is 216 cm² and |PQ| : |QR| is 3 : 4, find |PR|."
+        },
+        {
+          "label": "b",
+          "text": "The present ages of a man and his son are 47 years and 17 years respectively. In how many years would the man's age be twice that of his son?"
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "30 cm",
+          "b": "13 years"
+        },
+        "working": {
+          "a": [
+            "½|PQ||QR| = 216",
+            "|PQ|/|QR| = 3/4, so |PQ| = (3/4)|QR|",
+            "½ × (3/4)|QR| × |QR| = 216",
+            "|QR|² = (216 × 4 × 2)/3 = 576",
+            "|QR| = √576 = 24 cm",
+            "|PQ| = (3/4) × 24 = 18 cm",
+            "|PR| = √(24² + 18²) = 30 cm"
+          ],
+          "b": [
+            "Let m be the number of years",
+            "47 + m = 2(17 + m)",
+            "47 + m = 34 + 2m",
+            "2m − m = 47 − 34",
+            "m = 13 years"
+          ]
+        }
+      }
+    },
+    {
+      "number": 9,
+      "question": "In the diagram, PQ // RS is a trapezium with QR // PS. U and T are points on PS such that |PU| = 5 cm, |QU| = 12 cm and ∠PUQ = ∠STR = 90°. If the area of PQR = 20 cm², calculate, correct to the nearest whole number, the: (a) perimeter; (b) area; of the trapezium.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "perimeter;"
+        },
+        {
+          "label": "b",
+          "text": "area; of the trapezium"
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "50 cm",
+          "b": "130 cm²"
+        },
+        "working": {
+          "a": [
+            "Area of ΔPQR = ½ × b × 12 = 20",
+            "b = (2 × 20)/12 = 3.33 cm",
+            "|QR| = |UT| = 3.33 cm",
+            "|PQ| = √(12² + 5²) = 13 cm",
+            "|RT| = |QU| = 12 cm",
+            "From ΔRTS: sin 50° = 12/|RS|",
+            "|RS| = 12/sin 50° = 15.6649 cm",
+            "|TS| = 12/tan 50° = 10.069 cm",
+            "|PS| = 5 + 3.33 + 10.069 = 18.399 cm",
+            "Perimeter = 13 + 3.33 + 15.6649 + 18.399 = 50.3939 cm",
+            "= 50 cm (nearest whole number)"
+          ],
+          "b": [
+            "Area = ½(3.33 + 18.4004) × 12",
+            "= 6(21.7304)",
+            "= 130.3824 cm²",
+            "= 130 cm² (nearest whole number)"
+          ]
+        }
+      },
+      "note": "The diagram for this question is on page 212, whose photo was not received, so there is no image yet."
+    },
+    {
+      "number": 10,
+      "question": "(a) A cottage is on a bearing of 200° and 110° from Dogbe's and Manu's farms respectively. If Dogbe walked 5 km and Manu 3 km from the cottage to their farms, find, correct to: (i) two significant figures, the distance between the two farms; (ii) the nearest degree, the bearing of Manu's farm from Dogbe's. (b) A ladder 10 m long leaned against a vertical wall x m high. The distance between the wall and the foot of the ladder is 2 m longer than the height of the wall. Calculate the value of x.",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "two significant figures, the distance between the two farms;"
+        },
+        {
+          "label": "a(ii)",
+          "text": "the nearest degree, the bearing of Manu's farm from Dogbe's."
+        },
+        {
+          "label": "b",
+          "text": "A ladder 10 m long leaned against a vertical wall x m high. The distance between the wall and the foot of the ladder is 2 m longer than the height of the wall. Calculate the value of x."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a(i)": "5.8 km",
+          "a(ii)": "231°",
+          "b": "6 m"
+        },
+        "working": {
+          "a(i)": [
+            "Distance between Manu and Dogbe's farm = √(3² + 5²)",
+            "= 5.83 km",
+            "= 5.8 km"
+          ],
+          "a(ii)": [
+            "tan θ = 3/5 = 0.6",
+            "θ = tan⁻¹(0.6) = 30.96°",
+            "Bearing = 30.96° + 200° = 230.96°",
+            "= 231° (nearest degree)"
+          ],
+          "b": [
+            "x² + (x + 2)² = 10²",
+            "2x² + 4x − 96 = 0",
+            "(x − 6)(x + 8) = 0",
+            "x = 6 or x = −8",
+            "x = 6 m"
+          ]
+        }
+      },
+      "note": "The diagram for this question is on page 212, whose photo was not received, so there is no solution image yet."
+    },
+    {
+      "number": 11,
+      "question": "The table shows the distribution of the number of hours per day spent in studying by 50 students. Calculate, correct to two decimal places, the: (a) mean; (b) standard deviation.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "mean;"
+        },
+        {
+          "label": "b",
+          "text": "standard deviation."
+        }
+      ],
+      "table": {
+        "Number of hours per day": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "Number of students": [
+          5,
+          7,
+          5,
+          9,
+          12,
+          4,
+          3,
+          5
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "7.30",
+          "b": "2.04"
+        },
+        "working": {
+          "a": [
+            "Σf = 50, Σfx = 365",
+            "Mean (x̄) = 365/50 = 7.30 (2 d.p.)"
+          ],
+          "b": [
+            "Σfx² = 2,873",
+            "Standard deviation = √(2873/50 − (7.3)²)",
+            "= √4.17",
+            "= 2.0421",
+            "= 2.04 (2 d.p.)"
+          ]
+        }
+      }
+    },
+    {
+      "number": 12,
+      "question": "(a) In the diagram, PQRS is a circle, |PQ| = |QS|, ∠SPR = 26° and the interior angles of PQS are in the ratio 2 : 3 : 3. Calculate: (i) PQR; (ii) RPQ; (iii) PRQ. (b) The coordinates of two points P and Q in a plane are (7, 3) and (5, x) respectively, where x is a real number. If |PQ| = 29 units, find the value of x.",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "PQR;"
+        },
+        {
+          "label": "a(ii)",
+          "text": "RPQ;"
+        },
+        {
+          "label": "a(iii)",
+          "text": "PRQ."
+        },
+        {
+          "label": "b",
+          "text": "The coordinates of two points P and Q in a plane are (7, 3) and (5, x) respectively, where x is a real number. If |PQ| = 29 units, find the value of x."
+        }
+      ],
+      "image": "/questions/mathematics/images/2021/theory_q12a.jpg",
+      "answer": {
+        "final": {
+          "a(i)": "71°",
+          "a(ii)": "41.5°",
+          "a(iii)": "67.5°",
+          "b": "x = −2 or 8"
+        },
+        "working": {
+          "a(i)": [
+            "∠PSQ = ∠QPS",
+            "∠PQS = (2/8) × 180° = 45°",
+            "∠SPQ = ∠PSQ = (3/8) × 180° = 67.5°",
+            "∠SQR = ∠SPR = 26°",
+            "∠PQR = ∠PQS + ∠SQR = 45° + 26° = 71°"
+          ],
+          "a(ii)": [
+            "∠RPQ = ∠SPQ − ∠SPR",
+            "= 67.5° − 26° = 41.5°"
+          ],
+          "a(iii)": [
+            "∠PRQ = 180° − 41.5° − 71°",
+            "= 67.5°"
+          ],
+          "b": [
+            "√29 = √((7 − 5)² + (3 − x)²)",
+            "29 = 4 + (3 − x)²",
+            "25 = (3 − x)²",
+            "x² − 6x − 16 = 0",
+            "(x + 2)(x − 8) = 0",
+            "x = −2 or 8"
+          ]
+        }
+      },
+      "note": "The question prints |PQ| = 29 units, but the book's working uses |PQ| = √29."
+    },
+    {
+      "number": 13,
+      "question": "(a) On Sam's first birthday celebration, his grandfather deposited an amount of $1,000.00 in a bank compound at 4% interest annually. Find how much is in the account if Sam is 4 years old. (b) In the diagram, ABCD are points on the circle centre O. If |AB| = |BC| and ∠ADC = 50°, find ∠BAD.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "On Sam's first birthday celebration, his grandfather deposited an amount of $1,000.00 in a bank compound at 4% interest annually. Find how much is in the account if Sam is 4 years old."
+        },
+        {
+          "label": "b",
+          "text": "In the diagram, ABCD are points on the circle centre O. If |AB| = |BC| and ∠ADC = 50°, find ∠BAD."
+        }
+      ],
+      "image": "/questions/mathematics/images/2021/theory_q13b.jpg",
+      "answer": {
+        "final": {
+          "a": "$1,124.86",
+          "b": "65°"
+        },
+        "working": {
+          "a": [
+            "Amount at end of 2nd year = (104/100) × $1000 = $1,040.00",
+            "Amount at end of 3rd year = (104/100) × $1040 = $1,081.60",
+            "Amount at end of 4th year = (104/100) × $1081.6 = $1,124.86"
+          ],
+          "b": [
+            "∠ADC + ∠DCA + ∠CAD = 180°",
+            "50° + 90° + ∠CAD = 180°",
+            "∠CAD = 180° − 140° = 40°",
+            "∠ADC + ∠ABC = 180°",
+            "50° + ∠ABC = 180°, so ∠ABC = 130°",
+            "∠BAC + ∠BCA + ∠ABC = 180°, but ∠BAC = ∠BCA",
+            "2∠BAC + 130° = 180°",
+            "2∠BAC = 50°, so ∠BAC = 25°",
+            "∠BAD = ∠CAD + ∠BAC = 40° + 25° = 65°"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "year": 2014,
+  "status": "partial",
+  "notes": [
+    "2014 Paper 2 Theory solutions (book pages 161-163 (questions p.160-161, answers p.162-163))",
+    "Question text for 2014 theory and practical solutions now comes from the book's own question pages (p.160-161); earlier 'inferred' wording was replaced.",
+    "2014 Paper 1 Practical Q3 (specimens H, J, K, Ghana only) has questions but no solutions in these photos.",
+    "2014 objective: printed answer key is complete (Q1-50). Q3, Q5 and Q12 keys look doubtful (see key_note). Q13 option A is cut off in the photo."
+  ],
+  "total_questions": 6,
+  "questions": [
+    {
+      "number": 1,
+      "parts": [
+        {
+          "number": "1(a)(i)",
+          "type": "theory",
+          "question": "1(a)(i) List three characteristics of living organisms.",
+          "question_source": "visible_in_book (p.160)",
+          "answer": [
+            "Nutrition / Feeding",
+            "Respiration",
+            "Excretion",
+            "Growth",
+            "Irritability",
+            "Movement",
+            "Reproduction"
+          ],
+          "source_page": "p161",
+          "notes": "Book lists seven; question asks for three."
+        },
+        {
+          "number": "1(a)(ii)",
+          "type": "theory",
+          "question": "1(a)(ii) Brief explanation of the characteristic: Nutrition",
+          "question_source": "visible_in_book (p.161)",
+          "answer": "The process of taking in of food and utilising it. Plants make their own food using simple inorganic substances and the sun's energy, while animals obtain ready-made food from their surroundings.",
+          "source_page": "p161"
+        },
+        {
+          "number": "1(a)(3)",
+          "type": "theory",
+          "question": "1(a)(ii) Brief explanation of the characteristic: Excretion",
+          "question_source": "visible_in_book (p.161)",
+          "answer": "The removal of waste products of metabolism from the body of living organisms.",
+          "source_page": "p162"
+        },
+        {
+          "number": "1(a)(4)",
+          "type": "theory",
+          "question": "1(a)(ii) Brief explanation of the characteristic: Growth",
+          "question_source": "visible_in_book (p.161)",
+          "answer": "The permanent or irreversible increase in size or dry-weight, as a result of synthesis of new body materials, increase in number of cells and enlargement and cell differentiation.",
+          "source_page": "p162"
+        },
+        {
+          "number": "1(a)(5)",
+          "type": "theory",
+          "question": "1(a)(ii) Brief explanation of the characteristic: Irritability",
+          "question_source": "visible_in_book (p.161)",
+          "answer": "The ability to detect and respond to stimuli or changes in the environment.",
+          "source_page": "p162"
+        },
+        {
+          "number": "1(a)(6)",
+          "type": "theory",
+          "question": "1(a)(ii) Brief explanation of the characteristic: Movement",
+          "question_source": "visible_in_book (p.161)",
+          "answer": "Any activity which result is a change of shape, form or position of an organism or part of it.",
+          "source_page": "p162"
+        },
+        {
+          "number": "1(a)(7)",
+          "type": "theory",
+          "question": "1(a)(ii) Brief explanation of the characteristic: Reproduction",
+          "question_source": "visible_in_book (p.161)",
+          "answer": "The process by which an organism gives rise or birth to young ones of its own kind or species.",
+          "source_page": "p162"
+        },
+        {
+          "number": "1(a)(2)",
+          "type": "theory",
+          "question": "1(a)(ii) Brief explanation of the characteristic: Respiration",
+          "question_source": "inferred_from_answer",
+          "answer": "The process of releasing energy from organic molecules through exchange of gases/oxidative breakdown of simple food substances such as glucose in cells to release energy for life activities.",
+          "source_page": "p162",
+          "notes": "Beginning on p.161, continued on p.162."
+        },
+        {
+          "number": "1(b)",
+          "type": "theory",
+          "question": "1(b) In a tabular form, state four differences between plants and animals.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": {
+            "format": "table",
+            "columns": [
+              "Plants",
+              "Animals"
+            ],
+            "rows": [
+              [
+                "Movement highly restricted.",
+                "Movement not restricted"
+              ],
+              [
+                "Mode of nutrition is autotrophic.",
+                "Mode of nutrition is heterotrophic"
+              ],
+              [
+                "Store carbohydrates as starch",
+                "Store carbohydrates as glycogen"
+              ],
+              [
+                "Growth is indefinite i.e. continuous throughout life.",
+                "Growth is definite i.e. not continuous throughout life"
+              ],
+              [
+                "Respond slowly to stimuli.",
+                "Respond rapidly to stimuli"
+              ],
+              [
+                "Have no specialised sense organs.",
+                "Have specialised sense organs"
+              ],
+              [
+                "Cells have rigid cell wall due to the presence of cellulose.",
+                "Do not have cell walls"
+              ],
+              [
+                "Organs are usually external.",
+                "Organs are usually internal"
+              ]
+            ]
+          },
+          "source_page": "p162"
+        },
+        {
+          "number": "1(c)(i)",
+          "type": "theory",
+          "question": "1(c)(i) Name one organism that exhibits both plants and animal features.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "Euglena",
+            "Chlamydomonas"
+          ],
+          "source_page": "p162"
+        },
+        {
+          "number": "1(c)(ii)",
+          "type": "theory",
+          "question": "1(c)(ii) State four animal features and two plant features possessed by the organisms named in 1(c)(i) above.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "Presence of pellicle",
+            "Presence of eye-spot",
+            "Presence of flagellum",
+            "Presence of gullet",
+            "Presence of contractile vacuole"
+          ],
+          "source_page": "p162"
+        },
+        {
+          "number": "1(c)(iii)",
+          "type": "theory",
+          "question": "Plant features of Euglena.",
+          "question_source": "inferred_from_answer",
+          "answer": [
+            "Presence of chloroplasts",
+            "Presence of paramylum (paramylon) granules",
+            "Presence of pyrenoid"
+          ],
+          "source_page": "p162"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "parts": [
+        {
+          "number": "2(a)(i)",
+          "type": "theory",
+          "question": "2(a) Define the following terms: (i) elimination",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": "The passing of undigested material out of the digestive compartment.",
+          "source_page": "p162"
+        },
+        {
+          "number": "2(a)(ii)",
+          "type": "theory",
+          "question": "2(a) Define the following terms: (ii) excretion",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": "The disposal of nitrogen containing waste products of metabolism.",
+          "source_page": "p162"
+        },
+        {
+          "number": "2(a)(iii)",
+          "type": "theory",
+          "question": "2(a) Define the following terms: (iii) secretion",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": "The discharge of molecules synthesized by a cell.",
+          "source_page": "p162"
+        },
+        {
+          "number": "2(b)",
+          "type": "theory",
+          "question": "2(b) Describe the digestion of boiled fish in the gut of humans.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": "Boiled fish is essentially a protein diet. In the mouth the boiled fish is masticated, rolled into a bolus by the tongue and swallowed. It passes through the gullet by peristalsis into the stomach. The walls of the stomach churn the food and further break it down to smaller particles. The stomach produces gastric juices which contains dilute HCl, pepsin and rennin. The pepsin breaks down the protein to polypeptides/peptides. The partially digested food is moved to the duodenum, the first part of the small intestine which triggers the pancreas to produce pancreatic juice, containing amylopsin/amylase, trypsin and lipase. Trypsin convert polypeptides/peptones to amino acids, the end-product of protein (boiled fish) digestion.",
+          "source_page": "p162",
+          "notes": "Answer continues from the left column to the right column of p.162."
+        },
+        {
+          "number": "2(c)",
+          "type": "theory",
+          "question": "2(c) Make a diagram 8cm - 10cm long of a longitudinal section of a villus and label fully.",
+          "question_source": "visible_in_book (p.160)",
+          "answer": {
+            "diagram": "Longitudinal section of a VILLUS",
+            "labels": [
+              "lacteal duct",
+              "epithelium",
+              "blood capillaries",
+              "vein",
+              "lymphatic vessels leading to vein",
+              "artery"
+            ]
+          },
+          "source_page": "p162",
+          "image": "images/2014_villus_longitudinal_section.png"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "parts": [
+        {
+          "number": "3(a)(i)",
+          "type": "theory",
+          "question": "3(a) Explain briefly the following ecological terms: (i) biosphere",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": "The part of the earth or atmosphere that support the existence of living things.",
+          "source_page": "p162"
+        },
+        {
+          "number": "3(a)(ii)",
+          "type": "theory",
+          "question": "3(a) Explain briefly the following ecological terms: (ii) habitat",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": "A part of the environment within an eco-system where an organism lives naturally. It provides food, shelter and breeding site for many organisms within it.",
+          "source_page": "p162"
+        },
+        {
+          "number": "3(b)",
+          "type": "theory",
+          "question": "3(b) Describe the mode of nutrition in a named carnivorous plant.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": "The plant traps and chokes small insects to death with its sticky leaves and glandular hairs. Thereafter, proteolytic enzyme are secreted on the entrapped insects, digested to amino acids and absorbed by the plant.",
+          "source_page": "p162"
+        },
+        {
+          "number": "3(c)",
+          "type": "theory",
+          "question": "3(c) State three reasons why the dispersal of fruits and seeds are important.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "It prevents overcrowding/reduces competition for light/nutrients.",
+            "It enables plants to colonize new habitats.",
+            "It minimizes the spread of epidemic disease.",
+            "It encourages destruction of species in the event of local hazards."
+          ],
+          "source_page": "p162",
+          "notes": "Point 4 printed as 'destruction'; likely intended 'prevents destruction/extinction' — check against your textbook."
+        },
+        {
+          "number": "3(d)",
+          "type": "theory",
+          "question": "3(d) State six methods of conserving soil.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "Afforestation",
+            "Contour ploughing",
+            "Strip cultivation",
+            "Terracing",
+            "Mulching",
+            "Cover cropping",
+            "Planting of leguminous crops",
+            "Crop rotation",
+            "Application of manures/fertilizers",
+            "Shifting cultivation",
+            "Bush fallowing",
+            "Avoiding over-grazing"
+          ],
+          "source_page": "p162"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "parts": [
+        {
+          "number": "4(a)(i)",
+          "type": "theory",
+          "question": "4(a)(i) Explain the term co-dominance.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": "A condition in a heterozygote in which both alleles have equal dominance and the phenotype is a mixture of the opposing characters.",
+          "source_page": "p162"
+        },
+        {
+          "number": "4(a)(ii)",
+          "type": "theory",
+          "question": "4(a)(ii) Calculate the number of individual with co-dominant blood group.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": {
+            "working": [
+              "Co-dominant blood group = AB = 32.8%",
+              "32.8/100 × 250 = 8200/100 = 82"
+            ],
+            "final": "82",
+            "extra_printed": "250 − 82 = 168 (number without the co-dominant group)"
+          },
+          "source_page": "p162",
+          "notes": "Table: A 8.0%, B 14.0%, AB 32.8%, O 45.2% of 250 people (images/blood_group_table_Q4.png).",
+          "image": "images/2014_blood_group_table_Q4.png"
+        },
+        {
+          "number": "4(a)(iii)",
+          "type": "theory",
+          "question": "4(a)(iii) What is the total number of individuals in the table that are able to donate blood to an accident victim with blood group B?",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": {
+            "working": [
+              "Blood Group B (14.0) + Blood Group O (45.2) = 59.2",
+              "59.2/100 × 250 = 14800/100 = 148"
+            ],
+            "final": "148"
+          },
+          "source_page": "p162"
+        },
+        {
+          "number": "4(b)",
+          "type": "theory",
+          "question": "4(b) A man whose blood group is heterozygous A is married to a woman whose blood group is AB. With the aid of a genetic diagram, suggest the possible blood group of their children.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": {
+            "parents": "AO × AB",
+            "gametes": {
+              "AO": [
+                "A",
+                "O"
+              ],
+              "AB": [
+                "A",
+                "B"
+              ]
+            },
+            "children": [
+              "AA",
+              "AO",
+              "AB",
+              "BO"
+            ],
+            "statement": "Possible blood group of their children: AA, AO, AB and BO."
+          },
+          "source_page": "p162",
+          "image": "images/2014_blood_group_cross_AO_x_AB.png",
+          "notes": "Printed answer lists 'AA' and 'BO' (standard notation would be AA, AO, AB, BO)."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "parts": [
+        {
+          "number": "5(a)",
+          "type": "theory",
+          "question": "5(a) State five precautions that should be taken when using a light microscope.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "Proper handling of the microscope",
+            "Ensure that the lenses are thoroughly clean.",
+            "The microscope should be placed about 5cm from the edge of the table.",
+            "Secure the slide with clips.",
+            "The objective should not be allowed to touch the cover slip to prevent the danger of crushing the slide."
+          ],
+          "source_page": "p163",
+          "notes": "Item 1 'Proper handling of the microscope' is printed as the lead line of the list."
+        },
+        {
+          "number": "5(b)",
+          "type": "theory",
+          "question": "5(b) In a tabular form, outline three differences between Osteichthyes and Chondrichthyes.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": {
+            "format": "table",
+            "columns": [
+              "Osteichthyes",
+              "Chondrichthyes"
+            ],
+            "rows": [
+              [
+                "Body covered with scales that over lap",
+                "Have sharp, tooth like scales that do not over-lap"
+              ],
+              [
+                "Have gill cover (operculum)",
+                "Have no gill cover, but gill slits."
+              ],
+              [
+                "Have swim bladder",
+                "Have no swim bladder"
+              ],
+              [
+                "Have endoskeleton made of bone.",
+                "Have endoskeleton made of cartilage"
+              ],
+              [
+                "Have flexible fins",
+                "Have stiff fins"
+              ]
+            ]
+          },
+          "source_page": "p163"
+        },
+        {
+          "number": "5(c)",
+          "type": "theory",
+          "question": "5(c) State two reasons why Bryophytes are confined to damp habitats.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "They need water for reproduction: the sperm cell requires water through which it can swim to reach and fertilize the female cell.",
+            "To prevent drying out/desiccation",
+            "Spores need moisture to germinate"
+          ],
+          "source_page": "p163"
+        },
+        {
+          "number": "5(d)",
+          "type": "theory",
+          "question": "5(d) Name three organisms that reproduce by conjugation.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "Spirogyra",
+            "Paramecium",
+            "Mucor"
+          ],
+          "source_page": "p163"
+        },
+        {
+          "number": "5(e)",
+          "type": "theory",
+          "question": "5(e) State three secondary sexual characteristics in girls.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "Sex organs enlarge, ovaries produce eggs and menstrual cycle begins.",
+            "Pubic and armpit hair start to grow",
+            "Widening of the hips",
+            "Breast and nipples develop"
+          ],
+          "source_page": "p163"
+        },
+        {
+          "number": "5(f)(i)",
+          "type": "theory",
+          "question": "5(f)(i) Name the biological phenomenon used to describe loss of water from plants when transpiration is impossible.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": "Guttation",
+          "source_page": "p163",
+          "notes": "Answer taken from the book's heading '(f)(i) Guttation'; definition text itself not printed."
+        },
+        {
+          "number": "5(f)(ii)",
+          "type": "theory",
+          "question": "5(f)(ii) State two conditions under which the phenomenon named in 5(f)(i) occurs.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "Warm and moist soil",
+            "Humid atmosphere"
+          ],
+          "source_page": "p163"
+        },
+        {
+          "number": "5(g)",
+          "type": "theory",
+          "question": "5(g) State three ways in which photosynthesis is important to the environment.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "Production of energy: it is the only means simple inorganic materials are converted into useful energy (glucose) and stored in foods.",
+            "It releases oxygen as a by-product, used in respiration.",
+            "Removal of carbon-dioxide: it uses up large quantities of carbon-dioxide, thereby purifying the air and checking global warming.",
+            "Glucose, a product of photosynthesis is a starting material for the synthesis of proteins, fats, oil and vitamins which serve as food for both plants and animals."
+          ],
+          "source_page": "p163"
+        },
+        {
+          "number": "5(h)",
+          "type": "theory",
+          "question": "5(h) Name three examples of drugs which are commonly abused.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "Cocaine",
+            "Amphetamines",
+            "Opium",
+            "Heroin"
+          ],
+          "source_page": "p163"
+        },
+        {
+          "number": "5(i)",
+          "type": "theory",
+          "question": "5(i) State two beneficial effects and one harmful effect of bees to humans. (beneficial effects)",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "Production of honey for human consumption",
+            "Pollination of flowers"
+          ],
+          "source_page": "p163"
+        },
+        {
+          "number": "5(i)",
+          "type": "theory",
+          "question": "5(i) State two beneficial effects and one harmful effect of bees to humans. (harmful effect)",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "Painful sting"
+          ],
+          "source_page": "p163"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "parts": [
+        {
+          "number": "6(a)",
+          "type": "theory",
+          "question": "6(a) State five reasons why animals move from place to place.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "To search for food and other adventures",
+            "To exercise their body in order to keep fit",
+            "To respond to changes in the environment",
+            "To avoid danger",
+            "To search for mates/reproduction"
+          ],
+          "source_page": "p163"
+        },
+        {
+          "number": "6(b)",
+          "type": "theory",
+          "question": "6(b) State one function each of the following structures found in plants: (i) epidermis; (ii) phloem; (iii) sclerenchyma.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": {
+            "Epidermis": [
+              "Protects the inner tissues from dessication and mechanical damage",
+              "It disallows the entry of disease-causing micro-organisms from entering the inner tissues."
+            ],
+            "Phloem": [
+              "Transportation of manufactured food downward to other tissues (Translocation)"
+            ],
+            "Sclerenchyma": [
+              "It provides strength and support to plants"
+            ]
+          },
+          "source_page": "p163"
+        },
+        {
+          "number": "6(c)(i)",
+          "type": "theory",
+          "question": "6(c) Give two examples each of the following types of organisms: (i) parasitic plants",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "Mistleto",
+            "Cassytha filiformis (Dodder plant)"
+          ],
+          "source_page": "p163",
+          "notes": "'Mistleto' = mistletoe."
+        },
+        {
+          "number": "6(c)(ii)",
+          "type": "theory",
+          "question": "6(c) Give two examples each of the following types of organisms: (ii) saprophytes",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "Rhizopus",
+            "Mucor",
+            "Mushroom",
+            "Yeast"
+          ],
+          "source_page": "p163"
+        },
+        {
+          "number": "6(d)",
+          "type": "theory",
+          "question": "6(d) State two adaptive features of plants which inhabit salt water swamp.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "Possession of breathing roots or pneumatophores",
+            "Possession of leathery leaves with waxy cuticle and sunken stomata to prevent excessive loss of water.",
+            "Possession of succulent stems and leaves to store water to dilute the salts that enter their bodies."
+          ],
+          "source_page": "p163"
+        },
+        {
+          "number": "6(e)",
+          "type": "theory",
+          "question": "6(e) State two factors each which result in: (i) increase; (ii) decrease, in population density.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": {
+            "increase": {
+              "Natality": "Production of new individuals by birth.",
+              "Immigration": "Movement of individuals into a population."
+            },
+            "decrease": {
+              "Mortality": "Rate of removal of individuals from a population by death.",
+              "Emigration": "Movement of individuals out of a population."
+            }
+          },
+          "source_page": "p163"
+        },
+        {
+          "number": "6(f)",
+          "type": "theory",
+          "question": "6(f) Mention four ways in which modern agricultural activities may threaten the survival of species.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": {
+            "Use of herbicides": "Chemical weed killers may accumulate in the soil to levels harmful to crops and man.",
+            "Herbicide run-off": "Herbicides may be washed from farms into streams and rivers where they pollute water.",
+            "Biotechnology": "Genes from transgenic organisms could escape and be transferred to wild plants or animals causing damage to natural ecosystem.",
+            "Commercial agriculture": "Leads to destruction of forests and trees, the habitats of many species."
+          },
+          "source_page": "p163"
+        },
+        {
+          "number": "6(g)",
+          "type": "theory",
+          "question": "6(g) State three reasons why mitosis is important to living organisms.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "It ensures that the diploid number of cells is retained from generation to generation.",
+            "Growth: multicellular organisms grow due to many cells produced through mitotic division.",
+            "Asexual reproduction: binary or multiple fission in simple organism is as a result of mitotic division."
+          ],
+          "source_page": "p163"
+        },
+        {
+          "number": "6(h)",
+          "type": "theory",
+          "question": "6(h) State three causes of food spoilage.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "Damage in the field by adverse weather",
+            "Late harvesting/premature harvesting",
+            "Damage by pest in the field or in storage",
+            "Poor preservation/poor storage",
+            "Poor transportation leads to decay of perishable food in transit."
+          ],
+          "source_page": "p163",
+          "notes": "Item 5 is at the top of page 164."
+        }
+      ]
+    }
+  ]
+}

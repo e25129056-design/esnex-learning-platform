@@ -1,0 +1,728 @@
+{
+  "exam": "WASSCE",
+  "subject": "General Mathematics (Objective Test)",
+  "year": 2019,
+  "type": "objective",
+  "total_questions": 50,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Express, correct to three significant figures, 0.003597.",
+      "options": {
+        "A": "0.359",
+        "B": "0.004",
+        "C": "0.00360",
+        "D": "0.00359"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "0.00360",
+      "book_key": "B"
+    },
+    {
+      "number": 2,
+      "question": "Evaluate: (0.064)^(-1/3)",
+      "options": {
+        "A": "5/2",
+        "B": "2/5",
+        "C": "-2/5",
+        "D": "-5/2"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "5/2",
+      "book_key": "A"
+    },
+    {
+      "number": 3,
+      "question": "Solve: (y+1)/2 - (2y-1)/3 = 4",
+      "options": {
+        "A": "y = 19",
+        "B": "y = -19",
+        "C": "y = -29",
+        "D": "y = 29"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "y = -19",
+      "book_key": "B"
+    },
+    {
+      "number": 4,
+      "question": "Simplify, correct to three significant figures, (27.63)^2 - (12.37)^2.",
+      "options": {
+        "A": "614",
+        "B": "612",
+        "C": "611",
+        "D": "610"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "610",
+      "book_key": "D"
+    },
+    {
+      "number": 5,
+      "question": "If 7 + y = 4 (mod 8), find the least value of y, 10 ≤ y ≤ 30.",
+      "options": {
+        "A": "11",
+        "B": "13",
+        "C": "19",
+        "D": "21"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "13",
+      "note": "Book key for this number is blank in the photo; computed answer given."
+    },
+    {
+      "number": 6,
+      "question": "If T = {prime numbers} and M = {odd numbers} are subsets of μ = {x: 0 < x ≤ 10, and x is an integer}, find (T' ∩ M').",
+      "options": {
+        "A": "{4, 6, 8, 19}",
+        "B": "{1, 4, 6, 8, 10}",
+        "C": "{1, 2, 4, 6, 8, 10}",
+        "D": "{1, 2, 3, 5, 7, 8, 9}"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "{4, 6, 8, 19}",
+      "book_key": "A",
+      "note": "Correct set is {4, 6, 8, 10}. Option A prints '19', which is almost certainly a misprint of '10', so A is the intended answer.",
+      "needs_review": true
+    },
+    {
+      "number": 7,
+      "question": "Evaluate: (log_3 9 - log_2 8) / log_3 9",
+      "options": {
+        "A": "-1/3",
+        "B": "1/2",
+        "C": "1/3",
+        "D": "-1/2"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "-1/2",
+      "book_key": "D"
+    },
+    {
+      "number": 8,
+      "question": "If 23_y = 1111_two, find the value of y.",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "6",
+      "book_key": "C"
+    },
+    {
+      "number": 9,
+      "question": "If 6, P and 14 are consecutive terms in an Arithmetic Progression (A.P), find the value of P.",
+      "options": {
+        "A": "9",
+        "B": "10",
+        "C": "6",
+        "D": "8"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "10",
+      "book_key": "B"
+    },
+    {
+      "number": 10,
+      "question": "Evaluate: 2√28 - 3√50 + √72",
+      "options": {
+        "A": "4√7 - 21√2",
+        "B": "4√7 - 11√2",
+        "C": "4√7 - 9√2",
+        "D": "4√7 + √2"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "4√7 - 9√2",
+      "book_key": "C"
+    },
+    {
+      "number": 11,
+      "question": "If m : n = 2 : 1, evaluate (3m² - 2n²)/(m² + mn)",
+      "options": {
+        "A": "4/3",
+        "B": "5/3",
+        "C": "3/4",
+        "D": "3/5"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "5/3",
+      "book_key": "B"
+    },
+    {
+      "number": 12,
+      "question": "H varies directly as p and inversely as the square of y. If H = 1, p = 8 and y = 2, find H in terms of p and y.",
+      "options": {
+        "A": "H = p/(4y²)",
+        "B": "H = 2p/y²",
+        "C": "H = p/(2y²)",
+        "D": "H = p/y²"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "H = p/(2y²)",
+      "book_key": "C"
+    },
+    {
+      "number": 13,
+      "question": "Solve 4x² - 16x + 15 = 0.",
+      "options": {
+        "A": "x = 1½ or x = -2½",
+        "B": "x = 1½ or x = 2½",
+        "C": "x = 1½ or x = -1½",
+        "D": "x = -1½ or x = -2½"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "x = 1½ or x = 2½",
+      "book_key": "B"
+    },
+    {
+      "number": 14,
+      "question": "Evaluate (0.42 + 2.5)/(0.5 × 2.04), leaving the answer in standard form.",
+      "options": {
+        "A": "1.639 × 10^2",
+        "B": "1.629 × 10^1",
+        "C": "1.639 × 10^-1",
+        "D": "1.639 × 10^-2"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "1.639 × 10^-1",
+      "book_key": "C",
+      "note": "As printed, the expression equals 2.863 × 10^0, which matches none of the options. The stem may have been misread or misprinted. The book key (C) is given.",
+      "needs_review": true
+    },
+    {
+      "number": 15,
+      "question": "Simplify: log10 6 - 3 log10 3 + (2/3) log10 27",
+      "options": {
+        "A": "3 log10 2",
+        "B": "log10 2",
+        "C": "log10 3",
+        "D": "2 log10 3"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "log10 2",
+      "book_key": "B"
+    },
+    {
+      "number": 16,
+      "question": "Bala sold an article for #6,900.00 and made a profit of 15%. Calculate his percentage profit if he had sold it for #6,6__.00",
+      "options": {
+        "A": "5%",
+        "B": "10%",
+        "C": "12%",
+        "D": "13%"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "10%",
+      "book_key": "B",
+      "note": "The stem is cut off at '#6,6' in the photo. Assuming #6,600.00, the answer is 10%, which matches the book key.",
+      "needs_review": true
+    },
+    {
+      "number": 17,
+      "question": "If 3p = 4q and 9p = 8q - 12, find the value of pq.",
+      "options": {
+        "A": "12",
+        "B": "7",
+        "C": "-7",
+        "D": "-12"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "12",
+      "note": "Book key blank in the photo; computed answer given (p=-4, q=-3)."
+    },
+    {
+      "number": 18,
+      "question": "If (0.25)^y = 32, find the value of y.",
+      "options": {
+        "A": "y = -5/2",
+        "B": "y = -3/2",
+        "C": "y = 3/2",
+        "D": "y = 5/2"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "y = -5/2",
+      "book_key": "A"
+    },
+    {
+      "number": 19,
+      "question": "There are 8 boys and 4 girls in a lift. What is the probability that the first person who steps out of the lift will be a boy?",
+      "options": {
+        "A": "3/4",
+        "B": "1/3",
+        "C": "2/3",
+        "D": "1/4"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "2/3",
+      "note": "Book key blank in the photo; computed answer given."
+    },
+    {
+      "number": 20,
+      "question": "Simplify: (x² - 5x - 14)/(x² - 9x + 14)",
+      "options": {
+        "A": "(x-7)/(x+7)",
+        "B": "(x+7)/(x-7)",
+        "C": "(x-2)/(x+4)",
+        "D": "(x+2)/(x-2)"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "(x+2)/(x-2)",
+      "book_key": "D"
+    },
+    {
+      "number": 21,
+      "question": "Which of these values would make (3p - 1)/(p² - p) undefined?",
+      "options": {
+        "A": "1",
+        "B": "1/3",
+        "C": "-1/3",
+        "D": "-1"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "1",
+      "book_key": "C",
+      "note": "The expression is undefined when p² - p = 0, i.e. p = 0 or p = 1. So the answer is 1 (A). The book key is wrong."
+    },
+    {
+      "number": 22,
+      "question": "The total surface area of a solid cylinder is 165 cm². If the base diameter is 7 cm, calculate the height. [Take π = 22/7]",
+      "options": {
+        "A": "7.5 cm",
+        "B": "4.5 cm",
+        "C": "4.0 cm",
+        "D": "2.0 cm"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "4.0 cm",
+      "book_key": "C"
+    },
+    {
+      "number": 23,
+      "question": "If 2a = √64 and b/a = 3, evaluate a² + b².",
+      "options": {
+        "A": "250",
+        "B": "160",
+        "C": "90",
+        "D": "48"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "160",
+      "book_key": "C",
+      "note": "a = 4, b = 12, so a² + b² = 160 (B). The book key is wrong."
+    },
+    {
+      "number": 24,
+      "question": "In ΔXYZ, |YZ| = 32 cm, <YXZ = 52° and <XZY = 90°. Find, correct to the nearest centimetre, |XZ|.",
+      "options": {
+        "A": "31 cm",
+        "B": "25 cm",
+        "C": "20 cm",
+        "D": "13 cm"
+      },
+      "image": "/questions/mathematics/images/2019/q24.jpg",
+      "answer": "B",
+      "answer_text": "25 cm",
+      "book_key": "B"
+    },
+    {
+      "number": 25,
+      "question": "If log_x 2 = 0.3, evaluate log_x 8.",
+      "options": {
+        "A": "2.4",
+        "B": "1.2",
+        "C": "0.9",
+        "D": "0.6"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "0.9",
+      "book_key": "C"
+    },
+    {
+      "number": 26,
+      "question": "An arc subtends an angle of 72° at the centre of a circle. Find the length of the arc if the radius of the circle is 3.5 cm. [Take π = 22/7]",
+      "options": {
+        "A": "6.6 cm",
+        "B": "8.8 cm",
+        "C": "4.4 cm",
+        "D": "2.2 cm"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "4.4 cm",
+      "book_key": "C"
+    },
+    {
+      "number": 27,
+      "question": "Make b the subject of the relation lb = ½(a + b)h.",
+      "options": {
+        "A": "ah/(2l - h)",
+        "B": "(2l - h)/(al)",
+        "C": "al/(2l - h)",
+        "D": "al/(2 - h)"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "ah/(2l - h)",
+      "book_key": "A"
+    },
+    {
+      "number": 28,
+      "question": "Eric sold his house through an agent who charged 8% commission on the selling price. If Eric received $117,760.00 after the sale, what was the selling price of the house?",
+      "options": {
+        "A": "$130,000.00",
+        "B": "$128,000.00",
+        "C": "$125,000.00",
+        "D": "$120,000.00"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "$128,000.00",
+      "book_key": "B"
+    },
+    {
+      "number": 29,
+      "question": "Find the angle which an arc of length 22 cm subtends at the centre of a circle of radius 15 cm. [Take π = 22/7]",
+      "options": {
+        "A": "70°",
+        "B": "84°",
+        "C": "96°",
+        "D": "156°"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "84°",
+      "book_key": "A",
+      "note": "θ = (22/15) rad × (180/π) = 84°. The book key is wrong."
+    },
+    {
+      "number": 30,
+      "question": "A rectangle board has length 15 cm and width x cm. If its sides are doubled, find its new area.",
+      "options": {
+        "A": "60x cm²",
+        "B": "45x cm²",
+        "C": "30x cm²",
+        "D": "15x cm²"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "60x cm²",
+      "book_key": "A"
+    },
+    {
+      "number": 31,
+      "question": "In the diagram, POS and ROT are straight lines, |OS| = |OT| and <OST = 50°. OPQR is a parallelogram. Calculate the value of <OPQ.",
+      "options": {
+        "A": "100°",
+        "B": "120°",
+        "C": "140°",
+        "D": "160°"
+      },
+      "image": "/questions/mathematics/images/2019/q31.jpg",
+      "answer": "A",
+      "answer_text": "100°",
+      "book_key": "A"
+    },
+    {
+      "number": 32,
+      "question": "Factorize completely: (2x + 2y)(x - y) + (2x - 2y)(x + y)",
+      "options": {
+        "A": "4(x-y)(x+y)",
+        "B": "4(x-y)",
+        "C": "2(x-y)(x+y)",
+        "D": "2(x-y)"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "4(x-y)(x+y)",
+      "book_key": "C",
+      "note": "The expression equals 2(x+y)(x-y) + 2(x-y)(x+y) = 4(x-y)(x+y). The book key is wrong."
+    },
+    {
+      "number": 33,
+      "question": "The interior angles of a polygon are 3x°, 2x°, 4x°, 3x° and 6x°. Find the size of the smallest angle of the polygon.",
+      "options": {
+        "A": "80°",
+        "B": "60°",
+        "C": "40°",
+        "D": "30°"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "60°",
+      "book_key": "C",
+      "note": "18x = 540 gives x = 30, so the smallest angle is 2x = 60°. The book key is wrong."
+    },
+    {
+      "number": 34,
+      "question": "A box contains 2 white and 3 blue identical balls. If two balls are picked at random from the box, one after the other with replacement, what is the probability that they are of different colours?",
+      "options": {
+        "A": "2/3",
+        "B": "3/5",
+        "C": "7/20",
+        "D": "12/25"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "12/25",
+      "book_key": "D"
+    },
+    {
+      "number": 35,
+      "question": "Find the equation of a straight line passing through the point (1, -5) and having gradient of 3/4.",
+      "options": {
+        "A": "3x + 4y - 23 = 0",
+        "B": "3x + 4y + 23 = 0",
+        "C": "3x - 4y + 23 = 0",
+        "D": "3x - 4y - 23 = 0"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "3x - 4y - 23 = 0",
+      "book_key": "B",
+      "note": "y + 5 = (3/4)(x - 1) gives 3x - 4y - 23 = 0. The book key is wrong."
+    },
+    {
+      "number": 36,
+      "question": "The foot of a ladder is 6 m from the base of an electric pole. The top of the ladder rests against the pole at a point 8 m above the ground. How long is the ladder?",
+      "options": {
+        "A": "14 m",
+        "B": "12 m",
+        "C": "10 m",
+        "D": "7 m"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "10 m",
+      "book_key": "C"
+    },
+    {
+      "number": 37,
+      "question": "If tan x = 3/4, 0 < x < 90°, evaluate cos x / (2 sin x).",
+      "options": {
+        "A": "8/3",
+        "B": "3/2",
+        "C": "4/3",
+        "D": "2/3"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "2/3",
+      "book_key": "D"
+    },
+    {
+      "number": 38,
+      "question": "From the top of a vertical cliff 20 m high, a boat at sea can be sighted 75 m away and on the same horizontal position as the foot of the cliff. Calculate, correct to the nearest degree, the angle of depression of the boat from the top of the cliff.",
+      "options": {
+        "A": "56°",
+        "B": "75°",
+        "C": "16°",
+        "D": "15°"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "15°",
+      "book_key": "B",
+      "note": "tan θ = 20/75 gives θ = 14.9° ≈ 15°. The book key is wrong."
+    },
+    {
+      "number": 39,
+      "question": "In the diagram, O is the centre of the circle of radius 18 cm. If <ZXY = 70°, calculate the length of arc ZY. [Take π = 22/7]",
+      "options": {
+        "A": "11 cm",
+        "B": "22 cm",
+        "C": "44 cm",
+        "D": "80 cm"
+      },
+      "image": "/questions/mathematics/images/2019/q39.jpg",
+      "answer": "C",
+      "answer_text": "44 cm",
+      "book_key": "A",
+      "note": "The central angle ZOY = 140°, so the arc = (140/360) × 2π × 18 = 44 cm. The book key is wrong."
+    },
+    {
+      "number": 40,
+      "question": "In the diagram, RT is a tangent to the circle at R, <PQR = 70°, <QRT = 52°, <QSR = y and <PRQ = x. Find the value of y.",
+      "options": {
+        "A": "70°",
+        "B": "60°",
+        "C": "52°",
+        "D": "18°"
+      },
+      "image": "/questions/mathematics/images/2019/q40_41.jpg",
+      "answer": "C",
+      "answer_text": "52°",
+      "book_key": "B",
+      "note": "By the alternate segment theorem, y = <QRT = 52°. The book key is wrong."
+    },
+    {
+      "number": 41,
+      "question": "Using the same diagram as question 40, calculate the value of x (<PRQ).",
+      "options": {
+        "A": "70°",
+        "B": "58°",
+        "C": "55°",
+        "D": "48°"
+      },
+      "image": "/questions/mathematics/images/2019/q40_41.jpg",
+      "answer": "B",
+      "answer_text": "58°",
+      "book_key": "D",
+      "note": "PQRS is cyclic, so <PSR = 180° - 70° = 110°. <PSQ = 110° - 52° = 58°, and x = <PRQ = <PSQ = 58°. The book key is wrong."
+    },
+    {
+      "number": 42,
+      "question": "Calculate the variance of 2, 4, 7, 8 and 9.",
+      "options": {
+        "A": "7.2",
+        "B": "6.8",
+        "C": "3.5",
+        "D": "2.6"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "6.8",
+      "book_key": "B"
+    },
+    {
+      "number": 43,
+      "question": "The fourth term of an Arithmetic progression (A.P) is 37 and the first term is -20. Find the common difference.",
+      "options": {
+        "A": "63",
+        "B": "57",
+        "C": "19",
+        "D": "17"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "19",
+      "book_key": "C"
+    },
+    {
+      "number": 44,
+      "question": "In the diagram, PQ is parallel to RS, <QFG = 105° and <FEG = 50°. Find the value of m.",
+      "options": {
+        "A": "130°",
+        "B": "105°",
+        "C": "75°",
+        "D": "55°"
+      },
+      "image": "/questions/mathematics/images/2019/q44_45.jpg",
+      "answer": "D",
+      "answer_text": "55°",
+      "book_key": "A",
+      "note": "The diagram label reads 150° at F but the stem says 105°, so 105° was used. In triangle EFG, <EFG = 75° and <FEG = 50°, so m = <EGF = 55°. The book key is wrong."
+    },
+    {
+      "number": 45,
+      "question": "Using the same diagram as question 44, find the value of n.",
+      "options": {
+        "A": "40°",
+        "B": "55°",
+        "C": "75°",
+        "D": "130°"
+      },
+      "image": "/questions/mathematics/images/2019/q44_45.jpg",
+      "answer": "C",
+      "answer_text": "75°",
+      "book_key": "C"
+    },
+    {
+      "number": 46,
+      "question": "A box contains 5 red, 6 green and 7 yellow pencils of the same size. What is the probability of picking a green pencil at random?",
+      "options": {
+        "A": "1/6",
+        "B": "1/4",
+        "C": "1/3",
+        "D": "1/2"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "1/3",
+      "book_key": "C"
+    },
+    {
+      "number": 47,
+      "question": "The pie chart represents fruits on display in a grocery shop. If there are 60 oranges on display, how many apples are there?",
+      "options": {
+        "A": "90",
+        "B": "80",
+        "C": "70",
+        "D": "40"
+      },
+      "image": "/questions/mathematics/images/2019/q47.jpg",
+      "answer": "A",
+      "answer_text": "90",
+      "book_key": "B",
+      "note": "Orange = 360 - 60 - 100 - 120 = 80°, so 60 oranges means 0.75 per degree and apples = 120 × 0.75 = 90. The book key is wrong."
+    },
+    {
+      "number": 48,
+      "question": "Scores obtained by some students in a test: 8, 18, 10, 14, 18, 11, 13, 14, 13, 17, 15, 8, 16, 13. Use this information to answer questions 48 to 50.\nFind the mode of the distribution.",
+      "options": {
+        "A": "18",
+        "B": "14",
+        "C": "13",
+        "D": "8"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "13",
+      "book_key": "C"
+    },
+    {
+      "number": 49,
+      "question": "Scores obtained by some students in a test: 8, 18, 10, 14, 18, 11, 13, 14, 13, 17, 15, 8, 16, 13. Use this information to answer questions 48 to 50.\nFind the median score.",
+      "options": {
+        "A": "14.5",
+        "B": "14.0",
+        "C": "13.5",
+        "D": "13.0"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "13.5",
+      "book_key": "D",
+      "note": "Sorted data: the 7th and 8th scores are 13 and 14, so the median is 13.5. The book key is wrong."
+    },
+    {
+      "number": 50,
+      "question": "Scores obtained by some students in a test: 8, 18, 10, 14, 18, 11, 13, 14, 13, 17, 15, 8, 16, 13. Use this information to answer questions 48 to 50.\nHow many students scored above the mean score?",
+      "options": {
+        "A": "10",
+        "B": "9",
+        "C": "8",
+        "D": "7"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "7",
+      "book_key": "D"
+    }
+  ]
+}

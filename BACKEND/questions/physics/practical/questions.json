@@ -1,0 +1,4304 @@
+{
+ "title": "WASSCE Physics – practical, grouped by year",
+ "years": [
+  2023,
+  2022,
+  2021,
+  2020,
+  2019,
+  2018,
+  2017,
+  2016,
+  2015,
+  2014,
+  2013,
+  2012,
+  2011,
+  2010,
+  2009,
+  2008,
+  2007,
+  2006,
+  2005
+ ],
+ "papers": [
+  {
+   "year": 2023,
+   "alternative_a": [
+    {
+     "number": 1,
+     "title": "Metre rule balanced on knife edge (moments)",
+     "apparatus": "A metre rule, two loads P and Q, a knife edge K, a set of masses m and a piece of string.",
+     "question_images": [
+      "images/2023/prac_a_q1_metre_rule_diagram.jpg"
+     ],
+     "procedure": [
+      "(i) With no loads hanging on the metre rule, balance the metre rule horizontally on the knife edge. Record the position G of the knife edge on the balanced metre rule.",
+      "(ii) Suspend P securely at 15 cm from G, and Q securely at 10 cm from G. The positions of G, P and Q should not be altered throughout the experiment.",
+      "(iii) Using a mass, m = 40 g, balance the metre rule horizontally. Measure and record the distance, y, of m from G.",
+      "(iv) Evaluate m^-1.",
+      "(v) Repeat the procedure for m = 50 g, 60 g, 70 g and 80 g. In each case, record the distance, y, and evaluate m^-1.",
+      "(vi) Tabulate the results.",
+      "(vii) Plot a graph with m^-1 as ordinate and y as abscissa.",
+      "(viii) Determine the slope, s, of the graph.",
+      "(ix) Determine the value of mp given that 15 mp = s^-1 + 200.",
+      "(x) From the graph, deduce the mass, m, that would produce a balance distance, y = 27.5 cm.",
+      "(xi) State two precautions taken to ensure good results."
+     ],
+     "parts": [
+      {
+       "label": "(a) results",
+       "question": "Observations and table",
+       "answer": "G = 50.0 cm. Table of M (g), Y (cm), M^-1 (g^-1): 40.0 / 25.5 / 0.025; 50.0 / 22.00 / 0.02; 60.0 / 18.50 / 0.016; 70.0 / 16.00 / 0.014; 80.0 / 14.00 / 0.012.",
+       "answer_images": [
+        "images/2023/prac_ans_q1_graph_minus1_vs_y.jpg"
+       ]
+      },
+      {
+       "label": "(a)(viii)",
+       "question": "Slope s",
+       "answer": "s = delta(m^-1)/delta(y) = (0.033 - 0.010)/(35 - 12) = 0.023/23 = 0.001 g^-1 cm^-1"
+      },
+      {
+       "label": "(a)(ix)",
+       "question": "Determine mp (15 mp = s^-1 + 200)",
+       "answer": "s^-1 = 1/0.001 = 1000 g cm; 15 mp = 1000 + 200 = 1200; mp = 80"
+      },
+      {
+       "label": "(a)(x)",
+       "question": "Balance distance y = 27.5 cm",
+       "answer": "m^-1 = 0.025 g^-1 (i.e. m = 40 g)",
+       "note": "Book states the value read from the graph as 0.025 g^-1."
+      },
+      {
+       "label": "(a)(xi)",
+       "question": "Two precautions",
+       "answer": "Avoided draught; avoided parallax error in taking metre rule readings; repeated readings shown on table (any two)."
+      },
+      {
+       "label": "(b)(i)",
+       "question": "State the two conditions necessary for a body to be in equilibrium.",
+       "answer": "There should be no net force; the net torque acting on the body must be zero."
+      },
+      {
+       "label": "(b)(ii)",
+       "question": "Two forces 4 N and 3 N act at right angles to each other, calculate the equilibrant of the system of forces.",
+       "answer": "Let R be the resultant: R = sqrt(F1^2 + F2^2) = sqrt(3^2 + 4^2) = 5 N. The equilibrant is 5 N opposite to R."
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "title": "Refraction through a rectangular glass block",
+     "apparatus": "A rectangular block, a drawing board, drawing sheets, four optical pins and other necessary materials.",
+     "question_images": [
+      "images/2023/prac_a_q2a_refraction_block.jpg"
+     ],
+     "procedure": [
+      "(i) Measure and record the width of the block.",
+      "(ii) Draw the outline ABCD of the block on a drawing sheet. Mark a point, Q on AB such that AQ = 1.5 cm. Draw the normal RQT as shown in the diagram.",
+      "(iii) Draw a line UQ making an angle i = 10 degrees with the normal RQT.",
+      "(iv) Insert pins P1 and P2 on the line UQ. Look through the side DC of the block and insert two other pins, P3 and P4, which appear to be in a straight line with the images of P1 and P2.",
+      "(v) Remove the block and mark the positions of P3 and P4. Draw a straight line joining P3 and P4 and extend it to meet DC at E.",
+      "(vi) Produce a line UQ to meet DC at the point F. Draw a straight line EQ. Measure and record the angle, r, length, EF = d, and evaluate tan i, tan r and V = (tan i - tan r).",
+      "(vii) Repeat the procedure for i = 20, 30, 40 and 50 degrees. (viii) Using different outlines of the block, in each case, measure and record r, d and evaluate tan i, tan r and V.",
+      "(ix) Tabulate the results.",
+      "(x) Plot a graph with d on the vertical axis and V on the horizontal axis.",
+      "(xi) Determine the slope, s, of the graph. [attach the traces to this booklet]",
+      "(xii) State two precautions taken to ensure good results."
+     ],
+     "parts": [
+      {
+       "label": "(a) results",
+       "question": "Observations (QUESTION 2 table)",
+       "answer": {
+        "columns": [
+         "i",
+         "r",
+         "d",
+         "tan i",
+         "tan r",
+         "V = tan i - tan r"
+        ],
+        "rows": [
+         [
+          "10",
+          "7.5",
+          "1.2 cm",
+          "0.176",
+          "0.132",
+          "0.044"
+         ],
+         [
+          "20",
+          "14.9",
+          "4.0 cm",
+          "0.364",
+          "0.266",
+          "0.098"
+         ],
+         [
+          "30",
+          "22.1",
+          "6.8 cm",
+          "0.577",
+          "0.406",
+          "0.171"
+         ],
+         [
+          "40",
+          "28.9",
+          "9.6 cm",
+          "0.839",
+          "0.552",
+          "0.287"
+         ],
+         [
+          "50",
+          "35.2",
+          "12.4 cm",
+          "1.192",
+          "0.705",
+          "0.487"
+         ]
+        ]
+       },
+       "answer_images": [
+        "images/2023/prac_ans_q2_graph_d_vs_V.jpg"
+       ]
+      },
+      {
+       "label": "(a)(xi)",
+       "question": "Slope m of graph",
+       "answer": "m = delta y / delta x = (11 - 5)/(0.4 - 0.07) = 6/0.33 = 18.18 cm"
+      },
+      {
+       "label": "(a)(xii)",
+       "question": "Two precautions",
+       "answer": "Used well sharpened pencil / neat traces; parallax error avoided in taking readings with protractor / ruler; repeated readings shown on table; pins separated at about 5 cm apart; cleaned surface of the prism (any two)."
+      },
+      {
+       "label": "(b)(i)",
+       "question": "State the condition for the occurrence of total internal reflection at air-glass interface.",
+       "answer": "Light must travel from glass to air (book prints 'glass to prism'); the angle of incidence (in glass) must be greater than the critical angle (of glass).",
+       "note": "Book text reads 'from glass to prism'; physically it should be glass to air."
+      },
+      {
+       "label": "(b)(ii)",
+       "question": "State Snell's law.",
+       "answer": "Snell's law states that the ratio of the sine of the angle of incidence to the sine of refraction is constant for a given pair of media."
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "title": "Voltmeter-ammeter-rheostat circuit (internal resistance / emf)",
+     "apparatus": "A rheostat, an ammeter, a voltmeter, 1 ohm standard resistor, a key, a source of electricity of e.m.f. E and connecting wires.",
+     "question_images": [
+      "images/2023/prac_a_q3a_voltmeter_circuit.jpg"
+     ],
+     "procedure": [
+      "(i) Use the electrical components provided to connect the circuit as shown in the diagram leaving the circuit open.",
+      "(ii) Connect the voltmeter to the terminals of the battery and record the voltmeter reading Vo.",
+      "(iii) Close the key and adjust the rheostat so that the ammeter reads I = 0.3 A. Record the corresponding voltmeter reading, V.",
+      "(iv) Evaluate I^-1 and G = V/I.",
+      "(v) Repeat the experiment for four other values of I = 0.5 A, 0.7 A, 0.9 A and 1.1 A. In each case, record the corresponding value of V, and evaluate I^-1 and G.",
+      "(vi) Tabulate the results.",
+      "(vii) Plot a graph with I^-1 on the vertical axis and G on the horizontal axis.",
+      "(viii) Determine the slope, s, of the graph.",
+      "(ix) Using the graph, determine the value of V for G = 2.5.",
+      "(x) State two precautions taken to ensure good results."
+     ],
+     "parts": [
+      {
+       "label": "(a) results",
+       "question": "Observations (Vo = 2.00 V)",
+       "answer": {
+        "columns": [
+         "I (A)",
+         "V (V)",
+         "I^-1 (A^-1)",
+         "G = V/I (V/A)"
+        ],
+        "rows": [
+         [
+          "0.30",
+          "1.70",
+          "3.333",
+          "5.667"
+         ],
+         [
+          "0.50",
+          "1.50",
+          "2.000",
+          "3.000"
+         ],
+         [
+          "0.70",
+          "1.30",
+          "1.429",
+          "1.857"
+         ],
+         [
+          "0.90",
+          "1.10",
+          "1.111",
+          "1.222"
+         ],
+         [
+          "1.10",
+          "0.90",
+          "0.909",
+          "0.818"
+         ]
+        ]
+       },
+       "answer_images": [
+        "images/2023/prac_ans_q3_graph_Iinv_vs_G.jpg"
+       ],
+       "note": "Last I value prints as 0.10 in the book; 1.10 A matches the question and the computed I^-1 and G."
+      },
+      {
+       "label": "(a)(viii)",
+       "question": "Slope s",
+       "answer": "s = delta(I^-1)/delta(G) = (3.15 - 1.50)/(5.40 - 2.07) = 1.65/3.33 = 0.49 V^-1"
+      },
+      {
+       "label": "(a)(ix)",
+       "question": "V for G = 2.5",
+       "answer": "V = 1.75 V (read from the graph)"
+      },
+      {
+       "label": "(a)(x)",
+       "question": "Two precautions",
+       "answer": "Ensured clean terminals; ensured tight terminals / connections; opened key when readings are not being taken; repeated readings shown on table (any two)."
+      },
+      {
+       "label": "(b)(i)",
+       "question": "A battery of emf 4.5 V has a voltmeter connected to its terminals. If the combination is connected in series with a standard resistor and a key, it is observed that the voltmeter reading is less than 4.5 V when the key is closed. Explain the observation.",
+       "answer": "Part of the emf is used up within itself (the internal resistance of the battery), so the terminal voltage is less than 4.5 V when current flows (V = E - Ir)."
+      },
+      {
+       "label": "(b)(ii)",
+       "question": "An electric device draws 0.50 A in a 120 V circuit. Calculate the cost of using the device for 24 hours if the rate is $0.25 per kWh.",
+       "answer": "Power of device = IV = 0.5 x 120 = 60 W = 0.06 kW. Energy consumed in 24 hours, E = 0.06 x 24 kWh = 1.44 kWh. Cost of consumption = 1.44 x $0.25 = $0.36."
+      }
+     ]
+    }
+   ],
+   "alternative_b": [
+    {
+     "number": 1,
+     "title": "Depression of a loaded beam on knife edges",
+     "apparatus": "Two knife edges of equal height, a set of masses, a short piece of string with a loop at each end, a metre rule and a half-metre rule.",
+     "question_images": [
+      "images/2023/prac_b_q1_knife_edge_beam.jpg"
+     ],
+     "procedure": [
+      "(i) Slide the loop of strings onto the metre rule and place it symmetrically on the two knife edges, P and Q, as shown in Fig. 1a. Do not change the positions of P and Q throughout the experiment.",
+      "(ii) Measure and record the height, Y, of C above the surface of the bench as shown in Fig. 1a.",
+      "(iii) Use the loop of string to hang a mass, m = 50 g at C. Measure the new height, y, as shown in Fig. 1b.",
+      "(iv) Evaluate the depression, d = (Y - y) of C.",
+      "(v) Evaluate log d and log m.",
+      "(vi) Repeat the procedure for four other masses, m = 100 g, 150 g, 200 g and 250 g. In each case, measure y and evaluate d = (Y - y), log d and log m.",
+      "(vii) Tabulate the results.",
+      "(viii) Plot a graph with log d as ordinate and log m as abscissa.",
+      "(ix) Determine the slope, s, of the graph.",
+      "(x) Given a mass, m = 170 g, use the graph to determine the value of y.",
+      "(xi) State two precautions taken to ensure good results."
+     ],
+     "parts": [
+      {
+       "label": "(a)(xi)",
+       "question": "State two precautions taken to ensure good results.",
+       "answer": "Shielded apparatus from wind / switched off fans / avoided draught; avoided parallax error in taking readings on metre rule; repeated readings shown on table; suspended mass should be stable before taking readings (any two)."
+      },
+      {
+       "label": "(b)(i)",
+       "question": "Define the term elasticity.",
+       "answer": "Elasticity is the ability of a deformed body to return to its original shape and size when the force causing the deformation is no longer present or removed."
+      },
+      {
+       "label": "(b)(ii)",
+       "question": "A piece of wood 1.5 m long has cross-sectional area of 2.0 x 10^-5 m^2 with one end of the wood fixed to a wall. Calculate the force required to produce a depression of 2.5 x 10^-2 m. [Young's modulus of wood = 1.1 x 10^10 N/m^2]",
+       "answer": "Young's modulus E = (F/A)/(e/L), so F = EAe/L = (1.1 x 10^10 x 2.0 x 10^-5 x 0.025)/1.5 = 3666.7 N."
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "title": "Specific heat capacity of a metal block (method of mixtures)",
+     "apparatus": "A lagged calorimeter with a stirrer, a metal block, a measuring cylinder, a thermometer, a retort stand, clamp and other materials.",
+     "question_images": [
+      "images/2023/prac_b_q2a_calorimeter.jpg"
+     ],
+     "procedure": [
+      "(i) Measure a volume, v = 50.0 cm^3 of cold water into the calorimeter, assuming the density of water is 1 g/cm^3, determine the mass, Mw of cold water in the calorimeter.",
+      "(ii) Measure and record the temperature theta_i of the cold water in the calorimeter.",
+      "(iii) Place the metal block in the beaker and pour sufficient water to cover the metal in it. Heat the water to boil for at least two minutes.",
+      "(iv) Quickly transfer the heated metal into the calorimeter. Stir quickly and record the highest temperature, theta_f, of the mixture.",
+      "(v) Evaluate (theta_f - theta_i), (100 - theta_i) and R = (100 - theta_f)/(theta_f - theta_i).",
+      "(vi) Repeat the procedure for four other volumes, v = 100.0, 120.0, 150.0 and 200.0 cm^3. In each case, record Mw, theta_i, theta_f, (theta_f - theta_i), (100 - theta_f) and R.",
+      "(vii) Tabulate the results.",
+      "(viii) Plot a graph with R as ordinate and Mw as abscissa.",
+      "(ix) Determine the slope, s, of the graph.",
+      "(x) Calculate the value of Cb in the equation s = 4.2/(mb Cb).",
+      "(xi) Using the graph, deduce theta_f when Mw = 55 g.",
+      "(xii) State two precautions taken to ensure good results."
+     ],
+     "parts": [
+      {
+       "label": "(a)(xii)",
+       "question": "State two precautions taken to ensure good results.",
+       "answer": "Clamped thermometer clearly; avoided splashing of water; repeated readings shown on table; avoided parallax error when taking readings on the thermometer (any two)."
+      },
+      {
+       "label": "(b)(i)",
+       "question": "Explain the statement the specific heat capacity of copper is 385 J/kg/K.",
+       "answer": "The specific heat capacity of copper is 385 J/kg/K means that 385 J of thermal energy is needed to increase the temperature of 1 kg of copper by 1 degree C (1 K)."
+      },
+      {
+       "label": "(b)(ii)",
+       "question": "A copper ball at 25 C is placed in a vessel of water boiling at 100 C until equilibrium is attained. If the mass of the ball is 500 g, calculate the thermal energy absorbed by the ball. [Specific heat capacity of copper = 385 J/kg/K]",
+       "answer": "When equilibrium is reached, the temperature of the ball is 100 C. Thermal energy absorbed = mc(100 - 25) = (500/1000) x 385 x 75 = 14437.5 J = 14.44 kJ."
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "title": "Potentiometer wire (balance lengths)",
+     "apparatus": "A source of electricity of emf E, a centre-zero galvanometer, a meter rule, a key K, a potentiometer wire AD, a standing resistor R = 5 ohm, a crocodile clip C, a bare resistance wire W, a jockey J and connecting wires.",
+     "question_images": [
+      "images/2023/prac_b_q3a_potentiometer.jpg"
+     ],
+     "procedure": [
+      "(i) Using the electrical components provided, connect the circuit as shown in the diagram leaving the circuit open.",
+      "(ii) Connect the crocodile clip at a point, F, on the resistance wire such that AF = Lw = 20.0 cm.",
+      "(iii) Close the circuit and use the jockey to determine the balance point, B.",
+      "(iv) Record the balance lengths, AB = y1, and BD = y2.",
+      "(v) Evaluate P = y1/y2 and Q = Lw/R.",
+      "(vi) Repeat the procedure for four other values of Lw = 40.0 cm, 60.0 cm, 80.0 cm and 100.0 cm. In each case, record y1, y2 and evaluate P and Q.",
+      "(vii) Tabulate the results.",
+      "(viii) Plot a graph with P on the vertical axis and Q on the horizontal axis.",
+      "(ix) Calculate the slope, s, of the graph.",
+      "(x) What is the significance of the slope?",
+      "(xi) State two precautions taken to ensure good results."
+     ],
+     "parts": [
+      {
+       "label": "(b)(i)",
+       "question": "Two standard resistors A and B have resistances RA and RB respectively such that RA > RB, using the same axes of a graph, show the relationship between the voltage and current for A and B.",
+       "answer": "Graph of V (vertical) against I (horizontal): two straight lines through the origin; the line for resistor A (larger resistance) is steeper than the line for resistor B (see page_10.jpg)."
+      },
+      {
+       "label": "(b)(ii)",
+       "question": "The diagram above is a potential divider circuit (E = 40 V, 5 ohm in series with 10 ohm, voltmeter Vo across the 10 ohm). I. Determine the value of Vo, leaving your answer as a fraction. II. Determine the ratio of the output voltage to input voltage.",
+       "answer": "I. Output voltage Vo = 10/15 x 40 = 80/3 V. II. Output voltage : input voltage = 80/3 : 40 = 2 : 3.",
+       "question_images": [
+        "images/2023/prac_b_q3b_potential_divider.jpg"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "alternative_a": [
+    {
+     "number": 1,
+     "title": "Metre rule balanced on a knife edge (moments)",
+     "apparatus": "A metre rule, a weight hanger, slotted masses, M, a piece of string, a weighing balance and a knife edge.",
+     "question_images": [
+      "images/2022/prac_a_q1_metre_rule_knife_edge.jpg"
+     ],
+     "procedure": [
+      "(i) Using the weighing balance, determine and record the mass Mo, of the unloaded metre rule.",
+      "(ii) Determine and record the mass, m, of the weight hanger.",
+      "(iii) Suspend the metre rule horizontally on the knife edge. Adjust the knife edge to a point G on the metre rule where it balances horizontally.",
+      "(iv) Record the distance, d = AG.",
+      "(v) Suspend the weight hanger securely at a point, P, on the metre rule such that AP = 5 cm. Keep the hanger at this point throughout the experiment.",
+      "(vi) Add a mass, M = 20 g to the hanger, adjust the knife edge to a point K on the metre rule such that it balances horizontally as shown in the diagram above.",
+      "(vii) Determine and record the distance z = AK. Record M and evaluate y = (z - 5), x = (d - z) and v = x/y.",
+      "(viii) Repeat the experiment for M = 40 g, 60 g, 80 g and 100 g. In each case, evaluate y, x and v.",
+      "(x) Tabulate the results.",
+      "(xi) Plot a graph with M on the vertical axis and v on the horizontal axis, starting both axes from the origin (0,0).",
+      "(xii) Determine the slope, s, of the graph.",
+      "(xiii) Determine the intercept, c, on the vertical axis.",
+      "(xiv) State two precautions taken to ensure accurate results."
+     ],
+     "parts": [
+      {
+       "label": "(a) results",
+       "question": "Observations",
+       "answer": "Mo = 112.4 g; m = 20.4 g; d = AG = 50.1 cm. Table: M(g), Z1, Z2, Z, y = (z-5), x = (d-z), v = x/y: 20.0 / 38.1 / 38.1 / 38.10 / 33.10 / 12.00 / 0.36; 40.0 / 34.3 / 34.2 / 34.25 / 29.25 / 15.85 / 0.54; 60.0 / 31.3 / 31.3 / 31.30 / 26.30 / 18.80 / 0.71; 80.0 / 28.8 / 28.7 / 28.75 / 23.75 / 21.35 / 0.89; 100.0 / 26.8 / 26.8 / 26.80 / 21.80 / 23.30 / 1.07.",
+       "answer_images": [
+        "images/2022/prac_ans_q1_graph_M_vs_v.jpg"
+       ],
+       "note": "Graph scales: y-axis 2 cm = 10 units; x-axis 2 cm = 0.15 units. Book prints Z for 80 g as 28.78; mean of 28.8 and 28.7 is 28.75."
+      },
+      {
+       "label": "(a)(xii)",
+       "question": "Slope",
+       "answer": "s = delta M / delta v = (80 - 20)/(0.89 - 0.36) = 60/0.53 = 113.2075 = 113.21"
+      },
+      {
+       "label": "(a)(xiii)",
+       "question": "Intercept c",
+       "answer": "C = -18"
+      },
+      {
+       "label": "(a)(xiv)",
+       "question": "Two precautions",
+       "answer": "Shielded apparatus from wind / fans / avoided draught; avoided parallax error in taking readings on metre rule; avoided / noted / corrected zero error on metre rule; repeated readings shown on table; ensured the mass did not touch / rest on the table (any two)."
+      },
+      {
+       "label": "(b)(i)",
+       "question": "Under what condition is an object said to be in stable equilibrium?",
+       "answer": "The algebraic sum of all external forces on the object is zero. OR the algebraic sum of all external torques from the external forces acting on the object is zero. OR the sum of clockwise moments about a point in the object is equal to the sum of anticlockwise moments about the same point. OR the algebraic sum of all moments about a point on the object is zero.",
+       "note": "Book answer lists conditions for equilibrium in general."
+      },
+      {
+       "label": "(b)(ii)",
+       "question": "A uniform beam of weight 50 N has a body of weight 100 N hung at one end of it. If the beam is 12 m long, determine the distance of a support from the 100 N body for it to balance horizontally.",
+       "answer": "Let the distance be y: 100y = 50(6 - y); 100y = 300 - 50y; 150y = 300; y = 2 m."
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "title": "Loaded boiling tube floating in water (Archimedes / flotation)",
+     "apparatus": "A loaded boiling tube with a centimeter scale fixed inside it, a transparent vessel filled with water, standard masses 2 g, 5 g, and 10 g and a slide vernier caliper.",
+     "question_images": [
+      "images/2022/prac_a_q2_boiling_tube_in_water.jpg"
+     ],
+     "procedure": [
+      "(i) Use the slide vernier caliper to measure and record the external diameter, D, of the boiling tube.",
+      "(ii) Evaluate A = 0.25 pi D^2, where pi = 3.14.",
+      "(iii) Place the loaded boiling tube gently in the water in the transparent vessel such that it floats vertically.",
+      "(iv) Read and record the depth of immersion, yo, from the zero mark of the scale fixed inside the boiling tube.",
+      "(v) Add a mass, m = 2 g, to the boiling tube. Read and record the new depth of immersion, y, from the zero mark of the scale.",
+      "(vi) Evaluate h = (y - yo), log h and log m.",
+      "(vii) Repeat the experiment for four other values of m = 5 g, 7 g, 10 g and 12 g. In each case, record y and evaluate h, log h and log m.",
+      "(viii) Tabulate the results.",
+      "(ix) Plot a graph with log m on the vertical axis and log h on the horizontal axis starting both axes from the origin (0,0).",
+      "(x) Determine the slope, s, of the graph.",
+      "(xi) Determine the intercept, c, on the vertical axis.",
+      "(xii) Given that log(AP) = c, calculate P.",
+      "(xiii) State two precautions taken to ensure accurate results."
+     ],
+     "parts": [
+      {
+       "label": "(a) results",
+       "question": "Observations",
+       "answer": "D = 2.7 cm; A = 0.25 x 3.14 x 2.7^2 = 5.7 cm^2; yo = 9.90 cm. Table (m g, y cm, h = y - yo cm, log h, log m): 2.00 / 11.40 / 1.500 / 0.1761 / 0.3010; 5.00 / 11.90 / 2.000 / 0.3010 / 0.6990; 7.00 / 12.30 / 2.400 / 0.3802 / 0.8451; 10.00 / 12.80 / 2.900 / 0.4624 / 1.0000; 12.00 / 13.20 / 3.300 / 0.5185 / 1.0792.",
+       "answer_images": [
+        "images/2022/prac_ans_q2_graph_logm_vs_logh.jpg"
+       ],
+       "note": "Graph scale 2 cm = 0.1 unit on both axes."
+      },
+      {
+       "label": "(a)(x)",
+       "question": "Slope",
+       "answer": "s = (y2 - y1)/(x2 - x1) = (1.0000 - 0.3100)/(0.4624 - 0.1000) = 0.6900/0.3624 = 1.9040, so s = 1.9"
+      },
+      {
+       "label": "(a)(xi)",
+       "question": "Intercept c",
+       "answer": "c = 0.125"
+      },
+      {
+       "label": "(a)(xii)",
+       "question": "Calculate P (log(AP) = c)",
+       "answer": "log(AP) = 0.125; A = 5.7 cm^2; log(5.7 p) = 0.125; 5.7 p = antilog(0.125) = 1.3335; p = 1.3335/5.7 = 0.2339, p = 0.2 cm^-2."
+      },
+      {
+       "label": "(a)(xiii)",
+       "question": "Two precautions",
+       "answer": "1. I avoided error due to parallax in reading my vernier calipers and the scale on my loaded boiling tube. 2. I ensured the loaded test tube stood vertically when placed gently inside the water."
+      },
+      {
+       "label": "(b)(i)",
+       "question": "State in full the law on which the experiment in 2(a) is based.",
+       "answer": "The experiment is based on Archimedes principle (law of flotation) which states that if a body is totally or partially immersed in a fluid, it experiences loss in weight which is equal to the weight of the fluid displaced, i.e. upthrust."
+      },
+      {
+       "label": "(b)(ii)",
+       "question": "A uniform cylindrical rod is 0.63 m long and it has a cross-sectional area of 0.1 m^2. Calculate the depth of immersion of the rod if it floats vertically in a liquid of relative density 1.26. [density of rod = 720 kg/m^3, g = 10 m/s^2]",
+       "answer": "Density of liquid = 1.26 x 1000 = 1260 kg/m^3. Percentage of rod immersed = (density of solid/density of liquid) x 100% = 720/1260 x 100% = 57.1%. Depth of immersion = 57.1/100 x 0.63 = 0.36 m."
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "title": "Potentiometer wire and ammeter (emf / internal resistance)",
+     "apparatus": "A battery of emf, E, a standard resistor, R, of resistance 2 ohm, a key, K, a potentiometer, UV, an ammeter, A, a jockey, J, and some connecting wires.",
+     "question_images": [
+      "images/2022/prac_a_q3_potentiometer_circuit.jpg"
+     ],
+     "procedure": [
+      "(i) Measure and record the emf, E, of the battery.",
+      "(ii) Set up the circuit as shown in the diagram above with the key open.",
+      "(iii) Place the jockey at the point, U, of the potentiometer wire. Close the key and record the reading, i, of the ammeter.",
+      "(iv) Place the jockey at a point on the potentiometer wire UV such that d = UT = 30.0 cm.",
+      "(v) Close the circuit, read and record the current, I, on the ammeter.",
+      "(vi) Evaluate I^-1.",
+      "(vii) Repeat the experiment for four other values of d = 40.0 cm, 50.0 cm, 60.0 cm and 70.0 cm. In each case, record I and evaluate I^-1.",
+      "(viii) Tabulate the results.",
+      "(ix) Plot a graph with d on the vertical axis and I^-1 on the horizontal axis starting both axes from the origin (0,0).",
+      "(x) Determine the slope, s, of the graph.",
+      "(xi) From the graph, determine the value Io of I when d = 0.",
+      "(xii) Given that E/delta = S, calculate delta.",
+      "(xiii) State two precautions taken to ensure accurate results."
+     ],
+     "parts": [
+      {
+       "label": "(a) results",
+       "question": "Observations",
+       "answer": "E = 3.0 V; i = 10 VA (as printed). Table: d (cm), I (A), I^-1 (A^-1): 30.0 / 0.50 / 2.000; 40.0 / 0.45 / 2.220; 50.0 / 0.40 / 2.500; 60.0 / 0.35 / 2.857; 70.0 / 0.30 / 3.333.",
+       "answer_images": [
+        "images/2022/prac_ans_q3_graph_d_vs_Iinv.jpg"
+       ],
+       "note": "Graph scales: y-axis 2 cm = 10 units; x-axis 2 cm = 0.5 units. The value printed for i is unclear."
+      },
+      {
+       "label": "(a)(x)",
+       "question": "Slope",
+       "answer": "s = delta d/delta I^-1 = (60 - 40)/(2.857 - 2.220) = 20/0.637 = 31.3971 = 31.40"
+      },
+      {
+       "label": "(a)(xi)",
+       "question": "Io when d = 0",
+       "answer": "See graph (value not written out in the book)."
+      },
+      {
+       "label": "(a)(xii)",
+       "question": "Calculate delta (E/delta = S)",
+       "answer": "E/delta = s; E = 3.0 V; S = 31.40; delta = E/S = 3.0/31.40 = 0.0955"
+      },
+      {
+       "label": "(a)(xiii)",
+       "question": "Two precautions",
+       "answer": "Ensured clean terminals; ensured tight terminals / connections; noted / corrected zero error on ammeter; avoided parallax error when taking readings from ammeter; repeated readings shown on table (any two)."
+      },
+      {
+       "label": "(b)(i)",
+       "question": "Write down the equation that connects the resistance, R, of a wire and the factors on which it depends. State the meaning of each of the symbols.",
+       "answer": "R = rho L / A, where rho = resistivity of the material of the wire, L = length of wire, A = cross-sectional area."
+      },
+      {
+       "label": "(b)(ii)",
+       "question": "An electric fan draws a current of 0.75 A in a 240 V circuit. Calculate the cost of using the fan for 10 hours if the utility rate is $0.50 per kWh.",
+       "answer": "P = IV = 240 x 0.75/1000 = 0.18 kW. Energy consumed in 10 hrs = 0.18 x 10 = 1.8 kWh. Cost = 1.8 x 0.5 = $0.9. OR cost = P x cost x time/1000 = 0.75 x 240 x 10 x 0.5/1000 = $0.9."
+      }
+     ]
+    }
+   ],
+   "alternative_b": []
+  },
+  {
+   "year": 2021,
+   "paper": "Practical – Alternative A",
+   "alternative_a": [
+    {
+     "number": 1,
+     "title": "mechanics (centre of gravity / oscillations of a suspended metre rule)",
+     "question_images": [
+      "images/2021/practical/q1_metre_rule_setup.jpg"
+     ],
+     "question": {
+      "a": "You are provided with a set of masses, a metre rule, a thread, two retort stands and clamps, a stop watch, a knife edge and split corks. Carry out the following instructions using the diagram as a guide. (i) Determine the centre of gravity, C, of the metre rule using the knife edge. (ii) Read and record the mass, M, of the metre rule written on the reverse side of it. (iii) Suspend the metre rule by means of two parallel threads of equal length, h = 70 cm with one at the 10 cm mark and the other at the 90 cm mark of the metre rule. (iv) Attach a mass m = 30 g firmly to the metre rule at C. Ensure that the graduated face of the metre rule is facing upwards and that d = 80 cm throughout the experiment. (v) Set the metre rule into small angular oscillations about the vertical axis through its centre of gravity by displacing its ends in opposite directions. (vi) Determine the time, t, for 20 oscillations and evaluate the period T, T² and T⁻². (vii) Repeat the procedure for four other values of m = 40 g, 50 g, 60 g and 70 g. In each case, determine t and evaluate T, T², and T⁻². (viii) Plot a graph of T⁻² on the vertical axis and m on the horizontal axis. (ix) Determine the slope, s, of the graph. (x) Evaluate Q = 0.68/s. (xi) State two precautions taken to ensure accurate results.",
+      "b": "(i) Give two examples of simple harmonic motion other than the motion of a simple pendulum. (ii) Explain the term centre of gravity of a body."
+     },
+     "answer": {
+      "mass_of_metre_rule_g": 186.6,
+      "table": {
+       "columns": [
+        "S/N",
+        "M (g)",
+        "t (s)",
+        "T = t/20 (s)",
+        "T² (s²)",
+        "T⁻² (s⁻²)"
+       ],
+       "rows": [
+        [
+         1,
+         20.0,
+         30.0,
+         1.5,
+         2.25,
+         0.444
+        ],
+        [
+         2,
+         30.0,
+         32.0,
+         1.6,
+         2.56,
+         0.391
+        ],
+        [
+         3,
+         50.0,
+         35.0,
+         1.75,
+         3.063,
+         0.327
+        ],
+        [
+         4,
+         70.0,
+         37.0,
+         1.85,
+         3.423,
+         0.292
+        ],
+        [
+         5,
+         100.0,
+         40.0,
+         2.0,
+         4.0,
+         0.25
+        ]
+       ],
+       "note": "Masses are as printed in the answer table (differ from 40–70 g in the question text)."
+      },
+      "graph": {
+       "title": "Graph of T⁻² (s⁻²) against mass (g)",
+       "scale": "4 cm represents 0.1 unit on T⁻² axis; 2 cm represents 10 units on M(g) axis"
+      },
+      "slope": {
+       "working": "(T₂⁻² − T₁⁻²)/(M₂ − M₁) = (0.25 − 0.44)/(84 − 20) = −0.19/64",
+       "result": "−0.003 g s⁻²",
+       "Q_completed": {
+        "completed_by_assistant": true,
+        "status": "Completed by assistant (not printed in the book's answer pages).",
+        "working": "Q = 0.68 / s = 0.68 / (−0.003)",
+        "result": "Q ≈ −2.3 × 10² (about −227) in the units of 1/s",
+        "note": "The graph gives a negative slope; using the unrounded slope −0.19/64 = −0.00297 gives Q ≈ −229."
+       }
+      },
+      "precautions": [
+       "Avoided parallax error in reading my metre rule.",
+       "Ensured that support was rigid."
+      ],
+      "b_printed": {
+       "period_definition": "Period of an oscillatory motion is the time taken to complete one oscillation.",
+       "mass_vs_weight": [
+        "Mass is measured in kg while weight is measured in Newton.",
+        "Mass is a fundamental quantity while weight is a derived quantity."
+       ],
+       "note": "These printed items (period, mass vs weight) answer a different version of part (b). The questions asked on the question page are answered in 'b_completed'."
+      },
+      "note": "The printed (b) answers (period; mass vs weight) do not match the (b) questions on the question page.",
+      "generated_answers": {
+       "source": "GENERATED – not printed in the book",
+       "a_x_Q": "Q = 0.68/s = 0.68/(−0.003) ≈ −227 (sign follows the negative slope of the printed graph)",
+       "b_i": [
+        "Mass oscillating on a spring",
+        "Vibration of a tuning-fork prong",
+        "Oscillation of liquid in a U-tube",
+        "A ball rolling in a curved bowl"
+       ],
+       "b_ii": "The centre of gravity of a body is the point through which the whole weight of the body appears to act, whatever the orientation of the body."
+      },
+      "b_completed": {
+       "completed_by_assistant": true,
+       "status": "Completed by assistant (not printed in the book's answer pages).",
+       "i": [
+        "A mass oscillating on a helical spring (vertical or horizontal).",
+        "A loaded test tube / cork floating and bobbing up and down in a liquid.",
+        "Liquid oscillating in a U-tube.",
+        "Prongs of a vibrating tuning fork.",
+        "Also acceptable: a vibrating string/guitar string, a ball rolling in a curved bowl (small oscillations)."
+       ],
+       "ii": "The centre of gravity of a body is the point through which the whole weight of the body appears to act (the point of application of the resultant weight), whatever the orientation of the body."
+      }
+     },
+     "answer_images": [
+      "images/2021/practical/ans1_table.jpg",
+      "images/2021/practical/ans1_graph_T-2_vs_mass.jpg",
+      "images/2021/practical/ans1_slope_calculation.jpg"
+     ]
+    },
+    {
+     "number": 2,
+     "title": "optics (converging lens, ray box)",
+     "question_images": [
+      "images/2021/practical/q2_ray_box_setup.jpg"
+     ],
+     "question": {
+      "a": "You have been provided with a ray box, a converging lens, a lens holder, a screen, a metre rule, and half-metre rule. Use the diagram as a guide to perform the experiment. (i) Determine the approximate focal length f, of the lens by focusing a distant object on the screen. (ii) Place the ray box and the screen such that the distance between the illuminated cross-wire and the screen is D = 150 cm. (iii) Place the lens at a position L₁ where a sharp image of the cross-wire is obtained on the screen. Note L₁. (iv) Move the lens to a position L₂ to obtain another sharp image of the cross-wire on the screen. Note L₂. (v) Measure the distance, d, between L₁ and L₂. (vi) Evaluate D², d² and D² − d². (vii) Repeat the procedure for four other values of D = 130 cm, 100 cm, 90 cm and 80 cm. In each case, evaluate D², d² and D² − d². (viii) Tabulate the results. (ix) Plot a graph with D² − d² on the vertical axis and D on the horizontal axis. (x) Determine the slope, s, of the graph. (xi) Evaluate k = s/4. (xii) State two precautions taken to ensure accurate results.",
+      "b": "(i) Distinguish between a virtual image and a real image. (ii) With the aid of a ray diagram, explain how a converging lens produces a virtual image."
+     },
+     "answer": {
+      "focal_length_F_cm": 15.6,
+      "table": {
+       "columns": [
+        "S/N",
+        "D (cm)",
+        "d (cm)",
+        "D⁻¹ (cm⁻¹)",
+        "D² (cm²)",
+        "d² (cm²)",
+        "d²/D²"
+       ],
+       "rows": [
+        [
+         1,
+         39.4,
+         32.1,
+         0.0254,
+         1552.36,
+         1030.41,
+         0.6638
+        ],
+        [
+         2,
+         35.1,
+         28.0,
+         0.0285,
+         1232.01,
+         784.0,
+         0.6363
+        ],
+        [
+         3,
+         31.0,
+         24.2,
+         0.0323,
+         961.0,
+         585.64,
+         0.6094
+        ],
+        [
+         4,
+         27.7,
+         20.1,
+         0.0361,
+         767.29,
+         404.01,
+         0.5265
+        ],
+        [
+         5,
+         23.2,
+         15.9,
+         0.0431,
+         538.24,
+         252.81,
+         0.4697
+        ]
+       ],
+       "note": "Row 3 last value printed as '0.60.94' in source (read as 0.6094)."
+      },
+      "graph": {
+       "title": "Graph of d²/D² against D⁻¹ (cm⁻¹)",
+       "scale": "4 cm represents 0.1 unit on d²/D² axis; 4 cm represents 0.01 unit on D⁻¹ axis"
+      },
+      "slope": {
+       "working": "Δ(d²/D²)/Δ(D⁻¹) = (0.4697 − 0.6638)/(0.0431 − 0.0254) = −0.1941/0.0177",
+       "S": -10.97,
+       "K": "K = S/4 = 2.74",
+       "note": "Source prints denominator as 0.431 − 0.0254; value used is 0.0177."
+      },
+      "precautions": [
+       "Lens was placed vertically on the lens holder.",
+       "Avoided zero error in reading my metre rule."
+      ],
+      "b_i": [
+       "Real image is formed on the screen while virtual image cannot be found on the screen.",
+       "Real images are inverted while virtual images are erect."
+      ],
+      "generated_answers": {
+       "source": "GENERATED – not printed in the book",
+       "b_ii": "Place the object between the lens and its principal focus (u < f). Rays from the object diverge after refraction and appear to come from a point behind the object on the same side of the lens. The image is virtual, upright, magnified and on the same side as the object (see ray diagram image)."
+      }
+     },
+     "answer_images": [
+      "images/2021/practical/ans2_table.jpg",
+      "images/2021/practical/ans2_graph_d2D2_vs_Dinv.jpg",
+      "images/2021/practical/ans2_slope_calculation.jpg",
+      "images/2021/practical/ans2_virtual_image_ray_diagram.jpg"
+     ]
+    },
+    {
+     "number": 3,
+     "title": "electricity (e.m.f. and internal resistance / resistivity)",
+     "question_images": [
+      "images/2021/practical/q3_circuit.jpg"
+     ],
+     "question": {
+      "a": "You are provided with a battery, an ammeter, a voltmeter, a resistance box, a key and connecting wires. (i) Set up circuit as shown in the diagram above. (ii) With the key opened, measure and record the e.m.f. E₀ of the battery. (iii) With the key closed, select the resistance R = 1 Ω on the resistance box. Read and record the current, I. (iv) Evaluate I⁻¹. (v) Repeat the procedure for five other values of R = 2 Ω, 3 Ω, 4 Ω, 5 Ω, and 6 Ω. In each case, record I and evaluate I⁻¹. (vi) Tabulate the results. (vii) Plot a graph with R on the vertical axis and I⁻¹ on the horizontal axis. (viii) Determine the slope, s, of the graph. (ix) Determine the intercept, c, on the vertical axis. (x) State two precautions taken to ensure accurate results.",
+      "b": "(i) Define potential difference in an electric field. (ii) A piece of resistance wire of diameter 0.2 mm and length 25 cm has a resistance of 7 Ω. Calculate the resistivity of the wire. [π = 22/7]"
+     },
+     "answer": {
+      "V_volts": 2.89,
+      "table": {
+       "columns": [
+        "S/N",
+        "d (cm)",
+        "I (A)",
+        "I⁻¹ (A⁻¹)"
+       ],
+       "rows": [
+        [
+         1,
+         80.0,
+         0.3,
+         3.333
+        ],
+        [
+         2,
+         70.0,
+         0.35,
+         2.857
+        ],
+        [
+         3,
+         50.0,
+         0.43,
+         2.326
+        ],
+        [
+         4,
+         40.0,
+         0.49,
+         2.041
+        ],
+        [
+         5,
+         30.0,
+         0.53,
+         1.887
+        ]
+       ],
+       "note": "Column is headed I⁻² (A⁻²) in the source but values are 1/I."
+      },
+      "graph": {
+       "title": "Graph of d (cm) against I⁻¹ (A⁻¹)",
+       "scale": "4 cm represents 10 units on d axis; 4 cm represents 1 unit on I⁻¹ axis"
+      },
+      "slope": {
+       "working": "(d₂ − d₁)/(I₂⁻¹ − I₁⁻¹) = (80 − 30)/(3.333 − 1.5) = 50/1.833",
+       "result": "27.2 cm A⁻¹"
+      },
+      "precautions": [
+       "Avoided error due to parallax in reading my ammeter.",
+       "Ensured key was opened when reading was not taken."
+      ],
+      "wire_calculation": {
+       "diameter": "0.6 cm = 0.006 m",
+       "radius": "0.003 m",
+       "resistivity": "1.0 × 10⁻⁶ Ω m",
+       "R": "4 Ω",
+       "formula": "R = ρL/A → L = RA/ρ",
+       "working": "L = 4 × (22/7) × 0.003² / (1.0 × 10⁻⁶)",
+       "result": "L = 113.14 m"
+      },
+      "note": "These Q3 answers (d vs 1/I, 0.6 cm wire) belong to a different version of the practical than the question printed (R vs 1/I; 0.2 mm wire). Page ends 'CONTINUED ON PAGE 2022-1'. The question as printed has now been answered under 'completed_for_question_as_printed'.",
+      "generated_answers": {
+       "source": "GENERATED – not printed in the book (no readings for the R vs 1/I version were given)",
+       "theory": "E = I(R + r) → R = E(1/I) − r. R plotted against 1/I is a straight line: slope s = E (e.m.f.), intercept on the R-axis c = −r (internal resistance).",
+       "a_x_precautions": [
+        "Avoid parallax error when reading the ammeter and voltmeter.",
+        "Open the key when readings are not being taken to avoid heating of the cell and wires."
+       ],
+       "b_i": "The potential difference between two points in an electric field is the work done per unit charge in moving a positive charge from one point to the other.",
+       "b_ii": {
+        "working": [
+         "r = 0.1 mm = 1×10⁻⁴ m ; L = 25 cm = 0.25 m",
+         "A = πr² = (22/7)(1×10⁻⁴)² = 3.14×10⁻⁸ m²",
+         "ρ = RA/L = (7 × 3.14×10⁻⁸)/0.25"
+        ],
+        "result": "ρ ≈ 8.8 × 10⁻⁷ Ω m"
+       }
+      },
+      "completed_for_question_as_printed": {
+       "completed_by_assistant": true,
+       "status": "Completed by assistant (not printed in the book's answer pages).",
+       "question_version": "R on the vertical axis against I⁻¹ on the horizontal axis (battery with internal resistance).",
+       "theory": [
+        "E = I(R + r)  →  R = E·(1/I) − r",
+        "So a graph of R against I⁻¹ is a straight line: slope s = E (the e.m.f., in volts) and intercept on the vertical axis c = −r (the negative of the internal resistance)."
+       ],
+       "(ii)": "With the key opened, the voltmeter reads the e.m.f. E₀ of the battery (no current flows, so there is no voltage drop across r).",
+       "table_template": {
+        "columns": [
+         "S/N",
+         "R (Ω)",
+         "I (A)",
+         "I⁻¹ (A⁻¹)"
+        ],
+        "R_values": [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6
+        ],
+        "note": "I is the student's own ammeter reading for each R; the book gives no readings for this version, so none are invented here."
+       },
+       "(viii)_slope": "s = ΔR / Δ(I⁻¹) = (R₂ − R₁)/(I₂⁻¹ − I₁⁻¹), read from two well-separated points on the best-fit line (this equals E; compare with E₀).",
+       "(ix)_intercept": "c = value of R where the line meets the vertical axis (I⁻¹ = 0); the internal resistance r = −c.",
+       "(x)_precautions": [
+        "Avoided parallax error in reading the ammeter and voltmeter.",
+        "Ensured the key was opened when readings were not being taken (to avoid heating the cell and run-down).",
+        "Checked the meters for zero error before starting.",
+        "Ensured connections were tight/clean."
+       ],
+       "(b)(i)": "Potential difference between two points in an electric field is the work done in moving a unit positive charge from one point to the other (V = W/q, unit: volt, V).",
+       "(b)(ii)": {
+        "given": "d = 0.2 mm → r = 0.1 mm = 1.0×10⁻⁴ m; L = 25 cm = 0.25 m; R = 7 Ω; π = 22/7",
+        "formula": "R = ρL/A → ρ = RA/L, where A = πr²",
+        "working": [
+         "A = (22/7) × (1.0×10⁻⁴)² = 3.14×10⁻⁸ m²",
+         "ρ = (7 × 3.14×10⁻⁸)/0.25 = 22×10⁻⁸/0.25"
+        ],
+        "result": "ρ = 8.8 × 10⁻⁷ Ω m"
+       }
+      }
+     },
+     "answer_images": [
+      "images/2021/practical/ans3_table.jpg",
+      "images/2021/practical/ans3_graph_d_vs_I-1.jpg"
+     ]
+    }
+   ],
+   "alternative_b": []
+  },
+  {
+   "year": 2020,
+   "paper": "Practical – Alternative A",
+   "alternative_a": [
+    {
+     "number": 1,
+     "title": "mechanics (principle of moments / centre of gravity)",
+     "question_images": [
+      "images/2020/practical/q1_fig1a_fig1b.jpg"
+     ],
+     "question": {
+      "a": "You are provided with a metre rule, a knife edge, set of masses, inextensible string, retort support and other necessary apparatus. (i) Place the metre rule on the knife edge. Read and record the point G, where the metre rule balances horizontally, as shown in Fig. 1(a). (ii) Suspend the metre rule at G with the aid of the string provided and attach the string to the retort support as shown in Fig 1(b). Keep the string attached to this point throughout the experiment. (iii) Attach the mass M₀ at the 80 cm mark of the metre rule. Determine the distance y of M₀ from G. Keep M₀ at this position throughout the experiment. (iv) Suspend a mass M = 40 g on the side AG and adjust its position until the metre rule balances horizontally. (v) Measure and record the distance x of M from G. Evaluate x⁻¹. (vi) Repeat the procedure for four other values of M = 60 g, 80 g, 100 g and 120 g. Measure and record x and evaluate x⁻¹ in each case. (vii) Tabulate the readings. (viii) Plot a graph of M on the vertical axis and x⁻¹ on the horizontal axis, starting both axes from the origin (0,0). (ix) Determine the slope, s, of the graph. (x) Given that s = y M₀, determine M₀. (xi) State two precautions taken to obtain accurate results.",
+      "b": "(i) Define the moment of a force about a point. (ii) A uniform metre rule is suspended by an extensible string at its centre of gravity. If a mass of 60 g is placed at the 25 cm mark, what mass should be placed at the 80 cm mark of the metre rule to balance it horizontally?"
+     },
+     "answer": {
+      "G_cm": 50.0,
+      "y_cm": 30.0,
+      "table": {
+       "columns": [
+        "S/N",
+        "M (g)",
+        "x (cm)",
+        "x⁻¹ (cm⁻¹)",
+        "x⁻¹ × 10⁻³ (m⁻¹) [printed as 10⁻¹³]"
+       ],
+       "rows": [
+        [
+         1,
+         40.0,
+         37.5,
+         0.027,
+         27.0
+        ],
+        [
+         2,
+         60.0,
+         25.0,
+         0.04,
+         40.0
+        ],
+        [
+         3,
+         80.0,
+         18.75,
+         0.053,
+         53.0
+        ],
+        [
+         4,
+         100.0,
+         15.0,
+         0.067,
+         67.0
+        ],
+        [
+         5,
+         120.0,
+         12.5,
+         0.08,
+         80.0
+        ]
+       ],
+       "note": "The last column is headed 'x⁻¹ × 10⁻¹³ (m⁻¹)' in the photo. Its values are 1000 × the x⁻¹ (cm⁻¹) column and are the numbers plotted on the graph axis labelled 'x⁻¹ × 10⁻³ (m⁻¹)'."
+      },
+      "graph": {
+       "title": "Graph of M (g) against x⁻¹ (m⁻¹)",
+       "scale": "x-axis: 2 cm represents 10 units; y-axis: 2 cm represents 20 units",
+       "points_used": "Δm = y₂ − y₁ = 120 − 30 = 90 g; Δx⁻¹ = x₂ − x₁ = 80 − 20 = 60 × 10⁻³"
+      },
+      "slope_as_printed": [
+       {
+        "label": "(v) slope of graph 1",
+        "working": "Δm/Δx⁻¹ = (y₂ − y₁)/(x₂ − x₁) = (120 − 30)/(80 − 2) = 90/60",
+        "result": "1.50 g/m⁻¹"
+       },
+       {
+        "label": "(ix)",
+        "working": "ΔM/Δx⁻¹ = 90/(40 × 10⁻³)",
+        "result": "s = 2.25 × 10⁻³ g/m⁻¹"
+       }
+      ],
+      "Mo_as_printed": {
+       "working": "s = y M₀ → M₀ = s/y = 2.25 × 10⁻³/30.0",
+       "result": "0.075 × 10⁻¹³"
+      },
+      "Mo_completed": {
+       "completed_by_assistant": true,
+       "status": "The printed slope and M₀ are inconsistent with the table (the two slope calculations disagree and M₀ = 0.075×10⁻¹³ is not meaningful). Recomputed from the table:",
+       "working": [
+        "Balance about G: M x = M₀ y → M = M₀ y · x⁻¹, so slope s = M₀ y (g cm) and the graph is a straight line through the origin.",
+        "Check: M·x = 40×37.5 = 1500; 60×25 = 1500; 80×18.75 = 1500; 100×15 = 1500; 120×12.5 = 1500 g cm.",
+        "s = ΔM/Δx⁻¹ = (120 − 40)/(0.080 − 0.027) ≈ 1.5 × 10³ g cm",
+        "M₀ = s / y = 1500 / 30.0"
+       ],
+       "result": "M₀ = 50 g"
+      },
+      "precautions": [
+       "I avoided error due to parallax in reading the metre rule.",
+       "I avoided zero error on the metre rule.",
+       "I ensured that the support was rigid.",
+       "I avoided draught.",
+       "I ensured the metre rule is balanced horizontally before readings are taken."
+      ],
+      "b_i": "The moment of a force about a point is the product of the force and the perpendicular distance between the line of action of the force and the point.",
+      "b_ii": {
+       "setup": "Rule suspended at its centre (50 cm). 60 g at 25 cm is 25 cm from the pivot (anticlockwise); M at 80 cm is 30 cm from the pivot (clockwise).",
+       "working": [
+        "Clockwise moment = anticlockwise moment",
+        "M × 30 = 60 × 25",
+        "M = (60 × 25)/30"
+       ],
+       "result": "M = 50 g"
+      }
+     },
+     "answer_images": [
+      "images/2020/practical/ans1_table.jpg",
+      "images/2020/practical/ans1_graph_M_vs_x-1.jpg",
+      "images/2020/practical/ans1_slope_and_M0_workings.jpg",
+      "images/2020/practical/ans1b_moment_balance_diagram.jpg"
+     ]
+    },
+    {
+     "number": 2,
+     "title": "optics (refraction through a glass prism)",
+     "question_images": [
+      "images/2020/practical/q2_prism_ray_diagram.jpg"
+     ],
+     "question": {
+      "a": "You are provided with a drawing board, drawing sheets, four optical pins, a triangular glass prism and other necessary materials. Use the diagram above as a guide to perform the experiment. (i) Pin the drawing paper onto the drawing board. (ii) Trace the outline ABC of the triangular prism on the drawing paper. (iii) Remove the prism from its trace. Measure and record the refracting angle A. (iv) Select a point N on the side AC. Draw a straight line MO through N and making a glancing angle b = 60° with the side AC. (v) Fix two pins at P₁ and P₂ on the line MN. Replace the prism on its outline. (vi) Look through the side AB of the prism and fix two other pins at P₃ and P₄ such that they appear to be in a straight line with the images of the pins at P₁ and P₂. (vii) Remove the prism and the pins. Join P₃ and P₄ with a straight line VT and extend it to meet MO at W. (viii) Measure and record angles α and γ. (ix) Evaluate θ = (90 − β), Φ = (90 − α) and U = (θ − Φ). (x) Repeat the procedure for four other values of b = 65°, 70°, 75° and 80°. In each case, measure α, γ and evaluate θ, Φ and U. (xi) Tabulate the results. (xii) Plot a graph with γ on the vertical axis and U on the horizontal axis, starting both axes from origin (0,0). (xiii) Determine the slope, s, of the graph. (xiv) Determine the intercept, e, on the vertical axis. (xv) State two precautions taken to ensure accurate results. [Attach your traces to the answer booklet]",
+      "b": "(i) Draw a diagram to show how a prism is used to invert a beam of light. (ii) A ray of light travelling from glass to air is refracted along the surface of the glass. Calculate the critical angle of the glass. [Refractive index of glass = 1.5]"
+     },
+     "answer": {
+      "table": {
+       "columns": [
+        "S/N",
+        "β (°)",
+        "α (°)",
+        "γ (°)",
+        "θ = (90 − β) (°)",
+        "Φ = (90 − α) (°)",
+        "U = (θ − Φ) (°)"
+       ],
+       "rows": [
+        [
+         1,
+         60.0,
+         77.0,
+         103.0,
+         30.0,
+         13.0,
+         17.0
+        ],
+        [
+         2,
+         65.0,
+         79.0,
+         95.0,
+         25.0,
+         11.0,
+         14.0
+        ],
+        [
+         3,
+         70.0,
+         81.0,
+         90.0,
+         20.0,
+         9.0,
+         11.0
+        ],
+        [
+         4,
+         75.0,
+         84.0,
+         80.0,
+         15.0,
+         6.0,
+         9.0
+        ],
+        [
+         5,
+         80.0,
+         88.0,
+         69.0,
+         10.0,
+         2.0,
+         8.0
+        ]
+       ]
+      },
+      "graph": {
+       "title": "Graph of γ against U",
+       "scale": "x-axis: 2 cm represents 2 units; y-axis: 2 cm represents 10 units",
+       "points_used": "Δγ = 95° − 50° = 45°; ΔU = 14.0° − 3.6° = 10.4°"
+      },
+      "slope": {
+       "as_printed_graph_page": "slope = Δγ/ΔU = (95° − 50°)/(14.0° − 3.6°) = 45°/10.4° = 4.33 ≈ 4",
+       "as_printed_second_calculation": "slope = Δγ/ΔU = 70.0/14.0 = 5.0",
+       "check_from_table": {
+        "completed_by_assistant": true,
+        "working": "(103 − 69)/(17 − 8) = 34/9",
+        "result": "≈ 3.8"
+       },
+       "note": "The book shows two different slopes (4.33 and 5.0); neither exactly matches the table. Both kept as printed."
+      },
+      "intercept_e": "e = 27.0 (as printed)",
+      "precautions": [
+       "I avoided error due to parallax in reading my protractor.",
+       "I ensured a neat tracing to get accurate results.",
+       "I ensured the space between the erected pins is reasonable to get accurate result.",
+       "I ensured the optical pins stood erect to avoid experimental error."
+      ],
+      "b_i": "Diagram of a prism used to invert a beam of light: a right-angled isosceles prism (or a combination of prisms) turns the rays by total internal reflection so that the beam emerges inverted (see images).",
+      "b_ii": {
+       "formula": "critical angle C = sin⁻¹(1/refractive index) = sin⁻¹(1/n)",
+       "working": [
+        "n = 1.5",
+        "C = sin⁻¹(1/1.5) = sin⁻¹(0.6667)"
+       ],
+       "result": "C = 41.8°"
+      },
+      "refracting_angle_A": {
+       "completed_by_assistant": true,
+       "status": "The measured refracting angle A (step iii) is not printed in the book. For an equilateral glass prism A = 60°; use your own measured value."
+      }
+     },
+     "answer_images": [
+      "images/2020/practical/ans2_table.jpg",
+      "images/2020/practical/ans2_graph_gamma_vs_u.jpg",
+      "images/2020/practical/ans2_slope_intercept_precautions.jpg",
+      "images/2020/practical/ans2b_prism_inverting_beam.jpg"
+     ]
+    },
+    {
+     "number": 3,
+     "title": "electricity (potentiometer-style V–I with a resistance box)",
+     "question_images": [
+      "images/2020/practical/q3_circuit.jpg"
+     ],
+     "question": {
+      "a": "You are provided with a resistance box R, voltmeter, key, cell of e.m.f. E, constantan wire, standard resistors, Rₓ, and ammeter and other necessary apparatus. (i) Measure and record the e.m.f. E of the cell provided. (ii) Set up the circuit as shown in the diagram above. (iii) Set R to 1 Ω. Close the key, read and record the current I and the corresponding voltage V. (iv) Repeat the procedure for four other values of R = 2 Ω, 4 Ω, 6 Ω and 8 Ω. (v) In each case, read and record I and V. (vi) Tabulate the readings. (vii) Plot a graph of V on the vertical axis and I on the horizontal axis. (viii) Determine the slope, s, of the graph. (ix) State two precautions taken to ensure accurate results.",
+      "b": "(i) State two advantages of connecting identical cells in parallel. (ii) State two factors to consider in choosing the material for the design of a resistor."
+     },
+     "answer": {
+      "table": {
+       "columns": [
+        "S/N",
+        "R (Ω)",
+        "I (A)",
+        "V (V)"
+       ],
+       "rows": [
+        [
+         1,
+         1.0,
+         0.4,
+         0.65
+        ],
+        [
+         2,
+         2.0,
+         0.35,
+         0.58
+        ],
+        [
+         3,
+         4.0,
+         0.28,
+         0.5
+        ],
+        [
+         4,
+         6.0,
+         0.22,
+         0.45
+        ],
+        [
+         5,
+         8.0,
+         0.18,
+         0.4
+        ]
+       ]
+      },
+      "graph": {
+       "title": "Graph of V (V) against I (A)",
+       "scale": "2 cm represents 0.05 units on both axes",
+       "points_used": "ΔV = 0.56 − 0.30 = 0.26 V; ΔI = 0.32 − 0.09 = 0.23 A"
+      },
+      "slope": {
+       "as_printed": "ΔV/ΔI = 25/21 = 1.190 ≈ 1.19",
+       "as_printed_graph_note": "The graph's own working box gives ΔV = 0.26 V and ΔI = 0.23 A.",
+       "check": {
+        "completed_by_assistant": true,
+        "working": "0.26 / 0.23 = 1.13; from the table (0.65 − 0.40)/(0.40 − 0.18) = 1.14",
+        "result": "≈ 1.1 Ω (printed 1.19)"
+       }
+      },
+      "e_m_f_E": {
+       "completed_by_assistant": true,
+       "status": "The book does not print the measured e.m.f. E (step i); it must be read from the voltmeter with nothing else drawing current. It cannot be derived from the printed table."
+      },
+      "precautions": [
+       "I ensured the key was not closed when reading was not taken.",
+       "I avoided error due to parallax in reading my ammeter and voltmeter.",
+       "I ensured the wires are connected tightly together."
+      ],
+      "b_i": [
+       "To produce larger amount of current.",
+       "To supply steady current for a long period.",
+       "Efficiency is high."
+      ],
+      "b_ii": [
+       "Power rating",
+       "Tolerance",
+       "Voltage rating",
+       "Temperature coefficient",
+       "Noise",
+       "Frequency response",
+       "Stability"
+      ]
+     },
+     "answer_images": [
+      "images/2020/practical/ans3_table.jpg",
+      "images/2020/practical/ans3_graph_V_vs_I.jpg",
+      "images/2020/practical/ans3_slope_calculation.jpg"
+     ]
+    }
+   ],
+   "alternative_b": []
+  },
+  {
+   "year": 2019,
+   "paper": null,
+   "alternative_a": [],
+   "alternative_b": [],
+   "status": "INCOMPLETE: the practical question pages (234–235) were not supplied. Only the end of the printed answers (page 236) is available, so the three practical questions and their data tables are missing and cannot be reconstructed.",
+   "answers_tail_as_printed": {
+    "images": [
+     "images/2019/practical/ans_graph1_T2_vs_y.jpg",
+     "images/2019/practical/ans_graph2_Z_vs_X.jpg",
+     "images/2019/practical/ans_graph3_R_vs_V-1.jpg"
+    ],
+    "graphs": [
+     {
+      "title": "Graph (1): T² (s²) against y (cm)",
+      "scale": "4 cm represent 1 unit on T² axis; 2 cm represent 10 units on y axis",
+      "note": "Straight line sloping downwards from about T² ≈ 3.5 at y = 10 cm to about T² ≈ 1.7 at y = 50 cm."
+     },
+     {
+      "title": "Graph (2): Z (cm) against X",
+      "scale": "2 cm represent 10 units on Z axis; 2 cm represent 5 units on X axis",
+      "note": "Curve with a minimum near Z ≈ 85 (labelled Z₀ = 85, X₀ = 28.5 in the photo)."
+     },
+     {
+      "title": "Graph (3): R (Ω) against V⁻¹",
+      "scale": "2 cm represent 2 units on R axis; 2 cm represent 1 unit on V⁻¹ axis",
+      "slope_printed": "slope = ΔR/ΔV⁻¹ = 1.545 (working partly illegible)",
+      "intercept_printed": "C = 4.4"
+     }
+    ],
+    "x": "S = R₀α → α = S/R₀ = 1.545/2.0 = 0.7725",
+    "beta": "From C = −(R₀ + β): 4.4 = −(2.0 + β) → β = −2.0 − 4.4 = −6.4",
+    "precautions": [
+     "I ensured tight connections.",
+     "I avoided parallax error in reading the voltmeter.",
+     "I corrected zero error on the voltmeter.",
+     "I ensured that the key is removed when readings are not being taken.",
+     "I ensured clean terminals."
+    ],
+    "b_i": {
+     "working": [
+      "R_AB = (4 × 5)/(4 + 5) = 20/9 Ω",
+      "P_AB = V²/R_AB = (4² × 9)/20",
+      "P_AB = 7.2 W"
+     ],
+     "note": "Resistors 4 Ω and 5 Ω in parallel, 4 V across them (from the printed working)."
+    },
+    "b_ii": {
+     "as_printed": "I = P/V = 3.6×10² / 240 = 15 A. The circuit breaker will not open since the current drawn 15 A is less than 20 A.",
+     "check": {
+      "completed_by_assistant": true,
+      "working": "360 / 240 = 1.5 A",
+      "result": "1.5 A (the book's 15 A is a slip); the conclusion is the same: 1.5 A < 20 A, so the circuit breaker will not open."
+     }
+    }
+   }
+  },
+  {
+   "year": 2018,
+   "note": "The June 2018 Paper 3 practical questions are not in the photographed pages. Only a fragment of the answers (Question 3(a)(viii) to (b)(ii)) appears, so the section below is partial.",
+   "answers_fragment": [
+    {
+     "number": 3,
+     "title": "Q3(a)(vii) graph and later parts (question text not in the photos)",
+     "parts": [
+      {
+       "label": "(a)(vii)",
+       "question": "Graph of log(I^-1) (vertical, 2 cm = 0.25 units) against d (horizontal, 2 cm = 20 units).",
+       "answer": "See image.",
+       "answer_images": [
+        "images/2018/prac_ans_q3a_graph_logIinv_vs_d.jpg"
+       ]
+      },
+      {
+       "label": "(a)(viii)",
+       "question": "Slope",
+       "answer": "slope = (1.5 - 0.5)/(86 - 24) = 1/62 = 0.016 per cm (book writes 0.016 A cm^-1)"
+      },
+      {
+       "label": "(a)(x)",
+       "question": "Precautions",
+       "answer": "I ensured tight connections; I avoided zero error on ammeter; I avoided parallax error when taking reading on ammeter."
+      },
+      {
+       "label": "(b)(i)",
+       "question": "(question not shown) when I = 1.5 A",
+       "answer": "log(I^-1) = log(1/1.5) = log 0.67 = -0.174; when log(I^-1) = -0.174, d = -10 cm"
+      },
+      {
+       "label": "(b)(ii)",
+       "question": "Factors affecting resistance",
+       "answer": "Thickness of wire; cross-sectional area of wire; temperature."
+      }
+     ]
+    }
+   ],
+   "alternative_a": [],
+   "alternative_b": []
+  },
+  {
+   "year": 2017,
+   "note": "Not included in the photographed pages.",
+   "alternative_a": [],
+   "alternative_b": []
+  },
+  {
+   "year": 2016,
+   "paper": "Practical – Alternative A",
+   "alternative_a": [
+    {
+     "number": 1,
+     "title": "mechanics (principle of moments)",
+     "question_images": [
+      "images/2016/practical/q1_metre_rule_setup.jpg"
+     ],
+     "question": {
+      "a": "You are provided with a uniform metre rule, a knife edge, some masses and other necessary materials. (i) Determine and record the centre of gravity of the metre rule. (ii) Fix the 100 g mass marked N at a point Y, the 80 cm mark of the rule using a sellotape. (iii) Suspend another 50 g mass marked M, at X, a distance A = 10 cm from the 0 cm mark of the rule. (iv) Balance the arrangement horizontally on the knife edge as illustrated in the diagram above. (v) Measure and record the distance B of the knife edge from the 0 cm mark of the rule. (vi) Repeat the procedure for four other values of A = 15 cm, 20 cm, 25 cm and 30 cm. (vii) Tabulate your readings. (viii) Plot a graph with B on the vertical axis and A on the horizontal axis. (ix) Determine the slope, s, of the graph. (x) Also determine the intercept, c, on the vertical axis. (xi) Evaluate: (α) k₁ = ((1 − 2s)/s) × 100; (β) k₂ = 2c/s − 160. (xii) State two precautions taken to obtain accurate results.",
+      "b": "(i) Define moment of a force about a point. (ii) State two conditions under which a rigid body at rest remains in equilibrium when acted upon by non-parallel coplanar forces."
+     },
+     "answer": {
+      "centre_of_gravity_cm": 50.0,
+      "table": {
+       "columns": [
+        "A (cm)",
+        "B (cm)"
+       ],
+       "rows": [
+        [
+         10.0,
+         53.5
+        ],
+        [
+         15.0,
+         54.5
+        ],
+        [
+         20.0,
+         55.5
+        ],
+        [
+         25.0,
+         56.5
+        ],
+        [
+         30.0,
+         57.5
+        ]
+       ]
+      },
+      "graph": {
+       "title": "Graph of B against A",
+       "scale": "2 cm represent 10 units on B-axis; 4 cm represent 10 units on A-axis"
+      },
+      "slope": {
+       "working": "S = ΔB/ΔA = (58.0 − 53.0)/(29.5 − 9.5) = 5/20",
+       "result": "0.25"
+      },
+      "intercept_C": 51.0,
+      "k1": {
+       "working": "k₁ = ((1 − 2s)/s) × 100 = ((1 − 2 × 0.25)/0.25) × 100",
+       "result": "200"
+      },
+      "k2": {
+       "working": "k₂ = 2C/s − 160 = (2 × 51.0)/0.25 − 160",
+       "result": "248"
+      },
+      "precautions": [
+       "I avoided draught.",
+       "I noted the zero error on the metre rule.",
+       "I ensured the mass did not touch or rest on the table.",
+       "I avoided error due to parallax on the metre rule."
+      ],
+      "b_i": "Moment of a force about a point is the product of the force and the perpendicular distance from the point to the line of action of the force.",
+      "b_ii": [
+       "The algebraic sum of the moments about any point is zero.",
+       "The forces must be concurrent or meet at a point.",
+       "The resultant of the forces in a given direction must be zero."
+      ],
+      "b_ii_note": "Any two"
+     },
+     "answer_images": [
+      "images/2016/practical/ans1_graph_B_vs_A.jpg"
+     ]
+    },
+    {
+     "number": 2,
+     "title": "heat (method of mixtures / heat capacity)",
+     "question_images": [
+      "images/2016/practical/q2_tongs_beaker_setup.jpg"
+     ],
+     "question": {
+      "a": "You are provided with a beaker, a thermometer, a stirrer, a measuring cylinder, a bunsen burner, a wire gauze, a 50 g mass, a pair of tongs, water, tripod stand and other necessary materials. (i) Using the measuring cylinder, measure 150 cm³ of water into the beaker. (ii) Record the volume v of the water in the beaker. (iii) Calculate the mass m of the water, given that m = ρv and ρ = 1 g cm⁻³. (iv) Measure and record the initial temperature θ₀ of the water in the beaker. (v) Hold the 50 g mass with the pair of tongs in the flame of the bunsen burner for 2 minutes. (vi) Quickly transfer the 50 g mass to the water in the beaker. (vii) Stir gently and record the highest temperature θ₁ attained. (viii) Evaluate θ = (θ₁ − θ₀). (ix) Empty the content of the beaker and repeat the procedure above for other values of v = 200 cm³, 250 cm³, 300 cm³ and 350 cm³. (x) Tabulate your readings. (xi) Plot a graph with m on the vertical axis and θ on the horizontal axis. (xii) Determine the slope, s, of the graph. (xiii) Evaluate k = 50/s. (xiv) State two precautions taken to obtain accurate results.",
+      "b": "(i) Define heat capacity. (ii) An electric kettle rated 1.2 kW is used to heat 800 g of water initially at a temperature of 20°C. Neglecting heat losses, calculate the time taken for the kettle to heat the water to its boiling point. [Take boiling point of water = 101°C, specific heat capacity of water = 4200 J kg⁻¹ K⁻¹]"
+     },
+     "answer": {
+      "table": {
+       "columns": [
+        "V (cm³)",
+        "M = ρv (g)",
+        "θ₀ (°C)",
+        "θ₁ (°C)",
+        "θ = (θ₁ − θ₀) (°C)"
+       ],
+       "rows": [
+        [
+         150.0,
+         150.0,
+         26.0,
+         34.0,
+         8.0
+        ],
+        [
+         220.0,
+         200.0,
+         26.0,
+         33.0,
+         7.0
+        ],
+        [
+         250.0,
+         250.0,
+         26.0,
+         32.0,
+         6.0
+        ],
+        [
+         300.0,
+         300.0,
+         26.0,
+         31.0,
+         5.0
+        ],
+        [
+         350.0,
+         350.0,
+         26.0,
+         30.0,
+         4.0
+        ]
+       ],
+       "note": "The second volume is printed as 220.0 cm³ but the question asks for 200 cm³ and M = 200 g, so 220.0 is a printing slip."
+      },
+      "graph": {
+       "title": "Graph of M against θ"
+      },
+      "slope": {
+       "working": "S = ΔM/Δθ = (350 − 200)/(7 − 4) = 150/3",
+       "result": "50 (magnitude; the line slopes downwards)"
+      },
+      "k": {
+       "working": "k = 50/S = 50/50",
+       "result": "1"
+      },
+      "precautions": [
+       "I stirred continuously to ensure even distribution of heat.",
+       "I avoided error due to parallax when reading the thermometer and measuring cylinder.",
+       "I ensured that the heated mass was gently dropped into the beaker.",
+       "I avoided splashing of water."
+      ],
+      "b_i": "Heat capacity is the quantity of heat required to raise the temperature of a substance by 1°C or 1 K.",
+      "b_ii": {
+       "working": [
+        "Pt = MCθ",
+        "t = MCθ/P = (0.8 × 4200 × (101 − 20))/1200 = 272160/1200"
+       ],
+       "result": "226.8 s"
+      }
+     },
+     "answer_images": [
+      "images/2016/practical/ans2_graph_M_vs_theta.jpg"
+     ]
+    },
+    {
+     "number": 3,
+     "title": "electricity (V–I with a standard resistor; parallel resistors)",
+     "question_images": [
+      "images/2016/practical/q3_circuit_a.jpg",
+      "images/2016/practical/q3b_ii_resistor_circuit.jpg"
+     ],
+     "question": {
+      "a": "You are provided with a variable d.c. power supply E, a 2 Ω standard resistor, a key, an ammeter and voltmeter and other necessary materials. (i) Set up a circuit as shown in the diagram above with E = 1.5 V. (ii) Close the key K. (iii) Take and record the voltmeter reading V. (iv) Take and record the corresponding ammeter reading I. (v) Evaluate V⁻¹ and I⁻¹. (vi) Repeat the procedure for four other values of E = 3.0 V, 4.5 V, 6.0 V and 7.5 V. (vii) Tabulate your readings. (viii) Plot a graph with V⁻¹ on the vertical axis and I⁻¹ on the horizontal axis starting both axes from the origin (0,0). (ix) Determine the slope, s, of the graph. (x) Also determine the intercept, c, on the vertical axis. (xi) State two precautions taken to obtain accurate results.",
+      "b": "(i) State two methods by which an electric current can be produced. (ii) Calculate the value of R in the circuit diagram shown (two resistors R in parallel, in series with 2 Ω), given that the effective resistance of the circuit is 4.0 Ω and the internal resistance of the cell is negligible."
+     },
+     "answer": {
+      "table": {
+       "columns": [
+        "E (V)",
+        "V (V)",
+        "I (A)",
+        "V⁻¹ (V⁻¹)",
+        "I⁻¹ (A⁻¹)"
+       ],
+       "rows": [
+        [
+         1.5,
+         1.0,
+         0.4,
+         1.0,
+         2.5
+        ],
+        [
+         3.0,
+         1.5,
+         0.7,
+         0.667,
+         1.429
+        ],
+        [
+         4.5,
+         2.2,
+         1.0,
+         0.455,
+         1.0
+        ],
+        [
+         6.0,
+         2.7,
+         1.2,
+         0.37,
+         0.833
+        ],
+        [
+         7.5,
+         3.0,
+         1.5,
+         0.303,
+         0.667
+        ]
+       ],
+       "note": "The last V⁻¹ value is printed as 0.303; 1/3.0 = 0.333."
+      },
+      "graph": {
+       "title": "Graph of V⁻¹ against I⁻¹",
+       "scale": "2 cm represent 0.1 unit on V⁻¹ axis; 2 cm represent 0.5 unit on I⁻¹ axis"
+      },
+      "slope": {
+       "working": "S = ΔV⁻¹/ΔI⁻¹ = (0.69 − 0.23)/(1.5 − 0.5) = 0.46/1.0",
+       "result": "0.46"
+      },
+      "intercept_C": 0,
+      "precautions": [
+       "I noted the zero error on the ammeter and voltmeter.",
+       "I avoided error due to parallax when reading the ammeter and voltmeter.",
+       "I ensured that I remove the key when readings are not being taken to prevent the cells from running down.",
+       "I ensured tight connections."
+      ],
+      "b_i": [
+       "Chemical cells",
+       "Generators",
+       "Solar cells",
+       "Hydro-power",
+       "Nuclear power",
+       "Gas turbines",
+       "Geothermal",
+       "Windmills",
+       "Tidal waves"
+      ],
+      "b_i_note": "Any two",
+      "b_ii": {
+       "working": [
+        "1/R_e = 1/R₁ + 1/R₂ = 1/R + 1/R = 2/R → R_e = R/2",
+        "R_T = R/2 + 2 = 4",
+        "R/2 = 4 − 2 = 2"
+       ],
+       "result": "R = 4 Ω"
+      }
+     },
+     "answer_images": [
+      "images/2016/practical/ans3_graph_Vinv_vs_Iinv.jpg"
+     ]
+    }
+   ],
+   "alternative_b": []
+  },
+  {
+   "year": 2015,
+   "paper": "Practical – Alternative A",
+   "alternative_a": [
+    {
+     "number": 1,
+     "title": "mechanics (rotation: moment of inertia of a pulley)",
+     "question_images": [
+      "images/2015/practical/q1_pulley_apparatus.jpg"
+     ],
+     "question": {
+      "a": "You are provided with a retort stand, boss head, clamp, stop watch, slotted weights, hanger, grooved pulley, thread, measuring tape and other necessary materials. (i) Measure and record the radius R of the pulley. (ii) Set-up the apparatus as illustrated in the diagram above, such that the clamp is 1.5 m above the floor. (iii) Tie one end of the thread to the pulley. (iv) Tie the other end of the thread to the hanger. (v) Slot a mass m = 50 g on the hanger. (vi) Wind the thread around the groove of the pulley until the base of the hanger is at a height h = 1.4 m above the floor. Maintain this height h for every other value of m throughout the experiment. (vii) Release the mass to unwind the thread. (viii) Determine and record the time t taken by the mass m to reach the floor. (ix) Evaluate t². (x) Also evaluate: α = 2h/t², T = (m/1000)(10 − α) and α = a/R. (xi) Repeat the procedure for four other values of m = 70 g, 90 g, 110 g and 130 g. (xii) Tabulate your readings. (xiii) Plot a graph with α on the vertical axis and T on the horizontal axis. (xiv) Determine the slope, s, of the graph. (xv) Evaluate I = R/s. (xvi) State two precautions taken to obtain accurate results.",
+      "b": "(i) Define centripetal force. (ii) An object drops to the ground from a height of 2.0 m. Calculate the speed with which it strikes the ground. [g = 10 m s⁻²]"
+     },
+     "answer": {
+      "R_cm": 8.0,
+      "h_as_printed": "1.4 cm",
+      "h_note": "Should be 1.4 m (the question gives h = 1.4 m and a = 2h/t² uses 1.4 m).",
+      "table": {
+       "columns": [
+        "M (g)",
+        "t (s)",
+        "t² (s²)",
+        "a = 2h/t² (m s⁻²)",
+        "T = (m/1000)(10 − a)",
+        "α = a/R (printed header 'a/12')"
+       ],
+       "rows": [
+        [
+         50.0,
+         0.54,
+         0.292,
+         9.589,
+         0.021,
+         1.199
+        ],
+        [
+         70.0,
+         0.44,
+         0.194,
+         14.433,
+         -0.31,
+         1.804
+        ],
+        [
+         90.0,
+         0.34,
+         0.116,
+         24.138,
+         -1.272,
+         3.017
+        ],
+        [
+         110.0,
+         0.25,
+         0.063,
+         44.444,
+         -3.789,
+         5.556
+        ],
+        [
+         130.0,
+         0.2,
+         0.04,
+         78.0,
+         -7.8,
+         9.75
+        ]
+       ],
+       "notes": [
+        "The α column equals a/8, i.e. R = 8.0 cm, so the header 'a/12' is a misprint.",
+        "For m = 130 g, 2h/t² = 2.8/0.040 = 70.0, not 78.000; T = −7.800 uses 70.0, so 78.000 and α = 9.750 are slips (corrected α = 8.75). Recorded as printed.",
+        "The data are not physically realistic (a > g, negative T)."
+       ]
+      },
+      "graph": {
+       "title": "Graph 1: α against T",
+       "scale": "2 cm to represent 1 unit on both axes (as printed)"
+      },
+      "slope": {
+       "as_printed": "S = Δα/ΔT = (5.6 − 1.8)/(−30 − 3.8) = 3.8/3.5 = 1.086",
+       "note": "The printed denominator cannot be reproduced; the line slopes downwards so the slope is negative, magnitude about 1.09.",
+       "check": "Least-squares slope of the printed table = −1.07; with the corrected last row = −0.95.",
+       "completed_by_assistant": true
+      },
+      "I": {
+       "working": "I = R/S = 8.0/1.086",
+       "result": "7.366"
+      },
+      "precautions": [
+       "I ensured that retort stand and pulley are firmly clamped.",
+       "I avoided parallax error in reading the metre rule, tape rule and stop watch.",
+       "I noted the zero error on the metre rule, tape rule and stop watch."
+      ],
+      "b_i": "Centripetal force is the inward force or the force acting towards the centre of the circle required to keep an object moving with a constant speed in a circular path. F = mv²/r, where F = centripetal force, v = speed or velocity, r = radius.",
+      "b_ii": {
+       "working": "v² = u² + 2gh = 0² + 2 × 10 × 2 = 40",
+       "result": "v = √40 = 6.32 m s⁻¹"
+      }
+     },
+     "answer_images": [
+      "images/2015/practical/ans1_graph1_alpha_vs_T.jpg"
+     ]
+    },
+    {
+     "number": 2,
+     "title": "light (refraction through a triangular prism)",
+     "question_images": [
+      "images/2015/practical/q2_prism_setup.jpg"
+     ],
+     "question": {
+      "a": "You are provided with a triangular glass prism, four optical pins and other necessary materials. (i) Place the triangular glass prism on a drawing paper and draw its outline UMR. Remove the prism. (ii) Measure and record the value of the angle at U. Draw a normal to the line UM at N. Also, draw another line TN to the normal such that φ = 60°. (iii) Fix two pins at P₁ and P₂. (iv) Replace the prism such that the pins appear to be in a straight line with the images of the pins at P₁ and P₂, when viewed from the side UR. (v) Join points P₃ and P₄ producing the line to meet TN produced at Z. Draw the normal XY. (vi) Measure and record the angle of emergence, e and that of deviation d. (vii) Repeat the experiment with φ = 55°, 50°, 40° and 35°. (viii) In each case, measure and record the corresponding values of e and d. (ix) Tabulate your readings. (x) Plot a graph with d on the vertical axis and e on the horizontal axis starting both axes from the origin (0,0). Join your points with a smooth curve. (xi) From your graph, obtain the minimum deviation d_m and the corresponding angle of emergence e_m. Hence, calculate the refractive index n of the prism using the formula: n = sin((d_m + U)/2) / sin(U/2). (xii) State two precautions taken to obtain accurate results. Attach your traces to your answer booklet.",
+      "b": "(i) State the conditions necessary for total internal reflection of light to occur. (ii) The critical angle for a transparent substance is 39°. Calculate the refractive index of the substance."
+     },
+     "answer": {
+      "U_deg": 60.0,
+      "table": {
+       "columns": [
+        "φ (°)",
+        "e (°)",
+        "d (°)"
+       ],
+       "rows": [
+        [
+         60.0,
+         70.0,
+         49.5
+        ],
+        [
+         55.0,
+         67.0,
+         47.0
+        ],
+        [
+         50.0,
+         60.0,
+         43.0
+        ],
+        [
+         40.0,
+         53.0,
+         45.0
+        ],
+        [
+         35.0,
+         42.0,
+         51.0
+        ]
+       ],
+       "note": "With U = 60° the deviation should satisfy d = φ + e − U (e.g. 70 for the first row); the printed e and d values do not, so they are recorded as printed and not corrected."
+      },
+      "graph": {
+       "title": "Graph 2: d against e",
+       "scale": "2 cm to represent 10 units on both axes",
+       "readings": {
+        "d_m": "43°",
+        "e_m": "60°"
+       }
+      },
+      "n": {
+       "formula": "n = sin((d_m + U)/2) / sin(U/2)",
+       "working": "n = sin((43 + 60)/2) / sin(60/2) = sin51.5° / sin30° = 0.7861/0.5000",
+       "result": "1.5652",
+       "note": "sin 51.5° is 0.7826 (the book prints 0.7861); 1.5652 matches sin 51.5° = 0.7826 divided by 0.5 (1.565).",
+       "completed_by_assistant": true
+      },
+      "precautions": [
+       "I ensured neat traces by using sharp pencil.",
+       "I ensured that the pins are vertically erect.",
+       "I ensured that the pins are well spaced which is 4 cm apart.",
+       "I avoided parallax errors when reading protractor."
+      ],
+      "b_i": [
+       "Light must be travelling from a denser medium to a less dense medium.",
+       "The angle of incidence in the dense medium must be greater than the critical angle."
+      ],
+      "b_ii": {
+       "working": "n = 1/sinC = 1/sin39° = 1/0.6293",
+       "result": "1.59"
+      }
+     },
+     "answer_images": [
+      "images/2015/practical/ans2_graph2_d_vs_e.jpg"
+     ]
+    },
+    {
+     "number": 3,
+     "title": "electricity (e.m.f. and internal resistance)",
+     "question_images": [
+      "images/2015/practical/q3_resistance_box_circuit.jpg"
+     ],
+     "question": {
+      "a": "You have been provided with a resistance box, a voltmeter, a key, a battery and other necessary materials. (i) Connect the circuit as shown in the diagram above. (ii) With the key K closed, read and record the voltmeter reading V₀. (iii) Set the resistance R in the resistance box equal to 1 Ω. (iv) Close the key, read and record the potential difference V on the voltmeter. (v) Evaluate R⁻¹ and V⁻¹. (vi) Repeat the procedure for five other values of R = 2 Ω, 3 Ω, 4 Ω, 5 Ω and 6 Ω. (vii) Tabulate your readings. (viii) Plot a graph with V⁻¹ on the vertical axis and R⁻¹ on the horizontal axis. (ix) Determine the slope, s, of the graph and the intercept, c, on the vertical axis. (x) Evaluate c⁻¹. (xi) State two precautions taken to obtain accurate results.",
+      "b": "(i) Define potential difference between two points in an electric circuit. (ii) Explain why the emf of a cell is greater than the p.d. across the cell when it is supplying current through an external resistance."
+     },
+     "answer": {
+      "V0_volts": 2.9,
+      "table": {
+       "columns": [
+        "R (Ω)",
+        "V (V)",
+        "V⁻¹ (V⁻¹)",
+        "R⁻¹ (Ω⁻¹)"
+       ],
+       "rows": [
+        [
+         1.0,
+         1.4,
+         0.714,
+         1.0
+        ],
+        [
+         2.0,
+         1.6,
+         0.625,
+         0.5
+        ],
+        [
+         3.0,
+         1.8,
+         0.556,
+         0.333
+        ],
+        [
+         4.0,
+         2.0,
+         0.5,
+         0.25
+        ],
+        [
+         5.0,
+         2.1,
+         0.476,
+         0.2
+        ],
+        [
+         6.0,
+         2.2,
+         0.455,
+         0.167
+        ]
+       ]
+      },
+      "graph": {
+       "title": "Graph 3: V⁻¹ against R⁻¹",
+       "scale": "2 cm to represent 0.1 unit on V⁻¹ axis; 2 cm to represent 0.2 unit on R⁻¹ axis"
+      },
+      "slope": {
+       "working": "S = ΔV⁻¹/ΔR⁻¹ = (0.69 − 0.45)/(0.62 − 0.165) = 0.24/0.455",
+       "result": "0.527"
+      },
+      "intercept_c": 0.36,
+      "c_inverse": {
+       "working": "c⁻¹ = 0.36⁻¹",
+       "result": "2.8 (V, the e.m.f.)"
+      },
+      "check": {
+       "text": "Least-squares fit of the printed table gives slope 0.31 and intercept 0.43 (1/c = 2.33 V). The book's 0.527 and 0.36 come from its own graph line, which does not match its table closely.",
+       "completed_by_assistant": true
+      },
+      "precautions": [
+       "I ensured tight connections.",
+       "I noted and corrected zero error in reading the voltmeter.",
+       "I avoided parallax errors in reading the voltmeter.",
+       "I removed the key when reading is not being taken to prevent running down the cells."
+      ],
+      "b_i": "The potential difference between two points in an electric circuit is the work done in joules in moving a charge of one coulomb from one point to the other.",
+      "b_ii": "The e.m.f. (E) is the work done per coulomb across the external resistance (R) and the internal resistance of the cell (r), while the p.d. (V) is the work done per coulomb across the external resistance only; hence the e.m.f. of a cell is greater than the p.d. across the cell. Therefore E = V + Ir."
+     },
+     "answer_images": [
+      "images/2015/practical/ans3_graph3_Vinv_vs_Rinv.jpg"
+     ]
+    }
+   ],
+   "alternative_b": []
+  },
+  {
+   "year": 2014,
+   "note": "Only Alternative A answers (Q1-Q3) and the text of Alt A Q3 are in the photographed pages. Alt A Q1 and Q2 question text, Alt A Q3(a)(x)-(b) answers and Alternative B are not included.",
+   "alternative_a": [
+    {
+     "number": 1,
+     "title": "Inclined plane (D, t, W = D/t, V = 2W)",
+     "parts": [
+      {
+       "label": "(a) results",
+       "question": "Observation table",
+       "answer": {
+        "columns": [
+         "D (cm)",
+         "t1 (s)",
+         "t2 (s)",
+         "t_ave (s)",
+         "W = D/t",
+         "V = 2W"
+        ],
+        "rows": [
+         [
+          "140.0",
+          "4.5",
+          "4.5",
+          "4.5",
+          "31.111",
+          "62.222"
+         ],
+         [
+          "120.0",
+          "4.0",
+          "4.0",
+          "4.0",
+          "30.000",
+          "60.000"
+         ],
+         [
+          "100.0",
+          "3.5",
+          "3.5",
+          "3.5",
+          "28.571",
+          "57.143"
+         ],
+         [
+          "80.0",
+          "3.0",
+          "3.0",
+          "3.0",
+          "26.667",
+          "53.333"
+         ],
+         [
+          "60.0",
+          "2.5",
+          "2.5",
+          "2.5",
+          "24.000",
+          "48.000"
+         ]
+        ]
+       }
+      },
+      {
+       "label": "Graph 1",
+       "question": "Slope S",
+       "answer": "S = delta V/delta t = (68 - 48)/(5.0 - 2.5) = 20/2.5 = 8. The significance of s is that it is the acceleration."
+      },
+      {
+       "label": "(precautions)",
+       "question": "Precautions",
+       "answer": "(i) I avoided the error of parallax when reading the stopclock and the metre rule. (ii) I noted and corrected the zero error on the stopclock and the metre rule. (iii) I ensured that the inclined plane is firmly clamped."
+      },
+      {
+       "label": "(b)(i)",
+       "question": "Velocity ratio of an inclined plane",
+       "answer": "V.R = 1/sin(theta)"
+      },
+      {
+       "label": "(b)(ii)",
+       "question": "Force perpendicular to the plane",
+       "answer": "mg cos(theta) = 5 x 10 x cos30 = 43.3 N"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "title": "Lens magnification (U, a, M = a/a0)",
+     "parts": [
+      {
+       "label": "(a) results",
+       "question": "Observation (a0 = 3.0 cm)",
+       "answer": {
+        "columns": [
+         "U (cm)",
+         "a (cm)",
+         "M = a/a0",
+         "M^-1"
+        ],
+        "rows": [
+         [
+          "30.0",
+          "3.0",
+          "1.000",
+          "1.000"
+         ],
+         [
+          "35.0",
+          "2.3",
+          "0.767",
+          "1.304"
+         ],
+         [
+          "40.0",
+          "1.8",
+          "0.600",
+          "1.667"
+         ],
+         [
+          "45.0",
+          "1.5",
+          "0.500",
+          "2.000"
+         ],
+         [
+          "50.0",
+          "1.3",
+          "0.433",
+          "2.309"
+         ]
+        ]
+       },
+       "note": "Column header M = a/a0 reads as 'a/90' in the photo; the values match a0 = 3.0."
+      },
+      {
+       "label": "Graph 2",
+       "question": "Slope S",
+       "answer": "S = delta M^-1/delta U = (2.3 - 1.0)/(50 - 30) = 1.3/20 = 0.065. Intercept C on vertical axis = -0.95. When M^-1 = 0, U = 14.8."
+      },
+      {
+       "label": "(precautions)",
+       "question": "Precautions",
+       "answer": "(i) I avoided parallax error of the metre rule. (ii) I ensured co-axial arrangement of the apparatus."
+      },
+      {
+       "label": "(b)(i)",
+       "question": "When U = 37 cm, M^-1 = 1.45",
+       "answer": "M = 1/1.45 = 0.6897 = 0.69"
+      },
+      {
+       "label": "(b)(ii)",
+       "question": "Ray diagram",
+       "answer": "Converging-lens ray diagram marking 2f, f, object and image positions (see image).",
+       "answer_images": [
+        "images/2014/prac_ans_q2b_ray_diagram.jpg"
+       ]
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "title": "Potentiometer wire and ammeter",
+     "apparatus": "A potentiometer AB, a 10 ohm standard resistor R, a battery of emf 4.5 V, a jockey J and other necessary materials.",
+     "question_images": [
+      "images/2014/prac_a_q3a_potentiometer_circuit.jpg"
+     ],
+     "procedure": [
+      "(i) Connect a circuit as shown in the diagram above.",
+      "(ii) Close key K. With J making contact with AB, read and record the ammeter reading I. Open the key.",
+      "(iii) Use the jockey to make contact with AB at the 20 cm mark such that AJ = x = 20 cm. Close the key, read and record the ammeter reading I1.",
+      "(iv) Evaluate x^-1.",
+      "(v) Repeat the procedure for values of x = 35 cm, 45 cm, 60 cm and 80 cm respectively.",
+      "(vi) Tabulate your readings.",
+      "(vii) Plot a graph with x^-1 on the vertical axis and I1 on the horizontal axis, starting both axes from the origin (0,0).",
+      "(viii) Determine the slope, s of the graph.",
+      "(ix) From your graph, determine the value I0 of I1 for which x^-1 = 0.",
+      "(x) Evaluate I0/I.",
+      "(xi) State two precautions taken to obtain accurate results."
+     ],
+     "parts": [
+      {
+       "label": "(a) results",
+       "question": "Observation (I = 0.30 A)",
+       "answer": {
+        "columns": [
+         "x (cm)",
+         "I1 (A)",
+         "x^-1 (cm^-1)"
+        ],
+        "rows": [
+         [
+          "20.0",
+          "1.45",
+          "0.050"
+         ],
+         [
+          "35.0",
+          "1.25",
+          "0.029"
+         ],
+         [
+          "45.0",
+          "1.15",
+          "0.022"
+         ],
+         [
+          "60.0",
+          "1.00",
+          "0.017"
+         ],
+         [
+          "80.0",
+          "0.90",
+          "0.013"
+         ]
+        ]
+       }
+      },
+      {
+       "label": "Graph 3",
+       "question": "Slope S",
+       "answer": "S = delta x^-1/delta I1 = (0.042 - 0.015)/(1.55 - 0.95) = 0.027/0.6 = 0.045"
+      },
+      {
+       "label": "(a)(ix)-(xi)",
+       "question": "I0, I0/I and precautions",
+       "answer": null,
+       "note": "Not in the photographed pages."
+      },
+      {
+       "label": "(b)(i)",
+       "question": "Define emf of a battery.",
+       "answer": null,
+       "note": "Not in the photographed pages."
+      },
+      {
+       "label": "(b)(ii)",
+       "question": "A cell X of emf 1.018 V is balanced by a length of 50.0 cm on a potentiometer wire. Another cell Y is balanced by a length of 75.0 cm on the same wire. Calculate the emf of Y.",
+       "answer": null,
+       "note": "Not in the photographed pages (computed check: 1.018 x 75/50 = 1.527 V)."
+      }
+     ]
+    }
+   ],
+   "alternative_b": []
+  },
+  {
+   "year": 2013,
+   "paper": "Practical – Alternative A",
+   "alternative_a": [
+    {
+     "number": 1,
+     "title": "mechanics (principle of moments, mass of sand)",
+     "question_images": [
+      "images/2013/practical/q1_metre_rule_cylinder.jpg"
+     ],
+     "question": {
+      "a": "You are provided with a uniform metre rule of mass, M indicated on its reverse side, a knife edge, a graduated measuring cylinder of known mass, m₁ marked on it and other necessary apparatus. (i) Read and record the values of M and m₁. (ii) Balance the metre rule horizontally on the knife edge. Read and record the balance point as G. (iii) Tie a loop of thread round the neck of the measuring cylinder. (iv) Fill the cylinder with the sand provided to the 2 cm³ mark. Record the volume, V, of the sand. (v) Hang the cylinder at the 2 cm mark of the metre rule and adjust the position of the knife edge until the rule balances horizontally. (vi) Read and record the new balance position K. (vii) Determine the values of e and f. (viii) Determine the mass, m₂ of the sand in the measuring cylinder. Hint: M₂ = (M × f / e) − M₁. (ix) Repeat the procedure by filling the measuring cylinder to the mark V = 4, 6, 8 and 10 cm³. In each case, ensure that the measuring cylinder is kept constant at the 2 cm mark on the metre rule. (x) Tabulate your readings. (xi) Plot a graph with m₂ on the vertical axis and V on the horizontal axis. (xii) Determine the slope, s, of the graph. (xiii) State two precautions taken to ensure accurate results.",
+      "b": "(i) Determine the mass of 7.5 cm³ of the sand using your graph. (ii) A gold coin of mass 102.0 g has uniform cross-sectional area of 10.0 cm². Calculate its thickness. [Density of gold = 19.3 g cm⁻³]"
+     },
+     "answer": {
+      "M_g": 131.0,
+      "M1_g": 15.5,
+      "G_cm": 50.0,
+      "table": {
+       "columns": [
+        "V (cm³)",
+        "K (cm)",
+        "e (cm)",
+        "f (cm)",
+        "M₂ = (M × f/e) − M₁ (g)"
+       ],
+       "rows": [
+        [
+         2.0,
+         44.0,
+         42.0,
+         6.0,
+         3.214
+        ],
+        [
+         4.0,
+         43.5,
+         41.5,
+         6.5,
+         5.018
+        ],
+        [
+         6.0,
+         42.5,
+         40.5,
+         7.5,
+         8.759
+        ],
+        [
+         8.0,
+         41.5,
+         39.5,
+         8.5,
+         12.689
+        ],
+        [
+         10.0,
+         40.5,
+         38.5,
+         9.5,
+         16.825
+        ]
+       ],
+       "check": "e = K − 2 and f = G − K reproduce the e and f columns, and every M₂ value recomputes correctly from M = 131 g, M₁ = 15.5 g.",
+       "completed_by_assistant": true
+      },
+      "graph": {
+       "title": "Graph 1: M₂ against V",
+       "scale": "2 cm to represent 2 units on both axes (printed title reads 'M²/g against V/cm³', a misprint for M₂)"
+      },
+      "slope": {
+       "working": "S = ΔM₂/ΔV = (12.7 − 4.0)/(8.0 − 2.6) = 8.7/5.4",
+       "result": "1.61",
+       "note": "A least-squares line through the table gives a slope of about 1.74 g cm⁻³.",
+       "completed_by_assistant": true
+      },
+      "precautions": [
+       "I avoided draught.",
+       "I ensured that knife edge is firmly clamped.",
+       "I ensured that the measuring cylinder is not resting or touching the table.",
+       "I avoided error due to parallax in reading the metre rule and measuring the sand in the cylinder."
+      ],
+      "b_i": {
+       "working": "Read from the graph at V = 7.5 cm³",
+       "result": "11.6 g",
+       "note": "A least-squares line gives about 11.9 g."
+      },
+      "b_ii": {
+       "working": [
+        "Volume V = mass/density = 102.0/19.3 = 5.28 cm³",
+        "Thickness = volume/area = 5.28/10"
+       ],
+       "result": "0.528 cm"
+      }
+     },
+     "answer_images": [
+      "images/2013/practical/ans1_graph1_M2_vs_V.jpg"
+     ]
+    },
+    {
+     "number": 2,
+     "title": "light (refraction through a rectangular glass block)",
+     "question_images": [
+      "images/2013/practical/q2_glass_block_setup.jpg"
+     ],
+     "question": {
+      "a": "Using the diagram above as a guide, carry out the following instructions: (i) Fix a plane sheet of paper on the cellotex board. (ii) Place the rectangular glass prism on the paper and trace its outline, ABCD. Remove the prism. (iii) Draw a normal NMP to meet AB and DC at M and P respectively such that |AM| = |DP| = 2.0 cm. (iv) Trace the ray PQ with two pins, P₁ and P₂ at P and Q respectively such that angle MPQ = i = 5°. (v) Replace the prism on its outline. Trace the emergent ray with two other pins P₃ and P₄ such that they lie in a straight line with P₂ and the image of P₁ viewed through the glass prism. (vi) Measure and record θ, the angle between the emergent ray and face AB of the glass prism. (vii) Evaluate cosθ and sin i. (viii) Repeat the procedure for four other values of i = 10°, 15°, 20° and 25°. (ix) Tabulate your readings. (x) Plot a graph with cosθ on the vertical axis and sin i on the horizontal axis. (xi) Determine the slope, s, of the graph. (xii) State two precautions taken to ensure accurate results.",
+      "b": "(i) State the laws of refraction of light. (ii) Explain what is meant by the statement the refractive index of a material is 1.65."
+     },
+     "answer": {
+      "table": {
+       "columns": [
+        "i (°)",
+        "θ (°)",
+        "cosθ",
+        "sin i"
+       ],
+       "rows": [
+        [
+         5.0,
+         85.0,
+         0.087,
+         0.087
+        ],
+        [
+         10.0,
+         77.0,
+         0.225,
+         0.174
+        ],
+        [
+         15.0,
+         68.0,
+         0.375,
+         0.259
+        ],
+        [
+         20.0,
+         59.0,
+         0.515,
+         0.342
+        ],
+        [
+         25.0,
+         50.0,
+         0.643,
+         0.423
+        ]
+       ],
+       "check": "The cosθ and sin i columns recompute correctly from the angles.",
+       "completed_by_assistant": true
+      },
+      "graph": {
+       "title": "Graph 2: cosθ against sin i",
+       "scale": "2 cm to represent 0.1 unit on both axes"
+      },
+      "slope": {
+       "working": "S = ΔcosΘ/Δsin i = (0.61 − 0.11)/(0.40 − 0.09) = 0.50/0.31",
+       "result": "1.61",
+       "note": "A least-squares line through the table gives about 1.67."
+      },
+      "precautions": [
+       "I ensured neat traces.",
+       "I ensured the pins are reasonably spaced.",
+       "I avoided zero error on the metre rule.",
+       "I ensured that pins were erect or upright, i.e. vertically erected.",
+       "I avoided errors due to parallax on the protractor and metre rule."
+      ],
+      "b_i": [
+       "The incident ray, the refracted ray and the normal at the point of incidence all lie in the same plane.",
+       "The ratio of the sine of the angle of incidence to the sine of the angle of refraction is a constant for a given pair of media."
+      ],
+      "b_ii": "The statement means that the ratio of the sine of the angle of incidence in air or vacuum to the sine of the angle of refraction in the material is 1.65. OR the ratio of the speed of light in vacuum or air to the speed of light in the material is 1.65."
+     },
+     "answer_images": [
+      "images/2013/practical/ans2_graph2_cos_vs_sin.jpg"
+     ]
+    },
+    {
+     "number": 3,
+     "title": "electricity (current against 1/length of constantan wire)",
+     "question_images": [
+      "images/2013/practical/q3_constantan_wire_circuit.jpg"
+     ],
+     "question": {
+      "a": "You are provided with a constantan wire, a 2 Ω standard resistor, an accumulator E, an ammeter A, a key K and other necessary apparatus. (i) Measure and record the emf of the accumulator provided. (ii) Connect a circuit as shown in the diagram above. (iii) Close the key, read and record the ammeter reading I₀ when the crocodile clip is not in contact with the constantan wire. (iv) Open the key. With the clip making contact with the wire, when d = 90 cm, close the key. Read and record the ammeter reading I. (v) Evaluate d⁻¹. (vi) Repeat the procedure for four other values of d = 80, 70, 60 and 50 cm. (vii) In each case, read and record the ammeter reading and evaluate d⁻¹. (viii) Tabulate your readings. (ix) Plot a graph with I on the vertical axis and d⁻¹ on the horizontal axis. (x) Determine the slope, s, of the graph and its intercept, c, on the vertical axis. (xi) Evaluate k = c/s. (xii) Using your graph, determine the current, I when d = 55 cm. (xiii) State two precautions taken to obtain accurate results.",
+      "b": "(i) Explain what is meant by the potential difference between two points in an electric circuit. (ii) State two factors on which the resistance of a wire depends."
+     },
+     "answer": {
+      "emf_V": 2.5,
+      "I0_A": 0.7,
+      "table": {
+       "columns": [
+        "d (cm)",
+        "I (A)",
+        "d⁻¹ (cm⁻¹)"
+       ],
+       "rows": [
+        [
+         90.0,
+         0.8,
+         0.011
+        ],
+        [
+         80.0,
+         0.9,
+         0.013
+        ],
+        [
+         70.0,
+         1.0,
+         0.014
+        ],
+        [
+         60.0,
+         1.1,
+         0.017
+        ],
+        [
+         50.0,
+         1.2,
+         0.02
+        ]
+       ],
+       "check": "d⁻¹ recomputes correctly (1/90 = 0.0111, 1/80 = 0.0125, 1/70 = 0.0143, 1/60 = 0.0167, 1/50 = 0.0200).",
+       "completed_by_assistant": true
+      },
+      "graph": {
+       "title": "Graph 3: I against d⁻¹",
+       "scale": "6 cm to represent 0.5 unit on I axis; 2 cm to represent 0.012 unit on d⁻¹ axis (as printed)"
+      },
+      "slope": {
+       "working": "S = ΔI/Δd⁻¹ = (1.1 − 0.8)/(0.017 − 0.011) = 0.3/0.006",
+       "result": "50.0"
+      },
+      "intercept_C_A": 0.65,
+      "k": {
+       "working": "k = C/S = 0.65/50.0",
+       "result": "0.013"
+      },
+      "I_at_d_55cm": {
+       "as_printed": {
+        "working": "d⁻¹ = 1/55 = 0.018",
+        "result": "0.75 A"
+       },
+       "check": {
+        "text": "The printed 0.75 A does not fit the table: at d⁻¹ = 0.018 the readings (I = 1.1 A at 0.017, 1.2 A at 0.020) put the current at about 1.1–1.15 A. A least-squares line through the table gives I = 44 d⁻¹ + 0.34, so I(55 cm) ≈ 1.14 A. The printed intercept (0.65) was read at the start of the graph's d⁻¹ axis, not at d⁻¹ = 0.",
+        "completed_by_assistant": true,
+        "status": "book value disagrees with its own table",
+        "suggested_value": "≈ 1.1 A"
+       }
+      },
+      "precautions": [
+       "I ensured that cell terminals are clean and tight connections.",
+       "I avoided parallax errors on ammeter and metre rule.",
+       "I avoided zero error on the ammeter and metre rule.",
+       "I ensured that the key was removed when readings were not being taken to prevent running down of the cells."
+      ],
+      "b_i": "The potential difference between two points in an electric circuit is the work done in joules when one coulomb of electric charge moves from one point to the other.",
+      "b_ii": [
+       "Length of the wire.",
+       "Temperature of the wire.",
+       "Nature of the wire or resistivity.",
+       "Cross-sectional area of the wire or the thickness of the wire."
+      ],
+      "b_ii_note": "Any two"
+     },
+     "answer_images": [
+      "images/2013/practical/ans3_graph3_I_vs_dinv.jpg"
+     ]
+    }
+   ],
+   "alternative_b": []
+  },
+  {
+   "year": 2012,
+   "paper": "Practical – Alternative A",
+   "alternative_a": [
+    {
+     "number": 1,
+     "title": "Archimedes' principle / relative density with spring balance",
+     "question_images": [
+      "images/2012/practical/q1_spring_balance_apparatus.jpg"
+     ],
+     "question": {
+      "a": "Study the diagrams and use them as guides in carrying out the following instructions. (i) Using the spring balance provided, determine the weight of object of mass M = 50.0 g in air. Record this weight as W₁. (ii) Determine the weight of the object when it is completely immersed in water contained in a beaker as shown in the diagram above. Record the weight as W₂. (iii) Determine the weight of the object when it is completely immersed in the liquid labelled L. Record the weight as W₃. (iv) Evaluate U = (W₁ – W₂) and V = (W₁ – W₃). (v) Repeat the procedure with the objects of masses M = 100 g, 150 g, 200 g and 250 g. (vi) In each case, evaluate U = (W₁ – W₂) and V = (W₁ – W₃). (vii) Tabulate your readings. (viii) Plot a graph with V on the vertical axis and U on the horizontal axis. (ix) Determine the slope, s, of the graph. (x) State two precautions taken to ensure accurate results.",
+      "b": "(i) State Archimedes' principle. (ii) A piece of brass of mass 20.0 g hung on a spring balance from a rigid support and completely immersed in kerosene of density 8.0 × 10² kg m⁻³. Determine the reading on the spring balance. (g = 10 m s⁻², density of brass = 8.0 × 10³ kg m⁻³)"
+     },
+     "answer": {
+      "table": {
+       "columns": [
+        "M(g)",
+        "W1(N)",
+        "W2(N)",
+        "W3(N)",
+        "U=(W1-W2)(N)",
+        "V=(W1-W3)(N)"
+       ],
+       "rows": [
+        [
+         50.0,
+         0.5,
+         0.4,
+         0.45,
+         0.1,
+         0.05
+        ],
+        [
+         100.0,
+         1.0,
+         0.85,
+         0.9,
+         0.15,
+         0.1
+        ],
+        [
+         150.0,
+         1.5,
+         1.3,
+         1.35,
+         0.2,
+         0.15
+        ],
+        [
+         200.0,
+         2.0,
+         1.75,
+         1.8,
+         0.25,
+         0.2
+        ],
+        [
+         250.0,
+         2.5,
+         2.2,
+         2.25,
+         0.3,
+         0.25
+        ]
+       ],
+       "note": "The book prints W3 for M = 150 g as 0.35; it should be 1.35 (V = 1.50 – 1.35 = 0.15)."
+      },
+      "graph": {
+       "title": "Graph of V against U",
+       "scale": "2 cm represent 0.05 units on V axis; 2 cm represent 0.05 units on U axis"
+      },
+      "slope": {
+       "working": "S = ΔV/ΔU = (0.25 – 0.10)/(0.30 – 0.15) = 0.15/0.15",
+       "result": 1
+      },
+      "precautions": [
+       "I avoided parallax error in reading spring balance.",
+       "I avoided splashing of the liquids.",
+       "I cleaned the mass before dipping it into liquid.",
+       "I avoided zero error of spring balance.",
+       "I avoided the masses from touching the bottom and beaker sides."
+      ],
+      "b_i": "Archimedes' principle states that when a body is wholly or partially immersed in a fluid, it experiences an upthrust which is equal to the weight of the fluid displaced.",
+      "b_ii": {
+       "working": [
+        "Upthrust = volume of object × density of kerosene × g = (mass/density of object) × density of kerosene × g = (20×10⁻³/8×10³) × 8×10² × 10 = 0.02 N",
+        "Weight of object in air = m g = 20×10⁻³ × 10 = 0.2 N",
+        "Reading = weight in air – upthrust = 0.2 – 0.02 = 0.18 N"
+       ],
+       "result": "0.18 N"
+      }
+     },
+     "answer_images": [
+      "images/2012/practical/ans1_graph1_V_vs_U.jpg"
+     ]
+    },
+    {
+     "number": 2,
+     "title": "Boyle's law with syringe",
+     "question_images": [
+      "images/2012/practical/q2_syringe_petri_dish.jpg"
+     ],
+     "question": {
+      "a": "You are provided with a syringe, a petri-dish firmly attached to the base of the movable piston (plunger) of the syringe, a set of weights and other necessary apparatus. (i) Pull the piston of the syringe upward until it can no longer move. Read and record this position of the piston on the graduated mark on the syringe as V₀. (ii) Clamp the syringe and ensure that it is vertical. (iii) Place a mass M = 500 g gently at the centre of the petri-dish. (iv) Read and record the new position of the piston as V. (v) Evaluate V⁻¹. (vi) Repeat the procedure for four other values of M = 1000 g, 1500 g, 2000 g and 2500 g. (vii) Tabulate your readings. (viii) Plot a graph with V⁻¹ on the vertical axis and M on the horizontal axis, starting both axes from the origin (0,0). (ix) Determine the slope, s, of the graph. (x) Evaluate k = s⁻¹. (xi) State two precautions taken to ensure accurate results.",
+      "b": "(i) When a weight is placed on the petri-dish, which quantities of the gas in the syringe (α) increases, (β) decreases? (ii) What is responsible for the pressure exerted by a gas in a closed vessel?"
+     },
+     "answer": {
+      "table": {
+       "columns": [
+        "M(g)",
+        "V(cm³)",
+        "V⁻¹(cm⁻³)",
+        "V⁻¹(cm⁻³) x 10⁻²"
+       ],
+       "rows": [
+        [
+         500.0,
+         9.5,
+         0.105,
+         10.5
+        ],
+        [
+         1000.0,
+         8.5,
+         0.118,
+         11.8
+        ],
+        [
+         1500.0,
+         7.0,
+         0.143,
+         14.3
+        ],
+        [
+         2000.0,
+         6.0,
+         0.167,
+         16.7
+        ],
+        [
+         2500.0,
+         5.0,
+         0.2,
+         20.0
+        ]
+       ],
+       "note": "V₀ = 0.00 cm³ as printed. The book prints V⁻¹ for 1500 g as 1.143 (should be 0.143) and the 1000 g last-column entry is partly obscured (read as 11.8; 1/8.50 = 0.118)."
+      },
+      "graph": {
+       "title": "Graph of V⁻¹ against M",
+       "scale": "4 cm represent 5 units on V⁻¹ axis; 2 cm represent 50 units on M axis"
+      },
+      "slope": {
+       "working": "S = ΔV⁻¹/ΔM = (20×10⁻² – 8.25×10⁻²)/(2500 – 400) = 11.75×10⁻²/2100 = 5.595×10⁻⁵; k = s⁻¹ = (5.595×10⁻⁵)⁻¹ = 17873.1",
+       "result": 5.595e-05,
+       "k": 17873.1
+      },
+      "precautions": [
+       "I avoided parallax error in reading the spring.",
+       "I ensured that syringe is firmly clamped."
+      ],
+      "b_i": "(α) Pressure increases. (β) Volume decreases.",
+      "b_ii": "Pressure exerted by a gas in a closed vessel is due to the collision of the molecules of the gas with the walls of the container.",
+      "note": "Precaution 1 mentions 'reading the spring' although the experiment is on a gas; it is printed that way."
+     },
+     "answer_images": [
+      "images/2012/practical/ans2_graph2_Vinv_vs_M.jpg"
+     ]
+    },
+    {
+     "number": 3,
+     "title": "Potentiometer circuit, internal resistance",
+     "question_images": [
+      "images/2012/practical/q3_potentiometer_circuit.jpg"
+     ],
+     "question": {
+      "a": "You are provided with a potentiometer, an ammeter, a voltmeter, standard resistor and other necessary apparatus. Using the circuit diagram above as a guide, carry out the following instructions. (i) Set up a circuit as illustrated in the diagram above. (ii) Close the key, K. (iii) Read and record the ammeter reading I₀ and the voltmeter reading V₀ when jockey J is not making contact with the potentiometer wire OQ. (iv) Using J, make a contact with the potentiometer wire OQ at a point P such that OP = 10 cm. (v) Read and record the corresponding value of the current I and the voltage V. (vi) Repeat for other values of OP = 20 cm, 30 cm, 40 cm, 50 cm and 60 cm. (vii) Tabulate your readings. (viii) Plot a graph with V on the vertical axis and I on the horizontal axis, starting both axes from the origin (0,0). (ix) Determine the slope, s, of the graph. (x) Determine the value of V when I = 0. (xi) State two precautions taken to obtain accurate results.",
+      "b": "(i) State two advantages of a lead-acid accumulator over a dry Leclanché cell. (ii) A cell of emf 2 V and internal resistance 1 Ω passes current through an external load of 9 Ω. Calculate the potential drop across the cell."
+     },
+     "answer": {
+      "table": {
+       "columns": [
+        "OP(cm)",
+        "I(A)",
+        "V(V)"
+       ],
+       "rows": [
+        [
+         10.0,
+         0.22,
+         0.85
+        ],
+        [
+         20.0,
+         0.24,
+         0.8
+        ],
+        [
+         30.0,
+         0.26,
+         0.75
+        ],
+        [
+         40.0,
+         0.28,
+         0.7
+        ],
+        [
+         50.0,
+         0.3,
+         0.65
+        ],
+        [
+         60.0,
+         0.32,
+         0.6
+        ]
+       ],
+       "note": "I₀ = 0.28 A; V₀ = 0.9 V as printed."
+      },
+      "graph": {
+       "title": "The graph of V against I",
+       "scale": "2 cm represent 0.2 units on V axis; 2 cm represent 0.1 unit on I axis"
+      },
+      "slope": {
+       "working": "S = ΔV/ΔI = (0.9 – 0.5)/(0.36 – 0.2) = 0.4/0.16 = 2.5",
+       "result": 2.5,
+       "note": "As printed. V falls as I rises, so the true gradient is –2.5 (magnitude 2.5 Ω, the internal resistance)."
+      },
+      "v_at_I_zero": "When I = 0, V = 1.4 V",
+      "precautions": [
+       "I ensured tight connections.",
+       "I avoided dragging the jockey on potentiometer wire.",
+       "I avoided parallax errors in reading the ammeter and voltmeter.",
+       "I avoided zero error on the ammeter and voltmeter.",
+       "I opened the key when readings were not being taken."
+      ],
+      "b_i": "Advantages of lead-acid cell over Leclanché cell: has high voltage of 2 V; supplies higher current; low internal resistance; rechargeable with long life; no defects, e.g. local action or polarization.",
+      "b_ii": {
+       "working": [
+        "E = I(R + r), so I = E/(R + r) = 2/(9 + 1) = 0.2 A",
+        "V = Ir = 0.2 × 1 = 0.2 V"
+       ],
+       "result": "0.2 V",
+       "note": "As printed, 0.2 V is the drop across the internal resistance. The terminal p.d. across the 9 Ω load would be 0.2 × 9 = 1.8 V."
+      }
+     },
+     "answer_images": [
+      "images/2012/practical/ans3_graph3_V_vs_I.jpg"
+     ]
+    }
+   ],
+   "alternative_b": []
+  },
+  {
+   "year": 2011,
+   "title": "Physics 1 Practical, Alternative A (as printed in the book)",
+   "alternative_a": [
+    {
+     "number": 1,
+     "title": "Static friction of a wooden block (F against R)",
+     "apparatus": "A wooden block to which a hook is fixed, set of masses, spring balance and other necessary materials.",
+     "question_images": [
+      "images/2011/prac_q01_block_and_spring.jpg"
+     ],
+     "procedure": [
+      "(i) Record the mass mo indicated on the wooden block.",
+      "(ii) Place the block on the table.",
+      "(iii) Attach the spring balance to the hook.",
+      "(iv) Pull the spring balance horizontally with a gradual increase in force until the block just starts to move. Record the spring balance reading F.",
+      "(v) Repeat the procedure by placing in turn mass m = 200, 400, 600 and 800 g on top of the block. In each case, read and record the corresponding value of F.",
+      "(vi) Evaluate M = mo + m and R = M/100 in each case.",
+      "(vii) Tabulate your readings.",
+      "(viii) Plot a graph with F on the vertical axis and R on the horizontal axis.",
+      "(ix) Determine the slope, s, of the graph.",
+      "(x) State two precautions taken to ensure accurate results."
+     ],
+     "parts": [
+      {
+       "label": "(a) results",
+       "question": "Observation: Mo = 191.5 g; F = 60 g = 0.6 N",
+       "answer": {
+        "columns": [
+         "m (g)",
+         "F (N)",
+         "M = Mo + m (g)",
+         "R = M/100"
+        ],
+        "rows": [
+         [
+          "200",
+          "1.23",
+          "391.5",
+          "3.915"
+         ],
+         [
+          "400",
+          "1.85",
+          "591.5",
+          "5.915"
+         ],
+         [
+          "600",
+          "2.48",
+          "791.5",
+          "7.915"
+         ],
+         [
+          "800",
+          "3.12",
+          "991.5",
+          "9.915"
+         ]
+        ]
+       },
+       "answer_images": [
+        "images/2011/prac_ans_q01_graph1_F_vs_R.jpg"
+       ],
+       "note": "Graph scales: 4 cm = 1 unit on F axis; 2 cm = 1 unit on R axis."
+      },
+      {
+       "label": "Graph 1",
+       "question": "Slope S",
+       "answer": "S = delta-F/delta-R = (2.85 - 1.05)/(9.0 - 3.4) = 1.80/5.60 = 0.321"
+      },
+      {
+       "label": "(a)(x)",
+       "question": "Precautions",
+       "answer": "I avoided parallax error when reading the load on the spring balance; I tapped the wood to avoid sticking to the table."
+      },
+      {
+       "label": "(b)(i)",
+       "question": "Define coefficient of static friction.",
+       "answer": "The coefficient of static friction, mu, is the ratio of the frictional force F, when the body is just about to move, to the normal reaction R between two surfaces in contact."
+      },
+      {
+       "label": "(b)(ii)",
+       "question": "A block of wood of mass 0.5 kg is pulled horizontally on a table by a force of 2.5 N. Calculate the coefficient of static friction between the two surfaces. (g = 10 m/s^2)",
+       "answer": "mu = F/R = F/mg = 2.5/(0.5 x 10) = 0.5"
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "title": "Refraction through a rectangular glass prism (cos theta against phi)",
+     "apparatus": "A rectangular glass prism, drawing paper, optical pins.",
+     "question_images": [
+      "images/2011/prac_q02_prism_ray_trace.jpg"
+     ],
+     "procedure": [
+      "(i) Trace the outline ABCD of the rectangular glass prism on the drawing paper provided.",
+      "(ii) Remove the prism. Select a point N on AB such that AN is about one quarter of AB.",
+      "(iii) Draw the normal LNM. Also draw a line RN to make an angle theta = 75 degrees with AB at N.",
+      "(iv) Fix two pins, P1 and P2 on line RN. Replace the prism on its outline.",
+      "(v) Fix two other pins at P3 and P4 such that they appear to be in a straight line with the images of the pins at P1 and P2 when viewed through the prism from side DC.",
+      "(vi) Remove the prism and the pins at P3 and P4. Draw a line to join P3 and P4. Produce line P4P3 to meet the DC at O. Draw a line to join NO.",
+      "(vii) Produce line NO.",
+      "(viii) Measure and record the values of MO and NO.",
+      "(ix) Evaluate phi = MO/NO and cos(theta).",
+      "(x) Repeat the procedure for four other values of theta = 65, 55, 45 and 35 degrees. In each case, evaluate phi and cos(theta).",
+      "(xi) Tabulate your readings.",
+      "(xii) Plot a graph with cos(theta) on the vertical axis and phi on the horizontal axis.",
+      "(xiii) Determine the slope, s, of the graph.",
+      "(xiv) State two precautions taken to ensure accurate results."
+     ],
+     "parts": [
+      {
+       "label": "(a) results",
+       "question": "Observation",
+       "answer": {
+        "columns": [
+         "theta (deg)",
+         "MO (cm)",
+         "NO (cm)",
+         "phi = MO/NO",
+         "cos(theta)"
+        ],
+        "rows": [
+         [
+          "70",
+          "1.5",
+          "6.5",
+          "0.231",
+          "0.342"
+         ],
+         [
+          "65",
+          "1.9",
+          "6.8",
+          "0.279",
+          "0.423"
+         ],
+         [
+          "55",
+          "2.6",
+          "7.0",
+          "0.371",
+          "0.574"
+         ],
+         [
+          "45",
+          "3.3",
+          "7.4",
+          "0.446",
+          "0.707"
+         ],
+         [
+          "35",
+          "4.0",
+          "7.7",
+          "0.519",
+          "0.819"
+         ]
+        ]
+       },
+       "answer_images": [
+        "images/2011/prac_ans_q02_graph2_cos_vs_phi.jpg"
+       ],
+       "note": "The question gives the first angle as 75 degrees but the table (cos 0.342) corresponds to 70 degrees."
+      },
+      {
+       "label": "Graph 2",
+       "question": "Slope S",
+       "answer": "S = delta cos(theta)/delta phi = (0.95 - 0.40)/(0.60 - 0.27) = 0.55/0.33 = 1.6"
+      },
+      {
+       "label": "(a)(xiv)",
+       "question": "Precautions",
+       "answer": "I ensured that pins are vertically erect; I avoided error due to parallax when reading the protractor and the metre rule; I ensured neat traces; I ensured that pins are reasonably spaced."
+      },
+      {
+       "label": "(b)(i)",
+       "question": "State Snell's law of refraction.",
+       "answer": "Snell's law states that the ratio of the sine of the angle of incidence to the sine of the angle of refraction is constant for a given pair of media."
+      },
+      {
+       "label": "(b)(ii)",
+       "question": "Calculate the critical angle for the glass prism used in the experiment above if its refractive index is 1.5.",
+       "answer": "n = 1/sin C; sin C = 1/n = 1/1.5 = 0.667; C = sin^-1(0.667) = 41.80 degrees."
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "title": "Bulb and potentiometer wire (log I against log V)",
+     "apparatus": "Cells, a bulb, a key, a jockey, an ammeter, a voltmeter, a potentiometer wire PQ and other necessary apparatus.",
+     "question_images": [
+      "images/2011/prac_q03_potentiometer_circuit.jpg"
+     ],
+     "procedure": [
+      "(i) Measure and record the emf E of the battery.",
+      "(ii) Set-up a circuit as shown in the diagram above.",
+      "(iii) Close the key K and use the jockey to make a firm contact at J on the potentiometer wire such that PJ = x = 10 cm.",
+      "(iv) Take and record the corresponding ammeter reading I and voltmeter reading V.",
+      "(v) Evaluate log V and log I.",
+      "(vi) Repeat the procedure for other values of x = 20, 30, 40, 50 and 60 cm.",
+      "(vii) Tabulate your readings.",
+      "(viii) Plot a graph with log I on the vertical axis and log V on the horizontal axis.",
+      "(ix) Determine the slope, s, of the graph.",
+      "(x) Determine the intercept, c, on the vertical axis.",
+      "(xi) State two precautions taken to ensure accurate results."
+     ],
+     "parts": [
+      {
+       "label": "(a) results",
+       "question": "Observation: Emf E = 2.5 V",
+       "answer": {
+        "columns": [
+         "x (cm)",
+         "V (V)",
+         "I (A)",
+         "log V",
+         "log I"
+        ],
+        "rows": [
+         [
+          "10.0",
+          "0.3",
+          "0.3",
+          "-0.523",
+          "-0.532"
+         ],
+         [
+          "20.0",
+          "0.4",
+          "0.4",
+          "-0.398",
+          "-0.398"
+         ],
+         [
+          "30.0",
+          "0.5",
+          "0.5",
+          "-0.301",
+          "-0.301"
+         ],
+         [
+          "40.0",
+          "0.6",
+          "0.6",
+          "-0.222",
+          "-0.222"
+         ],
+         [
+          "50.0",
+          "0.7",
+          "0.7",
+          "-0.155",
+          "-0.155"
+         ],
+         [
+          "60.0",
+          "0.8",
+          "0.8",
+          "-0.097",
+          "-0.097"
+         ]
+        ]
+       },
+       "answer_images": [
+        "images/2011/prac_ans_q03_graph3_logI_vs_logV.jpg"
+       ],
+       "note": "First-row log I prints as -0.532 (log 0.3 = -0.523). Graph scale: 2 cm = 0.1 on both axes."
+      },
+      {
+       "label": "Graph 3",
+       "question": "Slope and intercept",
+       "answer": "S = delta log I/delta log V = (-0.1 - (-0.4))/(-0.1 - (-0.4)) = 0.3/0.3 = 1. Intercept C = 0.005."
+      },
+      {
+       "label": "(a)(xi)",
+       "question": "Precautions",
+       "answer": "I avoided parallax error when reading the ammeter and voltmeter; I ensured tight connections; I opened the key when readings are not being taken, to ensure that the cells do not run down; I ensured that the jockey is not dragged along the potentiometer wire."
+      },
+      {
+       "label": "(b)(i)",
+       "question": "How is the brightness of the bulb affected as x increases? Give a reason for your answer.",
+       "answer": "As x increases, the brightness of the bulb increases. As x increases, the voltage and current through the bulb also increase, hence the brightness increases."
+      },
+      {
+       "label": "(b)(ii)",
+       "question": "List two electrical devices whose actions do not obey ohm's law.",
+       "answer": "Diode; capacitor; transistor; thermistor; thyristor (any two)."
+      }
+     ]
+    }
+   ],
+   "alternative_b": []
+  },
+  {
+   "year": 2010,
+   "alternative_a": [
+    {
+     "number": 1,
+     "title": "Pendulum (G = d^2/h)",
+     "paper": "Physics 1 Practical, Alternative A",
+     "question_images": [
+      "images/2010/prac_q1_pendulum_setup.png",
+      "images/2010/prac_q1_graph1_G_vs_h.png"
+     ],
+     "question": {
+      "setup": "You are provided with three retort stands, a pendulum bob, drawing board, stopwatch and other necessary apparatus. Using the diagram as a guide, carry out the instructions.",
+      "steps": [
+       "Fix the drawing paper on the drawing board and hold the board with two clamps such that it is vertical.",
+       "Suspend the pendulum bob such that it hangs freely in front of the drawing paper.",
+       "Draw a line RP representing the rest position of the pendulum string and mark the position P of the centre of the pendulum bob at rest.",
+       "Displace the pendulum bob to one side in a plane parallel to the drawing board.",
+       "Mark the new position P' of the centre of the bob.",
+       "Measure and record the perpendicular distance d of P' from the line RP.",
+       "Evaluate and record d^2.",
+       "Measure and record the vertical height h of P' above P.",
+       "Evaluate G = d^2 / h.",
+       "Repeat the procedure for four other positions of P'.",
+       "Tabulate your readings.",
+       "Remove the drawing board so that the pendulum bob can swing freely.",
+       "Set the pendulum bob oscillating through a small amplitude and determine the time t for 20 oscillations.",
+       "Determine and record the period T.",
+       "Plot a graph with G on the vertical axis and h on the horizontal axis, starting both axes from the origin (0,0).",
+       "Determine the intercept I on the horizontal axis.",
+       "Evaluate A = 1 / (19.7 T^2).",
+       "State two precautions taken to obtain accurate results."
+      ],
+      "b": [
+       "(i) Distinguish between the period and frequency of oscillation of a simple pendulum.",
+       "(ii) Differentiate between oscillatory and rotational motions."
+      ]
+     },
+     "answer": {
+      "table": {
+       "d_cm": [
+        5.2,
+        6.7,
+        7.9,
+        8.7,
+        9.8
+       ],
+       "d2_cm2": [
+        27.04,
+        44.89,
+        62.41,
+        75.69,
+        96.04
+       ],
+       "h_cm": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+       ],
+       "G": [
+        27.04,
+        22.445,
+        20.803,
+        18.903,
+        19.208
+       ]
+      },
+      "time_for_20_oscillations_s": 19.5,
+      "T_s": 0.975,
+      "graph_1": "Graph of G against h. Scale: 2 cm = 5 units on G axis, 2 cm = 2 units on h axis. Intercept I on horizontal axis = 11 cm.",
+      "A": "1 / (19.7 x 0.975^2) = 0.0534",
+      "precautions": [
+       "Ensured neat traces",
+       "Avoided draught during conical oscillation",
+       "Avoided parallax error when reading oscillation",
+       "Noted the zero error on the metre rule and stopwatch"
+      ],
+      "b_i": "Period is the time to complete one oscillation while frequency is the number of complete oscillations in one second. The unit of period is the second (s) while that of frequency is hertz (Hz).",
+      "b_ii": {
+       "oscillatory_motion": "A to and fro type of motion, e.g. motion of a pendulum, swing in motion, vibrating tuning fork.",
+       "rotational_motion": "The turning of an object about an axis, e.g. motion of the earth about its axis, rotating fan blade."
+      }
+     },
+     "needs_check": false
+    },
+    {
+     "number": 2,
+     "title": "Glass block, plane mirror and refractive index",
+     "paper": "Physics 1 Practical, Alternative A",
+     "question_images": [
+      "images/2010/prac_q2_glass_block_diagram.png",
+      "images/2010/prac_q2_graph2_m_vs_n.png"
+     ],
+     "question": {
+      "setup": "You are provided with a glass block, plane mirror and optical pins.",
+      "steps": [
+       "Place the glass block on a drawing sheet and trace its outline ABCD as shown in the diagram.",
+       "Remove the block, measure and record the width W of the block.",
+       "Draw a normal ON to DC at a point about one-quarter the length of DC.",
+       "Draw a line making an angle i = 10 degrees with the normal.",
+       "Replace the block on its outline and mount the plane mirror vertically behind the block such that it makes good contact with the face AB.",
+       "Stick two pins P1 and P2 on the line MO.",
+       "Looking through the face CD, stick two other pins P3 and P4 such that they appear to be in a straight line with the images of pins P1 and P2 seen through the block.",
+       "Join P3 and P4 with a straight line and extend it to touch the face CD at O'.",
+       "Draw a perpendicular line from the midpoint of OO' to meet AB at Q.",
+       "Draw lines OQ, O'Q and normal O'N' produced.",
+       "Measure and record theta, e and d.",
+       "Evaluate m = sin e and n = cos(theta / 2).",
+       "Repeat the procedure for i = 20, 30, 40 and 50 degrees.",
+       "Tabulate your readings.",
+       "Plot a graph with m on the vertical axis and n on the horizontal axis.",
+       "Determine the slope s of the graph and evaluate q = 2 W s.",
+       "State two precautions taken to ensure accurate results."
+      ],
+      "b": [
+       "(i) Explain the term refractive index and give a mathematical expression for it in terms of wavelength.",
+       "(ii) State the conditions necessary for total internal reflection to occur for a given pair of media."
+      ]
+     },
+     "answer": {
+      "W_cm": 6.3,
+      "table": {
+       "i_deg": [
+        10,
+        20,
+        30,
+        40,
+        50
+       ],
+       "theta_deg": [
+        16,
+        28,
+        44,
+        53,
+        67
+       ],
+       "e_deg": [
+        15,
+        24,
+        34,
+        43,
+        51
+       ],
+       "d_cm": [
+        1.8,
+        3.2,
+        5.1,
+        6.4,
+        8.4
+       ],
+       "m_sin_e": [
+        0.259,
+        0.407,
+        0.559,
+        0.682,
+        0.777
+       ],
+       "n_cos_half_theta": [
+        0.99,
+        0.97,
+        0.927,
+        0.895,
+        0.834
+       ]
+      },
+      "graph_2": "Graph of m against n. Scale: 2 cm = 0.1 unit on m axis, 2 cm = 0.02 unit on n axis.",
+      "slope_S": "(0.73 - 0.40) / (0.972 - 0.880) = 0.33 / 0.092 = 3.587",
+      "q": "2 W s = 2 x 6.3 x 3.587 = 45.196",
+      "precautions": [
+       "Ensured neat traces",
+       "Ensured pins are vertically placed",
+       "Ensured reasonable spacing of optical pins",
+       "Avoided parallax errors on the protractors",
+       "Avoided zero error on the protractors and metre rule"
+      ],
+      "b_i": "Refractive index is the ratio of the velocity of light in air to the velocity in another medium when light passes from air to a material medium. n = velocity of light in air / velocity of light in medium = lambda1 / lambda2.",
+      "b_ii": "The light must be travelling from a denser medium to a less dense medium, and the angle of incidence in the denser medium must be greater than the critical angle."
+     },
+     "needs_check": false
+    },
+    {
+     "number": 3,
+     "title": "Potentiometer and voltmeter",
+     "paper": "Physics 1 Practical, Alternative A",
+     "question_images": [
+      "images/2010/prac_q3_potentiometer_circuit.png",
+      "images/2010/prac_q3_graph3_Vinv_vs_Xinv.png"
+     ],
+     "question": {
+      "setup": "You are provided with a voltmeter V, a chemical cell/battery E, two standard resistors R1 and R2, a potentiometer AB, a key K, a jockey and other necessary materials.",
+      "steps": [
+       "Set up a circuit as shown in the diagram.",
+       "Close the key K.",
+       "Make contact with the potentiometer wire AB using the jockey at a point C such that AC = x = 20 cm.",
+       "Read and record the voltmeter reading V.",
+       "Repeat the procedure for other values of X = 30, 40, 50, 60 and 80 cm.",
+       "Evaluate X^-1 and V^-1.",
+       "Tabulate your readings.",
+       "Plot a graph with V^-1 on the vertical axis and X^-1 on the horizontal axis, starting both axes from the origin (0,0).",
+       "Determine the: (A) slope s of the graph; (B) intercept c on the vertical axis.",
+       "State two precautions taken to ensure accurate results."
+      ],
+      "b": [
+       "(i) State two devices in which Ohm's law does not apply.",
+       "(ii) A current of 1 A is supplied to two resistors of resistances 2 ohm and 3 ohm connected in parallel. Calculate the current in each resistor."
+      ]
+     },
+     "answer": {
+      "table": {
+       "X_cm": [
+        20,
+        30,
+        40,
+        50,
+        60,
+        80
+       ],
+       "V_volt": [
+        0.15,
+        0.25,
+        0.35,
+        0.4,
+        0.5,
+        0.7
+       ],
+       "X_inverse_per_cm": [
+        0.05,
+        0.033,
+        0.025,
+        0.02,
+        0.017,
+        0.013
+       ],
+       "V_inverse_per_volt": [
+        6.667,
+        4.0,
+        2.857,
+        2.5,
+        2.0,
+        1.429
+       ]
+      },
+      "graph_3": "Graph of V^-1 against X^-1.",
+      "slope_S": "(6.00 - 1.60) / (0.048 - 0.014) = 4.4 / 0.034 = 129.41",
+      "intercept_c": -0.2,
+      "precautions": [
+       "Ensured tight connections",
+       "Avoided errors due to dragging of jockey along the wire",
+       "Avoided parallax errors when reading voltmeter or metre rule",
+       "Removed the key when reading was not being taken to prevent the cells running down"
+      ],
+      "b_i": "Valves, diode (p-n), metal rectifier, transistors, etc. (any two).",
+      "b_ii": {
+       "equivalent_resistance": "1/R = 1/2 + 1/3 = 5/6, R = 6/5 ohm",
+       "voltage": "V = IR = 1 x 6/5 = 6/5 V",
+       "current_in_2_ohm": "(6/5) / 2 = 3/5 A = 0.6 A",
+       "current_in_3_ohm": "(6/5) / 3 = 2/5 A = 0.4 A"
+      }
+     },
+     "needs_check": false
+    }
+   ],
+   "alternative_b": []
+  },
+  {
+   "year": 2009,
+   "alternative_a": [
+    {
+     "number": 1,
+     "title": "Bifilar suspension of a metre rule (T^2 against h)",
+     "paper": "Physics 1 Practical, Alternative A",
+     "question_images": [
+      "images/2009/prac_q1_metre_rule_setup.png",
+      "images/2009/prac_q1_graph1_T2_vs_h.png"
+     ],
+     "question": {
+      "setup": "You are provided with two metre rules and other necessary apparatus.",
+      "steps": [
+       "Place one of the rules on a knife edge and determine its centre of gravity C. Mark this position with a piece of chalk.",
+       "Read and record the mass M of the metre rule written on the reverse side of it.",
+       "Attach the mass M = 100 g firmly to the rule AB at C using sellotape.",
+       "Suspend the metre rule by two parallel threads of length h = 40 cm each at the 10 cm and 90 cm marks. Ensure that the graduated face of the metre rule is facing upwards.",
+       "Set the rule AB into a small angular oscillation about the vertical axis through its centre of gravity.",
+       "Determine the time t for 20 complete oscillations. Evaluate the period T and T^2.",
+       "Read and record the value of d in metres.",
+       "Keeping d constant throughout the experiment, repeat the procedure for other values of h = 50, 60, 70 and 80 cm. In each case determine the corresponding values of t, T and T^2.",
+       "Tabulate your readings.",
+       "Plot a graph of T^2 on the vertical axis and h on the horizontal axis.",
+       "Determine the slope s of the graph.",
+       "Evaluate k = s / Q where Q = 2 / (25 d^2).",
+       "State two precautions taken to ensure accurate results."
+      ],
+      "b": [
+       "(i) Define the term couple as it relates to rotational or oscillatory systems.",
+       "(ii) Give two practical applications of a couple in everyday life."
+      ]
+     },
+     "answer": {
+      "table": {
+       "h_cm": [
+        40.0,
+        50.0,
+        60.0,
+        70.0,
+        80.0
+       ],
+       "t_s": [
+        15.0,
+        17.0,
+        19.0,
+        21.0,
+        23.0
+       ],
+       "T_s": [
+        0.75,
+        0.85,
+        0.95,
+        1.05,
+        1.15
+       ],
+       "T2_s2": [
+        0.563,
+        0.723,
+        0.903,
+        1.103,
+        1.323
+       ]
+      },
+      "graph_1": "Graph of T^2 against h. Scale: 2 cm = 2 units on the T^2 axis (0.2 per large division), 2 cm = 10 units on the h axis.",
+      "slope_S": "dT^2 / dh = (1.32 - 0.76) / (80 - 52) = 0.56 / 28 = 0.02",
+      "Q": "2 / (25 x 80^2) = 0.0000125",
+      "k": "S / Q = 0.02 / 0.0000125; the book prints K = 160",
+      "precautions": [
+       "Ensured that the support of the bifilar pendulum is rigid.",
+       "Ensured smooth and regular oscillations in a horizontal plane.",
+       "Avoided error due to parallax in reading the metre rule and the stop watch.",
+       "Avoided zero error in the reading of the stop watch."
+      ],
+      "b_i": "A couple is a system of two parallel and equal but opposite forces not acting along the same line.",
+      "b_ii": "Opening and closing of taps; turning a spanner; riding or pedalling a bicycle; motion of a spinning spindle; setting a fly wheel in motion; turning a steering wheel of a vehicle (any two)."
+     },
+     "needs_check": true
+    },
+    {
+     "number": 2,
+     "title": "Cooling curves of water in two tins (C and D)",
+     "paper": "Physics 1 Practical, Alternative A",
+     "question_images": [
+      "images/2009/prac_q2_apparatus.png",
+      "images/2009/prac_q2_graph2_temp_vs_time.png"
+     ],
+     "question": {
+      "setup": "You are provided with a measuring cylinder, two different tins labelled C and D, a thermometer and other necessary materials.",
+      "steps": [
+       "Use the measuring cylinder to measure 100 cm^3 of water and pour it into the tin labelled C.",
+       "Heat the water in the tin almost to boiling (90 C).",
+       "Remove the tin and place it on a cork or wooden stand.",
+       "Insert the thermometer into the tin and record the temperature of the water every minute starting from 85 C until the temperature falls to 60 C.",
+       "Repeat the experiment with the tin labelled D using exactly the same volume of water and temperature range. Tabulate your readings.",
+       "On the same axes and scales, plot two graphs of temperature on the vertical axis and time on the horizontal axis from the readings obtained using tins C and D.",
+       "Label the graphs appropriately as C and D.",
+       "From each graph, read off the time taken to cool from 85 C to 65 C.",
+       "State two precautions taken to ensure accurate results."
+      ],
+      "b": [
+       "(i) Explain how heat losses by radiation and convection are minimized in a vacuum flask.",
+       "(ii) State four factors which affect the rate of evaporation of a liquid in an open container."
+      ]
+     },
+     "answer": {
+      "table": {
+       "time_min": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+       ],
+       "tin_C_temp": [
+        85.0,
+        83.0,
+        80.0,
+        78.0,
+        76.0,
+        74.0,
+        73.0,
+        71.0,
+        69.0,
+        67.0,
+        65.0,
+        64.0,
+        63.0,
+        61.0,
+        60.0
+       ],
+       "tin_D_temp": [
+        85.0,
+        82.0,
+        78.0,
+        76.0,
+        73.0,
+        72.0,
+        70.0,
+        68.0,
+        67.0,
+        65.0,
+        63.0,
+        61.0,
+        60.0
+       ]
+      },
+      "table_note": "Tin D has only 13 readings in the photo against 15 for tin C; check the book.",
+      "graph_2": "Graph of temperature (T) against time (t). Scale: 2 cm = 10 units on the temperature axis, 2 cm = 2 units on the time axis.",
+      "deduction": "Time taken to cool from 85 C to 65 C: Tin C = 10 min; Tin D = 9 min.",
+      "precautions": [
+       "Stirred the water gently to ensure uniform temperature.",
+       "Avoided splashing of the water.",
+       "Avoided parallax in reading the thermometer.",
+       "Avoided parallax error in reading the stop clock."
+      ],
+      "b_i": "Vacuum prevents conduction and convection; silvered walls minimize radiation; an insulating cork or stopper minimizes convection.",
+      "b_ii": [
+       "Temperature",
+       "Draught",
+       "Nature of the liquid",
+       "Humidity",
+       "Area of liquid surface exposed"
+      ]
+     },
+     "needs_check": true
+    },
+    {
+     "number": 3,
+     "title": "Potentiometer wire with standard resistor and ammeter",
+     "paper": "Physics 1 Practical, Alternative A",
+     "question_images": [
+      "images/2009/prac_q3_potentiometer_circuit.png"
+     ],
+     "question": {
+      "setup": "Connect the circuit as shown in the diagram. PQ is a potentiometer wire 100 cm long and R is a standard resistor of 5 ohm.",
+      "steps": [
+       "With the jockey J not making contact with PQ, close the switch. Read and record the ammeter reading I.",
+       "Open the switch.",
+       "Use the jockey to make contact with PQ at the 20 cm mark such that PJ = l = 20 cm. Close the switch, read and record the value I_l of the ammeter.",
+       "Repeat the procedure for other values of l = 35, 50, 65 and 80 cm. In each case determine the corresponding values of I_l and I_l^-1.",
+       "Tabulate your readings.",
+       "Plot a graph of I_l^-1 on the vertical axis and l^-1 on the horizontal axis, starting both axes from the origin (0,0).",
+       "From your graph deduce the value I_0 of I_l when l^-1 = 0.",
+       "Evaluate I_0 / I.",
+       "State two precautions taken to ensure accurate results."
+      ],
+      "b": [
+       "(i) Define the e.m.f. of a battery.",
+       "(ii) A cell X of e.m.f. 1.00 V is balanced by a length of 40.0 cm on a potentiometer wire. Another cell Y is balanced by a length of 60.0 cm on the same wire. Calculate the e.m.f. of Y."
+      ]
+     },
+     "answer": null,
+     "needs_check": true
+    }
+   ],
+   "alternative_b": []
+  },
+  {
+   "year": 2008,
+   "paper": "Practical – Alternative A",
+   "alternative_a": [
+    {
+     "number": 1,
+     "title": "Principle of moments, metre rule",
+     "question_images": [
+      "images/2008/practical/q1_metre_rule_moments.jpg"
+     ],
+     "question": {
+      "a": "You are provided with a uniform metre rule, a knife edge, masses and other necessary apparatus. (i) Suspend the metre rule horizontally on the knife edge. Read and record the point of balance G of the metre rule. Keep the knife edge at this point throughout the experiment. (ii) Using the thread provided, suspend the object labelled W at the 15 cm mark of the metre rule. (iii) Suspend a mass M = 20 g on the other side of G. Adjust the position of the mass until the metre rule balances horizontally again. (iv) Read and record the position Y of the mass M on the metre rule. (v) Determine and record the distance L between the mass and G. Also determine and record the distance D between W and G. (vi) Repeat the procedure for four other values of M = 30, 40, 50 and 60 g. In each case, ensure that W is kept constant at the 15 cm mark and the knife edge at G. (vii) Evaluate L⁻¹ in each case. Tabulate your readings. (viii) Plot a graph of M on the vertical axis against L⁻¹ on the horizontal axis. (ix) Determine the slope, s, of the graph. (x) Evaluate S/D. (xi) State two precautions taken to obtain accurate results.",
+      "b": "(i) State the principle of moments. (ii) Define centre of gravity."
+     },
+     "answer": {
+      "observation": "G = 50.0 cm; D = 35.0 cm",
+      "table": {
+       "columns": [
+        "M(g)",
+        "Y(cm)",
+        "L(cm)",
+        "L⁻¹(cm⁻¹)"
+       ],
+       "rows": [
+        [
+         20,
+         100.0,
+         50.0,
+         0.02
+        ],
+        [
+         30,
+         85.0,
+         35.0,
+         0.029
+        ],
+        [
+         40,
+         76.3,
+         26.3,
+         0.038
+        ],
+        [
+         50,
+         71.0,
+         21.0,
+         0.048
+        ],
+        [
+         60,
+         67.5,
+         17.5,
+         0.057
+        ]
+       ],
+       "note": "L = |Y – G|."
+      },
+      "graph": {
+       "title": "The graph of M(g) against L⁻¹ (cm⁻¹)",
+       "scale": "2 cm represent 10 units on M axis; 2 cm represent 0.01 unit on L⁻¹ axis"
+      },
+      "slope": {
+       "working": "S = ΔM/ΔL⁻¹ = (60 – 30)/(0.057 – 0.029) = 30/0.028 = 1071.4286",
+       "result": 1071.4286,
+       "note": "The book prints the lower L⁻¹ as 0.29; it should be 0.029."
+      },
+      "s_over_D": {
+       "working": "S/D = 1071.4286/35",
+       "result": 30.612
+      },
+      "precautions": [
+       "I avoided draught.",
+       "I avoided parallax error when taking on the metre rule.",
+       "I ensured that the suspended masses do not touch the table."
+      ],
+      "b_i": "The principle of moments for a body in equilibrium states that the sum of the clockwise moments about a point is equal to the sum of the anticlockwise moments about the same point.",
+      "b_ii": "The centre of gravity of a body is the point through which its resultant weight acts."
+     },
+     "answer_images": [
+      "images/2008/practical/ans1_graph1_M_vs_Linv.jpg"
+     ]
+    },
+    {
+     "number": 2,
+     "title": "Lens formula, displacement method (optical bench)",
+     "question_images": [
+      "images/2008/practical/q2_optical_bench_lens.jpg"
+     ],
+     "question": {
+      "a": "Using the above diagram as a guide, carry out the following instructions. (i) Fix a metre rule on the bench with its graduated side facing up. (ii) Place the illuminated object at the 0 cm end and the screen at the 100 cm end of the rule such that the distance d between the illuminated object and screen is 100 cm. (iii) Record the distance d. Also evaluate and record d². (iv) Place and move the converging lens between the illuminated object and the screen until a sharp diminished image of the object is formed on the screen. (v) Read and record the position l₁ of the lens. (vi) Now move the lens towards the object until another sharp image of the object is formed on the screen. (vii) Read and record the new position l₂ of the lens. (viii) Evaluate and record L = (l₁ – l₂), also evaluate L² and D = d² – L². (ix) Repeat the procedure for four values of d = 85, 75, 65 and 55 cm. Tabulate your readings. (x) Plot a graph of D on the vertical axis against d on the horizontal axis. (xi) Determine the slope, s, of the graph. (xii) Evaluate k₁ = s/4. (xiii) State two precautions taken to obtain accurate results.",
+      "b": "(i) Explain the statement the focal length of a converging lens is 15 cm. (ii) Distinguish between a real image and a virtual image."
+     },
+     "answer": {
+      "table": {
+       "columns": [
+        "d(cm)",
+        "d²(cm²)",
+        "L₁(cm)",
+        "L₂(cm)",
+        "L=(L₁–L₂)(cm)",
+        "L²(cm²)",
+        "D=d²–L²(cm²)"
+       ],
+       "rows": [
+        [
+         100,
+         10000,
+         80.0,
+         18.0,
+         62.0,
+         3844.0,
+         6156.0
+        ],
+        [
+         85,
+         7225,
+         65.5,
+         20.0,
+         45.5,
+         2070.3,
+         5154.7
+        ],
+        [
+         75,
+         5625,
+         54.5,
+         21.0,
+         33.5,
+         1122.3,
+         4502.7
+        ],
+        [
+         65,
+         4225,
+         44.5,
+         22.5,
+         22.0,
+         484.0,
+         3741.0
+        ],
+        [
+         55,
+         3025,
+         35.5,
+         24.0,
+         11.5,
+         132.3,
+         2892.7
+        ]
+       ]
+      },
+      "graph": {
+       "title": "The graph of D against d",
+       "scale": "2 cm represent 1000 units on D axis; 2 cm represent 10 units on d axis"
+      },
+      "slope": {
+       "working": "S = ΔD/Δd = (5400 – 3000)/(95 – 55) = 2400/40 = 60",
+       "result": 60
+      },
+      "k1": {
+       "working": "k₁ = S/4 = 60/4 = 15",
+       "result": 15,
+       "unit": "cm (focal length)"
+      },
+      "precautions": [
+       "I avoided parallax error when reading the metre rule.",
+       "I ensured that the optical components are correctly aligned.",
+       "I ensured that the lens is vertically placed in the lens holder."
+      ],
+      "b_i": "This statement means that the distance between the optical centre of a converging lens and its principal focus is 15 cm.",
+      "b_ii": "A real image can be received on a screen while a virtual image cannot be received on a screen. A real image is formed by real intersection of rays of light while a virtual image is formed by apparent or imaginary intersection of rays of light."
+     },
+     "answer_images": [
+      "images/2008/practical/ans2_graph2_D_vs_d.jpg"
+     ]
+    },
+    {
+     "number": 3,
+     "title": "Metre bridge, resistance wires",
+     "question_images": [
+      "images/2008/practical/q3_metre_bridge_circuit.jpg"
+     ],
+     "question": {
+      "a": "You are provided with two resistance wires labelled A and B, a 1 Ω standard resistor Rx and other necessary apparatus. (i) Connect Rx in the left hand gap of the metre bridge, a length L = 100 cm of wire A in the right hand gap and the other apparatus as shown in the diagram above. (ii) Determine and record the balance point P on the bridge wire NQ. (iii) Measure and record lx = NP and ly = PQ. (iv) Evaluate R₁ = (ly/lx)Rx. (v) Repeat the procedure for four other values of L = 95, 85, 75 and 65 cm. In each case, determine and record the balance point P and the lengths lx and ly. Also evaluate R₁. (vi) Repeat the experiment with the second wire B. Obtain the balance points P and the values of lx and ly. (vii) Evaluate R₂ = (ly/lx)Rx in each case. Tabulate your readings. (viii) Plot a graph of R₂ on the vertical axis against R₁ on the horizontal axis. (ix) Determine the slope, s, of the graph. (x) Evaluate k = √s. (xi) State two precautions taken to obtain accurate results.",
+      "b": "(i) State two advantages of using a potentiometer over a voltmeter for measuring potential difference. (ii) Define internal resistance of a cell."
+     },
+     "answer": {
+      "table_wire_A": {
+       "Rx_ohm": 1,
+       "columns": [
+        "L(cm)",
+        "lx(cm)",
+        "ly(cm)",
+        "R₁=(ly/lx)Rx"
+       ],
+       "rows": [
+        [
+         100,
+         31.0,
+         69.0,
+         2.226
+        ],
+        [
+         95,
+         32.3,
+         67.7,
+         2.096
+        ],
+        [
+         85,
+         34.7,
+         65.3,
+         1.882
+        ],
+        [
+         75,
+         37.5,
+         62.5,
+         1.667
+        ],
+        [
+         65,
+         41.0,
+         59.0,
+         1.439
+        ]
+       ]
+      },
+      "table_wire_B": {
+       "columns": [
+        "L(cm)",
+        "lx(cm)",
+        "ly(cm)",
+        "R₂=(ly/lx)Rx"
+       ],
+       "rows": [
+        [
+         100,
+         18.8,
+         81.2,
+         4.319
+        ],
+        [
+         95,
+         19.5,
+         80.5,
+         4.128
+        ],
+        [
+         85,
+         21.4,
+         78.6,
+         3.673
+        ],
+        [
+         75,
+         23.7,
+         76.3,
+         3.219
+        ],
+        [
+         65,
+         26.5,
+         73.5,
+         2.774
+        ]
+       ],
+       "note": "The first lx is smudged in the photo ('18.C'); read as 18.8 (81.2/18.8 = 4.319). The second ly is smudged ('C0.5'); read as 80.5."
+      },
+      "graph": {
+       "title": "The graph of R₂ against R₁",
+       "scale": "4 cm represent 1 unit on R₂ axis; 4 cm represent 0.5 unit on R₁ axis"
+      },
+      "slope": {
+       "working": "S = ΔR₂/ΔR₁ = (3.85 – 2.00)/(2.00 – 1.05) = 1.85/0.95 = 1.947",
+       "result": 1.947
+      },
+      "k": {
+       "working": "k = √S = √1.947 = 1.395",
+       "result": 1.395
+      },
+      "precautions": [
+       "I ensured tight connections.",
+       "I avoided parallax errors when reading the metre rule.",
+       "I avoided dragging the jockey so as not to scratch the resistance wire.",
+       "I removed the key when readings were not being taken."
+      ],
+      "b_i": "Advantages of a potentiometer over a voltmeter: (1) a potentiometer has a higher degree of accuracy than a voltmeter; (2) there is no friction in a potentiometer while it is present in a voltmeter; (3) the range can be increased in a potentiometer while this is not possible in a voltmeter.",
+      "b_ii": "The internal resistance of a cell is defined as the opposition to the flow of current through the cell or the cell electrolyte."
+     },
+     "answer_images": [
+      "images/2008/practical/ans3_graph3_R2_vs_R1.jpg"
+     ]
+    }
+   ],
+   "alternative_b": []
+  },
+  {
+   "year": 2007,
+   "paper": "Practical – Alternative A",
+   "alternative_a": [
+    {
+     "number": 1,
+     "title": "Simple pendulum",
+     "question_images": [
+      "images/2007/practical/q1_pendulum_apparatus.jpg"
+     ],
+     "question": {
+      "a": "You are provided with a retort stand, clamp and boss, a pendulum bob, a piece of thread and other necessary apparatus. Carry out the following experiment: (i) set up the apparatus as shown in the diagram above; (ii) measure and record the distance l = 130 cm from the centre of the bob to the point of suspension of the pendulum; (iii) displace the pendulum through a small angle and release. Allow the pendulum to oscillate freely; (iv) determine the time t for 20 complete oscillations; (v) also, determine the period T of the oscillations; (vi) evaluate T² and L = l – 30; (vii) repeat the procedure for four other values of l = 110, 90, 70 and 50 cm; (viii) in each case determine t and evaluate T, T² and L. Tabulate your readings; (ix) plot a graph of T² on the vertical axis against L on the horizontal axis, starting both axes from the origin (0,0); (x) determine the slope, s, of the graph. Also determine the intercept, C, of the graph on the T² axis; (xi) evaluate: I. k₁ = 4π²/s [Take π = 22/7]; II. k₂ = C/s; (xii) state two precautions taken to ensure accurate results.",
+      "b": "(i) What is meant by the period of oscillation of an oscillating body? (ii) Explain acceleration of free fall due to gravity."
+     },
+     "answer": {
+      "table": {
+       "columns": [
+        "l(cm)",
+        "t1(s)",
+        "t2(s)",
+        "t=(t1+t2)/2(s)",
+        "T(s)",
+        "T²(s²)",
+        "L=l–30(cm)"
+       ],
+       "rows": [
+        [
+         130.0,
+         47.5,
+         47.1,
+         47.3,
+         2.365,
+         5.593,
+         100.0
+        ],
+        [
+         110.0,
+         43.1,
+         43.5,
+         43.3,
+         2.165,
+         4.687,
+         80.0
+        ],
+        [
+         90.0,
+         39.6,
+         39.4,
+         39.5,
+         1.975,
+         3.901,
+         60.0
+        ],
+        [
+         70.0,
+         35.0,
+         34.6,
+         34.8,
+         1.74,
+         3.028,
+         40.0
+        ],
+        [
+         50.0,
+         29.0,
+         29.2,
+         29.1,
+         1.455,
+         2.117,
+         20.0
+        ]
+       ],
+       "note": "First column printed as 'L(cm)' but the values are l (pendulum length). Smudged cells read from context: t₂ for 90 cm printed '30.4' read as 39.4 (mean 39.5); t for 130 cm printed '47.3'; T for 50 cm printed '1.755', read as 1.455 (29.1/20; T² = 2.117)."
+      },
+      "graph": {
+       "title": "The graph of T² against L",
+       "scale": "4 cm represent 1 unit on T² axis; 2 cm represent 10 units on L axis"
+      },
+      "slope": {
+       "working": "S = ΔT²/ΔL = (3.9 – 2.0)/(60 – 16) = 1.9/44 = 0.043",
+       "result": 0.043
+      },
+      "intercept": {
+       "C": 1.32
+      },
+      "k1": {
+       "working": "k₁ = 4π²/S = (4/0.043) × (22/7) × (22/7) ≈ 918.9",
+       "result": 918.9,
+       "note": "The printed final value is smudged ('973.942' / '978.842'); 4 × (22/7)²/0.043 = 918.9."
+      },
+      "k2": {
+       "working": "k₂ = C/S = 1.32/0.043 = 30.698",
+       "result": 30.698
+      },
+      "precautions": [
+       "I avoided conical oscillations.",
+       "I avoided draught.",
+       "I avoided parallax error in the metre rule and stop clock.",
+       "I ensured firm suspension of pendulum."
+      ],
+      "b_i": "The period of oscillation of a body is the time taken by the body to complete one oscillation.",
+      "b_ii": "If a body is falling under its own weight alone, the rate of change of its velocity with time as a result of earth's gravitational pull is known as the acceleration of free fall due to gravity."
+     },
+     "answer_images": [
+      "images/2007/practical/ans1_graph1_T2_vs_L.jpg"
+     ]
+    },
+    {
+     "number": 2,
+     "title": "Prism and plane mirror (deviation / angle e against θ)",
+     "question_images": [
+      "images/2007/practical/q2_prism_plane_mirror.jpg"
+     ],
+     "question": {
+      "a": "Using the above diagram as a guide, carry out the following experiment: (i) place the equilateral triangular glass prism on the drawing paper. Trace the outline ABC of the prism; (ii) remove the prism. Draw a line NO such that it makes an angle i = 25° with the normal at point O on side AB; (iii) fix two pins R₁ and R₂ vertically on line NO. Replace the prism on its outline; (iv) place the reflecting surface of the plane mirror in contact with face AC of the prism; (v) looking through face BC of the prism, fix two other pins at R₃ and R₄ such that the pins appear to be in a straight line with the image of the pins at R₁ and R₂; (vi) remove the prism, the mirror and the pins. Draw a line to join points R₄ and R₃; (vii) produce line R₄R₃ to meet line NO produced at T; (viii) measure and record the angles θ at T and e at D; (ix) repeat the procedure for four other values of i = 30°, 35°, 40° and 45°. In each case, measure and record the corresponding values of θ and e. Tabulate your readings; (x) plot a graph of e on the vertical axis and θ on the horizontal axis, starting both axes from the origin (0,0); (xi) determine the slope, s, of the graph and the intercept on the horizontal axis; (xii) evaluate k = s⁻¹; (xiii) state two precautions taken to ensure accurate results. [Attach your traces to your answer booklets]",
+      "b": "(i) State four characteristics of the image of an object formed by a plane mirror. (ii) State two conditions necessary for total internal reflection to occur in a medium."
+     },
+     "answer": {
+      "table": {
+       "columns": [
+        "i°",
+        "θ°",
+        "e°"
+       ],
+       "rows": [
+        [
+         25,
+         70,
+         28
+        ],
+        [
+         30,
+         63,
+         30
+        ],
+        [
+         35,
+         51,
+         36
+        ],
+        [
+         40,
+         46,
+         39
+        ],
+        [
+         45,
+         36,
+         46
+        ]
+       ]
+      },
+      "graph": {
+       "title": "The graph of e against θ",
+       "scale": "2 cm represent 10 units on e-axis; 2 cm represent 20 units on θ-axis"
+      },
+      "slope": {
+       "working": "S = Δe/Δθ = (41.5 – 10)/(100 – 40) = 31.5/60 = 0.525",
+       "result": 0.525,
+       "note": "The numerator is smudged in the photo ('11.5 – 10'); 31.5 = 41.5 – 10 matches the printed 31.5/60. e falls as θ rises, so the true gradient is –0.525; the book quotes the magnitude."
+      },
+      "intercept": {
+       "horizontal_axis": 120
+      },
+      "k": {
+       "working": "k = S⁻¹ = 0.525⁻¹ = 1.9",
+       "result": 1.9
+      },
+      "precautions": [
+       "I ensured neat traces.",
+       "I avoided parallax error in reading protractor.",
+       "I ensured that the pins are well spaced.",
+       "I ensured that mirror is firmly attached to the prism."
+      ],
+      "b_i": "Characteristics of images formed by a plane mirror: it is virtual; it is erect; it is laterally inverted; it is the same size as object; it is the same distance behind the mirror as the object is in front.",
+      "b_ii": "For total internal reflection to occur: light must be travelling from a more dense to a less dense medium; the angle of incidence in the denser medium must be greater than the critical angle."
+     },
+     "answer_images": [
+      "images/2007/practical/ans2_graph2_e_vs_theta.jpg"
+     ]
+    },
+    {
+     "number": 3,
+     "title": "Resistance boxes, potential difference and internal resistance",
+     "question_images": [
+      "images/2007/practical/q3_resistance_boxes_circuit.jpg"
+     ],
+     "question": {
+      "a": "You have been provided with an accumulator E, a standard resistor Rx, two resistance boxes RB₁ and RB₂, two keys K₁ and K₂ and other necessary apparatus. (i) Measure and record the e.m.f of the accumulator. (ii) Connect a circuit as shown above. (iii) Set the resistance R, in the resistance boxes such that R in RB₁ = R in RB₂ = 1 Ω. (iv) With K₁ open and K₂ closed, measure and record the potential difference V₀ across the standard resistor Rx. (v) Close K₁ and K₂. Read and record the potential difference V₁ across Rx. (vi) Evaluate V₁⁻¹. (vii) Repeat procedure (v) for four other values of R = 2, 3, 4 and 5 Ω respectively. In each case, ensure that the value of R in RB₁ is equal to the value of R in RB₂. (viii) Evaluate V₁⁻¹ in each case. Tabulate your readings. (ix) Plot a graph of V₁⁻¹ on the vertical axis against R on the horizontal axis starting both axes from the origin (0,0). (x) Determine the slope, s, of the graph and the intercept I on the vertical axis. (xi) Evaluate y = I/s. (xii) State two precautions taken to ensure accurate results.",
+      "b": "(i) Explain what is meant by the potential difference between two points in an electric circuit. (ii) A cell has an e.m.f of 3 V. When it is connected across a resistor of resistance 4 Ω, a current of 0.5 A passes through the circuit. Calculate the internal resistance of the cell."
+     },
+     "answer": {
+      "observation": "E.m.f = 3.0 V; V₀ = 1.4 V",
+      "table": {
+       "columns": [
+        "R(Ω)",
+        "V(V)",
+        "V⁻¹(V⁻¹)"
+       ],
+       "rows": [
+        [
+         1.0,
+         1.2,
+         0.833
+        ],
+        [
+         2.0,
+         1.1,
+         0.909
+        ],
+        [
+         3.0,
+         1.0,
+         1.0
+        ],
+        [
+         4.0,
+         0.9,
+         1.111
+        ],
+        [
+         5.0,
+         0.8,
+         1.25
+        ]
+       ]
+      },
+      "graph": {
+       "title": "The graph of V⁻¹ against R",
+       "scale": "2 cm represent 0.2 unit on V⁻¹ axis; 2 cm represent 1 unit on R axis"
+      },
+      "slope": {
+       "working": "S = ΔV⁻¹/ΔR = (1.16 – 0.80)/(5 – 0.6) = 0.36/4.4 = 0.082",
+       "result": 0.082
+      },
+      "intercept": {
+       "I_on_vertical_axis": 0.76
+      },
+      "y": {
+       "working": "y = I/S = 0.76/0.082 = 9.268",
+       "result": 9.268
+      },
+      "precautions": [
+       "I ensured tight connection.",
+       "I avoided parallax error in reading voltmeter.",
+       "I ensured that the key is removed when readings are not being taken.",
+       "I corrected zero error on the voltmeter."
+      ],
+      "b_i": "The p.d in volts between two points in a circuit is the work done in joules when one coulomb of positive charge moves from one point to the other.",
+      "b_ii": {
+       "working": [
+        "E = IR + Ir = I(R + r)",
+        "3 = 0.5(4 + r), so r = 6 – 4 = 2 Ω"
+       ],
+       "result": "2 Ω"
+      }
+     },
+     "answer_images": [
+      "images/2007/practical/ans3_graph3_Vinv_vs_R.jpg"
+     ]
+    }
+   ],
+   "alternative_b": []
+  },
+  {
+   "year": 2006,
+   "alternative_a": [
+    {
+     "number": 1,
+     "title": "Oscillating metre rule (T^2 against M)",
+     "paper": "Physics 1 Practical, Alternative A",
+     "question_images": [
+      "images/2006/prac_q1_metre_rule_setup.png",
+      "images/2006/prac_q1_graph1_T2_vs_M.png"
+     ],
+     "question": {
+      "setup": "You have been provided with a metre rule, a clamp and a set of masses.",
+      "steps": [
+       "Clamp the metre rule to the edge of the bench such that 90 cm of the rule projects from the edge, as in the diagram. Ensure that the rule is capable of performing oscillatory motion.",
+       "Fix a mass M = 50 g at the free end of the rule.",
+       "Deflect the rule slightly such that it performs vertical oscillation.",
+       "Determine the time t for 10 complete oscillations and evaluate the period T of the oscillations.",
+       "Calculate T^2.",
+       "Repeat the procedure for four other values of M = 100, 150, 200 and 250 g. In each case determine and record the corresponding values of t, T and T^2. Tabulate your readings.",
+       "Plot a graph of T^2 on the vertical axis against M on the horizontal axis, starting both axes from the origin (0,0).",
+       "Determine the slope s of the graph and its intercept C on the vertical axis.",
+       "Evaluate k = 4 pi / s. [Take pi = 22/7]",
+       "From your graph, determine the period T when M = 180 g.",
+       "State two precautions taken to ensure accurate results."
+      ],
+      "b": [
+       "(i) Explain simple harmonic motion.",
+       "(ii) Define period and frequency with respect to a simple harmonic motion."
+      ]
+     },
+     "answer": {
+      "table": {
+       "M_g": [
+        50,
+        100,
+        150,
+        200,
+        250
+       ],
+       "t1_s": [
+        4.0,
+        5.0,
+        6.0,
+        6.5,
+        7.2
+       ],
+       "t2_s": [
+        4.2,
+        5.2,
+        6.0,
+        6.5,
+        7.4
+       ],
+       "t_s": [
+        4.1,
+        5.1,
+        6.0,
+        6.5,
+        7.3
+       ],
+       "T_s": [
+        0.41,
+        0.51,
+        0.6,
+        0.65,
+        0.73
+       ],
+       "T2_s2": [
+        0.168,
+        0.26,
+        0.36,
+        0.443,
+        0.533
+       ]
+      },
+      "table_note": "0.65^2 = 0.4225, so the printed 0.443 may be a slip in the book.",
+      "graph_1": "Graph of T^2 against M. Scale: 2 cm = 0.1 unit on the T^2 axis, 2 cm = 50 units on the M axis.",
+      "slope_S": "dT^2 / dM = (0.44 - 0.20)/(200 - 65) = 0.24/135 = 1.778 x 10^-3",
+      "intercept_C": 0.085,
+      "k": "4 pi / s = 4 x 22 / (0.0017777 x 7) = 7071.738",
+      "T_at_M_180g": "T^2 = 0.409 s^2, so T = 0.640 s",
+      "precautions": [
+       "The readings were repeated to ensure accurate results.",
+       "Ensured that the metre rule is firmly clamped.",
+       "Avoided error due to parallax when reading the stop clock."
+      ],
+      "b_i": "Simple harmonic motion is a motion in which the acceleration is proportional to the displacement from a fixed point and is directed towards that point.",
+      "b_ii": "Period is the time taken by an oscillatory body to make one complete oscillation. Frequency is the number of complete oscillations performed in one second."
+     },
+     "needs_check": true
+    },
+    {
+     "number": 2,
+     "title": "Refraction through a glass prism (d against L)",
+     "paper": "Physics 1 Practical, Alternative A",
+     "question_images": [
+      "images/2006/prac_q2_glass_prism_diagram.png",
+      "images/2006/prac_q2_graph2_d_vs_L.png"
+     ],
+     "question": {
+      "setup": "You have been provided with a rectangular glass prism, optical pins and other necessary apparatus. Using the diagram as a guide, carry out the following instructions.",
+      "steps": [
+       "Fix the drawing paper provided on the drawing board.",
+       "Place the glass prism on the drawing paper and trace the outline ABCD of the prism.",
+       "Remove the prism and mark a point O on AB such that AO is about one-quarter the length of AB.",
+       "Draw a normal through O. Also draw an incident ray to make an angle i = 25 degrees with the normal at O.",
+       "Fix two pins at P1 and P2 on the incident ray.",
+       "Replace the prism. Fix two other pins at P3 and P4 such that the pins appear to be in a straight line with the images of the pins at P1 and P2 when viewed through the block along DC.",
+       "Remove the prism. Join P3 and P4 and produce the line to meet DC at I. Also draw a line to join O to I.",
+       "With O as centre and any convenient radius, draw a circle to cut the incident ray and the refracted ray at E and H respectively.",
+       "Draw the perpendiculars EF and GH. Measure and record d = EF and L = GH.",
+       "Repeat the procedure for four other values of i = 35, 45, 55 and 65 degrees. In each case measure and record d and L.",
+       "Plot a graph of d on the vertical axis against L on the horizontal axis.",
+       "Determine the slope of the graph.",
+       "State two precautions taken to ensure accurate results."
+      ],
+      "b": [
+       "(i) State Snell's law.",
+       "(ii) Calculate the critical angle for a water-air interface. [refractive index of water = 4/3]"
+      ]
+     },
+     "answer": {
+      "table": {
+       "i_deg": [
+        25,
+        35,
+        45,
+        55,
+        65
+       ],
+       "d_cm": [
+        1.1,
+        1.5,
+        1.8,
+        2.1,
+        2.4
+       ],
+       "L_cm": [
+        0.8,
+        0.9,
+        1.2,
+        1.5,
+        1.8
+       ]
+      },
+      "graph_2": "Graph of d against L. Scale: 2 cm = 0.5 unit on the d axis, 4 cm = 0.5 unit on the L axis.",
+      "slope": "Delta d / Delta L = (2.1 - 0.5)/(1.5 - 0.4) = 1.6/1.1 = 1.45",
+      "precautions": [
+       "Ensured that the pins were vertical.",
+       "Ensured neat traces.",
+       "Avoided error due to parallax when reading the metre rule.",
+       "Ensured that the pins were reasonably spaced."
+      ],
+      "b_i": "Snell's law states that the ratio of the sine of the angle of incidence to the sine of the angle of refraction is a constant for a given pair of media.",
+      "b_ii": "1/sin C = a_n_w, so sin C = 3/4 = 0.75; C = sin^-1(0.75) = 48.6 degrees"
+     },
+     "needs_check": true
+    },
+    {
+     "number": 3,
+     "title": "Constantan wire, 2 ohm resistor and ammeter (I against 1/L)",
+     "paper": "Physics 1 Practical, Alternative A",
+     "question_images": [
+      "images/2006/prac_q3_constantan_circuit.png",
+      "images/2006/prac_q3_graph3_I_vs_Linv.png"
+     ],
+     "question": {
+      "setup": "You are provided with a constantan wire, a 2 ohm standard resistor, an accumulator, a key K and other necessary apparatus.",
+      "steps": [
+       "Measure and record the e.m.f. E of the accumulator provided.",
+       "Connect a circuit as shown in the diagram.",
+       "Close the key. Read and record the ammeter reading I0 when the crocodile clip is not in contact with the constantan wire.",
+       "Open the key. With the clip making contact with the wire when L = 90 cm, close the key. Read and record the ammeter reading I. Evaluate L^-1.",
+       "Repeat the procedure for L = 80, 70, 60 and 50 cm.",
+       "In each case read and record the ammeter reading I and evaluate L^-1. Tabulate your readings.",
+       "Plot a graph of I on the vertical axis and L^-1 on the horizontal axis.",
+       "Determine the slope s of the graph and its intercept c on the vertical axis.",
+       "Evaluate k = c / s.",
+       "Using your graph, determine the current I when L = 55 cm.",
+       "State two precautions taken to ensure accurate results."
+      ],
+      "b": [
+       "(i) Explain what is meant by the potential difference between two points in an electric circuit.",
+       "(ii) State two factors on which the resistance of a resistance wire depends."
+      ]
+     },
+     "answer": {
+      "emf_E_V": 3.0,
+      "I0_A": 0.8,
+      "table": {
+       "L_cm": [
+        90,
+        80,
+        70,
+        60,
+        50
+       ],
+       "I_A": [
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5
+       ],
+       "L_inverse_per_cm": [
+        0.011,
+        0.013,
+        0.014,
+        0.017,
+        0.02
+       ]
+      },
+      "graph_3": "Graph of I against L^-1. Scale: 4 cm = 0.5 unit on the I axis, 4 cm = 0.01 unit on the L^-1 axis.",
+      "slope_S": "Delta I / Delta L^-1 = (1.775 - 1.0)/(0.025 - 0.009) = 0.775/0.016 = 48.438",
+      "intercept_c": 0.5075,
+      "k": "c / s = 0.5075 / 48.438 = 1.05 x 10^-2",
+      "precautions": [
+       "Ensured that the key was open when readings were not being taken.",
+       "Ensured tight connections.",
+       "Avoided error due to parallax when taking readings from the ammeter and metre rule.",
+       "Noted the zero error and corrected for it in the ammeter and metre rule."
+      ],
+      "b_i": "The potential difference between two points in an electric circuit is the work done in joules when one coulomb of electric charge moves from one point to the other.",
+      "b_ii": [
+       "Length of the wire",
+       "Temperature",
+       "Cross-sectional area of the wire",
+       "Resistivity or nature of the wire (any two)"
+      ]
+     },
+     "needs_check": true
+    }
+   ],
+   "alternative_b": []
+  },
+  {
+   "year": 2005,
+   "paper": null,
+   "alternative_a": [],
+   "alternative_b": [],
+   "note": "Not provided in the photographed pages."
+  }
+ ]
+}

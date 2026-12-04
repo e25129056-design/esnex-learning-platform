@@ -1,0 +1,367 @@
+{
+  "year": 2021,
+  "status": "complete",
+  "notes": [
+    "The loose fragment from page 202 (diffusion and fingerprint answers) belongs to the 2020 practical paper and now lives in biology_2020.json.",
+    "Questions 3 and the specimen photographs are not in the photos; question 1(b)(i) answer diagram shown in images."
+  ],
+  "practical_set": [
+    {
+      "number": 1,
+      "paper": "Paper 3 Practical",
+      "part": "I (for all candidates)",
+      "topic": "Vertebrae (specimens A, B, C)",
+      "intro": "Study specimens A, B and C and answer questions 1(a) to 1(c).",
+      "specimen_images": null,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "Name the part of the body where specimens A, B and C would be found in a mammal.",
+              "answer": {
+                "A": "Neck region",
+                "B": "Thoracic/chest region",
+                "C": "Upper abdominal region/upper abdomen"
+              }
+            },
+            {
+              "label": "(ii)",
+              "question": "State one function each of specimens A, B and C.",
+              "answer": {
+                "A (Cervical vertebra)": [
+                  "It supports the head",
+                  "It protects the blood vessels",
+                  "It protects the spinal cord",
+                  "It serves as passage for the spinal cord",
+                  "It provides surface for attachment of neck muscles"
+                ],
+                "B (Thoracic vertebra)": [
+                  "It provides point of attachment for chest muscles",
+                  "It articulates with rib bones",
+                  "It protects the passage of spinal cord"
+                ],
+                "C (Lumbar vertebra)": [
+                  "It bears the weight of the body",
+                  "It permits bending/sideways movement/rotation of the body",
+                  "It provides surface for attachment of the muscles",
+                  "It protects the spinal/passage of spinal cord"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "Make a drawing, 6cm to 8cm long of the anterior view of specimen C and label fully.",
+              "answer": "Diagram of the anterior view of specimen C (Lumbar vertebra); labels: metapophysis, neural spine, neural arch, neural canal, centrum, transverse process.",
+              "answer_image": "images/2021_pr_q1_lumbar_vertebra_answer.png"
+            },
+            {
+              "label": "(ii)",
+              "question": "State one function each of four of the parts labelled in 1(b)(i).",
+              "answer": {
+                "Neural spine": "For attachment of (abdominal and back) muscles",
+                "Transverse process": "For attachment of muscles",
+                "Neural arch": [
+                  "Protection of the spinal cord",
+                  "For muscle attachment"
+                ],
+                "Centrum": "It provides mechanical support",
+                "Neural canal": [
+                  "It encloses or houses the spinal cord",
+                  "It serves as passage for the spinal cord"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "Mention the total number of each of specimens A, B and C in adult humans.",
+              "answer": {
+                "A / Cervical vertebra": 7,
+                "B / Thoracic vertebra": 12,
+                "C / Lumbar vertebra": 5
+              }
+            },
+            {
+              "label": "(ii)",
+              "question": "Name two other vertebrae in humans.",
+              "answer": [
+                "Sacral vertebra/Sacrum",
+                "Caudal vertebra/Coccyx"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "paper": "Paper 3 Practical",
+      "part": "II",
+      "topic": "Seed germination (beakers D, E, F, G)",
+      "intro": "Beakers D, E, F and G contain seeds that have been sown for seven days. Carefully remove one seed/seedling from each of the beakers labelled D, E, F and G and place each on the corresponding white tile labelled D, E, F and G. Study them and answer questions 2(a) to 2(c).",
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Observe the soils and seed/seedling then record the observation and result on the table below.",
+          "answer": [
+            {
+              "beaker": "D",
+              "observations": [
+                "Cotyledons split open",
+                "Emergence of radicle/presence of epicotyl",
+                "Presence of foliage/leaves/stem/hypocotyl and epicotyl",
+                "Moist soil"
+              ],
+              "result": "Germination occurred"
+            },
+            {
+              "beaker": "E",
+              "observations": [
+                "Seeds/cotyledons are separate",
+                "The seeds/cotyledons are brown",
+                "The seeds/cotyledons are decaying",
+                "The seeds/cotyledons have no testa",
+                "The seeds have no embryo/plumule and radicle",
+                "Moist soil"
+              ],
+              "result": "No germination"
+            },
+            {
+              "beaker": "F",
+              "observations": [
+                "The seeds are brown",
+                "Testa intact",
+                "The seeds are smooth",
+                "The seeds are soft",
+                "Moist soil/oil present"
+              ],
+              "result": "No germination"
+            },
+            {
+              "beaker": "G",
+              "observations": [
+                "The seeds are intact",
+                "The seeds have brown/white testa",
+                "The seeds are hard",
+                "The soil is dry"
+              ],
+              "alternative_observations": [
+                "Radicle/root present",
+                "Cotyledon split",
+                "Plumule present",
+                "The soil is dry"
+              ],
+              "result": "Delayed/slow germination"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "Name one condition for germination that was likely absent in the beakers labelled E, F and G.",
+              "answer": {
+                "E": "Viable seed",
+                "F": "Oxygen/viable seed",
+                "G": "Moisture/water"
+              }
+            },
+            {
+              "label": "(ii)",
+              "question": "Give two reasons for the result in beaker D.",
+              "answer": [
+                "All the conditions - water/moisture, oxygen/air, suitable temperature/warmth and viable seed necessary for germination were present",
+                "It served as the control experiment"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": "Make a drawing, 8cm to 10cm long of one seed/seedling obtained from the beaker labelled D and label fully.",
+          "answer": "Labels: growing point/terminal bud, foliage leaf, epicotyl, cotyledon, hypocotyl/stem, taproot, lateral/secondary root, root hair.",
+          "answer_image": "images/2021_pr_q2_seedling_answer.png"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "paper": "Paper 3 Practical",
+      "part": "III",
+      "topic": "Insects: specimen L (mosquito) and M (butterfly)",
+      "intro": "Study specimens L and M and answer questions 4(a) to 4(e).",
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Classify each of specimens L and M into its:",
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "Phylum;",
+              "answer": {
+                "L": "Arthropoda",
+                "M": "Arthropoda"
+              }
+            },
+            {
+              "label": "(ii)",
+              "question": "Class.",
+              "answer": {
+                "L": "Insecta",
+                "M": "Insecta"
+              }
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "State three observable features of members of the class of specimen L.",
+              "answer": [
+                "Exoskeleton of chitin",
+                "Three body divisions (Head, Thorax and Abdomen)",
+                "Three pairs of jointed walking legs",
+                "A pair of compound eyes",
+                "Presence of wings",
+                "Spiracles present",
+                "A pair of jointed antennae",
+                "Segmented abdomen",
+                "Three thoracic segments"
+              ]
+            },
+            {
+              "label": "(ii)",
+              "question": "Name three other classes of the Phylum to which specimen L belongs.",
+              "answer": [
+                "Crustacea",
+                "Chilopoda",
+                "Diplopoda",
+                "Arachnida"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "State two ways each by which specimens L and M are of economic importance.",
+              "answer": {
+                "L (mosquito)": [
+                  "It is a vector/transmits diseases",
+                  "Its buzzing noise disturbs (sleep)",
+                  "It causes pains and discomfort through its bites"
+                ],
+                "M (butterfly)": [
+                  "It has aesthetic value/used as ornament",
+                  "It pollinates flowers",
+                  "It destroys (citrus) fruits by feeding on them"
+                ]
+              }
+            },
+            {
+              "label": "(ii)",
+              "question": "State five ways by which specimen L can be controlled.",
+              "answer": [
+                "Sleeping under nets (to prevent adult mosquito bites)",
+                "Clearing the bushes around the house (to eliminate places where mosquitoes hide and breed)",
+                "Removing all stagnant water bodies around the house (to prevent mosquitoes from breeding)",
+                "Using/spraying insecticides in the room/around the houses (to kill adult mosquitoes)",
+                "Using mosquito repellants (to prevent adult mosquitoes from biting)"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(d)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "State five observable differences between specimens L and M.",
+              "answer": [
+                {
+                  "L (Mosquito)": "Eye spot absent on wings",
+                  "M (Butterfly)": "Eye spot present on wings"
+                },
+                {
+                  "L (Mosquito)": "Antennae are feathery",
+                  "M (Butterfly)": "Antennae are not feathery"
+                },
+                {
+                  "L (Mosquito)": "Nervure absent on wings",
+                  "M (Butterfly)": "Nervure present on wings"
+                },
+                {
+                  "L (Mosquito)": "Antennae are tapered",
+                  "M (Butterfly)": "Antennae are club-shaped"
+                },
+                {
+                  "L (Mosquito)": "Wings without colour patches",
+                  "M (Butterfly)": "Wings with colour patches"
+                },
+                {
+                  "L (Mosquito)": "Proboscis pointed/needle-like",
+                  "M (Butterfly)": "Proboscis coiled"
+                },
+                {
+                  "L (Mosquito)": "Halters present",
+                  "M (Butterfly)": "Halters absent"
+                },
+                {
+                  "L (Mosquito)": "One pair of wings",
+                  "M (Butterfly)": "Two pairs of wings"
+                }
+              ]
+            },
+            {
+              "label": "(ii)",
+              "question": "State four observable similarities between specimens L and M.",
+              "answer": [
+                "Three body divisions (head, thorax and abdomen)",
+                "Proboscis",
+                "Wings",
+                "Three pairs of legs (six legs)",
+                "One pair of compound eyes",
+                "One pair of antennae",
+                "Exoskeleton of chitin/chitinous exoskeleton",
+                "Segmented abdomen",
+                "Three thoracic segments"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(e)",
+          "question": "Name one habitat each of specimens L and M.",
+          "answer": {
+            "L": "Houses/land/swamps/marshy areas/dark places/tall grasses/ponds/stagnant water",
+            "M": "Garden/on trees/leaves/flowers/rock surfaces/bare ground/grassland"
+          }
+        }
+      ]
+    }
+  ],
+  "questions_in_set": 3
+}

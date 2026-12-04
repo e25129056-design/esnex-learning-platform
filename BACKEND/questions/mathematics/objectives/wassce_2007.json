@@ -1,0 +1,672 @@
+{
+  "exam": "WASSCE June 2007 General Mathematics 1 – Objective Test",
+  "subject": "General Mathematics",
+  "year": 2007,
+  "type": "objective",
+  "total_questions": 50,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Evaluate (111_two)² and leave your answer in base 2.",
+      "options": {
+        "A": "111001_two",
+        "B": "110001_two",
+        "C": "101001_two",
+        "D": "10010_two"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "110001_two"
+    },
+    {
+      "number": 2,
+      "question": "Find the LCM of 2³ × 3 × 5², 2 × 3² × 5 and 2² × 3³ × 5.",
+      "options": {
+        "A": "2² × 3³ × 5²",
+        "B": "2³ × 3³ × 5",
+        "C": "2² × 3² × 5²",
+        "D": "2³ × 3³ × 5²"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "2³ × 3³ × 5²"
+    },
+    {
+      "number": 3,
+      "question": "Simplify (0.3 × 10⁵) ÷ (0.4 × 10⁷), leaving your answer in the standard form.",
+      "options": {
+        "A": "7.5 × 10⁻⁴",
+        "B": "7.5 × 10⁻³",
+        "C": "7.5 × 10²",
+        "D": "7.5 × 10⁻¹"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "7.5 × 10⁻³"
+    },
+    {
+      "number": 4,
+      "question": "If p ∝ 1/q, which of the following is true?",
+      "options": {
+        "A": "q ∝ p²",
+        "B": "q ∝ 1/q²",
+        "C": "q ∝ √p",
+        "D": "q ∝ 1/p"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "q ∝ 1/p",
+      "note": "Option B is printed as 'q ∝ 1/q²' in the photo."
+    },
+    {
+      "number": 5,
+      "question": "Simplify 3√45 − 12√5 + 16√20, leaving your answer in surd form.",
+      "options": {
+        "A": "29√5",
+        "B": "14√15",
+        "C": "12√15",
+        "D": "11√5"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "29√5"
+    },
+    {
+      "number": 6,
+      "question": "Which of the following statements is true for the set P = {−3.2 ≤ x < 5} where x is an integer?",
+      "options": {
+        "A": "Least value of x is −3.2",
+        "B": "Least value of x is −3",
+        "C": "Greatest value of x is 4.9",
+        "D": "Greatest value of x is 5"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "Least value of x is −3",
+      "book_key": "C",
+      "note": "Printed key says C, but x is an integer, so the set is {−3, −2, ..., 4}: the least value is −3 (option B), and the greatest value is 4, not 4.9."
+    },
+    {
+      "number": 7,
+      "question": "Simplify: 3x³/(3x)³",
+      "options": {
+        "A": "1",
+        "B": "1/3",
+        "C": "1/9",
+        "D": "1/27"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "1/9"
+    },
+    {
+      "number": 8,
+      "question": "₦140,000 is shared between Abu, Kayode and Uche. Abu has twice as much as Kayode and Kayode has twice as much as Uche. What is Kayode's share?",
+      "options": {
+        "A": "₦80,000",
+        "B": "₦40,000",
+        "C": "₦20,000",
+        "D": "₦10,000"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "₦40,000"
+    },
+    {
+      "number": 9,
+      "question": "I am x years old and my brother is 3 years older. How old was my brother last year?",
+      "options": {
+        "A": "(x − 4) years",
+        "B": "(x + 2) years",
+        "C": "(3x − 1) years",
+        "D": "(3x + 1) years"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "(x + 2) years"
+    },
+    {
+      "number": 10,
+      "question": "For what value of x is the expression (2x − 1)/(x + 3) not defined?",
+      "options": {
+        "A": "3",
+        "B": "2",
+        "C": "1/2",
+        "D": "−3"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "−3"
+    },
+    {
+      "number": 11,
+      "question": "If x = 3, y = 2 and z = 4, what is the value of 3x² − 2y + z?",
+      "options": {
+        "A": "17",
+        "B": "27",
+        "C": "35",
+        "D": "71"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "27"
+    },
+    {
+      "number": 12,
+      "question": "Solve the simultaneous equations: x + y = 2 and 3x − 2y = 1.",
+      "options": {
+        "A": "x = 2 and y = 1",
+        "B": "x = 1 and y = 1",
+        "C": "x = 1 and y = 2",
+        "D": "x = −1 and y = 1"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "x = 1 and y = 1"
+    },
+    {
+      "number": 13,
+      "question": "If 8^(x+1) = 1/4, find x.",
+      "options": {
+        "A": "−5/3",
+        "B": "−1",
+        "C": "−1/3",
+        "D": "1/3"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "−5/3"
+    },
+    {
+      "number": 14,
+      "question": "The area of a square field is 110.25 m². Find the cost of fencing it round at ₦75.00 per metre.",
+      "options": {
+        "A": "₦1,575.00",
+        "B": "₦3,150.00",
+        "C": "₦4,734.30",
+        "D": "₦8,268.75"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "₦3,150.00"
+    },
+    {
+      "number": 15,
+      "question": "A chord of length 6 cm is drawn in a circle of radius 5 cm. Find the distance of the chord from the centre of the circle.",
+      "options": {
+        "A": "2.5 cm",
+        "B": "3.0 cm",
+        "C": "3.5 cm",
+        "D": "4.0 cm"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "4.0 cm"
+    },
+    {
+      "number": 16,
+      "question": "A sector of a circle of radius 14 cm containing an angle 60° is folded to form a cone. Calculate the radius of the base of the cone.",
+      "options": {
+        "A": "5½ cm",
+        "B": "4⅔ cm",
+        "C": "3½ cm",
+        "D": "2⅓ cm"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "2⅓ cm",
+      "book_key": "C",
+      "note": "Printed key says C (3½ cm), but the arc length of the sector (60/360 × 2π × 14 = 14π/3) equals the base circumference 2πr, so r = 7/3 = 2⅓ cm (option D)."
+    },
+    {
+      "number": 17,
+      "question": "In the diagram, |LN| = 4 cm, ∠LNM = 90° and tan y = 2/3. What is the area of ΔLMN?",
+      "options": {
+        "A": "24 cm²",
+        "B": "12 cm²",
+        "C": "10 cm²",
+        "D": "6 cm²"
+      },
+      "image": "/questions/mathematics/images/2007/obj_q17.jpg",
+      "answer": "B",
+      "answer_text": "12 cm²"
+    },
+    {
+      "number": 18,
+      "question": "Find the volume of a solid cylinder with base radius 10 cm and height 14 cm. (Take π = 22/7)",
+      "options": {
+        "A": "220 cm³",
+        "B": "880 cm³",
+        "C": "1400 cm³",
+        "D": "4400 cm³"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "4400 cm³"
+    },
+    {
+      "number": 19,
+      "question": "From the diagram, find the value of x.",
+      "options": {
+        "A": "80°",
+        "B": "70°",
+        "C": "55°",
+        "D": "35°"
+      },
+      "image": "/questions/mathematics/images/2007/obj_q19.jpg",
+      "answer": "B",
+      "answer_text": "70°"
+    },
+    {
+      "number": 20,
+      "question": "Find the value of x in the diagram.",
+      "options": {
+        "A": "281°",
+        "B": "269°",
+        "C": "201°",
+        "D": "179°"
+      },
+      "image": "/questions/mathematics/images/2007/obj_q20.jpg",
+      "answer": "A",
+      "answer_text": "281°"
+    },
+    {
+      "number": 21,
+      "question": "Each interior angle of a regular polygon is 162°. How many sides has the polygon?",
+      "options": {
+        "A": "8",
+        "B": "12",
+        "C": "16",
+        "D": "20"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "20"
+    },
+    {
+      "number": 22,
+      "question": "From the diagram above, find the value of x.",
+      "options": {
+        "A": "40",
+        "B": "30",
+        "C": "25",
+        "D": "20"
+      },
+      "image": "/questions/mathematics/images/2007/obj_q22_23.jpg",
+      "answer": "D",
+      "answer_text": "20"
+    },
+    {
+      "number": 23,
+      "question": "In the diagram below, |SP| = |SR| and ∠PRS = 50°. Calculate ∠PQR.",
+      "options": {
+        "A": "120°",
+        "B": "110°",
+        "C": "100°",
+        "D": "80°"
+      },
+      "image": "/questions/mathematics/images/2007/obj_q23_diagram.jpg",
+      "answer": "C",
+      "answer_text": "100°"
+    },
+    {
+      "number": 24,
+      "question": "In the diagram, O is the centre of the circle and ∠PQR = 106°. Find the value of y.",
+      "options": {
+        "A": "16",
+        "B": "37",
+        "C": "74",
+        "D": "127"
+      },
+      "image": "/questions/mathematics/images/2007/obj_q24.jpg",
+      "answer": "C",
+      "answer_text": "74"
+    },
+    {
+      "number": 25,
+      "question": "In a ΔPQR, ∠PQR = ∠PRQ = 45°. Which of the following statements is/are correct? I. ΔPQR is an equilateral triangle. II. ΔPQR is an isosceles triangle. III. ΔPQR is a right-angled triangle.",
+      "options": {
+        "A": "II only",
+        "B": "I and II only",
+        "C": "II and III only",
+        "D": "I and III only"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "II and III only",
+      "book_key": "A",
+      "note": "Printed key says A, but with two 45° angles the third angle is 90°, so the triangle is both isosceles and right-angled: II and III only (option C)."
+    },
+    {
+      "number": 26,
+      "question": "The table gives the distribution of the marks of a number of students in a test. Find the mode of the distribution.",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "5",
+        "D": "6"
+      },
+      "image": "/questions/mathematics/images/2007/obj_q26.jpg",
+      "answer": "B",
+      "answer_text": "3"
+    },
+    {
+      "number": 27,
+      "question": "If the probability of an event occurring is x, what is the probability of the event not occurring?",
+      "options": {
+        "A": "1 − x",
+        "B": "x − 1",
+        "C": "0",
+        "D": "1/x"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "1 − x"
+    },
+    {
+      "number": 28,
+      "question": "The table shows the ages (in years) of twenty children chosen at random from a community. Use the information provided to answer questions 28 and 29. What is the mean age?",
+      "options": {
+        "A": "4.46 years",
+        "B": "3.35 years",
+        "C": "3.30 years",
+        "D": "3.00 years"
+      },
+      "image": "/questions/mathematics/images/2007/obj_q28_29.jpg",
+      "answer": "B",
+      "answer_text": "3.35 years",
+      "book_key": "D",
+      "note": "Printed key says D (3.00). The frequencies sum to 20, Σfx = 67, so the mean is 67/20 = 3.35 years (option B); the book divides by 22."
+    },
+    {
+      "number": 29,
+      "question": "Using the same table as Question 28, what is the median of the distribution?",
+      "options": {
+        "A": "3.5 years",
+        "B": "3.0 years",
+        "C": "2.5 years",
+        "D": "2.0 years"
+      },
+      "image": "/questions/mathematics/images/2007/obj_q28_29.jpg",
+      "answer": "A",
+      "answer_text": "3.5 years",
+      "book_key": "B",
+      "note": "Printed key says B (3.0). With 20 children the median is the average of the 10th and 11th values (ages 3 and 4), which is 3.5 years (option A)."
+    },
+    {
+      "number": 30,
+      "question": "Divide the sum of 8, 6, 7, 2, 0, 4, 7, 2, 3 by their mean.",
+      "options": {
+        "A": "9",
+        "B": "8",
+        "C": "7",
+        "D": "6"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "9"
+    },
+    {
+      "number": 31,
+      "question": "Q is 32 km away from P on a bearing 042° and R is 25 km from P on a bearing of 132°. Calculate the bearing of R from Q.",
+      "options": {
+        "A": "122°",
+        "B": "184°",
+        "C": "190°",
+        "D": "226°"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "184°"
+    },
+    {
+      "number": 32,
+      "question": "In the diagram, |PQ| = 4 cm, |QR| = 6 cm, |RS| = 12 cm and ∠ORS = 90°. Find the value of x.",
+      "options": {
+        "A": "27",
+        "B": "26",
+        "C": "18",
+        "D": "13"
+      },
+      "image": "/questions/mathematics/images/2007/obj_q32.jpg",
+      "answer": "D",
+      "answer_text": "13"
+    },
+    {
+      "number": 33,
+      "question": "The bearing of a point P from another point Q is 310°. If |PQ| = 200 m, how far west of Q is P?",
+      "options": {
+        "A": "128.6 m",
+        "B": "153.2 m",
+        "C": "167.8 m",
+        "D": "187.9 m"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "153.2 m"
+    },
+    {
+      "number": 34,
+      "question": "Find the value of a if log₁₀ a + log₁₀ a² = 0.9030.",
+      "options": {
+        "A": "4.0",
+        "B": "2.0",
+        "C": "1.6",
+        "D": "0.0"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "2.0"
+    },
+    {
+      "number": 35,
+      "question": "A messenger was paid ₦2.50 an hour during the normal working hours and ₦4.00 an hour during overtime. If he received ₦31.00 for 10 hours work, how many hours are for overtime?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "6"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "4"
+    },
+    {
+      "number": 36,
+      "question": "At what rate per cent per annum will ₦520.00 yield a simple interest of ₦39.00 in three years?",
+      "options": {
+        "A": "4%",
+        "B": "3½%",
+        "C": "3%",
+        "D": "2½%"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "2½%",
+      "note": "Numbered 35 (a second time) in the book."
+    },
+    {
+      "number": 37,
+      "question": "If the ratio x : y = 3 : 5 and y : z = 4 : 7, find the ratio x : y : z.",
+      "options": {
+        "A": "15 : 28 : 84",
+        "B": "12 : 20 : 35",
+        "C": "3 : 5 : 4",
+        "D": "5 : 4 : 7"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "12 : 20 : 35",
+      "note": "Numbered 36 in the book; the book's key list is shifted by one number from here to Q39."
+    },
+    {
+      "number": 38,
+      "question": "The Venn diagram shows the choice of food of a number of visitors to a canteen. Use the information to answer questions 38 and 39. If there were 35 visitors in all, find the value of x.",
+      "options": {
+        "A": "5",
+        "B": "4",
+        "C": "3",
+        "D": "2"
+      },
+      "image": "/questions/mathematics/images/2007/obj_q38_39.jpg",
+      "answer": "A",
+      "answer_text": "5"
+    },
+    {
+      "number": 39,
+      "question": "Using the same Venn diagram, how many people took at least two kinds of food?",
+      "options": {
+        "A": "10",
+        "B": "12",
+        "C": "15",
+        "D": "17"
+      },
+      "image": "/questions/mathematics/images/2007/obj_q38_39.jpg",
+      "answer": "D",
+      "answer_text": "17"
+    },
+    {
+      "number": 40,
+      "question": "PQR is an equilateral triangle with side 2√3 cm. Calculate its height.",
+      "options": {
+        "A": "1.7 cm",
+        "B": "3.0 cm",
+        "C": "3.2 cm",
+        "D": "3.9 cm"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "3.0 cm"
+    },
+    {
+      "number": 41,
+      "question": "Which of the following is a factor of 2 − x − x²?",
+      "options": {
+        "A": "1 − x",
+        "B": "1 + x",
+        "C": "x − 1",
+        "D": "2 − x"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "x − 1"
+    },
+    {
+      "number": 42,
+      "question": "Make w the subject of the relation (a + bc)/(wd + f) = g.",
+      "options": {
+        "A": "(a + bc − fg)/dg",
+        "B": "(a − bc + fg)/dg",
+        "C": "(a + bc − f)/dg",
+        "D": "(a + bc − dg)/fg"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "(a + bc − fg)/dg"
+    },
+    {
+      "number": 43,
+      "question": "Expand the expression (3a − xy)(3a + xy).",
+      "options": {
+        "A": "9a² − x²y²",
+        "B": "9a² + x²y²",
+        "C": "9a² − xy",
+        "D": "9a² + x²y"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "9a² − x²y²"
+    },
+    {
+      "number": 44,
+      "question": "For what range of values of x is 4x − 3(2x − 1) > 1?",
+      "options": {
+        "A": "x > −1",
+        "B": "x > 1",
+        "C": "x < 1",
+        "D": "x < −1"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "x < 1"
+    },
+    {
+      "number": 45,
+      "question": "Find the smallest value of k such that 2² × 3³ × 5 × k is a perfect square.",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "15",
+        "D": "30"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "15"
+    },
+    {
+      "number": 46,
+      "question": "Simplify 4/(2x) − (2 + x)/x.",
+      "options": {
+        "A": "−1",
+        "B": "−2x",
+        "C": "2x",
+        "D": "(2 − x)/(2x)"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "−1"
+    },
+    {
+      "number": 47,
+      "question": "Two circles have radii 16 cm and 23 cm. What is the difference between their circumferences? (Take π = 22/7)",
+      "options": {
+        "A": "244.92 cm",
+        "B": "149.92 cm",
+        "C": "44.00 cm",
+        "D": "43.96 cm"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "44.00 cm"
+    },
+    {
+      "number": 48,
+      "question": "The volume of a cylinder is 1200 cm³ and the area of its base is 150 cm². Find the height of the cylinder.",
+      "options": {
+        "A": "80.00 cm",
+        "B": "8.00 cm",
+        "C": "0.80 cm",
+        "D": "0.08 cm"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "8.00 cm"
+    },
+    {
+      "number": 49,
+      "question": "In the diagram, |XR| = 4 cm, |RZ| = 12 cm, |SR| = n, |YZ| = m and SR ∥ YZ. Find m in terms of n.",
+      "options": {
+        "A": "m = 2n",
+        "B": "m = 3n",
+        "C": "m = 4n",
+        "D": "m = 5n"
+      },
+      "image": "/questions/mathematics/images/2007/obj_q49.jpg",
+      "answer": "C",
+      "answer_text": "m = 4n"
+    },
+    {
+      "number": 50,
+      "question": "In the diagram, O is the centre of the circle and PQ is a diameter. Triangle RSO is an equilateral triangle of side 4 cm. Find the area of the shaded region.",
+      "options": {
+        "A": "43.36 cm²",
+        "B": "32.07 cm²",
+        "C": "18.21 cm²",
+        "D": "6.93 cm²"
+      },
+      "image": "/questions/mathematics/images/2007/obj_q50.jpg",
+      "answer": "C",
+      "answer_text": "18.21 cm²"
+    }
+  ]
+}

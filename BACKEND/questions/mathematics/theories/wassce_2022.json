@@ -1,0 +1,498 @@
+{
+  "exam": "WASSCE 2022 Mathematics 2 – Essay Questions and Answers",
+  "subject": "General Mathematics",
+  "year": 2022,
+  "type": "theory",
+  "total_questions": 13,
+  "questions": [
+    {
+      "number": 1,
+      "question": "(a) Given that (7 − 2x), 9, (5x + 17) are consecutive terms of a Geometric Progression (G.P.) with common ratio, r > 0, find the values of x. (b) Two positive numbers are in the ratio 3 : 4. The sum of thrice the first number and twice the second is 68. Find the smaller number.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Given that (7 − 2x), 9, (5x + 17) are consecutive terms of a Geometric Progression (G.P.) with common ratio, r > 0, find the values of x."
+        },
+        {
+          "label": "b",
+          "text": "Two positive numbers are in the ratio 3 : 4. The sum of thrice the first number and twice the second is 68. Find the smaller number."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "x = 2 or x = −19/10 (the book concludes x = 2)",
+          "b": "12"
+        },
+        "working": {
+          "a": [
+            "r = 9/(7 − 2x) and r = (5x + 17)/9",
+            "9 × 9 = (7 − 2x)(5x + 17)",
+            "81 = 35x + 119 − 10x² − 34x",
+            "10x² − x − 38 = 0",
+            "(x − 2)(10x + 19) = 0",
+            "x = 2 or x = −19/10"
+          ],
+          "b": [
+            "Let the numbers be x and y, x : y = 3 : 4",
+            "x/y = 3/4, so x = 3y/4",
+            "3x + 2y = 68",
+            "(9/4)y + 2y = 68, so y = 16",
+            "x = (3/4) × 16 = 12"
+          ]
+        }
+      },
+      "note": "The working for (b) continues on page 217, whose photo was not received; the last lines above are worked out rather than copied."
+    },
+    {
+      "number": 6,
+      "question": "The graph shows the relation of the form y = mx² + nx + r, where m, n and r are constants. Using the graph: (a) state the scale used on both axes; (b) find the values of m, n and r; (c) find the gradient of the line through P and Q; (d) state the range of values of x for which y > Q.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "state the scale used on both axes;"
+        },
+        {
+          "label": "b",
+          "text": "find the values of m, n and r;"
+        },
+        {
+          "label": "c",
+          "text": "find the gradient of the line through P and Q;"
+        },
+        {
+          "label": "d",
+          "text": "state the range of values of x for which y > Q."
+        }
+      ],
+      "image": "/questions/mathematics/images/2022/theory_q6.jpg",
+      "answer": {
+        "final": {
+          "a": "x-axis: 2 cm to 2 units (1 cm to 1 unit); y-axis: 2 cm to 10 units (1 cm to 5 units)",
+          "b": "m = −1, n = 2, r = 8",
+          "c": "4",
+          "d": "{x : −2 < x < 4}"
+        },
+        "working": {
+          "b": [
+            "x = −2, x = 4",
+            "(x + 2)(x − 4) = 0",
+            "x² − 4x + 2x − 8 = 0",
+            "x² − 2x − 8 = 0",
+            "∴ y = 8 + 2x − x² (curve has a max. point)",
+            "m = −1, n = 2, r = 8"
+          ],
+          "c": [
+            "P(−5, −27), Q(3, 5)",
+            "Gradient = (5 + 27)/(3 + 5)",
+            "= 32/8 = 4"
+          ],
+          "d": [
+            "Range: {x : −2 < x < 4}"
+          ]
+        }
+      }
+    },
+    {
+      "number": 7,
+      "question": "(a) A man purchased 180 copies of a book at ₦250.00 each. He sold y copies at ₦300.00 each and the rest at a discount of 5 kobo in the Naira of the cost price. If he made a profit of ₦7,125.00, find the value of y. (b) A trader bought x bags of rice at a cost C = 24x + 103 and sold them at a price, S = (33x − x²)/20. (i) Find the expression for the profit. (ii) If 20 bags of rice were sold, calculate the percentage profit.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "A man purchased 180 copies of a book at ₦250.00 each. He sold y copies at ₦300.00 each and the rest at a discount of 5 kobo in the Naira of the cost price. If he made a profit of ₦7,125.00, find the value of y."
+        },
+        {
+          "label": "b(i)",
+          "text": "Find the expression for the profit."
+        },
+        {
+          "label": "b(ii)",
+          "text": "If 20 bags of rice were sold, calculate the percentage profit."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "y = 150",
+          "b(i)": "Profit = 9x − x²/20 − 103",
+          "b(ii)": "9.78%"
+        },
+        "working": {
+          "a": [
+            "Total cost = 180 × 250 = ₦45,000.00",
+            "Total selling price = 300y + (180 − y) × (95/100) × 250",
+            "= 300y + 42750 − 237.5y",
+            "= 62.5y + 42750",
+            "Profit = 62.5y + 42750 − 45000",
+            "7125 = 62.5y − 2250",
+            "9375 = 62.5y",
+            "y = 150"
+          ],
+          "b(i)": [
+            "Profit = (33x − x²/20) − (24x + 103)",
+            "= 9x − x²/20 − 103"
+          ],
+          "b(ii)": [
+            "Cost = 24(20) + 103 = 583.00",
+            "Selling Price = 33(20) − (20)²/20 = 640",
+            "Percentage profit = ((640 − 583)/583) × 100%",
+            "= 9.78%"
+          ]
+        }
+      }
+    },
+    {
+      "number": 8,
+      "question": "The table shows the monthly expenditure (in percentages) of Mr. Okafor's salary. (a) Calculate the percentage of Mr. Okafor's salary that was put into savings. (b) Illustrate the information on a pie chart. (c) If Mr. Okafor's annual gross salary is $28,800.00 and he pays tax of 12%, calculate: (i) his monthly tax; (ii) amount saved each month.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Calculate the percentage of Mr. Okafor's salary that was put into savings."
+        },
+        {
+          "label": "b",
+          "text": "Illustrate the information on a pie chart."
+        },
+        {
+          "label": "c(i)",
+          "text": "his monthly tax;"
+        },
+        {
+          "label": "c(ii)",
+          "text": "amount saved each month."
+        }
+      ],
+      "table": {
+        "Item": [
+          "Food & Drinks",
+          "Fuel",
+          "Rent",
+          "Building Project",
+          "Education",
+          "Savings"
+        ],
+        "Percentage (%)": [
+          "35",
+          "7.5",
+          "10",
+          "15",
+          "17.5",
+          "x"
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "15%",
+          "b": "Pie chart (see solution image)",
+          "c(i)": "$288.00",
+          "c(ii)": "$316.80"
+        },
+        "working": {
+          "a": [
+            "35 + 7.5 + 10 + 15 + 17.5 + x = 100",
+            "85 + x = 100",
+            "x = 100 − 85",
+            "x = 15"
+          ],
+          "b": [
+            "Food & Drinks: 35/100 × 360° = 126°",
+            "Fuel: 7.5/100 × 360° = 27°",
+            "Rent: 10/100 × 360° = 36°",
+            "Building Project: 15/100 × 360° = 54°",
+            "Education: 17.5/100 × 360° = 63°",
+            "Savings: 15/100 × 360° = 54°"
+          ],
+          "c(i)": [
+            "Income tax = (12/100) × 28,800 = $3,456.00",
+            "Monthly income tax = 3456/12 = $288.00"
+          ],
+          "c(ii)": [
+            "Monthly net salary = (1/12)(28,800 − 3,456)",
+            "= $2,112.00",
+            "Amount saved each month = (15/100) × 2112",
+            "= $316.80"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2022/theory_q8_solution.jpg",
+      "note": "The question's table prints the Rent percentage as 1.0; it should be 10 (the book's own working uses 10)."
+    },
+    {
+      "number": 9,
+      "question": "(a) Copy and complete the table of values for y = 3 sin x + 7 cos x for 0° ≤ x ≤ 180°. (b) Using a scale of 2 cm to 20° on the x-axis and 2 cm to 2 units on the y-axis, draw the graph of y = 3 sin x + 7 cos x for 0° ≤ x ≤ 180°. (c) Using the graph, find the: (i) value of y when x = 150°; (ii) range of values of x for which y > 0.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Copy and complete the table of values for y = 3 sin x + 7 cos x for 0° ≤ x ≤ 180°."
+        },
+        {
+          "label": "b",
+          "text": "Using a scale of 2 cm to 20° on the x-axis and 2 cm to 2 units on the y-axis, draw the graph of y = 3 sin x + 7 cos x for 0° ≤ x ≤ 180°."
+        },
+        {
+          "label": "c(i)",
+          "text": "value of y when x = 150°;"
+        },
+        {
+          "label": "c(ii)",
+          "text": "range of values of x for which y > 0."
+        }
+      ],
+      "table": {
+        "x": [
+          "0°",
+          "20°",
+          "40°",
+          "60°",
+          "80°",
+          "100°",
+          "120°",
+          "140°",
+          "160°",
+          "180°"
+        ],
+        "y": [
+          "7.0",
+          "",
+          "",
+          "",
+          "4.2",
+          "",
+          "-0.9",
+          "",
+          "",
+          ""
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "y = 7.0, 7.6, 7.3, 6.1, 4.2, 1.7, −0.9, −3.4, −5.6, −7.0",
+          "b": "Graph of y = 3 sin x + 7 cos x (see solution image)",
+          "c(i)": "y = −4.6 ± 0.2",
+          "c(ii)": "0° ≤ x ≤ 113°"
+        },
+        "working": {
+          "c(i)": [
+            "From the graph, when x = 150°, y = −4.6 ± 0.2"
+          ],
+          "c(ii)": [
+            "Range of values of x for which y > 0 is x : 0° ≤ x ≤ 113°"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2022/theory_q9_solution.jpg",
+      "note": "The book prints the last y value as 7.0; 3 sin 180° + 7 cos 180° = −7.0, so it is written as −7.0 here."
+    },
+    {
+      "number": 10,
+      "question": "The table shows the distribution of ages of a number of children in a school. If the mean of the distribution is 7, find the: (a) value of x; (b) standard deviation of their ages.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "value of x;"
+        },
+        {
+          "label": "b",
+          "text": "standard deviation of their ages."
+        }
+      ],
+      "table": {
+        "Age": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "No. of children": [
+          "2",
+          "6",
+          "5",
+          "x",
+          "6",
+          "9",
+          "8",
+          "5"
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "x = 4",
+          "b": "2.087"
+        },
+        "working": {
+          "a": [
+            "Mean = (3×2 + 4×6 + 5×5 + 6x + 7×6 + 8×9 + 9×8 + 10×5)/(2 + 6 + 5 + x + 6 + 9 + 8 + 5)",
+            "7 = (6 + 24 + 25 + 6x + 42 + 72 + 72 + 50)/(41 + x)",
+            "7(41 + x) = 291 + 6x",
+            "287 + 7x = 291 + 6x",
+            "x = 4"
+          ],
+          "b": [
+            "Σf = 45, ΣFx² = 2401",
+            "Standard deviation = √(2401/45 − 7²)",
+            "= 2.087",
+            "Alternatively: Σf(x − x̄)² = 196, so SD = √(196/45) = √4.3555 = 2.087"
+          ]
+        }
+      },
+      "note": "The book prints 4 in the table at age 6, which is the missing frequency x."
+    },
+    {
+      "number": 11,
+      "question": "(a) The exterior angles of a polygon are 42°, 38°, 57°, x°, (x + y)°, (2x − 15)° and (3x − y)°. If x is 7° less than y, find the values of x and y. (b) In the diagram, O is the centre of the circle XYZ, ∠ZXO = 34° and ∠XOY = 146°. Find ∠OYZ.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "The exterior angles of a polygon are 42°, 38°, 57°, x°, (x + y)°, (2x − 15)° and (3x − y)°. If x is 7° less than y, find the values of x and y."
+        },
+        {
+          "label": "b",
+          "text": "In the diagram, O is the centre of the circle XYZ, ∠ZXO = 34° and ∠XOY = 146°. Find ∠OYZ."
+        }
+      ],
+      "image": "/questions/mathematics/images/2022/theory_q11b.jpg",
+      "answer": {
+        "final": {
+          "a": "x = 34°, y = 41°",
+          "b": "39°"
+        },
+        "working": {
+          "a": [
+            "x = y − 7",
+            "42 + 38 + 57 + x + x + y + 2x − 15 + 3x − y = 360°",
+            "122° + 7x = 360°",
+            "7x = 238°",
+            "x = 34°",
+            "34 = y − 7",
+            "y = 41°"
+          ],
+          "b": [
+            "∠XZY = ½(146°) = 73°",
+            "∠OZX = 34°",
+            "∠OZY = 73° − 34° = 39°",
+            "∠OYZ = ∠OZY = 39°"
+          ]
+        }
+      }
+    },
+    {
+      "number": 12,
+      "question": "(a) The probability that an athlete will not win any of three races is 1/4. If the athlete runs in all the races, what is the probability that the athlete will win: (i) only the second race; (ii) all the three races; (iii) only two of the races? (b) A cone with perpendicular height 24 cm has a volume of 1200 cm³. Find the volume of a cone with same base radius and height 84 cm. [Take π = 22/7]",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "only the second race;"
+        },
+        {
+          "label": "a(ii)",
+          "text": "all the three races;"
+        },
+        {
+          "label": "a(iii)",
+          "text": "only two of the races?"
+        },
+        {
+          "label": "b",
+          "text": "A cone with perpendicular height 24 cm has a volume of 1200 cm³. Find the volume of a cone with same base radius and height 84 cm. [Take π = 22/7]"
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a(i)": "3/64 = 0.05",
+          "a(ii)": "27/64 = 0.42",
+          "a(iii)": "27/64 = 0.42",
+          "b": "4200 cm³"
+        },
+        "working": {
+          "a(i)": [
+            "p = 1/4 (not winning), p(winning) = 1 − 1/4 = 3/4",
+            "p(only the second) = 1/4 × 3/4 × 1/4",
+            "= 3/64 = 0.04687 = 0.05"
+          ],
+          "a(ii)": [
+            "p(winning all) = 3/4 × 3/4 × 3/4",
+            "= 27/64 = 0.422"
+          ],
+          "a(iii)": [
+            "p(winning two) = (3/4 × 3/4 × 1/4) + (3/4 × 1/4 × 3/4) + (1/4 × 3/4 × 3/4)",
+            "= 9/64 + 9/64 + 9/64",
+            "= 27/64 = 0.4218 = 0.42"
+          ],
+          "b": [
+            "Volume of a cone = ⅓πr²h",
+            "1200 cm³ = ⅓ × 22/7 × r² × 24 cm",
+            "r² = (1200 × 3 × 7)/(22 × 24) = 25200/528",
+            "r² = 47.727 cm²",
+            "r = √47.727 = 6.9085 cm",
+            "V = ⅓ × 22/7 × (6.9085)² × 84 cm",
+            "V = ⅓ × 22/7 × 47.727 × 84",
+            "Volume = 4200 cm³"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2022/theory_q12b_solution.jpg"
+    },
+    {
+      "number": 13,
+      "question": "(a) The diameter of a cylinder closed at both ends is 7 cm. If the total surface area is 209 cm², calculate the height. [Take π = 22/7] (b) The points X and Y, 19 m apart are on the same side of a tree. The angles of elevation of the top, T, of the tree from X and Y on the horizontal ground with the foot of the tree are 43° and 38° respectively. (i) Illustrate the information in a diagram. (ii) Find, correct to one decimal place, the height of the tree.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "The diameter of a cylinder closed at both ends is 7 cm. If the total surface area is 209 cm², calculate the height. [Take π = 22/7]"
+        },
+        {
+          "label": "b(i)",
+          "text": "Illustrate the information in a diagram."
+        },
+        {
+          "label": "b(ii)",
+          "text": "Find, correct to one decimal place, the height of the tree."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "6 cm",
+          "b(i)": "See solution diagram",
+          "b(ii)": "91.6 m"
+        },
+        "working": {
+          "a": [
+            "209 = 2 × 22/7 × (7/2)² + 2 × 22/7 × (7/2) × h",
+            "209 = 77 + 22h",
+            "132 = 22h",
+            "h = 6 cm"
+          ],
+          "b(ii)": [
+            "Let the height of the tree be h and the distance from the foot of the tree to X be y",
+            "tan 43° = h/y, so 0.9325y = h ......(1)",
+            "tan 38° = h/(y + 19), so 0.7813(y + 19) = h ......(2)",
+            "0.7813(y + 19) = 0.9325y",
+            "0.7813y + 14.8447 = 0.9325y",
+            "14.8447 = 0.1512y",
+            "y = 98.1792 = 98.2 m",
+            "h = 0.9325 × 98.1792 = 91.55",
+            "= 91.6 m"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2022/theory_q13b_solution.jpg",
+      "note": "The book's first equation prints 0.9125y, but its working continues with 0.9325y (tan 43° = 0.9325)."
+    }
+  ],
+  "missing_questions": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "missing_note": "Questions 2 to 5 are on page 217, whose photo was not received, so they are not included yet."
+}

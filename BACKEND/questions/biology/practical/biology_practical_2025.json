@@ -1,0 +1,420 @@
+{
+  "year": 2025,
+  "status": "complete",
+  "instruction": "Practical questions based on specimens A-J. Specimens (physical items) are not reproduced; identification from the marking solution is given.",
+  "practical_set": [
+    {
+      "number": 1,
+      "stem": "Study specimens A, B and C and answer questions 1(a) to 1(g).",
+      "specimen_identification": {
+        "A": "Bean weevil",
+        "B": "Bean seed with holes",
+        "C": "A plant (leaf, stem, flower, root, seed/fruit, leaf stalk)"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Name the:",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Phylum;",
+              "answer": "Arthropoda"
+            },
+            {
+              "label": "ii",
+              "question": "Class to which specimen A belongs.",
+              "answer": "Insecta"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "State three reasons for the answer in 1(a)(ii).",
+          "answer": [
+            "Possession of three body divisions/possession of head, thorax and abdomen",
+            "Possession of a pair of antenna(e)",
+            "Possession of wing(s)",
+            "Presence of spiracle(s)",
+            "Possession of three pairs of jointed legs/appendages"
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": "Name the biological association between specimen A and B.",
+          "answer": "Parasitism"
+        },
+        {
+          "label": "(d)",
+          "question": "State two structural adaptations of specimen A to its habitat.",
+          "answer": [
+            "Possession of rostrum/mandible, for feeding",
+            "Possession of compound eyes, for sight",
+            "Possession of jointed antennae, for sensitivity/feeling",
+            "Possession of wings for flight"
+          ]
+        },
+        {
+          "label": "(e)",
+          "question": "State two ways of preserving specimen B.",
+          "answer": [
+            "Applying preservatives/insecticides",
+            "Storing in airtight containers/polythene bags/silos/hermetic storage",
+            "Sun-drying",
+            "Freezing"
+          ]
+        },
+        {
+          "label": "(f)",
+          "question": "Specimen B",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "State two ways by which specimen B is of economic importance.",
+              "answer": [
+                "Poor/reduced yield",
+                "It serves as source of food for man/feed for animals",
+                "It serves as a source of income",
+                "Reduced viability"
+              ],
+              "answer_note": "Marking solution lists both harmful and beneficial points."
+            },
+            {
+              "label": "ii",
+              "question": "Name the class of food of specimen B.",
+              "answer": "Protein/Carbohydrate"
+            }
+          ]
+        },
+        {
+          "label": "(g)",
+          "question": "On the table below, name five observable parts of specimen C and state one function each of the parts to the specimen.",
+          "table": {
+            "columns": [
+              "Observable parts of specimen C",
+              "Function of each of the parts to the specimen"
+            ],
+            "answer_rows": [
+              [
+                "Leaf/leaves",
+                "Photosynthesis, transpiration, guttation, gaseous exchange"
+              ],
+              [
+                "Flower(s)",
+                "Reproduction, pollination"
+              ],
+              [
+                "Stem(s)/branch(es)",
+                "Mechanical support, transport of water/mineral salts to leaves, translocation of manufactured food to other parts of the plant"
+              ],
+              [
+                "Root(s)",
+                "Absorption of water/mineral salts, anchorage/support"
+              ],
+              [
+                "Seed(s)/fruit(s)",
+                "Reproduction"
+              ],
+              [
+                "Leaf stalk(s)",
+                "Holding leaves in place"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "stem": "Study specimens E and F and answer questions 2(a) to 2(e).",
+      "specimen_identification": {
+        "E": "Pineapple fruit",
+        "F": "Orange fruit"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Fruit types",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Name the type of fruit of specimens E and F.",
+              "answer": {
+                "E (Pineapple)": "Sorosis/compound/multiple fruit/berry",
+                "F (Orange)": "Berry/hesperidium"
+              }
+            },
+            {
+              "label": "ii",
+              "question": "Name the placentation of specimen F.",
+              "answer": "Axile"
+            },
+            {
+              "label": "iii",
+              "question": "Give one reason for the answer in 2(a)(ii).",
+              "answer": "The ovules/seeds are attached to the central axis of the inner wall of the ovary."
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "True and false fruits",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Classify each of specimens E and F as either true or false fruits.",
+              "answer": {
+                "E (Pineapple)": "False fruit",
+                "F (Orange)": "True fruit"
+              }
+            },
+            {
+              "label": "ii",
+              "question": "Give one reason each for the answers in 2(b)(i).",
+              "answer": {
+                "E (Pineapple)": "It is formed from the ovary and other floral parts",
+                "F (Orange)": "It is formed from only the ovary"
+              }
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": "Similarities and differences",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "State three observable similarities between specimens E and F.",
+              "answer": [
+                "Both have fused epicarp and mesocarp",
+                "Both have fleshy/juicy endocarp",
+                "Both have fibre",
+                "Both have two scars/remains of receptacle and fruit stalk/peduncle",
+                "Both have axile placentation"
+              ]
+            },
+            {
+              "label": "ii",
+              "question": "State three observable differences between specimens E and F.",
+              "table": {
+                "columns": [
+                  "E/Pineapple",
+                  "F/Orange"
+                ],
+                "answer_rows": [
+                  [
+                    "Rough skin",
+                    "Smooth skin"
+                  ],
+                  [
+                    "Larger in size",
+                    "Smaller in size"
+                  ],
+                  [
+                    "Crown present",
+                    "Crown absent"
+                  ],
+                  [
+                    "Seed absent",
+                    "Seed present"
+                  ],
+                  [
+                    "Skin not oily",
+                    "Skin oily/oil gland"
+                  ],
+                  [
+                    "Multiple fruit",
+                    "Single fruit"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "label": "(d)",
+          "question": "Dispersal",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Name the mode of dispersal of specimen F.",
+              "answer": "Animals/humans"
+            },
+            {
+              "label": "ii",
+              "question": "Give one reason for the answer in 2(d)(i).",
+              "answer": "Presence of succulent/edible endocarp"
+            }
+          ]
+        },
+        {
+          "label": "(e)",
+          "question": "Make a drawing, 8cm to 10cm long of specimen F and label fully.",
+          "answer": "Drawing of a cross-section of the orange fruit with labels: epicarp/exocarp (peel/rind), mesocarp, endocarp/segment wall, seeds, placental/central core, juice vesicle/sac/pulp.",
+          "image": "images/2025_p3_q2e_orange_drawing.png"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "specimen_identification": {
+        "G": "Raw egg (clear fluid)",
+        "H": "Water",
+        "J": "Boiled egg (longitudinal section)"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Break specimen G and empty its content carefully into a beaker. Take 3ml of the clear fluid into a test tube using the syringe provided. Add three drops of sodium hydroxide, followed by three drops of 1% copper sulphate solution into the mixture in the test tube. Shake the mixture and record the observation in the table below.",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Complete the table (Test / Observation / Inference).",
+              "table": {
+                "columns": [
+                  "Test",
+                  "Observation",
+                  "Inference"
+                ],
+                "answer_rows": [
+                  [
+                    "3ml of clear fluid part of specimen G/raw egg plus three drops of sodium hydroxide/NaOH plus three drops of 1% copper(II) sulphate/CuSO4 solution plus shaking of mixture",
+                    "Purple/violet colour was observed",
+                    "Protein present"
+                  ]
+                ]
+              }
+            },
+            {
+              "label": "ii",
+              "question": "Name the test carried out.",
+              "answer": "Biuret test"
+            },
+            {
+              "label": "iii",
+              "question": "Mention one other test that could give a positive result in the experiment.",
+              "answer": [
+                "Millon's test",
+                "Ninhydrin test",
+                "Xanthoproteic test"
+              ]
+            },
+            {
+              "label": "iv",
+              "question": "Name two other food substances that could give positive result in the experiment.",
+              "answer": [
+                "Milk",
+                "Meat",
+                "Fish",
+                "Groundnut",
+                "Cheese"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "Into specimen H, add 3 drops of sodium hydroxide followed by 3 drops of 1% copper sulphate solution. Shake the mixture and record the observation in the table below.",
+          "table": {
+            "columns": [
+              "Test",
+              "Observation",
+              "Inference"
+            ],
+            "answer_rows": [
+              [
+                "Specimen H/Water plus three drops of sodium hydroxide/NaOH plus 1% copper(II) sulphate solution plus shaking of mixture",
+                "No colour/no purple/no violet colour observed/blue colouration of water",
+                "No protein/food substance present"
+              ]
+            ]
+          },
+          "answer_note": "Inference wording is slightly unclear in the photo."
+        },
+        {
+          "label": "(c)",
+          "question": "Complete the table below (five observable parts of specimen J and one function of each).",
+          "table": {
+            "columns": [
+              "Observable parts of specimen J/longitudinal section of boiled egg",
+              "Function of each of the parts"
+            ],
+            "answer_rows": [
+              [
+                "Shell",
+                "Protects/houses the egg/prevents dehydration/desiccation"
+              ],
+              [
+                "Egg membrane/shell membrane",
+                "Protection/gaseous exchange"
+              ],
+              [
+                "Albumen/egg white",
+                "Provides nourishment for the embryo; stores food/water/provides mechanical protection to the developing embryo by absorbing shocks/impacts"
+              ],
+              [
+                "Yolk",
+                "Provides nourishment/for food storage"
+              ],
+              [
+                "Air space/air cell",
+                "For gaseous exchange"
+              ],
+              [
+                "Germinal disc/blastodisc",
+                "Develops into the embryo"
+              ]
+            ]
+          }
+        },
+        {
+          "label": "(d)",
+          "question": "Name the Kingdom, Phylum and Class of the organisms that produce specimen J.",
+          "answer": {
+            "Kingdom": "Animalia",
+            "Phylum": "Chordata",
+            "Class": "Aves"
+          }
+        },
+        {
+          "label": "(e)",
+          "question": "State two ways by which specimen J is of economic importance to humans.",
+          "answer": [
+            "Source of income/revenue for farmers/traders",
+            "Source of employment",
+            "Source of protein/food for humans/feed for animal feed/industrial products",
+            "Egg shell is used for animal feed/cleaning teeth/pots"
+          ]
+        },
+        {
+          "label": "(f)",
+          "question": "Name two habitats of the organisms that produce specimen J.",
+          "answer": [
+            "Houses",
+            "Farms/poultry farms",
+            "Forests",
+            "Wetlands",
+            "Grasslands/savannas",
+            "Deserts",
+            "Tree tops"
+          ]
+        },
+        {
+          "label": "(g)",
+          "question": "Give three examples of organisms that produce specimen J.",
+          "answer": [
+            "Chicken/fowl",
+            "Swan",
+            "Duck",
+            "Pigeon",
+            "Humming bird",
+            "Peacock",
+            "Hawk",
+            "Eagle"
+          ]
+        }
+      ]
+    }
+  ],
+  "questions_in_set": 3
+}

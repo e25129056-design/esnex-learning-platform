@@ -1,0 +1,78 @@
+{
+  "year": 2016,
+  "status": "partial",
+  "notes": [
+    "2016 Paper 1 Practical Section A (questions only) (book pages 175)",
+    "2016 objective: questions 21-45 are on p.173 which was not photographed; only their answer-key letters are recorded (question_source = not_in_photos).",
+    "2016 practical: only the questions are in the photos; solutions are on the next page(s)."
+  ],
+  "total_questions": 3,
+  "practical_set": [
+    {
+      "number": 1,
+      "parts": [
+        {
+          "number": "1(a)(i)",
+          "type": "practical",
+          "question": "Cut a piece of specimen A, place it on the white tile. Add a few drops of iodine solution. Record the observation and result in a tabular form.",
+          "question_source": "visible_in_book (p.175)",
+          "answer": null,
+          "source_page": "p175",
+          "notes": "Question only; solution not in the photos."
+        },
+        {
+          "number": "1(a)(ii)",
+          "type": "practical",
+          "question": "Squeeze few drops of specimen E on another clean white tile provided, add a few drops of iodine solution. Record the observation and result in a tabular form.",
+          "question_source": "visible_in_book (p.175)",
+          "answer": null,
+          "source_page": "p175"
+        },
+        {
+          "number": "1(b)",
+          "type": "practical",
+          "question": "(i) State two observable differences between specimen A and B. (ii) Suggest two factors that are likely to be responsible for the state of specimen B. (iii) With the aid of a hand lens/magnifying lens, observe specimen B and name an organism likely to be growing on it. (iv) State the mode of feeding of the organism growing on specimen B.",
+          "question_source": "visible_in_book (p.175)",
+          "answer": null,
+          "source_page": "p175"
+        },
+        {
+          "number": "1(c)",
+          "type": "practical",
+          "question": "(i) Make a diagram 6cm - 8cm long of specimen C and label fully. (ii) State one function each of any three parts labelled.",
+          "question_source": "visible_in_book (p.175)",
+          "answer": null,
+          "source_page": "p175"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "parts": [
+        {
+          "number": "2",
+          "type": "practical",
+          "question": "Study specimen H, K, L and M and answer questions 2(a) to 2(e). (a) Name the location of each of specimen H, K and M in the body of a mammal. (b)(i) Name the fluid in specimen L; (ii) State two functions of the fluid named in 2(b)(i); (iii) Which of the other specimen is specimen L associated with? (c)(i) State two observable differences between specimens H and K; (ii) State two observable features of specimen K that adapt it to its function. (d) State one biological importance each of specimen K and M. (e) Make a drawing, 8cm - 10cm long of specimen M and label fully.",
+          "question_source": "visible_in_book (p.175)",
+          "answer": null,
+          "source_page": "p175"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "parts": [
+        {
+          "number": "4 (Section C, Nigeria and The Gambia)",
+          "type": "practical",
+          "question": "(a)(i) Name the habitats of each of specimen S, U and W. (ii) Name the class to which each of specimens S, U and W belong.",
+          "question_source": "visible_in_book (p.175)",
+          "answer": null,
+          "source_page": "p175",
+          "notes": "Question text cut off at the bottom of the page; continues on p.176."
+        }
+      ]
+    }
+  ],
+  "questions_in_set": 3
+}

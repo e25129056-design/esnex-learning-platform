@@ -1,0 +1,636 @@
+{
+  "year": 2020,
+  "status": "complete",
+  "total_questions": 50,
+  "notes": [
+    "Alternatives separated by '/' in answers are acceptable alternatives from the marking scheme.",
+    "Paper 1 answers come from the book's printed key (page 198).",
+    "Some key answers look questionable and carry a 'note'; they are kept as printed (Q50 is blank in the key).",
+    "Theory Q5 (and any Part II questions) and Practical Q3 are not in the photos."
+  ],
+  "source": "Photos of textbook pages 195-202 (questions and solutions)",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "The cell as the basic unit of life consists of",
+      "options": {
+        "A": "cell wall and vacuole",
+        "B": "nucleus and cell wall",
+        "C": "cytoplasm and nucleus",
+        "D": "cytoplasm and vacuole"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 2,
+      "shared_stem": {
+        "text": "Use the following classes of Arthropoda to answer questions 2 and 3: I - Crustacea, II - Insecta, III - Arachnida, IV - Chilopoda."
+      },
+      "stem": "Which members of the classes live mainly in an aquatic habitat?",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 3,
+      "shared_stem": {
+        "text": "Use the following classes of Arthropoda to answer questions 2 and 3: I - Crustacea, II - Insecta, III - Arachnida, IV - Chilopoda."
+      },
+      "stem": "Which of the classes is characterised by the possession of two pairs of antennae?",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 4,
+      "stem": "The organism with spiral chloroplasts and nucleus suspended by cytoplasmic strands is",
+      "options": {
+        "A": "Volvox",
+        "B": "Spirogyra",
+        "C": "Paramecium",
+        "D": "Euglena"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 5,
+      "stem": "The network of double membrane that conveys material through the cytoplasm is the",
+      "options": {
+        "A": "plasma membrane",
+        "B": "nuclear membrane",
+        "C": "mitochondrion",
+        "D": "endoplasmic reticulum"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 6,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of the longitudinal section of a plant organ. Study it and answer questions 6 to 8."
+      },
+      "image": "images/2020_p1_q06_08_onion_bulb.png",
+      "stem": "Food is stored in the part labelled",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 7,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of the longitudinal section of a plant organ. Study it and answer questions 6 to 8."
+      },
+      "image": "images/2020_p1_q06_08_onion_bulb.png",
+      "stem": "The plant is a",
+      "options": {
+        "A": "stem tuber",
+        "B": "bulb",
+        "C": "stolon",
+        "D": "runner"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 8,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of the longitudinal section of a plant organ. Study it and answer questions 6 to 8."
+      },
+      "image": "images/2020_p1_q06_08_onion_bulb.png",
+      "stem": "The part labelled I is",
+      "options": {
+        "A": "apical bud",
+        "B": "scale leaf",
+        "C": "adventitious root",
+        "D": "fleshy"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 9,
+      "stem": "Which of the following materials is not a living semi permeable membrane?",
+      "options": {
+        "A": "Pig's bladder",
+        "B": "Upper pawpaw",
+        "C": "Yam tube",
+        "D": "[option not visible in photo]"
+      },
+      "answer": "D",
+      "note": "Option D is cut off in the photo; the printed key answer is D."
+    },
+    {
+      "number": 10,
+      "stem": "In an experiment, mould and yeast cells were transferred into an environment with low oxygen concentration. After a few days, the mould died but the yeast cells did not.",
+      "options": {
+        "A": "The yeast cells carried out photosynthesis while the mould did not",
+        "B": "Photosynthesis does not take place in the absence of oxygen",
+        "C": "Respiration can take place in yeast cells in the absence of oxygen",
+        "D": "Respiration does not occur in the mould"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 11,
+      "stem": "Which of the following tissues does not provide support in flowering plants?",
+      "options": {
+        "A": "Collenchyma",
+        "B": "Parenchyma",
+        "C": "xylem",
+        "D": "Phloem"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 12,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of an experimental set-up. Study it and answer questions 12 and 13."
+      },
+      "image": "images/2020_p1_q12_13_potometer.png",
+      "stem": "The set-up directly measures",
+      "options": {
+        "A": "transpiration of water by shoot",
+        "B": "evaporation of water from leaves",
+        "C": "absorption of water by the shoot",
+        "D": "loss of mineral salts from the leaves"
+      },
+      "answer": "A",
+      "note": "Answer as printed in the book's key; please verify (C, absorption of water by the shoot, is the usual potometer answer)."
+    },
+    {
+      "number": 13,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of an experimental set-up. Study it and answer questions 12 and 13."
+      },
+      "image": "images/2020_p1_q12_13_potometer.png",
+      "stem": "The set-up can measure comparatively the rate of",
+      "options": {
+        "A": "evaporation from leaves on a single shoot under different experimental conditions",
+        "B": "salt uptake by shoots from different plants",
+        "C": "transpiration of a single shoot of plant under different experimental conditions",
+        "D": "water uptake by roots of different plants"
+      },
+      "answer": "C",
+      "note": "Key entry looks like 'G' in the photo; read as C."
+    },
+    {
+      "number": 14,
+      "stem": "The respiratory organ of a cockroach is the",
+      "options": {
+        "A": "air sac",
+        "B": "trachea",
+        "C": "lung book",
+        "D": "lung"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 15,
+      "stem": "The excretory product of some reptiles, birds, and insects is",
+      "options": {
+        "A": "urea",
+        "B": "urine",
+        "C": "ammonia",
+        "D": "uric acid"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 16,
+      "stem": "The part of the mammalian kidney that stores urine is the",
+      "options": {
+        "A": "capsule",
+        "B": "medulla",
+        "C": "pelvis",
+        "D": "bladder"
+      },
+      "answer": "D",
+      "note": "Answer as printed in the book's key; please verify (the renal pelvis, C, is part of the kidney)."
+    },
+    {
+      "number": 17,
+      "stem": "The properties of endocrine system include the following except",
+      "options": {
+        "A": "secretion of hormones",
+        "B": "transportation by blood to target organs",
+        "C": "having specific effect",
+        "D": "release of secretions into ducts"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 18,
+      "stem": "The part of the central nervous system that controls unconscious actions in humans is the",
+      "options": {
+        "A": "cerebellum",
+        "B": "medulla",
+        "C": "cerebrum",
+        "D": "spinal cord"
+      },
+      "answer": "A",
+      "note": "Answer as printed in the book's key; please verify (the medulla, B, is more usual). Option D 'optic nerves' also appears in the photo."
+    },
+    {
+      "number": 19,
+      "stem": "What happens when the ciliary muscles of the eye contract? The",
+      "options": {
+        "A": "lens becomes more concave",
+        "B": "lens becomes more convex",
+        "C": "lens gets a longer focal length",
+        "D": "suspensory ligament becomes tight"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 20,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of a part of a flower. Study it and answer questions 20 and 21."
+      },
+      "image": "images/2020_p1_q20_21_flower_part.png",
+      "stem": "The function of the part labelled I is",
+      "options": {
+        "A": "receiving the pollen grain",
+        "B": "passage for the male gamete to the ovary",
+        "C": "germination of the pollen grain",
+        "D": "site for double fertilization in the plant"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 21,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of a part of a flower. Study it and answer questions 20 and 21."
+      },
+      "image": "images/2020_p1_q20_21_flower_part.png",
+      "stem": "The part labelled II is the",
+      "options": {
+        "A": "unfused stigma",
+        "B": "fused style",
+        "C": "fused ovaries",
+        "D": "unfused anther"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 22,
+      "stem": "The reagent used in testing for carbon (IV) oxide is",
+      "options": {
+        "A": "copper sulphate solution",
+        "B": "lime water",
+        "C": "hydrochloric acid",
+        "D": "sodium hydroxide solution"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 23,
+      "stem": "Oxygen comes out of the stomata during photosynthesis through the process known as",
+      "options": {
+        "A": "diffusion",
+        "B": "transpiration pull",
+        "C": "osmosis",
+        "D": "active transport"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 24,
+      "stem": "The first stable product of photosynthesis is",
+      "options": {
+        "A": "starch",
+        "B": "fructose",
+        "C": "glucose",
+        "D": "sucrose"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 25,
+      "stem": "An example of a trace element is",
+      "options": {
+        "A": "potassium",
+        "B": "calcium",
+        "C": "magnesium",
+        "D": "copper"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 26,
+      "stem": "Which of the following statements about a mixture of a protein-digesting enzyme and starch solution would be correct? The protein-digesting enzyme",
+      "options": {
+        "A": "has no effect on the starch solution",
+        "B": "leads to the production of amino acids",
+        "C": "leads to the production of glucose",
+        "D": "digests the starch"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 27,
+      "stem": "A mutualism type of relationship is different from a parasite relationship because in mutualism,",
+      "options": {
+        "A": "both organisms involved benefit",
+        "B": "none of the organisms benefits or harm each other",
+        "C": "both organisms harm each other",
+        "D": "only one of the organisms is harmed"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 28,
+      "shared_stem": {
+        "text": "The table below shows the number of some organisms in habitats W and Y. Study it and answer questions 28 to 30."
+      },
+      "stem": "What type of habitat is W?",
+      "options": {
+        "A": "Rain forest",
+        "B": "Pond",
+        "C": "Desert",
+        "D": "Ocean"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 29,
+      "shared_stem": {
+        "text": "The table below shows the number of some organisms in habitats W and Y. Study it and answer questions 28 to 30."
+      },
+      "stem": "Which of the following statements about habitat W is correct? The",
+      "options": {
+        "A": "absence of lions and antelopes shows that the habitat is terrestrial",
+        "B": "presence of Tilapia and planktons shows that the habitat is not aquatic",
+        "C": "type of organism present indicate that the habitat is aquatic",
+        "D": "absence of grasses indicates that the habitat is terrestrial"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 30,
+      "shared_stem": {
+        "text": "The table below shows the number of some organisms in habitats W and Y. Study it and answer questions 28 to 30."
+      },
+      "stem": "The number of lions and antelopes in habitat Y shows that the lion",
+      "options": {
+        "A": "is the prey while the antelope is the predator",
+        "B": "is the predator while the antelope is the prey",
+        "C": "and the antelope are preys to each other",
+        "D": "and the antelopes are predators"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 31,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of an ecological instrument. Study it and answer questions 31 and 32."
+      },
+      "image": "images/2020_p1_q31_32_rain_gauge.png",
+      "stem": "A disadvantage of the abiotic factor measured by the instrument is that it",
+      "options": {
+        "A": "is an agent of pollination",
+        "B": "is necessary for germination",
+        "C": "leads to flooding when in excess",
+        "D": "is used for irrigation"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 32,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of an ecological instrument. Study it and answer questions 31 and 32."
+      },
+      "image": "images/2020_p1_q31_32_rain_gauge.png",
+      "stem": "When the instrument is in use, it is usually",
+      "options": {
+        "A": "placed slightly above soil level",
+        "B": "placed on a table",
+        "C": "suspended in air",
+        "D": "suspended on moving water"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 33,
+      "stem": "Soil with the finest texture is",
+      "options": {
+        "A": "silt",
+        "B": "clay",
+        "C": "sand",
+        "D": "gravel"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 34,
+      "stem": "The position occupied by an organism in a food chain is the",
+      "options": {
+        "A": "energy level",
+        "B": "niche",
+        "C": "trophic level",
+        "D": "biomass"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 35,
+      "stem": "The depletion of the ozone layer will result in the earth surface receiving more",
+      "options": {
+        "A": "gamma rays",
+        "B": "infra-red rays",
+        "C": "ultraviolet rays",
+        "D": "X-rays"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 36,
+      "shared_stem": {
+        "text": "Use the list of insects below to answer questions 36 and 37: I - Cotton stainer, II - Honeybee, III - Termite, IV - Weevil."
+      },
+      "stem": "The insects whose activities are both beneficial and harmful to humans are",
+      "options": {
+        "A": "I and II",
+        "B": "II and III",
+        "C": "II and IV",
+        "D": "III and IV"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 37,
+      "shared_stem": {
+        "text": "Use the list of insects below to answer questions 36 and 37: I - Cotton stainer, II - Honeybee, III - Termite, IV - Weevil."
+      },
+      "stem": "Which of the insects destroys grains?",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 38,
+      "stem": "Conservation of natural resources does not",
+      "options": {
+        "A": "maintain a balanced ecosystem",
+        "B": "preserve the beauty of nature",
+        "C": "attract tourists",
+        "D": "threaten the survival of species"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 39,
+      "stem": "A company was prohibited from producing bags made from natural leopard skin. This is an attempt to conserve",
+      "options": {
+        "A": "land",
+        "B": "water",
+        "C": "wildlife",
+        "D": "minerals"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 40,
+      "stem": "Which of the following substances is not a conservable natural resource?",
+      "options": {
+        "A": "Mineral",
+        "B": "Air",
+        "C": "Soil",
+        "D": "Water"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 41,
+      "stem": "A child that can receive blood donation from anybody belongs to the blood group",
+      "options": {
+        "A": "O",
+        "B": "A",
+        "C": "B",
+        "D": "AB"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 42,
+      "stem": "Variation which exhibits a wide range from one extreme to the other is",
+      "options": {
+        "A": "phenotypic variation",
+        "B": "discontinuous variation",
+        "C": "continuous variation",
+        "D": "genotypic variation"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 43,
+      "stem": "Measurements of height and weight of students in a class show",
+      "options": {
+        "A": "discontinuous variation",
+        "B": "continuous variation",
+        "C": "shortness is more prevalent",
+        "D": "fatness is less prevalent"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 44,
+      "stem": "Which of the following statements about chromosomes is correct?",
+      "options": {
+        "A": "All the chromosomes of a species are the same in shape",
+        "B": "The number present in a species is constant",
+        "C": "They are neatly arranged in the cytoplasm",
+        "D": "They bear ribosomes on their outer membranes"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 45,
+      "stem": "Which of the following diseases can be inherited?",
+      "options": {
+        "A": "Pneumonia",
+        "B": "Whooping cough",
+        "C": "Sickle cell anaemia",
+        "D": "Malaria"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 46,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of a cross between plant A and B of the same species. Study it and answer questions 46 and 47."
+      },
+      "image": "images/2020_p1_q46_47_cross.png",
+      "stem": "If the F1 generation are plants with high yield and resistance, the genotype of the F1 generation plants would be",
+      "options": {
+        "A": "YYRR",
+        "B": "YyRr",
+        "C": "yyRr",
+        "D": "yyrr"
+      },
+      "answer": "A",
+      "note": "Answer as printed in the book's key; please verify (YyRr, B, would be expected for a YYrr x yyRR cross)."
+    },
+    {
+      "number": 47,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of a cross between plant A and B of the same species. Study it and answer questions 46 and 47."
+      },
+      "image": "images/2020_p1_q46_47_cross.png",
+      "stem": "The process that gave rise to the F1 generation is",
+      "options": {
+        "A": "self fertilization",
+        "B": "cross fertilization",
+        "C": "out-breeding",
+        "D": "test cross"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 48,
+      "stem": "Replication of DNA molecules is catalysed by an enzyme called",
+      "options": {
+        "A": "polymerase",
+        "B": "ptyalin",
+        "C": "pepsin",
+        "D": "amylase"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 49,
+      "stem": "Who proposed the theory of evolution by natural selection?",
+      "options": {
+        "A": "Darwin",
+        "B": "Lamarck",
+        "C": "Aristotle",
+        "D": "Linnaeus"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 50,
+      "stem": "Which of the following statements best explains the reason why termites swarm at night?",
+      "options": {
+        "A": "Light is not necessary for swarming",
+        "B": "They avoid day-flying birds",
+        "C": "Light destroys their wings",
+        "D": "They can only see in the dark"
+      },
+      "answer": null,
+      "note": "The key entry for Q50 is blank in the photo, so no answer is recorded. B (they avoid day-flying birds) is the likely answer; please verify."
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "year": 2020,
+  "status": "partial",
+  "total_questions": 5,
+  "notes": [
+    "Theory Q5 (and any Part II questions) and Practical Q3 are not in the photos."
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "section": "Section B",
+      "part": "I",
+      "topic": "Human ear",
+      "intro": null,
+      "image": null,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Explain briefly how the human ear carries out its function of balancing.",
+          "answer": "Balancing is the process by which the brain detects the position of the head in order to coordinate the muscles to keep the body upright. Head movement in any direction affects the fluid (endolymph) in the three semi-circular canals, which are at right angles to each other. The movement triggers the sensory/hair cells in the ampulla to build up impulses which travel through the auditory nerve to the brain. The brain then interprets the impulses and relays them to the muscles of the body for balancing."
+        },
+        {
+          "label": "(b)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "Make a drawing 8cm - 10cm long of the structure of the human ear and label fully.",
+              "answer": "Diagram of the human ear; labels include pinna, auditory meatus, ear drum, auditory ossicles (malleus/hammer, incus/anvil, stapes/stirrup), oval window (fenestra ovalis), round window (fenestra rotunda), eustachian tube, three semicircular canals, utriculus, saccule, ampulla, ductus, endolymphatic duct, auditory nerves, cochlea, endolymph, perilymph.",
+              "answer_image": "images/2020_th_q1b_ear_answer.png"
+            },
+            {
+              "label": "(ii)",
+              "question": "Describe briefly the structure of the middle ear in human.",
+              "answer": "The middle ear is an oval and air filled cavity which connects the ear drum to the oval window (fenestra ovalis). It contains three small bones, namely, hammer (malleus), anvil (incus) and stapes (stirrup). The three bones are collectively known as ossicles, which amplify sound. The malleus is attached to the tympanic membrane or ear drum. Each of these bones has direct contact with the one next to it. The round window (fenestra rotunda) connects the middle ear to the inner ear. The eustachian tube is found at the base of the middle ear and links the ear to the back of the throat or pharynx. It helps to equalise the air pressure on both sides of the ear drum."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "section": "Section B",
+      "part": "I",
+      "topic": "Deficiency diseases and food tests",
+      "intro": null,
+      "image": null,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "What is a deficiency disease?",
+              "answer": "A deficiency disease is a disease caused by lack of, or insufficient or inadequate supply of, a specific vitamin or other nutrients or food substances."
+            },
+            {
+              "label": "(ii)",
+              "question": "Complete the table below by naming five nutrient deficiency diseases in humans and stating one remedy each for the disease.",
+              "answer": [
+                {
+                  "disease": "Cretinism/stunted growth",
+                  "remedy": "Consumption of food rich in iodine, e.g. sea food"
+                },
+                {
+                  "disease": "Goitre",
+                  "remedy": "Intake of iodized salt/sea food"
+                },
+                {
+                  "disease": "Beri-beri",
+                  "remedy": "Intake of food rich in vitamin B"
+                },
+                {
+                  "disease": "Anaemia",
+                  "remedy": "Consumption of food rich in iron"
+                },
+                {
+                  "disease": "Marasmus",
+                  "remedy": "Intake of protein and carbohydrate foods"
+                },
+                {
+                  "disease": "Rickets",
+                  "remedy": "Eating food rich in calcium/phosphorus/vitamin D"
+                },
+                {
+                  "disease": "Kwashiorkor",
+                  "remedy": "Giving infants food rich in protein"
+                },
+                {
+                  "disease": "Pellagra",
+                  "remedy": "Fortifying diet with niacin/vitamin K"
+                },
+                {
+                  "disease": "Night blindness",
+                  "remedy": "Consumption of food rich in vitamin A"
+                },
+                {
+                  "disease": "Scurvy",
+                  "remedy": "Intake of foods/fruits rich in vitamin C"
+                }
+              ],
+              "marking_note": "Any five."
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "Outline a chemical test for:",
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "starch in a tuber of yam",
+              "answer": "The yam tuber is peeled and sliced. A few drops of iodine solution is added to the sliced yam. Colour change to blue-black indicates the presence of starch."
+            },
+            {
+              "label": "(ii)",
+              "question": "glucose in orange fruit",
+              "answer": "The orange fruit is cut and its juice is extracted into a beaker or test tube. A few drops of Benedict's solution (or Fehling's Solutions A and B) are added to an equal volume of orange juice. Apply heat gently. A red/orange/brick-red precipitate shows the presence of glucose."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "section": "Section B",
+      "part": "I",
+      "topic": "Diseases, vectors and food preservation",
+      "intro": null,
+      "image": null,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Complete the table below (Disease, Causative organism, Vector, Control). The book gives Cholera, Trypanosome, Female Anopheles mosquito and Ringworm/None as the clues.",
+          "answer": [
+            {
+              "disease": "Cholera",
+              "causative_organism": "Vibrio cholerae",
+              "vector": "Housefly/Cockroach",
+              "control": "Good sanitation/good personal hygiene/inoculation/vaccination"
+            },
+            {
+              "disease": "Trypanosomiasis/sleeping sickness",
+              "causative_organism": "Trypanosome (given)",
+              "vector": "Tsetsefly/Glossina",
+              "control": "Destroying habitat of vector/clearing the vegetation/killing the vector/eradicate flies"
+            },
+            {
+              "disease": "Malaria",
+              "causative_organism": "Plasmodium sp.",
+              "vector": "Female Anopheles mosquito (given)",
+              "control": "Proper sanitation/use of recommended insecticides/fumigation/clearing of bushes/drainage of breeding sites/sleeping under nets"
+            },
+            {
+              "disease": "Ringworm",
+              "causative_organism": "Tinea sp./fungi/microsporium",
+              "vector": "None (given)",
+              "control": "Good personal hygiene; avoid contact with infected persons/materials/use of drugs/griseofulvin"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "Explain briefly the biological basis of preventing foods using each of the following methods:",
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "salting",
+              "answer": "Salt removes water or moisture from food by osmosis. This prevents micro-organisms from growing on food by dehydrating and killing them."
+            },
+            {
+              "label": "(ii)",
+              "question": "irradiation",
+              "answer": "This involves the exposure of food to high energy radiation (gamma rays/X-rays) to destroy the micro-organisms in food and prevents the entry of new ones. This allows long storage periods."
+            },
+            {
+              "label": "(iii)",
+              "question": "smoking",
+              "answer": "Smoking reduces the water content of food, creating unfavourable conditions for microbial growth and survival. Smoke contains poisonous chemicals (phenols and carbon) which kill microbes on the surface of food."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "section": "Section B",
+      "part": "I",
+      "topic": "Genetics and vertebrate classes",
+      "intro": null,
+      "image": null,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Explain briefly",
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "independent assortment of genes",
+              "answer": "Independent assortment of genes is the random selection of genes during meiosis to produce gametes, where only one of a pair of genes is found in any one gamete. In dihybrid inheritance in any one heterozygote, the pairs of alleles are found on different pairs of chromosomes. Only four types of gametes are produced in approximately equal numbers."
+            },
+            {
+              "label": "(ii)",
+              "question": "the reason blood group O in humans can only exist in homozygous form while blood groups A and B can exist both in homozygous and heterozygous forms.",
+              "answer": "Blood grouping in humans is determined by three alternative genes/alleles (A, B and O). A person can only have two alleles of the genes on a pair of homologous chromosomes. Genes A and B are dominant/co-dominant; gene O is recessive to both A and B. Hence it is possible to have blood group A as AA (homozygous) or AO (heterozygous), and blood group B as BB or BO. Blood group O can only exist genotypically as OO, since it lacks antigen A or B; it can only exist in the homozygous form (recessive state).",
+              "note": "Transcribed from a partly blurred photo."
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "Complete the table below by naming the classes of vertebrates in their evolutionary trend and giving one example each of the classes.",
+          "answer": [
+            {
+              "class": "Pisces/Osteichthyes/Chondrichthyes",
+              "examples": [
+                "Tilapia",
+                "Tuna",
+                "Salmon",
+                "Shark",
+                "Dogfish",
+                "Catfish",
+                "Skate",
+                "Ray"
+              ]
+            },
+            {
+              "class": "Amphibia",
+              "examples": [
+                "Frog",
+                "Toad",
+                "Newt",
+                "Salamander"
+              ]
+            },
+            {
+              "class": "Reptilia",
+              "examples": [
+                "Snake",
+                "Lizard",
+                "Turtle",
+                "Tortoise",
+                "Crocodile",
+                "Wall gecko"
+              ]
+            },
+            {
+              "class": "Aves",
+              "examples": [
+                "Domestic fowl",
+                "Eagle",
+                "Vulture",
+                "Pigeon",
+                "Dove",
+                "Parrot",
+                "Hawk"
+              ]
+            },
+            {
+              "class": "Mammalia",
+              "examples": [
+                "Human",
+                "Monkey",
+                "Goat",
+                "Cattle",
+                "Rat",
+                "Dog",
+                "Rabbit",
+                "Cat"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "section": "Section B",
+      "part": "III",
+      "topic": "Reproduction, ecology and germination",
+      "intro": null,
+      "image": null,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Explain briefly the following types of fertilization in animals:",
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "external fertilization;",
+              "answer": "This involves the release of eggs by the female to the outside where the male sheds its sperms on them for fertilization outside the body of the female."
+            },
+            {
+              "label": "(ii)",
+              "question": "internal fertilization.",
+              "answer": "This involves the release of eggs by the female internally and the discharge of sperms by the male inside the female where fertilization occurs."
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "Name two groups of animals each that exhibit the following types of fertilization in 6(a):",
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "external fertilization;",
+              "answer": [
+                "Fish/Pisces",
+                "Amphibians"
+              ]
+            },
+            {
+              "label": "(ii)",
+              "question": "internal fertilization.",
+              "answer": [
+                "Reptiles",
+                "Birds/Aves",
+                "Mammals"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "If the placenta in a pregnant woman is detached from the uterine wall, give three effects this would have on the foetus.",
+              "answer": [
+                "Stoppage of exchange of dissolved food substances/oxygen/antibodies between the foetus and its mother",
+                "Removal of metabolic wastes will cease",
+                "No more production of hormone/progesterone",
+                "Might lead to the death of foetus/miscarriage/abortion/stillbirth"
+              ]
+            },
+            {
+              "label": "(ii)",
+              "question": "Name three other features present in the uterus of a pregnant woman that are useful for the development of the foetus.",
+              "answer": [
+                "Chorion",
+                "Umbilical cord",
+                "Allantois",
+                "Amnion",
+                "Amniotic fluid"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(d)",
+          "question": "Explain briefly how the activities of organisms bring dynamic equilibrium in the habitat.",
+          "answer": "Nature does not encourage any population to exceed the carrying capacity of the habitat. Living organisms play an important role in the regulation of the abundance of organisms in the habitat. Interactions among various populations in the habitat lead to competition which may result in the elimination of one species or its restriction to a non-competitive position. Plants sometimes compete by producing toxic chemicals that inhibit neighbouring plants. There also exists a predator-prey relationship between animals which brings about biological equilibrium. The abiotic factors of the habitat also constitute environmental resistance which controls the population of organisms. The resultant effect of the various factors is that at a point, the population size of living organisms tends towards a dynamic equilibrium referred to as balance in nature."
+        },
+        {
+          "label": "(e)",
+          "question": "State four problems that organisms in the intertidal zone of a marine habitat could encounter.",
+          "answer": [
+            "Fluctuation of water temperature",
+            "Tendency of being flushed or carried away by waves",
+            "Oxygen deficiency",
+            "Desiccation/drying up",
+            "Exposure to air",
+            "Low light intensity for producers",
+            "Changes in osmotic balance",
+            "Reduced visibility in animals"
+          ],
+          "marking_note": "Any four."
+        },
+        {
+          "label": "(f)",
+          "question": "Explain briefly the reason the following factors are necessary for germination:",
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "moisture",
+              "answer": "A seed absorbs moisture and swells up, making the testa more permeable to oxygen and carbon dioxide. Swelling of the seed helps to rupture the testa before germination starts. The absorbed moisture activates the enzymes for metabolism leading to germination."
+            },
+            {
+              "label": "(ii)",
+              "question": "viable seed",
+              "answer": "A viable seed has a living or healthy embryo, with intact and healthy cotyledon(s) or endosperm."
+            }
+          ]
+        },
+        {
+          "label": "(g)",
+          "question": "Explain briefly the reason light energy is considered a limiting factor in the production of food by autotrophs.",
+          "answer": "The sun is the source of light energy. Light is an important factor for the process of photosynthesis by autotrophs, which manufacture food. At optimum temperature, an increase in light intensity leads to an increase in the rate of photosynthesis, but this is only up to a point beyond which any further increase in light intensity would have little or no effect."
+        }
+      ]
+    }
+  ]
+}

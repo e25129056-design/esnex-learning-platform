@@ -1,0 +1,707 @@
+{
+  "exam": "WASSCE June 2009 General Mathematics 2 – Theory Questions and Answers",
+  "subject": "General Mathematics",
+  "year": 2009,
+  "type": "theory",
+  "instructions": "Part I: answer all five questions. Part II: answer five questions only.",
+  "total_questions": 13,
+  "questions": [
+    {
+      "number": 1,
+      "section": "Part I",
+      "question": "(a) Given that (√3 − 5√2)(√3 + √2) = a + b√6, find a and b. (b) If (2^(1−y) × 2^(y−1))/2^(y+2) = 8^(2−3y), find y.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Given that (√3 − 5√2)(√3 + √2) = a + b√6, find a and b."
+        },
+        {
+          "label": "b",
+          "text": "If (2^(1−y) × 2^(y−1))/2^(y+2) = 8^(2−3y), find y."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "a = −7, b = −4",
+          "b": "y = 1"
+        },
+        "working": {
+          "a": [
+            "(√3 − 5√2)(√3 + √2) = √3×√3 + √3×√2 − 5√2×√3 − 5√2×√2",
+            "= 3 + √6 − 5√6 − 10",
+            "= −7 − 4√6",
+            "a = −7, b = −4"
+          ],
+          "b": [
+            "LHS = 2^((1−y)+(y−1))/2^(y+2) = 2^0/2^(y+2) = 2^(−y−2)",
+            "RHS = 2^(3(2−3y)) = 2^(6−9y)",
+            "−y − 2 = 6 − 9y",
+            "−y + 9y = 6 + 2",
+            "8y = 8, y = 1"
+          ]
+        }
+      },
+      "note": "The book prints the second factor as (√3 + 2) in the question; its working uses (√3 + √2), which is used here."
+    },
+    {
+      "number": 2,
+      "section": "Part I",
+      "question": "(a) If 9 cos x° − 7 = 1 and 0° ≤ x ≤ 90°, find x. (b) Given that x is an integer, find the three greatest values of x which satisfy the inequality 7x < 2x − 13.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "If 9 cos x° − 7 = 1 and 0° ≤ x ≤ 90°, find x."
+        },
+        {
+          "label": "b",
+          "text": "Given that x is an integer, find the three greatest values of x which satisfy the inequality 7x < 2x − 13."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "x = 27.26°",
+          "b": "x = −3, −4, −5"
+        },
+        "working": {
+          "a": [
+            "9 cos x° = 1 + 7 = 8",
+            "cos x° = 8/9 = 0.8889",
+            "x = cos⁻¹(0.8889) = 27.26°"
+          ],
+          "b": [
+            "7x − 2x < −13",
+            "5x < −13",
+            "x < −13/5 = −2⅗ = −2.6",
+            "The three greatest integers are x = −3, −4, −5"
+          ]
+        }
+      }
+    },
+    {
+      "number": 3,
+      "section": "Part I",
+      "question": "The table shows the number of children per family in a community. (a) Find the: (i) mode; (ii) third quartile; (iii) probability that a family has at least 2 children. (b) If a pie chart were to be drawn for the data, what would be the sectorial angle representing families with one child?",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "mode;"
+        },
+        {
+          "label": "a(ii)",
+          "text": "third quartile;"
+        },
+        {
+          "label": "a(iii)",
+          "text": "probability that a family has at least 2 children."
+        },
+        {
+          "label": "b",
+          "text": "If a pie chart were to be drawn for the data, what would be the sectorial angle representing families with one child?"
+        }
+      ],
+      "table": {
+        "No. of children": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "No. of families": [
+          3,
+          5,
+          7,
+          4,
+          3,
+          2
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a(i)": "2",
+          "a(ii)": "3",
+          "a(iii)": "2/3",
+          "b": "75°"
+        },
+        "working": {
+          "a(i)": [
+            "The highest number of families is 7, which is for 2 children, so the mode = 2"
+          ],
+          "a(ii)": [
+            "Sum of frequency = 3 + 5 + 7 + 4 + 3 + 2 = 24",
+            "Third quartile = ¾ × 24 = 18th value",
+            "The cumulative frequencies are 3, 8, 15, 19, so the 18th falls within 3 children",
+            "Third quartile = 3"
+          ],
+          "a(iii)": [
+            "P(at least 2 children) = (7 + 4 + 3 + 2)/24 = 16/24 = 2/3"
+          ],
+          "b": [
+            "1 child sector = 5/24 × 360° = 5 × 15° = 75°"
+          ]
+        }
+      }
+    },
+    {
+      "number": 4,
+      "section": "Part I",
+      "question": "(a) Out of 30 candidates applying for a post, 17 have degrees, 15 diplomas and 4 neither degree nor diploma. How many of them have both? (b) In triangle PQR, M and N are points on the sides PQ and PR respectively such that MN is parallel to QR. If ∠PRQ = 75°, PN = QN and ∠PNQ = 125°, determine (i) ∠NQR; (ii) ∠NPM.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Out of 30 candidates applying for a post, 17 have degrees, 15 diplomas and 4 neither degree nor diploma. How many of them have both?"
+        },
+        {
+          "label": "b(i)",
+          "text": "∠NQR;"
+        },
+        {
+          "label": "b(ii)",
+          "text": "∠NPM."
+        }
+      ],
+      "image": "/questions/mathematics/images/2009/theory_q4b_solution.jpg",
+      "answer": {
+        "final": {
+          "a": "6",
+          "b(i)": "50°",
+          "b(ii)": "27.5°"
+        },
+        "working": {
+          "a": [
+            "Let B = those with degree, D = those with diploma, x = those with both",
+            "(17 − x) + x + (15 − x) + 4 = 30",
+            "36 − x = 30",
+            "x = 6"
+          ],
+          "b(i)": [
+            "∠PNM = 75° (corresponding angle, MN ∥ QR)",
+            "∠NQR = 125° − 75° = 50°"
+          ],
+          "b(ii)": [
+            "∠NPM = (180° − 125°)/2 (base angles of isosceles Δ)",
+            "= 55°/2 = 27.5°"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2009/theory_q4a_solution.jpg",
+      "note": "The diagrams for this question are on the answer page: the Venn diagram for (a) is the solution image and the triangle for (b) is the question image."
+    },
+    {
+      "number": 5,
+      "section": "Part I",
+      "question": "In the diagram, ABCDEF is a triangular prism. ∠ABC = ∠DEF = 90°, |AB| = 24 cm, |BC| = 7 cm and |CD| = 40 cm. Calculate: (a) |AC|; (b) the total surface area of the prism.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "|AC|;"
+        },
+        {
+          "label": "b",
+          "text": "the total surface area of the prism."
+        }
+      ],
+      "image": "/questions/mathematics/images/2009/theory_q5.jpg",
+      "answer": {
+        "final": {
+          "a": "25 cm",
+          "b": "2408 cm²"
+        },
+        "working": {
+          "a": [
+            "|AC|² = 24² + 7² = 576 + 49 = 625",
+            "|AC| = √625 = 25 cm"
+          ],
+          "b": [
+            "Area of triangle = ½ × 7 × 24 = 84 cm²",
+            "Total surface area = 2 triangles + 3 rectangles",
+            "= 2 × 84 + (24 × 40) + (25 × 40) + (7 × 40)",
+            "= 168 + 960 + 1000 + 280 = 2408 cm²"
+          ]
+        }
+      }
+    },
+    {
+      "number": 6,
+      "section": "Part II",
+      "question": "(a) If log 5 = 0.6990, log 7 = 0.8451 and log 8 = 0.9031, evaluate: log((35 × 49)/(40 ÷ 56)). (b) For a musical show, x children were present. There were 60 more adults than children. An adult paid D5 and a child D2. If a total of D1280 was collected, calculate the (i) value of x; (ii) ratio of the number of children to the number of adults; (iii) average amount paid per person; (iv) percentage profit if the organisers spent D720 on the show.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "If log 5 = 0.6990, log 7 = 0.8451 and log 8 = 0.9031, evaluate: log((35 × 49)/(40 ÷ 56))."
+        },
+        {
+          "label": "b(i)",
+          "text": "value of x;"
+        },
+        {
+          "label": "b(ii)",
+          "text": "ratio of the number of children to the number of adults;"
+        },
+        {
+          "label": "b(iii)",
+          "text": "average amount paid per person;"
+        },
+        {
+          "label": "b(iv)",
+          "text": "percentage profit if the organisers spent D720 on the show."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "3.3804",
+          "b(i)": "140",
+          "b(ii)": "7 : 10",
+          "b(iii)": "D3.76",
+          "b(iv)": "77.8%"
+        },
+        "working": {
+          "a": [
+            "(35 × 49)/(40 ÷ 56) = (35 × 49 × 56)/40 = 2401 = 7⁴",
+            "log 7⁴ = 4 log 7",
+            "= 4 × 0.8451 = 3.3804"
+          ],
+          "b(i)": [
+            "Number of adults = x + 60",
+            "(x + 60) × 5 + 2 × x = 1280",
+            "5x + 300 + 2x = 1280",
+            "7x = 980, x = 140"
+          ],
+          "b(ii)": [
+            "Children = 140, adults = 200",
+            "140 : 200 = 7 : 10"
+          ],
+          "b(iii)": [
+            "Average amount per person = 1280/340 = D3.76"
+          ],
+          "b(iv)": [
+            "Profit = 1280 − 720 = 560",
+            "Percentage profit = (560/720) × 100 = 77.8%"
+          ]
+        }
+      }
+    },
+    {
+      "number": 7,
+      "section": "Part II",
+      "question": "(a) A woman looking out from the window of a building at a height of 30 m, observed that the angle of depression of the top of a flag pole was 44°. If the foot of the pole is 25 m from the foot of the building and on the same horizontal ground, find, correct to the nearest whole number, the (i) angle of depression of the foot of the pole from the woman; (ii) height of the flag pole. (b) In the diagram, O is the centre of the circle, ∠OQR = 32° and ∠TPQ = 15°. Calculate: (i) ∠QPR; (ii) ∠TQO.",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "angle of depression of the foot of the pole from the woman;"
+        },
+        {
+          "label": "a(ii)",
+          "text": "height of the flag pole."
+        },
+        {
+          "label": "b(i)",
+          "text": "∠QPR;"
+        },
+        {
+          "label": "b(ii)",
+          "text": "∠TQO."
+        }
+      ],
+      "image": "/questions/mathematics/images/2009/theory_q7b.jpg",
+      "answer": {
+        "final": {
+          "a(i)": "50°",
+          "a(ii)": "6 m",
+          "b(i)": "58° (computed)",
+          "b(ii)": "75° (computed)"
+        },
+        "working": {
+          "a(i)": [
+            "tan θ = 25/30 = 0.8333, θ = 39.8° ≈ 40° (alternate angles)",
+            "Angle of depression of the foot of the pole = 90° − 40° = 50°"
+          ],
+          "a(ii)": [
+            "In ΔTPQ: tan 46° = 25/TQ",
+            "TQ = 25/tan 46° = 25/1.0355 = 24.1429 m",
+            "Height of the pole = TF − TQ = 30 − 24.1429 = 5.8571 ≈ 6 m"
+          ],
+          "b(i)": [
+            "∠ORQ = ∠OQR = 32° (isosceles triangle OQR)",
+            "∠QOR = 180° − 64° = 116°",
+            "∠QPR = ½ × 116° = 58° (angle at the centre is twice the angle at the circumference)"
+          ],
+          "b(ii)": [
+            "∠TOQ = 2 × ∠TPQ = 30°",
+            "∠TQO = (180° − 30°)/2 = 75° (isosceles triangle OTQ)"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2009/theory_q7a_solution.jpg",
+      "note": "The book's answer pages do not show the working for 7(b); those values are computed here and marked as computed."
+    },
+    {
+      "number": 8,
+      "section": "Part II",
+      "question": "The marks scored by 50 students in a Geography examination are as follows (data in the table). (a) Using class intervals 21 − 30, 31 − 40, ..., prepare a frequency distribution table. (b) Calculate the mean mark of the distribution. (c) What percentage of the students scored more than 60%?",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Using class intervals 21 − 30, 31 − 40, ..., prepare a frequency distribution table."
+        },
+        {
+          "label": "b",
+          "text": "Calculate the mean mark of the distribution."
+        },
+        {
+          "label": "c",
+          "text": "What percentage of the students scored more than 60%?"
+        }
+      ],
+      "table": {
+        "Row 1": [
+          60,
+          54,
+          40,
+          67,
+          53,
+          73,
+          37,
+          55,
+          62,
+          43
+        ],
+        "Row 2": [
+          44,
+          69,
+          39,
+          32,
+          45,
+          58,
+          48,
+          67,
+          39,
+          51
+        ],
+        "Row 3": [
+          46,
+          59,
+          40,
+          52,
+          61,
+          48,
+          23,
+          60,
+          59,
+          47
+        ],
+        "Row 4": [
+          65,
+          58,
+          74,
+          47,
+          40,
+          59,
+          68,
+          51,
+          50,
+          50
+        ],
+        "Row 5": [
+          71,
+          51,
+          26,
+          36,
+          38,
+          70,
+          46,
+          40,
+          51,
+          42
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "See working (frequencies 2, 10, 12, 15, 8, 3)",
+          "b": "50.7",
+          "c": "22%"
+        },
+        "working": {
+          "a": [
+            "21 − 30: f = 2, x = 25.5, fx = 51",
+            "31 − 40: f = 10, x = 35.5, fx = 355",
+            "41 − 50: f = 12, x = 45.5, fx = 546",
+            "51 − 60: f = 15, x = 55.5, fx = 832.5",
+            "61 − 70: f = 8, x = 65.5, fx = 524",
+            "71 − 80: f = 3, x = 75.5, fx = 226.5",
+            "Σf = 50, Σfx = 2535"
+          ],
+          "b": [
+            "Mean = Σfx/Σf = 2535/50 = 50.7"
+          ],
+          "c": [
+            "Marks 61 and above: frequency = 11",
+            "(11/50) × 100 = 22%"
+          ]
+        }
+      }
+    },
+    {
+      "number": 9,
+      "section": "Part II",
+      "question": "(a) Simplify (x + 2)/(x − 2) − (x + 3)/(x − 1). (b) The graph of the equation y = Ax² + Bx + C passes through the points (0, 0), (1, 4) and (2, 10). Find the: (i) value of C; (ii) values of A and B; (iii) co-ordinates of the other point where the graph cuts the x-axis.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Simplify (x + 2)/(x − 2) − (x + 3)/(x − 1)."
+        },
+        {
+          "label": "b(i)",
+          "text": "value of C;"
+        },
+        {
+          "label": "b(ii)",
+          "text": "values of A and B;"
+        },
+        {
+          "label": "b(iii)",
+          "text": "co-ordinates of the other point where the graph cuts the x-axis."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "4/((x − 2)(x − 1))",
+          "b(i)": "C = 0",
+          "b(ii)": "A = 1, B = 3",
+          "b(iii)": "(−3, 0)"
+        },
+        "working": {
+          "a": [
+            "LCM = (x − 2)(x − 1)",
+            "[(x − 1)(x + 2) − (x − 2)(x + 3)]/((x − 2)(x − 1))",
+            "= [x² + x − 2 − (x² + x − 6)]/((x − 2)(x − 1))",
+            "= 4/((x − 2)(x − 1))"
+          ],
+          "b(i)": [
+            "The graph passes through (0, 0), so C = 0"
+          ],
+          "b(ii)": [
+            "x = 1: A + B = 4 ..... (i)",
+            "x = 2: 4A + 2B = 10 ..... (ii)",
+            "From (i), A = 4 − B: 4(4 − B) + 2B = 10",
+            "16 − 2B = 10, B = 3, A = 1"
+          ],
+          "b(iii)": [
+            "y = x² + 3x = x(x + 3)",
+            "y = 0: x = 0 or x = −3",
+            "The other point is (−3, 0)"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2009/theory_q9b_solution.jpg"
+    },
+    {
+      "number": 10,
+      "section": "Part II",
+      "question": "(a) Using ruler and a pair of compasses only, construct: (i) quadrilateral PQRS such that |PQ| = 10 cm, |QR| = 8 cm, |PS| = 6 cm, ∠PQR = 60° and ∠QPS = 75°; (ii) the locus l₁ of points equidistant from QR and RS; (iii) locus l₂ of points equidistant from R and S. (b) Measure |RS|.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Using ruler and a pair of compasses only, construct: (i) quadrilateral PQRS such that |PQ| = 10 cm, |QR| = 8 cm, |PS| = 6 cm, ∠PQR = 60° and ∠QPS = 75°; (ii) the locus l₁ of points equidistant from QR and RS; (iii) locus l₂ of points equidistant from R and S."
+        },
+        {
+          "label": "b",
+          "text": "Measure |RS|."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "See the construction in the solution image",
+          "b": "|RS| = 4.4 cm (accept 4.5 cm)"
+        },
+        "working": {
+          "a": [
+            "Draw PQ = 10 cm; construct 60° at Q and mark QR = 8 cm",
+            "Construct 75° at P and mark PS = 6 cm; join SR",
+            "l₁ is the bisector of the angle at R (equidistant from QR and RS)",
+            "l₂ is the perpendicular bisector of RS"
+          ],
+          "b": [
+            "|RS| = 4.4 cm"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2009/theory_q10_solution.jpg"
+    },
+    {
+      "number": 11,
+      "section": "Part II",
+      "question": "(a) A circle is inscribed in a square. If the sum of the perimeter of the square and the circumference of the circle is 100 cm, calculate the radius of the circle. [Take π = 22/7] (b) A rope 60 cm long is made to form a rectangle. If the length is 4 times its breadth, calculate, correct to one decimal place, the (i) length; (ii) diagonal of the rectangle.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "A circle is inscribed in a square. If the sum of the perimeter of the square and the circumference of the circle is 100 cm, calculate the radius of the circle. [Take π = 22/7]"
+        },
+        {
+          "label": "b(i)",
+          "text": "length;"
+        },
+        {
+          "label": "b(ii)",
+          "text": "diagonal of the rectangle."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "7 cm",
+          "b(i)": "24.0 cm",
+          "b(ii)": "24.7 cm"
+        },
+        "working": {
+          "a": [
+            "Circumference of the circle = 2πr",
+            "Side of the square = diameter = 2r, so perimeter = 2r × 4 = 8r",
+            "2πr + 8r = 100",
+            "r(2π + 8) = 100",
+            "r = 100/(2 × 22/7 + 8) = 100/14.285 = 7.0",
+            "r = 7 cm"
+          ],
+          "b(i)": [
+            "Length L = 4 × breadth B",
+            "Perimeter = 2(L + B) = 2(4B + B) = 10B = 60",
+            "B = 6 cm, L = 4 × 6 = 24 cm"
+          ],
+          "b(ii)": [
+            "Diagonal = √(24² + 6²) = √(576 + 36) = √612",
+            "= 24.7 cm"
+          ]
+        }
+      }
+    },
+    {
+      "number": 12,
+      "section": "Part II",
+      "question": "(a) Copy and complete the table of values for y = sin x + 2 cos x, correct to one decimal place. (b) Using a scale of 2 cm to 30° on the x-axis and 2 cm to 0.5 units on the y-axis, draw the graph of y = sin x + 2 cos x for 0° ≤ x ≤ 240°. (c) Use your graph to solve the equation: (i) sin x + 2 cos x = 0; (ii) sin x = 2.1 − 2 cos x. (d) From the graph, find y when x = 171°.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Copy and complete the table of values for y = sin x + 2 cos x, correct to one decimal place."
+        },
+        {
+          "label": "b",
+          "text": "Using a scale of 2 cm to 30° on the x-axis and 2 cm to 0.5 units on the y-axis, draw the graph of y = sin x + 2 cos x for 0° ≤ x ≤ 240°."
+        },
+        {
+          "label": "c(i)",
+          "text": "Use your graph to solve the equation sin x + 2 cos x = 0;"
+        },
+        {
+          "label": "c(ii)",
+          "text": "sin x = 2.1 − 2 cos x."
+        },
+        {
+          "label": "d",
+          "text": "From the graph, find y when x = 171°."
+        }
+      ],
+      "table": {
+        "x": [
+          "0°",
+          "30°",
+          "60°",
+          "90°",
+          "120°",
+          "150°",
+          "180°",
+          "210°",
+          "240°"
+        ],
+        "y": [
+          "",
+          "2.2",
+          "",
+          "",
+          "",
+          "-1.2",
+          "-2.0",
+          "",
+          "-1.9"
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "y = 2.0, 2.2, 1.9, 1.0, −0.1, −1.2, −2.0, −2.2, −1.9",
+          "b": "Graph of y = sin x + 2 cos x (see solution image)",
+          "c(i)": "x = 117°",
+          "c(ii)": "x = 9° or 45°",
+          "d": "y = −1.75"
+        },
+        "working": {
+          "a": [
+            "x = 0°: 2.0",
+            "x = 30°: 2.2",
+            "x = 60°: 1.9",
+            "x = 90°: 1.0",
+            "x = 120°: −0.1",
+            "x = 150°: −1.2",
+            "x = 180°: −2.0",
+            "x = 210°: −2.2",
+            "x = 240°: −1.9"
+          ],
+          "c(i)": [
+            "sin x + 2 cos x = 0 where the curve cuts the x-axis: x = 117°"
+          ],
+          "c(ii)": [
+            "Draw the line y = 2.1 on the same axes; it meets the curve at x = 9° and x = 45°"
+          ],
+          "d": [
+            "When x = 171°, y = −1.75"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2009/theory_q12_solution.jpg",
+      "note": "The book's answer table prints the second x value as 80° instead of 30°; it is written as 30° here."
+    },
+    {
+      "number": 13,
+      "section": "Part II",
+      "question": "(a) How many numbers between 75 and 500 are divisible by 7? (b) The 8th term of an Arithmetic progression (A.P) is 5 times the third term while the 7th term is 9 greater than the 4th term. Write the first five terms of the A.P.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "How many numbers between 75 and 500 are divisible by 7?"
+        },
+        {
+          "label": "b",
+          "text": "The 8th term of an Arithmetic progression (A.P) is 5 times the third term while the 7th term is 9 greater than the 4th term. Write the first five terms of the A.P."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "61",
+          "b": "−9/4, 3/4, 15/4, 27/4, 39/4"
+        },
+        "working": {
+          "a": [
+            "The numbers are 77, 84, ..., 497 (a = 77, last term Tn = 497)",
+            "Tn = a + (n − 1)d: 497 = 77 + (n − 1)7",
+            "497 = 70 + 7n, so 7n = 427, n = 61"
+          ],
+          "b": [
+            "T₈ = a + 7d and T₃ = a + 2d",
+            "1st condition: a + 7d = 5(a + 2d)",
+            "2nd condition: a + 6d = a + 3d + 9, so 3d = 9 and d = 3",
+            "From the 1st: a + 7d = 5a + 10d, so 4a + 3d = 0, 4a = −9, a = −9/4",
+            "The first five terms: −9/4, 3/4, 15/4, 27/4, 39/4"
+          ]
+        }
+      }
+    }
+  ]
+}

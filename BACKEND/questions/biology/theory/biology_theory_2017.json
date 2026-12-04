@@ -1,0 +1,480 @@
+{
+  "year": 2017,
+  "status": "complete",
+  "total_questions": 5,
+  "notes": [
+    "Section A theory Q5 and practical Q3 are not in the photos.",
+    "Items with a 'review_flag' need a quick check against the book."
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "section": "A",
+      "parts": [
+        {
+          "label": "a",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "What is classification of living things?",
+              "answer": "Classification of living things is the sorting/grouping/arranging of living things (in groups), according to their common or similar characteristics."
+            },
+            {
+              "label": "ii",
+              "text": "Name the scientist that developed the Binomial system of classification",
+              "answer": "Carolus Linnaeus"
+            },
+            {
+              "label": "iii",
+              "text": "State three reasons why it is necessary to classify living things",
+              "answer": [
+                "To put every living organism into a systematic order.",
+                "For easy identification of similar living things",
+                "To indicate/show the relationships between different categories of living organisms",
+                "For easy research"
+              ],
+              "note": "Book lists four; any three required."
+            },
+            {
+              "label": "iv",
+              "text": "List seven major groups into which Taxonomists classify living things in order hierarchy.",
+              "answer": [
+                "Kingdom",
+                "Phylum/Division",
+                "Class",
+                "Order",
+                "Family",
+                "Genus",
+                "Species"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "text": "State two features each which viruses have in common with:",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "Living things",
+              "answer": [
+                "Presence of protoplasm/protein coat/membrane",
+                "Contain DNA/RNA/nucleic acid"
+              ]
+            },
+            {
+              "label": "ii",
+              "text": "Non-Living things",
+              "answer": [
+                "Appear as crystals",
+                "Lack organelles"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "text": "Name two viral diseases each of;",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "Plants",
+              "answer": [
+                "Cassava mosaic",
+                "bean mosaic",
+                "cacao swollen shoot",
+                "groundnut rosette",
+                "maize streak",
+                "cucumber mosaic"
+              ]
+            },
+            {
+              "label": "ii",
+              "text": "Humans",
+              "answer": [
+                "Poliomyelitis/Polio",
+                "Chicken pox",
+                "Mumps",
+                "Measles",
+                "Influenza/Flu",
+                "AIDS",
+                "Ebola",
+                "Infective hepatitis",
+                "Lassa fever",
+                "Avian influenza or Bird flu"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "section": "A",
+      "parts": [
+        {
+          "label": "a",
+          "text": "State four characteristics of enzymes.",
+          "answer": [
+            "They are biological catalysts that alter or speed up the rate of biological reactions",
+            "They remain chemically unchanged at the end of a reaction",
+            "Their actions are reversible",
+            "They are specific in action/act on specific substances",
+            "Some require co-enzymes to function"
+          ],
+          "note": "Book lists five; any four required."
+        },
+        {
+          "label": "b",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "List two digestive enzymes produced in the duodenum of humans",
+              "answer": [
+                "Amylase",
+                "Trypsin/Chymotrypsin",
+                "Lipase"
+              ]
+            },
+            {
+              "label": "ii",
+              "text": "Name the substrate that each enzyme listed in 2(b)(i) acts on",
+              "answer": {
+                "Amylase": "starch",
+                "Trypsin/Chymotrypsin": "protein",
+                "Lipase": "Fatty acid and glycerol"
+              },
+              "review_flag": "Book gives 'fatty acid and glycerol' for lipase, but that is its product (substrate is fats/oils)."
+            },
+            {
+              "label": "iii",
+              "text": "State the products of each enzyme activity in 2(b)(ii).",
+              "answer": null,
+              "note": "The printed solutions give a single answer list under (ii); products are not listed separately in the photo."
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "State one way in which chlorophyll is important in plants",
+              "answer": "It absorbs/traps sunlight for photosynthesis"
+            },
+            {
+              "label": "ii",
+              "text": "Name two macroelements that are required for the formation of chlorophyll in plants",
+              "answer": [
+                "Nitrogen",
+                "Magnesium",
+                "Iron"
+              ],
+              "note": "Book lists three; any two required."
+            },
+            {
+              "label": "iii",
+              "text": "State one deficiency symptom of each macroelement named in 2(c)(ii).",
+              "answer": {
+                "Nitrogen": [
+                  "Chlorosis/yellowing of leaves",
+                  "Stunted growth",
+                  "Poor flower/fruit development"
+                ],
+                "Magnesium": [
+                  "Poor growth",
+                  "Chlorosis/yellowing of leaves"
+                ],
+                "Iron": [
+                  "Poor growth",
+                  "Chlorosis/yellowing of leaves"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "label": "d",
+          "text": "Outline the procedure used for testing for starch in a leaf.",
+          "answer": [
+            "Detach/pluck off the leaf to be tested from the plant after 4-6 hours of exposure to sunlight to photosynthesize/form starch",
+            "Put the leaf in boiling water for about 30 seconds to kill the cells",
+            "Put the boiled leaf in 70% warm alcohol/methylated spirit in a water-bath to decolorize the leaf",
+            "Rinse the decolorized/brittle leaf in running cold water to soften the leaf tissues/remove alcohol",
+            "Spread out on white tiles/watch glass and add a few drops of iodine solution",
+            "Allow to stand for a few minutes",
+            "It turns blue-black showing/indicating presence of starch."
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "section": "A",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Name one instrument used for collecting:",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "Soil organisms from a soil sample;",
+              "answer": [
+                "Sieve",
+                "Tullgren funnel"
+              ]
+            },
+            {
+              "label": "ii",
+              "text": "Tiny insects from a leaf or a stem",
+              "answer": "Pooter"
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "text": "Make a diagram 6cm - 8cm long of the instrument named in 3(a)(ii) and label fully.",
+          "answer": "Diagram of a Pooter",
+          "image": "images/2017_q3b_pooter.jpg",
+          "image_labels": [
+            "Suction tube",
+            "Open end to mouth for sucking",
+            "Gauze/netting",
+            "Open end for insect passage",
+            "Bung/cork",
+            "Collecting tube",
+            "Specimen tube"
+          ]
+        },
+        {
+          "label": "c",
+          "text": "Explain briefly the relationship between three examples of symbiotic organisms",
+          "answer": {
+            "Trichonympha (in termite gut)": "Protozoa living in the gut of a termite; helps the termite to digest cellulose, while the protozoa enjoy protection and food in return from the termite.",
+            "Sea anemone and hermit crab": "Sea anemone attaches itself to the shell of the hermit crab, thereby enjoying pieces of leftover food. The hermit crab in turn enjoys protection against predators as the sea anemone's stings prevent predators from harming it.",
+            "Algae and fungi in a lichen": "Lichen is made up of a fungus and a unicellular alga living together. The green alga produces food/photosynthesizes for the association; the fungus protects the alga/absorbs water from the surroundings.",
+            "Rhizobium sp.": "Nitrogen-fixing bacteria in root nodules of leguminous plants. The Rhizobium fixes atmospheric nitrogen directly into the plant while Rhizobium enjoys shelter/food/nutrients from the plant."
+          },
+          "note": "Book gives four examples; three required."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "section": "A",
+      "parts": [
+        {
+          "label": "a",
+          "text": "A child belongs to blood group O and the mother belongs to group B. With the aid of a genetic cross, State the possible blood groups of the father.",
+          "answer": {
+            "mother": "Group B (genotype BO)",
+            "crosses": [
+              {
+                "father_group": "A",
+                "parental_genotypes": "AO x BO",
+                "gametes": "A, O x B, O",
+                "offspring": [
+                  "AB",
+                  "AO",
+                  "BO",
+                  "OO"
+                ],
+                "image": "images/2017_q4a_cross_father_A.jpg"
+              },
+              {
+                "father_group": "B",
+                "parental_genotypes": "BO x BO",
+                "gametes": "B, O x B, O",
+                "offspring": [
+                  "BB",
+                  "BO",
+                  "BO",
+                  "OO"
+                ],
+                "image": "images/2017_q4a_cross_father_B.jpg"
+              },
+              {
+                "father_group": "O",
+                "parental_genotypes": "OO x BO",
+                "gametes": "O, O x B, O",
+                "offspring": [
+                  "BO",
+                  "OO",
+                  "BO",
+                  "OO"
+                ],
+                "image": "images/2017_q4a_cross_father_O.jpg",
+                "note": "Offspring computed; labels hard to read in the photo."
+              }
+            ],
+            "conclusion": "Father can be group A (AO), B (BO) or O (OO)."
+          }
+        },
+        {
+          "label": "b",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "Name two forms of adaptive communication in animals",
+              "answer": [
+                "Smell/chemical/pheromones",
+                "tactile",
+                "electrical signal",
+                "display"
+              ],
+              "note": "Book lists four; any two required."
+            },
+            {
+              "label": "ii",
+              "text": "State two reasons why organisms communicate with one another",
+              "answer": [
+                "For food",
+                "Mating/reproduction",
+                "Territorial defence",
+                "Danger/threats/predators",
+                "Tracking routes"
+              ],
+              "note": "Book lists five; any two required."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "section": "C (For Candidates in Nigeria)",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Explain briefly the process of perceiving smell in humans",
+          "answer": "The chemical substances/odour carried in the air pass through the nasal cavity. The molecules dissolve in the moist membrane of the nasal cavity and sensory cells are stimulated. Impulses are formed and passed through the nerve endings to the olfactory nerves, which pass into the cerebrum of the brain. The brain interprets the impulses and the sensation of smell is produced/smell is perceived."
+        },
+        {
+          "label": "b",
+          "text": "State the adaptive features of the egg of a domestic fowl",
+          "answer": [
+            "Porous shell - for gaseous exchange/provides shelter/protects the embryo against mechanical damage/desiccation.",
+            "Shell membranes - allow gaseous exchange/for protection",
+            "Yolk - contains high level of proteins and fats/provides food for embryonic growth",
+            "Egg white/albumen - consists of water to absorb shock/protein/food",
+            "Air space - provides surface for gaseous exchange",
+            "Chalaza - holds the yolk/embryo in position"
+          ]
+        },
+        {
+          "label": "c",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "What is Autotrophs?",
+              "answer": "Organisms that do not rely on other organisms for food/they manufacture their own food from simple inorganic compounds. They may be chemosynthetic or photosynthetic."
+            },
+            {
+              "label": "ii",
+              "text": "Name two unicellular organisms that are autotrophs",
+              "answer": [
+                "Chlamydomonas",
+                "Euglena",
+                "blue-green algae/Anabaena",
+                "Nostoc/Oscillatoria",
+                "Chlorella/diatoms",
+                "Nitrosomonas",
+                "Nitrobacter"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "d",
+          "text": "State five functions of the World Health Organization",
+          "answer": [
+            "Provides grants for medical research",
+            "Improves public health/promotes environmental health",
+            "Prevents the spread of diseases/vaccination",
+            "Informs/creates awareness/educates the public of any research findings/outbreak of diseases",
+            "Keep world health statistics."
+          ]
+        },
+        {
+          "label": "e",
+          "text": "Name two examples each of plants and animals that live in a freshwater pond",
+          "answer": {
+            "Plants": [
+              "water arum",
+              "diatoms",
+              "ceratophyllum/hornwort",
+              "arrowhead/sedge",
+              "pistia",
+              "salvinia/utricularia/bladderwort",
+              "water fern",
+              "water lily",
+              "wolffia/duckweed"
+            ],
+            "Animals": [
+              "Cyclops",
+              "Daphnia/water flea",
+              "Hippopotamus",
+              "tadpoles",
+              "pond skaters",
+              "crocodile",
+              "water snake",
+              "water bugs",
+              "zooplanktons",
+              "mosquito larvae",
+              "scorpions",
+              "leeches",
+              "water snails",
+              "catfish/tilapia/fishes"
+            ]
+          }
+        },
+        {
+          "label": "f",
+          "text": "In the tabular structure, state five differences between the skin of a mammal and the epidermis of a leaf.",
+          "answer_table": {
+            "headers": [
+              "Skin of a mammal",
+              "Epidermis of a leaf"
+            ],
+            "rows": [
+              [
+                "Skin is made up of many layers/cells",
+                "Made up of a single layer of cells"
+              ],
+              [
+                "Presence of sweat gland",
+                "Absence of sweat gland"
+              ],
+              [
+                "Presence of sweat pore",
+                "Absence of sweat pore"
+              ],
+              [
+                "Presence of sebaceous gland",
+                "Absence of sebaceous gland"
+              ],
+              [
+                "Absence of cuticle",
+                "Presence of cuticle"
+              ]
+            ]
+          },
+          "note": "Left-column text partly obscured in the photo; reconstructed."
+        },
+        {
+          "label": "g",
+          "text": "A farmer has two plots of land; plots A and B. On plot A, the farmer planted several seeds of maize. On plot B, the farmer planted several seeds of maize and pepper in a small area. What type of competition would be observed on Plot A and B?",
+          "answer": {
+            "Plot A": "Intraspecific/intraspecies competition",
+            "Plot B": "Interspecific/interspecies competition"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1682 @@
+[
+  {
+    "question_number": 1,
+    "question": "That type of suit is out of the ark. This means that the suit is",
+    "options": {
+      "a": "old-fashioned",
+      "b": "well-designed",
+      "c": "classic",
+      "d": "tattered"
+    },
+    "answer": "a",
+    "paper_id": 1
+  },
+  {
+    "question_number": 2,
+    "question": "Though the job you've given me is really tough, I will see it through. This means that I will",
+    "options": {
+      "a": "see what I can do",
+      "b": "not leave anything undone",
+      "c": "not do it alone",
+      "d": "do it all by myself"
+    },
+    "answer": "b",
+    "paper_id": 1
+  },
+  {
+    "question_number": 3,
+    "question": "It's obvious that John sets little store by our friendship. This means that John",
+    "options": {
+      "a": "does not value our friendship",
+      "b": "does not remember our friendship",
+      "c": "thinks we have been friends for too long",
+      "d": "thinks it is easy to make friends"
+    },
+    "answer": "a",
+    "paper_id": 1
+  },
+  {
+    "question_number": 4,
+    "question": "Omare agreed to such a poor deal because he is not worth his salt. This means that Omare is",
+    "options": {
+      "a": "inattentive",
+      "b": "unserious",
+      "c": "carefree",
+      "d": "incompetent"
+    },
+    "answer": "d",
+    "paper_id": 1
+  },
+  {
+    "question_number": 5,
+    "question": "The task was a walkover for me. This means that the task was",
+    "options": {
+      "a": "much",
+      "b": "familiar",
+      "c": "easy",
+      "d": "interesting"
+    },
+    "answer": "c",
+    "paper_id": 1
+  },
+  {
+    "question_number": 6,
+    "question": "Were they not convinced of his innocence, they would not have defended him. This means that they",
+    "options": {
+      "a": "were certain of his innocence",
+      "b": "died defending him",
+      "c": "never defended him",
+      "d": "were not convinced of his innocence"
+    },
+    "answer": "a",
+    "paper_id": 1
+  },
+  {
+    "question_number": 7,
+    "question": "Those who think that all is well in America are living in a fool's paradise. This means that",
+    "options": {
+      "a": "they are fools",
+      "b": "some fools live in America",
+      "c": "they are almost insane",
+      "d": "they are under an illusion"
+    },
+    "answer": "d",
+    "paper_id": 1
+  },
+  {
+    "question_number": 8,
+    "question": "After the evidence was presented, the defendant threw in the towel. This means that the defendant",
+    "options": {
+      "a": "raised his hands",
+      "b": "admitted defeat",
+      "c": "explained himself",
+      "d": "passed out"
+    },
+    "answer": "b",
+    "paper_id": 1
+  },
+  {
+    "question_number": 9,
+    "question": "Although they are married, the Johnsons seldom see eye to eye on any important issue. This means that the Johnsons",
+    "options": {
+      "a": "seldom meet each other face to face",
+      "b": "do not like each other's physical appearance",
+      "c": "often disagree with each other",
+      "d": "seldom look into each other's eyes"
+    },
+    "answer": "c",
+    "paper_id": 1
+  },
+  {
+    "question_number": 10,
+    "question": "What do you students take your teachers for? This means",
+    "options": {
+      "a": "Which country do the students think their teachers come from?",
+      "b": "What work do the students think their teachers do?",
+      "c": "How much do the students think their teachers earn?",
+      "d": "What regard do the students have for their teachers?"
+    },
+    "answer": "d",
+    "paper_id": 1
+  },
+  {
+    "question_number": 11,
+    "question": "That type of suit is out of the ark. This means that the suit is",
+    "options": {
+      "a": "old-fashioned",
+      "b": "well-designed",
+      "c": "classic",
+      "d": "tattered"
+    },
+    "answer": "a",
+    "paper_id": 2
+  },
+  {
+    "question_number": 12,
+    "question": "Though the job you've given me is really tough, I will see it through. This means that I will",
+    "options": {
+      "a": "see what I can do",
+      "b": "not leave anything undone",
+      "c": "not do it alone",
+      "d": "do it all by myself"
+    },
+    "answer": "b",
+    "paper_id": 2
+  },
+  {
+    "question_number": 13,
+    "question": "It's obvious that John sets little store by our friendship. This means that John",
+    "options": {
+      "a": "does not value our friendship",
+      "b": "does not remember our friendship",
+      "c": "thinks we have been friends for too long",
+      "d": "thinks it is easy to make friends"
+    },
+    "answer": "a",
+    "paper_id": 2
+  },
+  {
+    "question_number": 14,
+    "question": "Omare agreed to such a poor deal because he is not worth his salt. This means that Omare is",
+    "options": {
+      "a": "inattentive",
+      "b": "unserious",
+      "c": "carefree",
+      "d": "incompetent"
+    },
+    "answer": "d",
+    "paper_id": 2
+  },
+  {
+    "question_number": 15,
+    "question": "The task was a walkover for me. This means that the task was",
+    "options": {
+      "a": "much",
+      "b": "familiar",
+      "c": "easy",
+      "d": "interesting"
+    },
+    "answer": "c",
+    "paper_id": 2
+  },
+  {
+    "question_number": 16,
+    "question": "Were they not convinced of his innocence, they would not have defended him. This means that they",
+    "options": {
+      "a": "were certain of his innocence",
+      "b": "died defending him",
+      "c": "never defended him",
+      "d": "were not convinced of his innocence"
+    },
+    "answer": "a",
+    "paper_id": 2
+  },
+  {
+    "question_number": 17,
+    "question": "Those who think that all is well in America are living in a fool's paradise. This means that",
+    "options": {
+      "a": "they are fools",
+      "b": "some fools live in America",
+      "c": "they are almost insane",
+      "d": "they are under an illusion"
+    },
+    "answer": "d",
+    "paper_id": 2
+  },
+  {
+    "question_number": 18,
+    "question": "After the evidence was presented, the defendant threw in the towel. This means that the defendant",
+    "options": {
+      "a": "raised his hands",
+      "b": "admitted defeat",
+      "c": "explained himself",
+      "d": "passed out"
+    },
+    "answer": "b",
+    "paper_id": 2
+  },
+  {
+    "question_number": 19,
+    "question": "Although they are married, the Johnsons seldom see eye to eye on any important issue. This means that the Johnsons",
+    "options": {
+      "a": "seldom meet each other face to face",
+      "b": "do not like each other's physical appearance",
+      "c": "often disagree with each other",
+      "d": "seldom look into each other's eyes"
+    },
+    "answer": "c",
+    "paper_id": 2
+  },
+  {
+    "question_number": 20,
+    "question": "What do you students take your teachers for? This means",
+    "options": {
+      "a": "Which country do the students think their teachers come from?",
+      "b": "What work do the students think their teachers do?",
+      "c": "How much do the students think their teachers earn?",
+      "d": "What regard do the students have for their teachers?"
+    },
+    "answer": "d",
+    "paper_id": 2
+  },
+  {
+    "question_number": 21,
+    "question": "That type of suit is out of the ark. This means that the suit is",
+    "options": {
+      "a": "old-fashioned",
+      "b": "well-designed",
+      "c": "classic",
+      "d": "tattered"
+    },
+    "answer": "a",
+    "paper_id": 3
+  },
+  {
+    "question_number": 22,
+    "question": "Though the job you've given me is really tough, I will see it through. This means that I will",
+    "options": {
+      "a": "see what I can do",
+      "b": "not leave anything undone",
+      "c": "not do it alone",
+      "d": "do it all by myself"
+    },
+    "answer": "b",
+    "paper_id": 3
+  },
+  {
+    "question_number": 23,
+    "question": "It's obvious that John sets little store by our friendship. This means that John",
+    "options": {
+      "a": "does not value our friendship",
+      "b": "does not remember our friendship",
+      "c": "thinks we have been friends for too long",
+      "d": "thinks it is easy to make friends"
+    },
+    "answer": "a",
+    "paper_id": 3
+  },
+  {
+    "question_number": 24,
+    "question": "Omare agreed to such a poor deal because he is not worth his salt. This means that Omare is",
+    "options": {
+      "a": "inattentive",
+      "b": "unserious",
+      "c": "carefree",
+      "d": "incompetent"
+    },
+    "answer": "d",
+    "paper_id": 3
+  },
+  {
+    "question_number": 25,
+    "question": "The task was a walkover for me. This means that the task was",
+    "options": {
+      "a": "much",
+      "b": "familiar",
+      "c": "easy",
+      "d": "interesting"
+    },
+    "answer": "c",
+    "paper_id": 3
+  },
+  {
+    "question_number": 26,
+    "question": "Were they not convinced of his innocence, they would not have defended him. This means that they",
+    "options": {
+      "a": "were certain of his innocence",
+      "b": "died defending him",
+      "c": "never defended him",
+      "d": "were not convinced of his innocence"
+    },
+    "answer": "a",
+    "paper_id": 3
+  },
+  {
+    "question_number": 27,
+    "question": "Those who think that all is well in America are living in a fool's paradise. This means that",
+    "options": {
+      "a": "they are fools",
+      "b": "some fools live in America",
+      "c": "they are almost insane",
+      "d": "they are under an illusion"
+    },
+    "answer": "d",
+    "paper_id": 3
+  },
+  {
+    "question_number": 28,
+    "question": "After the evidence was presented, the defendant threw in the towel. This means that the defendant",
+    "options": {
+      "a": "raised his hands",
+      "b": "admitted defeat",
+      "c": "explained himself",
+      "d": "passed out"
+    },
+    "answer": "b",
+    "paper_id": 3
+  },
+  {
+    "question_number": 29,
+    "question": "Although they are married, the Johnsons seldom see eye to eye on any important issue. This means that the Johnsons",
+    "options": {
+      "a": "seldom meet each other face to face",
+      "b": "do not like each other's physical appearance",
+      "c": "often disagree with each other",
+      "d": "seldom look into each other's eyes"
+    },
+    "answer": "c",
+    "paper_id": 3
+  },
+  {
+    "question_number": 30,
+    "question": "What do you students take your teachers for? This means",
+    "options": {
+      "a": "Which country do the students think their teachers come from?",
+      "b": "What work do the students think their teachers do?",
+      "c": "How much do the students think their teachers earn?",
+      "d": "What regard do the students have for their teachers?"
+    },
+    "answer": "d",
+    "paper_id": 3
+  },
+  {
+    "question_number": 31,
+    "question": "That type of suit is out of the ark. This means that the suit is",
+    "options": {
+      "a": "old-fashioned",
+      "b": "well-designed",
+      "c": "classic",
+      "d": "tattered"
+    },
+    "answer": "a",
+    "paper_id": 4
+  },
+  {
+    "question_number": 32,
+    "question": "Though the job you've given me is really tough, I will see it through. This means that I will",
+    "options": {
+      "a": "see what I can do",
+      "b": "not leave anything undone",
+      "c": "not do it alone",
+      "d": "do it all by myself"
+    },
+    "answer": "b",
+    "paper_id": 4
+  },
+  {
+    "question_number": 33,
+    "question": "It's obvious that John sets little store by our friendship. This means that John",
+    "options": {
+      "a": "does not value our friendship",
+      "b": "does not remember our friendship",
+      "c": "thinks we have been friends for too long",
+      "d": "thinks it is easy to make friends"
+    },
+    "answer": "a",
+    "paper_id": 4
+  },
+  {
+    "question_number": 34,
+    "question": "Omare agreed to such a poor deal because he is not worth his salt. This means that Omare is",
+    "options": {
+      "a": "inattentive",
+      "b": "unserious",
+      "c": "carefree",
+      "d": "incompetent"
+    },
+    "answer": "d",
+    "paper_id": 4
+  },
+  {
+    "question_number": 35,
+    "question": "The task was a walkover for me. This means that the task was",
+    "options": {
+      "a": "much",
+      "b": "familiar",
+      "c": "easy",
+      "d": "interesting"
+    },
+    "answer": "c",
+    "paper_id": 4
+  },
+  {
+    "question_number": 36,
+    "question": "Were they not convinced of his innocence, they would not have defended him. This means that they",
+    "options": {
+      "a": "were certain of his innocence",
+      "b": "died defending him",
+      "c": "never defended him",
+      "d": "were not convinced of his innocence"
+    },
+    "answer": "a",
+    "paper_id": 4
+  },
+  {
+    "question_number": 37,
+    "question": "Those who think that all is well in America are living in a fool's paradise. This means that",
+    "options": {
+      "a": "they are fools",
+      "b": "some fools live in America",
+      "c": "they are almost insane",
+      "d": "they are under an illusion"
+    },
+    "answer": "d",
+    "paper_id": 4
+  },
+  {
+    "question_number": 38,
+    "question": "After the evidence was presented, the defendant threw in the towel. This means that the defendant",
+    "options": {
+      "a": "raised his hands",
+      "b": "admitted defeat",
+      "c": "explained himself",
+      "d": "passed out"
+    },
+    "answer": "b",
+    "paper_id": 4
+  },
+  {
+    "question_number": 39,
+    "question": "Although they are married, the Johnsons seldom see eye to eye on any important issue. This means that the Johnsons",
+    "options": {
+      "a": "seldom meet each other face to face",
+      "b": "do not like each other's physical appearance",
+      "c": "often disagree with each other",
+      "d": "seldom look into each other's eyes"
+    },
+    "answer": "c",
+    "paper_id": 4
+  },
+  {
+    "question_number": 40,
+    "question": "What do you students take your teachers for? This means",
+    "options": {
+      "a": "Which country do the students think their teachers come from?",
+      "b": "What work do the students think their teachers do?",
+      "c": "How much do the students think their teachers earn?",
+      "d": "What regard do the students have for their teachers?"
+    },
+    "answer": "d",
+    "paper_id": 4
+  },
+  {
+    "question_number": 41,
+    "question": "That type of suit is out of the ark. This means that the suit is",
+    "options": {
+      "a": "old-fashioned",
+      "b": "well-designed",
+      "c": "classic",
+      "d": "tattered"
+    },
+    "answer": "a",
+    "paper_id": 5
+  },
+  {
+    "question_number": 42,
+    "question": "Though the job you've given me is really tough, I will see it through. This means that I will",
+    "options": {
+      "a": "see what I can do",
+      "b": "not leave anything undone",
+      "c": "not do it alone",
+      "d": "do it all by myself"
+    },
+    "answer": "b",
+    "paper_id": 5
+  },
+  {
+    "question_number": 43,
+    "question": "It's obvious that John sets little store by our friendship. This means that John",
+    "options": {
+      "a": "does not value our friendship",
+      "b": "does not remember our friendship",
+      "c": "thinks we have been friends for too long",
+      "d": "thinks it is easy to make friends"
+    },
+    "answer": "a",
+    "paper_id": 5
+  },
+  {
+    "question_number": 44,
+    "question": "Omare agreed to such a poor deal because he is not worth his salt. This means that Omare is",
+    "options": {
+      "a": "inattentive",
+      "b": "unserious",
+      "c": "carefree",
+      "d": "incompetent"
+    },
+    "answer": "d",
+    "paper_id": 5
+  },
+  {
+    "question_number": 45,
+    "question": "The task was a walkover for me. This means that the task was",
+    "options": {
+      "a": "much",
+      "b": "familiar",
+      "c": "easy",
+      "d": "interesting"
+    },
+    "answer": "c",
+    "paper_id": 5
+  },
+  {
+    "question_number": 46,
+    "question": "Were they not convinced of his innocence, they would not have defended him. This means that they",
+    "options": {
+      "a": "were certain of his innocence",
+      "b": "died defending him",
+      "c": "never defended him",
+      "d": "were not convinced of his innocence"
+    },
+    "answer": "a",
+    "paper_id": 5
+  },
+  {
+    "question_number": 47,
+    "question": "Those who think that all is well in America are living in a fool's paradise. This means that",
+    "options": {
+      "a": "they are fools",
+      "b": "some fools live in America",
+      "c": "they are almost insane",
+      "d": "they are under an illusion"
+    },
+    "answer": "d",
+    "paper_id": 5
+  },
+  {
+    "question_number": 48,
+    "question": "After the evidence was presented, the defendant threw in the towel. This means that the defendant",
+    "options": {
+      "a": "raised his hands",
+      "b": "admitted defeat",
+      "c": "explained himself",
+      "d": "passed out"
+    },
+    "answer": "b",
+    "paper_id": 5
+  },
+  {
+    "question_number": 49,
+    "question": "Although they are married, the Johnsons seldom see eye to eye on any important issue. This means that the Johnsons",
+    "options": {
+      "a": "seldom meet each other face to face",
+      "b": "do not like each other's physical appearance",
+      "c": "often disagree with each other",
+      "d": "seldom look into each other's eyes"
+    },
+    "answer": "c",
+    "paper_id": 5
+  },
+  {
+    "question_number": 50,
+    "question": "What do you students take your teachers for? This means",
+    "options": {
+      "a": "Which country do the students think their teachers come from?",
+      "b": "What work do the students think their teachers do?",
+      "c": "How much do the students think their teachers earn?",
+      "d": "What regard do the students have for their teachers?"
+    },
+    "answer": "d",
+    "paper_id": 5
+  },
+  {
+    "question_number": 51,
+    "question": "That type of suit is out of the ark. This means that the suit is",
+    "options": {
+      "a": "old-fashioned",
+      "b": "well-designed",
+      "c": "classic",
+      "d": "tattered"
+    },
+    "answer": "a",
+    "paper_id": 6
+  },
+  {
+    "question_number": 52,
+    "question": "Though the job you've given me is really tough, I will see it through. This means that I will",
+    "options": {
+      "a": "see what I can do",
+      "b": "not leave anything undone",
+      "c": "not do it alone",
+      "d": "do it all by myself"
+    },
+    "answer": "b",
+    "paper_id": 6
+  },
+  {
+    "question_number": 53,
+    "question": "It's obvious that John sets little store by our friendship. This means that John",
+    "options": {
+      "a": "does not value our friendship",
+      "b": "does not remember our friendship",
+      "c": "thinks we have been friends for too long",
+      "d": "thinks it is easy to make friends"
+    },
+    "answer": "a",
+    "paper_id": 6
+  },
+  {
+    "question_number": 54,
+    "question": "Omare agreed to such a poor deal because he is not worth his salt. This means that Omare is",
+    "options": {
+      "a": "inattentive",
+      "b": "unserious",
+      "c": "carefree",
+      "d": "incompetent"
+    },
+    "answer": "d",
+    "paper_id": 6
+  },
+  {
+    "question_number": 55,
+    "question": "The task was a walkover for me. This means that the task was",
+    "options": {
+      "a": "much",
+      "b": "familiar",
+      "c": "easy",
+      "d": "interesting"
+    },
+    "answer": "c",
+    "paper_id": 6
+  },
+  {
+    "question_number": 56,
+    "question": "Were they not convinced of his innocence, they would not have defended him. This means that they",
+    "options": {
+      "a": "were certain of his innocence",
+      "b": "died defending him",
+      "c": "never defended him",
+      "d": "were not convinced of his innocence"
+    },
+    "answer": "a",
+    "paper_id": 6
+  },
+  {
+    "question_number": 57,
+    "question": "Those who think that all is well in America are living in a fool's paradise. This means that",
+    "options": {
+      "a": "they are fools",
+      "b": "some fools live in America",
+      "c": "they are almost insane",
+      "d": "they are under an illusion"
+    },
+    "answer": "d",
+    "paper_id": 6
+  },
+  {
+    "question_number": 58,
+    "question": "After the evidence was presented, the defendant threw in the towel. This means that the defendant",
+    "options": {
+      "a": "raised his hands",
+      "b": "admitted defeat",
+      "c": "explained himself",
+      "d": "passed out"
+    },
+    "answer": "b",
+    "paper_id": 6
+  },
+  {
+    "question_number": 59,
+    "question": "Although they are married, the Johnsons seldom see eye to eye on any important issue. This means that the Johnsons",
+    "options": {
+      "a": "seldom meet each other face to face",
+      "b": "do not like each other's physical appearance",
+      "c": "often disagree with each other",
+      "d": "seldom look into each other's eyes"
+    },
+    "answer": "c",
+    "paper_id": 6
+  },
+  {
+    "question_number": 60,
+    "question": "What do you students take your teachers for? This means",
+    "options": {
+      "a": "Which country do the students think their teachers come from?",
+      "b": "What work do the students think their teachers do?",
+      "c": "How much do the students think their teachers earn?",
+      "d": "What regard do the students have for their teachers?"
+    },
+    "answer": "d",
+    "paper_id": 6
+  },
+  {
+    "question_number": 61,
+    "question": "That type of suit is out of the ark. This means that the suit is",
+    "options": {
+      "a": "old-fashioned",
+      "b": "well-designed",
+      "c": "classic",
+      "d": "tattered"
+    },
+    "answer": "a",
+    "paper_id": 7
+  },
+  {
+    "question_number": 62,
+    "question": "Though the job you've given me is really tough, I will see it through. This means that I will",
+    "options": {
+      "a": "see what I can do",
+      "b": "not leave anything undone",
+      "c": "not do it alone",
+      "d": "do it all by myself"
+    },
+    "answer": "b",
+    "paper_id": 7
+  },
+  {
+    "question_number": 63,
+    "question": "It's obvious that John sets little store by our friendship. This means that John",
+    "options": {
+      "a": "does not value our friendship",
+      "b": "does not remember our friendship",
+      "c": "thinks we have been friends for too long",
+      "d": "thinks it is easy to make friends"
+    },
+    "answer": "a",
+    "paper_id": 7
+  },
+  {
+    "question_number": 64,
+    "question": "Omare agreed to such a poor deal because he is not worth his salt. This means that Omare is",
+    "options": {
+      "a": "inattentive",
+      "b": "unserious",
+      "c": "carefree",
+      "d": "incompetent"
+    },
+    "answer": "d",
+    "paper_id": 7
+  },
+  {
+    "question_number": 65,
+    "question": "The task was a walkover for me. This means that the task was",
+    "options": {
+      "a": "much",
+      "b": "familiar",
+      "c": "easy",
+      "d": "interesting"
+    },
+    "answer": "c",
+    "paper_id": 7
+  },
+  {
+    "question_number": 66,
+    "question": "Were they not convinced of his innocence, they would not have defended him. This means that they",
+    "options": {
+      "a": "were certain of his innocence",
+      "b": "died defending him",
+      "c": "never defended him",
+      "d": "were not convinced of his innocence"
+    },
+    "answer": "a",
+    "paper_id": 7
+  },
+  {
+    "question_number": 67,
+    "question": "Those who think that all is well in America are living in a fool's paradise. This means that",
+    "options": {
+      "a": "they are fools",
+      "b": "some fools live in America",
+      "c": "they are almost insane",
+      "d": "they are under an illusion"
+    },
+    "answer": "d",
+    "paper_id": 7
+  },
+  {
+    "question_number": 68,
+    "question": "After the evidence was presented, the defendant threw in the towel. This means that the defendant",
+    "options": {
+      "a": "raised his hands",
+      "b": "admitted defeat",
+      "c": "explained himself",
+      "d": "passed out"
+    },
+    "answer": "b",
+    "paper_id": 7
+  },
+  {
+    "question_number": 69,
+    "question": "Although they are married, the Johnsons seldom see eye to eye on any important issue. This means that the Johnsons",
+    "options": {
+      "a": "seldom meet each other face to face",
+      "b": "do not like each other's physical appearance",
+      "c": "often disagree with each other",
+      "d": "seldom look into each other's eyes"
+    },
+    "answer": "c",
+    "paper_id": 7
+  },
+  {
+    "question_number": 70,
+    "question": "What do you students take your teachers for? This means",
+    "options": {
+      "a": "Which country do the students think their teachers come from?",
+      "b": "What work do the students think their teachers do?",
+      "c": "How much do the students think their teachers earn?",
+      "d": "What regard do the students have for their teachers?"
+    },
+    "answer": "d",
+    "paper_id": 7
+  },
+  {
+    "question_number": 71,
+    "question": "That type of suit is out of the ark. This means that the suit is",
+    "options": {
+      "a": "old-fashioned",
+      "b": "well-designed",
+      "c": "classic",
+      "d": "tattered"
+    },
+    "answer": "a",
+    "paper_id": 8
+  },
+  {
+    "question_number": 72,
+    "question": "Though the job you've given me is really tough, I will see it through. This means that I will",
+    "options": {
+      "a": "see what I can do",
+      "b": "not leave anything undone",
+      "c": "not do it alone",
+      "d": "do it all by myself"
+    },
+    "answer": "b",
+    "paper_id": 8
+  },
+  {
+    "question_number": 73,
+    "question": "It's obvious that John sets little store by our friendship. This means that John",
+    "options": {
+      "a": "does not value our friendship",
+      "b": "does not remember our friendship",
+      "c": "thinks we have been friends for too long",
+      "d": "thinks it is easy to make friends"
+    },
+    "answer": "a",
+    "paper_id": 8
+  },
+  {
+    "question_number": 74,
+    "question": "Omare agreed to such a poor deal because he is not worth his salt. This means that Omare is",
+    "options": {
+      "a": "inattentive",
+      "b": "unserious",
+      "c": "carefree",
+      "d": "incompetent"
+    },
+    "answer": "d",
+    "paper_id": 8
+  },
+  {
+    "question_number": 75,
+    "question": "The task was a walkover for me. This means that the task was",
+    "options": {
+      "a": "much",
+      "b": "familiar",
+      "c": "easy",
+      "d": "interesting"
+    },
+    "answer": "c",
+    "paper_id": 8
+  },
+  {
+    "question_number": 76,
+    "question": "Were they not convinced of his innocence, they would not have defended him. This means that they",
+    "options": {
+      "a": "were certain of his innocence",
+      "b": "died defending him",
+      "c": "never defended him",
+      "d": "were not convinced of his innocence"
+    },
+    "answer": "a",
+    "paper_id": 8
+  },
+  {
+    "question_number": 77,
+    "question": "Those who think that all is well in America are living in a fool's paradise. This means that",
+    "options": {
+      "a": "they are fools",
+      "b": "some fools live in America",
+      "c": "they are almost insane",
+      "d": "they are under an illusion"
+    },
+    "answer": "d",
+    "paper_id": 8
+  },
+  {
+    "question_number": 78,
+    "question": "After the evidence was presented, the defendant threw in the towel. This means that the defendant",
+    "options": {
+      "a": "raised his hands",
+      "b": "admitted defeat",
+      "c": "explained himself",
+      "d": "passed out"
+    },
+    "answer": "b",
+    "paper_id": 8
+  },
+  {
+    "question_number": 79,
+    "question": "Although they are married, the Johnsons seldom see eye to eye on any important issue. This means that the Johnsons",
+    "options": {
+      "a": "seldom meet each other face to face",
+      "b": "do not like each other's physical appearance",
+      "c": "often disagree with each other",
+      "d": "seldom look into each other's eyes"
+    },
+    "answer": "c",
+    "paper_id": 8
+  },
+  {
+    "question_number": 80,
+    "question": "What do you students take your teachers for? This means",
+    "options": {
+      "a": "Which country do the students think their teachers come from?",
+      "b": "What work do the students think their teachers do?",
+      "c": "How much do the students think their teachers earn?",
+      "d": "What regard do the students have for their teachers?"
+    },
+    "answer": "d",
+    "paper_id": 8
+  },
+  {
+    "question_number": 81,
+    "question": "That type of suit is out of the ark. This means that the suit is",
+    "options": {
+      "a": "old-fashioned",
+      "b": "well-designed",
+      "c": "classic",
+      "d": "tattered"
+    },
+    "answer": "a",
+    "paper_id": 9
+  },
+  {
+    "question_number": 82,
+    "question": "Though the job you've given me is really tough, I will see it through. This means that I will",
+    "options": {
+      "a": "see what I can do",
+      "b": "not leave anything undone",
+      "c": "not do it alone",
+      "d": "do it all by myself"
+    },
+    "answer": "b",
+    "paper_id": 9
+  },
+  {
+    "question_number": 83,
+    "question": "It's obvious that John sets little store by our friendship. This means that John",
+    "options": {
+      "a": "does not value our friendship",
+      "b": "does not remember our friendship",
+      "c": "thinks we have been friends for too long",
+      "d": "thinks it is easy to make friends"
+    },
+    "answer": "a",
+    "paper_id": 9
+  },
+  {
+    "question_number": 84,
+    "question": "Omare agreed to such a poor deal because he is not worth his salt. This means that Omare is",
+    "options": {
+      "a": "inattentive",
+      "b": "unserious",
+      "c": "carefree",
+      "d": "incompetent"
+    },
+    "answer": "d",
+    "paper_id": 9
+  },
+  {
+    "question_number": 85,
+    "question": "The task was a walkover for me. This means that the task was",
+    "options": {
+      "a": "much",
+      "b": "familiar",
+      "c": "easy",
+      "d": "interesting"
+    },
+    "answer": "c",
+    "paper_id": 9
+  },
+  {
+    "question_number": 86,
+    "question": "Were they not convinced of his innocence, they would not have defended him. This means that they",
+    "options": {
+      "a": "were certain of his innocence",
+      "b": "died defending him",
+      "c": "never defended him",
+      "d": "were not convinced of his innocence"
+    },
+    "answer": "a",
+    "paper_id": 9
+  },
+  {
+    "question_number": 87,
+    "question": "Those who think that all is well in America are living in a fool's paradise. This means that",
+    "options": {
+      "a": "they are fools",
+      "b": "some fools live in America",
+      "c": "they are almost insane",
+      "d": "they are under an illusion"
+    },
+    "answer": "d",
+    "paper_id": 9
+  },
+  {
+    "question_number": 88,
+    "question": "After the evidence was presented, the defendant threw in the towel. This means that the defendant",
+    "options": {
+      "a": "raised his hands",
+      "b": "admitted defeat",
+      "c": "explained himself",
+      "d": "passed out"
+    },
+    "answer": "b",
+    "paper_id": 9
+  },
+  {
+    "question_number": 89,
+    "question": "Although they are married, the Johnsons seldom see eye to eye on any important issue. This means that the Johnsons",
+    "options": {
+      "a": "seldom meet each other face to face",
+      "b": "do not like each other's physical appearance",
+      "c": "often disagree with each other",
+      "d": "seldom look into each other's eyes"
+    },
+    "answer": "c",
+    "paper_id": 9
+  },
+  {
+    "question_number": 90,
+    "question": "What do you students take your teachers for? This means",
+    "options": {
+      "a": "Which country do the students think their teachers come from?",
+      "b": "What work do the students think their teachers do?",
+      "c": "How much do the students think their teachers earn?",
+      "d": "What regard do the students have for their teachers?"
+    },
+    "answer": "d",
+    "paper_id": 9
+  },
+  {
+    "question_number": 91,
+    "question": "The recruits are under his tutelage. This means that he ...........",
+    "options": {
+      "a": "assigns work to them.",
+      "b": "trains them.",
+      "c": "disciplines them at work.",
+      "d": "protects them."
+    },
+    "answer": "b",
+    "paper_id": 10
+  },
+  {
+    "question_number": 92,
+    "question": "He listened attentively to her cock-and-bull story. This means that she told ...........",
+    "options": {
+      "a": "a terrifying story.",
+      "b": "an interesting story.",
+      "c": "an incredible story.",
+      "d": "a lot of folktales."
+    },
+    "answer": "c",
+    "paper_id": 10
+  },
+  {
+    "question_number": 93,
+    "question": "He has left the country for good this time. This means that he ...........",
+    "options": {
+      "a": "will never come back.",
+      "b": "left for better conditions.",
+      "c": "became an adventurer.",
+      "d": "will improve his credentials."
+    },
+    "answer": "a",
+    "paper_id": 10
+  },
+  {
+    "question_number": 94,
+    "question": "The bus driver smelt a rat when an unregistered vehicle trailed him for several kilometres. This means that the bus driver ...........",
+    "options": {
+      "a": "increased his speed.",
+      "b": "became nervous.",
+      "c": "became suspicious.",
+      "d": "alerted the passengers."
+    },
+    "answer": "c",
+    "paper_id": 10
+  },
+  {
+    "question_number": 95,
+    "question": "The newly employed workers were remunerated handsomely. This means that ...........",
+    "options": {
+      "a": "both old and new workers were paid.",
+      "b": "only newly employed workers were paid.",
+      "c": "the salaries of the new workers were attractive.",
+      "d": "the salaries of the new workers were paid promptly."
+    },
+    "answer": "c",
+    "paper_id": 10
+  },
+  {
+    "question_number": 96,
+    "question": "The chairman has come under fire over this project. This means that the chairman has been ...........",
+    "options": {
+      "a": "severely criticised.",
+      "b": "highly praised.",
+      "c": "given the go-ahead.",
+      "d": "charged to court."
+    },
+    "answer": "a",
+    "paper_id": 10
+  },
+  {
+    "question_number": 97,
+    "question": "The ugly incidents of the Civil War are water under the bridge. This means that the incidents ...........",
+    "options": {
+      "a": "continue to haunt us.",
+      "b": "have been experienced again.",
+      "c": "have been forgotten.",
+      "d": "cannot be wished away."
+    },
+    "answer": "c",
+    "paper_id": 10
+  },
+  {
+    "question_number": 98,
+    "question": "My heart was in my mouth as I tried to open the envelope. This means that as I opened the envelope, I was ...........",
+    "options": {
+      "a": "very happy.",
+      "b": "quite eager.",
+      "c": "deeply disappointed.",
+      "d": "extremely afraid."
+    },
+    "answer": "d",
+    "paper_id": 10
+  },
+  {
+    "question_number": 99,
+    "question": "Throughout the long argument, the minister maintained his ground over the claims. This means that the minister ...........",
+    "options": {
+      "a": "accepted his error.",
+      "b": "refused to change his stand.",
+      "c": "said different things.",
+      "d": "did not consider every view."
+    },
+    "answer": "b",
+    "paper_id": 10
+  },
+  {
+    "question_number": 100,
+    "question": "John may be sincere, but I suspect that he has an axe to grind. This means that John has a ...........",
+    "options": {
+      "a": "selfish motive.",
+      "b": "different opinion.",
+      "c": "matter to attend to.",
+      "d": "solution to the problem."
+    },
+    "answer": "a",
+    "paper_id": 10
+  },
+  {
+    "question_number": 101,
+    "question": "The principal raised eyebrows at the student's explanation. This means that the principal ...........",
+    "options": {
+      "a": "was unhappy about the explanation.",
+      "b": "rejected the explanation.",
+      "c": "considered the explanation.",
+      "d": "was surprised by the explanation."
+    },
+    "answer": "d",
+    "paper_id": 11
+  },
+  {
+    "question_number": 102,
+    "question": "Mary made a clean breast of everything. This means that Mary ...........",
+    "options": {
+      "a": "won everyone over.",
+      "b": "told the whole truth.",
+      "c": "did everything efficiently.",
+      "d": "changed the way things were done."
+    },
+    "answer": "b",
+    "paper_id": 11
+  },
+  {
+    "question_number": 103,
+    "question": "Had it not rained, I would have visited you. This means that ...........",
+    "options": {
+      "a": "I visited you even though it rained.",
+      "b": "it did not rain and so I visited you.",
+      "c": "it rained so I did not visit you.",
+      "d": "because it did not rain I visited you."
+    },
+    "answer": "c",
+    "paper_id": 11
+  },
+  {
+    "question_number": 104,
+    "question": "I hadn't finished talking to Halima, when she snapped my head off. This means that she ...........",
+    "options": {
+      "a": "gave me a sharp slap.",
+      "b": "rudely interrupted me.",
+      "c": "hissed at me.",
+      "d": "ordered me to stop talking."
+    },
+    "answer": "b",
+    "paper_id": 11
+  },
+  {
+    "question_number": 105,
+    "question": "Franca's behaviour towards Edward leaves much to be desired. This means that Franca's behaviour was ...........",
+    "options": {
+      "a": "unsatisfactory.",
+      "b": "appreciated.",
+      "c": "commendable.",
+      "d": "unexpected."
+    },
+    "answer": "a",
+    "paper_id": 11
+  },
+  {
+    "question_number": 106,
+    "question": "The teacher truly had his heart in the right place. This means that he was ...........",
+    "options": {
+      "a": "kind and considerate.",
+      "b": "sharp and thorough.",
+      "c": "simple and modest.",
+      "d": "focused and direct."
+    },
+    "answer": "a",
+    "paper_id": 11
+  },
+  {
+    "question_number": 107,
+    "question": "Only teachers could afford a car. This means that ...........",
+    "options": {
+      "a": "teachers could afford a car and nothing else.",
+      "b": "teachers and nobody else could afford a car.",
+      "c": "teachers and others could afford a car.",
+      "d": "few teachers could afford a car."
+    },
+    "answer": "b",
+    "paper_id": 11
+  },
+  {
+    "question_number": 108,
+    "question": "The night watchman was given the marching orders because of his negligence. This means that he was ...........",
+    "options": {
+      "a": "promoted.",
+      "b": "dismissed.",
+      "c": "counselled.",
+      "d": "suspended."
+    },
+    "answer": "b",
+    "paper_id": 11
+  },
+  {
+    "question_number": 109,
+    "question": "My friend is as dull as ditchwater. This means that my friend is ...........",
+    "options": {
+      "a": "dark in complexion.",
+      "b": "extremely boring.",
+      "c": "not intelligent.",
+      "d": "not a troublemaker."
+    },
+    "answer": "b",
+    "paper_id": 11
+  },
+  {
+    "question_number": 110,
+    "question": "The director sees Tim as the joker in the pack. This means that the director considers Tim to be ...........",
+    "options": {
+      "a": "unpredictable.",
+      "b": "humourous.",
+      "c": "nonchalant.",
+      "d": "unimportant."
+    },
+    "answer": "a",
+    "paper_id": 11
+  },
+  {
+    "question_number": 111,
+    "question": "Revealing that information will cut the ground from under my feet. This means that it will",
+    "options": {
+      "a": "expose my plans.",
+      "b": "ruin my plans.",
+      "c": "support my plans.",
+      "d": "promote my plans."
+    },
+    "answer": "b",
+    "paper_id": 12
+  },
+  {
+    "question_number": 112,
+    "question": "Mother always tells me to keep my nose clean. This means that she tells me to",
+    "options": {
+      "a": "stay healthy.",
+      "b": "do what pleases me.",
+      "c": "stay out of trouble.",
+      "d": "be focused."
+    },
+    "answer": "c",
+    "paper_id": 12
+  },
+  {
+    "question_number": 113,
+    "question": "This action effectively puts the mockers on the project. This means that the project will",
+    "options": {
+      "a": "take off soon.",
+      "b": "not be executed.",
+      "c": "be delayed.",
+      "d": "not begin well."
+    },
+    "answer": "b",
+    "paper_id": 12
+  },
+  {
+    "question_number": 114,
+    "question": "You can see clearly that we are surpassed in numerical strength. This means that we are",
+    "options": {
+      "a": "by far stronger than they.",
+      "b": "much weaker than they.",
+      "c": "more than they are.",
+      "d": "fewer than they are."
+    },
+    "answer": "d",
+    "paper_id": 12
+  },
+  {
+    "question_number": 115,
+    "question": "One of the athletes was disqualified because she jumped the gun. This means that she started",
+    "options": {
+      "a": "too soon.",
+      "b": "on time.",
+      "c": "hurriedly.",
+      "d": "without permission."
+    },
+    "answer": "a",
+    "paper_id": 12
+  },
+  {
+    "question_number": 116,
+    "question": "Be careful of what you say; there are no flies on the boss. This means that the boss is",
+    "options": {
+      "a": "neat.",
+      "b": "gullible.",
+      "c": "smart.",
+      "d": "strict."
+    },
+    "answer": "c",
+    "paper_id": 12
+  },
+  {
+    "question_number": 117,
+    "question": "The students cocked their ears at the principal's speech. This means that they listened with",
+    "options": {
+      "a": "little interest.",
+      "b": "rapt attention.",
+      "c": "no understanding.",
+      "d": "no interest."
+    },
+    "answer": "b",
+    "paper_id": 12
+  },
+  {
+    "question_number": 118,
+    "question": "Your daughter will do very well in school. She has a good head on her shoulders. This means that she",
+    "options": {
+      "a": "is very beautiful.",
+      "b": "thinks fast.",
+      "c": "is sensible.",
+      "d": "is well-behaved and diligent."
+    },
+    "answer": "c",
+    "paper_id": 12
+  },
+  {
+    "question_number": 119,
+    "question": "The accountant has been under a cloud since the fraud scandal. This means that the accountant is",
+    "options": {
+      "a": "worried.",
+      "b": "unhappy.",
+      "c": "under supervision.",
+      "d": "under suspicion."
+    },
+    "answer": "d",
+    "paper_id": 12
+  },
+  {
+    "question_number": 120,
+    "question": "Immediately the truth was revealed, Ngozi flew into a rage. This means that Ngozi",
+    "options": {
+      "a": "suddenly became very angry.",
+      "b": "became sad.",
+      "c": "became desperate.",
+      "d": "ran away."
+    },
+    "answer": "a",
+    "paper_id": 12
+  },
+  {
+    "question_number": 121,
+    "question": "Ojo was cautioned not to jangle the old man's nerve. This means that Ojo was cautioned not to",
+    "options": {
+      "a": "harass the old man.",
+      "b": "annoy the old man.",
+      "c": "disturb the old man.",
+      "d": "tease the old man."
+    },
+    "answer": "b",
+    "paper_id": 13
+  },
+  {
+    "question_number": 122,
+    "question": "Amina was completely swept off her feet the first time she met Gabriel. This means that she",
+    "options": {
+      "a": "fell deeply in love.",
+      "b": "was pleasantly surprised.",
+      "c": "trusted him completely.",
+      "d": "became utterly confused."
+    },
+    "answer": "a",
+    "paper_id": 13
+  },
+  {
+    "question_number": 123,
+    "question": "His responses showed that he kept abreast of events in the country. This means that he was",
+    "options": {
+      "a": "mindful of events.",
+      "b": "involved in events.",
+      "c": "well-informed about events.",
+      "d": "curious about events."
+    },
+    "answer": "c",
+    "paper_id": 13
+  },
+  {
+    "question_number": 124,
+    "question": "Our school is the last but one on that road. This means that our school is",
+    "options": {
+      "a": "the very last building.",
+      "b": "one of the last buildings.",
+      "c": "the one after the last.",
+      "d": "the one before the last."
+    },
+    "answer": "d",
+    "paper_id": 13
+  },
+  {
+    "question_number": 125,
+    "question": "The new shopping plaza is easy on the eye. This means that the shopping plaza is",
+    "options": {
+      "a": "grandiose.",
+      "b": "cool.",
+      "c": "attractive.",
+      "d": "expensive."
+    },
+    "answer": "c",
+    "paper_id": 13
+  },
+  {
+    "question_number": 126,
+    "question": "That nonchalant attitude of Jonah really gets my goat. This means that Jonah's attitude",
+    "options": {
+      "a": "baffles me.",
+      "b": "irritates me.",
+      "c": "amazes me.",
+      "d": "amuses me."
+    },
+    "answer": "b",
+    "paper_id": 13
+  },
+  {
+    "question_number": 127,
+    "question": "A good friend is supposed to be with you through thick and thin. This means that a good friend should",
+    "options": {
+      "a": "be prepared for any eventuality.",
+      "b": "stand by you in good and bad times.",
+      "c": "accompany you anywhere you go.",
+      "d": "always advise you."
+    },
+    "answer": "b",
+    "paper_id": 13
+  },
+  {
+    "question_number": 128,
+    "question": "Willy has been under the weather for some days. This means that Willy has been",
+    "options": {
+      "a": "sad.",
+      "b": "ill.",
+      "c": "in the rain.",
+      "d": "outside the country."
+    },
+    "answer": "b",
+    "paper_id": 13
+  },
+  {
+    "question_number": 129,
+    "question": "Tayo was beaten at his own game. This means that",
+    "options": {
+      "a": "Tayo's strategies were leaked.",
+      "b": "Tayo missed the target.",
+      "c": "Tayo forgot his own tactics.",
+      "d": "Tayo's methods were used to defeat him."
+    },
+    "answer": "d",
+    "paper_id": 13
+  },
+  {
+    "question_number": 130,
+    "question": "We never believed that Father would pull through that fever. This means that we did not believe that he would",
+    "options": {
+      "a": "recover from the sickness.",
+      "b": "acquire immunity to the fever.",
+      "c": "die from the sickness.",
+      "d": "suffer so long."
+    },
+    "answer": "a",
+    "paper_id": 13
+  },
+  {
+    "question_number": 131,
+    "question": "The company was granted a stay of execution. This means that the action against the company should be",
+    "options": {
+      "a": "disregarded",
+      "b": "suspended",
+      "c": "prioritised",
+      "d": "executed"
+    },
+    "answer": "b",
+    "paper_id": 14
+  },
+  {
+    "question_number": 132,
+    "question": "The man's withdrawal of his son from that school was like cutting off his nose to spite his face. This means that the decision",
+    "options": {
+      "a": "did the man no good at all",
+      "b": "was a big blow to the school",
+      "c": "affected his son badly",
+      "d": "caused the man much pain"
+    },
+    "answer": "a",
+    "paper_id": 14
+  },
+  {
+    "question_number": 133,
+    "question": "The manager is on the ball; he has improved sales. This means that the manager is",
+    "options": {
+      "a": "friendly and lively",
+      "b": "competent and efficient",
+      "c": "energetic and sporty",
+      "d": "smart and neat"
+    },
+    "answer": "b",
+    "paper_id": 14
+  },
+  {
+    "question_number": 134,
+    "question": "Ekpong knew that there was little food for him at home. This means that",
+    "options": {
+      "a": "Ekpong's share of the food would not satisfy him",
+      "b": "Ekpong had hidden some food before going out",
+      "c": "Ekpong was not sure of any food",
+      "d": "Ekpong was sure of some food"
+    },
+    "answer": "a",
+    "paper_id": 14
+  },
+  {
+    "question_number": 135,
+    "question": "Recent demonstrations have put the rector in the hot seat. This means that the rector",
+    "options": {
+      "a": "has been attacked in the demonstration",
+      "b": "is about to be removed",
+      "c": "wants to voluntarily quit the position",
+      "d": "is in a position to make a difficult decision"
+    },
+    "answer": "d",
+    "paper_id": 14
+  },
+  {
+    "question_number": 136,
+    "question": "To get to school early, we woke up at the crack of dawn. This means that we woke up",
+    "options": {
+      "a": "in the morning light",
+      "b": "very early in the morning",
+      "c": "when the light was put on",
+      "d": "at sunrise"
+    },
+    "answer": "b",
+    "paper_id": 14
+  },
+  {
+    "question_number": 137,
+    "question": "Investing in the business is a long shot. This means that investing in the business",
+    "options": {
+      "a": "will take a long time to yield profit",
+      "b": "will be profitable",
+      "c": "requires huge capital",
+      "d": "has very little chance of success"
+    },
+    "answer": "d",
+    "paper_id": 14
+  },
+  {
+    "question_number": 138,
+    "question": "Had he confessed much earlier, she would have trusted him. This means that he",
+    "options": {
+      "a": "hadn't confessed earlier on, and he wasn't trusted",
+      "b": "hadn't confessed much earlier on, and he was trusted",
+      "c": "had confessed much earlier on, and he was trusted",
+      "d": "had confessed earlier on, but he wasn't trusted"
+    },
+    "answer": "a",
+    "paper_id": 14
+  },
+  {
+    "question_number": 139,
+    "question": "My mother advised my father not to let the grass grow under his feet. This means that my father should",
+    "options": {
+      "a": "not allow others to progress",
+      "b": "act without delay",
+      "c": "not be lazy",
+      "d": "face challenges"
+    },
+    "answer": "b",
+    "paper_id": 14
+  },
+  {
+    "question_number": 140,
+    "question": "As a school prefect, I must be whiter than white. This means that I must be",
+    "options": {
+      "a": "attractive",
+      "b": "eloquent",
+      "c": "honest",
+      "d": "bright"
+    },
+    "answer": "c",
+    "paper_id": 14
+  }
+]

@@ -1,0 +1,719 @@
+{
+  "exam": "WASSCE June 2014 General Mathematics 1 – Objective Test",
+  "subject": "General Mathematics",
+  "year": 2014,
+  "type": "objective",
+  "total_questions_in_paper": 50,
+  "questions_included": 50,
+  "missing_question_numbers": [],
+  "questions": [
+    {
+      "number": 1,
+      "question": "Simplify: 10 2/5 − 6 2/3 + 3",
+      "options": {
+        "A": "6 4/15",
+        "B": "6 11/15",
+        "C": "7 4/15",
+        "D": "7 11/15"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "6 11/15"
+    },
+    {
+      "number": 2,
+      "question": "If 23ₓ = 32₅, find the value of x.",
+      "options": {
+        "A": "7",
+        "B": "6",
+        "C": "5",
+        "D": "4"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "7"
+    },
+    {
+      "number": 3,
+      "question": "The volume of a cube is 512 cm³. Find the length of its side.",
+      "options": {
+        "A": "6 cm",
+        "B": "7 cm",
+        "C": "8 cm",
+        "D": "9 cm"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "8 cm"
+    },
+    {
+      "number": 4,
+      "question": "The bar chart shows the scores of some students in a test. How many students took the test?",
+      "options": {
+        "A": "18",
+        "B": "19",
+        "C": "20",
+        "D": "22"
+      },
+      "image": "/questions/mathematics/images/2014/obj_q4_5.jpg",
+      "table": {
+        "Score": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "Frequency": [
+          4,
+          2,
+          5,
+          6,
+          3
+        ]
+      },
+      "answer": "C",
+      "answer_text": "20",
+      "note": "The bar heights (score 0 to 4) are 4, 2, 5, 6, 3, read from the chart and confirmed by the book's working (2+3+4+5+6 = 20 students)."
+    },
+    {
+      "number": 5,
+      "question": "The bar chart shows the scores of some students in a test. If one student is selected at random, find the probability that he/she scored at most 2 marks.",
+      "options": {
+        "A": "11/18",
+        "B": "11/20",
+        "C": "7/22",
+        "D": "5/19"
+      },
+      "image": "/questions/mathematics/images/2014/obj_q4_5.jpg",
+      "table": {
+        "Score": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "Frequency": [
+          4,
+          2,
+          5,
+          6,
+          3
+        ]
+      },
+      "answer": "B",
+      "answer_text": "11/20",
+      "note": "Same bar chart as Q4. P(at most 2 marks) = (4 + 2 + 5)/20 = 11/20."
+    },
+    {
+      "number": 6,
+      "question": "Simplify: √12(√48 − √3)",
+      "options": {
+        "A": "18",
+        "B": "16",
+        "C": "14",
+        "D": "12"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "18"
+    },
+    {
+      "number": 7,
+      "question": "Which of the following number lines represents the solution to the inequality: −9 ≤ (2/3)x − 7 < 5?",
+      "options": {
+        "A": "Number line A – see image",
+        "B": "Number line B – see image",
+        "C": "Number line C – see image",
+        "D": "Number line D – see image"
+      },
+      "image": "/questions/mathematics/images/2014/obj_q7.jpg",
+      "answer": "D",
+      "answer_text": "Number line D: closed circle at −3 and open circle at 18, i.e. −3 ≤ x < 18",
+      "note": "The options are number lines, shown in the image. Number line D is the correct one."
+    },
+    {
+      "number": 8,
+      "question": "In the diagram, the value of x + y = 220°. Find the value of n.",
+      "options": {
+        "A": "20°",
+        "B": "40°",
+        "C": "60°",
+        "D": "80°"
+      },
+      "image": "/questions/mathematics/images/2014/obj_q8.jpg",
+      "answer": "B",
+      "answer_text": "40°"
+    },
+    {
+      "number": 9,
+      "question": "Given that x > y and 3 < y, which of the following is/are true? I. y > 3  II. x < 3  III. x > y > 3",
+      "options": {
+        "A": "I only",
+        "B": "I and II only",
+        "C": "I and III only",
+        "D": "I, II and III"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "I and III only"
+    },
+    {
+      "number": 10,
+      "question": "Three quarters of a number added to two and a half of that number gives 13. Find the number.",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "4",
+      "note": "The book's key marks A (the number is 4)."
+    },
+    {
+      "number": 11,
+      "question": "If X = {0, 2, 4, 6}, Y = {1, 2, 3, 4} and Z = {1, 3} are subsets of U = {x : 0 ≤ x ≤ 6}, find X ∩ (Y′ ∪ Z).",
+      "options": {
+        "A": "{0, 2, 6}",
+        "B": "{1, 3}",
+        "C": "{0, 6}",
+        "D": "{ }"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "{0, 6}",
+      "note": "The photo shows Y′ (complement of Y) in the question. The book's working uses Y′ = {0, 5, 6}."
+    },
+    {
+      "number": 12,
+      "question": "Find the truth set of the equation x² = 3(2x + 9).",
+      "options": {
+        "A": "{x : x = 3, x = 9}",
+        "B": "{x : x = −3, x = −9}",
+        "C": "{x : x = 3, x = −9}",
+        "D": "{x : x = −3, x = 9}"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "{x : x = −3, x = 9}"
+    },
+    {
+      "number": 13,
+      "question": "The coordinates of points P and Q are (4, 3) and (2, −1) respectively. Find the shortest distance between P and Q.",
+      "options": {
+        "A": "10√2",
+        "B": "4√5",
+        "C": "5√2",
+        "D": "2√5"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "2√5"
+    },
+    {
+      "number": 14,
+      "question": "Make u the subject of the formula, E = (m/2q)(v² − u²).",
+      "options": {
+        "A": "u = √(v² − 2Eq/m)",
+        "B": "u = √((v² − 2Eq/m)/4)",
+        "C": "u = √(v − 2Eq/m)",
+        "D": "u = √(2v²Eq/m)"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "u = √(v² − 2Eq/m)",
+      "note": "Option B is hard to read in the photo (a fraction over 4). The answer is A either way."
+    },
+    {
+      "number": 15,
+      "question": "In the diagram, ∠QPT = ∠PTS = 90°, ∠PQR = 110° and ∠TRS = 20°. Find the size of the obtuse angle QRS.",
+      "options": {
+        "A": "140°",
+        "B": "130°",
+        "C": "120°",
+        "D": "110°"
+      },
+      "image": "/questions/mathematics/images/2014/obj_q15.jpg",
+      "answer": "B",
+      "answer_text": "130°"
+    },
+    {
+      "number": 16,
+      "question": "If x varies inversely as y and y varies directly as z, what is the relationship between x and z?",
+      "options": {
+        "A": "x ∝ z",
+        "B": "x ∝ 1/z",
+        "C": "x ∝ z²",
+        "D": "x ∝ 1/z²"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "x ∝ z"
+    },
+    {
+      "number": 17,
+      "question": "Find the gradient of the line joining the points (2, −3) and (2, 5).",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "undefined"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "undefined"
+    },
+    {
+      "number": 18,
+      "question": "If (x − a) is a factor of bx − ax + x² − ab, find the other factor.",
+      "options": {
+        "A": "(x + b)",
+        "B": "(x − b)",
+        "C": "(a + b)",
+        "D": "(a − b)"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "(x + b)"
+    },
+    {
+      "number": 19,
+      "question": "The table shows the distribution of the heights of the plants in a nursery. Calculate the mean height of the plants.",
+      "options": {
+        "A": "3.8",
+        "B": "3.0",
+        "C": "2.8",
+        "D": "2.3"
+      },
+      "image": null,
+      "table": {
+        "Height": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "Frequency": [
+          2,
+          4,
+          5,
+          3,
+          1
+        ]
+      },
+      "answer": "A",
+      "answer_text": "3.8"
+    },
+    {
+      "number": 20,
+      "question": "In the diagram, PQR is a straight line, (m + n) = 120° and (n + r) = 100°. Find (m + r).",
+      "options": {
+        "A": "110°",
+        "B": "120°",
+        "C": "140°",
+        "D": "160°"
+      },
+      "image": "/questions/mathematics/images/2014/obj_q20.jpg",
+      "answer": "C",
+      "answer_text": "140°"
+    },
+    {
+      "number": 21,
+      "question": "In the diagram, SR is parallel to UW, ∠WVT = x°, ∠VUT = y°, ∠RSV = 45° and ∠VTU = 20°. Find the value of x.",
+      "options": {
+        "A": "20",
+        "B": "45",
+        "C": "65",
+        "D": "135"
+      },
+      "image": "/questions/mathematics/images/2014/obj_q21_22.jpg",
+      "answer": "B",
+      "answer_text": "45"
+    },
+    {
+      "number": 22,
+      "question": "In the diagram, SR is parallel to UW, ∠WVT = x°, ∠VUT = y°, ∠RSV = 45° and ∠VTU = 20°. Calculate the value of y.",
+      "options": {
+        "A": "20",
+        "B": "25",
+        "C": "45",
+        "D": "65"
+      },
+      "image": "/questions/mathematics/images/2014/obj_q21_22.jpg",
+      "answer": "B",
+      "answer_text": "25"
+    },
+    {
+      "number": 23,
+      "question": "The area of a sector of a circle with diameter 12 cm is 66 cm². If the sector is folded to form a cone, calculate the radius of the base of the cone. [Take π = 22/7]",
+      "options": {
+        "A": "3.0 cm",
+        "B": "3.5 cm",
+        "C": "7.0 cm",
+        "D": "7.5 cm"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "3.5 cm"
+    },
+    {
+      "number": 24,
+      "question": "A chord, 7 cm long, is drawn in a circle with radius 3.7 cm. Calculate the distance of the chord from the centre of the circle.",
+      "options": {
+        "A": "0.7 cm",
+        "B": "1.2 cm",
+        "C": "2.0 cm",
+        "D": "2.5 cm"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "1.2 cm"
+    },
+    {
+      "number": 25,
+      "question": "Which of the following is a measure of dispersion?",
+      "options": {
+        "A": "Range",
+        "B": "Percentile",
+        "C": "Median",
+        "D": "Quartile"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "Range"
+    },
+    {
+      "number": 26,
+      "question": "A box contains 13 currency notes, all of which are either ₦50 or ₦20 notes. The total value of the currency notes is ₦530. How many ₦50 notes are in the box?",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "8",
+        "D": "9"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "9"
+    },
+    {
+      "number": 27,
+      "question": "The graph is for the relation y = 2x² + x − 1. What are the coordinates of the point S?",
+      "options": {
+        "A": "(1, 0.2)",
+        "B": "(1, 0.4)",
+        "C": "(1, 2.0)",
+        "D": "(1, 4.0)"
+      },
+      "image": "/questions/mathematics/images/2014/obj_q27_28.jpg",
+      "answer": "C",
+      "answer_text": "(1, 2.0)"
+    },
+    {
+      "number": 28,
+      "question": "The graph is for the relation y = 2x² + x − 1. Find the minimum value of y.",
+      "options": {
+        "A": "0.00",
+        "B": "−0.85",
+        "C": "−1.25",
+        "D": "−2.10"
+      },
+      "image": "/questions/mathematics/images/2014/obj_q27_28.jpg",
+      "answer": "C",
+      "answer_text": "−1.25",
+      "note": "The book's key gives −1.25 (option C). The true minimum of y = 2x² + x − 1 is −1.125. The answer follows the book's key."
+    },
+    {
+      "number": 29,
+      "question": "A ship sails x km due east to a point E and continues x km due north to F. Find the bearing of F from the starting point.",
+      "options": {
+        "A": "045°",
+        "B": "090°",
+        "C": "135°",
+        "D": "225°"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "045°"
+    },
+    {
+      "number": 30,
+      "question": "If x : y = 3 : 2 and y : z = 5 : 4, find the value of x in the ratio x : y : z.",
+      "options": {
+        "A": "8",
+        "B": "10",
+        "C": "15",
+        "D": "20"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "15"
+    },
+    {
+      "number": 31,
+      "question": "A trader bought sachet water for GH₵55.00 per dozen and sold them at 10 for GH₵50.00. Calculate, correct to 2 decimal places, his percentage gain.",
+      "options": {
+        "A": "8.00%",
+        "B": "8.30%",
+        "C": "9.09%",
+        "D": "10.00%"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "9.09%"
+    },
+    {
+      "number": 32,
+      "question": "In the figure, PQ is a tangent to the circle at R and UT is parallel to PQ. If ∠TRQ = x°, find ∠URT in terms of x.",
+      "options": {
+        "A": "2x°",
+        "B": "(90 − x)°",
+        "C": "(90 + x)°",
+        "D": "(180 − 2x)°"
+      },
+      "image": "/questions/mathematics/images/2014/obj_q32.jpg",
+      "answer": "D",
+      "answer_text": "(180 − 2x)°"
+    },
+    {
+      "number": 33,
+      "question": "Given that cos x = 12/13, evaluate (1 − tan x)/tan x.",
+      "options": {
+        "A": "5/13",
+        "B": "5/7",
+        "C": "7/5",
+        "D": "13/5"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "7/5"
+    },
+    {
+      "number": 34,
+      "question": "Approximate 0.0033780 to 3 significant figures.",
+      "options": {
+        "A": "338",
+        "B": "0.338",
+        "C": "0.00338",
+        "D": "0.003"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "0.00338"
+    },
+    {
+      "number": 35,
+      "question": "Simplify: √((8² × 4^(n+1)) / (2^(2n) × 16))",
+      "options": {
+        "A": "16",
+        "B": "8",
+        "C": "4",
+        "D": "1"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "4"
+    },
+    {
+      "number": 36,
+      "question": "If 2/(x − 3) − 3/(x − 2) is equal to P/((x − 3)(x − 2)), find P.",
+      "options": {
+        "A": "−x − 5",
+        "B": "−(x + 3)",
+        "C": "5x − 13",
+        "D": "5 − x"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "5 − x"
+    },
+    {
+      "number": 37,
+      "question": "Subtract ½(a − b − c) from the sum of ½(a − b + c) and ½(a + b − c).",
+      "options": {
+        "A": "½(a + b + c)",
+        "B": "½(a − b − c)",
+        "C": "½(a − b + c)",
+        "D": "½(a + b − c)"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "½(a + b + c)"
+    },
+    {
+      "number": 38,
+      "question": "A man's eye level is 1.7 m above the horizontal ground and 13 m from a vertical pole. If the pole is 8.3 m high, calculate, correct to the nearest degree, the angle of elevation of the top of the pole from his eyes.",
+      "options": {
+        "A": "33°",
+        "B": "32°",
+        "C": "27°",
+        "D": "26°"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "27°"
+    },
+    {
+      "number": 39,
+      "question": "A chord subtends an angle of 120° at the centre of a circle of radius 3.5 cm. Find the perimeter of the minor sector containing the chord. [Take π = 22/7]",
+      "options": {
+        "A": "14 1/3 cm",
+        "B": "12 5/6 cm",
+        "C": "8 1/7 cm",
+        "D": "7 1/3 cm"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "14 1/3 cm",
+      "note": "The book's diagram appears only with the solution (page 136)."
+    },
+    {
+      "number": 40,
+      "question": "In parallelogram PQRS, QR is produced to M such that |QR| = |RM|. What fraction of the area of PQMS is the area of PRMS?",
+      "options": {
+        "A": "1/4",
+        "B": "1/3",
+        "C": "2/3",
+        "D": "3/4"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "2/3",
+      "note": "The book's diagram appears only with the solution (page 136)."
+    },
+    {
+      "number": 41,
+      "question": "Determine the value of m in the diagram.",
+      "options": {
+        "A": "80°",
+        "B": "90°",
+        "C": "110°",
+        "D": "150°"
+      },
+      "image": "/questions/mathematics/images/2014/obj_q41.jpg",
+      "answer": "B",
+      "answer_text": "90°"
+    },
+    {
+      "number": 42,
+      "question": "In a cumulative frequency graph, the lower quartile is 18 years while the 60th percentile is 48 years. What percentage of the distribution is at most 18 years or greater than 48 years?",
+      "options": {
+        "A": "15%",
+        "B": "35%",
+        "C": "65%",
+        "D": "85%"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "65%"
+    },
+    {
+      "number": 43,
+      "question": "If a number is selected at random from each of the sets P = {1, 2, 3} and Q = {2, 3, 5}, find the probability that the sum of the numbers is prime.",
+      "options": {
+        "A": "5/9",
+        "B": "4/9",
+        "C": "1/3",
+        "D": "2/9"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "4/9"
+    },
+    {
+      "number": 44,
+      "question": "In the diagram, O is the centre of the circle, PR is a tangent to the circle at Q and ∠SOQ = 86°. Calculate the value of ∠SQR.",
+      "options": {
+        "A": "43°",
+        "B": "47°",
+        "C": "54°",
+        "D": "86°"
+      },
+      "image": "/questions/mathematics/images/2014/obj_q44.jpg",
+      "answer": "A",
+      "answer_text": "43°"
+    },
+    {
+      "number": 45,
+      "question": "If log 5.957 = 0.7750, find log ∛0.0005957.",
+      "options": {
+        "A": "4̄.1986",
+        "B": "2̄.9250",
+        "C": "1̄.5917",
+        "D": "1̄.2853"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "2̄.9250",
+      "note": "The photo shows a root sign for the log question, and the book's working uses a cube root (1/3 log 0.0005957), so it is written as a cube root."
+    },
+    {
+      "number": 46,
+      "question": "The probability of an event P happening is 1/5 and that of event Q is 1/4. If the events are independent, what is the probability that neither of them happens?",
+      "options": {
+        "A": "4/5",
+        "B": "3/4",
+        "C": "3/5",
+        "D": "1/20"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "3/5"
+    },
+    {
+      "number": 47,
+      "question": "Each exterior angle of a polygon is 30°. Calculate the sum of the interior angles.",
+      "options": {
+        "A": "540°",
+        "B": "720°",
+        "C": "1080°",
+        "D": "1800°"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "1800°"
+    },
+    {
+      "number": 48,
+      "question": "Find the number of terms in the Arithmetic Progression (A.P.) 2, −9, −20, ..., −141.",
+      "options": {
+        "A": "11",
+        "B": "12",
+        "C": "13",
+        "D": "14"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "14"
+    },
+    {
+      "number": 49,
+      "question": "In what modulus is it true that 9 + 8 = 5?",
+      "options": {
+        "A": "mod 10",
+        "B": "mod 11",
+        "C": "mod 12",
+        "D": "mod 13"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "mod 12"
+    },
+    {
+      "number": 50,
+      "question": "The radii of the base of two cylindrical tins, P and Q are r and 2r respectively. If the water level in P is 10 cm high, what would be the height of the same quantity of water in Q?",
+      "options": {
+        "A": "2.5 cm",
+        "B": "5.0 cm",
+        "C": "7.5 cm",
+        "D": "20.0 cm"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "2.5 cm"
+    }
+  ]
+}

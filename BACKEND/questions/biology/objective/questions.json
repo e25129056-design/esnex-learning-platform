@@ -1,0 +1,5574 @@
+[
+  {
+    "id": "biology-objective-2014-1",
+    "year": 2014,
+    "number": 1,
+    "text": "The excretory product in protozoans is",
+    "type": "objective",
+    "options": {
+      "A": "amino acids",
+      "B": "uric acids",
+      "C": "ammonia",
+      "D": "urea"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2014-2",
+    "year": 2014,
+    "number": 2,
+    "text": "Which of the following is a living organism?",
+    "type": "objective",
+    "options": {
+      "A": "Muscle",
+      "B": "Nucleus",
+      "C": "Yeast",
+      "D": "Mitochondrion"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2014-3",
+    "year": 2014,
+    "number": 3,
+    "text": "Which of the following organism is the most specialized?",
+    "type": "objective",
+    "options": {
+      "A": "Paramecium",
+      "B": "Amoeba",
+      "C": "Spirogyra",
+      "D": "Rhizopus"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2014-4",
+    "year": 2014,
+    "number": 4,
+    "text": "Active transport can be defined as the movement of",
+    "type": "objective",
+    "options": {
+      "A": "substances from a region of high concentration to a region of low concentration",
+      "B": "substances from a region of low concentration to a region of high concentration across a living cell membrane",
+      "C": "substances across a living cell membrane using energy from the cell",
+      "D": "movement of molecules in a medium"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2014-5",
+    "year": 2014,
+    "number": 5,
+    "text": "Which of the following cell inclusion can destroy other cell organelles?",
+    "type": "objective",
+    "options": {
+      "A": "Centriole",
+      "B": "Ribosome",
+      "C": "Lysosome",
+      "D": "Mitochondrion"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2014-6",
+    "year": 2014,
+    "number": 6,
+    "text": "In which of the following yam tissues will osmosis occur?",
+    "type": "objective",
+    "options": {
+      "A": "Boiled and peeled",
+      "B": "Raw and peeled",
+      "C": "Boiled and unpeeled",
+      "D": "Roasted and peeled"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2014-7",
+    "year": 2014,
+    "number": 7,
+    "text": "The line XZ in the diagram below represents an actual distance of 10.0cm and the length of the diagram is 5.0cm. What is the magnification of the diagram?",
+    "type": "objective",
+    "options": {
+      "A": "x 0.2",
+      "B": "x 0.5",
+      "C": "x 2.0",
+      "D": "x 50.0"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "image": "images/2014_leaf_section_Q7.png"
+  },
+  {
+    "id": "biology-objective-2014-8",
+    "year": 2014,
+    "number": 8,
+    "text": "The following events occur during mitosis in a cell: I. Chromatids separate; II. Chromosomes become visible; III. Chromosomes align at the equator; IV. Cytoplasm divides (Cytokinesis). The correct sequence of the events is",
+    "type": "objective",
+    "options": {
+      "A": "III, II, IV, I",
+      "B": "II, III, I, IV",
+      "C": "II, I, III, IV",
+      "D": "II, IV, I, III"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2014-9",
+    "year": 2014,
+    "number": 9,
+    "text": "Which of the following statements about asexual reproduction is correct? It",
+    "type": "objective",
+    "options": {
+      "A": "always involves one parent but the offspring are genetically different from the parent.",
+      "B": "may involve two parent but the offspring is always identical to one parent.",
+      "C": "always involves one parent and the offspring are genetically identical to the parent",
+      "D": "involves two parents but the offsprings is not genetically identical to any of the parents."
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2014-10",
+    "year": 2014,
+    "number": 10,
+    "text": "The bone illustrated above is the",
+    "type": "objective",
+    "options": {
+      "A": "femur",
+      "B": "humerus",
+      "C": "radius",
+      "D": "ulna"
+    },
+    "correctAnswer": "A",
+    "answer": "A",
+    "passage": "The diagram below is an illustration of a mammalian bone. Use it to answer questions 10 and 11.",
+    "image": "images/2014_mammalian_bone_Q10_11.png"
+  },
+  {
+    "id": "biology-objective-2014-11",
+    "year": 2014,
+    "number": 11,
+    "text": "The function of the part labelled I is to",
+    "type": "objective",
+    "options": {
+      "A": "fit into the glenoid cavity of the scapula",
+      "B": "fit into the acetabulum of the pelvic girdle",
+      "C": "support the lower arm",
+      "D": "prevent the arm from bending backwards"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "Refers to the mammalian bone diagram for Q10-11.",
+    "image": "images/2014_mammalian_bone_Q10_11.png"
+  },
+  {
+    "id": "biology-objective-2014-12",
+    "year": 2014,
+    "number": 12,
+    "text": "Which of the following processes is not a function of the mammalian skin?",
+    "type": "objective",
+    "options": {
+      "A": "Regulation of body temperature",
+      "B": "Reception of external stimuli",
+      "C": "Excretion",
+      "D": "Gaseous exchange"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2014-13",
+    "year": 2014,
+    "number": 13,
+    "text": "The legs of an accident victim with a fractured vertebral column and injured spinal cord could not be raised because",
+    "type": "objective",
+    "options": {
+      "A": "[partly cut off in photo] impulses from the receptors in the legs cannot travel to the brain",
+      "B": "impulses from the brain cannot travel to the legs.",
+      "C": "chemical substances will be released at synapses in the central nervous system.",
+      "D": "reflex actions cannot take place in the legs"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2014-14",
+    "year": 2014,
+    "number": 14,
+    "text": "Which of the following conditions in flowering plants enhance self pollination?",
+    "type": "objective",
+    "options": {
+      "A": "Cleistogamy",
+      "B": "Heterostyly",
+      "C": "Protandry",
+      "D": "Protogyny"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2014-15",
+    "year": 2014,
+    "number": 15,
+    "text": "The diagram below is an illustration of the left side of the human cerebrum. The part labelled X controls",
+    "type": "objective",
+    "options": {
+      "A": "general memory",
+      "B": "speech",
+      "C": "sight",
+      "D": "respiratory functions"
+    },
+    "correctAnswer": "A",
+    "answer": "A",
+    "image": "images/2014_human_cerebrum_Q15.png"
+  },
+  {
+    "id": "biology-objective-2014-16",
+    "year": 2014,
+    "number": 16,
+    "text": "The diagram above is an illustration of",
+    "type": "objective",
+    "options": {
+      "A": "normal sight",
+      "B": "short sightedness",
+      "C": "correction of long sightedness",
+      "D": "correction of short sightedness"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "Use the diagram below to answer question 16 only.",
+    "image": "images/2014_lens_diagrams_Q16.png"
+  },
+  {
+    "id": "biology-objective-2014-17",
+    "year": 2014,
+    "number": 17,
+    "text": "The inability to maintain proper balance of the body in humans may be due to a defect in the",
+    "type": "objective",
+    "options": {
+      "A": "cochlea",
+      "B": "Eustachian tube",
+      "C": "semi-circular canals",
+      "D": "oval window"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2014-18",
+    "year": 2014,
+    "number": 18,
+    "text": "The following substances pass into the blood of the foetus from the mother's blood via the placenta except",
+    "type": "objective",
+    "options": {
+      "A": "carbon dioxide",
+      "B": "glucose",
+      "C": "viruses",
+      "D": "antibodies"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2014-19",
+    "year": 2014,
+    "number": 19,
+    "text": "An inferior ovary of a flower is situated",
+    "type": "objective",
+    "options": {
+      "A": "below the floral parts",
+      "B": "above the floral parts",
+      "C": "at the same level with all the floral parts",
+      "D": "at the centre of the floral parts."
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2014-20",
+    "year": 2014,
+    "number": 20,
+    "text": "Older parts of plants roots do not normally absorb water because",
+    "type": "objective",
+    "options": {
+      "A": "they lack xylem",
+      "B": "they have small surface area",
+      "C": "the phloem is dead",
+      "D": "they lack root hairs"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2014-21",
+    "year": 2014,
+    "number": 21,
+    "text": "The amount of starch in a germinating seed decreases because the starch is used up",
+    "type": "objective",
+    "options": {
+      "A": "for respiration and building up of cells",
+      "B": "to build cellulose cell wall",
+      "C": "to develop meristematic tissues",
+      "D": "for the production of enzymes"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2014-22",
+    "year": 2014,
+    "number": 22,
+    "text": "The purpose of treating poor soil with lime is to increase the quantity of",
+    "type": "objective",
+    "options": {
+      "A": "nitrogen",
+      "B": "phosphorus",
+      "C": "calcium",
+      "D": "sulphur"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2014-23",
+    "year": 2014,
+    "number": 23,
+    "text": "A meal consisting of yam and a lot of vegetables is not balanced because it does not contain",
+    "type": "objective",
+    "options": {
+      "A": "carbohydrates",
+      "B": "proteins",
+      "C": "vitamins",
+      "D": "mineral"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2014-24",
+    "year": 2014,
+    "number": 24,
+    "text": "In a Biuret test, some protein was mixed with sodium hydroxide solution. Which of the following chemicals should be added to the mixture for a positive result?",
+    "type": "objective",
+    "options": {
+      "A": "Mercurous nitrate",
+      "B": "Copper sulphate",
+      "C": "Sodium carbonate",
+      "D": "Silver nitrate"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2014-25",
+    "year": 2014,
+    "number": 25,
+    "text": "A characteristic feature of plant parasites is the",
+    "type": "objective",
+    "options": {
+      "A": "possession of holdfast",
+      "B": "possession of rhizoids",
+      "C": "development of hanging roots",
+      "D": "development of haustoria"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2014-26",
+    "year": 2014,
+    "number": 26,
+    "text": "The part of leguminous plant where bacteria like Azotobacter can be found is",
+    "type": "objective",
+    "options": {
+      "A": "at the nodes of the stem",
+      "B": "at the internodes",
+      "C": "in the root nodules",
+      "D": "in the spongy mesophyll"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2014-27",
+    "year": 2014,
+    "number": 27,
+    "text": "The following adaptations are associated with the flight of birds except",
+    "type": "objective",
+    "options": {
+      "A": "reduced body weight",
+      "B": "streamlined shape",
+      "C": "presence of powerful muscles",
+      "D": "clawed digits"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2014-28",
+    "year": 2014,
+    "number": 28,
+    "text": "The following habitats can be found in West Africa except",
+    "type": "objective",
+    "options": {
+      "A": "mangrove swamp",
+      "B": "sahel savanna",
+      "C": "savanna grassland",
+      "D": "temperate grassland"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2014-29",
+    "year": 2014,
+    "number": 29,
+    "text": "The difference between a community and population is",
+    "type": "objective",
+    "options": {
+      "A": "a community is made up of organisms of the same species while a population is made up of organisms of different species",
+      "B": "a community is made up of populations of living organisms while a population is made up of organisms of the same species.",
+      "C": "an ecological niche does not exist in the community but it does in a population.",
+      "D": "a community attracts competition but a population does not."
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2014-30",
+    "year": 2014,
+    "number": 30,
+    "text": "Which of the following statements about the circulation of water in nature is not correct? Water",
+    "type": "objective",
+    "options": {
+      "A": "constantly evaporates from seas, rivers, lakes and soil",
+      "B": "vapour rises, cools, condenses and precipitates as rain and dew.",
+      "C": "removed from oceans is permanently lost.",
+      "D": "is lost in plants by transportation and decay."
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2014-31",
+    "year": 2014,
+    "number": 31,
+    "text": "The instrument is",
+    "type": "objective",
+    "options": {
+      "A": "an anemometer",
+      "B": "a hygrometer",
+      "C": "a barometer",
+      "D": "a wind vane"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "The diagram below illustrates an ecological instrument. Use it to answer questions 31 and 32.",
+    "image": "images/2014_wind_vane_Q31_32.png"
+  },
+  {
+    "id": "biology-objective-2014-32",
+    "year": 2014,
+    "number": 32,
+    "text": "The instrument is used to measure the",
+    "type": "objective",
+    "options": {
+      "A": "direction of wind",
+      "B": "speed of wind",
+      "C": "air pressure in a habitat",
+      "D": "turbidity of water"
+    },
+    "correctAnswer": "A",
+    "answer": "A",
+    "passage": "Refers to the instrument diagram for Q31-32.",
+    "image": "images/2014_wind_vane_Q31_32.png"
+  },
+  {
+    "id": "biology-objective-2014-33",
+    "year": 2014,
+    "number": 33,
+    "text": "The following organisms are consumers except",
+    "type": "objective",
+    "options": {
+      "A": "earthworm",
+      "B": "Spirogyra",
+      "C": "bacteria",
+      "D": "Rhizopus"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2014-34",
+    "year": 2014,
+    "number": 34,
+    "text": "The atmosphere can be polluted by",
+    "type": "objective",
+    "options": {
+      "A": "I only",
+      "B": "III only",
+      "C": "IV only",
+      "D": "II and V only"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "Use the substances listed below to answer questions 34 and 35: I. Fertilizer; II. Insecticides; III. Sewage; IV. Crude oil; V. Sulphur dioxide."
+  },
+  {
+    "id": "biology-objective-2014-35",
+    "year": 2014,
+    "number": 35,
+    "text": "Which of the substance constitute domestic waste?",
+    "type": "objective",
+    "options": {
+      "A": "I only",
+      "B": "III only",
+      "C": "IV only",
+      "D": "II and V only"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "Use the substances listed below to answer questions 34 and 35: I. Fertilizer; II. Insecticides; III. Sewage; IV. Crude oil; V. Sulphur dioxide."
+  },
+  {
+    "id": "biology-objective-2014-36",
+    "year": 2014,
+    "number": 36,
+    "text": "Which of the towns is likely to be discharging untreated sewage in their river? (The table shows the oxygen level, number of green plants and fish in rivers flowing through four towns.)",
+    "type": "objective",
+    "options": {
+      "A": "Town A",
+      "B": "Town B",
+      "C": "Town C",
+      "D": "Town D"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "image": "images/2014_river_oxygen_table_Q36.png"
+  },
+  {
+    "id": "biology-objective-2014-37",
+    "year": 2014,
+    "number": 37,
+    "text": "Which of the following natural resources is non-renewable?",
+    "type": "objective",
+    "options": {
+      "A": "Water",
+      "B": "Coal",
+      "C": "Forest",
+      "D": "Air"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2014-38",
+    "year": 2014,
+    "number": 38,
+    "text": "Which of the following statements is not a reason for banning bush burning? It",
+    "type": "objective",
+    "options": {
+      "A": "allows for quick regrowth of grasses.",
+      "B": "kills soil micro-organisms",
+      "C": "leaves the soil bare of vegetation",
+      "D": "burns off organic soil nutrients"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2014-39",
+    "year": 2014,
+    "number": 39,
+    "text": "Which of the statements below explains why fertilizers are added to soils?",
+    "type": "objective",
+    "options": {
+      "A": "Increase the humus content of the soil",
+      "B": "Improving the water-retaining property of the soil",
+      "C": "Increasing the nutrient level of the soil",
+      "D": "Preventing soil erosion"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2014-40",
+    "year": 2014,
+    "number": 40,
+    "text": "Characteristic that exhibit continuous variation are generally controlled by",
+    "type": "objective",
+    "options": {
+      "A": "a single gene",
+      "B": "recessive genes",
+      "C": "epistatic interactions",
+      "D": "multiple genes"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2014-41",
+    "year": 2014,
+    "number": 41,
+    "text": "Differences in characteristics that exist among individual of the same species is referred to as",
+    "type": "objective",
+    "options": {
+      "A": "genetics",
+      "B": "dominance",
+      "C": "hybrid",
+      "D": "variation"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2014-42",
+    "year": 2014,
+    "number": 42,
+    "text": "Which of the following traits is not a morphological variation in humans?",
+    "type": "objective",
+    "options": {
+      "A": "Ability to taste PTC",
+      "B": "Colour",
+      "C": "Fingerprint",
+      "D": "Size"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2014-43",
+    "year": 2014,
+    "number": 43,
+    "text": "Which of the following statements about chromosome is correct?",
+    "type": "objective",
+    "options": {
+      "A": "All the chromosomes of a species are the same in shape",
+      "B": "The number present in a species is constant",
+      "C": "They are neatly arranged in the cytoplasm",
+      "D": "They bear ribosomes on their outer membranes"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2014-44",
+    "year": 2014,
+    "number": 44,
+    "text": "A small stem from a hibiscus plants was placed in nutrient medium, and it developed into a new plant. The new plant was reproduced",
+    "type": "objective",
+    "options": {
+      "A": "asexually with a different genotype from the parent plant.",
+      "B": "sexually with a different genotype from the parent plant.",
+      "C": "asexually with the same genotype as the parent plant",
+      "D": "sexually with the same genotype as the parent plant"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2014-45",
+    "year": 2014,
+    "number": 45,
+    "text": "The F1 generation of a cross between a red cock and white hen where all red because the gene for the",
+    "type": "objective",
+    "options": {
+      "A": "white colour did not segregate",
+      "B": "red colour was dominant",
+      "C": "white colour was dominant",
+      "D": "red colour was recessive"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2014-46",
+    "year": 2014,
+    "number": 46,
+    "text": "Which of the following disease can be inherited?",
+    "type": "objective",
+    "options": {
+      "A": "Pneumonia",
+      "B": "AIDS",
+      "C": "Sickle cell anaemia",
+      "D": "Goitre"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2014-47",
+    "year": 2014,
+    "number": 47,
+    "text": "In dihybrid inheritance, Mendel considered",
+    "type": "objective",
+    "options": {
+      "A": "a pair of contrasting characters",
+      "B": "two pairs of contrasting characters",
+      "C": "three pairs of contrasting characters",
+      "D": "four pairs of contrasting characters."
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2014-48",
+    "year": 2014,
+    "number": 48,
+    "text": "The main reason for nuptial flight in termites is to",
+    "type": "objective",
+    "options": {
+      "A": "escape unfavourable conditions",
+      "B": "search for food",
+      "C": "form new colonies",
+      "D": "communicate with one another"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2014-49",
+    "year": 2014,
+    "number": 49,
+    "text": "Which of the following organisms is not a social insect?",
+    "type": "objective",
+    "options": {
+      "A": "Termites",
+      "B": "Ants",
+      "C": "Grasshoppers",
+      "D": "Bees"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2014-50",
+    "year": 2014,
+    "number": 50,
+    "text": "Lamarck's theory of evolution is based on the fact that",
+    "type": "objective",
+    "options": {
+      "A": "organisms acquire genes from their parents",
+      "B": "organisms pass on acquired characters to their offspring.",
+      "C": "characteristic of organisms are determined by the creator",
+      "D": "characteristic of organisms are not the sum of their parents' characters."
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2016-1",
+    "year": 2016,
+    "number": 1,
+    "text": "An example of an organism that exist as a colony is",
+    "type": "objective",
+    "options": {
+      "A": "Spirogyra",
+      "B": "Paramecium",
+      "C": "Euglena",
+      "D": "Volvox"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2016-2",
+    "year": 2016,
+    "number": 2,
+    "text": "Gymnosperms bear naked seeds because they lack",
+    "type": "objective",
+    "options": {
+      "A": "ovary",
+      "B": "colourful flowers",
+      "C": "pollen grains",
+      "D": "stigma"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2016-3",
+    "year": 2016,
+    "number": 3,
+    "text": "DNA formation is associated with",
+    "type": "objective",
+    "options": {
+      "A": "Golgi bodies",
+      "B": "lysosomes",
+      "C": "mitochondria",
+      "D": "nucleus"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2016-4",
+    "year": 2016,
+    "number": 4,
+    "text": "The term that can be used to describe what happened to Plant A after seven hours is",
+    "type": "objective",
+    "options": {
+      "A": "wilting",
+      "B": "competition",
+      "C": "transpiration",
+      "D": "Osmosis"
+    },
+    "correctAnswer": "A",
+    "answer": "A",
+    "passage": "Plant A was seen to appear as Plant B after seven hours. Study the diagrams carefully and answer questions 4 and 5.",
+    "image": "images/2016_wilting_plants_A_B_Q4_5.png"
+  },
+  {
+    "id": "biology-objective-2016-5",
+    "year": 2016,
+    "number": 5,
+    "text": "The environmental factors responsible for the condition in plant B are",
+    "type": "objective",
+    "options": {
+      "A": "low humidity and low temperature",
+      "B": "high humidity and low temperature",
+      "C": "low humidity and high temperature",
+      "D": "high humidity and high temperature"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "Plant A was seen to appear as Plant B after seven hours. Study the diagrams carefully and answer questions 4 and 5.",
+    "image": "images/2016_wilting_plants_A_B_Q4_5.png"
+  },
+  {
+    "id": "biology-objective-2016-6",
+    "year": 2016,
+    "number": 6,
+    "text": "Hydra is considered to be at a tissue level of organization of life because it",
+    "type": "objective",
+    "options": {
+      "A": "has numerous cells that perform different functions",
+      "B": "has developed organs and systems",
+      "C": "has a poorly developed nervous system",
+      "D": "reproduce by budding"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2016-7",
+    "year": 2016,
+    "number": 7,
+    "text": "Which of the following statements about the diagrams is correct?",
+    "type": "objective",
+    "options": {
+      "A": "they are both organs",
+      "B": "One of them is an organism",
+      "C": "They both form part of tissues",
+      "D": "They are harmful to humans"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "Study the diagram beside and answer questions 7 and 8. (I = yeast-like cell, II = blood cell with lobed nucleus)",
+    "image": "images/2016_cells_I_II_Q7_8.png"
+  },
+  {
+    "id": "biology-objective-2016-8",
+    "year": 2016,
+    "number": 8,
+    "text": "A decrease in the number of II will result in",
+    "type": "objective",
+    "options": {
+      "A": "an increase in urine production",
+      "B": "an increase in energy production",
+      "C": "a decreased population",
+      "D": "decreased immunity"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "Study the diagram beside and answer questions 7 and 8. (I = yeast-like cell, II = blood cell with lobed nucleus)",
+    "image": "images/2016_cells_I_II_Q7_8.png"
+  },
+  {
+    "id": "biology-objective-2016-9",
+    "year": 2016,
+    "number": 9,
+    "text": "Flaccidity in plants is associated with",
+    "type": "objective",
+    "options": {
+      "A": "cessation of photosynthesis",
+      "B": "wilting",
+      "C": "turgidity",
+      "D": "discolouration of leaves"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2016-10",
+    "year": 2016,
+    "number": 10,
+    "text": "Which of the following substances is not usually present in the urine of a healthy person?",
+    "type": "objective",
+    "options": {
+      "A": "Urea",
+      "B": "Mineral salts",
+      "C": "Glucose",
+      "D": "Water"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2016-11",
+    "year": 2016,
+    "number": 11,
+    "text": "Muscles act in opposite direction in order to",
+    "type": "objective",
+    "options": {
+      "A": "cause a bone to move",
+      "B": "prevent dislocation at joints",
+      "C": "prevent muscle fatigue",
+      "D": "regulate bodily activities"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2016-12",
+    "year": 2016,
+    "number": 12,
+    "text": "Lateral meristem in flowering plants is found in the",
+    "type": "objective",
+    "options": {
+      "A": "cortex",
+      "B": "pericycle",
+      "C": "cambium",
+      "D": "pith"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2016-13",
+    "year": 2016,
+    "number": 13,
+    "text": "The cells and tissues of the nose, throat, chest diaphragm and lungs form the",
+    "type": "objective",
+    "options": {
+      "A": "circulatory system",
+      "B": "respiratory system",
+      "C": "transport system",
+      "D": "digestive system"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2016-14",
+    "year": 2016,
+    "number": 14,
+    "text": "The exchange of gases between the environment and the respiratory organs of vertebrates is referred to as",
+    "type": "objective",
+    "options": {
+      "A": "inhalation",
+      "B": "respiration",
+      "C": "expiration",
+      "D": "breathing"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2016-15",
+    "year": 2016,
+    "number": 15,
+    "text": "The maintenance of a constant internal environment in an organism is known as",
+    "type": "objective",
+    "options": {
+      "A": "homeostasis",
+      "B": "homoiothermy",
+      "C": "diuresis",
+      "D": "dialysis"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2016-16",
+    "year": 2016,
+    "number": 16,
+    "text": "Which of the following organs is responsible for the production of insulin?",
+    "type": "objective",
+    "options": {
+      "A": "Spleen",
+      "B": "Adrenal gland",
+      "C": "Thyroid gland",
+      "D": "Pancreas"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2016-17",
+    "year": 2016,
+    "number": 17,
+    "text": "Which of the following actions is not a voluntary action?",
+    "type": "objective",
+    "options": {
+      "A": "Stealing",
+      "B": "Sneezing",
+      "C": "Fighting",
+      "D": "Cheating"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2016-18",
+    "year": 2016,
+    "number": 18,
+    "text": "In both dicotyledonous and monocotyledonous plants, the root hairs originate from the",
+    "type": "objective",
+    "options": {
+      "A": "piliferous layer",
+      "B": "epidermal layer",
+      "C": "endodermal layer",
+      "D": "cortical layer"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2016-19",
+    "year": 2016,
+    "number": 19,
+    "text": "Which of the following parts of the ear does not contain endolymph?",
+    "type": "objective",
+    "options": {
+      "A": "Semi-circular canals",
+      "B": "Utriculus",
+      "C": "Tympanum",
+      "D": "Sacculus"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2016-20",
+    "year": 2016,
+    "number": 20,
+    "text": "The type of placentation illustrated in the diagram below is",
+    "type": "objective",
+    "options": {
+      "A": "marginal",
+      "B": "parietal",
+      "C": "axile",
+      "D": "basal"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "image": "images/2016_placentation_Q20.png"
+  },
+  {
+    "id": "biology-objective-2016-46",
+    "year": 2016,
+    "number": 46,
+    "text": "Scientists who study genetics are known as",
+    "type": "objective",
+    "options": {
+      "A": "genealogist",
+      "B": "geneticist",
+      "C": "mendelists",
+      "D": "genescientists"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2016-47",
+    "year": 2016,
+    "number": 47,
+    "text": "Which of the following scientists did not contribute to the developement of genetics?",
+    "type": "objective",
+    "options": {
+      "A": "Wilhem Johannsen",
+      "B": "Thomas Morgan",
+      "C": "Gregor Mendel",
+      "D": "Felix Durjadin"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2016-48",
+    "year": 2016,
+    "number": 48,
+    "text": "Which of the following terms is associated with natural selections?",
+    "type": "objective",
+    "options": {
+      "A": "Adaptive radiation",
+      "B": "Differential reproduction",
+      "C": "Population variability",
+      "D": "Survival of the fittest"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2016-49",
+    "year": 2016,
+    "number": 49,
+    "text": "In which of the following insects is group instinct not displayed?",
+    "type": "objective",
+    "options": {
+      "A": "Soldier ants",
+      "B": "Cockroaches",
+      "C": "Honeybees",
+      "D": "Termites"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2016-50",
+    "year": 2016,
+    "number": 50,
+    "text": "The inability of an organism to adapt to its habitat can lead to",
+    "type": "objective",
+    "options": {
+      "A": "dormancy",
+      "B": "adaptation",
+      "C": "extinction",
+      "D": "survival"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2017-1",
+    "year": 2017,
+    "number": 1,
+    "text": "Which of the following groups of animals do not posses a nervous system?",
+    "type": "objective",
+    "options": {
+      "A": "Porifera",
+      "B": "Cnidaria",
+      "C": "Platyhelminthes",
+      "D": "Nematoda"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2017-2",
+    "year": 2017,
+    "number": 2,
+    "text": "The structural similarities in Paramecium and Euglena are in the",
+    "type": "objective",
+    "options": {
+      "A": "Shape of locomotory organs",
+      "B": "blunt anterior and pointed posterior",
+      "C": "presence of micro and mega nuclei in both",
+      "D": "presence of anterior and posterior contractile vacuoles"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2017-3",
+    "year": 2017,
+    "number": 3,
+    "text": "Which of the following organisms cannot exist freely on its own?",
+    "type": "objective",
+    "options": {
+      "A": "Chlamydomonas",
+      "B": "Amoeba",
+      "C": "Paramecium",
+      "D": "Plasmodium"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2017-4",
+    "year": 2017,
+    "number": 4,
+    "text": "The Arthropod in the diagram is not an insect because it",
+    "type": "objective",
+    "options": {
+      "A": "has a big head which is almost equal to the thorax",
+      "B": "has eight legs and no wings",
+      "C": "does not have visible eyes on its head",
+      "D": "has head, thorax and abdomen."
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram below is an illustration of an Arthropod. Study it and answer question 4",
+    "image": "images/2017_q4_arthropod_spider.jpg"
+  },
+  {
+    "id": "biology-objective-2017-5",
+    "year": 2017,
+    "number": 5,
+    "text": "Which of the following cell organelles is the site for the production of ATP?",
+    "type": "objective",
+    "options": {
+      "A": "Lysosome",
+      "B": "Nucleus",
+      "C": "Mitochondrion",
+      "D": "Ribosome"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2017-6",
+    "year": 2017,
+    "number": 6,
+    "text": "An example of osmosis in plants is the",
+    "type": "objective",
+    "options": {
+      "A": "movement of water through the xylem",
+      "B": "loss of water vapour from the stomata",
+      "C": "translocation of food through the phloem",
+      "D": "absorption of water from the soil by the root"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2017-7",
+    "year": 2017,
+    "number": 7,
+    "text": "The organisms that can carry out both autotrophic and heterotrophic modes of nutrition is",
+    "type": "objective",
+    "options": {
+      "A": "Chlamydomonas",
+      "B": "Eudorina",
+      "C": "Euglena",
+      "D": "Spirogyra"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2017-8",
+    "year": 2017,
+    "number": 8,
+    "text": "The diagram represents the bones of the",
+    "type": "objective",
+    "options": {
+      "A": "upper arm",
+      "B": "lower arm",
+      "C": "upper leg",
+      "D": "lower leg"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram below illustrates a part of the human skeleton. Study it and answer the questions 8 to 10.",
+    "image": "images/2017_q8_10_arm_bones.jpg"
+  },
+  {
+    "id": "biology-objective-2017-9",
+    "year": 2017,
+    "number": 9,
+    "text": "Which of the labelled parts articulates with the head of the trochlea to form a hinge joint?",
+    "type": "objective",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram below illustrates a part of the human skeleton. Study it and answer the questions 8 to 10.",
+    "image": "images/2017_q8_10_arm_bones.jpg"
+  },
+  {
+    "id": "biology-objective-2017-10",
+    "year": 2017,
+    "number": 10,
+    "text": "The labelled part that provides surface for the attachment of the triceps is",
+    "type": "objective",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagram below illustrates a part of the human skeleton. Study it and answer the questions 8 to 10.",
+    "image": "images/2017_q8_10_arm_bones.jpg"
+  },
+  {
+    "id": "biology-objective-2017-11",
+    "year": 2017,
+    "number": 11,
+    "text": "The diagram below illustrates the transverse section of a",
+    "type": "objective",
+    "options": {
+      "A": "dicotyledonous root",
+      "B": "monocotyledonous root",
+      "C": "dicotyledonous stem",
+      "D": "monocotyledonous stem"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "image": "images/2017_q11_stem_cross_section.jpg"
+  },
+  {
+    "id": "biology-objective-2017-12",
+    "year": 2017,
+    "number": 12,
+    "text": "Which of the following actions does not occur during exhalation in man?",
+    "type": "objective",
+    "options": {
+      "A": "Thoracic cavity decreases in volume",
+      "B": "Diaphragm flattens",
+      "C": "Ribs move down and in",
+      "D": "Air pressure increases in the thoracic cavity"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2017-13",
+    "year": 2017,
+    "number": 13,
+    "text": "Which of the following substances is found in the part labelled II only?",
+    "type": "objective",
+    "options": {
+      "A": "Lipid",
+      "B": "Protein",
+      "C": "Salts",
+      "D": "Water"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram below is an illustration of the urinary tubule in a mammal. Study it and answer questions 13 to 15.",
+    "image": "images/2017_q13_15_urinary_tubule.jpg"
+  },
+  {
+    "id": "biology-objective-2017-14",
+    "year": 2017,
+    "number": 14,
+    "text": "The part which contains the lowest concentration of urea is labelled",
+    "type": "objective",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagram below is an illustration of the urinary tubule in a mammal. Study it and answer questions 13 to 15.",
+    "image": "images/2017_q13_15_urinary_tubule.jpg"
+  },
+  {
+    "id": "biology-objective-2017-15",
+    "year": 2017,
+    "number": 15,
+    "text": "Which of the following substances is greater in concentration in the part labelled IV when compared to that of the part labelled I?",
+    "type": "objective",
+    "options": {
+      "A": "Lipid",
+      "B": "Glucose",
+      "C": "Urea",
+      "D": "Uric acid"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagram below is an illustration of the urinary tubule in a mammal. Study it and answer questions 13 to 15.",
+    "image": "images/2017_q13_15_urinary_tubule.jpg"
+  },
+  {
+    "id": "biology-objective-2017-16",
+    "year": 2017,
+    "number": 16,
+    "text": "Deamination of amino acids in the liver produces",
+    "type": "objective",
+    "options": {
+      "A": "blood sugar",
+      "B": "glycogen",
+      "C": "bile",
+      "D": "urea"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2017-17",
+    "year": 2017,
+    "number": 17,
+    "text": "Which of the following glands also serves as an exocrine gland?",
+    "type": "objective",
+    "options": {
+      "A": "Ovary",
+      "B": "Pancreas",
+      "C": "Adrenal",
+      "D": "Thyroid"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2017-18",
+    "year": 2017,
+    "number": 18,
+    "text": "Which of the following sequences is the correct route of the transmission of impulses along a reflex arc?",
+    "type": "objective",
+    "options": {
+      "A": "Receptor→sensory neurone→synapse→intermediate neurone→synapse→motor neurone→effector",
+      "B": "Receptor→motor neurone→synapse→intermediate neurone→synapse→sensory neurone→effector",
+      "C": "Effector→intermediate neurone→synapse→sensory neurone→synapse→motor neurone→receptor",
+      "D": "Effector→motor neurone→synapse→sensory neurone→synapse→intermediate neurone→receptor"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2017-19",
+    "year": 2017,
+    "number": 19,
+    "text": "When viewing an object that is close to the human eye, the",
+    "type": "objective",
+    "options": {
+      "A": "eye lens becomes thin",
+      "B": "ciliary muscles relax",
+      "C": "suspensory ligaments become taut",
+      "D": "eye lens become fat"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2017-20",
+    "year": 2017,
+    "number": 20,
+    "text": "The part labelled I is the",
+    "type": "objective",
+    "options": {
+      "A": "acrosome",
+      "B": "nucleus",
+      "C": "mitochondrion",
+      "D": "tail"
+    },
+    "correctAnswer": "A",
+    "answer": "A",
+    "passage": "The diagram below is an illustration of the human sperm. Study it and answer questions 20 and 21.",
+    "image": "images/2017_q20_21_human_sperm.jpg"
+  },
+  {
+    "id": "biology-objective-2017-21",
+    "year": 2017,
+    "number": 21,
+    "text": "The function of the part labelled II is to",
+    "type": "objective",
+    "options": {
+      "A": "fuse with the ovum during fertilization",
+      "B": "generate the energy for the sperm to swim to the fallopian tube",
+      "C": "help the sperm to swim forward",
+      "D": "dissolve the membrane of the egg during fertilization"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagram below is an illustration of the human sperm. Study it and answer questions 20 and 21.",
+    "image": "images/2017_q20_21_human_sperm.jpg"
+  },
+  {
+    "id": "biology-objective-2017-22",
+    "year": 2017,
+    "number": 22,
+    "text": "Which of the following types of placentation is not common amongst syncarpous pistils?",
+    "type": "objective",
+    "options": {
+      "A": "Marginal",
+      "B": "Axile",
+      "C": "Parietal",
+      "D": "Free central"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2017-23",
+    "year": 2017,
+    "number": 23,
+    "text": "The complex energy-rich organic matter which living organisms need for life is",
+    "type": "objective",
+    "options": {
+      "A": "water",
+      "B": "air",
+      "C": "food",
+      "D": "mineral salts"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2017-24",
+    "year": 2017,
+    "number": 24,
+    "text": "Which of the following processes are associated with photosynthesis? I. Energy from sunlight is absorbed II. Carbon dioxide is evolved III. Oxygen is given off IV. Glucose is synthesized",
+    "type": "objective",
+    "options": {
+      "A": "I and II only",
+      "B": "I, II, and IV only",
+      "C": "I, III and IV only",
+      "D": "I, II, III and IV"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2017-25",
+    "year": 2017,
+    "number": 25,
+    "text": "Which of the following functions is associated with calcium in plants? Formation of",
+    "type": "objective",
+    "options": {
+      "A": "cell wall",
+      "B": "ribosomes",
+      "C": "proteins",
+      "D": "cell membrane"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2017-26",
+    "year": 2017,
+    "number": 26,
+    "text": "The dentition belongs to a",
+    "type": "objective",
+    "options": {
+      "A": "rabbit",
+      "B": "cat",
+      "C": "frog",
+      "D": "man"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "The diagrams below are illustrations of the dentition of an organism. Study them and answer question 26 to 28.",
+    "image": "images/2017_q26_28_dentition.jpg"
+  },
+  {
+    "id": "biology-objective-2017-27",
+    "year": 2017,
+    "number": 27,
+    "text": "The function of the teeth labelled X is for",
+    "type": "objective",
+    "options": {
+      "A": "biting and grasping",
+      "B": "chewing and grinding",
+      "C": "tearing and grasping",
+      "D": "chewing and tearing"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagrams below are illustrations of the dentition of an organism. Study them and answer question 26 to 28.",
+    "image": "images/2017_q26_28_dentition.jpg"
+  },
+  {
+    "id": "biology-objective-2017-28",
+    "year": 2017,
+    "number": 28,
+    "text": "The teeth which are absent in the young of the organism are labelled",
+    "type": "objective",
+    "options": {
+      "A": "W",
+      "B": "X",
+      "C": "Y",
+      "D": "Z"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "The diagrams below are illustrations of the dentition of an organism. Study them and answer question 26 to 28.",
+    "image": "images/2017_q26_28_dentition.jpg"
+  },
+  {
+    "id": "biology-objective-2017-29",
+    "year": 2017,
+    "number": 29,
+    "text": "The number of individuals that the environment can support over a long period of time is its",
+    "type": "objective",
+    "options": {
+      "A": "growth rate",
+      "B": "total capacity",
+      "C": "population capacity",
+      "D": "carrying capacity"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2017-30",
+    "year": 2017,
+    "number": 30,
+    "text": "A good site for secondary succession would be",
+    "type": "objective",
+    "options": {
+      "A": "a sand dune",
+      "B": "a bare rock",
+      "C": "a land that has just had forest fire",
+      "D": "a stretch of barren land"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2017-31",
+    "year": 2017,
+    "number": 31,
+    "text": "A population which exceeds its carrying capacity and then collapses is represented graphically by a",
+    "type": "objective",
+    "options": {
+      "A": "bell-shaped curve",
+      "B": "linear curve",
+      "C": "sigmoid curve",
+      "D": "skewed curve"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2017-32",
+    "year": 2017,
+    "number": 32,
+    "text": "The natural dwelling place of an organism is called its",
+    "type": "objective",
+    "options": {
+      "A": "ecological niche",
+      "B": "habitat",
+      "C": "population",
+      "D": "environment"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2017-33",
+    "year": 2017,
+    "number": 33,
+    "text": "Which of the following ecological factors will result in food shortage?",
+    "type": "objective",
+    "options": {
+      "A": "Drought",
+      "B": "Low rate of reproduction",
+      "C": "Emigration",
+      "D": "Topography"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2017-34",
+    "year": 2017,
+    "number": 34,
+    "text": "Soil permeability refers to",
+    "type": "objective",
+    "options": {
+      "A": "how easily water passes through the soil",
+      "B": "the proportion of air in the soil",
+      "C": "the proportion of water the soil holds",
+      "D": "how well water rises up the soils"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2017-35",
+    "year": 2017,
+    "number": 35,
+    "text": "Which of the following groups of organisms do not have members that can be called autotrophs?",
+    "type": "objective",
+    "options": {
+      "A": "Protists",
+      "B": "Mosses",
+      "C": "Chlorophyta",
+      "D": "Fungi"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2017-36",
+    "year": 2017,
+    "number": 36,
+    "text": "Which of the following pyramids gives the most accurate picture of the relationships between the organisms at the various trophic levels in a food chain? A pyramid of",
+    "type": "objective",
+    "options": {
+      "A": "numbers",
+      "B": "energy",
+      "C": "biomass",
+      "D": "size"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2017-37",
+    "year": 2017,
+    "number": 37,
+    "text": "Which of the following statements is not associated with pyramids of energy?",
+    "type": "objective",
+    "options": {
+      "A": "Efficiency of energy transfer between trophic levels can be studied.",
+      "B": "Comparisons of pyramids for different ecosystems can be made",
+      "C": "More accurate comparisons of trophic levels",
+      "D": "Representation of numbers of organisms at different trophic levels."
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2017-38",
+    "year": 2017,
+    "number": 38,
+    "text": "Which of the following materials is not easily biodegradable?",
+    "type": "objective",
+    "options": {
+      "A": "Polythene bags",
+      "B": "Cotton bag",
+      "C": "Hides and skin bag",
+      "D": "Paper bag"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2017-39",
+    "year": 2017,
+    "number": 39,
+    "text": "Which of the following pairs of organisms is in a mutualistic relationship?",
+    "type": "objective",
+    "options": {
+      "A": "Hydra and Sea anemone",
+      "B": "Hermit crab and Sea anemone",
+      "C": "Dodder plant and Cocoa plant",
+      "D": "Mistletoe and Kolanut"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2017-40",
+    "year": 2017,
+    "number": 40,
+    "text": "The establishment of game reserves and parks is a method of",
+    "type": "objective",
+    "options": {
+      "A": "conserving natural resources",
+      "B": "cultivating game",
+      "C": "controlling pollution",
+      "D": "cultural awareness"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2017-41",
+    "year": 2017,
+    "number": 41,
+    "text": "Which of the following practices is not used in conserving water?",
+    "type": "objective",
+    "options": {
+      "A": "Afforestation",
+      "B": "Damming",
+      "C": "Deforestation",
+      "D": "Reforestation"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2017-42",
+    "year": 2017,
+    "number": 42,
+    "text": "Which of the following resources cannot be renewed?",
+    "type": "objective",
+    "options": {
+      "A": "Air",
+      "B": "Petroleum",
+      "C": "Food crop",
+      "D": "Soil"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2017-43",
+    "year": 2017,
+    "number": 43,
+    "text": "The type of variation illustrated above is",
+    "type": "objective",
+    "options": {
+      "A": "continuous variation",
+      "B": "discontinuous variation",
+      "C": "morphological variation",
+      "D": "environmental variation"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "image": "images/2017_q43_tongue_rolling_face.jpg"
+  },
+  {
+    "id": "biology-objective-2017-44",
+    "year": 2017,
+    "number": 44,
+    "text": "Which of the following characters is not a morphological variation?",
+    "type": "objective",
+    "options": {
+      "A": "Shape of the nose",
+      "B": "Colour of skin",
+      "C": "Colour of hair",
+      "D": "Tongue rolling"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2017-45",
+    "year": 2017,
+    "number": 45,
+    "text": "An apple plant can produce sexually and asexually and it has 40 chromosomes in its leaf cells. How many chromosomes would be in each gamete and somatic cell?",
+    "type": "objective",
+    "options": {
+      "A": "20 chromosomes in the gametes and 10 in the somatic cells",
+      "B": "40 chromosomes in the gametes and 20 in the somatic cells",
+      "C": "20 chromosomes in the gametes and 40 in the somatic cells",
+      "D": "40 chromosomes in the gametes and 40 in the somatic cells"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2017-46",
+    "year": 2017,
+    "number": 46,
+    "text": "Assuming that A is the gene for normal skin colour and is dominant, while a is the gene for albinism and is recessive, what is the likely genotype of the couple which had 50% normal and 50% albino offspring?",
+    "type": "objective",
+    "options": {
+      "A": "AA, aa",
+      "B": "Aa, aa",
+      "C": "AA, Aa",
+      "D": "Aa, Aa"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2017-47",
+    "year": 2017,
+    "number": 47,
+    "text": "Which of the following statements is true about mutation?",
+    "type": "objective",
+    "options": {
+      "A": "Phenotype is not involved",
+      "B": "Genotype is not involved",
+      "C": "Artificial induction is not possible",
+      "D": "Genotype is involved"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2017-48",
+    "year": 2017,
+    "number": 48,
+    "text": "One of the structural adaptations of mammals for movement on land is the development of the",
+    "type": "objective",
+    "options": {
+      "A": "hollow bones",
+      "B": "pentadactyl limb",
+      "C": "fused thoracic bones",
+      "D": "streamlined body"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2017-49",
+    "year": 2017,
+    "number": 49,
+    "text": "Which of the following traits is not characteristic of social insects?",
+    "type": "objective",
+    "options": {
+      "A": "All members are identical",
+      "B": "There is division of labour",
+      "C": "The members dwell in the same habitat",
+      "D": "Some members protect the queen"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2017-50",
+    "year": 2017,
+    "number": 50,
+    "text": "The gradual cumulative, adaptive and heritable changes in an organism over a long period of time resulting in new species is called",
+    "type": "objective",
+    "options": {
+      "A": "adaptation",
+      "B": "survival",
+      "C": "organic evolution",
+      "D": "interspecific competition"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2018-1",
+    "year": 2018,
+    "number": 1,
+    "text": "The scientist who introduced binomial nomenclature in the classification of organisms was",
+    "type": "objective",
+    "options": {
+      "A": "Charles Darwin",
+      "B": "Carolus Linnaeus",
+      "C": "John Ray",
+      "D": "Louis Pasteur"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2018-2",
+    "year": 2018,
+    "number": 2,
+    "text": "Which of the following statements is true about arthropods?",
+    "type": "objective",
+    "options": {
+      "A": "Prothorax bears only legs",
+      "B": "Mesothorax bears only wings",
+      "C": "Metathorax bears only wings",
+      "D": "Prothorax bears only wings"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2018-3",
+    "year": 2018,
+    "number": 3,
+    "text": "What level of organization is Spirogyra?",
+    "type": "objective",
+    "options": {
+      "A": "Organ system",
+      "B": "Organ",
+      "C": "Cell",
+      "D": "Tissue"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2018-4",
+    "year": 2018,
+    "number": 4,
+    "text": "The streaming movement of cytoplasm within Paramecium is known as",
+    "type": "objective",
+    "options": {
+      "A": "transpiration",
+      "B": "digestion",
+      "C": "cyclosis",
+      "D": "osmosis"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2018-5",
+    "year": 2018,
+    "number": 5,
+    "text": "Which of the following organelles is found only in plant cells?",
+    "type": "objective",
+    "options": {
+      "A": "Mitochondria",
+      "B": "Ribosomes",
+      "C": "Lysosomes",
+      "D": "Plastids"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2018-6",
+    "year": 2018,
+    "number": 6,
+    "text": "Active transport differs from diffusion in that active transport",
+    "type": "objective",
+    "options": {
+      "A": "is a very fast process",
+      "B": "allows the movement of substances against concentration gradient.",
+      "C": "takes place in both light and dark reactions of photosynthesis",
+      "D": "occurs in both plant and animal tissues."
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2018-7",
+    "year": 2018,
+    "number": 7,
+    "text": "The type of response demonstrated is",
+    "type": "objective",
+    "options": {
+      "A": "phototropism",
+      "B": "geotropism",
+      "C": "hydrotropism",
+      "D": "thigmotropism"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagrams below are illustration of an experimental set-up to demonstrate a type of tropic response in plants. Study them and answer questions 7 and 8.",
+    "image": "images/2018_q7_8_tropism_setup.jpg"
+  },
+  {
+    "id": "biology-objective-2018-8",
+    "year": 2018,
+    "number": 8,
+    "text": "The conclusion drawn from the experiment is that",
+    "type": "objective",
+    "options": {
+      "A": "Shoots of plants are negatively thigmotropic",
+      "B": "shoots of plants are negatively geotropic",
+      "C": "leaves of plants are positively phototropic",
+      "D": "roots of plants are positively hydrotropic"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "The diagrams below are illustration of an experimental set-up to demonstrate a type of tropic response in plants. Study them and answer questions 7 and 8.",
+    "image": "images/2018_q7_8_tropism_setup.jpg"
+  },
+  {
+    "id": "biology-objective-2018-9",
+    "year": 2018,
+    "number": 9,
+    "text": "The odontoid process is found on the",
+    "type": "objective",
+    "options": {
+      "A": "axis vertebra",
+      "B": "atlas vertebra",
+      "C": "thoracic vertebra",
+      "D": "sacral vertebra"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2018-10",
+    "year": 2018,
+    "number": 10,
+    "text": "A seedling was made to stand in a solution of red ink for three hours and a transverse section of the stem was examined under the microscope. The process being investigated was",
+    "type": "objective",
+    "options": {
+      "A": "the importance of micro elements to plants",
+      "B": "ascent of water through the xylem",
+      "C": "diffusion of coloured substances",
+      "D": "distribution of food in plants"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2018-11",
+    "year": 2018,
+    "number": 11,
+    "text": "Which of the following structures would carry out respiration?",
+    "type": "objective",
+    "options": {
+      "A": "germinating cowpea",
+      "B": "decolorized leaf",
+      "C": "dry leaf",
+      "D": "boiled cowpea"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2018-12",
+    "year": 2018,
+    "number": 12,
+    "text": "Which of the following substances is not an excretory product of animals?",
+    "type": "objective",
+    "options": {
+      "A": "Carbon dioxide",
+      "B": "Urea",
+      "C": "Sweat",
+      "D": "Oxygen"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2018-13",
+    "year": 2018,
+    "number": 13,
+    "text": "An example of homeostasis in living organisms is",
+    "type": "objective",
+    "options": {
+      "A": "cooling effect resulting from evaporation of water from the body surface.",
+      "B": "root hairs of a plant growing towards a source of light.",
+      "C": "changing of the body colour of chameleon to match the colour of the foliage on which it is resting.",
+      "D": "the release of phosphorus into the phloem of a plant growing in a phosphorus-deficient soil"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2018-14",
+    "year": 2018,
+    "number": 14,
+    "text": "Ultrafiltration in the kidney takes place in the",
+    "type": "objective",
+    "options": {
+      "A": "renal vein",
+      "B": "medulla",
+      "C": "loop of Henle",
+      "D": "Bowman's capsule"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2018-15",
+    "year": 2018,
+    "number": 15,
+    "text": "The thyroid gland is located at the base of the",
+    "type": "objective",
+    "options": {
+      "A": "Midbrain",
+      "B": "Kidney",
+      "C": "neck",
+      "D": "liver"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2018-16",
+    "year": 2018,
+    "number": 16,
+    "text": "Which of the following statements about the response of neurones to stimulus is correct?",
+    "type": "objective",
+    "options": {
+      "A": "Neurones responds to stimulus of any strength",
+      "B": "Neurones respond to stimuli applied in rapid succession",
+      "C": "Neurones respond more rapidly during the absolute refractory period",
+      "D": "Intensity of stimulus must reach a threshold value before the neurones can be excited"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2018-17",
+    "year": 2018,
+    "number": 17,
+    "text": "Which of the following practices may lead to infection of the eye? Use of",
+    "type": "objective",
+    "options": {
+      "A": "contact lenses",
+      "B": "convex lenses",
+      "C": "biconcave lenses",
+      "D": "concave lenses"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2018-18",
+    "year": 2018,
+    "number": 18,
+    "text": "The structures for gaseous exchange in breathing roots are",
+    "type": "objective",
+    "options": {
+      "A": "stomata",
+      "B": "lenticels",
+      "C": "cuticle",
+      "D": "mitochondria"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2018-19",
+    "year": 2018,
+    "number": 19,
+    "text": "The adult insect in this life cycle is",
+    "type": "objective",
+    "options": {
+      "A": "housefly",
+      "B": "butterfly",
+      "C": "cockroach",
+      "D": "mosquito"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram below is an illustration of the life cycle of an insect. Study it and answer questions 19 and 20.",
+    "image": "images/2018_q19_20_insect_life_cycle.jpg"
+  },
+  {
+    "id": "biology-objective-2018-20",
+    "year": 2018,
+    "number": 20,
+    "text": "The larva is also known as",
+    "type": "objective",
+    "options": {
+      "A": "nymph",
+      "B": "maggot",
+      "C": "caterpillar",
+      "D": "chrysalis"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagram below is an illustration of the life cycle of an insect. Study it and answer questions 19 and 20.",
+    "image": "images/2018_q19_20_insect_life_cycle.jpg"
+  },
+  {
+    "id": "biology-objective-2018-21",
+    "year": 2018,
+    "number": 21,
+    "text": "The source of energy required by plants during food production is",
+    "type": "objective",
+    "options": {
+      "A": "photosynthesis",
+      "B": "chlorophyll",
+      "C": "sunlight",
+      "D": "microorganisms"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2018-22",
+    "year": 2018,
+    "number": 22,
+    "text": "One major difference between plant and animal nutrition is the ability of plants to synthesize",
+    "type": "objective",
+    "options": {
+      "A": "food for plants and animals",
+      "B": "water for plants",
+      "C": "water for animals",
+      "D": "food for plants only"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2018-24",
+    "year": 2018,
+    "number": 24,
+    "text": "The ascent of water in tall trees is mainly due to",
+    "type": "objective",
+    "options": {
+      "A": "adhesive forces",
+      "B": "transpiration pull",
+      "C": "root pressure",
+      "D": "cohesive forces"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2018-25",
+    "year": 2018,
+    "number": 25,
+    "text": "The duodenum of a person was surgically removed. Which of the following food substances would have their digestion affected?",
+    "type": "objective",
+    "options": {
+      "A": "Starch and protein only",
+      "B": "Starch and lipids",
+      "C": "Starch, peptones and maltose",
+      "D": "Starch, protein and lipids"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2018-26",
+    "year": 2018,
+    "number": 26,
+    "text": "Which of the following dental formulae represents the dentition in rabbits?",
+    "type": "objective",
+    "options": {
+      "A": "I 2/1, C 0/0, P 3/2, M 3/3",
+      "B": "I 2/2, C 1/1, P 2/2, M 3/3",
+      "C": "I 1/2, C 0/0, P 3/2, M 3/3",
+      "D": "I 2/1, C 0/1, P 3/2, M 3/3"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2018-27",
+    "year": 2018,
+    "number": 27,
+    "text": "The property of soil demonstrated is",
+    "type": "objective",
+    "options": {
+      "A": "particle size",
+      "B": "capillarity",
+      "C": "colour",
+      "D": "texture"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram below is an illustration of an experimental set-up to demonstrate of property of soil. Study it and answer questions 27 and 28.",
+    "image": "images/2018_q27_28_soil_property.jpg"
+  },
+  {
+    "id": "biology-objective-2018-28",
+    "year": 2018,
+    "number": 28,
+    "text": "Which of the following statements would be a correct observation at the end of the experiment? Water moves",
+    "type": "objective",
+    "options": {
+      "A": "highest in sandy soil",
+      "B": "lowest in loamy soil",
+      "C": "to the same level in all soil types",
+      "D": "highest in clayey soil"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "The diagram below is an illustration of an experimental set-up to demonstrate of property of soil. Study it and answer questions 27 and 28.",
+    "image": "images/2018_q27_28_soil_property.jpg"
+  },
+  {
+    "id": "biology-objective-2018-29",
+    "year": 2018,
+    "number": 29,
+    "text": "The most important factor(s) that influence(s) the ecological niche of an organism is/are the",
+    "type": "objective",
+    "options": {
+      "A": "water, light and predator-prey relationship",
+      "B": "food and water availability",
+      "C": "physical environment",
+      "D": "competition for food and space"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2018-30",
+    "year": 2018,
+    "number": 30,
+    "text": "The diagram below is an illustration of organisms in an air-tight aquarium. The most important factor needed by the organisms is",
+    "type": "objective",
+    "options": {
+      "A": "light energy",
+      "B": "low humidity",
+      "C": "oxygen",
+      "D": "nitrate"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "image": "images/2018_q30_aquarium.jpg"
+  },
+  {
+    "id": "biology-objective-2018-31",
+    "year": 2018,
+    "number": 31,
+    "text": "Which of the following instruments is used to determine the turbidity of water?",
+    "type": "objective",
+    "options": {
+      "A": "Hygrometer",
+      "B": "Hydrometer",
+      "C": "Secchi disc",
+      "D": "Rain gauge"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2018-32",
+    "year": 2018,
+    "number": 32,
+    "text": "In an ecosystem, the least efficient energy transfer link is from the",
+    "type": "objective",
+    "options": {
+      "A": "secondary consumers to decomposers",
+      "B": "sun to producers",
+      "C": "primary consumers to secondary consumers",
+      "D": "producer to primary consumers."
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2018-33",
+    "year": 2018,
+    "number": 33,
+    "text": "Xerophytes have the following characteristics in conserving water except",
+    "type": "objective",
+    "options": {
+      "A": "thick cuticle",
+      "B": "broad leaf surface",
+      "C": "sunken stomata",
+      "D": "waxy cuticle"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2018-34",
+    "year": 2018,
+    "number": 34,
+    "text": "An association between living organisms in which one lives on and feeds at the expense of the other is known as",
+    "type": "objective",
+    "options": {
+      "A": "commensalism",
+      "B": "predation",
+      "C": "parasitism",
+      "D": "mutualism"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2018-35",
+    "year": 2018,
+    "number": 35,
+    "text": "When large numbers of organisms share limited space and resources, the immediate result is",
+    "type": "objective",
+    "options": {
+      "A": "extinction",
+      "B": "emigration",
+      "C": "competition",
+      "D": "immigration"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2018-36",
+    "year": 2018,
+    "number": 36,
+    "text": "Which of the following diseases is caused by a bacterium?",
+    "type": "objective",
+    "options": {
+      "A": "Ringworm",
+      "B": "Poliomyelitis",
+      "C": "Syphilis",
+      "D": "Malaria"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2018-37",
+    "year": 2018,
+    "number": 37,
+    "text": "Conservation of wildlife is necessary mainly because",
+    "type": "objective",
+    "options": {
+      "A": "wild species cannot resist disease better than their domesticated species.",
+      "B": "many predator wild animals help in the control of pest",
+      "C": "It prevents the extinction of species",
+      "D": "Many people derive pleasure from observing wild animals"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2018-38",
+    "year": 2018,
+    "number": 38,
+    "text": "Patients X and Y were likely transfuesed with blood of genotype.",
+    "type": "objective",
+    "options": {
+      "A": "OO",
+      "B": "AO",
+      "C": "BO",
+      "D": "AA"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "Two unconscious patients X and Y whose blood group genotypes are AO and AB respectively were transfused with blood from the same donor. Patient X immediately showed signs of difficulty in breathing while patient Y showed no negative reaction. Use the information above to answer questions 38 and 39."
+  },
+  {
+    "id": "biology-objective-2018-39",
+    "year": 2018,
+    "number": 39,
+    "text": "What should the hospital have done to prevent patient X from showing the symptom described above? Patient X should have",
+    "type": "objective",
+    "options": {
+      "A": "undergone an agglutination test",
+      "B": "been asked for the blood group",
+      "C": "been screened for HIV",
+      "D": "undergone malaria test"
+    },
+    "correctAnswer": "A",
+    "answer": "A",
+    "passage": "Two unconscious patients X and Y whose blood group genotypes are AO and AB respectively were transfused with blood from the same donor. Patient X immediately showed signs of difficulty in breathing while patient Y showed no negative reaction. Use the information above to answer questions 38 and 39."
+  },
+  {
+    "id": "biology-objective-2018-40",
+    "year": 2018,
+    "number": 40,
+    "text": "The greatest contribution to genetic studies was made by",
+    "type": "objective",
+    "options": {
+      "A": "Gregor Mendel",
+      "B": "Thomas Morgan",
+      "C": "Charles Darwin",
+      "D": "Robert Hooke"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2018-41",
+    "year": 2018,
+    "number": 41,
+    "text": "The exchange of genes between homologous chromosomes is called",
+    "type": "objective",
+    "options": {
+      "A": "crossing over",
+      "B": "back cross",
+      "C": "test cross",
+      "D": "mutation."
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2018-42",
+    "year": 2018,
+    "number": 42,
+    "text": "Which parent mouse is heterozygous for coat colour?",
+    "type": "objective",
+    "options": {
+      "A": "M",
+      "B": "J",
+      "C": "K",
+      "D": "L"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "The diagrams below are illustrations of the inheritance of coat colour in mice. J, K, L, M and N are parents. The cross between two parent mice gave rise to offspring P, Q, R and S. Study the diagrams and answer questions 42 and 43.",
+    "image": "images/2018_q42_43_mice_coat_colour.jpg"
+  },
+  {
+    "id": "biology-objective-2018-43",
+    "year": 2018,
+    "number": 43,
+    "text": "Which of the offsprig are all homozygous?",
+    "type": "objective",
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "S",
+      "D": "R"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagrams below are illustrations of the inheritance of coat colour in mice. J, K, L, M and N are parents. The cross between two parent mice gave rise to offspring P, Q, R and S. Study the diagrams and answer questions 42 and 43.",
+    "image": "images/2018_q42_43_mice_coat_colour.jpg"
+  },
+  {
+    "id": "biology-objective-2018-44",
+    "year": 2018,
+    "number": 44,
+    "text": "Genes that remain linked are those",
+    "type": "objective",
+    "options": {
+      "A": "close to each other on the chromosomes",
+      "B": "on the same locus on the homologus chromosome",
+      "C": "on the homologus chromosome",
+      "D": "which are allelic pair"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2018-45",
+    "year": 2018,
+    "number": 45,
+    "text": "A plant cell has 14 chromosomes prior to mitosis. What is the number of chromosomes in the daughter cells?",
+    "type": "objective",
+    "options": {
+      "A": "14",
+      "B": "56",
+      "C": "28",
+      "D": "7"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2018-46",
+    "year": 2018,
+    "number": 46,
+    "text": "The chemical bond that holds the bases of the two strands of DNA together is",
+    "type": "objective",
+    "options": {
+      "A": "oxygen bond",
+      "B": "hydrogen bond",
+      "C": "electrovalent bond",
+      "D": "covalent bond"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2018-47",
+    "year": 2018,
+    "number": 47,
+    "text": "Who propose the theory in the illustration?",
+    "type": "objective",
+    "options": {
+      "A": "Louis Pasteur",
+      "B": "Gregor Mendel",
+      "C": "Robert Hooke",
+      "D": "Jean Lamarck"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "The diagram below is an illustration of one of the theories of evolution. Study it and answer questions 47 and 48.",
+    "image": "images/2018_q47_48_giraffe_evolution.jpg"
+  },
+  {
+    "id": "biology-objective-2018-48",
+    "year": 2018,
+    "number": 48,
+    "text": "The theory supports",
+    "type": "objective",
+    "options": {
+      "A": "struggle for survival",
+      "B": "natural selection.",
+      "C": "independent assortment",
+      "D": "the use and disuse of body parts"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "The diagram below is an illustration of one of the theories of evolution. Study it and answer questions 47 and 48.",
+    "image": "images/2018_q47_48_giraffe_evolution.jpg"
+  },
+  {
+    "id": "biology-objective-2018-49",
+    "year": 2018,
+    "number": 49,
+    "text": "In evolution, fossils are naturally preserved in",
+    "type": "objective",
+    "options": {
+      "A": "rocks",
+      "B": "water",
+      "C": "chemicals",
+      "D": "trees"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2018-50",
+    "year": 2018,
+    "number": 50,
+    "text": "Which of the following insects is not a social insect?",
+    "type": "objective",
+    "options": {
+      "A": "Termite",
+      "B": "Housefly",
+      "C": "Honeybee",
+      "D": "Ant"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2020-1",
+    "year": 2020,
+    "number": 1,
+    "text": "The cell as the basic unit of life consists of",
+    "type": "objective",
+    "options": {
+      "A": "cell wall and vacuole",
+      "B": "nucleus and cell wall",
+      "C": "cytoplasm and nucleus",
+      "D": "cytoplasm and vacuole"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2020-2",
+    "year": 2020,
+    "number": 2,
+    "text": "Which members of the classes live mainly in an aquatic habitat?",
+    "type": "objective",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "correctAnswer": "A",
+    "answer": "A",
+    "passage": "Use the following classes of Arthropoda to answer questions 2 and 3: I - Crustacea, II - Insecta, III - Arachnida, IV - Chilopoda."
+  },
+  {
+    "id": "biology-objective-2020-3",
+    "year": 2020,
+    "number": 3,
+    "text": "Which of the classes is characterised by the possession of two pairs of antennae?",
+    "type": "objective",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "correctAnswer": "A",
+    "answer": "A",
+    "passage": "Use the following classes of Arthropoda to answer questions 2 and 3: I - Crustacea, II - Insecta, III - Arachnida, IV - Chilopoda."
+  },
+  {
+    "id": "biology-objective-2020-4",
+    "year": 2020,
+    "number": 4,
+    "text": "The organism with spiral chloroplasts and nucleus suspended by cytoplasmic strands is",
+    "type": "objective",
+    "options": {
+      "A": "Volvox",
+      "B": "Spirogyra",
+      "C": "Paramecium",
+      "D": "Euglena"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2020-5",
+    "year": 2020,
+    "number": 5,
+    "text": "The network of double membrane that conveys material through the cytoplasm is the",
+    "type": "objective",
+    "options": {
+      "A": "plasma membrane",
+      "B": "nuclear membrane",
+      "C": "mitochondrion",
+      "D": "endoplasmic reticulum"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2020-6",
+    "year": 2020,
+    "number": 6,
+    "text": "Food is stored in the part labelled",
+    "type": "objective",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram below is an illustration of the longitudinal section of a plant organ. Study it and answer questions 6 to 8.",
+    "image": "images/2020_p1_q06_08_onion_bulb.png"
+  },
+  {
+    "id": "biology-objective-2020-7",
+    "year": 2020,
+    "number": 7,
+    "text": "The plant is a",
+    "type": "objective",
+    "options": {
+      "A": "stem tuber",
+      "B": "bulb",
+      "C": "stolon",
+      "D": "runner"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram below is an illustration of the longitudinal section of a plant organ. Study it and answer questions 6 to 8.",
+    "image": "images/2020_p1_q06_08_onion_bulb.png"
+  },
+  {
+    "id": "biology-objective-2020-8",
+    "year": 2020,
+    "number": 8,
+    "text": "The part labelled I is",
+    "type": "objective",
+    "options": {
+      "A": "apical bud",
+      "B": "scale leaf",
+      "C": "adventitious root",
+      "D": "fleshy"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram below is an illustration of the longitudinal section of a plant organ. Study it and answer questions 6 to 8.",
+    "image": "images/2020_p1_q06_08_onion_bulb.png"
+  },
+  {
+    "id": "biology-objective-2020-9",
+    "year": 2020,
+    "number": 9,
+    "text": "Which of the following materials is not a living semi permeable membrane?",
+    "type": "objective",
+    "options": {
+      "A": "Pig's bladder",
+      "B": "Upper pawpaw",
+      "C": "Yam tube",
+      "D": "[option not visible in photo]"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2020-10",
+    "year": 2020,
+    "number": 10,
+    "text": "In an experiment, mould and yeast cells were transferred into an environment with low oxygen concentration. After a few days, the mould died but the yeast cells did not.",
+    "type": "objective",
+    "options": {
+      "A": "The yeast cells carried out photosynthesis while the mould did not",
+      "B": "Photosynthesis does not take place in the absence of oxygen",
+      "C": "Respiration can take place in yeast cells in the absence of oxygen",
+      "D": "Respiration does not occur in the mould"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2020-11",
+    "year": 2020,
+    "number": 11,
+    "text": "Which of the following tissues does not provide support in flowering plants?",
+    "type": "objective",
+    "options": {
+      "A": "Collenchyma",
+      "B": "Parenchyma",
+      "C": "xylem",
+      "D": "Phloem"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2020-12",
+    "year": 2020,
+    "number": 12,
+    "text": "The set-up directly measures",
+    "type": "objective",
+    "options": {
+      "A": "transpiration of water by shoot",
+      "B": "evaporation of water from leaves",
+      "C": "absorption of water by the shoot",
+      "D": "loss of mineral salts from the leaves"
+    },
+    "correctAnswer": "A",
+    "answer": "A",
+    "passage": "The diagram below is an illustration of an experimental set-up. Study it and answer questions 12 and 13.",
+    "image": "images/2020_p1_q12_13_potometer.png"
+  },
+  {
+    "id": "biology-objective-2020-13",
+    "year": 2020,
+    "number": 13,
+    "text": "The set-up can measure comparatively the rate of",
+    "type": "objective",
+    "options": {
+      "A": "evaporation from leaves on a single shoot under different experimental conditions",
+      "B": "salt uptake by shoots from different plants",
+      "C": "transpiration of a single shoot of plant under different experimental conditions",
+      "D": "water uptake by roots of different plants"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagram below is an illustration of an experimental set-up. Study it and answer questions 12 and 13.",
+    "image": "images/2020_p1_q12_13_potometer.png"
+  },
+  {
+    "id": "biology-objective-2020-14",
+    "year": 2020,
+    "number": 14,
+    "text": "The respiratory organ of a cockroach is the",
+    "type": "objective",
+    "options": {
+      "A": "air sac",
+      "B": "trachea",
+      "C": "lung book",
+      "D": "lung"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2020-15",
+    "year": 2020,
+    "number": 15,
+    "text": "The excretory product of some reptiles, birds, and insects is",
+    "type": "objective",
+    "options": {
+      "A": "urea",
+      "B": "urine",
+      "C": "ammonia",
+      "D": "uric acid"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2020-16",
+    "year": 2020,
+    "number": 16,
+    "text": "The part of the mammalian kidney that stores urine is the",
+    "type": "objective",
+    "options": {
+      "A": "capsule",
+      "B": "medulla",
+      "C": "pelvis",
+      "D": "bladder"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2020-17",
+    "year": 2020,
+    "number": 17,
+    "text": "The properties of endocrine system include the following except",
+    "type": "objective",
+    "options": {
+      "A": "secretion of hormones",
+      "B": "transportation by blood to target organs",
+      "C": "having specific effect",
+      "D": "release of secretions into ducts"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2020-18",
+    "year": 2020,
+    "number": 18,
+    "text": "The part of the central nervous system that controls unconscious actions in humans is the",
+    "type": "objective",
+    "options": {
+      "A": "cerebellum",
+      "B": "medulla",
+      "C": "cerebrum",
+      "D": "spinal cord"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2020-19",
+    "year": 2020,
+    "number": 19,
+    "text": "What happens when the ciliary muscles of the eye contract? The",
+    "type": "objective",
+    "options": {
+      "A": "lens becomes more concave",
+      "B": "lens becomes more convex",
+      "C": "lens gets a longer focal length",
+      "D": "suspensory ligament becomes tight"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2020-20",
+    "year": 2020,
+    "number": 20,
+    "text": "The function of the part labelled I is",
+    "type": "objective",
+    "options": {
+      "A": "receiving the pollen grain",
+      "B": "passage for the male gamete to the ovary",
+      "C": "germination of the pollen grain",
+      "D": "site for double fertilization in the plant"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram below is an illustration of a part of a flower. Study it and answer questions 20 and 21.",
+    "image": "images/2020_p1_q20_21_flower_part.png"
+  },
+  {
+    "id": "biology-objective-2020-21",
+    "year": 2020,
+    "number": 21,
+    "text": "The part labelled II is the",
+    "type": "objective",
+    "options": {
+      "A": "unfused stigma",
+      "B": "fused style",
+      "C": "fused ovaries",
+      "D": "unfused anther"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagram below is an illustration of a part of a flower. Study it and answer questions 20 and 21.",
+    "image": "images/2020_p1_q20_21_flower_part.png"
+  },
+  {
+    "id": "biology-objective-2020-22",
+    "year": 2020,
+    "number": 22,
+    "text": "The reagent used in testing for carbon (IV) oxide is",
+    "type": "objective",
+    "options": {
+      "A": "copper sulphate solution",
+      "B": "lime water",
+      "C": "hydrochloric acid",
+      "D": "sodium hydroxide solution"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2020-23",
+    "year": 2020,
+    "number": 23,
+    "text": "Oxygen comes out of the stomata during photosynthesis through the process known as",
+    "type": "objective",
+    "options": {
+      "A": "diffusion",
+      "B": "transpiration pull",
+      "C": "osmosis",
+      "D": "active transport"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2020-24",
+    "year": 2020,
+    "number": 24,
+    "text": "The first stable product of photosynthesis is",
+    "type": "objective",
+    "options": {
+      "A": "starch",
+      "B": "fructose",
+      "C": "glucose",
+      "D": "sucrose"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2020-25",
+    "year": 2020,
+    "number": 25,
+    "text": "An example of a trace element is",
+    "type": "objective",
+    "options": {
+      "A": "potassium",
+      "B": "calcium",
+      "C": "magnesium",
+      "D": "copper"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2020-26",
+    "year": 2020,
+    "number": 26,
+    "text": "Which of the following statements about a mixture of a protein-digesting enzyme and starch solution would be correct? The protein-digesting enzyme",
+    "type": "objective",
+    "options": {
+      "A": "has no effect on the starch solution",
+      "B": "leads to the production of amino acids",
+      "C": "leads to the production of glucose",
+      "D": "digests the starch"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2020-27",
+    "year": 2020,
+    "number": 27,
+    "text": "A mutualism type of relationship is different from a parasite relationship because in mutualism,",
+    "type": "objective",
+    "options": {
+      "A": "both organisms involved benefit",
+      "B": "none of the organisms benefits or harm each other",
+      "C": "both organisms harm each other",
+      "D": "only one of the organisms is harmed"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2020-28",
+    "year": 2020,
+    "number": 28,
+    "text": "What type of habitat is W?",
+    "type": "objective",
+    "options": {
+      "A": "Rain forest",
+      "B": "Pond",
+      "C": "Desert",
+      "D": "Ocean"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The table below shows the number of some organisms in habitats W and Y. Study it and answer questions 28 to 30."
+  },
+  {
+    "id": "biology-objective-2020-29",
+    "year": 2020,
+    "number": 29,
+    "text": "Which of the following statements about habitat W is correct? The",
+    "type": "objective",
+    "options": {
+      "A": "absence of lions and antelopes shows that the habitat is terrestrial",
+      "B": "presence of Tilapia and planktons shows that the habitat is not aquatic",
+      "C": "type of organism present indicate that the habitat is aquatic",
+      "D": "absence of grasses indicates that the habitat is terrestrial"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The table below shows the number of some organisms in habitats W and Y. Study it and answer questions 28 to 30."
+  },
+  {
+    "id": "biology-objective-2020-30",
+    "year": 2020,
+    "number": 30,
+    "text": "The number of lions and antelopes in habitat Y shows that the lion",
+    "type": "objective",
+    "options": {
+      "A": "is the prey while the antelope is the predator",
+      "B": "is the predator while the antelope is the prey",
+      "C": "and the antelope are preys to each other",
+      "D": "and the antelopes are predators"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The table below shows the number of some organisms in habitats W and Y. Study it and answer questions 28 to 30."
+  },
+  {
+    "id": "biology-objective-2020-31",
+    "year": 2020,
+    "number": 31,
+    "text": "A disadvantage of the abiotic factor measured by the instrument is that it",
+    "type": "objective",
+    "options": {
+      "A": "is an agent of pollination",
+      "B": "is necessary for germination",
+      "C": "leads to flooding when in excess",
+      "D": "is used for irrigation"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagram below is an illustration of an ecological instrument. Study it and answer questions 31 and 32.",
+    "image": "images/2020_p1_q31_32_rain_gauge.png"
+  },
+  {
+    "id": "biology-objective-2020-32",
+    "year": 2020,
+    "number": 32,
+    "text": "When the instrument is in use, it is usually",
+    "type": "objective",
+    "options": {
+      "A": "placed slightly above soil level",
+      "B": "placed on a table",
+      "C": "suspended in air",
+      "D": "suspended on moving water"
+    },
+    "correctAnswer": "A",
+    "answer": "A",
+    "passage": "The diagram below is an illustration of an ecological instrument. Study it and answer questions 31 and 32.",
+    "image": "images/2020_p1_q31_32_rain_gauge.png"
+  },
+  {
+    "id": "biology-objective-2020-33",
+    "year": 2020,
+    "number": 33,
+    "text": "Soil with the finest texture is",
+    "type": "objective",
+    "options": {
+      "A": "silt",
+      "B": "clay",
+      "C": "sand",
+      "D": "gravel"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2020-34",
+    "year": 2020,
+    "number": 34,
+    "text": "The position occupied by an organism in a food chain is the",
+    "type": "objective",
+    "options": {
+      "A": "energy level",
+      "B": "niche",
+      "C": "trophic level",
+      "D": "biomass"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2020-35",
+    "year": 2020,
+    "number": 35,
+    "text": "The depletion of the ozone layer will result in the earth surface receiving more",
+    "type": "objective",
+    "options": {
+      "A": "gamma rays",
+      "B": "infra-red rays",
+      "C": "ultraviolet rays",
+      "D": "X-rays"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2020-36",
+    "year": 2020,
+    "number": 36,
+    "text": "The insects whose activities are both beneficial and harmful to humans are",
+    "type": "objective",
+    "options": {
+      "A": "I and II",
+      "B": "II and III",
+      "C": "II and IV",
+      "D": "III and IV"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "Use the list of insects below to answer questions 36 and 37: I - Cotton stainer, II - Honeybee, III - Termite, IV - Weevil."
+  },
+  {
+    "id": "biology-objective-2020-37",
+    "year": 2020,
+    "number": 37,
+    "text": "Which of the insects destroys grains?",
+    "type": "objective",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "Use the list of insects below to answer questions 36 and 37: I - Cotton stainer, II - Honeybee, III - Termite, IV - Weevil."
+  },
+  {
+    "id": "biology-objective-2020-38",
+    "year": 2020,
+    "number": 38,
+    "text": "Conservation of natural resources does not",
+    "type": "objective",
+    "options": {
+      "A": "maintain a balanced ecosystem",
+      "B": "preserve the beauty of nature",
+      "C": "attract tourists",
+      "D": "threaten the survival of species"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2020-39",
+    "year": 2020,
+    "number": 39,
+    "text": "A company was prohibited from producing bags made from natural leopard skin. This is an attempt to conserve",
+    "type": "objective",
+    "options": {
+      "A": "land",
+      "B": "water",
+      "C": "wildlife",
+      "D": "minerals"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2020-40",
+    "year": 2020,
+    "number": 40,
+    "text": "Which of the following substances is not a conservable natural resource?",
+    "type": "objective",
+    "options": {
+      "A": "Mineral",
+      "B": "Air",
+      "C": "Soil",
+      "D": "Water"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2020-41",
+    "year": 2020,
+    "number": 41,
+    "text": "A child that can receive blood donation from anybody belongs to the blood group",
+    "type": "objective",
+    "options": {
+      "A": "O",
+      "B": "A",
+      "C": "B",
+      "D": "AB"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2020-42",
+    "year": 2020,
+    "number": 42,
+    "text": "Variation which exhibits a wide range from one extreme to the other is",
+    "type": "objective",
+    "options": {
+      "A": "phenotypic variation",
+      "B": "discontinuous variation",
+      "C": "continuous variation",
+      "D": "genotypic variation"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2020-43",
+    "year": 2020,
+    "number": 43,
+    "text": "Measurements of height and weight of students in a class show",
+    "type": "objective",
+    "options": {
+      "A": "discontinuous variation",
+      "B": "continuous variation",
+      "C": "shortness is more prevalent",
+      "D": "fatness is less prevalent"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2020-44",
+    "year": 2020,
+    "number": 44,
+    "text": "Which of the following statements about chromosomes is correct?",
+    "type": "objective",
+    "options": {
+      "A": "All the chromosomes of a species are the same in shape",
+      "B": "The number present in a species is constant",
+      "C": "They are neatly arranged in the cytoplasm",
+      "D": "They bear ribosomes on their outer membranes"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2020-45",
+    "year": 2020,
+    "number": 45,
+    "text": "Which of the following diseases can be inherited?",
+    "type": "objective",
+    "options": {
+      "A": "Pneumonia",
+      "B": "Whooping cough",
+      "C": "Sickle cell anaemia",
+      "D": "Malaria"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2020-46",
+    "year": 2020,
+    "number": 46,
+    "text": "If the F1 generation are plants with high yield and resistance, the genotype of the F1 generation plants would be",
+    "type": "objective",
+    "options": {
+      "A": "YYRR",
+      "B": "YyRr",
+      "C": "yyRr",
+      "D": "yyrr"
+    },
+    "correctAnswer": "A",
+    "answer": "A",
+    "passage": "The diagram below is an illustration of a cross between plant A and B of the same species. Study it and answer questions 46 and 47.",
+    "image": "images/2020_p1_q46_47_cross.png"
+  },
+  {
+    "id": "biology-objective-2020-47",
+    "year": 2020,
+    "number": 47,
+    "text": "The process that gave rise to the F1 generation is",
+    "type": "objective",
+    "options": {
+      "A": "self fertilization",
+      "B": "cross fertilization",
+      "C": "out-breeding",
+      "D": "test cross"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram below is an illustration of a cross between plant A and B of the same species. Study it and answer questions 46 and 47.",
+    "image": "images/2020_p1_q46_47_cross.png"
+  },
+  {
+    "id": "biology-objective-2020-48",
+    "year": 2020,
+    "number": 48,
+    "text": "Replication of DNA molecules is catalysed by an enzyme called",
+    "type": "objective",
+    "options": {
+      "A": "polymerase",
+      "B": "ptyalin",
+      "C": "pepsin",
+      "D": "amylase"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2020-49",
+    "year": 2020,
+    "number": 49,
+    "text": "Who proposed the theory of evolution by natural selection?",
+    "type": "objective",
+    "options": {
+      "A": "Darwin",
+      "B": "Lamarck",
+      "C": "Aristotle",
+      "D": "Linnaeus"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2021-1",
+    "year": 2021,
+    "number": 1,
+    "text": "Which of the following organelles is common to both plant and animal cells?",
+    "type": "objective",
+    "options": {
+      "A": "Cellulose cell wall",
+      "B": "Chlorophyll",
+      "C": "Cell membrane",
+      "D": "Large vacuole"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2021-2",
+    "year": 2021,
+    "number": 2,
+    "text": "The sections in X and Y respectively, are",
+    "type": "objective",
+    "options": {
+      "A": "longitudinal and transverse",
+      "B": "transverse and longitudinal",
+      "C": "cross and transverse",
+      "D": "transverse and cross"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagrams below are illustrations of different sections of a particular fruit. Study them and answer questions 2 and 3.",
+    "image": "images/2021_p1_q02_03_fruit_sections.png"
+  },
+  {
+    "id": "biology-objective-2021-3",
+    "year": 2021,
+    "number": 3,
+    "text": "The fruit that has the illustrated sections is a",
+    "type": "objective",
+    "options": {
+      "A": "hesperidium",
+      "B": "capsule",
+      "C": "drupe",
+      "D": "cypsela"
+    },
+    "correctAnswer": "A",
+    "answer": "A",
+    "passage": "The diagrams below are illustrations of different sections of a particular fruit. Study them and answer questions 2 and 3.",
+    "image": "images/2021_p1_q02_03_fruit_sections.png"
+  },
+  {
+    "id": "biology-objective-2021-4",
+    "year": 2021,
+    "number": 4,
+    "text": "The structure labelled I is associated with",
+    "type": "objective",
+    "options": {
+      "A": "sexual reproduction",
+      "B": "asexual reproduction",
+      "C": "bud formation",
+      "D": "gamete formation"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram below is an illustration of a fungus. Study it and answer questions 4 to 6.",
+    "image": "images/2021_p1_q04_06_fungus.png"
+  },
+  {
+    "id": "biology-objective-2021-5",
+    "year": 2021,
+    "number": 5,
+    "text": "The structure labelled II is the",
+    "type": "objective",
+    "options": {
+      "A": "spore",
+      "B": "stolon",
+      "C": "columella",
+      "D": "sporangium"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagram below is an illustration of a fungus. Study it and answer questions 4 to 6.",
+    "image": "images/2021_p1_q04_06_fungus.png"
+  },
+  {
+    "id": "biology-objective-2021-6",
+    "year": 2021,
+    "number": 6,
+    "text": "Which of the following statements about the structure labelled III is correct? It",
+    "type": "objective",
+    "options": {
+      "A": "secretes digestive enzymes into the substrate",
+      "B": "absorbs mineral salts from the soil",
+      "C": "forms the root hairs of the organism",
+      "D": "develops into stolon"
+    },
+    "correctAnswer": "A",
+    "answer": "A",
+    "passage": "The diagram below is an illustration of a fungus. Study it and answer questions 4 to 6.",
+    "image": "images/2021_p1_q04_06_fungus.png"
+  },
+  {
+    "id": "biology-objective-2021-7",
+    "year": 2021,
+    "number": 7,
+    "text": "The level of organization of the organism is",
+    "type": "objective",
+    "options": {
+      "A": "tissue",
+      "B": "cell",
+      "C": "organ",
+      "D": "system"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram below is an illustration of a living organism. Study it and answer questions 7 and 8.",
+    "image": "images/2021_p1_q07_08_organism.png"
+  },
+  {
+    "id": "biology-objective-2021-8",
+    "year": 2021,
+    "number": 8,
+    "text": "The organism belongs to the Phylum",
+    "type": "objective",
+    "options": {
+      "A": "Rhizopoda",
+      "B": "Ciliophora",
+      "C": "Euglenophyta",
+      "D": "Rhodophyta"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagram below is an illustration of a living organism. Study it and answer questions 7 and 8.",
+    "image": "images/2021_p1_q07_08_organism.png"
+  },
+  {
+    "id": "biology-objective-2021-9",
+    "year": 2021,
+    "number": 9,
+    "text": "A plant cell placed in a solution with a higher water potential will",
+    "type": "objective",
+    "options": {
+      "A": "expand and then shrink",
+      "B": "enlarge and become turgid",
+      "C": "expand and then burst",
+      "D": "decrease in size and become flaccid"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2021-10",
+    "year": 2021,
+    "number": 10,
+    "text": "Offspring formed by sexual reproduction exhibit more variation than those formed by asexual reproduction because",
+    "type": "objective",
+    "options": {
+      "A": "greater amount of DNA is involved in sexual reproduction",
+      "B": "gametes of parents have different genetic composition",
+      "C": "genetic materials come from parents of two different species",
+      "D": "sexual reproduction is a lengthy process"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2021-11",
+    "year": 2021,
+    "number": 11,
+    "text": "Radius and ulna are bones of the",
+    "type": "objective",
+    "options": {
+      "A": "pectoral girdle",
+      "B": "upper arm",
+      "C": "pelvic girdle",
+      "D": "lower arm"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2021-12",
+    "year": 2021,
+    "number": 12,
+    "text": "The blood vessel which carries blood from the alimentary canal to the liver is the",
+    "type": "objective",
+    "options": {
+      "A": "hepatic artery",
+      "B": "hepatic vein",
+      "C": "hepatic portal vein",
+      "D": "mesenteric artery"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2021-13",
+    "year": 2021,
+    "number": 13,
+    "text": "Which of the labelled parts is the cortex?",
+    "type": "objective",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "The diagram below is an illustration of the longitudinal section of a mammalian organ. Study it and answer questions 13 and 14.",
+    "image": "images/2021_p1_q13_14_kidney.png"
+  },
+  {
+    "id": "biology-objective-2021-14",
+    "year": 2021,
+    "number": 14,
+    "text": "What is the main function of the organ?",
+    "type": "objective",
+    "options": {
+      "A": "Excretion",
+      "B": "Respiration",
+      "C": "Reproduction",
+      "D": "Locomotion"
+    },
+    "correctAnswer": "A",
+    "answer": "A",
+    "passage": "The diagram below is an illustration of the longitudinal section of a mammalian organ. Study it and answer questions 13 and 14.",
+    "image": "images/2021_p1_q13_14_kidney.png"
+  },
+  {
+    "id": "biology-objective-2021-15",
+    "year": 2021,
+    "number": 15,
+    "text": "Detoxification of urea takes place in the",
+    "type": "objective",
+    "options": {
+      "A": "pancreas",
+      "B": "heart",
+      "C": "liver",
+      "D": "testes"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2021-16",
+    "year": 2021,
+    "number": 16,
+    "text": "Which of the following hormones is suddenly secreted into the bloodstream of a frightened person?",
+    "type": "objective",
+    "options": {
+      "A": "Insulin",
+      "B": "Adrenaline",
+      "C": "Thyroxine",
+      "D": "Parathromone"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2021-17",
+    "year": 2021,
+    "number": 17,
+    "text": "The temperature control centre in mammals is located in the",
+    "type": "objective",
+    "options": {
+      "A": "skin",
+      "B": "hypothalamus",
+      "C": "pituitary gland",
+      "D": "adrenal gland"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2021-18",
+    "year": 2021,
+    "number": 18,
+    "text": "The eye defect illustrated in the diagram is",
+    "type": "objective",
+    "options": {
+      "A": "hypermetropia",
+      "B": "astigmatism",
+      "C": "presbyopia",
+      "D": "myopia"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "The diagram below is an illustration of a type of eye defect in humans. Study it and answer questions 18 and 19.",
+    "image": "images/2021_p1_q18_19_eye.png"
+  },
+  {
+    "id": "biology-objective-2021-19",
+    "year": 2021,
+    "number": 19,
+    "text": "The eye defect can be corrected by the use of",
+    "type": "objective",
+    "options": {
+      "A": "convex lens",
+      "B": "concave lens",
+      "C": "bifocal lens",
+      "D": "cylindrical lens"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram below is an illustration of a type of eye defect in humans. Study it and answer questions 18 and 19.",
+    "image": "images/2021_p1_q18_19_eye.png"
+  },
+  {
+    "id": "biology-objective-2021-20",
+    "year": 2021,
+    "number": 20,
+    "text": "How many gametes are produced in the pollen grain of a flowering plant before fertilization?",
+    "type": "objective",
+    "options": {
+      "A": "One",
+      "B": "Two",
+      "C": "Three",
+      "D": "Four"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2021-21",
+    "year": 2021,
+    "number": 21,
+    "text": "Which of the following organisms does not undergo incomplete metamorphosis?",
+    "type": "objective",
+    "options": {
+      "A": "Locust",
+      "B": "Grasshopper",
+      "C": "Butterfly",
+      "D": "Cockroach"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2021-22",
+    "year": 2021,
+    "number": 22,
+    "text": "An enzyme reaction may begin to decline when",
+    "type": "objective",
+    "options": {
+      "A": "the optimum temperature is attained",
+      "B": "the pH of the medium is altered",
+      "C": "there is an increase in substrate concentration",
+      "D": "the atmospheric pressure is altered"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2021-23",
+    "year": 2021,
+    "number": 23,
+    "text": "What precaution should have been taken to prevent the solution from turning green?",
+    "type": "objective",
+    "options": {
+      "A": "Use a non-green plant for the experiment",
+      "B": "Aerate the solution daily",
+      "C": "Cover the culture vessel with opaque paper",
+      "D": "Keep cotton wool around the seedling to make it dry"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagram below is an illustration of the growth of a plant in a water culture. After a few days, the solution turned green and the plant died. Use it to answer questions 23 and 24.",
+    "image": "images/2021_p1_q23_24_water_culture.png"
+  },
+  {
+    "id": "biology-objective-2021-24",
+    "year": 2021,
+    "number": 24,
+    "text": "The death of the plant was likely caused by",
+    "type": "objective",
+    "options": {
+      "A": "excess supply of nutrients to the plant",
+      "B": "inadequate supply of water to the plant",
+      "C": "algal growth in the solution that used up the nutrient",
+      "D": "inability of the plant to make food due to lack of sunlight"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagram below is an illustration of the growth of a plant in a water culture. After a few days, the solution turned green and the plant died. Use it to answer questions 23 and 24.",
+    "image": "images/2021_p1_q23_24_water_culture.png"
+  },
+  {
+    "id": "biology-objective-2021-25",
+    "year": 2021,
+    "number": 25,
+    "text": "Which of the following factors is not necessary for photosynthesis?",
+    "type": "objective",
+    "options": {
+      "A": "Water",
+      "B": "Carbon(IV)oxide",
+      "C": "Wind",
+      "D": "Sunlight"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2021-26",
+    "year": 2021,
+    "number": 26,
+    "text": "Autotrophic nutrition is a process whereby an organism obtains food",
+    "type": "objective",
+    "options": {
+      "A": "by utilizing its stored energy",
+      "B": "by synthesizing simple substances using energy",
+      "C": "from other organisms in exchange for some products",
+      "D": "in a synthesized form, from other living organisms"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2021-27",
+    "year": 2021,
+    "number": 27,
+    "text": "The process that takes place at the light stage of photosynthesis is",
+    "type": "objective",
+    "options": {
+      "A": "splitting of water molecules to form hydrogen ions",
+      "B": "reduction of carbon (IV) oxide to form carbohydrate",
+      "C": "formation of two molecules of phosphoglyceric acid",
+      "D": "breaking down of ATP molecules to produce energy"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2021-28",
+    "year": 2021,
+    "number": 28,
+    "text": "The diagram below is an illustration of the foot of an animal. The adaptation of this type of foot is that it is",
+    "type": "objective",
+    "options": {
+      "A": "used as a bait to catch fish in water",
+      "B": "used as a paddle for swimming",
+      "C": "effective in scratching the soil for food",
+      "D": "used for killing prey in water"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "image": "images/2021_p1_q28_foot.png"
+  },
+  {
+    "id": "biology-objective-2021-29",
+    "year": 2021,
+    "number": 29,
+    "text": "The following organisms are examples of carnivorous plants except",
+    "type": "objective",
+    "options": {
+      "A": "Gloriosa",
+      "B": "Venus flytrap",
+      "C": "Pitcher plant",
+      "D": "Ultricularia"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2021-30",
+    "year": 2021,
+    "number": 30,
+    "text": "Plants and animals of an ecosystem make up a",
+    "type": "objective",
+    "options": {
+      "A": "habitat",
+      "B": "succession",
+      "C": "community",
+      "D": "population"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2021-31",
+    "year": 2021,
+    "number": 31,
+    "text": "Rabbits cannot survive in an aquatic habitat because they have",
+    "type": "objective",
+    "options": {
+      "A": "no scales",
+      "B": "no gills",
+      "C": "fore limbs",
+      "D": "lateral line"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2021-32",
+    "year": 2021,
+    "number": 32,
+    "text": "The illustration below is a food chain: Grass → grasshopper → domestic fowl → hawk. What would happen if the population of domestic fowl decreases? The population of",
+    "type": "objective",
+    "options": {
+      "A": "grasshoppers would decrease",
+      "B": "hawks would increase",
+      "C": "grasshoppers would increase",
+      "D": "grasses available to grasshoppers would increase"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2021-33",
+    "year": 2021,
+    "number": 33,
+    "text": "Which of the following features is a characteristic of aquatic plants? Possession of",
+    "type": "objective",
+    "options": {
+      "A": "multiple epidermis",
+      "B": "heavily lignified tissue",
+      "C": "finely divided leaves",
+      "D": "succulent stem"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2021-34",
+    "year": 2021,
+    "number": 34,
+    "text": "An association between living organisms in which one organism lives on and feeds at the expense of the other organism is known as",
+    "type": "objective",
+    "options": {
+      "A": "mutualism",
+      "B": "commensalism",
+      "C": "parasitism",
+      "D": "predation"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2021-35",
+    "year": 2021,
+    "number": 35,
+    "text": "When a large number of organisms share limited resources, the result is",
+    "type": "objective",
+    "options": {
+      "A": "mutualism",
+      "B": "extinction",
+      "C": "commensalism",
+      "D": "competition"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2021-36",
+    "year": 2021,
+    "number": 36,
+    "text": "Which of the following behaviours is correctly matched with the corresponding diseases?",
+    "type": "objective",
+    "options": {
+      "A": "Smoking cigarette: liver cirrhosis, lung cancer, AIDS",
+      "B": "Having multiple sexual partners: liver cirrhosis, syphilis, AIDS",
+      "C": "Living near dirty gutter: lung cancer, syphilis, river blindness",
+      "D": "Eating uncooked meat: dysentery, cholera, food poisoning"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2021-37",
+    "year": 2021,
+    "number": 37,
+    "text": "Endangered species are organisms that are",
+    "type": "objective",
+    "options": {
+      "A": "likely to migrate to other favourable lands",
+      "B": "likely to disappear from the surface of the earth",
+      "C": "reproducing profusely in an area",
+      "D": "dangerous to humans and attacking other animals"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2021-38",
+    "year": 2021,
+    "number": 38,
+    "text": "Which of the following practices is a wildlife conservation method?",
+    "type": "objective",
+    "options": {
+      "A": "Use of cover crops",
+      "B": "Crop rotation",
+      "C": "Mulching",
+      "D": "Discouraging poaching"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2021-39",
+    "year": 2021,
+    "number": 39,
+    "text": "Which of the following resources cannot be conserved?",
+    "type": "objective",
+    "options": {
+      "A": "Forest",
+      "B": "Water",
+      "C": "Soil",
+      "D": "Garbage"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2021-40",
+    "year": 2021,
+    "number": 40,
+    "text": "The types of comb show",
+    "type": "objective",
+    "options": {
+      "A": "variation",
+      "B": "inheritance",
+      "C": "cell theory",
+      "D": "courtship behaviour"
+    },
+    "correctAnswer": "A",
+    "answer": "A",
+    "passage": "The diagrams below are illustrations of types of comb found in domestic fowl. Study them and answer questions 40 to 41.",
+    "image": "images/2021_p1_q40_41_combs.png"
+  },
+  {
+    "id": "biology-objective-2021-41",
+    "year": 2021,
+    "number": 41,
+    "text": "Which factor is most likely responsible for the various types of comb?",
+    "type": "objective",
+    "options": {
+      "A": "Environment",
+      "B": "Genetics",
+      "C": "Physiology",
+      "D": "Morphology"
+    },
+    "correctAnswer": "A",
+    "answer": "A",
+    "passage": "The diagrams below are illustrations of types of comb found in domestic fowl. Study them and answer questions 40 to 41.",
+    "image": "images/2021_p1_q40_41_combs.png"
+  },
+  {
+    "id": "biology-objective-2021-42",
+    "year": 2021,
+    "number": 42,
+    "text": "Which of the following statements about mitosis is not correct?",
+    "type": "objective",
+    "options": {
+      "A": "Chiasmata are not formed",
+      "B": "Bi-valents are not formed",
+      "C": "It does not lead to variation",
+      "D": "Four daughter cells are produced"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2021-43",
+    "year": 2021,
+    "number": 43,
+    "text": "A mixture of blood with antigen A and blood containing antibody a will",
+    "type": "objective",
+    "options": {
+      "A": "lead to agglutination",
+      "B": "facilitate dissolution of clot",
+      "C": "have no effect on blood composition",
+      "D": "change the blood group"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2021-44",
+    "year": 2021,
+    "number": 44,
+    "text": "Plants suitable for experiments in genetics must not",
+    "type": "objective",
+    "options": {
+      "A": "produce numerous seeds within a short time",
+      "B": "have a small number of chromosomes",
+      "C": "have a relatively short life cycle",
+      "D": "produce one generation in a long period"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2021-45",
+    "year": 2021,
+    "number": 45,
+    "text": "Which of the following statements about sickle cell anaemia is correct?",
+    "type": "objective",
+    "options": {
+      "A": "It is caused by sex-linked genes",
+      "B": "It is more common in males than in females",
+      "C": "Two sickle cell carrier parent may have a sickling child",
+      "D": "It is caused by recessive genes"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2021-46",
+    "year": 2021,
+    "number": 46,
+    "text": "In humans, pointed eyebrows (B) is a dominant trait over smooth eyebrows (b). A student and the mother have smooth eyebrows while the father has pointed eyebrows. What is the genotype of the father?",
+    "type": "objective",
+    "options": {
+      "A": "BB",
+      "B": "Bb",
+      "C": "bb",
+      "D": "BBbb"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2021-47",
+    "year": 2021,
+    "number": 47,
+    "text": "A woman with Rhesus negative blood group was advised not to marry a man with Rhesus positive blood group because",
+    "type": "objective",
+    "options": {
+      "A": "it will hinder her from having blood transfusion from her husband",
+      "B": "it will result in sickness and probably death of the offspring",
+      "C": "her children may all resemble her husband",
+      "D": "it may affect her childbearing ability"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2021-48",
+    "year": 2021,
+    "number": 48,
+    "text": "Which of the following organisms exhibits division of labour?",
+    "type": "objective",
+    "options": {
+      "A": "Butterfly",
+      "B": "Cockroach",
+      "C": "Termite",
+      "D": "Housefly"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2021-49",
+    "year": 2021,
+    "number": 49,
+    "text": "Natural selection arises as a result of",
+    "type": "objective",
+    "options": {
+      "A": "gene mutation",
+      "B": "change of habitat",
+      "C": "reduction in population",
+      "D": "climate change"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2021-50",
+    "year": 2021,
+    "number": 50,
+    "text": "Which of the following statements is not Lamarck's postulate on evolution?",
+    "type": "objective",
+    "options": {
+      "A": "Great changes in the environment result in corresponding changes in species",
+      "B": "Frequently used organs become well developed while the ones not used become vestigial",
+      "C": "Well developed acquired characters are inheritable",
+      "D": "Survivors in a competitive community must have inherited useful traits"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2024-1",
+    "year": 2024,
+    "number": 1,
+    "text": "Which of the following organisms contains chlorophyll in its cells?",
+    "type": "objective",
+    "options": {
+      "A": "Caterpillar",
+      "B": "Paramecium",
+      "C": "Euglena",
+      "D": "Grasshopper"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2024-2",
+    "year": 2024,
+    "number": 2,
+    "text": "Species are groups of organisms that",
+    "type": "objective",
+    "options": {
+      "A": "are of different origins and are always found together",
+      "B": "are of common origin but cannot interbreed freely",
+      "C": "have similar features and can interbreed freely",
+      "D": "resemble each other and occupy different niches"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2024-3",
+    "year": 2024,
+    "number": 3,
+    "text": "A plant with short, vertical underground stem is a",
+    "type": "objective",
+    "options": {
+      "A": "bulb",
+      "B": "corm",
+      "C": "rhizome",
+      "D": "tuber"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2024-4",
+    "year": 2024,
+    "number": 4,
+    "text": "The type of reproduction illustrated is",
+    "type": "objective",
+    "options": {
+      "A": "budding",
+      "B": "binary fission",
+      "C": "grafting",
+      "D": "vegetative propagation"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram below is an illustration of a reproductive process in an organism. Study it and answer questions 4 and 5.",
+    "image": "images/2024_q04_05_binary_fission.png"
+  },
+  {
+    "id": "biology-objective-2024-5",
+    "year": 2024,
+    "number": 5,
+    "text": "The illustrated organism is capable of reproducing by",
+    "type": "objective",
+    "options": {
+      "A": "sexual means only",
+      "B": "asexual means only",
+      "C": "vegetative propagation only",
+      "D": "sexual and asexual means"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram below is an illustration of a reproductive process in an organism. Study it and answer questions 4 and 5.",
+    "image": "images/2024_q04_05_binary_fission.png"
+  },
+  {
+    "id": "biology-objective-2024-6",
+    "year": 2024,
+    "number": 6,
+    "text": "Which of the following organisms consists of unicellular cells joined to form a filament?",
+    "type": "objective",
+    "options": {
+      "A": "Amoeba",
+      "B": "Spirogyra",
+      "C": "Euglena",
+      "D": "Clamydomonas"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2024-7",
+    "year": 2024,
+    "number": 7,
+    "text": "The structure in the cell that controls the movement of substances in and out of the cell is the",
+    "type": "objective",
+    "options": {
+      "A": "cytoplasmic membrane",
+      "B": "nuclear membrane",
+      "C": "protoplasm",
+      "D": "endoplasm"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2024-8",
+    "year": 2024,
+    "number": 8,
+    "text": "The bursting of a red blood cell placed in a hypotonic solution is called",
+    "type": "objective",
+    "options": {
+      "A": "crenation",
+      "B": "haemolysis",
+      "C": "plasmolysis",
+      "D": "cytolysis"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2024-9",
+    "year": 2024,
+    "number": 9,
+    "text": "The function of the root hair in plants is to",
+    "type": "objective",
+    "options": {
+      "A": "absorb soil water by the process of osmosis",
+      "B": "excrete water and mineral salts by simple diffusion",
+      "C": "purify the soil for the plant",
+      "D": "translocate manufactured food"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2024-10",
+    "year": 2024,
+    "number": 10,
+    "text": "If a germinating seed is attached horizontally to a revolving klinostat, what would be the effect on the seedling after three days? The",
+    "type": "objective",
+    "options": {
+      "A": "plumule will curve vertically upward while the radicle will not show any curvature",
+      "B": "radicle will curve towards the ground while the plumule will not show any curvature",
+      "C": "plumule and radicle will not show any curvature",
+      "D": "plumule will curve vertically upwards while the radicle will curve towards the ground"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2024-11",
+    "year": 2024,
+    "number": 11,
+    "text": "The lumber vertebra differs from the thoracic vertebra because it possesses a",
+    "type": "objective",
+    "options": {
+      "A": "longer neural spine",
+      "B": "wider neural canal",
+      "C": "thicker centrum",
+      "D": "shorter transverse process"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2024-12",
+    "year": 2024,
+    "number": 12,
+    "text": "Which of the following blood vessels carries oxygenated blood into the heart?",
+    "type": "objective",
+    "options": {
+      "A": "Pulmonary artery",
+      "B": "Anterior vena cava",
+      "C": "Pulmonary vein",
+      "D": "Posterior vena cava"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2024-14",
+    "year": 2024,
+    "number": 14,
+    "text": "The structure that contain grey matter and white matter are found in the",
+    "type": "objective",
+    "options": {
+      "A": "reproductive system",
+      "B": "nervous system",
+      "C": "respiratory system",
+      "D": "digestive system"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2024-15",
+    "year": 2024,
+    "number": 15,
+    "text": "The part that protects the organ is labelled",
+    "type": "objective",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram beside is an illustration of a sense organ in humans. Study it and answer questions 15 and 16.",
+    "image": "images/2024_q15_16_eye.png"
+  },
+  {
+    "id": "biology-objective-2024-16",
+    "year": 2024,
+    "number": 16,
+    "text": "The part labelled III is the",
+    "type": "objective",
+    "options": {
+      "A": "iris",
+      "B": "pupil",
+      "C": "sclera",
+      "D": "cornea"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram beside is an illustration of a sense organ in humans. Study it and answer questions 15 and 16.",
+    "image": "images/2024_q15_16_eye.png"
+  },
+  {
+    "id": "biology-objective-2024-17",
+    "year": 2024,
+    "number": 17,
+    "text": "The types of pollination illustrated as I, II and III, respectively are",
+    "type": "objective",
+    "options": {
+      "A": "cross, self and cross",
+      "B": "self, self and cross",
+      "C": "self, cross and self",
+      "D": "self, cross and cross"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram below is an illustration of two plants P and Q. Arrows I, II and III illustrate the transfer of pollen grains among flowers of plants P and Q. Study it and answer questions 17 and 18.",
+    "image": "images/2024_q17_18_pollination.png"
+  },
+  {
+    "id": "biology-objective-2024-18",
+    "year": 2024,
+    "number": 18,
+    "text": "The condition necessary for reproduction to occur between plants P and Q after pollination is that plants P and Q should be",
+    "type": "objective",
+    "options": {
+      "A": "of the same species",
+      "B": "brightly coloured",
+      "C": "well scented",
+      "D": "of different species"
+    },
+    "correctAnswer": "A",
+    "answer": "A",
+    "passage": "The diagram below is an illustration of two plants P and Q. Arrows I, II and III illustrate the transfer of pollen grains among flowers of plants P and Q. Study it and answer questions 17 and 18.",
+    "image": "images/2024_q17_18_pollination.png"
+  },
+  {
+    "id": "biology-objective-2024-19",
+    "year": 2024,
+    "number": 19,
+    "text": "The agent of dispersal of the fruit is",
+    "type": "objective",
+    "options": {
+      "A": "animal",
+      "B": "explosive mechanism",
+      "C": "water",
+      "D": "wind"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "The diagram beside illustrates a dry dehiscent fruit. Use it to answer questions 19 and 20.",
+    "image": "images/2024_q19_20_dry_fruit.png"
+  },
+  {
+    "id": "biology-objective-2024-21",
+    "year": 2024,
+    "number": 21,
+    "text": "Which of the following events does not occur in the light reaction stage of photosynthesis?",
+    "type": "objective",
+    "options": {
+      "A": "Chlorophyll absorbs sunlight",
+      "B": "Carbon(IV) oxide combines with hydrogen",
+      "C": "Photolysis of water occurs",
+      "D": "Hydroxyl ions are produced"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2024-22",
+    "year": 2024,
+    "number": 22,
+    "text": "The rate of photosynthesis decreases in a wilted herbaceous plant because the",
+    "type": "objective",
+    "options": {
+      "A": "enzymes in the leaf were denatured",
+      "B": "chlorophyll in the leaves was not broken down",
+      "C": "amount of light reaching the plant was reduced",
+      "D": "amount of carbon dioxide entering the leaf decreased"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2024-23",
+    "year": 2024,
+    "number": 23,
+    "text": "The element required for chlorophyll formation in plants is",
+    "type": "objective",
+    "options": {
+      "A": "iron",
+      "B": "calcium",
+      "C": "phosphorus",
+      "D": "sulphur"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2024-25",
+    "year": 2024,
+    "number": 25,
+    "text": "Which of the following food substances within the body would give a negative reaction with Benedict's reagent?",
+    "type": "objective",
+    "options": {
+      "A": "Fructose",
+      "B": "Glucose",
+      "C": "Galactose",
+      "D": "Sucrose"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2024-26",
+    "year": 2024,
+    "number": 26,
+    "text": "Sunlight is the major source of",
+    "type": "objective",
+    "options": {
+      "A": "vitamin D",
+      "B": "vitamin C",
+      "C": "vitamin B",
+      "D": "vitamin A"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2024-27",
+    "year": 2024,
+    "number": 27,
+    "text": "Discouraging the use of poison to kill fish in a large water body is a way of",
+    "type": "objective",
+    "options": {
+      "A": "impoverishing the people",
+      "B": "conserving the fish species",
+      "C": "allowing the fittest organism to survive",
+      "D": "making the fish adapt to their environment"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2024-28",
+    "year": 2024,
+    "number": 28,
+    "text": "The pathway through which nutrients are replenished and circulated in an ecosystem is called a",
+    "type": "objective",
+    "options": {
+      "A": "cycle",
+      "B": "pyramid of energy",
+      "C": "pyramid of numbers",
+      "D": "food chain"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2024-29",
+    "year": 2024,
+    "number": 29,
+    "text": "Which of the following statements is not correct about the food chain? The number of",
+    "type": "objective",
+    "options": {
+      "A": "grasses eaten by grasshoppers is greater than the number of grasshoppers",
+      "B": "grasses eaten by grasshoppers is fewer than the number of grasshoppers",
+      "C": "grasshoppers eaten by lizards is greater than the number of lizards",
+      "D": "lizards eaten by hawks is greater than the number of hawks"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The illustration below is a food chain. Study it and answer questions 29 and 30. Grasses -> Grasshopper -> Lizards -> Hawks"
+  },
+  {
+    "id": "biology-objective-2024-30",
+    "year": 2024,
+    "number": 30,
+    "text": "If the individual species of organisms in the food chain are counted and arranged as a pyramid, the result would be a pyramid of",
+    "type": "objective",
+    "options": {
+      "A": "numbers",
+      "B": "energy",
+      "C": "biomass",
+      "D": "biomes"
+    },
+    "correctAnswer": "A",
+    "answer": "A",
+    "passage": "The illustration below is a food chain. Study it and answer questions 29 and 30. Grasses -> Grasshopper -> Lizards -> Hawks"
+  },
+  {
+    "id": "biology-objective-2024-31",
+    "year": 2024,
+    "number": 31,
+    "text": "Which of the following gases is released during the decomposition of organic matter?",
+    "type": "objective",
+    "options": {
+      "A": "Carbon(II) oxide",
+      "B": "Sulphur(IV) oxide",
+      "C": "Hydrogen sulphide",
+      "D": "Nitrous oxide"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2024-32",
+    "year": 2024,
+    "number": 32,
+    "text": "The structure labelled I are for",
+    "type": "objective",
+    "options": {
+      "A": "camouflage",
+      "B": "chemical offence",
+      "C": "physical defence",
+      "D": "mimicry"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagram beside are illustrations of organisms from different habitats. Study them and answer questions 32 and 33.",
+    "image": "images/2024_q32_33_organisms.png"
+  },
+  {
+    "id": "biology-objective-2024-33",
+    "year": 2024,
+    "number": 33,
+    "text": "Habitats of the organisms respectively, are",
+    "type": "objective",
+    "options": {
+      "A": "river and stream",
+      "B": "rainforest and stream",
+      "C": "pond and leaf litter",
+      "D": "garden and desert"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "The diagram beside are illustrations of organisms from different habitats. Study them and answer questions 32 and 33.",
+    "image": "images/2024_q32_33_organisms.png"
+  },
+  {
+    "id": "biology-objective-2024-34",
+    "year": 2024,
+    "number": 34,
+    "text": "An environment problem caused by Sulphur(IV) oxide is",
+    "type": "objective",
+    "options": {
+      "A": "acid rain",
+      "B": "deforestation",
+      "C": "global warming",
+      "D": "erosion"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2024-35",
+    "year": 2024,
+    "number": 35,
+    "text": "The phenomenon by which a farmland that is left to fallow for several years develops into a forest is called",
+    "type": "objective",
+    "options": {
+      "A": "succession",
+      "B": "afforestation",
+      "C": "population",
+      "D": "colonization"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2024-36",
+    "year": 2024,
+    "number": 36,
+    "text": "A farmer planted many seeds on a small piece of land. The plants that germinated are as shown below. Which of the following effects would not be observed among the population of the plants?",
+    "type": "objective",
+    "options": {
+      "A": "Rise in disease condition",
+      "B": "Death",
+      "C": "Mutualistic relationship",
+      "D": "Competition"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "image": "images/2024_q36_seedlings.png"
+  },
+  {
+    "id": "biology-objective-2024-37",
+    "year": 2024,
+    "number": 37,
+    "text": "The source of energy that is mostly used in the community is",
+    "type": "objective",
+    "options": {
+      "A": "solar",
+      "B": "kerosene",
+      "C": "coal",
+      "D": "wind"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The bar chart below shows the data of sources of energy used for cooking in a community. Study it and answer questions 37 and 38.",
+    "image": "images/2024_q37_38_energy_bar_chart.png"
+  },
+  {
+    "id": "biology-objective-2024-38",
+    "year": 2024,
+    "number": 38,
+    "text": "The two sources of energy that would mostly lead to pollution in the community are",
+    "type": "objective",
+    "options": {
+      "A": "solar and kerosene",
+      "B": "coal and wind",
+      "C": "kerosene and coal",
+      "D": "solar and wind"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The bar chart below shows the data of sources of energy used for cooking in a community. Study it and answer questions 37 and 38.",
+    "image": "images/2024_q37_38_energy_bar_chart.png"
+  },
+  {
+    "id": "biology-objective-2024-39",
+    "year": 2024,
+    "number": 39,
+    "text": "An individual found a strange bird that is tagged as an endangered specie. What should the individual do?",
+    "type": "objective",
+    "options": {
+      "A": "Kill it",
+      "B": "Take it to an aquatic environment",
+      "C": "Return it to its natural habitat",
+      "D": "Sell it at a very high price"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2024-41",
+    "year": 2024,
+    "number": 41,
+    "text": "Which of the following statements is correct about the ABO blood group system?",
+    "type": "objective",
+    "options": {
+      "A": "Antigens are located on the surface of white blood cells",
+      "B": "Antibodies are located in the blood plasma",
+      "C": "Antibodies are located on the surface of red blood cells",
+      "D": "Antigens are located in the blood plasma"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2024-42",
+    "year": 2024,
+    "number": 42,
+    "text": "A woman with blood group A gives birth to a child with blood group O. Which of the following blood groups cannot belong to the father?",
+    "type": "objective",
+    "options": {
+      "A": "B",
+      "B": "A",
+      "C": "AB",
+      "D": "O"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2024-43",
+    "year": 2024,
+    "number": 43,
+    "text": "Gametes I, II, III and IV, respectively are",
+    "type": "objective",
+    "options": {
+      "A": "T, T, T and t",
+      "B": "T, t, t and t",
+      "C": "T, T, t and t",
+      "D": "T, t, T and t"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram beside is an illustration of the genetic cross between two parents. The parental gametes I, II, III and IV gave rise to the offspring below. Study and answer questions 43 and 44.",
+    "image": "images/2024_q43_44_genetic_cross.png"
+  },
+  {
+    "id": "biology-objective-2024-44",
+    "year": 2024,
+    "number": 44,
+    "text": "Which of the following statements is correct about the cross?",
+    "type": "objective",
+    "options": {
+      "A": "Both parents are heterozygous",
+      "B": "The male is not heterozygous",
+      "C": "The female is homozygous",
+      "D": "Both parent are homozygous"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram beside is an illustration of the genetic cross between two parents. The parental gametes I, II, III and IV gave rise to the offspring below. Study and answer questions 43 and 44.",
+    "image": "images/2024_q43_44_genetic_cross.png"
+  },
+  {
+    "id": "biology-objective-2024-45",
+    "year": 2024,
+    "number": 45,
+    "text": "The physical appearance of an organism is described as its",
+    "type": "objective",
+    "options": {
+      "A": "phenotype",
+      "B": "genotype",
+      "C": "allele",
+      "D": "chromosome"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2024-46",
+    "year": 2024,
+    "number": 46,
+    "text": "Mutation leads to evolution because it",
+    "type": "objective",
+    "options": {
+      "A": "kills all organisms where it has occured",
+      "B": "gives rise to offspring having same characteristics as the parents",
+      "C": "does not confer adaptability to the offspring",
+      "D": "give rise to new individuals that differ from their parents"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2024-47",
+    "year": 2024,
+    "number": 47,
+    "text": "The male and female gametes which bear genes for inheritance in plants are located in the",
+    "type": "objective",
+    "options": {
+      "A": "anthers and petals",
+      "B": "sepals and petals",
+      "C": "stamens and pistils",
+      "D": "stamens and petals"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2024-48",
+    "year": 2024,
+    "number": 48,
+    "text": "Which type of breeding is represented by industrial melanism in peppered moths?",
+    "type": "objective",
+    "options": {
+      "A": "Artificial selection",
+      "B": "Natural selection",
+      "C": "Inbreeding",
+      "D": "Outbreeding"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2024-49",
+    "year": 2024,
+    "number": 49,
+    "text": "The scientists that are not correctly paired with their famous work are",
+    "type": "objective",
+    "options": {
+      "A": "I and II only",
+      "B": "II and III only",
+      "C": "I, II and IV",
+      "D": "II, III and IV"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "In a test, a student paired some scientist with their famous work as shown below. Use it to answer questions 49 and 50."
+  },
+  {
+    "id": "biology-objective-2024-50",
+    "year": 2024,
+    "number": 50,
+    "text": "Which of the scientists were involved in the study of evolution?",
+    "type": "objective",
+    "options": {
+      "A": "I and III",
+      "B": "II and III",
+      "C": "I, II and IV",
+      "D": "II, III and IV"
+    },
+    "correctAnswer": "A",
+    "answer": "A",
+    "passage": "In a test, a student paired some scientist with their famous work as shown below. Use it to answer questions 49 and 50."
+  },
+  {
+    "id": "biology-objective-2025-2",
+    "year": 2025,
+    "number": 2,
+    "text": "Excessive bleeding from an injury could be due to the lack of vitamin",
+    "type": "objective",
+    "options": {
+      "A": "B",
+      "B": "E",
+      "C": "K",
+      "D": "A"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2025-3",
+    "year": 2025,
+    "number": 3,
+    "text": "Enzymatic digestion of protein begins in the part labelled",
+    "type": "objective",
+    "options": {
+      "A": "IV",
+      "B": "III",
+      "C": "II",
+      "D": "I"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "The diagram beside is an illustration of a system in humans. Study it and answer questions 3 and 4.",
+    "image": "images/2025_q03_04_digestive_system.png"
+  },
+  {
+    "id": "biology-objective-2025-4",
+    "year": 2025,
+    "number": 4,
+    "text": "The parts that secrete substances involved in the digestion of fats are labelled",
+    "type": "objective",
+    "options": {
+      "A": "I, II and III",
+      "B": "II and III",
+      "C": "I, III and IV",
+      "D": "I and III"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagram beside is an illustration of a system in humans. Study it and answer questions 3 and 4.",
+    "image": "images/2025_q03_04_digestive_system.png"
+  },
+  {
+    "id": "biology-objective-2025-5",
+    "year": 2025,
+    "number": 5,
+    "text": "If the small intestine of an organism does not have villi, the organism will have a problem with",
+    "type": "objective",
+    "options": {
+      "A": "digestion of food only",
+      "B": "absorption of water",
+      "C": "absorption of nutrients only",
+      "D": "digestion of food and absorption of nutrients"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2025-6",
+    "year": 2025,
+    "number": 6,
+    "text": "Which of the following statements is not correct about the dental formula of humans?",
+    "type": "objective",
+    "options": {
+      "A": "Two pairs of incisors are on the upper jaw and three pairs of molars are on the lower jaw",
+      "B": "One pair of canines is on the upper jaw and four pairs of molars are on the lower jaw",
+      "C": "One pair of canines is on the upper jaw and three pairs of premolars are on the lower jaw",
+      "D": "Two pairs of incisors are on the upper jaw and three pairs of premolars are on the lower jaw"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2025-9",
+    "year": 2025,
+    "number": 9,
+    "text": "The ecological instrument is a",
+    "type": "objective",
+    "options": {
+      "A": "wind vane",
+      "B": "six's thermometer",
+      "C": "secchi disc",
+      "D": "hygrometer"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagram below is an illustration of an ecological instrument used in a habitat. Study it and answer questions 9 and 10.",
+    "image": "images/2025_q09_10_secchi_disc.png"
+  },
+  {
+    "id": "biology-objective-2025-10",
+    "year": 2025,
+    "number": 10,
+    "text": "The instrument is used to measure a factor",
+    "type": "objective",
+    "options": {
+      "A": "on land",
+      "B": "on grasses",
+      "C": "in the atmosphere",
+      "D": "in water"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "The diagram below is an illustration of an ecological instrument used in a habitat. Study it and answer questions 9 and 10.",
+    "image": "images/2025_q09_10_secchi_disc.png"
+  },
+  {
+    "id": "biology-objective-2025-11",
+    "year": 2025,
+    "number": 11,
+    "text": "Which of the following pairs of features is an example of discontinuous variation?",
+    "type": "objective",
+    "options": {
+      "A": "Colour and weight",
+      "B": "Fingerprint and blood group",
+      "C": "Height and blood group",
+      "D": "Height and sex"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2025-12",
+    "year": 2025,
+    "number": 12,
+    "text": "The ability of some individuals to taste phenylthiocarbamide is",
+    "type": "objective",
+    "options": {
+      "A": "morphological adaptation",
+      "B": "physiological adaptation",
+      "C": "morphological variation",
+      "D": "physiological variation"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2025-15",
+    "year": 2025,
+    "number": 15,
+    "text": "The process occurring in the illustrated molecule beside is",
+    "type": "objective",
+    "options": {
+      "A": "protein synthesis",
+      "B": "gene coding",
+      "C": "DNA replication",
+      "D": "gene mutation"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "image": "images/2025_q15_dna_replication.png"
+  },
+  {
+    "id": "biology-objective-2025-17",
+    "year": 2025,
+    "number": 17,
+    "text": "Which of the following statements is not correct about colour blindness?",
+    "type": "objective",
+    "options": {
+      "A": "Females are not carriers",
+      "B": "The trait is controlled by a recessive gene",
+      "C": "It is a sex-linked trait",
+      "D": "Males are often carriers"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2025-18",
+    "year": 2025,
+    "number": 18,
+    "text": "Lamarck's theory of evolution states that",
+    "type": "objective",
+    "options": {
+      "A": "organisms transfer acquired characters to their offspring",
+      "B": "organisms acquire genes from their parents",
+      "C": "characteristics of organisms are not the sum of the characteristics of their parents",
+      "D": "characteristics of organisms are determined by mutation"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2025-19",
+    "year": 2025,
+    "number": 19,
+    "text": "The castes of the organisms found in a beehive are",
+    "type": "objective",
+    "options": {
+      "A": "soldiers, workers and king",
+      "B": "king, queen and soldiers",
+      "C": "drones, queen and workers",
+      "D": "workers, soldiers and reproductives"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2025-20",
+    "year": 2025,
+    "number": 20,
+    "text": "The theory of natural selection in evolution was formulated by",
+    "type": "objective",
+    "options": {
+      "A": "Charles Darwin",
+      "B": "Jean Lamarck",
+      "C": "Mathias Schleiden",
+      "D": "Louis Pasteur"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2025-21",
+    "year": 2025,
+    "number": 21,
+    "text": "When Tilapia population in a pond reaches the carrying capacity, the population",
+    "type": "objective",
+    "options": {
+      "A": "increases only",
+      "B": "decreases only",
+      "C": "alternately increases and decreases",
+      "D": "remains unchanged"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2025-22",
+    "year": 2025,
+    "number": 22,
+    "text": "Which of the following statements about the pyramid of energy is correct?",
+    "type": "objective",
+    "options": {
+      "A": "Energy remains constant across trophic levels",
+      "B": "Energy decreases from the base to the apex of the pyramid",
+      "C": "Energy increases from the base to the apex of the pyramid",
+      "D": "Each trophic level is an independent energy source"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2025-24",
+    "year": 2025,
+    "number": 24,
+    "text": "Which of the following statements correctly describes the term population? The number of",
+    "type": "objective",
+    "options": {
+      "A": "bees and butterflies on a flower",
+      "B": "flatworms and roundworms in the gut of an animal",
+      "C": "Tilapia in a lake",
+      "D": "fungus and snail on leaf litter"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2025-25",
+    "year": 2025,
+    "number": 25,
+    "text": "What is the population density of Ageratum sp. of frequency 1,850 on a land area measuring 100m2?",
+    "type": "objective",
+    "options": {
+      "A": "0.50/m2",
+      "B": "0.05/m2",
+      "C": "18.50/m2",
+      "D": "18.05m2"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2025-26",
+    "year": 2025,
+    "number": 26,
+    "text": "Which of the following activities does not control pathogens?",
+    "type": "objective",
+    "options": {
+      "A": "Eating balanced diet",
+      "B": "Destroying the habitats of pathogens",
+      "C": "Exposure to ultraviolet radiation",
+      "D": "Use of disinfectants"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2025-28",
+    "year": 2025,
+    "number": 28,
+    "text": "The main effect of deforestation is",
+    "type": "objective",
+    "options": {
+      "A": "survival of more species",
+      "B": "reduction of carbon(IV) oxide in the atmosphere",
+      "C": "creation of new habitats",
+      "D": "loss of soil particles"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2025-30",
+    "year": 2025,
+    "number": 30,
+    "text": "Which of the following activities is not suitable for forest conservation?",
+    "type": "objective",
+    "options": {
+      "A": "Preventing bush fires",
+      "B": "Planting tree crops",
+      "C": "Felling of trees",
+      "D": "Planting seedlings"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2025-31",
+    "year": 2025,
+    "number": 31,
+    "text": "The process is referred to as",
+    "type": "objective",
+    "options": {
+      "A": "endocytosis",
+      "B": "exocytosis",
+      "C": "phagocytosis",
+      "D": "pinocytosis"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagram below is an illustration of a cell carrying out a biological process. Study it and answer questions 31 and 32.",
+    "image": "images/2025_q31_32_cell_engulfing_bacterium.png"
+  },
+  {
+    "id": "biology-objective-2025-32",
+    "year": 2025,
+    "number": 32,
+    "text": "The biological system that contains cells that carry out the illustrated biological process in humans is",
+    "type": "objective",
+    "options": {
+      "A": "respiratory",
+      "B": "nervous",
+      "C": "reproductory",
+      "D": "circulatory"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "The diagram below is an illustration of a cell carrying out a biological process. Study it and answer questions 31 and 32.",
+    "image": "images/2025_q31_32_cell_engulfing_bacterium.png"
+  },
+  {
+    "id": "biology-objective-2025-33",
+    "year": 2025,
+    "number": 33,
+    "text": "Which of the following statements is not correct about respiration in plants?",
+    "type": "objective",
+    "options": {
+      "A": "Energy is produced as the end product",
+      "B": "It occurs in the presence of oxygen",
+      "C": "It occurs in all plant tissues",
+      "D": "Light and chlorophyll must be present for it to occur"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2025-34",
+    "year": 2025,
+    "number": 34,
+    "text": "Urine, when compared with blood in mammals is hypertonic because",
+    "type": "objective",
+    "options": {
+      "A": "urea is actively secreted into the renal tubules",
+      "B": "much water has been removed from urine",
+      "C": "urine contains high percentage of all cells",
+      "D": "all traces of sugar have been removed from urine"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2025-35",
+    "year": 2025,
+    "number": 35,
+    "text": "The naturally produced auxin in plants is",
+    "type": "objective",
+    "options": {
+      "A": "indole acetic acid",
+      "B": "dichlorophenoxyacetic acid",
+      "C": "aldone",
+      "D": "florigen"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2025-37",
+    "year": 2025,
+    "number": 37,
+    "text": "Long sightedness could be corrected using a",
+    "type": "objective",
+    "options": {
+      "A": "biconvex lens",
+      "B": "convex lens",
+      "C": "biconcave lens",
+      "D": "concave lens"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2025-38",
+    "year": 2025,
+    "number": 38,
+    "text": "During the process of hearing in mammals, the structure in the middle ear which receives the first vibration is the",
+    "type": "objective",
+    "options": {
+      "A": "incus",
+      "B": "malleus",
+      "C": "oval window",
+      "D": "round window"
+    },
+    "correctAnswer": "B",
+    "answer": "B"
+  },
+  {
+    "id": "biology-objective-2025-39",
+    "year": 2025,
+    "number": 39,
+    "text": "An important characteristic of fruits dispersed by water is the presence of",
+    "type": "objective",
+    "options": {
+      "A": "fibrous covering",
+      "B": "smooth surface",
+      "C": "water content",
+      "D": "pericarp"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2025-40",
+    "year": 2025,
+    "number": 40,
+    "text": "Plants which grow and produce fruits within a year are called",
+    "type": "objective",
+    "options": {
+      "A": "annuals",
+      "B": "herbs",
+      "C": "biennials",
+      "D": "perennials"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2025-41",
+    "year": 2025,
+    "number": 41,
+    "text": "The Genus into which man is classified is",
+    "type": "objective",
+    "options": {
+      "A": "Chordata",
+      "B": "Mammalia",
+      "C": "Homo",
+      "D": "Sapiens"
+    },
+    "correctAnswer": "C",
+    "answer": "C"
+  },
+  {
+    "id": "biology-objective-2025-42",
+    "year": 2025,
+    "number": 42,
+    "text": "The organism illustrated is a stage in the development of",
+    "type": "objective",
+    "options": {
+      "A": "grasshopper",
+      "B": "mosquito",
+      "C": "termite",
+      "D": "cockroach"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "The diagram beside is an illustration of the nymph of an insect. Study it and answer questions 42 and 43.",
+    "image": "images/2025_q42_43_insect_nymph.png"
+  },
+  {
+    "id": "biology-objective-2025-43",
+    "year": 2025,
+    "number": 43,
+    "text": "The growth process that would occur in the organism before it becomes an adult is",
+    "type": "objective",
+    "options": {
+      "A": "respiration",
+      "B": "locomotion",
+      "C": "moulting",
+      "D": "sensitivity"
+    },
+    "correctAnswer": "C",
+    "answer": "C",
+    "passage": "The diagram beside is an illustration of the nymph of an insect. Study it and answer questions 42 and 43.",
+    "image": "images/2025_q42_43_insect_nymph.png"
+  },
+  {
+    "id": "biology-objective-2025-44",
+    "year": 2025,
+    "number": 44,
+    "text": "The parts labelled I, II, III and IV respectively are",
+    "type": "objective",
+    "options": {
+      "A": "apex, lamina blade, axil",
+      "B": "apex, midrib, lamina, axil",
+      "C": "vein, apex, midrib, stalk",
+      "D": "midrib, petiole, margin, stalk"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram beside is an illustration of a dicot leaf. Study it and answer questions 44 and 45.",
+    "image": "images/2025_q44_45_dicot_leaf.png"
+  },
+  {
+    "id": "biology-objective-2025-45",
+    "year": 2025,
+    "number": 45,
+    "text": "The part that contains the phloem and xylem is labelled",
+    "type": "objective",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "The diagram beside is an illustration of a dicot leaf. Study it and answer questions 44 and 45.",
+    "image": "images/2025_q44_45_dicot_leaf.png"
+  },
+  {
+    "id": "biology-objective-2025-46",
+    "year": 2025,
+    "number": 46,
+    "text": "The functions of vacuoles in plants are storage and",
+    "type": "objective",
+    "options": {
+      "A": "support",
+      "B": "sensitivity",
+      "C": "protection",
+      "D": "strength"
+    },
+    "correctAnswer": "A",
+    "answer": "A"
+  },
+  {
+    "id": "biology-objective-2025-47",
+    "year": 2025,
+    "number": 47,
+    "text": "Which of the solutions would cause an increase in osmotic pressure within the cell?",
+    "type": "objective",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "correctAnswer": "D",
+    "answer": "D",
+    "passage": "Four cells each with osmotic potential of about 3% salt solution were immersed respectively into solutions of different concentrations as follows: I - 1% salt solution; II - 3% salt solution; III - 6% salt solution; IV - 10% salt solution. Use the information to answer questions 47 and 48."
+  },
+  {
+    "id": "biology-objective-2025-48",
+    "year": 2025,
+    "number": 48,
+    "text": "If the cells are plant cells, what would happen to the cell in solution III? It would become",
+    "type": "objective",
+    "options": {
+      "A": "haemolysed",
+      "B": "plasmolysed",
+      "C": "turgid",
+      "D": "crenated"
+    },
+    "correctAnswer": "B",
+    "answer": "B",
+    "passage": "Four cells each with osmotic potential of about 3% salt solution were immersed respectively into solutions of different concentrations as follows: I - 1% salt solution; II - 3% salt solution; III - 6% salt solution; IV - 10% salt solution. Use the information to answer questions 47 and 48."
+  },
+  {
+    "id": "biology-objective-2025-49",
+    "year": 2025,
+    "number": 49,
+    "text": "How many molecules of oxygen are required for the aerobic respiration of three molecules of glucose?",
+    "type": "objective",
+    "options": {
+      "A": "3",
+      "B": "6",
+      "C": "12",
+      "D": "18"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  },
+  {
+    "id": "biology-objective-2025-50",
+    "year": 2025,
+    "number": 50,
+    "text": "Sclerenchyma tissue in plants is for",
+    "type": "objective",
+    "options": {
+      "A": "food storage",
+      "B": "food transport",
+      "C": "water conduction",
+      "D": "mechanical support"
+    },
+    "correctAnswer": "D",
+    "answer": "D"
+  }
+]

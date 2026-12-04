@@ -1,0 +1,680 @@
+{
+  "exam": "WASSCE June 2010 General Mathematics 1 – Objective Test",
+  "subject": "General Mathematics",
+  "year": 2010,
+  "type": "objective",
+  "total_questions": 50,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Simplify 0.000215 × 0.000028 and express your answer in standard form.",
+      "options": {
+        "A": "6.03 × 10^9",
+        "B": "6.02 × 10^9",
+        "C": "6.03 × 10^-9",
+        "D": "6.02 × 10^-9"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "6.02 × 10^-9"
+    },
+    {
+      "number": 2,
+      "question": "Factorise: x + y - ax - ay.",
+      "options": {
+        "A": "(x - y)(1 - a)",
+        "B": "(x + y)(1 + a)",
+        "C": "(x + y)(1 - a)",
+        "D": "(x - y)(1 + a)"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "(x + y)(1 - a)"
+    },
+    {
+      "number": 3,
+      "question": "In the diagram, ∠PSR = 22°, ∠SPQ = 58° and ∠PQR = 41°. Calculate the obtuse angle QRS.",
+      "options": {
+        "A": "99°",
+        "B": "100°",
+        "C": "121°",
+        "D": "165°"
+      },
+      "image": "/questions/mathematics/images/2010/obj_q3.jpg",
+      "answer": "C",
+      "answer_text": "121°"
+    },
+    {
+      "number": 4,
+      "question": "The bar chart shows the marks distribution in an English test. If 50% is the pass mark, how many students passed the test?",
+      "options": {
+        "A": "100",
+        "B": "85",
+        "C": "80",
+        "D": "70"
+      },
+      "image": "/questions/mathematics/images/2010/obj_q4_5.jpg",
+      "answer": "B",
+      "answer_text": "85",
+      "note": "Frequencies read from the bar chart (marks classes 20–35, 35–40, 40–50, 50–65, 65–80 …): 20, 35, 40, 45, 25, 15. Pass mark is 50%."
+    },
+    {
+      "number": 5,
+      "question": "The bar chart shows the marks distribution in an English test (same chart as Question 4). What percentage of the students had marks ranging from 35 to 50?",
+      "options": {
+        "A": "55⅓%",
+        "B": "60%",
+        "C": "65%",
+        "D": "66⅔%"
+      },
+      "image": "/questions/mathematics/images/2010/obj_q4_5.jpg",
+      "answer": "D",
+      "answer_text": "66⅔%",
+      "note": "Uses the same chart image as Question 4. The bar heights are hard to read exactly, so the answer follows the book key.",
+      "needs_review": true
+    },
+    {
+      "number": 6,
+      "question": "A car uses one litre of petrol for every 14 km. If one litre of petrol costs ₦63.00, how far can the car go with ₦900.00 worth of petrol?",
+      "options": {
+        "A": "420 km",
+        "B": "405 km",
+        "C": "210 km",
+        "D": "200 km"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "200 km"
+    },
+    {
+      "number": 7,
+      "question": "Correct 0.002473 to 3 significant figures.",
+      "options": {
+        "A": "0.002",
+        "B": "0.0024",
+        "C": "0.00247",
+        "D": "0.0025"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "0.00247"
+    },
+    {
+      "number": 8,
+      "question": "Simplify: 1½ + 2⅓ × ¾ - ½",
+      "options": {
+        "A": "-2¼",
+        "B": "-2½",
+        "C": "2¼",
+        "D": "2¾"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "2¾"
+    },
+    {
+      "number": 9,
+      "question": "The sum of 2 consecutive whole numbers is ⁵⁄₆ of their product. Find the numbers.",
+      "options": {
+        "A": "3, 4",
+        "B": "1, 2",
+        "C": "2, 3",
+        "D": "0, 1"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "2, 3"
+    },
+    {
+      "number": 10,
+      "question": "What is the value of m in the diagram? (Intersecting lines with vertically opposite angles 4m - 15° and m + 75°.)",
+      "options": {
+        "A": "20°",
+        "B": "30°",
+        "C": "40°",
+        "D": "50°"
+      },
+      "image": "/questions/mathematics/images/2010/obj_q10.jpg",
+      "answer": "B",
+      "answer_text": "30°"
+    },
+    {
+      "number": 11,
+      "question": "In the diagram, QR // ST, |PQ| = |PR| and ∠PST = 75°. Find the value of y.",
+      "options": {
+        "A": "105°",
+        "B": "110°",
+        "C": "130°",
+        "D": "150°"
+      },
+      "image": "/questions/mathematics/images/2010/obj_q11.jpg",
+      "answer": "A",
+      "answer_text": "105°"
+    },
+    {
+      "number": 12,
+      "question": "A casting is made up of Copper and Zinc. If 65% of the casting is Zinc and there are 147 g of Copper, what is the mass of the casting?",
+      "options": {
+        "A": "320 g",
+        "B": "420 g",
+        "C": "520 g",
+        "D": "620 g"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "420 g",
+      "note": "Copper is 35% of the casting, so the mass is 147 ÷ 0.35 = 420 g."
+    },
+    {
+      "number": 13,
+      "question": "Given that P = {x: 1 ≤ x ≤ 6} and Q = {x: 2 < x < 10}, where x is an integer. Find n(P ∩ Q).",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "8",
+        "D": "10"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "4"
+    },
+    {
+      "number": 14,
+      "question": "The sum of 6 and one-third of x is one more than twice x. Find x.",
+      "options": {
+        "A": "x = 7",
+        "B": "x = 5",
+        "C": "x = 3",
+        "D": "x = 2"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "x = 3"
+    },
+    {
+      "number": 15,
+      "question": "Given that T = {x: -2 < x ≤ 9} where x is an integer. What is n(T)?",
+      "options": {
+        "A": "9",
+        "B": "10",
+        "C": "11",
+        "D": "12"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "11"
+    },
+    {
+      "number": 16,
+      "question": "Solve the inequality: 3(x + 1) ≤ 5(x + 2) + 15.",
+      "options": {
+        "A": "x ≥ -14",
+        "B": "x ≤ -14",
+        "C": "x ≤ -11",
+        "D": "x ≥ -11"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "x ≥ -11"
+    },
+    {
+      "number": 17,
+      "question": "An empty rectangular tank is 250 cm long and 120 cm wide. If 180 litres of water is poured into the tank, calculate the height of the water.",
+      "options": {
+        "A": "6.0 cm",
+        "B": "5.5 cm",
+        "C": "5.0 cm",
+        "D": "4.5 cm"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "6.0 cm",
+      "note": "180 litres = 180 000 cm³; height = 180 000 ÷ (250 × 120) = 6 cm."
+    },
+    {
+      "number": 18,
+      "question": "Given that 5^(n+3) / 25^(2n-3) = 5°, find n.",
+      "options": {
+        "A": "n = 1",
+        "B": "n = 2",
+        "C": "n = 3",
+        "D": "n = 5"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "n = 3"
+    },
+    {
+      "number": 19,
+      "question": "The table shows the number of pets kept by 30 students in a class. If a student is picked at random from the class, what is the probability that he/she kept more than one pet?",
+      "options": {
+        "A": "1/5",
+        "B": "2/5",
+        "C": "3/5",
+        "D": "4/5"
+      },
+      "image": "/questions/mathematics/images/2010/obj_q19.jpg",
+      "answer": "C",
+      "answer_text": "3/5"
+    },
+    {
+      "number": 20,
+      "question": "Simplify: 2√3 - 6/√3 + 3/√27",
+      "options": {
+        "A": "1",
+        "B": "⅓√3",
+        "C": "2√3 - 5⅔",
+        "D": "6√3 - 17"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "⅓√3"
+    },
+    {
+      "number": 21,
+      "question": "In the diagram, triangles HKL and HIJ are similar. Which of the following ratios is equal to LH/JH?",
+      "options": {
+        "A": "KL/JI",
+        "B": "HK/JK",
+        "C": "JI/KL",
+        "D": "HK/LK"
+      },
+      "image": "/questions/mathematics/images/2010/obj_q21.jpg",
+      "answer": "A",
+      "answer_text": "KL/JI"
+    },
+    {
+      "number": 22,
+      "question": "In the diagram, the tangent MN makes an angle of 55° with the chord PS. If O is the centre of the circle, find ∠RPS.",
+      "options": {
+        "A": "55°",
+        "B": "45°",
+        "C": "35°",
+        "D": "25°"
+      },
+      "image": "/questions/mathematics/images/2010/obj_q22.jpg",
+      "answer": "C",
+      "answer_text": "35°",
+      "note": "Answer follows the book key; it depends on the diagram."
+    },
+    {
+      "number": 23,
+      "question": "Simplify: 2/(2 + x) + 2/(2 - x)",
+      "options": {
+        "A": "4/(4 - x²)",
+        "B": "8/(4 - x²)",
+        "C": "4x/(4 - x²)",
+        "D": "(8 - 4x)/(4 - x²)"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "8/(4 - x²)"
+    },
+    {
+      "number": 24,
+      "question": "A rectangle has length x cm and width (x - 1) cm. If the perimeter is 16 cm, find the value of x.",
+      "options": {
+        "A": "3½ cm",
+        "B": "4 cm",
+        "C": "4½ cm",
+        "D": "5 cm"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "4½ cm"
+    },
+    {
+      "number": 25,
+      "question": "Given that tan x = 1, where 0° ≤ x ≤ 90°, evaluate (1 - sin²x)/cos x.",
+      "options": {
+        "A": "2√2",
+        "B": "√2",
+        "C": "√2/2",
+        "D": "½"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "√2/2"
+    },
+    {
+      "number": 26,
+      "question": "If sin 3y = cos 2y and 0° ≤ y ≤ 90°, find the value of y.",
+      "options": {
+        "A": "18°",
+        "B": "36°",
+        "C": "54°",
+        "D": "90°"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "18°"
+    },
+    {
+      "number": 27,
+      "question": "The sum of the exterior angles of an n-sided convex polygon is half the sum of its interior angles. Find n.",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "9",
+        "D": "12"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "6"
+    },
+    {
+      "number": 28,
+      "question": "What is the length of a rectangular garden whose perimeter is 32 cm and area 39 cm²?",
+      "options": {
+        "A": "25 cm",
+        "B": "18 cm",
+        "C": "13 cm",
+        "D": "9 cm"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "13 cm"
+    },
+    {
+      "number": 29,
+      "question": "If y = 2√(x² + m) / (3N), make x the subject of the formula.",
+      "options": {
+        "A": "√(9y²N² - 2m) / 2",
+        "B": "√(9y²N² + 2m) / 2",
+        "C": "√(9y²N² - 4m) / 2",
+        "D": "√(9y²N² + 4m) / 2"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "√(9y²N² - 4m) / 2"
+    },
+    {
+      "number": 30,
+      "question": "The nth term of the sequence -2, 4, -8, 16, ... is given by",
+      "options": {
+        "A": "Tₙ = 2ⁿ",
+        "B": "Tₙ = (-2)ⁿ",
+        "C": "Tₙ = (-2n)",
+        "D": "Tₙ = n²"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "Tₙ = (-2)ⁿ"
+    },
+    {
+      "number": 31,
+      "question": "In the diagram, O is the centre of the circle. ∠SQR = 60°, ∠SPR = y and ∠SOR = 3x. Find the value of (x + y).",
+      "options": {
+        "A": "110°",
+        "B": "100°",
+        "C": "80°",
+        "D": "70°"
+      },
+      "image": "/questions/mathematics/images/2010/obj_q31.jpg",
+      "answer": "B",
+      "answer_text": "100°",
+      "book_key": "C",
+      "note": "The book key is C (80°), but its working takes ∠SOR = ∠SQR = 60°. The angle at the centre is twice the angle at the circumference, so 3x = 120°, x = 40°, y = 60° and x + y = 100° (B).",
+      "needs_review": true
+    },
+    {
+      "number": 32,
+      "question": "How many times, correct to the nearest whole number, will a man run round a circular track of diameter 100 m to cover a distance of 1000 m?",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "3"
+    },
+    {
+      "number": 33,
+      "question": "The shaded portion in the diagram is the solution of",
+      "options": {
+        "A": "x + y ≤ 3",
+        "B": "x + y < 3",
+        "C": "x + y > 3",
+        "D": "x + y ≥ 3"
+      },
+      "image": "/questions/mathematics/images/2010/obj_q33.jpg",
+      "answer": "C",
+      "answer_text": "x + y > 3",
+      "note": "Answer follows the book key. Whether the boundary line is solid or dashed is hard to read from the photo; check against the graph.",
+      "needs_review": true
+    },
+    {
+      "number": 34,
+      "question": "In the diagram, |EF| = 8 cm, |FG| = x cm, |GH| = (x + 2) cm, ∠EFG = 90°. If the area of the shaded portion is 40 cm², find the area of ΔEFG.",
+      "options": {
+        "A": "128 cm²",
+        "B": "72 cm²",
+        "C": "64 cm²",
+        "D": "32 cm²"
+      },
+      "image": "/questions/mathematics/images/2010/obj_q34.jpg",
+      "answer": "D",
+      "answer_text": "32 cm²"
+    },
+    {
+      "number": 35,
+      "question": "In the diagram, GI is a tangent to the circle at H. If EF // GI, calculate the size of ∠EHF.",
+      "options": {
+        "A": "126°",
+        "B": "72°",
+        "C": "54°",
+        "D": "28°"
+      },
+      "image": "/questions/mathematics/images/2010/obj_q35.jpg",
+      "answer": "B",
+      "answer_text": "72°"
+    },
+    {
+      "number": 36,
+      "question": "Bala sold an article for ₦6,900.00 and made a profit of 15%. If he sold it for ₦6,600.00 he would make a:",
+      "options": {
+        "A": "profit of 13%",
+        "B": "loss of 12%",
+        "C": "profit of 10%",
+        "D": "loss of 5%"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "profit of 10%"
+    },
+    {
+      "number": 37,
+      "question": "In the diagram, ∠ROS = 66° and ∠POQ = 3x. Some construction lines are shown. Calculate the value of x.",
+      "options": {
+        "A": "10°",
+        "B": "11°",
+        "C": "22°",
+        "D": "30°"
+      },
+      "image": "/questions/mathematics/images/2010/obj_q37.jpg",
+      "answer": "B",
+      "answer_text": "11°",
+      "book_key": "A",
+      "note": "The book key is A (10°). The construction shown bisects ∠ROS, so 3x = 33° and x = 11° (B).",
+      "needs_review": true
+    },
+    {
+      "number": 38,
+      "question": "The mean age of R men in a club is 50 years. Two men, aged 55 and 63, left the club and the mean age reduced by 1 year. Find the value of R.",
+      "options": {
+        "A": "18",
+        "B": "20",
+        "C": "22",
+        "D": "28"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "20"
+    },
+    {
+      "number": 39,
+      "question": "The table is for the relation y = mx + c where m and c are constants (x: 0, 2, 4, 6; y: 1, 2, 3, 4). What is the equation of the line described in the table?",
+      "options": {
+        "A": "y = 2x",
+        "B": "y = x + 1",
+        "C": "y = x",
+        "D": "y = ½x + 1"
+      },
+      "image": "/questions/mathematics/images/2010/obj_q39_40.jpg",
+      "answer": "D",
+      "answer_text": "y = ½x + 1"
+    },
+    {
+      "number": 40,
+      "question": "Using the same table (x: 0, 2, 4, 6; y: 1, 2, 3, 4), what is the value of x when y = 5?",
+      "options": {
+        "A": "8",
+        "B": "9",
+        "C": "10",
+        "D": "11"
+      },
+      "image": "/questions/mathematics/images/2010/obj_q39_40.jpg",
+      "answer": "A",
+      "answer_text": "8",
+      "note": "Uses the same table image as Question 39."
+    },
+    {
+      "number": 41,
+      "question": "The diagram is a net of a right rectangular pyramid. Calculate the total surface area.",
+      "options": {
+        "A": "208 cm²",
+        "B": "112 cm²",
+        "C": "92 cm²",
+        "D": "76 cm²"
+      },
+      "image": "/questions/mathematics/images/2010/obj_q41.jpg",
+      "answer": "B",
+      "answer_text": "112 cm²",
+      "book_key": "B",
+      "note": "The book key is B (112 cm²). With the dimensions read from the photo (base 8 × 5, overall length 18 cm, height 13 cm) my working gives about 97 cm², which is not an option. Check the diagram dimensions against the original paper.",
+      "needs_review": true
+    },
+    {
+      "number": 42,
+      "question": "The diagram shows a rectangular cardboard from which a semi-circle is cut off. Calculate the area of the remaining part.",
+      "options": {
+        "A": "44 cm²",
+        "B": "99 cm²",
+        "C": "154 cm²",
+        "D": "165 cm²"
+      },
+      "image": "/questions/mathematics/images/2010/obj_q42.jpg",
+      "answer": "B",
+      "answer_text": "99 cm²",
+      "note": "Rectangle 22 × 8 = 176 cm². Semicircle diameter = 22 - 4 - 4 = 14 cm, so r = 7 and area = ½ × 22/7 × 49 = 77 cm². 176 - 77 = 99 cm²."
+    },
+    {
+      "number": 43,
+      "question": "The subtraction below is in base seven. Find the missing number. 5162 - 2644 = 2*15",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "2",
+      "note": "Written as 5162₇ - 2644₇ = 2*15₇, the missing digit is 2."
+    },
+    {
+      "number": 44,
+      "question": "In the diagram, O is the centre of the circle. Find the value of x.",
+      "options": {
+        "A": "34",
+        "B": "29",
+        "C": "17",
+        "D": "14"
+      },
+      "image": "/questions/mathematics/images/2010/obj_q44.jpg",
+      "answer": "D",
+      "answer_text": "14"
+    },
+    {
+      "number": 45,
+      "question": "If the sum of the roots of the equation (x - p)(2x + 1) = 0 is 1, find the value of p.",
+      "options": {
+        "A": "1½",
+        "B": "½",
+        "C": "-½",
+        "D": "-1½"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "1½"
+    },
+    {
+      "number": 46,
+      "question": "In the diagram, ∠WOX = 60°, ∠YOE = 50° and ∠OXY = 30°. What is the bearing of X from Y?",
+      "options": {
+        "A": "300°",
+        "B": "240°",
+        "C": "190°",
+        "D": "150°"
+      },
+      "image": "/questions/mathematics/images/2010/obj_q46.jpg",
+      "answer": "A",
+      "answer_text": "300°"
+    },
+    {
+      "number": 47,
+      "question": "In an athletics competition, the probability that an athlete wins a 100 m race is ⅛ and the probability that he wins in high jump is ¼. What is the probability that he wins only one of the events?",
+      "options": {
+        "A": "3/32",
+        "B": "3/16",
+        "C": "7/32",
+        "D": "5/16"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "5/16"
+    },
+    {
+      "number": 48,
+      "question": "If x² + kx + 16/9 is a perfect square, find the value of k.",
+      "options": {
+        "A": "8/3",
+        "B": "7/3",
+        "C": "5/3",
+        "D": "2/3"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "8/3",
+      "note": "The printed question says \"find the value of x\", but the working finds k = 8/3, so it is treated as k."
+    },
+    {
+      "number": 49,
+      "question": "If x km/h = y m/s, then y =",
+      "options": {
+        "A": "7/18 x",
+        "B": "11/20 x",
+        "C": "4/15 x",
+        "D": "5/18 x"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "5/18 x"
+    },
+    {
+      "number": 50,
+      "question": "The mean of the numbers 2, 5, 2x and 7 is less than or equal to 5. Find the range of values of x.",
+      "options": {
+        "A": "x ≤ 3",
+        "B": "x ≥ 3",
+        "C": "x < 3",
+        "D": "x > 3"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "x ≤ 3"
+    }
+  ]
+}

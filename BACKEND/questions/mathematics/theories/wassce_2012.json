@@ -1,0 +1,610 @@
+{
+  "exam": "WASSCE June 2012 General Mathematics 2 – Theory Questions and Answers",
+  "subject": "General Mathematics",
+  "year": 2012,
+  "type": "theory",
+  "total_questions": 13,
+  "questions": [
+    {
+      "number": 1,
+      "question": "(a) Simplify: (1 1/4 + 7/9) / (1 4/9 − 2 2/3 × 9/64). (b) Given that sin x = 2/3, evaluate, leaving your answer in surd form and without using tables or calculator, tan x − cos x.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Simplify: (1 1/4 + 7/9) / (1 4/9 − 2 2/3 × 9/64)."
+        },
+        {
+          "label": "b",
+          "text": "Given that sin x = 2/3, evaluate, leaving your answer in surd form and without using tables or calculator, tan x − cos x."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "146/77 (or 1 69/77)",
+          "b": "√5/15"
+        },
+        "working": {
+          "a": [
+            "Numerator: 1 1/4 + 7/9 = 5/4 + 7/9 = (45 + 28)/36 = 73/36",
+            "Denominator: 1 4/9 − (2 2/3 × 9/64) = 13/9 − (8/3 × 9/64) = 13/9 − 3/8 = (104 − 27)/72 = 77/72",
+            "(73/36) ÷ (77/72) = 73/36 × 72/77 = 146/77 = 1 69/77"
+          ],
+          "b": [
+            "sin x = 2/3 = opposite/hypotenuse. In ΔABC: (BC)² = 3² − 2² = 9 − 4 = 5, so BC = √5",
+            "tan x = 2/√5 = 2√5/5 and cos x = √5/3",
+            "tan x − cos x = 2√5/5 − √5/3 = (6√5 − 5√5)/15 = √5/15"
+          ]
+        }
+      }
+    },
+    {
+      "number": 2,
+      "question": "Sonny is twice as old as Wale. Four years ago, he was four times as old as Wale. When will the sum of their ages be 66?",
+      "parts": [],
+      "image": null,
+      "answer": {
+        "final": "In 24 years' time",
+        "working": [
+          "Let Wale's age be x, so Sonny's age is 2x",
+          "4 years ago: Wale = x − 4 and Sonny = 2x − 4",
+          "2x − 4 = 4(x − 4) = 4x − 16, so 2x = 12 and x = 6",
+          "Wale is 6 years old and Sonny is 12 years old",
+          "Let the number of years be y. Then x + y + 2x + y = 66",
+          "6 + y + 12 + y = 66, so 2y = 48 and y = 24",
+          "The sum of their ages will be 66 in 24 years' time"
+        ]
+      }
+    },
+    {
+      "number": 3,
+      "question": "(a) In the diagram, TU is tangent to the circle. ∠RVU = 100° and ∠URS = 36°. Calculate the value of angle STU. (b) In triangle XYZ, |XY| = 5 cm, |YZ| = 8 cm and |XZ| = 6 cm. P is a point on the side XY such that |XP| = 2 cm and the line through P, parallel to YZ meets XZ at Q. Calculate |QZ|.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "In the diagram, TU is tangent to the circle. ∠RVU = 100° and ∠URS = 36°. Calculate the value of angle STU."
+        },
+        {
+          "label": "b",
+          "text": "In triangle XYZ, |XY| = 5 cm, |YZ| = 8 cm and |XZ| = 6 cm. P is a point on the side XY such that |XP| = 2 cm and the line through P, parallel to YZ meets XZ at Q. Calculate |QZ|."
+        }
+      ],
+      "image": "/questions/mathematics/images/2012/theory_q3a.jpg",
+      "answer": {
+        "final": {
+          "a": "∠STU = 44°",
+          "b": "|QZ| = 3.6 cm"
+        },
+        "working": {
+          "a": [
+            "∠UST = 100° (exterior angle of a cyclic quadrilateral equals the interior opposite angle)",
+            "∠SUT = ∠URS = 36° (angle in the alternate segment)",
+            "∠UST + ∠SUT + ∠STU = 180° (sum of angles in a triangle)",
+            "100° + 36° + ∠STU = 180°, so 136° + ∠STU = 180°",
+            "∠STU = 180° − 136° = 44°"
+          ],
+          "b": [
+            "PQ ∥ YZ, so ΔXPQ is similar to ΔXYZ: |XQ|/|XZ| = |XP|/|XY|",
+            "y/6 = 2/5, so 5y = 12 and y = |XQ| = 2.4 cm",
+            "|QZ| = |XZ| − |XQ| = 6 − 2.4 = 3.6 cm"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2012/theory_q3b_solution.jpg",
+      "note": "The image shows the diagram for part (a) and the first lines of Q2 and Q4 around it. Part (b) has no diagram in the question. The solution image shows the book's diagram."
+    },
+    {
+      "number": 4,
+      "question": "(a) A box contains 40 identical discs which are either red or white. If the probability of picking a red disc is 1/4, calculate the number of: (i) white discs; (ii) red discs that should be added such that the probability of picking a red disc will be 1/3. (b) A salesman bought some plates at ₦50.00 each. If he sold all of them for ₦600.00 and made a profit of 20% on the transaction, how many plates did he buy?",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "A box contains 40 identical discs which are either red or white. If the probability of picking a red disc is 1/4, calculate the number of white discs."
+        },
+        {
+          "label": "a(ii)",
+          "text": "Calculate the number of red discs that should be added such that the probability of picking a red disc will be 1/3."
+        },
+        {
+          "label": "b",
+          "text": "A salesman bought some plates at ₦50.00 each. If he sold all of them for ₦600.00 and made a profit of 20% on the transaction, how many plates did he buy?"
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a(i)": "30 white discs",
+          "a(ii)": "5 red discs",
+          "b": "10 plates"
+        },
+        "working": {
+          "a(i)": [
+            "Number of red discs = 1/4 × 40 = 10",
+            "Total number of discs = 40",
+            "Number of white discs = 40 − 10 = 30"
+          ],
+          "a(ii)": [
+            "Let the number of red discs to be added be r",
+            "(10 + r)/(40 + r) = 1/3",
+            "3(10 + r) = 1(40 + r), so 30 + 3r = 40 + r",
+            "2r = 10, so r = 5"
+          ],
+          "b": [
+            "Let the number of plates be x. Cost price of x plates = ₦50x, selling price of all plates = ₦600",
+            "1.2(50x) = ₦600, so ₦60x = ₦600",
+            "x = 600/60 = 10 plates"
+          ]
+        }
+      }
+    },
+    {
+      "number": 5,
+      "question": "In the diagram below, O is the centre of the circle and XY is a chord. If the radius is 5 cm and |XY| = 6 cm, calculate, correct to 2 decimal places, the: (a) angle which XY subtends at the centre O; (b) area of the shaded portion.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "In the diagram below, O is the centre of the circle and XY is a chord. If the radius is 5 cm and |XY| = 6 cm, calculate, correct to 2 decimal places, the angle which XY subtends at the centre O."
+        },
+        {
+          "label": "b",
+          "text": "Calculate, correct to 2 decimal places, the area of the shaded portion."
+        }
+      ],
+      "image": "/questions/mathematics/images/2012/theory_q5.jpg",
+      "answer": {
+        "final": {
+          "a": "73.74°",
+          "b": "4.09 cm²"
+        },
+        "working": {
+          "a": [
+            "Draw the perpendicular from O to the chord; it bisects the chord and the angle at O",
+            "sin(x/2) = 3/5 = 0.6",
+            "x/2 = sin⁻¹(0.6) = 36.87°",
+            "x = 2 × 36.87° = 73.74°"
+          ],
+          "b": [
+            "Area of sector = (73.74/360) × (22/7) × 5² = 16.09 cm²",
+            "Triangle OXY has sides 5, 5, 6 cm: s = 8, area = √(8 × 3 × 3 × 2) = √144 = 12 cm²",
+            "Area of shaded portion = 16.09 − 12 = 4.09 cm²"
+          ]
+        }
+      },
+      "note": "The book's working uses π = 22/7 for the sector area."
+    },
+    {
+      "number": 6,
+      "question": "(a) A boy had M Dalasis (D). He spent D15 and shared the remainder equally with his sister. If the sister's share was equal to 1/3 of M, find the value of M. (b) A number of tourists were interviewed on their choice of means of travel. Two-thirds said that they travelled by road, 13/30 by air and 4/15 by both air and road. If 20 tourists did not travel by either air or road, (i) represent the information on a Venn diagram; (ii) how many tourists (A) were interviewed; (B) travelled by air only?",
+      "parts": [
+        {
+          "label": "a",
+          "text": "A boy had M Dalasis (D). He spent D15 and shared the remainder equally with his sister. If the sister's share was equal to 1/3 of M, find the value of M."
+        },
+        {
+          "label": "b(i)",
+          "text": "A number of tourists were interviewed on their choice of means of travel. Two-thirds said that they travelled by road, 13/30 by air and 4/15 by both air and road. If 20 tourists did not travel by either air or road, represent the information on a Venn diagram."
+        },
+        {
+          "label": "b(ii)A",
+          "text": "How many tourists were interviewed?"
+        },
+        {
+          "label": "b(ii)B",
+          "text": "How many tourists travelled by air only?"
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "M = D45",
+          "b(i)": "See solution Venn diagram",
+          "b(ii)A": "120 tourists",
+          "b(ii)B": "20 tourists"
+        },
+        "working": {
+          "a": [
+            "Amount shared = M − 15. Each share = (M − 15)/2",
+            "(M − 15)/2 = (1/3)M",
+            "3(M − 15) = 2M, so 3M − 45 = 2M",
+            "M = D45.00"
+          ],
+          "b(i)": [
+            "Let the number of tourists be x. R = road (2/3 x), A = air (13/30 x), both = 4/15 x",
+            "Road only = 2/3 x − 4/15 x = 2/5 x; air only = 13/30 x − 4/15 x = 1/6 x; neither = 20"
+          ],
+          "b(ii)A": [
+            "2/5 x + 4/15 x + 1/6 x + 20 = x",
+            "12x + 8x + 5x + 600 = 30x",
+            "25x + 600 = 30x, so 600 = 5x and x = 120"
+          ],
+          "b(ii)B": [
+            "Air only = 13/30 × 120 − 4/15 × 120 = 52 − 32 = 20"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2012/theory_q6b_solution_venn.jpg"
+    },
+    {
+      "number": 7,
+      "question": "(a)(i) Using a scale of 2 cm to 1 unit on both axes, on the same graph sheet, draw the graphs of y − 3x/4 = 3 and y + 2x = 6. (ii) From your graph, find the coordinates of the point of intersection of the two graphs. (iii) Show, on the graph sheet, the region satisfied by the inequality y − 3x/4 ≥ 3. (b) Given that x² + bx + 18 is factorized as (x + 2)(x + c). Find the values of c and b.",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "Using a scale of 2 cm to 1 unit on both axes, on the same graph sheet, draw the graphs of y − 3x/4 = 3 and y + 2x = 6."
+        },
+        {
+          "label": "a(ii)",
+          "text": "From your graph, find the coordinates of the point of intersection of the two graphs."
+        },
+        {
+          "label": "a(iii)",
+          "text": "Show, on the graph sheet, the region satisfied by the inequality y − 3x/4 ≥ 3."
+        },
+        {
+          "label": "b",
+          "text": "Given that x² + bx + 18 is factorized as (x + 2)(x + c). Find the values of c and b."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a(i)": "See solution graph",
+          "a(ii)": "(1.1, 3.8)",
+          "a(iii)": "Region R on the solution graph",
+          "b": "c = 9 and b = 11"
+        },
+        "working": {
+          "a(i)": [
+            "y − 3x/4 = 3: if x = 0, y = 3; if y = 0, x = −4. Table: (0, 3) and (−4, 0)",
+            "y + 2x = 6: if x = 0, y = 6; if y = 0, x = 3. Table: (0, 6) and (3, 0)",
+            "Plot the points and join each pair with a straight line"
+          ],
+          "a(ii)": [
+            "The two lines cross at the point read from the graph: (1.1, 3.8)"
+          ],
+          "a(iii)": [
+            "R is the required region (shown shaded on the solution graph)"
+          ],
+          "b": [
+            "(x + 2)(x + c) = x² + cx + 2x + 2c = x² + (c + 2)x + 2c",
+            "Comparing with x² + bx + 18: 2c = 18, so c = 9",
+            "b = c + 2 = 9 + 2 = 11"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2012/theory_q7_solution_graph.jpg"
+    },
+    {
+      "number": 8,
+      "question": "A point H is 20 m away from the foot of a tower on the same horizontal ground. From the point H, the angles of elevation of the point (P) on the tower and the top (T) of the tower are 30° and 50° respectively. Calculate, correct to 3 significant figures: (a) |PT|; (b) the distance between H and the top of the tower; (c) the position of H from the top of the tower if the angle of depression of H from the top of the tower is to be 40°.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "A point H is 20 m away from the foot of a tower on the same horizontal ground. From the point H, the angles of elevation of the point (P) on the tower and the top (T) of the tower are 30° and 50° respectively. Calculate, correct to 3 significant figures, |PT|."
+        },
+        {
+          "label": "b",
+          "text": "Calculate, correct to 3 significant figures, the distance between H and the top of the tower."
+        },
+        {
+          "label": "c",
+          "text": "Calculate, correct to 3 significant figures, the position of H from the top of the tower if the angle of depression of H from the top of the tower is to be 40°."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "|PT| = 12.3 m",
+          "b": "|TH| = 31.1 m",
+          "c": "|HF| = 28.4 m (horizontal distance of H from the foot of the tower)"
+        },
+        "working": {
+          "a": [
+            "Let F be the foot of the tower. TF/20 = tan 50°, so TF = 20 tan 50° = 20 × 1.192 = 23.84 m",
+            "PF/20 = tan 30°, so PF = 20 tan 30° = 20 × 0.5774 = 11.55 m",
+            "|PT| = TF − PF = 23.84 − 11.55 = 12.29 ≈ 12.3 m"
+          ],
+          "b": [
+            "cos 50° = 20/TH, so TH = 20/cos 50° = 20/0.6428 = 31.11 ≈ 31.1 m"
+          ],
+          "c": [
+            "For an angle of depression of 40°, tan 40° = TF/HF",
+            "HF = 20 tan 50°/tan 40° = 23.84/0.8391 = 28.41 ≈ 28.4 m"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2012/theory_q8_solution.jpg"
+    },
+    {
+      "number": 9,
+      "question": "Three towns X, Y and Z are such that Y is 20 km from X and 22 km from Z. Town X is 18 km from Z. A Health Centre is to be built by the government to serve the three towns. The centre is to be located such that patients from X and Y will always travel equal distance to access the Health Centre while patients from Z will travel exactly 10 km to reach the Health Centre. (a) Using a scale of 1 cm to 2 km, find the construction, using a pair of compasses and ruler only, the possible positions the Health Centre can be located. (b) In how many possible locations can the Health Centre be built? (c) Measure and record the distances of the location from town X. (d) Which of these locations would be convenient for all the three towns?",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Using a scale of 1 cm to 2 km, using a pair of compasses and ruler only, find the possible positions the Health Centre can be located."
+        },
+        {
+          "label": "b",
+          "text": "In how many possible locations can the Health Centre be built?"
+        },
+        {
+          "label": "c",
+          "text": "Measure and record the distances of the location from town X."
+        },
+        {
+          "label": "d",
+          "text": "Which of these locations would be convenient for all the three towns?"
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "See solution diagram",
+          "b": "2 possible locations",
+          "c": "27.6 km and 12.6 km (from the book)",
+          "d": "The nearer one, about 12.4 km from X (the book's value)"
+        },
+        "working": {
+          "a": [
+            "Scale 1 cm : 2 km: |XY| = 10 cm, |YZ| = 11 cm, |XZ| = 9 cm. Construct triangle XYZ",
+            "Points equidistant from X and Y lie on the perpendicular bisector of XY",
+            "Points 10 km from Z lie on a circle of radius 5 cm centred at Z",
+            "The Health Centre is where the circle cuts the perpendicular bisector"
+          ],
+          "b": [
+            "The circle cuts the perpendicular bisector at 2 points"
+          ],
+          "c": [
+            "By measurement the two locations are 27.6 km and 12.6 km from X"
+          ],
+          "d": [
+            "The location closest to all three towns is the one nearer to X, about 12.4 km from X"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2012/theory_q9_solution.jpg",
+      "note": "The book gives 12.6 km in (c) and 12.4 km in (d) for what looks like the same point. These are measured values from a drawing, so small differences are expected."
+    },
+    {
+      "number": 10,
+      "question": "The table shows the distribution of marks scored by students in an examination. Calculate, correct to 2 decimal places, the (a) mean; (b) standard deviation of the distribution.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "The table shows the distribution of marks scored by students in an examination. Calculate, correct to 2 decimal places, the mean of the distribution."
+        },
+        {
+          "label": "b",
+          "text": "Calculate, correct to 2 decimal places, the standard deviation of the distribution."
+        }
+      ],
+      "table": {
+        "Class interval": [
+          "60-64",
+          "65-69",
+          "70-74",
+          "75-79",
+          "80-84",
+          "85-89",
+          "90-94",
+          "95-99"
+        ],
+        "Frequency": [
+          2,
+          3,
+          6,
+          11,
+          8,
+          7,
+          2,
+          1
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "78.75",
+          "b": "7.95"
+        },
+        "working": {
+          "a": [
+            "Class mid-points x: 62, 67, 72, 77, 82, 87, 92, 97; Σf = 40",
+            "fx: 124, 201, 432, 847, 656, 609, 184, 97, so Σfx = 3150",
+            "Mean = Σfx/Σf = 3150/40 = 78.75"
+          ],
+          "b": [
+            "fx²: 7688, 13467, 31104, 65219, 53792, 52983, 16928, 9409, so Σfx² = 250,590",
+            "Standard deviation = √(Σfx²/Σf − (Σfx/Σf)²)",
+            "= √(250590/40 − (3150/40)²) = √(6264.75 − 6201.5625)",
+            "= √63.1875 = 7.95"
+          ]
+        }
+      }
+    },
+    {
+      "number": 11,
+      "question": "(a) In the diagram, ABCD is a rectangular garden (3n − 1) m long and (2n + 1) m wide. A wire-mesh 135 m long is used to mark its boundary and to divide it into 8 equal plots. Find the value of n. (b) A cylinder with base radius 14 cm has the same volume as a cube of side 22 cm. Calculate the ratio of the total surface area of the cylinder to that of the cube. [Take π = 22/7]",
+      "parts": [
+        {
+          "label": "a",
+          "text": "In the diagram, ABCD is a rectangular garden (3n − 1) m long and (2n + 1) m wide. A wire-mesh 135 m long is used to mark its boundary and to divide it into 8 equal plots. Find the value of n."
+        },
+        {
+          "label": "b",
+          "text": "A cylinder with base radius 14 cm has the same volume as a cube of side 22 cm. Calculate the ratio of the total surface area of the cylinder to that of the cube. [Take π = 22/7]"
+        }
+      ],
+      "image": "/questions/mathematics/images/2012/theory_q11a.jpg",
+      "answer": {
+        "final": {
+          "a": "n = 7",
+          "b": "73 : 77 (or 0.95 : 1)"
+        },
+        "working": {
+          "a": [
+            "The wire covers 3 lengths and 5 widths: 3(3n − 1) + 5(2n + 1) = 135",
+            "9n − 3 + 10n + 5 = 135",
+            "19n + 2 = 135, so 19n = 133",
+            "n = 7"
+          ],
+          "b": [
+            "Volume of cylinder = volume of cube: (22/7) × 14 × 14 × h = 22 × 22 × 22",
+            "h = (22 × 22 × 22)/(44 × 14) = 121/7 cm = 17.29 cm",
+            "Total surface area of cylinder = 2πr(r + h) = 2 × (22/7) × 14 × (14 + 121/7)",
+            "= 88 × (98 + 121)/7 = 88 × 219/7 = 19272/7 cm² (about 2753.14 cm²)",
+            "Total surface area of cube = 6s² = 6 × 22 × 22 = 2904 cm²",
+            "Ratio = 19272/7 : 2904 = 73 : 77 or 0.95 : 1"
+          ]
+        }
+      },
+      "note": "The book prints the area as 2753.08 cm². 19272/7 is 2753.14 (to 2 d.p.), and the ratio is unchanged."
+    },
+    {
+      "number": 12,
+      "question": "(a) Copy and complete the table of values for y = 1 − 4 cos x. (b) Using a scale of 2 cm to 30° on the x-axis and 2 cm to 1 unit on the y-axis, draw the graph of y = 1 − 4 cos x for 0° ≤ x ≤ 300°. (c) Use the graph to: (i) solve the equation 1 − 4 cos x = 0; (ii) find the value of y when x = 105°; (iii) find x when y = 1.5.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Copy and complete the table of values for y = 1 − 4 cos x."
+        },
+        {
+          "label": "b",
+          "text": "Using a scale of 2 cm to 30° on the x-axis and 2 cm to 1 unit on the y-axis, draw the graph of y = 1 − 4 cos x for 0° ≤ x ≤ 300°."
+        },
+        {
+          "label": "c(i)",
+          "text": "Use the graph to solve the equation 1 − 4 cos x = 0."
+        },
+        {
+          "label": "c(ii)",
+          "text": "Use the graph to find the value of y when x = 105°."
+        },
+        {
+          "label": "c(iii)",
+          "text": "Use the graph to find x when y = 1.5."
+        }
+      ],
+      "table": {
+        "x": [
+          0,
+          30,
+          60,
+          90,
+          120,
+          150,
+          180,
+          210,
+          240,
+          270,
+          300
+        ],
+        "y": [
+          -3,
+          null,
+          -1,
+          1,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          -1
+        ]
+      },
+      "image": "/questions/mathematics/images/2012/theory_q12a_table.jpg",
+      "answer": {
+        "final": {
+          "a": {
+            "x": [
+              0,
+              30,
+              60,
+              90,
+              120,
+              150,
+              180,
+              210,
+              240,
+              270,
+              300
+            ],
+            "y": [
+              -3,
+              -2.5,
+              -1,
+              1,
+              3,
+              4.5,
+              5,
+              4.5,
+              3,
+              1,
+              -1
+            ]
+          },
+          "b": "See the graph (solution image)",
+          "c(i)": "x = 75° or x = 285°",
+          "c(ii)": "y = 2",
+          "c(iii)": "x = 96° or x = 264°"
+        },
+        "working": {
+          "a": [
+            "y = 1 − 4 cos x, e.g. x = 30°: 1 − 4(0.866) = −2.46 ≈ −2.5; x = 120°: 1 − 4(−0.5) = 3.0; x = 180°: 1 − 4(−1) = 5.0"
+          ],
+          "c(i)": [
+            "1 − 4 cos x = 0 is where the curve cuts the x-axis: x = 75° and x = 285°"
+          ],
+          "c(ii)": [
+            "Read the y-value on the curve at x = 105°: y = 2"
+          ],
+          "c(iii)": [
+            "Draw the line y = 1.5 and read the x-values where it cuts the curve: x = 96° and x = 264°"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2012/theory_q12_solution_graph.jpg",
+      "note": "Only −3.0, −1.0, 1.0 (and −1.0 at 300°) are clearly printed in the question table. Other cells are blank or have handwritten values. The completed row is from the book's key. The graph readings are approximate."
+    },
+    {
+      "number": 13,
+      "question": "(a) In the diagram, |PQ| = 6 cm, |QR| = 13 cm, |RS| = 5 cm and ∠RSQ is a right angle. Calculate, correct to one decimal place, |PS|. (b) The diagram shows a wooden structure in the form of a cone mounted on a hemispherical base. The vertical height of the cone is 24 cm and the base radius 7 cm. Calculate, correct to 3 significant figures, the surface area of the structure. [Take π = 22/7]",
+      "parts": [
+        {
+          "label": "a",
+          "text": "In the diagram, |PQ| = 6 cm, |QR| = 13 cm, |RS| = 5 cm and ∠RSQ is a right angle. Calculate, correct to one decimal place, |PS|."
+        },
+        {
+          "label": "b",
+          "text": "The diagram shows a wooden structure in the form of a cone mounted on a hemispherical base. The vertical height of the cone is 24 cm and the base radius 7 cm. Calculate, correct to 3 significant figures, the surface area of the structure. [Take π = 22/7]"
+        }
+      ],
+      "image": [
+        "/questions/mathematics/images/2012/theory_q13a.jpg",
+        "/questions/mathematics/images/2012/theory_q13b.jpg"
+      ],
+      "answer": {
+        "final": {
+          "a": "|PS| = 17.7 cm",
+          "b": "858 cm²"
+        },
+        "working": {
+          "a": [
+            "P, Q and R lie on a straight line, so |PR| = 6 + 13 = 19 cm",
+            "In ΔQRS: cos R = 5/13 = 0.3846, so ∠QRS = 67.38°",
+            "In ΔPRS (cosine rule): |PS|² = 5² + 19² − 2(5)(19) cos 67.38°",
+            "= 25 + 361 − 190 × 0.3846 = 312.9",
+            "|PS| = √312.9 = 17.69 ≈ 17.7 cm"
+          ],
+          "b": [
+            "Slant height of cone l = √(7² + 24²) = √(49 + 576) = √625 = 25 cm",
+            "Curved surface area of cone = πrl = (22/7) × 7 × 25 = 550 cm²",
+            "Area of hemisphere (curved part) = (1/2)(4πr²) = 2πr² = 2 × (22/7) × 7² = 308 cm²",
+            "Total surface area = 550 + 308 = 858 cm²"
+          ]
+        }
+      },
+      "note": "The book's numbers for 13(a) are slightly different (313.432), but the answer to 1 d.p. is the same, 17.7 cm."
+    }
+  ]
+}

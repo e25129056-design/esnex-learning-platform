@@ -1,0 +1,621 @@
+{
+  "year": 2025,
+  "status": "complete",
+  "total_questions": 50,
+  "notes": [
+    "Transcribed from photographs; the answer key for items 1, 7, 8, 13 and 16 was partly hidden by a thumb, so those answers are inferred (marked answer_confidence: inferred).",
+    "Items where the printed key looks inconsistent with standard biology are flagged in answer_note - please check them against the book.",
+    "image fields point to cropped diagrams in images/. Original page photos are kept there as source_photo_01..07.jpg."
+  ],
+  "source": "228-233 of the printed exam book",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "Chemical digestion in organisms is the",
+      "options": {
+        "A": "breakdown of starch into carbohydrates",
+        "B": "build up of simple soluble molecules into complex insoluble molecules",
+        "C": "breakdown of complex molecules into simple molecules",
+        "D": "build up of simple insoluble molecules into complex soluble molecules"
+      },
+      "answer": "C",
+      "answer_confidence": "inferred"
+    },
+    {
+      "number": 2,
+      "stem": "Excessive bleeding from an injury could be due to the lack of vitamin",
+      "options": {
+        "A": "B",
+        "B": "E",
+        "C": "K",
+        "D": "A"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 3,
+      "shared_stem": {
+        "text": "The diagram beside is an illustration of a system in humans. Study it and answer questions 3 and 4."
+      },
+      "image": "images/2025_q03_04_digestive_system.png",
+      "stem": "Enzymatic digestion of protein begins in the part labelled",
+      "options": {
+        "A": "IV",
+        "B": "III",
+        "C": "II",
+        "D": "I"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 4,
+      "shared_stem": {
+        "text": "The diagram beside is an illustration of a system in humans. Study it and answer questions 3 and 4."
+      },
+      "image": "images/2025_q03_04_digestive_system.png",
+      "stem": "The parts that secrete substances involved in the digestion of fats are labelled",
+      "options": {
+        "A": "I, II and III",
+        "B": "II and III",
+        "C": "I, III and IV",
+        "D": "I and III"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 5,
+      "stem": "If the small intestine of an organism does not have villi, the organism will have a problem with",
+      "options": {
+        "A": "digestion of food only",
+        "B": "absorption of water",
+        "C": "absorption of nutrients only",
+        "D": "digestion of food and absorption of nutrients"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 6,
+      "stem": "Which of the following statements is not correct about the dental formula of humans?",
+      "options": {
+        "A": "Two pairs of incisors are on the upper jaw and three pairs of molars are on the lower jaw",
+        "B": "One pair of canines is on the upper jaw and four pairs of molars are on the lower jaw",
+        "C": "One pair of canines is on the upper jaw and three pairs of premolars are on the lower jaw",
+        "D": "Two pairs of incisors are on the upper jaw and three pairs of premolars are on the lower jaw"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 7,
+      "stem": "The relationship between a bean plant and a Tridax plant on a farmland is",
+      "options": {
+        "A": "parasitism",
+        "B": "epiphytism",
+        "C": "competition",
+        "D": "predation"
+      },
+      "answer": "C",
+      "answer_confidence": "inferred"
+    },
+    {
+      "number": 8,
+      "stem": "The following ecological factors affect all habitats except",
+      "options": {
+        "A": "light",
+        "B": "pressure",
+        "C": "temperature",
+        "D": "humidity"
+      },
+      "answer": "B",
+      "answer_confidence": "inferred"
+    },
+    {
+      "number": 9,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of an ecological instrument used in a habitat. Study it and answer questions 9 and 10."
+      },
+      "image": "images/2025_q09_10_secchi_disc.png",
+      "stem": "The ecological instrument is a",
+      "options": {
+        "A": "wind vane",
+        "B": "six's thermometer",
+        "C": "secchi disc",
+        "D": "hygrometer"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 10,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of an ecological instrument used in a habitat. Study it and answer questions 9 and 10."
+      },
+      "image": "images/2025_q09_10_secchi_disc.png",
+      "stem": "The instrument is used to measure a factor",
+      "options": {
+        "A": "on land",
+        "B": "on grasses",
+        "C": "in the atmosphere",
+        "D": "in water"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 11,
+      "stem": "Which of the following pairs of features is an example of discontinuous variation?",
+      "options": {
+        "A": "Colour and weight",
+        "B": "Fingerprint and blood group",
+        "C": "Height and blood group",
+        "D": "Height and sex"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 12,
+      "stem": "The ability of some individuals to taste phenylthiocarbamide is",
+      "options": {
+        "A": "morphological adaptation",
+        "B": "physiological adaptation",
+        "C": "morphological variation",
+        "D": "physiological variation"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 13,
+      "stem": "Alleles are found on",
+      "options": {
+        "A": "chromosomes",
+        "B": "tissues",
+        "C": "nucleus",
+        "D": "nucleolus"
+      },
+      "answer": "A",
+      "answer_confidence": "inferred"
+    },
+    {
+      "number": 14,
+      "stem": "A couple heterozygous for albino genes have normal skin colour. What is the probability that their child would be an albino?",
+      "options": {
+        "A": "1/2",
+        "B": "1/3",
+        "C": "1/4",
+        "D": "1"
+      },
+      "answer": "C",
+      "answer_note": "Option D is cut off in the photo; read as '1'."
+    },
+    {
+      "number": 15,
+      "image": "images/2025_q15_dna_replication.png",
+      "stem": "The process occurring in the illustrated molecule beside is",
+      "options": {
+        "A": "protein synthesis",
+        "B": "gene coding",
+        "C": "DNA replication",
+        "D": "gene mutation"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 16,
+      "stem": "If the percentage of adenine in the DNA of a human is 32%, what will be the percentage of thymine?",
+      "options": {
+        "A": "27%",
+        "B": "32%",
+        "C": "10%",
+        "D": "16%"
+      },
+      "answer": "B",
+      "answer_confidence": "inferred"
+    },
+    {
+      "number": 17,
+      "stem": "Which of the following statements is not correct about colour blindness?",
+      "options": {
+        "A": "Females are not carriers",
+        "B": "The trait is controlled by a recessive gene",
+        "C": "It is a sex-linked trait",
+        "D": "Males are often carriers"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 18,
+      "stem": "Lamarck's theory of evolution states that",
+      "options": {
+        "A": "organisms transfer acquired characters to their offspring",
+        "B": "organisms acquire genes from their parents",
+        "C": "characteristics of organisms are not the sum of the characteristics of their parents",
+        "D": "characteristics of organisms are determined by mutation"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 19,
+      "stem": "The castes of the organisms found in a beehive are",
+      "options": {
+        "A": "soldiers, workers and king",
+        "B": "king, queen and soldiers",
+        "C": "drones, queen and workers",
+        "D": "workers, soldiers and reproductives"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 20,
+      "stem": "The theory of natural selection in evolution was formulated by",
+      "options": {
+        "A": "Charles Darwin",
+        "B": "Jean Lamarck",
+        "C": "Mathias Schleiden",
+        "D": "Louis Pasteur"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 21,
+      "stem": "When Tilapia population in a pond reaches the carrying capacity, the population",
+      "options": {
+        "A": "increases only",
+        "B": "decreases only",
+        "C": "alternately increases and decreases",
+        "D": "remains unchanged"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 22,
+      "stem": "Which of the following statements about the pyramid of energy is correct?",
+      "options": {
+        "A": "Energy remains constant across trophic levels",
+        "B": "Energy decreases from the base to the apex of the pyramid",
+        "C": "Energy increases from the base to the apex of the pyramid",
+        "D": "Each trophic level is an independent energy source"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 23,
+      "stem": "Which of the following sequences represents the trend in eutrophication?",
+      "options": {
+        "A": "Excessive phosphates -> lack of oxygen -> massive algal growth -> death of aquatic organisms",
+        "B": "Massive algal growth -> excessive nitrates -> lack of oxygen",
+        "C": "Heavy mineralization -> lack of oxygen -> massive algal growth",
+        "D": "Excessive nitrates -> massive algal growth -> lack of oxygen -> death of aquatic organisms"
+      },
+      "answer": "A",
+      "answer_note": "Option wording is hard to read in the photo; check the arrows against the book."
+    },
+    {
+      "number": 24,
+      "stem": "Which of the following statements correctly describes the term population? The number of",
+      "options": {
+        "A": "bees and butterflies on a flower",
+        "B": "flatworms and roundworms in the gut of an animal",
+        "C": "Tilapia in a lake",
+        "D": "fungus and snail on leaf litter"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 25,
+      "stem": "What is the population density of Ageratum sp. of frequency 1,850 on a land area measuring 100m2?",
+      "options": {
+        "A": "0.50/m2",
+        "B": "0.05/m2",
+        "C": "18.50/m2",
+        "D": "18.05m2"
+      },
+      "answer": "C",
+      "working": "Population density = Total population / Area = 1850 / 100 = 18.50/m2"
+    },
+    {
+      "number": 26,
+      "stem": "Which of the following activities does not control pathogens?",
+      "options": {
+        "A": "Eating balanced diet",
+        "B": "Destroying the habitats of pathogens",
+        "C": "Exposure to ultraviolet radiation",
+        "D": "Use of disinfectants"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 27,
+      "stem": "Which of the following diseases could be prevented by a BCG vaccination?",
+      "options": {
+        "A": "Tuberculosis",
+        "B": "Diphtheria",
+        "C": "Malaria",
+        "D": "Cholera"
+      },
+      "answer": "B",
+      "answer_note": "Printed key reads B, but BCG normally protects against tuberculosis (A). Please verify against the book."
+    },
+    {
+      "number": 28,
+      "stem": "The main effect of deforestation is",
+      "options": {
+        "A": "survival of more species",
+        "B": "reduction of carbon(IV) oxide in the atmosphere",
+        "C": "creation of new habitats",
+        "D": "loss of soil particles"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 29,
+      "stem": "Which of the following resources cannot be conserved?",
+      "options": {
+        "A": "Forests and wildlife",
+        "B": "Domestic and wastes",
+        "C": "Mineral resources",
+        "D": "Soil and water"
+      },
+      "answer": "B",
+      "answer_note": "Printed key reads B; verify against the book."
+    },
+    {
+      "number": 30,
+      "stem": "Which of the following activities is not suitable for forest conservation?",
+      "options": {
+        "A": "Preventing bush fires",
+        "B": "Planting tree crops",
+        "C": "Felling of trees",
+        "D": "Planting seedlings"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 31,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of a cell carrying out a biological process. Study it and answer questions 31 and 32."
+      },
+      "image": "images/2025_q31_32_cell_engulfing_bacterium.png",
+      "stem": "The process is referred to as",
+      "options": {
+        "A": "endocytosis",
+        "B": "exocytosis",
+        "C": "phagocytosis",
+        "D": "pinocytosis"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 32,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of a cell carrying out a biological process. Study it and answer questions 31 and 32."
+      },
+      "image": "images/2025_q31_32_cell_engulfing_bacterium.png",
+      "stem": "The biological system that contains cells that carry out the illustrated biological process in humans is",
+      "options": {
+        "A": "respiratory",
+        "B": "nervous",
+        "C": "reproductory",
+        "D": "circulatory"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 33,
+      "stem": "Which of the following statements is not correct about respiration in plants?",
+      "options": {
+        "A": "Energy is produced as the end product",
+        "B": "It occurs in the presence of oxygen",
+        "C": "It occurs in all plant tissues",
+        "D": "Light and chlorophyll must be present for it to occur"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 34,
+      "stem": "Urine, when compared with blood in mammals is hypertonic because",
+      "options": {
+        "A": "urea is actively secreted into the renal tubules",
+        "B": "much water has been removed from urine",
+        "C": "urine contains high percentage of all cells",
+        "D": "all traces of sugar have been removed from urine"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 35,
+      "stem": "The naturally produced auxin in plants is",
+      "options": {
+        "A": "indole acetic acid",
+        "B": "dichlorophenoxyacetic acid",
+        "C": "aldone",
+        "D": "florigen"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 36,
+      "stem": "The sympathetic nervous system causes",
+      "options": {
+        "A": "increase in the secretion of saliva",
+        "B": "contraction of bladder",
+        "C": "constriction of the arteries",
+        "D": "heartbeat to slow down"
+      },
+      "answer": "B",
+      "answer_note": "Printed key reads B; verify against the book."
+    },
+    {
+      "number": 37,
+      "stem": "Long sightedness could be corrected using a",
+      "options": {
+        "A": "biconvex lens",
+        "B": "convex lens",
+        "C": "biconcave lens",
+        "D": "concave lens"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 38,
+      "stem": "During the process of hearing in mammals, the structure in the middle ear which receives the first vibration is the",
+      "options": {
+        "A": "incus",
+        "B": "malleus",
+        "C": "oval window",
+        "D": "round window"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 39,
+      "stem": "An important characteristic of fruits dispersed by water is the presence of",
+      "options": {
+        "A": "fibrous covering",
+        "B": "smooth surface",
+        "C": "water content",
+        "D": "pericarp"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 40,
+      "stem": "Plants which grow and produce fruits within a year are called",
+      "options": {
+        "A": "annuals",
+        "B": "herbs",
+        "C": "biennials",
+        "D": "perennials"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 41,
+      "stem": "The Genus into which man is classified is",
+      "options": {
+        "A": "Chordata",
+        "B": "Mammalia",
+        "C": "Homo",
+        "D": "Sapiens"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 42,
+      "shared_stem": {
+        "text": "The diagram beside is an illustration of the nymph of an insect. Study it and answer questions 42 and 43."
+      },
+      "image": "images/2025_q42_43_insect_nymph.png",
+      "stem": "The organism illustrated is a stage in the development of",
+      "options": {
+        "A": "grasshopper",
+        "B": "mosquito",
+        "C": "termite",
+        "D": "cockroach"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 43,
+      "shared_stem": {
+        "text": "The diagram beside is an illustration of the nymph of an insect. Study it and answer questions 42 and 43."
+      },
+      "image": "images/2025_q42_43_insect_nymph.png",
+      "stem": "The growth process that would occur in the organism before it becomes an adult is",
+      "options": {
+        "A": "respiration",
+        "B": "locomotion",
+        "C": "moulting",
+        "D": "sensitivity"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 44,
+      "shared_stem": {
+        "text": "The diagram beside is an illustration of a dicot leaf. Study it and answer questions 44 and 45."
+      },
+      "image": "images/2025_q44_45_dicot_leaf.png",
+      "stem": "The parts labelled I, II, III and IV respectively are",
+      "options": {
+        "A": "apex, lamina blade, axil",
+        "B": "apex, midrib, lamina, axil",
+        "C": "vein, apex, midrib, stalk",
+        "D": "midrib, petiole, margin, stalk"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 45,
+      "shared_stem": {
+        "text": "The diagram beside is an illustration of a dicot leaf. Study it and answer questions 44 and 45."
+      },
+      "image": "images/2025_q44_45_dicot_leaf.png",
+      "stem": "The part that contains the phloem and xylem is labelled",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 46,
+      "stem": "The functions of vacuoles in plants are storage and",
+      "options": {
+        "A": "support",
+        "B": "sensitivity",
+        "C": "protection",
+        "D": "strength"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 47,
+      "shared_stem": {
+        "text": "Four cells each with osmotic potential of about 3% salt solution were immersed respectively into solutions of different concentrations as follows: I - 1% salt solution; II - 3% salt solution; III - 6% salt solution; IV - 10% salt solution. Use the information to answer questions 47 and 48."
+      },
+      "stem": "Which of the solutions would cause an increase in osmotic pressure within the cell?",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 48,
+      "shared_stem": {
+        "text": "Four cells each with osmotic potential of about 3% salt solution were immersed respectively into solutions of different concentrations as follows: I - 1% salt solution; II - 3% salt solution; III - 6% salt solution; IV - 10% salt solution. Use the information to answer questions 47 and 48."
+      },
+      "stem": "If the cells are plant cells, what would happen to the cell in solution III? It would become",
+      "options": {
+        "A": "haemolysed",
+        "B": "plasmolysed",
+        "C": "turgid",
+        "D": "crenated"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 49,
+      "stem": "How many molecules of oxygen are required for the aerobic respiration of three molecules of glucose?",
+      "options": {
+        "A": "3",
+        "B": "6",
+        "C": "12",
+        "D": "18"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 50,
+      "stem": "Sclerenchyma tissue in plants is for",
+      "options": {
+        "A": "food storage",
+        "B": "food transport",
+        "C": "water conduction",
+        "D": "mechanical support"
+      },
+      "answer": "D"
+    }
+  ]
+}

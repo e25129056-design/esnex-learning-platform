@@ -1,0 +1,1907 @@
+[
+  {
+    "paper_id": "oral_paper_1",
+    "paper_title": "Oral Paper 1",
+    "audio_url": "audioPlaceholder1.mp3",
+    "total_questions": 60,
+    "test_sections": [
+      {
+        "section_name": "Test 1",
+        "instructions": "Listen carefully. In this test there are three words to a line. I am going to read one word from each line. Beside the word I read, there is a letter.",
+        "start_question": 1,
+        "end_question": 10,
+        "questions": [
+          {
+            "question_number": 1,
+            "options": {
+              "A": "tell",
+              "B": "tall",
+              "C": "till"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 2,
+            "options": {
+              "A": "come",
+              "B": "comb",
+              "C": "came"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 3,
+            "options": {
+              "A": "langue",
+              "B": "lung",
+              "C": "long"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 4,
+            "options": {
+              "A": "ark",
+              "B": "ache",
+              "C": "irk"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 5,
+            "options": {
+              "A": "repeat",
+              "B": "report",
+              "C": "repute"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 6,
+            "options": {
+              "A": "days",
+              "B": "dies",
+              "C": "dares"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 7,
+            "options": {
+              "A": "middle",
+              "B": "muddle",
+              "C": "meddle"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 8,
+            "options": {
+              "A": "shone",
+              "B": "shun",
+              "C": "shine"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 9,
+            "options": {
+              "A": "won",
+              "B": "wan",
+              "C": "worn"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 10,
+            "options": {
+              "A": "poodle",
+              "B": "paddle",
+              "C": "puddle"
+            },
+            "correct_answer": "C"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 2",
+        "instructions": "Listen carefully. In this test there are three words to a line.",
+        "start_question": 11,
+        "end_question": 20,
+        "questions": [
+          {
+            "question_number": 11,
+            "options": {
+              "A": "cry",
+              "B": "try",
+              "C": "dry"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 12,
+            "options": {
+              "A": "manner",
+              "B": "matter",
+              "C": "mamma"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 13,
+            "options": {
+              "A": "gaol",
+              "B": "gale",
+              "C": "dale"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 14,
+            "options": {
+              "A": "maize",
+              "B": "make",
+              "C": "mace"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 15,
+            "options": {
+              "A": "grebe",
+              "B": "greed",
+              "C": "greet"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 16,
+            "options": {
+              "A": "singer",
+              "B": "sinner",
+              "C": "simmer"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 17,
+            "options": {
+              "A": "wheel",
+              "B": "keel",
+              "C": "zeal"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 18,
+            "options": {
+              "A": "berry",
+              "B": "very",
+              "C": "ferry"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 19,
+            "options": {
+              "A": "lunch",
+              "B": "hunch",
+              "C": "bunch"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 20,
+            "options": {
+              "A": "wist",
+              "B": "wisp",
+              "C": "whisk"
+            },
+            "correct_answer": "B"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 3",
+        "instructions": "Listen carefully. In this test there are four words to a line.",
+        "start_question": 21,
+        "end_question": 27,
+        "questions": [
+          {
+            "question_number": 21,
+            "options": {
+              "A": "step",
+              "B": "stop",
+              "C": "steep",
+              "D": "stoop"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 22,
+            "options": {
+              "A": "alone",
+              "B": "along",
+              "C": "atone",
+              "D": "belong"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 23,
+            "options": {
+              "A": "break",
+              "B": "broke",
+              "C": "brick",
+              "D": "brack"
+            },
+            "correct_answer": "D"
+          },
+          {
+            "question_number": 24,
+            "options": {
+              "A": "bottle",
+              "B": "wattle",
+              "C": "bought",
+              "D": "wart"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 25,
+            "options": {
+              "A": "linger",
+              "B": "longer",
+              "C": "winger",
+              "D": "singer"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 26,
+            "options": {
+              "A": "rice",
+              "B": "rise",
+              "C": "dies",
+              "D": "dice"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 27,
+            "options": {
+              "A": "drench",
+              "B": "bench",
+              "C": "quench",
+              "D": "French"
+            },
+            "correct_answer": "B"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 4",
+        "instructions": "Listen carefully. In this test there are three sentences in each group.",
+        "start_question": 28,
+        "end_question": 34,
+        "questions": [
+          {
+            "question_number": 28,
+            "options": {
+              "A": "It's a bait.",
+              "B": "It's a gate.",
+              "C": "It's a date."
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 29,
+            "options": {
+              "A": "He had a boil.",
+              "B": "He had a foil.",
+              "C": "He had a coil."
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 30,
+            "options": {
+              "A": "Spell \"cursed.\"",
+              "B": "Spell \"thirst.\"",
+              "C": "Spell \"first.\""
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 31,
+            "options": {
+              "A": "The word is \"udder.\"",
+              "B": "The word is \"other.\"",
+              "C": "The word is \"adder.\""
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 32,
+            "options": {
+              "A": "I said \"conquer.\"",
+              "B": "I said \"tanker.\"",
+              "C": "I said \"canker.\""
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 33,
+            "options": {
+              "A": "He typed the word \"hallowed.\"",
+              "B": "He typed the word \"swallowed.\"",
+              "C": "He typed the word \"wallowed.\""
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 34,
+            "options": {
+              "A": "He made a bow.",
+              "B": "He made a vow.",
+              "C": "He made a foul."
+            },
+            "correct_answer": "A"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 5",
+        "instructions": "In this test the word that you will hear does not appear on your word list. That word only rhymes with one of the words on the list.",
+        "start_question": 35,
+        "end_question": 42,
+        "questions": [
+          {
+            "question_number": 35,
+            "options": {
+              "A": "bike",
+              "B": "beck",
+              "C": "steak",
+              "D": "sick"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 36,
+            "options": {
+              "A": "laugh",
+              "B": "love",
+              "C": "rough",
+              "D": "cough"
+            },
+            "correct_answer": "D"
+          },
+          {
+            "question_number": 37,
+            "options": {
+              "A": "pod",
+              "B": "card",
+              "C": "doff",
+              "D": "ward"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 38,
+            "options": {
+              "A": "test",
+              "B": "start",
+              "C": "eight",
+              "D": "stout"
+            },
+            "correct_answer": "D"
+          },
+          {
+            "question_number": 39,
+            "options": {
+              "A": "bile",
+              "B": "girl",
+              "C": "hail",
+              "D": "tell"
+            },
+            "correct_answer": "D"
+          },
+          {
+            "question_number": 40,
+            "options": {
+              "A": "bird",
+              "B": "pad",
+              "C": "regard",
+              "D": "rugged"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 41,
+            "options": {
+              "A": "back",
+              "B": "bark",
+              "C": "bag",
+              "D": "bake"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 42,
+            "options": {
+              "A": "pistol",
+              "B": "pistole",
+              "C": "wrestle",
+              "D": "chisel"
+            },
+            "correct_answer": "A"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 6",
+        "instructions": "In the test which follows you will hear only the answers; the questions will not be read.",
+        "start_question": 43,
+        "end_question": 52,
+        "questions": [
+          {
+            "question_number": 43,
+            "options": {
+              "A": "Did the pudding taste bitter?",
+              "B": "Did the pudding taste nice?",
+              "C": "Did the pudding smell nice?"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 44,
+            "options": {
+              "A": "Can they be there?",
+              "B": "Will we be there?",
+              "C": "Will they be here?"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 45,
+            "options": {
+              "A": "Does Vera make me sad?",
+              "B": "Does Vivian make me happy?",
+              "C": "Does Vera make you happy?"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 46,
+            "options": {
+              "A": "Is it a promise?",
+              "B": "Was it a command?",
+              "C": "Was it the promise?"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 47,
+            "options": {
+              "A": "Shall we recite a hymn?",
+              "B": "Can we recite a poem?",
+              "C": "Can we read a poem?"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 48,
+            "options": {
+              "A": "Do all children play truant?",
+              "B": "Do some children play pranks?",
+              "C": "Will all children play pranks?"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 49,
+            "options": {
+              "A": "Does the teacher laugh very often?",
+              "B": "Does the teacher weep quite often?",
+              "C": "Does the nurse laugh quite often?"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 50,
+            "options": {
+              "A": "Does their prince walk gracefully?",
+              "B": "Does our prince walk awkwardly?",
+              "C": "Does our prince dance gracefully?"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 51,
+            "options": {
+              "A": "Will Sierra Leone win the match?",
+              "B": "Will Ghana lose the match?",
+              "C": "Can Ghana win the match?"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 52,
+            "options": {
+              "A": "Did the cats kill my guinea fowl?",
+              "B": "Did the dogs kill his guinea fowl?",
+              "C": "Did the dogs chase my guinea fowl?"
+            },
+            "correct_answer": "B"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 7",
+        "instructions": "You are now going to hear some short conversations. After each conversation, read the three statements on your question paper and decide which of them is correct.",
+        "start_question": 53,
+        "end_question": 56,
+        "questions": [
+          {
+            "question_number": 53,
+            "options": {
+              "A": "The man is polite, the woman is not.",
+              "B": "The woman is polite, the man is not.",
+              "C": "Both are impolite."
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 54,
+            "options": {
+              "A": "The man is certain, the woman is not.",
+              "B": "The woman is certain, the man is not.",
+              "C": "Both are certain."
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 55,
+            "options": {
+              "A": "The man is certain, the woman is not.",
+              "B": "The woman is certain, the man is not.",
+              "C": "Both are certain."
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 56,
+            "options": {
+              "A": "The man is certain, the woman is doubtful.",
+              "B": "The woman is certain, the man is doubtful.",
+              "C": "Both are doubtful."
+            },
+            "correct_answer": "C"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 8",
+        "instructions": "You are now going to hear a short conversation between two speakers, a man and a woman; and a narrative.",
+        "start_question": 57,
+        "end_question": 60,
+        "questions": [
+          {
+            "question_number": 57,
+            "context": "Conversation",
+            "prompt": "According to the conversation",
+            "options": {
+              "A": "the man didn't dance because he didn't like John.",
+              "B": "the azonto dance is not the same as alingo.",
+              "C": "people have to climb mango trees to get juicy fruits."
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 58,
+            "context": "Conversation",
+            "prompt": "From the conversation we learn that",
+            "options": {
+              "A": "the alingo dance is not rhythmical.",
+              "B": "only skillful people can climb mango trees.",
+              "C": "everybody has a limit to what they can do."
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 59,
+            "context": "Narrative",
+            "prompt": "According to the narrative",
+            "options": {
+              "A": "runners should never look at the sides of the track.",
+              "B": "the sides of the track always distract runners.",
+              "C": "people are advised to remain focused on their endeavours."
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 60,
+            "context": "Narrative",
+            "prompt": "From the narrative, we learn that",
+            "options": {
+              "A": "a runner who wears a cap breasts the tape.",
+              "B": "success due to hardwork and concentration is praiseworthy.",
+              "C": "winners should not jubilate with their fans."
+            },
+            "correct_answer": "A"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "paper_id": "oral_paper_2",
+    "paper_title": "Oral Paper Test B",
+    "audio_url": "audioPlaceholder2.mp3",
+    "total_questions": 60,
+    "test_sections": [
+      {
+        "section_name": "Test 1",
+        "instructions": "Listen carefully. In this test there are three words to a line.",
+        "start_question": 1,
+        "end_question": 10,
+        "questions": [
+          {
+            "question_number": 1,
+            "options": {
+              "A": "nip",
+              "B": "nape",
+              "C": "nap"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 2,
+            "options": {
+              "A": "pay",
+              "B": "pie",
+              "C": "peer"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 3,
+            "options": {
+              "A": "debt",
+              "B": "dirt",
+              "C": "dart"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 4,
+            "options": {
+              "A": "meek",
+              "B": "murk",
+              "C": "mike"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 5,
+            "options": {
+              "A": "dome",
+              "B": "doom",
+              "C": "dorm"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 6,
+            "options": {
+              "A": "weary",
+              "B": "wary",
+              "C": "worry"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 7,
+            "options": {
+              "A": "lust",
+              "B": "lost",
+              "C": "last"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 8,
+            "options": {
+              "A": "value",
+              "B": "valour",
+              "C": "valley"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 9,
+            "options": {
+              "A": "odour",
+              "B": "udder",
+              "C": "order"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 10,
+            "options": {
+              "A": "tan",
+              "B": "ten",
+              "C": "ton"
+            },
+            "correct_answer": "C"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 2",
+        "instructions": "Listen carefully. In this test there are three words to a line.",
+        "start_question": 11,
+        "end_question": 20,
+        "questions": [
+          {
+            "question_number": 11,
+            "options": {
+              "A": "lay",
+              "B": "ray",
+              "C": "way"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 12,
+            "options": {
+              "A": "stand",
+              "B": "stance",
+              "C": "stank"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 13,
+            "options": {
+              "A": "new",
+              "B": "lieu",
+              "C": "mew"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 14,
+            "options": {
+              "A": "buzzes",
+              "B": "buses",
+              "C": "budges"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 15,
+            "options": {
+              "A": "laughed",
+              "B": "last",
+              "C": "larked"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 16,
+            "options": {
+              "A": "weedy",
+              "B": "weepy",
+              "C": "weeny"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 17,
+            "options": {
+              "A": "wheel",
+              "B": "keel",
+              "C": "zeal"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 18,
+            "options": {
+              "A": "berry",
+              "B": "very",
+              "C": "ferry"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 19,
+            "options": {
+              "A": "lunch",
+              "B": "hunch",
+              "C": "bunch"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 20,
+            "options": {
+              "A": "wist",
+              "B": "wisp",
+              "C": "whisk"
+            },
+            "correct_answer": "B"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 3",
+        "instructions": "Listen carefully. In this test there are four words to a line.",
+        "start_question": 21,
+        "end_question": 27,
+        "questions": [
+          {
+            "question_number": 21,
+            "options": {
+              "A": "step",
+              "B": "stop",
+              "C": "steep",
+              "D": "stoop"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 22,
+            "options": {
+              "A": "alone",
+              "B": "along",
+              "C": "atone",
+              "D": "belong"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 23,
+            "options": {
+              "A": "break",
+              "B": "broke",
+              "C": "brick",
+              "D": "brack"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 24,
+            "options": {
+              "A": "bottle",
+              "B": "wattle",
+              "C": "bought",
+              "D": "wart"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 25,
+            "options": {
+              "A": "linger",
+              "B": "longer",
+              "C": "winger",
+              "D": "singer"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 26,
+            "options": {
+              "A": "rice",
+              "B": "rise",
+              "C": "dies",
+              "D": "dice"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 27,
+            "options": {
+              "A": "drench",
+              "B": "bench",
+              "C": "quench",
+              "D": "French"
+            },
+            "correct_answer": "B"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 4",
+        "instructions": "Listen carefully. In this test there are three sentences in each group.",
+        "start_question": 28,
+        "end_question": 34,
+        "questions": [
+          {
+            "question_number": 28,
+            "options": {
+              "A": "He said 'squash'.",
+              "B": "He said 'squat'.",
+              "C": "He said 'scorch'."
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 29,
+            "options": {
+              "A": "Please spell 'cudgel'.",
+              "B": "Please spell 'cattle'.",
+              "C": "Please spell 'cackle'."
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 30,
+            "options": {
+              "A": "The stress is on the word 'fail'.",
+              "B": "The stress is on the word 'fill'.",
+              "C": "The stress is on the word 'feel'."
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 31,
+            "options": {
+              "A": "'Wits' is the word!",
+              "B": "'Waits' is the word!",
+              "C": "'Waste' is the word!"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 32,
+            "options": {
+              "A": "She said 'taken'.",
+              "B": "She said 'taking'.",
+              "C": "She said 'take in'."
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 33,
+            "options": {
+              "A": "I thought it was big.",
+              "B": "I thought it was beige.",
+              "C": "I thought it was vague."
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 34,
+            "options": {
+              "A": "Jane mispronounced the word 'chief'.",
+              "B": "Jane mispronounced the word 'cheat'.",
+              "C": "Jane mispronounced the word 'cheap'."
+            },
+            "correct_answer": "A"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 5",
+        "instructions": "In this test the word that you will hear does not appear on your word list. That word only rhymes with one of the words on the list.",
+        "start_question": 35,
+        "end_question": 42,
+        "questions": [
+          {
+            "question_number": 35,
+            "options": {
+              "A": "crumbs",
+              "B": "trends",
+              "C": "fiends",
+              "D": "dents"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 36,
+            "options": {
+              "A": "lynch",
+              "B": "lounge",
+              "C": "launch",
+              "D": "lunch"
+            },
+            "correct_answer": "D"
+          },
+          {
+            "question_number": 37,
+            "options": {
+              "A": "return",
+              "B": "time",
+              "C": "worm",
+              "D": "alarm"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 38,
+            "options": {
+              "A": "bait",
+              "B": "rite",
+              "C": "lit",
+              "D": "faith"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 39,
+            "options": {
+              "A": "sane",
+              "B": "line",
+              "C": "sing",
+              "D": "yearn"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 40,
+            "options": {
+              "A": "buoyed",
+              "B": "code",
+              "C": "cod",
+              "D": "awed"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 41,
+            "options": {
+              "A": "raisin",
+              "B": "zing",
+              "C": "zinc",
+              "D": "reason"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 42,
+            "options": {
+              "A": "freckles",
+              "B": "necklace",
+              "C": "bless",
+              "D": "class"
+            },
+            "correct_answer": "A"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 6",
+        "instructions": "In the test which follows you will hear only the answers; the questions will not be read.",
+        "start_question": 43,
+        "end_question": 52,
+        "questions": [
+          {
+            "question_number": 43,
+            "options": {
+              "A": "Did the pudding taste bitter?",
+              "B": "Did the pudding taste nice?",
+              "C": "Did the pudding smell nice?"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 44,
+            "options": {
+              "A": "Can they be there?",
+              "B": "Will we be there?",
+              "C": "Will they be here?"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 45,
+            "options": {
+              "A": "Does Vera make me sad?",
+              "B": "Does Vivian make me happy?",
+              "C": "Does Vera make you happy?"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 46,
+            "options": {
+              "A": "Is it a promise?",
+              "B": "Was it a command?",
+              "C": "Was it the promise?"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 47,
+            "options": {
+              "A": "Shall we recite a hymn?",
+              "B": "Can we recite a poem?",
+              "C": "Can we read a poem?"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 48,
+            "options": {
+              "A": "Do all children play truant?",
+              "B": "Do some children play pranks?",
+              "C": "Will all children play pranks?"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 49,
+            "options": {
+              "A": "Was Obi our pride?",
+              "B": "Was Ato their pride?",
+              "C": "Is Obi their pride?"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 50,
+            "options": {
+              "A": "Did supporters mourn all night?",
+              "B": "Did opponents jubilate all night?",
+              "C": "Did supporters jubilate all day?"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 51,
+            "options": {
+              "A": "Has Debora repented?",
+              "B": "Will Daisy repent?",
+              "C": "Has Daisy rebelled?"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 52,
+            "options": {
+              "A": "Did Malik see Hanan dancing?",
+              "B": "Did Sule see Hanan singing?",
+              "C": "Did Sule see Orpah dancing?"
+            },
+            "correct_answer": "B"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 7",
+        "instructions": "You are now going to hear some short conversations. After each conversation, read the three statements on your question paper and decide which of them is correct.",
+        "start_question": 53,
+        "end_question": 56,
+        "questions": [
+          {
+            "question_number": 53,
+            "options": {
+              "A": "The man is certain, the woman is not.",
+              "B": "The woman is certain, the man is not.",
+              "C": "Both are certain."
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 54,
+            "options": {
+              "A": "The man is sure; the woman is not.",
+              "B": "The woman is sure; the man is not.",
+              "C": "Both are sure."
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 55,
+            "options": {
+              "A": "The man is not sure; the woman is.",
+              "B": "The woman is not sure; the man is.",
+              "C": "Both are not sure."
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 56,
+            "options": {
+              "A": "The man thinks it is very insulting; the woman does not.",
+              "B": "The woman thinks it is very insulting; the man does not.",
+              "C": "Both think it is very insulting."
+            },
+            "correct_answer": "C"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 8",
+        "instructions": "You are now going to hear a short conversation between two speakers, a man and a woman; and a narrative.",
+        "start_question": 57,
+        "end_question": 60,
+        "questions": [
+          {
+            "question_number": 57,
+            "context": "Conversation",
+            "prompt": "According to the conversation",
+            "options": {
+              "A": "Kofi frequently beat up his cousin Takyi.",
+              "B": "Kofi was the teacher to the Ampoma daughters.",
+              "C": "Kofi was not being treated like a relative."
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 58,
+            "context": "Conversation",
+            "prompt": "From the conversation we learn that",
+            "options": {
+              "A": "enduring slaps, insults and beatings from a cousin makes you a weakling.",
+              "B": "exercising patience, tolerance and keeping one's cool are admirable qualities.",
+              "C": "tidying up, packing and singing after assaulting somebody is acceptable."
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 59,
+            "context": "Narrative",
+            "prompt": "According to the narrative",
+            "options": {
+              "A": "mothers shouldn't travel long distances with foodstuffs to visit their children.",
+              "B": "some people don't want their spouses to visit them at work.",
+              "C": "only failures refuse to acknowledge their parents, spouses and relatives in public."
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 60,
+            "context": "Narrative",
+            "prompt": "From the narrative we learn that",
+            "options": {
+              "A": "people should groom their loved ones to the state where they'll be proud of them.",
+              "B": "it is advisable to remove things from the rubbish heap and use them with pride.",
+              "C": "people should be ashamed of their loved ones both in private and in public."
+            },
+            "correct_answer": "A"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "paper_id": "oral_paper_3",
+    "paper_title": "Oral Paper Test C",
+    "audio_url": "audioPlaceholder3.mp3",
+    "total_questions": 60,
+    "test_sections": [
+      {
+        "section_name": "Test 1",
+        "instructions": "Listen carefully. In this test there are three words to a line.",
+        "start_question": 1,
+        "end_question": 10,
+        "questions": [
+          {
+            "question_number": 1,
+            "options": {
+              "A": "red",
+              "B": "rid",
+              "C": "raid"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 2,
+            "options": {
+              "A": "eff",
+              "B": "off",
+              "C": "oaf"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 3,
+            "options": {
+              "A": "stomp",
+              "B": "stamp",
+              "C": "stump"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 4,
+            "options": {
+              "A": "much",
+              "B": "march",
+              "C": "match"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 5,
+            "options": {
+              "A": "ham",
+              "B": "harm",
+              "C": "hum"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 6,
+            "options": {
+              "A": "drank",
+              "B": "drunk",
+              "C": "drink"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 7,
+            "options": {
+              "A": "borrow",
+              "B": "barrow",
+              "C": "burrow"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 8,
+            "options": {
+              "A": "stuck",
+              "B": "stalk",
+              "C": "stack"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 9,
+            "options": {
+              "A": "awe",
+              "B": "owe",
+              "C": "are"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 10,
+            "options": {
+              "A": "school",
+              "B": "skull",
+              "C": "skill"
+            },
+            "correct_answer": "C"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 2",
+        "instructions": "Listen carefully. In this test there are three words to a line.",
+        "start_question": 11,
+        "end_question": 20,
+        "questions": [
+          {
+            "question_number": 11,
+            "options": {
+              "A": "tear",
+              "B": "dare",
+              "C": "there"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 12,
+            "options": {
+              "A": "seethe",
+              "B": "seat",
+              "C": "seed"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 13,
+            "options": {
+              "A": "mace",
+              "B": "maize",
+              "C": "make"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 14,
+            "options": {
+              "A": "shop",
+              "B": "chop",
+              "C": "cop"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 15,
+            "options": {
+              "A": "game",
+              "B": "came",
+              "C": "dame"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 16,
+            "options": {
+              "A": "close",
+              "B": "clothe",
+              "C": "clove"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 17,
+            "options": {
+              "A": "yam",
+              "B": "jam",
+              "C": "dam"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 18,
+            "options": {
+              "A": "leather",
+              "B": "tether",
+              "C": "feather"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 19,
+            "options": {
+              "A": "thread",
+              "B": "shred",
+              "C": "bread"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 20,
+            "options": {
+              "A": "palms",
+              "B": "psalms",
+              "C": "charms"
+            },
+            "correct_answer": "A"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 3",
+        "instructions": "Listen carefully. In this test there are four words to a line.",
+        "start_question": 21,
+        "end_question": 27,
+        "questions": [
+          {
+            "question_number": 21,
+            "options": {
+              "A": "ask",
+              "B": "axe",
+              "C": "tusks",
+              "D": "husks"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 22,
+            "options": {
+              "A": "tons",
+              "B": "tongues",
+              "C": "tanks",
+              "D": "thanks"
+            },
+            "correct_answer": "D"
+          },
+          {
+            "question_number": 23,
+            "options": {
+              "A": "these",
+              "B": "lease",
+              "C": "bees",
+              "D": "geese"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 24,
+            "options": {
+              "A": "tsar",
+              "B": "char",
+              "C": "cheer",
+              "D": "sheer"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 25,
+            "options": {
+              "A": "thaw",
+              "B": "door",
+              "C": "claw",
+              "D": "clue"
+            },
+            "correct_answer": "D"
+          },
+          {
+            "question_number": 26,
+            "options": {
+              "A": "praise",
+              "B": "prize",
+              "C": "brays",
+              "D": "breeze"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 27,
+            "options": {
+              "A": "liar",
+              "B": "lair",
+              "C": "tare",
+              "D": "tier"
+            },
+            "correct_answer": "A"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 4",
+        "instructions": "Listen carefully. In this test there are three sentences in each group.",
+        "start_question": 28,
+        "end_question": 34,
+        "questions": [
+          {
+            "question_number": 28,
+            "options": {
+              "A": "The word is \"cramps\".",
+              "B": "The word is \"crumps\".",
+              "C": "The word is \"clamps\"."
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 29,
+            "options": {
+              "A": "Spell \"rubber\".",
+              "B": "Spell \"robber\".",
+              "C": "Spell \"ribber\"."
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 30,
+            "options": {
+              "A": "It's a ribbon.",
+              "B": "It's a ribbing.",
+              "C": "It's a rigging."
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 31,
+            "options": {
+              "A": "They are seeds.",
+              "B": "They are seats.",
+              "C": "They are six."
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 32,
+            "options": {
+              "A": "I won't judge.",
+              "B": "I won't charge.",
+              "C": "I won't budge."
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 33,
+            "options": {
+              "A": "She likes cakes.",
+              "B": "She likes lakes.",
+              "C": "She likes fakes."
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 34,
+            "options": {
+              "A": "He said 'lack'.",
+              "B": "He said 'lick'.",
+              "C": "He said 'lark'."
+            },
+            "correct_answer": "A"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 5",
+        "instructions": "In this test the word that you will hear does not appear on your word list. That word only rhymes with one of the words on the list.",
+        "start_question": 35,
+        "end_question": 42,
+        "questions": [
+          {
+            "question_number": 35,
+            "options": {
+              "A": "writ",
+              "B": "writhe",
+              "C": "polite",
+              "D": "tie"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 36,
+            "options": {
+              "A": "wars",
+              "B": "crows",
+              "C": "morse",
+              "D": "rouse"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 37,
+            "options": {
+              "A": "further",
+              "B": "weather",
+              "C": "farther",
+              "D": "leather"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 38,
+            "options": {
+              "A": "other",
+              "B": "murder",
+              "C": "boarder",
+              "D": "udder"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 39,
+            "options": {
+              "A": "corpse",
+              "B": "tops",
+              "C": "corps",
+              "D": "toss"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 40,
+            "options": {
+              "A": "enlarges",
+              "B": "rest",
+              "C": "less",
+              "D": "charges"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 41,
+            "options": {
+              "A": "lurk",
+              "B": "research",
+              "C": "much",
+              "D": "enrich"
+            },
+            "correct_answer": "D"
+          },
+          {
+            "question_number": 42,
+            "options": {
+              "A": "taxed",
+              "B": "basked",
+              "C": "lasted",
+              "D": "basket"
+            },
+            "correct_answer": "B"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 6",
+        "instructions": "In the test which follows you will hear only the answers; the questions will not be read.",
+        "start_question": 43,
+        "end_question": 52,
+        "questions": [
+          {
+            "question_number": 43,
+            "options": {
+              "A": "Was your room flooded yesterday?",
+              "B": "Was my room flooded last week?",
+              "C": "Was my flat flooded yesterday?"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 44,
+            "options": {
+              "A": "Did we not cash our money?",
+              "B": "Did we not change our passports?",
+              "C": "Did they not change our money?"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 45,
+            "options": {
+              "A": "Did Rose meet her?",
+              "B": "Did Pat leave her teacher?",
+              "C": "Did Rose meet her teacher?"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 46,
+            "options": {
+              "A": "Will Koroma go to Ibadan?",
+              "B": "Can Alhaji go to Ibadan?",
+              "C": "Will Alhaji go to Lagos?"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 47,
+            "options": {
+              "A": "Are our TVs faulty?",
+              "B": "Were their TVs faulty?",
+              "C": "Are their radios faulty?"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 48,
+            "options": {
+              "A": "Will Theo take them out?",
+              "B": "Will John take us out?",
+              "C": "Did Theo take us out?"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 49,
+            "options": {
+              "A": "Do I enjoy your company?",
+              "B": "Does he enjoy their company?",
+              "C": "Do I detest their company?"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 50,
+            "options": {
+              "A": "Should Mary withdraw some money?",
+              "B": "Should Stella deposit some money?",
+              "C": "Should Mary deposit much money?"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 51,
+            "options": {
+              "A": "Did the smoker stand on Mary's porch?",
+              "B": "Did the drinker sit on Mary's porch?",
+              "C": "Did the smoker sit on Mary's wall?"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 52,
+            "options": {
+              "A": "Did Pastor bless them?",
+              "B": "Did Pastor curse us?",
+              "C": "Did Jane bless us?"
+            },
+            "correct_answer": "B"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 7",
+        "instructions": "You are now going to hear some short conversations. After each conversation, read the three statements on your question paper and decide which of them is correct.",
+        "start_question": 53,
+        "end_question": 56,
+        "questions": [
+          {
+            "question_number": 53,
+            "options": {
+              "A": "The man is certain, the woman is not.",
+              "B": "The woman is certain, the man is not.",
+              "C": "Both are certain."
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 54,
+            "options": {
+              "A": "The man is sure, the woman is not.",
+              "B": "The woman is sure, the man is not.",
+              "C": "Both are sure."
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 55,
+            "options": {
+              "A": "The man is polite, the woman is not.",
+              "B": "The woman is polite, the man is not.",
+              "C": "Both are polite."
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 56,
+            "options": {
+              "A": "The man is appreciative, the woman is not.",
+              "B": "The woman is appreciative, the man is not.",
+              "C": "Both are appreciative."
+            },
+            "correct_answer": "A"
+          }
+        ]
+      },
+      {
+        "section_name": "Test 8",
+        "instructions": "You are now going to hear a short conversation between two speakers, a man and a woman; and a narrative.",
+        "start_question": 57,
+        "end_question": 60,
+        "questions": [
+          {
+            "question_number": 57,
+            "context": "Conversation",
+            "prompt": "According to the conversation",
+            "options": {
+              "A": "the woman was bitten by a pet snake.",
+              "B": "the woman's eye had deceived her.",
+              "C": "the snake that bit the woman wasn't poisonous."
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 58,
+            "context": "Conversation",
+            "prompt": "From the conversation we learn that",
+            "options": {
+              "A": "people keep different types of snakes as pets.",
+              "B": "screaming reduces the poison in snakebite.",
+              "C": "one's brain can play tricks on one."
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 59,
+            "context": "Narrative",
+            "prompt": "According to the narrative",
+            "options": {
+              "A": "all cripples were bitten by chameleons.",
+              "B": "the chameleon is not harmful.",
+              "C": "ducks are related to snakes."
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 60,
+            "context": "Narrative",
+            "prompt": "From the narrative, the learn that",
+            "options": {
+              "A": "some strange beliefs influence people's behaviour.",
+              "B": "one can eat chameleon only after being bitten by one.",
+              "C": "one shouldn't touch anything when one is eating."
+            },
+            "correct_answer": "A"
+          }
+        ]
+      }
+    ]
+  }
+]

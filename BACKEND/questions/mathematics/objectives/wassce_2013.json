@@ -1,0 +1,685 @@
+{
+  "exam": "WASSCE June 2013 General Mathematics 1 – Objective Test",
+  "subject": "General Mathematics",
+  "year": 2013,
+  "type": "objective",
+  "total_questions": 50,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Multiply 2.7 × 10⁻⁴ by 6.3 × 10⁶ and leave your answer in standard form.",
+      "options": {
+        "A": "1.7 × 10³",
+        "B": "1.70 × 10³",
+        "C": "1.701 × 10³",
+        "D": "17.01 × 10³"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "1.701 × 10³"
+    },
+    {
+      "number": 2,
+      "question": "If 9^(2−x) = 3, find x.",
+      "options": {
+        "A": "1",
+        "B": "3/2",
+        "C": "2",
+        "D": "5/2"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "3/2"
+    },
+    {
+      "number": 3,
+      "question": "In what number base is the addition 465 + 24 + 225 = 1050?",
+      "options": {
+        "A": "ten",
+        "B": "nine",
+        "C": "eight",
+        "D": "seven"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "seven",
+      "book_key": "A",
+      "note": "Printed key says A (base ten), but in base ten the sum is 714, not 1050. In base seven: 243 + 18 + 117 = 378 = 1050 in base 7 (343 + 35 = 378), so the base is seven (option D)."
+    },
+    {
+      "number": 4,
+      "question": "Simplify (1 7/8 × 2 2/5)/(6 3/4 ÷ 3/4).",
+      "options": {
+        "A": "9",
+        "B": "4½",
+        "C": "2",
+        "D": "½"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "½"
+    },
+    {
+      "number": 5,
+      "question": "If Uₙ = n(n² + 1), evaluate U₅ − U₄.",
+      "options": {
+        "A": "18",
+        "B": "56",
+        "C": "62",
+        "D": "80"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "62"
+    },
+    {
+      "number": 6,
+      "question": "If √50 − K√8 = 2/√2, find K.",
+      "options": {
+        "A": "−2",
+        "B": "−1",
+        "C": "1",
+        "D": "2"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "2"
+    },
+    {
+      "number": 7,
+      "question": "A sales boy gave a change of ₦68 instead of ₦72. Calculate his percentage error.",
+      "options": {
+        "A": "4%",
+        "B": "5 5/9%",
+        "C": "5 15/17%",
+        "D": "7%"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "5 5/9%"
+    },
+    {
+      "number": 8,
+      "question": "Four oranges sell for ₦x and three mangoes sell for ₦y. Olu bought 24 oranges and 12 mangoes. How much did he pay in terms of x and y?",
+      "options": {
+        "A": "₦(4x + 6y)",
+        "B": "₦(6x + 4y)",
+        "C": "₦(24x + 12y)",
+        "D": "₦(12x + 24y)"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "₦(6x + 4y)",
+      "note": "The book prints no key letter for this question; the answer is worked out from the book's working."
+    },
+    {
+      "number": 9,
+      "question": "Simplify: (x² − y²)/(x + y)² ÷ (x − y)²/(3x + 3y)",
+      "options": {
+        "A": "(x − y)/3",
+        "B": "x + y",
+        "C": "3/(x − y)",
+        "D": "x − y"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "3/(x − y)",
+      "note": "The book prints no key letter for this question; the answer is worked out from the book's working."
+    },
+    {
+      "number": 10,
+      "question": "Solve the inequality: (2x − 5)/2 < (2 − x).",
+      "options": {
+        "A": "x > 0",
+        "B": "x < 0",
+        "C": "x > 2½",
+        "D": "x < 2¼"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "x < 2¼",
+      "note": "Option B is hard to read in the photo ('x < D'). The book prints no key letter for this question; the answer is worked out from the book's working."
+    },
+    {
+      "number": 11,
+      "question": "If x = 64 and y = 27, evaluate (x^(1/2) − y^(1/3))/(y − x^(2/3)).",
+      "options": {
+        "A": "2 1/5",
+        "B": "1",
+        "C": "5/11",
+        "D": "11/43"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "5/11",
+      "note": "The exponents are hard to read in the photo; the expression is taken from the book's working, which gives (8 − 3)/(27 − 16) = 5/11."
+    },
+    {
+      "number": 12,
+      "question": "Which of the following lines represents the solution of the inequality 7x < 9x − 4?",
+      "options": {
+        "A": "Number line A",
+        "B": "Number line B",
+        "C": "Number line C",
+        "D": "Number line D"
+      },
+      "image": "/questions/mathematics/images/2013/obj_q12.jpg",
+      "answer": "A",
+      "answer_text": "Number line A"
+    },
+    {
+      "number": 13,
+      "question": "If ½x + 2y = 3 and (3/2)x − 2y = 1, find (x + y).",
+      "options": {
+        "A": "3",
+        "B": "2",
+        "C": "1",
+        "D": "0"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "3"
+    },
+    {
+      "number": 14,
+      "question": "Given that p^(1/3) = ∛q / r, make q the subject of the equation.",
+      "options": {
+        "A": "q = p√r",
+        "B": "q = p³r",
+        "C": "q = pr³",
+        "D": "q = pr^(1/3)"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "q = pr³"
+    },
+    {
+      "number": 15,
+      "question": "In the diagrams, PRST is a square. If |PQ| = 24 cm, |QR| = 10 cm and ∠PQR = 90°, find the perimeter of the polygon PQRST.",
+      "options": {
+        "A": "112 cm",
+        "B": "98 cm",
+        "C": "86 cm",
+        "D": "84 cm"
+      },
+      "image": "/questions/mathematics/images/2013/obj_q15.jpg",
+      "answer": "A",
+      "answer_text": "112 cm"
+    },
+    {
+      "number": 16,
+      "question": "In the diagram, the height of a flagpole |TF| and the length of its shadow |FL| are in the ratio 6 : 8. Using K as a constant of proportionality, find the shortest distance between T and L.",
+      "options": {
+        "A": "7K units",
+        "B": "10K units",
+        "C": "12K units",
+        "D": "14K units"
+      },
+      "image": "/questions/mathematics/images/2013/obj_q16.jpg",
+      "answer": "B",
+      "answer_text": "10K units",
+      "book_key": "D",
+      "note": "Printed key says D (14K), but with |TF| = 6K and |FL| = 8K the shortest distance |TL| = √((6K)² + (8K)²) = 10K (option B); 14K is the sum of the two sides."
+    },
+    {
+      "number": 17,
+      "question": "A chord is 2 cm from the centre of a circle. If the length of the radius of the circle is 5 cm, find the length of the chord.",
+      "options": {
+        "A": "2√21 cm",
+        "B": "√42 cm",
+        "C": "2√19 cm",
+        "D": "√21 cm"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "2√21 cm"
+    },
+    {
+      "number": 18,
+      "question": "A cube and a cuboid have the same base area. The volume of the cube is 64 cm³ while that of the cuboid is 80 cm³. Find the height of the cuboid.",
+      "options": {
+        "A": "2 cm",
+        "B": "3 cm",
+        "C": "5 cm",
+        "D": "6 cm"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "5 cm",
+      "book_key": "A",
+      "note": "Printed key says A (2 cm), but the cube has side 4 cm so the base area is 16 cm², and the height of the cuboid is 80/16 = 5 cm (option C)."
+    },
+    {
+      "number": 19,
+      "question": "In the diagram, VX is a tangent to the circle UYW at W. If WY ∥ UV, ∠UYW = 95° and ∠UWY = 46°, find ∠UVW.",
+      "options": {
+        "A": "51°",
+        "B": "49°",
+        "C": "39°",
+        "D": "34°"
+      },
+      "image": "/questions/mathematics/images/2013/obj_q19.jpg",
+      "answer": "C",
+      "answer_text": "39°",
+      "note": "The book's working ends at 44°, which is not among the options, but it keys C. Here ∠YUW = 180° − (95° + 46°) = 39°, and by the alternate segment theorem and WY ∥ UV, ∠UVW = 39° (option C)."
+    },
+    {
+      "number": 20,
+      "question": "In the diagrams, |XZ| = |MN|, |ZY| = |MO| and |XY| = |NO|. Which of the following statements is true?",
+      "options": {
+        "A": "ΔZYX ≡ ΔOMN",
+        "B": "ΔYZX ≡ ΔNOM",
+        "C": "ΔZXY ≡ ΔMON",
+        "D": "ΔXYZ ≡ ΔNOM"
+      },
+      "image": "/questions/mathematics/images/2013/obj_q20.jpg",
+      "answer": "D",
+      "answer_text": "ΔXYZ ≡ ΔNOM"
+    },
+    {
+      "number": 21,
+      "question": "In the diagram, PQRS is a rhombus and ∠PSQ = 35°. Calculate the size of ∠PRQ.",
+      "options": {
+        "A": "65°",
+        "B": "55°",
+        "C": "45°",
+        "D": "35°"
+      },
+      "image": "/questions/mathematics/images/2013/obj_q21.jpg",
+      "answer": "B",
+      "answer_text": "55°"
+    },
+    {
+      "number": 22,
+      "question": "Find the value of m in the diagram.",
+      "options": {
+        "A": "34°",
+        "B": "27°",
+        "C": "23°",
+        "D": "17°"
+      },
+      "image": "/questions/mathematics/images/2013/obj_q22.jpg",
+      "answer": "D",
+      "answer_text": "17°",
+      "note": "The book prints no key letter for this question; the answer is worked out from the book's working."
+    },
+    {
+      "number": 23,
+      "question": "In the diagram, O is the centre of the circle, OM ∥ XZ and ∠ZOM = 25°. Calculate ∠XYZ.",
+      "options": {
+        "A": "50°",
+        "B": "55°",
+        "C": "60°",
+        "D": "65°"
+      },
+      "image": "/questions/mathematics/images/2013/obj_q23.jpg",
+      "answer": "D",
+      "answer_text": "65°"
+    },
+    {
+      "number": 24,
+      "question": "If sin x = 5/13 and 0° ≤ x ≤ 90°, find the value of (cos x − tan x).",
+      "options": {
+        "A": "7/13",
+        "B": "12/13",
+        "C": "79/156",
+        "D": "209/156"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "79/156",
+      "note": "The book prints no key letter for this question; the answer is worked out from the book's working."
+    },
+    {
+      "number": 25,
+      "question": "An object is 6 m away from the base of a mast. The angle of depression of the object from the top of the mast is 50°. Find, correct to 2 decimal places, the height of the mast.",
+      "options": {
+        "A": "8.60 m",
+        "B": "7.51 m",
+        "C": "7.15 m",
+        "D": "1.19 m"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "7.15 m",
+      "note": "The book prints no key letter for this question; the answer is worked out from the book's working. Height = 6 tan 50° = 7.15 m."
+    },
+    {
+      "number": 26,
+      "question": "The bearing of Y from X is 060° and the bearing of Z from Y = 060°. Find the bearing of X from Z.",
+      "options": {
+        "A": "300°",
+        "B": "240°",
+        "C": "180°",
+        "D": "120°"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "240°"
+    },
+    {
+      "number": 27,
+      "question": "Which of the following is not a probability of Mary scoring 85% in a mathematics test?",
+      "options": {
+        "A": "0.15",
+        "B": "0.57",
+        "C": "0.94",
+        "D": "1.01"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "1.01"
+    },
+    {
+      "number": 28,
+      "question": "Use this histogram to answer questions 28 and 29. Estimate the mode of the distribution.",
+      "options": {
+        "A": "51.5",
+        "B": "52.5",
+        "C": "53.5",
+        "D": "54.5"
+      },
+      "image": "/questions/mathematics/images/2013/obj_q28_29.jpg",
+      "answer": "C",
+      "answer_text": "53.5"
+    },
+    {
+      "number": 29,
+      "question": "Using the same histogram, what is the median class?",
+      "options": {
+        "A": "60.5 − 70.5",
+        "B": "50.5 − 60.5",
+        "C": "40.5 − 50.5",
+        "D": "30.5 − 40.5"
+      },
+      "image": "/questions/mathematics/images/2013/obj_q28_29.jpg",
+      "answer": "B",
+      "answer_text": "50.5 − 60.5"
+    },
+    {
+      "number": 30,
+      "question": "If 2 log_x (3 3/8) = 6, find the value of x.",
+      "options": {
+        "A": "3/2",
+        "B": "4/3",
+        "C": "2/3",
+        "D": "1/2"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "3/2",
+      "note": "The '= 6' is cut off in the printed question; it is read from the working."
+    },
+    {
+      "number": 31,
+      "question": "If P = {y : 2y ≥ 6} and Q = {y : y − 3 ≤ 4}, where y is an integer, find P∩Q.",
+      "options": {
+        "A": "[3, 4]",
+        "B": "[3, 7]",
+        "C": "{3, 4, 5, 6, 7}",
+        "D": "[4, 5, 6]"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "{3, 4, 5, 6, 7}"
+    },
+    {
+      "number": 32,
+      "question": "Find the values of k in the equation 6k² = 5k + 6.",
+      "options": {
+        "A": "{−2/3, −3/2}",
+        "B": "{−2/3, 3/2}",
+        "C": "{2/3, −3/2}",
+        "D": "{2/3, 3/2}"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "{−2/3, 3/2}"
+    },
+    {
+      "number": 33,
+      "question": "If y varies directly as the square root of (x + 1) and y = 6 when x = 3, find x when y = 9.",
+      "options": {
+        "A": "8",
+        "B": "7",
+        "C": "6",
+        "D": "5"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "8",
+      "note": "The book prints no key letter for this question; the answer is worked out from the book's working."
+    },
+    {
+      "number": 34,
+      "question": "The graph of the relation y = x² + 2x + k passes through the point (2, 0). Find the value of k.",
+      "options": {
+        "A": "0",
+        "B": "−2",
+        "C": "−4",
+        "D": "−8"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "−8"
+    },
+    {
+      "number": 35,
+      "question": "The pie chart shows the distribution of 600 mathematics textbooks for Arts, Business, Science and Technical classes. Use it to answer questions 35 and 36. How many textbooks are for the Technical class?",
+      "options": {
+        "A": "100",
+        "B": "150",
+        "C": "200",
+        "D": "250"
+      },
+      "image": "/questions/mathematics/images/2013/obj_q35_36.jpg",
+      "answer": "D",
+      "answer_text": "250"
+    },
+    {
+      "number": 36,
+      "question": "Using the same pie chart, what percentage of the total number of textbooks belongs to science?",
+      "options": {
+        "A": "12½%",
+        "B": "20⅚%",
+        "C": "25%",
+        "D": "41⅔%"
+      },
+      "image": "/questions/mathematics/images/2013/obj_q35_36.jpg",
+      "answer": "A",
+      "answer_text": "12½%"
+    },
+    {
+      "number": 37,
+      "question": "In the diagram, PQRST is a regular polygon with sides QR and TS produced to meet at V. Find the size of ∠RVS.",
+      "options": {
+        "A": "36°",
+        "B": "54°",
+        "C": "60°",
+        "D": "72°"
+      },
+      "image": "/questions/mathematics/images/2013/obj_q37.jpg",
+      "answer": "A",
+      "answer_text": "36°"
+    },
+    {
+      "number": 38,
+      "question": "What is the locus of the point X which moves relative to two fixed points P and M on a plane such that ∠PXM = 30°?",
+      "options": {
+        "A": "The bisector of the straight line joining P and M",
+        "B": "An arc of a circle with PM as a chord",
+        "C": "The bisector of angle PXM",
+        "D": "A circle centre X and radius PM"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "An arc of a circle with PM as a chord",
+      "book_key": "D",
+      "note": "Printed key says D, but the points X that see the segment PM under a fixed angle of 30° form an arc of a circle through P and M, with PM as a chord (option B)."
+    },
+    {
+      "number": 39,
+      "question": "In the diagram, PQ is a straight line. Calculate the value of the angle labelled 2y.",
+      "options": {
+        "A": "130°",
+        "B": "120°",
+        "C": "110°",
+        "D": "100°"
+      },
+      "image": "/questions/mathematics/images/2013/obj_q39.jpg",
+      "answer": "D",
+      "answer_text": "100°"
+    },
+    {
+      "number": 40,
+      "question": "When a number is subtracted from 2, the result equals 4 less than one-fifth of the number. Find the number.",
+      "options": {
+        "A": "11",
+        "B": "15/2",
+        "C": "5",
+        "D": "5/2"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "5"
+    },
+    {
+      "number": 41,
+      "question": "Express 2/(x + 3) − 1/(x − 2) as a simple fraction.",
+      "options": {
+        "A": "(x − 7)/(x² + x − 6)",
+        "B": "(x − 1)/(x² + x − 6)",
+        "C": "(x − 2)/(x² + x − 6)",
+        "D": "(x + 7)/(x² + x − 6)"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "(x − 7)/(x² + x − 6)",
+      "note": "Option D is cut off in the photo and is a best reading."
+    },
+    {
+      "number": 42,
+      "question": "An interior angle of a regular polygon is 5 times each exterior angle. How many sides has the polygon?",
+      "options": {
+        "A": "15",
+        "B": "12",
+        "C": "9",
+        "D": "6"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "12",
+      "book_key": "D",
+      "note": "Printed key says D (6 sides), but interior + exterior = 180° with interior = 5 × exterior gives exterior = 30°, so n = 360/30 = 12 (option B)."
+    },
+    {
+      "number": 43,
+      "question": "In the diagram, ST ∥ PQ, reflex angle SRQ = 198° and ∠RQP = 72°. Find the value of y.",
+      "options": {
+        "A": "18°",
+        "B": "54°",
+        "C": "92°",
+        "D": "108°"
+      },
+      "image": "/questions/mathematics/images/2013/obj_q43.jpg",
+      "answer": "B",
+      "answer_text": "54°"
+    },
+    {
+      "number": 44,
+      "question": "Using the Venn diagram, find n(X∩Y′).",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "6"
+      },
+      "image": "/questions/mathematics/images/2013/obj_q44.jpg",
+      "answer": "A",
+      "answer_text": "2",
+      "note": "The book prints no key letter for this question; the answer is worked out from the book's working."
+    },
+    {
+      "number": 45,
+      "question": "Given that P = x² + 4x − 2 and Q = 2x − 1 and Q − P = 2, find x.",
+      "options": {
+        "A": "−2",
+        "B": "−1",
+        "C": "1",
+        "D": "2"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "−1",
+      "note": "The question prints 'Q − 1 = 2'; the book's working solves Q − P = 2, which gives (x + 1)² = 0."
+    },
+    {
+      "number": 46,
+      "question": "A pyramid has a rectangular base with dimensions 12 m by 8 m. If its height is 14 m, calculate the volume.",
+      "options": {
+        "A": "344 m³",
+        "B": "448 m³",
+        "C": "632 m³",
+        "D": "840 m³"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "448 m³"
+    },
+    {
+      "number": 47,
+      "question": "The slant height of a cone is 5 cm and the radius of its base is 3 cm. Find, correct to the nearest whole number, the volume of the cone. [Take π = 22/7]",
+      "options": {
+        "A": "48 cm³",
+        "B": "47 cm³",
+        "C": "38 cm³",
+        "D": "13 cm³"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "38 cm³"
+    },
+    {
+      "number": 48,
+      "question": "The distance between two towns is 50 km. It is represented on a map by 5 cm. Find the scale used.",
+      "options": {
+        "A": "1 : 1,000,000",
+        "B": "1 : 500,000",
+        "C": "1 : 100,000",
+        "D": "1 : 10,000"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "1 : 1,000,000",
+      "book_key": "C",
+      "note": "Printed key says C, but 50 km = 5,000,000 cm represented by 5 cm gives a scale of 1 : 1,000,000 (option A)."
+    },
+    {
+      "number": 49,
+      "question": "Given that (x + 2)(x² − 3x + 2) + 2(x + 2)(x − 1) = (x + 2)M, find M.",
+      "options": {
+        "A": "x² + x",
+        "B": "x(x + 2)",
+        "C": "x² + 2",
+        "D": "x² − x"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "x² − x",
+      "note": "Options A to C are hard to read in the photo; the working gives M = x² − x."
+    },
+    {
+      "number": 50,
+      "question": "An open cone with base radius 28 cm and perpendicular height 96 cm was stretched to form a sector of a circle. Calculate the area of the sector. [Take π = 22/7]",
+      "options": {
+        "A": "8800 cm²",
+        "B": "8448 cm²",
+        "C": "4400 cm²",
+        "D": "4224 cm²"
+      },
+      "image": "/questions/mathematics/images/2013/obj_q50.jpg",
+      "answer": "A",
+      "answer_text": "8800 cm²"
+    }
+  ]
+}

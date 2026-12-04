@@ -1,0 +1,107 @@
+{
+  "year": 2015,
+  "status": "fragment",
+  "notes": [
+    "Practical solutions (tail end, probably 2015 Paper 1) (book pages 172)",
+    "2013 objective: only Q1 and the diagram for Q2-3 are visible; 2015 objective: only Q1 (options partly cut).",
+    "Fragments at the right page edges (crocodile diagram, cell-division diagrams, 2015 questions 2-13, row 8 'nuchal crest' table fragment on p.150) are cut off and not extracted."
+  ],
+  "total_questions": 1,
+  "practical_set": [
+    {
+      "number": "unnumbered",
+      "parts": [
+        {
+          "number": "(d)(i)",
+          "type": "practical",
+          "question": "Differences between the cross sections of specimen T (orange) and V (tomato).",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "format": "table",
+            "columns": [
+              "Specimen T (Orange)",
+              "Specimen V (Tomato)"
+            ],
+            "rows": [
+              [
+                "Few or no seeds",
+                "many seeds present"
+              ],
+              [
+                "Bigger/larger seeds",
+                "smaller seeds present"
+              ],
+              [
+                "Epicarp/mesocarp are hard",
+                "Epicarp/mesocarp are soft/juicy"
+              ]
+            ]
+          },
+          "source_page": "p172",
+          "notes": "Item label inferred; top of the answer is on the previous page."
+        },
+        {
+          "number": "(d)(ii)",
+          "type": "practical",
+          "question": "Observable similarities between the cross section of specimens T (orange) and V (tomato).",
+          "question_source": "inferred_from_answer",
+          "answer": [
+            "Both have fused epicarp and mesocarp",
+            "Both have seeds/berry",
+            "Both have succulent endocarp"
+          ],
+          "source_page": "p172"
+        },
+        {
+          "number": "(e)",
+          "type": "practical",
+          "question": "Observable differences between specimens Xi and Xii.",
+          "question_source": "visible_heading",
+          "answer": {
+            "format": "table",
+            "columns": [
+              "Xi",
+              "Xii"
+            ],
+            "rows": [
+              [
+                "No node present",
+                "Node present"
+              ],
+              [
+                "No internode",
+                "Internode present"
+              ],
+              [
+                "Scale leaf/bark absent",
+                "Scale leaf/bark present"
+              ],
+              [
+                "White wood",
+                "Brown/Green stem"
+              ]
+            ]
+          },
+          "source_page": "p172"
+        },
+        {
+          "number": "(e)(ii)",
+          "type": "practical",
+          "question": "Difference to be noted (after planting).",
+          "question_source": "visible_heading",
+          "answer": "Xii will germinate while Xi will not germinate/will decay",
+          "source_page": "p172"
+        },
+        {
+          "number": "(e)(iii)",
+          "type": "practical",
+          "question": "Reason.",
+          "question_source": "visible_heading",
+          "answer": "Xii possess auxillary buds that will make germinate but they were removed in Xi.",
+          "source_page": "p172"
+        }
+      ]
+    }
+  ],
+  "questions_in_set": 1
+}

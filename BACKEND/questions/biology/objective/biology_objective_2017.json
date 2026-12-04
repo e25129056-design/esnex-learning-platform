@@ -1,0 +1,630 @@
+{
+  "year": 2017,
+  "status": "complete",
+  "total_questions": 50,
+  "notes": [
+    "Section A theory Q5 and practical Q3 are not in the photos.",
+    "Items with a 'review_flag' need a quick check against the book."
+  ],
+  "source": "Textbook pages 177-182",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "Which of the following groups of animals do not posses a nervous system?",
+      "options": {
+        "A": "Porifera",
+        "B": "Cnidaria",
+        "C": "Platyhelminthes",
+        "D": "Nematoda"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 2,
+      "stem": "The structural similarities in Paramecium and Euglena are in the",
+      "options": {
+        "A": "Shape of locomotory organs",
+        "B": "blunt anterior and pointed posterior",
+        "C": "presence of micro and mega nuclei in both",
+        "D": "presence of anterior and posterior contractile vacuoles"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 3,
+      "stem": "Which of the following organisms cannot exist freely on its own?",
+      "options": {
+        "A": "Chlamydomonas",
+        "B": "Amoeba",
+        "C": "Paramecium",
+        "D": "Plasmodium"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 4,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of an Arthropod. Study it and answer question 4"
+      },
+      "image": "images/2017_q4_arthropod_spider.jpg",
+      "image_description": "Spider-like arthropod with eight jointed legs.",
+      "stem": "The Arthropod in the diagram is not an insect because it",
+      "options": {
+        "A": "has a big head which is almost equal to the thorax",
+        "B": "has eight legs and no wings",
+        "C": "does not have visible eyes on its head",
+        "D": "has head, thorax and abdomen."
+      },
+      "answer": "B"
+    },
+    {
+      "number": 5,
+      "stem": "Which of the following cell organelles is the site for the production of ATP?",
+      "options": {
+        "A": "Lysosome",
+        "B": "Nucleus",
+        "C": "Mitochondrion",
+        "D": "Ribosome"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 6,
+      "stem": "An example of osmosis in plants is the",
+      "options": {
+        "A": "movement of water through the xylem",
+        "B": "loss of water vapour from the stomata",
+        "C": "translocation of food through the phloem",
+        "D": "absorption of water from the soil by the root"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 7,
+      "stem": "The organisms that can carry out both autotrophic and heterotrophic modes of nutrition is",
+      "options": {
+        "A": "Chlamydomonas",
+        "B": "Eudorina",
+        "C": "Euglena",
+        "D": "Spirogyra"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 8,
+      "shared_stem": {
+        "text": "The diagram below illustrates a part of the human skeleton. Study it and answer the questions 8 to 10."
+      },
+      "image": "images/2017_q8_10_arm_bones.jpg",
+      "image_description": "Two long bones side by side with parts labelled I, II, III and IV.",
+      "stem": "The diagram represents the bones of the",
+      "options": {
+        "A": "upper arm",
+        "B": "lower arm",
+        "C": "upper leg",
+        "D": "lower leg"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 9,
+      "shared_stem": {
+        "text": "The diagram below illustrates a part of the human skeleton. Study it and answer the questions 8 to 10."
+      },
+      "image": "images/2017_q8_10_arm_bones.jpg",
+      "image_description": "Two long bones side by side with parts labelled I, II, III and IV.",
+      "stem": "Which of the labelled parts articulates with the head of the trochlea to form a hinge joint?",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 10,
+      "shared_stem": {
+        "text": "The diagram below illustrates a part of the human skeleton. Study it and answer the questions 8 to 10."
+      },
+      "image": "images/2017_q8_10_arm_bones.jpg",
+      "image_description": "Two long bones side by side with parts labelled I, II, III and IV.",
+      "stem": "The labelled part that provides surface for the attachment of the triceps is",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 11,
+      "image": "images/2017_q11_stem_cross_section.jpg",
+      "stem": "The diagram below illustrates the transverse section of a",
+      "options": {
+        "A": "dicotyledonous root",
+        "B": "monocotyledonous root",
+        "C": "dicotyledonous stem",
+        "D": "monocotyledonous stem"
+      },
+      "answer": "C",
+      "image_description": "Transverse section of a stem/root with a ring of vascular bundles."
+    },
+    {
+      "number": 12,
+      "stem": "Which of the following actions does not occur during exhalation in man?",
+      "options": {
+        "A": "Thoracic cavity decreases in volume",
+        "B": "Diaphragm flattens",
+        "C": "Ribs move down and in",
+        "D": "Air pressure increases in the thoracic cavity"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 13,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of the urinary tubule in a mammal. Study it and answer questions 13 to 15."
+      },
+      "image": "images/2017_q13_15_urinary_tubule.jpg",
+      "image_description": "Nephron with parts labelled I, II, III and IV.",
+      "stem": "Which of the following substances is found in the part labelled II only?",
+      "options": {
+        "A": "Lipid",
+        "B": "Protein",
+        "C": "Salts",
+        "D": "Water"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 14,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of the urinary tubule in a mammal. Study it and answer questions 13 to 15."
+      },
+      "image": "images/2017_q13_15_urinary_tubule.jpg",
+      "image_description": "Nephron with parts labelled I, II, III and IV.",
+      "stem": "The part which contains the lowest concentration of urea is labelled",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 15,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of the urinary tubule in a mammal. Study it and answer questions 13 to 15."
+      },
+      "image": "images/2017_q13_15_urinary_tubule.jpg",
+      "image_description": "Nephron with parts labelled I, II, III and IV.",
+      "stem": "Which of the following substances is greater in concentration in the part labelled IV when compared to that of the part labelled I?",
+      "options": {
+        "A": "Lipid",
+        "B": "Glucose",
+        "C": "Urea",
+        "D": "Uric acid"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 16,
+      "stem": "Deamination of amino acids in the liver produces",
+      "options": {
+        "A": "blood sugar",
+        "B": "glycogen",
+        "C": "bile",
+        "D": "urea"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 17,
+      "stem": "Which of the following glands also serves as an exocrine gland?",
+      "options": {
+        "A": "Ovary",
+        "B": "Pancreas",
+        "C": "Adrenal",
+        "D": "Thyroid"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 18,
+      "stem": "Which of the following sequences is the correct route of the transmission of impulses along a reflex arc?",
+      "options": {
+        "A": "Receptor→sensory neurone→synapse→intermediate neurone→synapse→motor neurone→effector",
+        "B": "Receptor→motor neurone→synapse→intermediate neurone→synapse→sensory neurone→effector",
+        "C": "Effector→intermediate neurone→synapse→sensory neurone→synapse→motor neurone→receptor",
+        "D": "Effector→motor neurone→synapse→sensory neurone→synapse→intermediate neurone→receptor"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 19,
+      "stem": "When viewing an object that is close to the human eye, the",
+      "options": {
+        "A": "eye lens becomes thin",
+        "B": "ciliary muscles relax",
+        "C": "suspensory ligaments become taut",
+        "D": "eye lens become fat"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 20,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of the human sperm. Study it and answer questions 20 and 21."
+      },
+      "image": "images/2017_q20_21_human_sperm.jpg",
+      "image_description": "Human sperm with parts labelled I (head region) and II (middle piece/tail region).",
+      "stem": "The part labelled I is the",
+      "options": {
+        "A": "acrosome",
+        "B": "nucleus",
+        "C": "mitochondrion",
+        "D": "tail"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 21,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of the human sperm. Study it and answer questions 20 and 21."
+      },
+      "image": "images/2017_q20_21_human_sperm.jpg",
+      "image_description": "Human sperm with parts labelled I (head region) and II (middle piece/tail region).",
+      "stem": "The function of the part labelled II is to",
+      "options": {
+        "A": "fuse with the ovum during fertilization",
+        "B": "generate the energy for the sperm to swim to the fallopian tube",
+        "C": "help the sperm to swim forward",
+        "D": "dissolve the membrane of the egg during fertilization"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 22,
+      "stem": "Which of the following types of placentation is not common amongst syncarpous pistils?",
+      "options": {
+        "A": "Marginal",
+        "B": "Axile",
+        "C": "Parietal",
+        "D": "Free central"
+      },
+      "answer": "D",
+      "review_flag": "Key says D (Free central); check the book."
+    },
+    {
+      "number": 23,
+      "stem": "The complex energy-rich organic matter which living organisms need for life is",
+      "options": {
+        "A": "water",
+        "B": "air",
+        "C": "food",
+        "D": "mineral salts"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 24,
+      "stem": "Which of the following processes are associated with photosynthesis? I. Energy from sunlight is absorbed II. Carbon dioxide is evolved III. Oxygen is given off IV. Glucose is synthesized",
+      "options": {
+        "A": "I and II only",
+        "B": "I, II, and IV only",
+        "C": "I, III and IV only",
+        "D": "I, II, III and IV"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 25,
+      "stem": "Which of the following functions is associated with calcium in plants? Formation of",
+      "options": {
+        "A": "cell wall",
+        "B": "ribosomes",
+        "C": "proteins",
+        "D": "cell membrane"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 26,
+      "shared_stem": {
+        "text": "The diagrams below are illustrations of the dentition of an organism. Study them and answer question 26 to 28."
+      },
+      "image": "images/2017_q26_28_dentition.jpg",
+      "image_description": "Upper and lower jaw teeth with groups labelled W, X, Y and Z.",
+      "stem": "The dentition belongs to a",
+      "options": {
+        "A": "rabbit",
+        "B": "cat",
+        "C": "frog",
+        "D": "man"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 27,
+      "shared_stem": {
+        "text": "The diagrams below are illustrations of the dentition of an organism. Study them and answer question 26 to 28."
+      },
+      "image": "images/2017_q26_28_dentition.jpg",
+      "image_description": "Upper and lower jaw teeth with groups labelled W, X, Y and Z.",
+      "stem": "The function of the teeth labelled X is for",
+      "options": {
+        "A": "biting and grasping",
+        "B": "chewing and grinding",
+        "C": "tearing and grasping",
+        "D": "chewing and tearing"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 28,
+      "shared_stem": {
+        "text": "The diagrams below are illustrations of the dentition of an organism. Study them and answer question 26 to 28."
+      },
+      "image": "images/2017_q26_28_dentition.jpg",
+      "image_description": "Upper and lower jaw teeth with groups labelled W, X, Y and Z.",
+      "stem": "The teeth which are absent in the young of the organism are labelled",
+      "options": {
+        "A": "W",
+        "B": "X",
+        "C": "Y",
+        "D": "Z"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 29,
+      "stem": "The number of individuals that the environment can support over a long period of time is its",
+      "options": {
+        "A": "growth rate",
+        "B": "total capacity",
+        "C": "population capacity",
+        "D": "carrying capacity"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 30,
+      "stem": "A good site for secondary succession would be",
+      "options": {
+        "A": "a sand dune",
+        "B": "a bare rock",
+        "C": "a land that has just had forest fire",
+        "D": "a stretch of barren land"
+      },
+      "answer": "A",
+      "review_flag": "Printed key says A (sand dune); option C (land that has just had forest fire) looks more standard - verify."
+    },
+    {
+      "number": 31,
+      "stem": "A population which exceeds its carrying capacity and then collapses is represented graphically by a",
+      "options": {
+        "A": "bell-shaped curve",
+        "B": "linear curve",
+        "C": "sigmoid curve",
+        "D": "skewed curve"
+      },
+      "answer": "B",
+      "review_flag": "Printed key says B (linear curve); a population crash is usually shown by a J-shaped/boom-and-bust curve - verify."
+    },
+    {
+      "number": 32,
+      "stem": "The natural dwelling place of an organism is called its",
+      "options": {
+        "A": "ecological niche",
+        "B": "habitat",
+        "C": "population",
+        "D": "environment"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 33,
+      "stem": "Which of the following ecological factors will result in food shortage?",
+      "options": {
+        "A": "Drought",
+        "B": "Low rate of reproduction",
+        "C": "Emigration",
+        "D": "Topography"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 34,
+      "stem": "Soil permeability refers to",
+      "options": {
+        "A": "how easily water passes through the soil",
+        "B": "the proportion of air in the soil",
+        "C": "the proportion of water the soil holds",
+        "D": "how well water rises up the soils"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 35,
+      "stem": "Which of the following groups of organisms do not have members that can be called autotrophs?",
+      "options": {
+        "A": "Protists",
+        "B": "Mosses",
+        "C": "Chlorophyta",
+        "D": "Fungi"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 36,
+      "stem": "Which of the following pyramids gives the most accurate picture of the relationships between the organisms at the various trophic levels in a food chain? A pyramid of",
+      "options": {
+        "A": "numbers",
+        "B": "energy",
+        "C": "biomass",
+        "D": "size"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 37,
+      "stem": "Which of the following statements is not associated with pyramids of energy?",
+      "options": {
+        "A": "Efficiency of energy transfer between trophic levels can be studied.",
+        "B": "Comparisons of pyramids for different ecosystems can be made",
+        "C": "More accurate comparisons of trophic levels",
+        "D": "Representation of numbers of organisms at different trophic levels."
+      },
+      "answer": "D"
+    },
+    {
+      "number": 38,
+      "stem": "Which of the following materials is not easily biodegradable?",
+      "options": {
+        "A": "Polythene bags",
+        "B": "Cotton bag",
+        "C": "Hides and skin bag",
+        "D": "Paper bag"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 39,
+      "stem": "Which of the following pairs of organisms is in a mutualistic relationship?",
+      "options": {
+        "A": "Hydra and Sea anemone",
+        "B": "Hermit crab and Sea anemone",
+        "C": "Dodder plant and Cocoa plant",
+        "D": "Mistletoe and Kolanut"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 40,
+      "stem": "The establishment of game reserves and parks is a method of",
+      "options": {
+        "A": "conserving natural resources",
+        "B": "cultivating game",
+        "C": "controlling pollution",
+        "D": "cultural awareness"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 41,
+      "stem": "Which of the following practices is not used in conserving water?",
+      "options": {
+        "A": "Afforestation",
+        "B": "Damming",
+        "C": "Deforestation",
+        "D": "Reforestation"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 42,
+      "stem": "Which of the following resources cannot be renewed?",
+      "options": {
+        "A": "Air",
+        "B": "Petroleum",
+        "C": "Food crop",
+        "D": "Soil"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 43,
+      "image": "images/2017_q43_tongue_rolling_face.jpg",
+      "stem": "The type of variation illustrated above is",
+      "options": {
+        "A": "continuous variation",
+        "B": "discontinuous variation",
+        "C": "morphological variation",
+        "D": "environmental variation"
+      },
+      "answer": "B",
+      "image_description": "Face of a person rolling the tongue (label: Tongue). Use the diagram to answer question 43."
+    },
+    {
+      "number": 44,
+      "stem": "Which of the following characters is not a morphological variation?",
+      "options": {
+        "A": "Shape of the nose",
+        "B": "Colour of skin",
+        "C": "Colour of hair",
+        "D": "Tongue rolling"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 45,
+      "stem": "An apple plant can produce sexually and asexually and it has 40 chromosomes in its leaf cells. How many chromosomes would be in each gamete and somatic cell?",
+      "options": {
+        "A": "20 chromosomes in the gametes and 10 in the somatic cells",
+        "B": "40 chromosomes in the gametes and 20 in the somatic cells",
+        "C": "20 chromosomes in the gametes and 40 in the somatic cells",
+        "D": "40 chromosomes in the gametes and 40 in the somatic cells"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 46,
+      "stem": "Assuming that A is the gene for normal skin colour and is dominant, while a is the gene for albinism and is recessive, what is the likely genotype of the couple which had 50% normal and 50% albino offspring?",
+      "options": {
+        "A": "AA, aa",
+        "B": "Aa, aa",
+        "C": "AA, Aa",
+        "D": "Aa, Aa"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 47,
+      "stem": "Which of the following statements is true about mutation?",
+      "options": {
+        "A": "Phenotype is not involved",
+        "B": "Genotype is not involved",
+        "C": "Artificial induction is not possible",
+        "D": "Genotype is involved"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 48,
+      "stem": "One of the structural adaptations of mammals for movement on land is the development of the",
+      "options": {
+        "A": "hollow bones",
+        "B": "pentadactyl limb",
+        "C": "fused thoracic bones",
+        "D": "streamlined body"
+      },
+      "answer": "D",
+      "review_flag": "Printed key says D, but 'pentadactyl limb' (B) is the usual answer for movement on land - verify."
+    },
+    {
+      "number": 49,
+      "stem": "Which of the following traits is not characteristic of social insects?",
+      "options": {
+        "A": "All members are identical",
+        "B": "There is division of labour",
+        "C": "The members dwell in the same habitat",
+        "D": "Some members protect the queen"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 50,
+      "stem": "The gradual cumulative, adaptive and heritable changes in an organism over a long period of time resulting in new species is called",
+      "options": {
+        "A": "adaptation",
+        "B": "survival",
+        "C": "organic evolution",
+        "D": "interspecific competition"
+      },
+      "answer": "C"
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "year": 2018,
+  "status": "complete",
+  "total_questions": 5,
+  "notes": [
+    "Question 5 (Section B theory) and the solutions to practical Q2 and Q4 are not in the photos.",
+    "Items with a 'review_flag' need a quick check against the book."
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "section": "A",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Explain briefly how the structure of each of the following cells relate to their functions:",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "Sperm cell",
+              "answer": [
+                "Acrosome at the tip of the head which contains lytic enzyme that aid penetration into the egg cell during fertilization.",
+                "Mitochondria contain respiratory enzymes/for respiration that provide energy for locomotion/movement.",
+                "Nucleus - contains haploid number of chromosome/genetic material/DNA",
+                "Long tail, for swimming movement."
+              ]
+            },
+            {
+              "label": "ii",
+              "text": "Palisade cell",
+              "answer": [
+                "Tightly packed cells with vast number of chloroplast to absorb sunlight."
+              ]
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "text": "Make a drawing, 8 cm long, of the front view of the human female reproductive system and label fully.",
+          "answer": "Diagram of the front view of the Human female reproductive system.",
+          "image": "images/2018_q1b_female_reproductive_system.jpg",
+          "image_labels": [
+            "Funnel of oviduct",
+            "Oviduct",
+            "Ovary",
+            "Uterus",
+            "Cervix",
+            "Vagina",
+            "Vulva"
+          ]
+        },
+        {
+          "label": "c",
+          "text": "State two differences between reproduction in mammals and in amphibians.",
+          "answer_table": {
+            "headers": [
+              "Mammals",
+              "Amphibians"
+            ],
+            "rows": [
+              [
+                "Does not involve laying of eggs (except the monotreme)",
+                "Involves laying of eggs"
+              ],
+              [
+                "Fertilization is internal",
+                "Fertilization is external"
+              ],
+              [
+                "Embryo develops in the uterus",
+                "Embryo develops in water"
+              ],
+              [
+                "Show parental care",
+                "Show no parental care"
+              ],
+              [
+                "Feeding of embryo from the mother",
+                "Feeding of embryo from yolk and albumen"
+              ],
+              [
+                "Does not involve metamorphosis",
+                "Involves metamorphosis"
+              ]
+            ]
+          }
+        },
+        {
+          "label": "d",
+          "text": "State two methods of birth control in humans.",
+          "answer": [
+            "Abstinence",
+            "Female condom/femidom",
+            "Pills/oral contraceptive",
+            "Injections/depo-proveral"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "section": "A",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Name the gases involved in the photosynthesis of a plant.",
+          "answer": [
+            "Carbon dioxide",
+            "Oxygen"
+          ]
+        },
+        {
+          "label": "b",
+          "text": "State one role of each of the gases named in 2(a).",
+          "answer": {
+            "Carbon dioxide": "used to produce starch",
+            "Oxygen": "used by the plant for respiration"
+          }
+        },
+        {
+          "label": "c",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "What is variegated leaf?",
+              "answer": "A leaf in which chlorophyll is distributed in parches, e.g. ice plant, caladium and croton"
+            },
+            {
+              "label": "ii",
+              "text": "Which part of the variegated leaf would test positive when treated with iodine solution?",
+              "answer": "The green part containing chlorophyll"
+            },
+            {
+              "label": "iii",
+              "text": "State two reasons for the answer in 2(c)(ii).",
+              "answer": [
+                "Starch is formed only in the parts with chlorophyll",
+                "The white part (non-green parts) do not contain chlorophyll needed for the formation of starch"
+              ]
+            },
+            {
+              "label": "iv",
+              "text": "Name one mineral element required by plants for the formation of the part that would test positive in 2(c)(ii).",
+              "answer": [
+                "Magnesium",
+                "Iron"
+              ],
+              "note": "Book lists both Magnesium and Iron."
+            }
+          ]
+        },
+        {
+          "label": "d",
+          "text": "The table below indicates different methods by which organisms obtain food. Place the following organisms under the heading in the table below: Human, Mushroom, Venus flytrap, Waterleaf plant, Tapeworm, Elephant grass, Housefly, Lichen, Spirogyra, Rhizopus.",
+          "organisms": [
+            "Human",
+            "Mushroom",
+            "Venus flytrap",
+            "Waterleaf plant",
+            "Tapeworm",
+            "Elephant grass",
+            "Housefly",
+            "Lichen",
+            "Spirogyra",
+            "Rhizopus"
+          ],
+          "answer_table": {
+            "table_title": "Mode of Nutrition",
+            "answer": {
+              "Holozoic": [
+                "Human",
+                "Venus flytrap",
+                "Housefly"
+              ],
+              "Parasitic": [
+                "Tapeworm"
+              ],
+              "Symbiotic": [
+                "Lichen"
+              ],
+              "Saprophytic": [
+                "Mushroom",
+                "Rhizopus"
+              ],
+              "Autotrophic": [
+                "Waterleaf plant",
+                "Elephant grass",
+                "Spirogyra"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "section": "A",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Explain briefly the following terms",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "renewable natural resources;",
+              "answer": "Natural resources that can be renewed or replaced"
+            },
+            {
+              "label": "ii",
+              "text": "non-renewable natural resources",
+              "answer": "Natural resources that cannot be replaced/recovered once they have been used up."
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "text": "Give two example of each of;",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "renewable natural resources;",
+              "answer": [
+                "Plants",
+                "animals (wildlife)",
+                "water",
+                "air",
+                "soil"
+              ]
+            },
+            {
+              "label": "ii",
+              "text": "non-renewable natural resources",
+              "answer": [
+                "Petroleum",
+                "coal",
+                "tin",
+                "copper",
+                "uranium",
+                "natural gas"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "text": "State five ways of conserving forests.",
+          "answer": [
+            "Reforestation - planting of new trees in a place where the original trees have been cut down",
+            "Establishment of forest reserves",
+            "Prevention of bush fires",
+            "Education/public enlightenment campaign",
+            "Use of alternative source of fuel, such as cooking gas, kerosene and electricity for cooking and heating."
+          ]
+        },
+        {
+          "label": "d",
+          "text": "State four effects of adding animals manure to garden soil.",
+          "answer": [
+            "It binds light garden soil",
+            "It opens compact soil",
+            "It makes the soil to readily absorb and retain moisture",
+            "It adds nutrients to the soil/increase soil fertility",
+            "It balances the acid/base condition of the soil"
+          ]
+        },
+        {
+          "label": "e",
+          "text": "Give the possible genotypes in humans",
+          "answer_table": {
+            "headers": [
+              "Genotype",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "AA",
+                "Normal haemoglobin"
+              ],
+              [
+                "AS",
+                "Carrier"
+              ],
+              [
+                "SS",
+                "Sufferer/Sickler"
+              ],
+              [
+                "AA/AO",
+                "Blood group A"
+              ],
+              [
+                "BB/BO",
+                "Blood group B"
+              ],
+              [
+                "AB/AB",
+                "Blood group AB"
+              ],
+              [
+                "O/OO",
+                "Blood group O"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "section": "A",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Explain briefly the following terms:",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "Gene",
+              "answer": "A section of DNA which codes for the formation of a protein controlling a particular trait of the organism"
+            },
+            {
+              "label": "ii",
+              "text": "Hybrid",
+              "answer": "Offspring/progeny produced from a cross between two parents with contrasting characters"
+            },
+            {
+              "label": "iii",
+              "text": "Trait",
+              "answer": "Characteristic of an organism controlled by pairs of genes"
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "text": "Two heterozygous yellow flowers are crossed. Using a genetic diagram, state the phenotypic and genotypic ratios of the first filial generation.",
+          "answer": {
+            "parents": "Yy x Yy",
+            "gametes_parent_1": [
+              "Y",
+              "y"
+            ],
+            "gametes_parent_2": [
+              "Y",
+              "y"
+            ],
+            "f1_genotypes": [
+              "YY",
+              "Yy",
+              "Yy",
+              "yy"
+            ],
+            "phenotypic_ratio": "3:1",
+            "genotypic_ratio": "1:2:1"
+          },
+          "image": "images/2018_q4b_yy_cross_gametes.jpg"
+        },
+        {
+          "label": "c",
+          "text": "State four transmittable characters in plants",
+          "answer": [
+            "flower colour",
+            "seed colour",
+            "seed shape",
+            "pod shape",
+            "pod colour",
+            "stem length",
+            "leaf size",
+            "flower position"
+          ],
+          "note": "Book lists eight; any four required."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "section": "C (For Candidates in Nigeria)",
+      "parts": [
+        {
+          "label": "a",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "Explain briefly chemosynthesis as a mode of nutrition",
+              "answer": "Chemosynthesis is the process by which some organisms make their own food from inorganic raw materials, using energy released from inorganic reactions which they bring about."
+            },
+            {
+              "label": "ii",
+              "text": "Give two examples of organisms that carry out chemosynthesis",
+              "answer": [
+                "Nitrosomonas",
+                "Nitrobacter",
+                "sulphur bacteria",
+                "iron bacteria",
+                "nitrococcus"
+              ],
+              "note": "Photo also shows the word 'fungi' in this list - please check the book."
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "text": "List three gases in the atmosphere with their percentage composition.",
+          "answer_table": {
+            "headers": [
+              "Gases in the atmosphere",
+              "Percentage composition"
+            ],
+            "rows": [
+              [
+                "Nitrogen",
+                "78% - 79%"
+              ],
+              [
+                "Oxygen",
+                "21%"
+              ],
+              [
+                "Carbon dioxide",
+                "0.03%"
+              ]
+            ]
+          }
+        },
+        {
+          "label": "c",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "State four characteristics of a salt marsh habitat",
+              "answer": [
+                "The land is low-lying and forms a belt along coastline of big rivers with many creeks and lagoons.",
+                "Rainfall is heavy and frequent. The mean annual rainfall may sometimes be above 200 (unit unclear in photo).",
+                "The soil is always wet with some parts permanently water logged.",
+                "They are flooded periodically by salt water from the sea making them saline or salty.",
+                "Climate is hot with high relative humidity throughout the year."
+              ],
+              "note": "Book lists five; any four required."
+            },
+            {
+              "label": "ii",
+              "text": "Explain briefly how plants are modified for anchorage in a salt marsh habitat.",
+              "answer": [
+                "Development of stilt root for firm anchorage to the soil to prevent being washed away by tidal floods.",
+                "Some develop extensive fibrous roots for firm anchorage e.g. raphia palm and coconut palms."
+              ]
+            }
+          ]
+        },
+        {
+          "label": "d",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "List four bacterial diseases associated with poor food hygiene",
+              "answer": [
+                "Cholera",
+                "typhoid fever",
+                "tuberculosis",
+                "dysentery"
+              ]
+            },
+            {
+              "label": "ii",
+              "text": "State three effects of poor food hygiene",
+              "answer": [
+                "Damage to food items",
+                "Contamination of food",
+                "Food spoilage",
+                "It encourages houseflies which spread intestinal disease",
+                "Worm infestation"
+              ],
+              "note": "Book lists five; any three required."
+            }
+          ]
+        },
+        {
+          "label": "e",
+          "text": "A person was involved in a car accident and became unconscious due to excessive blood loss. Explain briefly how the blood lost could be restored.",
+          "answer": "The patient's blood could be restored through blood transfusion. However, before the transfusion it is important to test the compatibility of the donor's and recipient's blood to prevent clumping or agglutination of the red blood cells in the blood vessel of the recipient should the antibodies react with the antigens."
+        },
+        {
+          "label": "f",
+          "text": "State three differences between tillage and bush burning as farming practices.",
+          "answer_table": {
+            "headers": [
+              "Tillage",
+              "Bush burning"
+            ],
+            "rows": [
+              [
+                "It helps to loosen the soil",
+                "Does not loosen the soil"
+              ],
+              [
+                "It changes the structure and texture of the soil",
+                "It does not affect the structure and texture of the soil"
+              ],
+              [
+                "It exposes soil organisms",
+                "Does not expose soil organisms"
+              ],
+              [
+                "Does not consume/burn humus",
+                "It consumes/burns humus, causing loss of soil fertility"
+              ],
+              [
+                "Does not destroy useful organisms in the soil",
+                "Destroys useful organisms in the soil"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "year": 2015,
+  "status": "fragment",
+  "total_questions": 1,
+  "notes": [
+    "2015 Senior School Certificate Examination, Biology 2, Part 1 Objective Test (book pages 164)",
+    "2013 objective: only Q1 and the diagram for Q2-3 are visible; 2015 objective: only Q1 (options partly cut)."
+  ],
+  "source": "pages 164",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "Which of the following organisms is not a protozoan?",
+      "options": {
+        "A": "Amoeba",
+        "B": "Ascaris",
+        "C": "[not visible in photo]",
+        "D": "Paramecium"
+      },
+      "answer": null,
+      "notes": "WASSCE June 2015, Biology 2, Part 1 Objective Test. Options partly cut off; answer key not in photo (Ascaris is a nematode worm, so B is the likely answer).",
+      "question_source": "visible"
+    }
+  ]
+}

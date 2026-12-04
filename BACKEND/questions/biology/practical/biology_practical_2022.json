@@ -1,0 +1,426 @@
+{
+  "year": 2022,
+  "status": "complete",
+  "instruction": "Practical questions based on specimens A-M.",
+  "list_of_specimens": {
+    "Group I": {
+      "A": "Weevil-damaged bean seed",
+      "B": "Viable bean seed",
+      "C": "Dried maize grain soaked in water overnight",
+      "D": "Soldier termite (dead)",
+      "E": "Honey bee (dead)",
+      "F": "Muddy water (in a test tube)",
+      "G": "Lower jaw of a herbivore with teeth intact"
+    },
+    "Group II": {
+      "H": "Head of domestic fowl (complete)",
+      "J": "Quill feather",
+      "K": "Leg of domestic fowl (complete)",
+      "L": "Head of duck (complete)",
+      "M": "Leg of duck (complete)"
+    }
+  },
+  "practical_set": [
+    {
+      "number": 1,
+      "stem": "Study specimens A and C and answer questions 1(a) to 1(e).",
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Classify specimens A and C based on their life cycle.",
+          "answer": {
+            "A": "Annual/perennial",
+            "C": "Annual"
+          }
+        },
+        {
+          "label": "(b)",
+          "question": "State four observable differences between specimens A and C.",
+          "table": {
+            "columns": [
+              "Specimen A/weevil-damaged bean seed",
+              "Specimen C/maize grain"
+            ],
+            "answer_rows": [
+              [
+                "Brown/red/black in colour",
+                "White/yellow/cream in colour"
+              ],
+              [
+                "Presence of micropyle",
+                "Lacks micropyle"
+              ],
+              [
+                "Presence of one scar",
+                "Presence of two scars"
+              ],
+              [
+                "Presence of hilum",
+                "Absence of hilum"
+              ],
+              [
+                "Kidney shaped",
+                "Oblong shaped"
+              ],
+              [
+                "Presence of hole(s) on the seed",
+                "Absence of hole(s) on the seed"
+              ],
+              [
+                "Presence of testa",
+                "Presence of pericarp/fruit wall"
+              ]
+            ]
+          }
+        },
+        {
+          "label": "(c)",
+          "question": "State three ways by which the damage to specimen A could have been prevented.",
+          "answer": [
+            "Use of pesticides/fumigant/insecticides",
+            "Storage in air-tight containers",
+            "By irradiation/radiation of seeds",
+            "By freezing"
+          ]
+        },
+        {
+          "label": "(d)",
+          "question": "Name the type of germination that would be observed when specimens A and C are planted.",
+          "answer": {
+            "A": "Epigeal",
+            "C": "Hypogeal"
+          }
+        },
+        {
+          "label": "(e)",
+          "question": "Place a flat side of specimen C on the tile. Using the razor blade/scalpel/knife provided, cut through the specimen longitudinally.",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Make a drawing, 6cm to 8cm long of the cut surface of one half of specimen C and label fully.",
+              "answer": "Labelled longitudinal section of maize grain: pericarp and testa fused, endosperm, sheath of plumule, plumule, cotyledon, radicle, root cap, point of attachment to cob.",
+              "image": "images/2022_p3_q1e_maize_grain_section.png"
+            },
+            {
+              "label": "ii",
+              "question": "Add a drop of iodine solution to the cut surface of the other half of specimen C and record the activity on the table below.",
+              "table": {
+                "columns": [
+                  "Test",
+                  "Observation",
+                  "Inference"
+                ],
+                "answer_rows": [
+                  [
+                    "A drop of dilute iodine solution was added on the cut surface of specimen C",
+                    "Part of the endosperm turns blue-black; other parts/cotyledon turn brown",
+                    "Presence of starch; absence of starch (in the other parts)"
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "stem": "Study specimens D and E and answer questions 2(a) and 2(b). Study specimen G and answer questions 2(c) to 2(e).",
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Specimens D and E",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Name the specific habitats of each of specimens D and E.",
+              "answer": {
+                "D (soldier termite)": "Termitarium/anthill/mounds/stumps of dead trees",
+                "E (honey bee)": "Nest/hive"
+              }
+            },
+            {
+              "label": "ii",
+              "question": "State five observable structural differences between specimens D and E.",
+              "table": {
+                "columns": [
+                  "Specimen D/soldier termite",
+                  "Specimen E/honey bee"
+                ],
+                "answer_rows": [
+                  [
+                    "Big in size",
+                    "Small in size"
+                  ],
+                  [
+                    "Has big head",
+                    "Has small head"
+                  ],
+                  [
+                    "Presence of prominent or large mandible",
+                    "Presence of less prominent mandible"
+                  ],
+                  [
+                    "Blind/absence of eye",
+                    "Presence of a pair of compound eyes"
+                  ],
+                  [
+                    "Absence of sting",
+                    "Presence of sting"
+                  ],
+                  [
+                    "Absence of prong",
+                    "Presence of prong"
+                  ],
+                  [
+                    "Absence of wings",
+                    "Presence of wings"
+                  ]
+                ]
+              }
+            },
+            {
+              "label": "iii",
+              "question": "What is the behavioural adaptation that specimens D and E exhibit?",
+              "answer": "They are social insects"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "State two ways by which specimen E is of economic importance.",
+          "answer": [
+            "Pollination of flowers/pollinating agent",
+            "Production of honey",
+            "Employment/commerce",
+            "Production of beeswax/wax",
+            "Their stings could lead to death",
+            "Their stings lead to allergies/anaphylactic shock/difficulty in breathing/rashes/skin irritations"
+          ],
+          "answer_note": "Marking solution lists both beneficial and harmful points."
+        },
+        {
+          "label": "(c)",
+          "question": "On the table below, name the types of teeth present in specimen G and state one function each of the types of teeth named.",
+          "table": {
+            "columns": [
+              "Types of teeth",
+              "One function of teeth"
+            ],
+            "answer_rows": [
+              [
+                "Incisor",
+                "For cutting (of vegetation)/nibbling/gnawing/biting"
+              ],
+              [
+                "Premolar",
+                "Grinding/chewing"
+              ],
+              [
+                "Molar",
+                "Grinding/chewing"
+              ]
+            ]
+          }
+        },
+        {
+          "label": "(d)",
+          "question": "Mode of feeding",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Name the mode of feeding of the organism from which specimen G was obtained.",
+              "answer": "Herbivorous/herbivore"
+            },
+            {
+              "label": "ii",
+              "question": "State three ways by which specimen G adapts its organism to the mode of feeding stated in 2(d)(i).",
+              "answer": [
+                "Presence of diastema (space between incisor and premolar) which allows food to be rolled into bolus; it also separates freshly cut food/grass from the one being chewed",
+                "Presence of sharp chisel-shaped incisors for cutting vegetation (food)/gnawing/biting",
+                "Broad/ridged surface premolars for chewing/grinding"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(e)",
+          "question": "Name two mineral elements which are needed for the proper functioning of specimen G in the body.",
+          "answer": [
+            "Calcium",
+            "Phosphorus",
+            "Magnesium",
+            "Potassium",
+            "Zinc",
+            "Iron",
+            "Fluoride",
+            "Copper",
+            "Boron"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "stem": "Study specimens H, K, L and M and answer questions 3(a) to 3(f).",
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "State two observable structural differences between",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "specimens H and L",
+              "table": {
+                "columns": [
+                  "H/head of domestic fowl",
+                  "L/head of duck"
+                ],
+                "answer_rows": [
+                  [
+                    "Beak not serrated",
+                    "Serrated beak"
+                  ],
+                  [
+                    "Presence of comb",
+                    "Comb absent"
+                  ],
+                  [
+                    "Wattle present",
+                    "Wattle absent"
+                  ],
+                  [
+                    "Pointed/cylindrical beak",
+                    "Flat/broad beak"
+                  ],
+                  [
+                    "Short/stout beak",
+                    "Long beak"
+                  ]
+                ]
+              }
+            },
+            {
+              "label": "ii",
+              "question": "specimens K and M",
+              "table": {
+                "columns": [
+                  "K/leg of domestic fowl",
+                  "M/leg of duck"
+                ],
+                "answer_rows": [
+                  [
+                    "Long hind digit",
+                    "Short hind digit"
+                  ],
+                  [
+                    "Unwebbed toes/digits",
+                    "Webbed toes/digits"
+                  ],
+                  [
+                    "Prominent backward digit",
+                    "Reduced backward digit"
+                  ],
+                  [
+                    "Toes strongly clawed",
+                    "Toes not strongly clawed"
+                  ],
+                  [
+                    "Claws blunt",
+                    "Claws sharp"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "Adaptations and food",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "State two ways each by which specimens H and M adapt the organisms to their modes of life.",
+              "answer": {
+                "H": [
+                  "Eye at the side of the head, to focus on food on the ground/wide vision",
+                  "Short/stout beak, for picking grains/seeds from the soil/preening/courtship"
+                ],
+                "M": [
+                  "Presence of scales to minimize desiccation/protection",
+                  "Possession of long digits, to balance while walking on land/muddy water to obtain food",
+                  "Presence of claws, for defence/scratching the ground to search for food"
+                ]
+              }
+            },
+            {
+              "label": "ii",
+              "question": "Name two types of food that the organism that possesses specimen H feeds on.",
+              "answer": [
+                "Grains/seeds",
+                "Insects",
+                "Worms",
+                "Vegetables"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": "Make a drawing, 8cm to 10cm long of specimen M and label fully.",
+          "answer": "Labelled leg of duck: feather, shank, ankle joint, foot, scale, digit, web, claw.",
+          "image": "images/2022_p3_q3c_duck_leg.png"
+        },
+        {
+          "label": "(d)",
+          "question": "Name one habitat of the organism that possesses specimen K.",
+          "answer": [
+            "Hen coop",
+            "Terrestrial/land",
+            "On a tree",
+            "Poultry farm",
+            "Homes",
+            "Cage",
+            "Farmyard"
+          ]
+        },
+        {
+          "label": "(e)",
+          "question": "Name one feeding habit of each of the organisms that possesses specimens H and L.",
+          "answer": {
+            "H": "Omnivore",
+            "L": "Filter feeding"
+          }
+        },
+        {
+          "label": "(f)",
+          "question": "State two observable similarities between specimens:",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "H and L",
+              "answer": [
+                "Beaks",
+                "Eyes",
+                "Neck",
+                "Ear openings",
+                "Feathers",
+                "Nostrils"
+              ]
+            },
+            {
+              "label": "ii",
+              "question": "K and M",
+              "answer": [
+                "Claws",
+                "Scales",
+                "Four digits (three digits pointing forward and one digit pointing backward)"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions_in_set": 3
+}

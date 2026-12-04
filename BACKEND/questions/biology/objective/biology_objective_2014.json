@@ -1,0 +1,685 @@
+{
+  "year": 2014,
+  "status": "complete",
+  "total_questions": 50,
+  "notes": [
+    "2014 Paper 2 Objective Test (50 questions) with printed solutions (book pages 158-160)",
+    "2014 objective: printed answer key is complete (Q1-50). Q3, Q5 and Q12 keys look doubtful (see key_note). Q13 option A is cut off in the photo."
+  ],
+  "source": "pages 158-160",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "The excretory product in protozoans is",
+      "options": {
+        "A": "amino acids",
+        "B": "uric acids",
+        "C": "ammonia",
+        "D": "urea"
+      },
+      "answer": "C",
+      "question_source": "visible"
+    },
+    {
+      "number": 2,
+      "stem": "Which of the following is a living organism?",
+      "options": {
+        "A": "Muscle",
+        "B": "Nucleus",
+        "C": "Yeast",
+        "D": "Mitochondrion"
+      },
+      "answer": "C",
+      "question_source": "visible"
+    },
+    {
+      "number": 3,
+      "stem": "Which of the following organism is the most specialized?",
+      "options": {
+        "A": "Paramecium",
+        "B": "Amoeba",
+        "C": "Spirogyra",
+        "D": "Rhizopus"
+      },
+      "answer": "C",
+      "key_note": "Printed key says C; many sources would argue Paramecium (A) is the most specialised protozoan. Check with your teacher.",
+      "question_source": "visible"
+    },
+    {
+      "number": 4,
+      "stem": "Active transport can be defined as the movement of",
+      "options": {
+        "A": "substances from a region of high concentration to a region of low concentration",
+        "B": "substances from a region of low concentration to a region of high concentration across a living cell membrane",
+        "C": "substances across a living cell membrane using energy from the cell",
+        "D": "movement of molecules in a medium"
+      },
+      "answer": "C",
+      "notes": "Option A/B wording partly cut at the top; transcribed as best readable.",
+      "question_source": "visible"
+    },
+    {
+      "number": 5,
+      "stem": "Which of the following cell inclusion can destroy other cell organelles?",
+      "options": {
+        "A": "Centriole",
+        "B": "Ribosome",
+        "C": "Lysosome",
+        "D": "Mitochondrion"
+      },
+      "answer": "B",
+      "key_note": "Printed key says B, but lysosomes (C) are the organelles that digest/destroy other organelles. Likely a printing error in the key.",
+      "question_source": "visible"
+    },
+    {
+      "number": 6,
+      "stem": "In which of the following yam tissues will osmosis occur?",
+      "options": {
+        "A": "Boiled and peeled",
+        "B": "Raw and peeled",
+        "C": "Boiled and unpeeled",
+        "D": "Roasted and peeled"
+      },
+      "answer": "B",
+      "question_source": "visible"
+    },
+    {
+      "number": 7,
+      "image": "images/2014_leaf_section_Q7.png",
+      "stem": "The line XZ in the diagram below represents an actual distance of 10.0cm and the length of the diagram is 5.0cm. What is the magnification of the diagram?",
+      "options": {
+        "A": "x 0.2",
+        "B": "x 0.5",
+        "C": "x 2.0",
+        "D": "x 50.0"
+      },
+      "answer": "B",
+      "question_source": "visible"
+    },
+    {
+      "number": 8,
+      "stem": "The following events occur during mitosis in a cell: I. Chromatids separate; II. Chromosomes become visible; III. Chromosomes align at the equator; IV. Cytoplasm divides (Cytokinesis). The correct sequence of the events is",
+      "options": {
+        "A": "III, II, IV, I",
+        "B": "II, III, I, IV",
+        "C": "II, I, III, IV",
+        "D": "II, IV, I, III"
+      },
+      "answer": "B",
+      "notes": "Printed as 'VI' in the book for the fourth event; read as IV.",
+      "question_source": "visible"
+    },
+    {
+      "number": 9,
+      "stem": "Which of the following statements about asexual reproduction is correct? It",
+      "options": {
+        "A": "always involves one parent but the offspring are genetically different from the parent.",
+        "B": "may involve two parent but the offspring is always identical to one parent.",
+        "C": "always involves one parent and the offspring are genetically identical to the parent",
+        "D": "involves two parents but the offsprings is not genetically identical to any of the parents."
+      },
+      "answer": "C",
+      "question_source": "visible"
+    },
+    {
+      "number": 10,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of a mammalian bone. Use it to answer questions 10 and 11."
+      },
+      "image": "images/2014_mammalian_bone_Q10_11.png",
+      "stem": "The bone illustrated above is the",
+      "options": {
+        "A": "femur",
+        "B": "humerus",
+        "C": "radius",
+        "D": "ulna"
+      },
+      "answer": "A",
+      "question_source": "visible"
+    },
+    {
+      "number": 11,
+      "shared_stem": {
+        "text": "Refers to the mammalian bone diagram for Q10-11."
+      },
+      "image": "images/2014_mammalian_bone_Q10_11.png",
+      "stem": "The function of the part labelled I is to",
+      "options": {
+        "A": "fit into the glenoid cavity of the scapula",
+        "B": "fit into the acetabulum of the pelvic girdle",
+        "C": "support the lower arm",
+        "D": "prevent the arm from bending backwards"
+      },
+      "answer": "B",
+      "question_source": "visible"
+    },
+    {
+      "number": 12,
+      "stem": "Which of the following processes is not a function of the mammalian skin?",
+      "options": {
+        "A": "Regulation of body temperature",
+        "B": "Reception of external stimuli",
+        "C": "Excretion",
+        "D": "Gaseous exchange"
+      },
+      "answer": "B",
+      "key_note": "Printed key says B, but reception of stimuli IS a skin function; gaseous exchange (D) is not a function of mammalian skin. Likely key error.",
+      "question_source": "visible"
+    },
+    {
+      "number": 13,
+      "stem": "The legs of an accident victim with a fractured vertebral column and injured spinal cord could not be raised because",
+      "options": {
+        "A": "[partly cut off in photo] impulses from the receptors in the legs cannot travel to the brain",
+        "B": "impulses from the brain cannot travel to the legs.",
+        "C": "chemical substances will be released at synapses in the central nervous system.",
+        "D": "reflex actions cannot take place in the legs"
+      },
+      "answer": "B",
+      "notes": "Option A is cut off by the page edge; wording inferred. Q13 stem continues on p.159.",
+      "question_source": "visible"
+    },
+    {
+      "number": 14,
+      "stem": "Which of the following conditions in flowering plants enhance self pollination?",
+      "options": {
+        "A": "Cleistogamy",
+        "B": "Heterostyly",
+        "C": "Protandry",
+        "D": "Protogyny"
+      },
+      "answer": "A",
+      "question_source": "visible"
+    },
+    {
+      "number": 15,
+      "image": "images/2014_human_cerebrum_Q15.png",
+      "stem": "The diagram below is an illustration of the left side of the human cerebrum. The part labelled X controls",
+      "options": {
+        "A": "general memory",
+        "B": "speech",
+        "C": "sight",
+        "D": "respiratory functions"
+      },
+      "answer": "A",
+      "question_source": "visible"
+    },
+    {
+      "number": 16,
+      "shared_stem": {
+        "text": "Use the diagram below to answer question 16 only."
+      },
+      "image": "images/2014_lens_diagrams_Q16.png",
+      "stem": "The diagram above is an illustration of",
+      "options": {
+        "A": "normal sight",
+        "B": "short sightedness",
+        "C": "correction of long sightedness",
+        "D": "correction of short sightedness"
+      },
+      "answer": "C",
+      "question_source": "visible"
+    },
+    {
+      "number": 17,
+      "stem": "The inability to maintain proper balance of the body in humans may be due to a defect in the",
+      "options": {
+        "A": "cochlea",
+        "B": "Eustachian tube",
+        "C": "semi-circular canals",
+        "D": "oval window"
+      },
+      "answer": "C",
+      "question_source": "visible"
+    },
+    {
+      "number": 18,
+      "stem": "The following substances pass into the blood of the foetus from the mother's blood via the placenta except",
+      "options": {
+        "A": "carbon dioxide",
+        "B": "glucose",
+        "C": "viruses",
+        "D": "antibodies"
+      },
+      "answer": "A",
+      "question_source": "visible"
+    },
+    {
+      "number": 19,
+      "stem": "An inferior ovary of a flower is situated",
+      "options": {
+        "A": "below the floral parts",
+        "B": "above the floral parts",
+        "C": "at the same level with all the floral parts",
+        "D": "at the centre of the floral parts."
+      },
+      "answer": "A",
+      "question_source": "visible"
+    },
+    {
+      "number": 20,
+      "stem": "Older parts of plants roots do not normally absorb water because",
+      "options": {
+        "A": "they lack xylem",
+        "B": "they have small surface area",
+        "C": "the phloem is dead",
+        "D": "they lack root hairs"
+      },
+      "answer": "D",
+      "question_source": "visible"
+    },
+    {
+      "number": 21,
+      "stem": "The amount of starch in a germinating seed decreases because the starch is used up",
+      "options": {
+        "A": "for respiration and building up of cells",
+        "B": "to build cellulose cell wall",
+        "C": "to develop meristematic tissues",
+        "D": "for the production of enzymes"
+      },
+      "answer": "A",
+      "question_source": "visible"
+    },
+    {
+      "number": 22,
+      "stem": "The purpose of treating poor soil with lime is to increase the quantity of",
+      "options": {
+        "A": "nitrogen",
+        "B": "phosphorus",
+        "C": "calcium",
+        "D": "sulphur"
+      },
+      "answer": "C",
+      "question_source": "visible"
+    },
+    {
+      "number": 23,
+      "stem": "A meal consisting of yam and a lot of vegetables is not balanced because it does not contain",
+      "options": {
+        "A": "carbohydrates",
+        "B": "proteins",
+        "C": "vitamins",
+        "D": "mineral"
+      },
+      "answer": "B",
+      "question_source": "visible"
+    },
+    {
+      "number": 24,
+      "stem": "In a Biuret test, some protein was mixed with sodium hydroxide solution. Which of the following chemicals should be added to the mixture for a positive result?",
+      "options": {
+        "A": "Mercurous nitrate",
+        "B": "Copper sulphate",
+        "C": "Sodium carbonate",
+        "D": "Silver nitrate"
+      },
+      "answer": "B",
+      "question_source": "visible"
+    },
+    {
+      "number": 25,
+      "stem": "A characteristic feature of plant parasites is the",
+      "options": {
+        "A": "possession of holdfast",
+        "B": "possession of rhizoids",
+        "C": "development of hanging roots",
+        "D": "development of haustoria"
+      },
+      "answer": "D",
+      "question_source": "visible"
+    },
+    {
+      "number": 26,
+      "stem": "The part of leguminous plant where bacteria like Azotobacter can be found is",
+      "options": {
+        "A": "at the nodes of the stem",
+        "B": "at the internodes",
+        "C": "in the root nodules",
+        "D": "in the spongy mesophyll"
+      },
+      "answer": "C",
+      "question_source": "visible"
+    },
+    {
+      "number": 27,
+      "stem": "The following adaptations are associated with the flight of birds except",
+      "options": {
+        "A": "reduced body weight",
+        "B": "streamlined shape",
+        "C": "presence of powerful muscles",
+        "D": "clawed digits"
+      },
+      "answer": "D",
+      "question_source": "visible"
+    },
+    {
+      "number": 28,
+      "stem": "The following habitats can be found in West Africa except",
+      "options": {
+        "A": "mangrove swamp",
+        "B": "sahel savanna",
+        "C": "savanna grassland",
+        "D": "temperate grassland"
+      },
+      "answer": "D",
+      "question_source": "visible"
+    },
+    {
+      "number": 29,
+      "stem": "The difference between a community and population is",
+      "options": {
+        "A": "a community is made up of organisms of the same species while a population is made up of organisms of different species",
+        "B": "a community is made up of populations of living organisms while a population is made up of organisms of the same species.",
+        "C": "an ecological niche does not exist in the community but it does in a population.",
+        "D": "a community attracts competition but a population does not."
+      },
+      "answer": "B",
+      "question_source": "visible"
+    },
+    {
+      "number": 30,
+      "stem": "Which of the following statements about the circulation of water in nature is not correct? Water",
+      "options": {
+        "A": "constantly evaporates from seas, rivers, lakes and soil",
+        "B": "vapour rises, cools, condenses and precipitates as rain and dew.",
+        "C": "removed from oceans is permanently lost.",
+        "D": "is lost in plants by transportation and decay."
+      },
+      "answer": "C",
+      "question_source": "visible"
+    },
+    {
+      "number": 31,
+      "shared_stem": {
+        "text": "The diagram below illustrates an ecological instrument. Use it to answer questions 31 and 32."
+      },
+      "image": "images/2014_wind_vane_Q31_32.png",
+      "stem": "The instrument is",
+      "options": {
+        "A": "an anemometer",
+        "B": "a hygrometer",
+        "C": "a barometer",
+        "D": "a wind vane"
+      },
+      "answer": "D",
+      "question_source": "visible"
+    },
+    {
+      "number": 32,
+      "shared_stem": {
+        "text": "Refers to the instrument diagram for Q31-32."
+      },
+      "image": "images/2014_wind_vane_Q31_32.png",
+      "stem": "The instrument is used to measure the",
+      "options": {
+        "A": "direction of wind",
+        "B": "speed of wind",
+        "C": "air pressure in a habitat",
+        "D": "turbidity of water"
+      },
+      "answer": "A",
+      "question_source": "visible"
+    },
+    {
+      "number": 33,
+      "stem": "The following organisms are consumers except",
+      "options": {
+        "A": "earthworm",
+        "B": "Spirogyra",
+        "C": "bacteria",
+        "D": "Rhizopus"
+      },
+      "answer": "B",
+      "question_source": "visible"
+    },
+    {
+      "number": 34,
+      "shared_stem": {
+        "text": "Use the substances listed below to answer questions 34 and 35: I. Fertilizer; II. Insecticides; III. Sewage; IV. Crude oil; V. Sulphur dioxide."
+      },
+      "stem": "The atmosphere can be polluted by",
+      "options": {
+        "A": "I only",
+        "B": "III only",
+        "C": "IV only",
+        "D": "II and V only"
+      },
+      "answer": "D",
+      "question_source": "visible"
+    },
+    {
+      "number": 35,
+      "shared_stem": {
+        "text": "Use the substances listed below to answer questions 34 and 35: I. Fertilizer; II. Insecticides; III. Sewage; IV. Crude oil; V. Sulphur dioxide."
+      },
+      "stem": "Which of the substance constitute domestic waste?",
+      "options": {
+        "A": "I only",
+        "B": "III only",
+        "C": "IV only",
+        "D": "II and V only"
+      },
+      "answer": "B",
+      "question_source": "visible"
+    },
+    {
+      "number": 36,
+      "image": "images/2014_river_oxygen_table_Q36.png",
+      "stem": "Which of the towns is likely to be discharging untreated sewage in their river? (The table shows the oxygen level, number of green plants and fish in rivers flowing through four towns.)",
+      "options": {
+        "A": "Town A",
+        "B": "Town B",
+        "C": "Town C",
+        "D": "Town D"
+      },
+      "answer": "D",
+      "table": {
+        "columns": [
+          "Town",
+          "Oxygen level",
+          "Green plants",
+          "Fish"
+        ],
+        "rows": [
+          [
+            "A",
+            "High",
+            "Few",
+            "Many"
+          ],
+          [
+            "B",
+            "Low",
+            "Many",
+            "Many"
+          ],
+          [
+            "C",
+            "High",
+            "Few",
+            "Few"
+          ],
+          [
+            "D",
+            "Low",
+            "Many",
+            "Few"
+          ]
+        ]
+      },
+      "notes": "Options are the towns A-D. Table data: A: High O2, Few plants, Many fish; B: Low, Many, Many; C: High, Few, Few; D: Low, Many, Few. Option letters inferred from the table.",
+      "question_source": "visible"
+    },
+    {
+      "number": 37,
+      "stem": "Which of the following natural resources is non-renewable?",
+      "options": {
+        "A": "Water",
+        "B": "Coal",
+        "C": "Forest",
+        "D": "Air"
+      },
+      "answer": "B",
+      "question_source": "visible"
+    },
+    {
+      "number": 38,
+      "stem": "Which of the following statements is not a reason for banning bush burning? It",
+      "options": {
+        "A": "allows for quick regrowth of grasses.",
+        "B": "kills soil micro-organisms",
+        "C": "leaves the soil bare of vegetation",
+        "D": "burns off organic soil nutrients"
+      },
+      "answer": "A",
+      "question_source": "visible"
+    },
+    {
+      "number": 39,
+      "stem": "Which of the statements below explains why fertilizers are added to soils?",
+      "options": {
+        "A": "Increase the humus content of the soil",
+        "B": "Improving the water-retaining property of the soil",
+        "C": "Increasing the nutrient level of the soil",
+        "D": "Preventing soil erosion"
+      },
+      "answer": "C",
+      "question_source": "visible"
+    },
+    {
+      "number": 40,
+      "stem": "Characteristic that exhibit continuous variation are generally controlled by",
+      "options": {
+        "A": "a single gene",
+        "B": "recessive genes",
+        "C": "epistatic interactions",
+        "D": "multiple genes"
+      },
+      "answer": "D",
+      "question_source": "visible"
+    },
+    {
+      "number": 41,
+      "stem": "Differences in characteristics that exist among individual of the same species is referred to as",
+      "options": {
+        "A": "genetics",
+        "B": "dominance",
+        "C": "hybrid",
+        "D": "variation"
+      },
+      "answer": "D",
+      "question_source": "visible"
+    },
+    {
+      "number": 42,
+      "stem": "Which of the following traits is not a morphological variation in humans?",
+      "options": {
+        "A": "Ability to taste PTC",
+        "B": "Colour",
+        "C": "Fingerprint",
+        "D": "Size"
+      },
+      "answer": "A",
+      "question_source": "visible"
+    },
+    {
+      "number": 43,
+      "stem": "Which of the following statements about chromosome is correct?",
+      "options": {
+        "A": "All the chromosomes of a species are the same in shape",
+        "B": "The number present in a species is constant",
+        "C": "They are neatly arranged in the cytoplasm",
+        "D": "They bear ribosomes on their outer membranes"
+      },
+      "answer": "B",
+      "question_source": "visible"
+    },
+    {
+      "number": 44,
+      "stem": "A small stem from a hibiscus plants was placed in nutrient medium, and it developed into a new plant. The new plant was reproduced",
+      "options": {
+        "A": "asexually with a different genotype from the parent plant.",
+        "B": "sexually with a different genotype from the parent plant.",
+        "C": "asexually with the same genotype as the parent plant",
+        "D": "sexually with the same genotype as the parent plant"
+      },
+      "answer": "C",
+      "question_source": "visible"
+    },
+    {
+      "number": 45,
+      "stem": "The F1 generation of a cross between a red cock and white hen where all red because the gene for the",
+      "options": {
+        "A": "white colour did not segregate",
+        "B": "red colour was dominant",
+        "C": "white colour was dominant",
+        "D": "red colour was recessive"
+      },
+      "answer": "B",
+      "notes": "Word 'white' partly split by a printing artefact in the book.",
+      "question_source": "visible"
+    },
+    {
+      "number": 46,
+      "stem": "Which of the following disease can be inherited?",
+      "options": {
+        "A": "Pneumonia",
+        "B": "AIDS",
+        "C": "Sickle cell anaemia",
+        "D": "Goitre"
+      },
+      "answer": "C",
+      "question_source": "visible"
+    },
+    {
+      "number": 47,
+      "stem": "In dihybrid inheritance, Mendel considered",
+      "options": {
+        "A": "a pair of contrasting characters",
+        "B": "two pairs of contrasting characters",
+        "C": "three pairs of contrasting characters",
+        "D": "four pairs of contrasting characters."
+      },
+      "answer": "B",
+      "question_source": "visible"
+    },
+    {
+      "number": 48,
+      "stem": "The main reason for nuptial flight in termites is to",
+      "options": {
+        "A": "escape unfavourable conditions",
+        "B": "search for food",
+        "C": "form new colonies",
+        "D": "communicate with one another"
+      },
+      "answer": "C",
+      "key_note": "Options are printed with D = 'communicate with one another' and C = 'form new colonies'; key C matches 'form new colonies'. Option order as in the book's 2-column layout.",
+      "question_source": "visible"
+    },
+    {
+      "number": 49,
+      "stem": "Which of the following organisms is not a social insect?",
+      "options": {
+        "A": "Termites",
+        "B": "Ants",
+        "C": "Grasshoppers",
+        "D": "Bees"
+      },
+      "answer": "C",
+      "question_source": "visible"
+    },
+    {
+      "number": 50,
+      "stem": "Lamarck's theory of evolution is based on the fact that",
+      "options": {
+        "A": "organisms acquire genes from their parents",
+        "B": "organisms pass on acquired characters to their offspring.",
+        "C": "characteristic of organisms are determined by the creator",
+        "D": "characteristic of organisms are not the sum of their parents' characters."
+      },
+      "answer": "B",
+      "notes": "Wording of options A/B partly broken across lines in the photo.",
+      "question_source": "visible"
+    }
+  ]
+}

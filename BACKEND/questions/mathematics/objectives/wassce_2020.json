@@ -1,0 +1,731 @@
+{
+  "exam": "WASSCE",
+  "subject": "General Mathematics (Objective Test)",
+  "year": 2020,
+  "type": "objective",
+  "total_questions": 50,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Evaluate, correct to two decimal places, 75.0785 - 34.624 + 9.83.",
+      "options": {
+        "A": "30.60",
+        "B": "50.29",
+        "C": "50.28",
+        "D": "30.62"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "50.28",
+      "book_key": "C"
+    },
+    {
+      "number": 2,
+      "question": "If X = {x : x < 7} and Y = {y : y is a factor of 24} are subsets of μ = {1, 2, 3, ..., 10}, find X ∩ Y.",
+      "options": {
+        "A": "{2, 3, 4, 6}",
+        "B": "{1, 2, 3, 4, 6}",
+        "C": "{2, 3, 4, 6, 8}",
+        "D": "{1, 2, 3, 4, 6, 8}"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "{1, 2, 3, 4, 6}",
+      "book_key": "B"
+    },
+    {
+      "number": 3,
+      "question": "Simplify: [ (16/9)^(-3/2) × 16^(-3/4) ]^(1/3)",
+      "options": {
+        "A": "3/4",
+        "B": "9/16",
+        "C": "3/8",
+        "D": "1/4"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "3/8",
+      "book_key": "C"
+    },
+    {
+      "number": 4,
+      "question": "Find the least value of x which satisfies the equation 4x = 7 (mod 9).",
+      "options": {
+        "A": "7",
+        "B": "6",
+        "C": "5",
+        "D": "4"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "4",
+      "book_key": "D"
+    },
+    {
+      "number": 5,
+      "question": "Express 1 + 2 log10 3 in the form log10 q.",
+      "options": {
+        "A": "log10 90",
+        "B": "19 log10",
+        "C": "log10 9",
+        "D": "log10 6"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "log10 90",
+      "book_key": "A"
+    },
+    {
+      "number": 6,
+      "question": "If 101_two + 12_y = 23_five, find the value of y.",
+      "options": {
+        "A": "8",
+        "B": "7",
+        "C": "6",
+        "D": "5"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "6",
+      "book_key": "C",
+      "note": "The base of the last number is hard to read in the photo; reading it as base five gives y = 6, which matches the book key.",
+      "needs_review": true
+    },
+    {
+      "number": 7,
+      "question": "An amount of ₦550,000.00 was realised when a principal, x was saved at 2% simple interest for 5 years. Find the value of x.",
+      "options": {
+        "A": "₦470,000.00",
+        "B": "₦480,000.00",
+        "C": "₦490,000.00",
+        "D": "₦500,000.00"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "₦500,000.00",
+      "book_key": "D"
+    },
+    {
+      "number": 8,
+      "question": "Given that (√3 + √5)/√5 = x + y√15, find the value of (x + y).",
+      "options": {
+        "A": "1 3/5",
+        "B": "1 2/5",
+        "C": "1 1/5",
+        "D": "(option D not legible)"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "1 1/5",
+      "book_key": "C",
+      "note": "Option D is not legible in the photo. (√3+√5)/√5 = 1 + (1/5)√15, so x + y = 1 1/5."
+    },
+    {
+      "number": 9,
+      "question": "If x = 3 and y = -1, evaluate 2(x² - y³).",
+      "options": {
+        "A": "24",
+        "B": "22",
+        "C": "20",
+        "D": "16"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "20",
+      "book_key": "C"
+    },
+    {
+      "number": 10,
+      "question": "Solve 3x - 2y = 10 and x + 3y = 7 simultaneously.",
+      "options": {
+        "A": "x = -4 and y = 1",
+        "B": "x = -1 and y = -4",
+        "C": "x = 1 and y = 4",
+        "D": "x = 4 and y = 1"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "x = 4 and y = 1",
+      "book_key": "D"
+    },
+    {
+      "number": 11,
+      "question": "The implication x ⇒ y is equivalent to:",
+      "options": {
+        "A": "~y ⇒ ~x",
+        "B": "y ⇒ ~x",
+        "C": "~x ⇒ ~y",
+        "D": "y ⇒ x"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "~y ⇒ ~x",
+      "book_key": "A"
+    },
+    {
+      "number": 12,
+      "question": "The first term of a Geometric Progression (G.P.) is 3 and the 5th term is 48. Find the common ratio.",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "8",
+        "D": "16"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "2",
+      "book_key": "A"
+    },
+    {
+      "number": 13,
+      "question": "Solve: (1/3)(5 - 3x) < (2/5)(3 - 7x).",
+      "options": {
+        "A": "x > 7/22",
+        "B": "x < 7/22",
+        "C": "x > -7/22",
+        "D": "x > -7/22"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "x > 7/22",
+      "book_key": "A",
+      "note": "As printed, the inequality gives x < -7/27, which matches none of the options (C and D also print identically). The stem or options may be misprinted. The book key (A) is given.",
+      "needs_review": true
+    },
+    {
+      "number": 14,
+      "question": "Make m the subject of the relation k = √((m - y)/(m + 1)).",
+      "options": {
+        "A": "m = (y + k²)/(k² + 1)",
+        "B": "m = (y + k²)/(1 - k²)",
+        "C": "m = (y - k²)/(k² + 1)",
+        "D": "m = (y - k²)/(1 - k²)"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "m = (y + k²)/(1 - k²)",
+      "book_key": "B"
+    },
+    {
+      "number": 15,
+      "question": "Find the quadratic equation whose roots are 1/2 and -1/3.",
+      "options": {
+        "A": "3x² + x + 1 = 0",
+        "B": "6x² + x - 1 = 0",
+        "C": "3x² + x - 1 = 0",
+        "D": "6x² - x - 1 = 0"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "6x² - x - 1 = 0",
+      "book_key": "D"
+    },
+    {
+      "number": 16,
+      "question": "Given that x is directly proportional to y and inversely proportional to Z, x = 15 when y = 10 and Z = 4, find the equation connecting x, y and Z.",
+      "options": {
+        "A": "x = 6y/Z",
+        "B": "x = 12y/Z",
+        "C": "x = 3y/Z",
+        "D": "x = 3y/Z"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "x = 6y/Z",
+      "book_key": "A",
+      "note": "Options C and D print identically in the book; the answer is x = 6y/Z (A)."
+    },
+    {
+      "number": 17,
+      "question": "Two buses start from the same station at 9:00 a.m. and travel in opposite directions along the same straight road. The first bus travels at a speed of 72 km/h and the second at 48 km/h. At what time will they be 240 km apart?",
+      "options": {
+        "A": "1:00 pm",
+        "B": "12:00 noon",
+        "C": "11:00 am",
+        "D": "10:00 am"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "11:00 am",
+      "book_key": "C"
+    },
+    {
+      "number": 18,
+      "question": "A solid cuboid has length 7 cm, width 5 cm and height 4 cm. Calculate its total surface area.",
+      "options": {
+        "A": "280 cm²",
+        "B": "166 cm²",
+        "C": "140 cm²",
+        "D": "83 cm²"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "166 cm²",
+      "book_key": "D",
+      "note": "2(7×5 + 7×4 + 5×4) = 166 cm² (B). The book key (D, 83 cm²) is half the correct value."
+    },
+    {
+      "number": 19,
+      "question": "In the diagram, PQ // SR. Find the value of x.",
+      "options": null,
+      "image": "/questions/mathematics/images/2020/q19.jpg",
+      "answer": "B",
+      "answer_text": "x = 46° (computed; option list not printed)",
+      "book_key": "B",
+      "note": "No options are printed in the book for this question. Reading the 246° reflex angle as 114° at the bend, x + 68° = 114°, so x = 46°. The book key is B, and the letter was kept because the options are missing.",
+      "needs_review": true
+    },
+    {
+      "number": 20,
+      "question": "Find the equation of the line parallel to 2y = 3(x - 2) and passes through the point (2, 3).",
+      "options": {
+        "A": "y = 3x - 3",
+        "B": "y = 2x - 2",
+        "C": "y = 3x",
+        "D": "y = -2"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "y = 3x",
+      "book_key": "C",
+      "note": "The line should have gradient 3/2 and pass through (2,3), i.e. y = 3x/2. Option C is probably 'y = 3x/2' printed without the '/2'. Kept as the book key.",
+      "needs_review": true
+    },
+    {
+      "number": 21,
+      "question": "The expression (5x + 3)/(6x(x + 1)) will be undefined when x equals:",
+      "options": {
+        "A": "{0, 1}",
+        "B": "{0, -1}",
+        "C": "{-3, -1}",
+        "D": "{-3, 0}"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "{0, -1}",
+      "book_key": "B"
+    },
+    {
+      "number": 22,
+      "question": "A man is five times as old as his son. 4 years' time, the product of their ages will be 340. If the son's age is y, express the product of their ages in terms of y.",
+      "options": {
+        "A": "5y² - 16y - 380 = 0",
+        "B": "5y² + 24y - 308 = 0",
+        "C": "5y² - 16y - 330 = 0",
+        "D": "5y² + 24y - 324 = 0"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "5y² + 24y - 324 = 0",
+      "book_key": "D",
+      "note": "The photo reads '1 years time', but (5y + 4)(y + 4) = 340 gives 5y² + 24y - 324 = 0, which matches the book key D, so '4 years' is the intended reading."
+    },
+    {
+      "number": 23,
+      "question": "Simplify: a/b - b/a - c/b",
+      "options": {
+        "A": "(a - b + c)/ab",
+        "B": "(ab - bc - ac)/ab",
+        "C": "(a² - b² + ac)/ab",
+        "D": "(a² - b² - ac)/ab"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "(a² - b² - ac)/ab",
+      "book_key": "D",
+      "note": "The correct result is (a² - b² - ac)/ab. Option D is printed as 'a² - b² - ab' in the photo, which is most likely a misprint of 'ac'.",
+      "needs_review": true
+    },
+    {
+      "number": 24,
+      "question": "In the diagram, XYZ is an equilateral triangle of side 6 cm and T is the midpoint of XY. Find tan(∠XZT).",
+      "options": {
+        "A": "1/√3",
+        "B": "√3/2",
+        "C": "√3",
+        "D": "1/2"
+      },
+      "image": "/questions/mathematics/images/2020/q24.jpg",
+      "answer": "A",
+      "answer_text": "1/√3",
+      "book_key": "A"
+    },
+    {
+      "number": 25,
+      "question": "A fence 2.4 m tall, is 10 m away from a tree of height 16 m. Calculate the angle of elevation of the top of the tree from the top of the fence.",
+      "options": {
+        "A": "76.11°",
+        "B": "53.67°",
+        "C": "52.40°",
+        "D": "51.32°"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "53.67°",
+      "book_key": "B"
+    },
+    {
+      "number": 26,
+      "question": "Fati buys milk at ₦x per tin and sells each at a profit of ₦y. If she sells 10 tins of milk, how much does she receive from the sales?",
+      "options": {
+        "A": "₦(xy + 10)",
+        "B": "₦(x + 10y)",
+        "C": "₦(10x + y)",
+        "D": "₦10(x + y)"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "₦10(x + y)",
+      "book_key": "D"
+    },
+    {
+      "number": 27,
+      "question": "If tan y is positive and sin y is negative, in which quadrant would y lie?",
+      "options": {
+        "A": "First and Third only",
+        "B": "First and Second only",
+        "C": "Third only",
+        "D": "Second only"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "Third only",
+      "book_key": "A",
+      "note": "tan > 0 and sin < 0 only in the third quadrant. The book key (A) is wrong."
+    },
+    {
+      "number": 28,
+      "question": "The dimensions of a rectangular base of a right pyramid are 9 cm by 5 cm. If the volume of the pyramid is 105 cm³, how high is the pyramid?",
+      "options": {
+        "A": "10 cm",
+        "B": "6 cm",
+        "C": "8 cm",
+        "D": "7 cm"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "7 cm",
+      "book_key": "D"
+    },
+    {
+      "number": 29,
+      "question": "Each interior angle of a regular polygon is 168°. Find the number of sides of the polygon.",
+      "options": {
+        "A": "30",
+        "B": "36",
+        "C": "24",
+        "D": "18"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "30",
+      "book_key": "A"
+    },
+    {
+      "number": 30,
+      "question": "In the diagram, MN // PQ, ∠MNP = 2x and ∠NPQ = (3x - 50)°. Find the value of ∠NPQ.",
+      "options": {
+        "A": "200",
+        "B": "150",
+        "C": "120",
+        "D": "100"
+      },
+      "image": "/questions/mathematics/images/2020/q30.jpg",
+      "answer": "D",
+      "answer_text": "100",
+      "book_key": "D"
+    },
+    {
+      "number": 31,
+      "question": "The length of an arc of a circle of radius 3.5 cm is 1 19/36 cm. Calculate, correct to the nearest degree, the angle subtended by the arc at the centre of the circle. [Take π = 22/7]",
+      "options": {
+        "A": "55°",
+        "B": "36°",
+        "C": "25°",
+        "D": "22°"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "25°",
+      "book_key": "C",
+      "note": "The arc length is hard to read in the photo; 1 19/36 cm gives exactly 25°, matching the book key."
+    },
+    {
+      "number": 32,
+      "question": "In the diagram, PU // SR, PS // TR, QS // UR, |SR| = 8 cm, |PS| = 10 cm, |UR| = 15 cm and area of ΔSUR = 24 cm². Calculate the area of PTRS.",
+      "options": {
+        "A": "40 cm²",
+        "B": "48 cm²",
+        "C": "80 cm²",
+        "D": "120 cm²"
+      },
+      "image": "/questions/mathematics/images/2020/q32.jpg",
+      "answer": "B",
+      "answer_text": "48 cm²",
+      "book_key": "D",
+      "note": "Area of ΔSUR = ½ × 8 × h = 24 gives a height of 6 cm. PTRS is a parallelogram with base SR = 8, so its area is 8 × 6 = 48 cm². The book key (D) is wrong."
+    },
+    {
+      "number": 33,
+      "question": "In the diagram, PQR is a circle with centre O. If ∠OPQ = 48°, find the value of m.",
+      "options": {
+        "A": "96°",
+        "B": "90°",
+        "C": "68°",
+        "D": "42°"
+      },
+      "image": "/questions/mathematics/images/2020/q33.jpg",
+      "answer": "A",
+      "answer_text": "96°",
+      "book_key": "A"
+    },
+    {
+      "number": 34,
+      "question": "The pie chart shows the population of men, women and children in a city. If the population of the city is 1,800,000, how many men are in the city?",
+      "options": {
+        "A": "845,000",
+        "B": "600,000",
+        "C": "355,000",
+        "D": "250,000"
+      },
+      "image": "/questions/mathematics/images/2020/q34.jpg",
+      "answer": "C",
+      "answer_text": "355,000",
+      "book_key": "C",
+      "note": "The women sector is 120° and the children sector reads 169°, so men = 71°; 71/360 × 1,800,000 = 355,000."
+    },
+    {
+      "number": 35,
+      "question": "The mean of the numbers 15, 21, 17, 26, 18 and 29 is 21. Calculate the standard deviation.",
+      "options": {
+        "A": "9",
+        "B": "6",
+        "C": "5",
+        "D": "0"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "5",
+      "book_key": "C"
+    },
+    {
+      "number": 36,
+      "question": "In the diagram, O is the centre of the circle. SOQ is the diameter and ∠SRP = 37°. Find ∠PSQ.",
+      "options": {
+        "A": "127°",
+        "B": "65°",
+        "C": "53°",
+        "D": "37°"
+      },
+      "image": "/questions/mathematics/images/2020/q36.jpg",
+      "answer": "C",
+      "answer_text": "53°",
+      "book_key": "C"
+    },
+    {
+      "number": 37,
+      "question": "Find the sum of the interior angles of a pentagon.",
+      "options": {
+        "A": "340°",
+        "B": "350°",
+        "C": "540°",
+        "D": "550°"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "540°",
+      "book_key": "C"
+    },
+    {
+      "number": 38,
+      "question": "The diameter of a sphere is 12 cm. Calculate, correct to the nearest cm³, the volume of the sphere. [Take π = 22/7]",
+      "options": {
+        "A": "903 cm³",
+        "B": "904 cm³",
+        "C": "905 cm³",
+        "D": "906 cm³"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "905 cm³",
+      "book_key": "C"
+    },
+    {
+      "number": 39,
+      "question": "A box contains 12 identical balls of which 5 are red, 4 blue and the rest are green. If a ball is selected at random from the box, what is the probability that it is green?",
+      "options": {
+        "A": "3/4",
+        "B": "1/2",
+        "C": "1/3",
+        "D": "1/4"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "1/4",
+      "book_key": "D",
+      "note": "The options are very small in the photo (read as 3/4, 1/2, 1/3, 1/4). Green = 12 - 9 = 3, so P = 3/12 = 1/4."
+    },
+    {
+      "number": 40,
+      "question": "A box contains 12 identical balls of which 5 are red, 4 blue and the rest are green. If two balls are selected at random one after the other with replacement, what is the probability that both are red?",
+      "options": {
+        "A": "22/144",
+        "B": "5/33",
+        "C": "5/6",
+        "D": "103/132"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "22/144",
+      "book_key": "A",
+      "note": "(5/12)² = 25/144. Option A prints '22/144', which is most likely a misprint of 25/144, so A is the intended answer.",
+      "needs_review": true
+    },
+    {
+      "number": 41,
+      "question": "In the diagram, PQ is a straight line. If m = ½(x + y + z), find the value of m.",
+      "options": {
+        "A": "45°",
+        "B": "60°",
+        "C": "90°",
+        "D": "100°"
+      },
+      "image": "/questions/mathematics/images/2020/q41.jpg",
+      "answer": "B",
+      "answer_text": "60°",
+      "book_key": "B"
+    },
+    {
+      "number": 42,
+      "question": "The points on a linear graph are shown in the table: x = 6.20, 6.68, 7.50 and y = 3.90, 5.20, 6.50. Find the gradient (slope) of the line.",
+      "options": {
+        "A": "112",
+        "B": "2",
+        "C": "1",
+        "D": "12"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "2",
+      "book_key": "B",
+      "note": "With the values as read, the points are not collinear (slopes 2.71 and 1.59), so the table may have been misread or misprinted. The book key (B) is given.",
+      "needs_review": true
+    },
+    {
+      "number": 43,
+      "question": "In the diagram, O is the centre of the circle, PQ and RS are tangents to the circle. Find the value of (m + n).",
+      "options": {
+        "A": "120°",
+        "B": "90°",
+        "C": "75°",
+        "D": "60°"
+      },
+      "image": "/questions/mathematics/images/2020/q43.jpg",
+      "answer": "B",
+      "answer_text": "90°",
+      "book_key": "B"
+    },
+    {
+      "number": 44,
+      "question": "In the diagram, O is the centre of the circle. ∠NLM = 74°, ∠LMN = 39° and ∠LOM = x, find the value of x.",
+      "options": {
+        "A": "134°",
+        "B": "126°",
+        "C": "113°",
+        "D": "106°"
+      },
+      "image": "/questions/mathematics/images/2020/q44.jpg",
+      "answer": "A",
+      "answer_text": "134°",
+      "book_key": "C",
+      "note": "∠LNM = 180° - 74° - 39° = 67°, so x = 2 × 67° = 134°. The book key (C, 113°) is wrong."
+    },
+    {
+      "number": 45,
+      "question": "Which of the following is not a sufficient condition for two triangles to be congruent?",
+      "options": {
+        "A": "AAS",
+        "B": "SSS",
+        "C": "SAS",
+        "D": "SSA"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "SSA",
+      "book_key": "D"
+    },
+    {
+      "number": 46,
+      "question": "A woman received a discount of 20% on a piece of cloth she purchased from a shop. If she paid $525.00, what was the original price?",
+      "options": {
+        "A": "$675.25",
+        "B": "$660.26",
+        "C": "$656.25",
+        "D": "$616.25"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "$656.25",
+      "book_key": "C"
+    },
+    {
+      "number": 47,
+      "question": "The interquartile range of a distribution is 7. If the 25th percentile is 16, find the upper quartile.",
+      "options": {
+        "A": "35",
+        "B": "30",
+        "C": "23",
+        "D": "9"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "23",
+      "book_key": "A",
+      "note": "Q3 = Q1 + IQR = 16 + 7 = 23. The book key (A) is wrong."
+    },
+    {
+      "number": 48,
+      "question": "The graphs of the equations y = 2x + 5 and y = 2x² + x - 1 are shown. Use this information to answer questions 48 and 49.\nFind the points of intersection of the two graphs.",
+      "options": {
+        "A": "(2.0, 9.0) and (-1.5, 2.0)",
+        "B": "(2.0, 8.5) and (-1.5, 2.0)",
+        "C": "(2.0, 8.0) and (-1.5, 2.5)",
+        "D": "(2.0, 7.5) and (-1.5, 2.5)"
+      },
+      "image": "/questions/mathematics/images/2020/q48_49_50.jpg",
+      "answer": "A",
+      "answer_text": "(2.0, 9.0) and (-1.5, 2.0)",
+      "book_key": "C",
+      "note": "2x + 5 = 2x² + x - 1 gives 2x² - x - 6 = 0, so x = 2 or x = -1.5, with y = 9 and y = 2. The book key (C) is wrong."
+    },
+    {
+      "number": 49,
+      "question": "The graphs of the equations y = 2x + 5 and y = 2x² + x - 1 are shown. Use this information to answer questions 48 and 49.\nIf x = -2.5, what is the value of y on the curve?",
+      "options": {
+        "A": "y = 8.0",
+        "B": "y = 8.5",
+        "C": "y = 9.0",
+        "D": "y = 9.5"
+      },
+      "image": "/questions/mathematics/images/2020/q48_49_50.jpg",
+      "answer": "C",
+      "answer_text": "y = 9.0",
+      "book_key": "D",
+      "note": "y = 2(6.25) - 2.5 - 1 = 9.0. The book key (D) is wrong."
+    },
+    {
+      "number": 50,
+      "question": "If (x + 2) is a factor of x² + px - 10, find the value of p.",
+      "options": {
+        "A": "3",
+        "B": "-3",
+        "C": "7",
+        "D": "-7"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "-3",
+      "book_key": "B"
+    }
+  ]
+}

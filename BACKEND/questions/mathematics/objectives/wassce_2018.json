@@ -1,0 +1,691 @@
+{
+  "exam": "WASSCE 2018 Mathematics 1 – Objective Test",
+  "subject": "General Mathematics",
+  "year": 2018,
+  "type": "objective",
+  "total_questions": 50,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Simplify: √108 + √125 − √75",
+      "options": {
+        "A": "√3 + 5√5",
+        "B": "6√3 − 5√5",
+        "C": "6√3 + √2",
+        "D": "6√3 − √2"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "√3 + 5√5"
+    },
+    {
+      "number": 2,
+      "question": "Evaluate [64^(1/2) + 125^(1/3)]²",
+      "options": {
+        "A": "121",
+        "B": "144",
+        "C": "169",
+        "D": "196"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "169"
+    },
+    {
+      "number": 3,
+      "question": "Given that y varies inversely as the square of x, and x = 3 when y = 100, find the equation connecting x and y.",
+      "options": {
+        "A": "yx² = 300",
+        "B": "yx² = 900",
+        "C": "y = 100x/9",
+        "D": "y = 900x²"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "yx² = 900",
+      "note": "Option D is printed as 'y = 900x²' in the book."
+    },
+    {
+      "number": 4,
+      "question": "Find the value of x for which 32 (base four) = 22 (base x).",
+      "options": {
+        "A": "three",
+        "B": "five",
+        "C": "six",
+        "D": "seven"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "six"
+    },
+    {
+      "number": 5,
+      "question": "Simplify 2¼ × 3½ ÷ 4⅜",
+      "options": {
+        "A": "5/9",
+        "B": "1 1/5",
+        "C": "1 1/4",
+        "D": "1 4/5"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "1 4/5"
+    },
+    {
+      "number": 6,
+      "question": "There are 250 boys and 150 girls in a school. If 60% of the boys and 40% of the girls play football, what percentage of the school play football?",
+      "options": {
+        "A": "40.0%",
+        "B": "42.2%",
+        "C": "50.0%",
+        "D": "52.5%"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "52.5%",
+      "note": "Book key blank; computed (150 + 60) / 400 = 52.5%."
+    },
+    {
+      "number": 7,
+      "question": "If log₁₀(6x − 4) − log₁₀ 2 = 1, solve for x.",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "4"
+    },
+    {
+      "number": 8,
+      "question": "If F = (9/5)C + 32, find C when F = 98.6.",
+      "options": {
+        "A": "30",
+        "B": "37",
+        "C": "39",
+        "D": "41"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "37",
+      "note": "The formula is printed garbled as 'F = 9 C 32' (fraction lost); reconstructed as F = 9C/5 + 32, which gives the book's answer B."
+    },
+    {
+      "number": 9,
+      "question": "If y + 2x = 4 and y − 3x = −1, find the value of (x + y).",
+      "options": {
+        "A": "3",
+        "B": "2",
+        "C": "1",
+        "D": "−1"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "3"
+    },
+    {
+      "number": 10,
+      "question": "If x : y : z = 2 : 3 : 4, evaluate (9x + 3y)/(6z − 2y).",
+      "options": {
+        "A": "1 1/2",
+        "B": "2",
+        "C": "1 1/2",
+        "D": "3"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "1 1/2",
+      "note": "Options A and C are printed identically in the book (both 1 1/2); the value is 3/2 so A, as in the book key."
+    },
+    {
+      "number": 11,
+      "question": "Simplify (2 − 18m²)/(1 + 3m)",
+      "options": {
+        "A": "2(1 + 3m)",
+        "B": "2(2 + 3m²)",
+        "C": "2(1 − 3m)",
+        "D": "2(1 − 3m²)"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "2(1 − 3m)"
+    },
+    {
+      "number": 12,
+      "question": "A curve is such that when y = 0, x = −2 or x = 3. Find the equation of the curve.",
+      "options": {
+        "A": "y = x² − 5x − 6",
+        "B": "y = x² = 5x − 6",
+        "C": "y = x² + x − 6",
+        "D": "y = x² − x − 6"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "y = x² − x − 6",
+      "note": "Option B is printed 'y = x² = 5x − 6' in the book."
+    },
+    {
+      "number": 13,
+      "question": "The volume of a cylindrical tank, 10 m high is 385 m³. Find the diameter of the tank. [Take π = 22/7]",
+      "options": {
+        "A": "14 m",
+        "B": "10 m",
+        "C": "7 m",
+        "D": "5 m"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "7 m"
+    },
+    {
+      "number": 14,
+      "question": "The surface area of a sphere is 792/7 cm². Find, correct to the nearest whole number, its volume. [Take π = 22/7]",
+      "options": {
+        "A": "113 cm³",
+        "B": "131 cm³",
+        "C": "311 cm³",
+        "D": "414 cm³"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "113 cm³",
+      "note": "Book key blank; computed (r = 3, V = 36π ≈ 113)."
+    },
+    {
+      "number": 15,
+      "question": "A piece of thread of length 21.4 cm is used to form a sector of a circle of radius 4.2 cm on a piece of cloth. Calculate, correct to the nearest degree, the angle of the sector. [Take π = 22/7]",
+      "options": null,
+      "image": null,
+      "answer": null,
+      "answer_text": "177° (thread = arc + two radii); 292° if the thread is only the arc",
+      "needs_review": true,
+      "note": "The answer options for this question are not printed on the book page and the book key is blank, so no letter can be given. Computed: arc = 21.4 − 2(4.2) = 13 cm, angle = 13/(2π × 4.2) × 360 ≈ 177°."
+    },
+    {
+      "number": 16,
+      "question": "In the diagram, which of the following ratios is equal to |PN|/|PQ| ?",
+      "options": {
+        "A": "|PN|/|PR|",
+        "B": "|PM|/|PQ|",
+        "C": "|PM|/|PR|",
+        "D": "|PR|/|PQ|"
+      },
+      "image": "/questions/mathematics/images/2018/q16.jpg",
+      "answer": "C",
+      "answer_text": "|PM|/|PR|"
+    },
+    {
+      "number": 17,
+      "question": "In the diagram, PS and RS are tangents to the circle centre O, ∠PSR = 70°, ∠POR = m and ∠PQR = n. Find (m + n).",
+      "options": {
+        "A": "110°",
+        "B": "135°",
+        "C": "165°",
+        "D": "225°"
+      },
+      "image": "/questions/mathematics/images/2018/q17.jpg",
+      "answer": "C",
+      "answer_text": "165°",
+      "book_key": "D",
+      "note": "Computed: m = 180° − 70° = 110°, n = ½ × 110° = 55°, so m + n = 165°. The book key says D (225°), which does not match the diagram."
+    },
+    {
+      "number": 18,
+      "question": "Find the value of t in the diagram.",
+      "options": {
+        "A": "63°",
+        "B": "117°",
+        "C": "126°",
+        "D": "234"
+      },
+      "image": "/questions/mathematics/images/2018/q18.jpg",
+      "answer": "C",
+      "answer_text": "126°"
+    },
+    {
+      "number": 19,
+      "question": "In the diagram, PR is a tangent to the circle at Q, QT//RS, ∠SQR = 35° and ∠RSQ = 50°. Find the value of ∠QST.",
+      "options": {
+        "A": "40°",
+        "B": "65°",
+        "C": "85°",
+        "D": "95°"
+      },
+      "image": "/questions/mathematics/images/2018/q19.jpg",
+      "answer": "D",
+      "answer_text": "95°",
+      "book_key": "A",
+      "note": "Computed: alternate segment theorem gives ∠QTS = 35°; QT//RS gives ∠TQS = 50°; so ∠QST = 180° − 35° − 50° = 95°. The book key says A (40°), which does not fit any working."
+    },
+    {
+      "number": 20,
+      "question": "The angles of a polygon are x, 2x, 2x, (x + 30°), (x − 20°) and (x − 10°). Find the value of x.",
+      "options": {
+        "A": "45°",
+        "B": "84°",
+        "C": "85°",
+        "D": "95°"
+      },
+      "image": null,
+      "answer": null,
+      "answer_text": "x = 90° (not among the printed options)",
+      "book_key": "C",
+      "needs_review": true,
+      "note": "Six angles sum to 720°, so 8x = 720° and x = 90°. None of the printed options is 90°; the book key says C (85°)."
+    },
+    {
+      "number": 21,
+      "question": "If M and N are the points (−3, 8) and (5, −7) respectively, find |MN|.",
+      "options": {
+        "A": "8 units",
+        "B": "11 units",
+        "C": "15 units",
+        "D": "17 units"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "17 units"
+    },
+    {
+      "number": 22,
+      "question": "The equation of the line through the points (4, 2) and (−8, −2) is 3y = px + q, where p and q are constants. Find the value of p.",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "9"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "1",
+      "note": "Book key blank; computed (gradient 1/3, so 3y = x + 2, p = 1)."
+    },
+    {
+      "number": 23,
+      "question": "The angle of elevation of the top of a tree from a point 27 m away and on the same horizontal ground as the foot of the tree is 30°. Find the height of the tree.",
+      "options": {
+        "A": "27 m",
+        "B": "13.5√3 m",
+        "C": "13.5√2 m",
+        "D": "9√3 m"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "9√3 m"
+    },
+    {
+      "number": 24,
+      "question": "If tan x = 4/3, 0° < x < 90°, find the value of sin x − cos x.",
+      "options": {
+        "A": "1/10",
+        "B": "1/5",
+        "C": "5/12",
+        "D": "2/5"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "1/5",
+      "note": "Printed with a stray root sign; read as tan x = 4/3 (this gives the book's answer B)."
+    },
+    {
+      "number": 25,
+      "question": "Given that Y is 20 m on a bearing of 30° from X, how far south of Y is X?",
+      "options": {
+        "A": "10 m",
+        "B": "15 m",
+        "C": "25 m",
+        "D": "30 m"
+      },
+      "image": null,
+      "answer": null,
+      "answer_text": "20 cos 30° ≈ 17.3 m (not among the options); 10 m if the east distance is meant",
+      "needs_review": true,
+      "note": "Book key blank. Literal reading gives 17.3 m, which is not an option. The east distance is 20 sin 30° = 10 m (option A), which may be what was intended."
+    },
+    {
+      "number": 26,
+      "question": "The mean of 1, 3, 5, 7 and x is 4. Find the value of x.",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "6",
+        "D": "8"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "4"
+    },
+    {
+      "number": 27,
+      "question": "Find the median of 2, 1, 0, 3, 1, 1, 4, 0, 1 and 2.",
+      "options": {
+        "A": "0.0",
+        "B": "0.5",
+        "C": "1.0",
+        "D": "1.5"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "1.0"
+    },
+    {
+      "number": 28,
+      "question": "Using the table (number of goals scored by teams), calculate the probability that a team selected at random scored at most 3 goals.",
+      "options": {
+        "A": "3/25",
+        "B": "1/5",
+        "C": "6/25",
+        "D": "2/5"
+      },
+      "image": "/questions/mathematics/images/2018/q28_29_table.jpg",
+      "answer": "D",
+      "answer_text": "2/5",
+      "book_key": "C",
+      "note": "Computed: (3 + 1 + 6)/25 = 2/5. The book key says C (6/25), which is wrong."
+    },
+    {
+      "number": 29,
+      "question": "Using the same table, find the probability that a team selected at random scored either 4 or 7 goals.",
+      "options": {
+        "A": "9/25",
+        "B": "11/25",
+        "C": "6/25",
+        "D": "18/25"
+      },
+      "image": "/questions/mathematics/images/2018/q28_29_table.jpg",
+      "answer": "A",
+      "answer_text": "9/25"
+    },
+    {
+      "number": 30,
+      "question": "In the diagram, WXYZ is a rectangle with dimension 8 cm by 6 cm, P, Q, R and S are the midpoints of the sides of the rectangle as shown. What type of quadrilateral is the shaded region?",
+      "options": {
+        "A": "Trapezium",
+        "B": "Prism",
+        "C": "Rectangle",
+        "D": "Rhombus"
+      },
+      "image": "/questions/mathematics/images/2018/q30_31.jpg",
+      "answer": "D",
+      "answer_text": "Rhombus"
+    },
+    {
+      "number": 31,
+      "question": "Using the same diagram, calculate the area of the part of the rectangle that is not shaded.",
+      "options": {
+        "A": "25 cm²",
+        "B": "24 cm²",
+        "C": "16 cm²",
+        "D": "12 cm²"
+      },
+      "image": "/questions/mathematics/images/2018/q30_31.jpg",
+      "answer": "B",
+      "answer_text": "24 cm²"
+    },
+    {
+      "number": 32,
+      "question": "The total surface area of a hemisphere is 75π cm². Find its radius.",
+      "options": {
+        "A": "5.0 cm",
+        "B": "7.0 cm",
+        "C": "8.5 cm",
+        "D": "12.0 cm"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "5.0 cm",
+      "note": "Book key blank; computed 3πr² = 75π, r = 5."
+    },
+    {
+      "number": 33,
+      "question": "Find the values of x for which (x − 5)/(x(x − 1)) is undefined.",
+      "options": {
+        "A": "0 or 5",
+        "B": "−5 or 5",
+        "C": "−1 or 5",
+        "D": "0 or 1"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "0 or 1"
+    },
+    {
+      "number": 34,
+      "question": "Solve the equation 2x² − x − 6 = 0.",
+      "options": {
+        "A": "x = −3/2 or 2",
+        "B": "x = −2 or 3/2",
+        "C": "x = −3 or 2",
+        "D": "x = 3 or −2"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "x = −3/2 or 2"
+    },
+    {
+      "number": 35,
+      "question": "Factorize completely the expression (x + 2)² − (2x + 1)²",
+      "options": {
+        "A": "(3x + 2)(1 − x)",
+        "B": "(3x + 2)(1 − x)",
+        "C": "3(x + 2)2",
+        "D": "3(x + 1)(1 − x)"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "3(x + 1)(1 − x)",
+      "note": "Options A and B look identical and option C is garbled in the print. Computed: (x + 2 − 2x − 1)(x + 2 + 2x + 1) = 3(1 − x)(x + 1), which is D."
+    },
+    {
+      "number": 36,
+      "question": "Find the nth term of the sequence 2 × 3, 4 × 6, 8 × 9, 16 × 12, ...",
+      "options": {
+        "A": "2ⁿ × 3(n + 1)",
+        "B": "2ⁿ × 3n",
+        "C": "2ⁿ × 3ⁿ",
+        "D": "2ⁿ × 3ⁿ⁻¹"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "2ⁿ × 3n",
+      "note": "Book key blank; computed."
+    },
+    {
+      "number": 37,
+      "question": "If 3x ≡ 4 (mod 5), find the least value of x.",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "3",
+      "note": "Book key blank; computed (3 × 3 = 9 ≡ 4 mod 5)."
+    },
+    {
+      "number": 38,
+      "question": "The solution of x + 2 ≥ 2x + 1 is illustrated on the number line as",
+      "options": {
+        "A": "(see image)",
+        "B": "(see image)",
+        "C": "(see image)",
+        "D": "(see image)"
+      },
+      "image": "/questions/mathematics/images/2018/q38.jpg",
+      "answer": "A",
+      "answer_text": "x ≤ 1 (arrow pointing left from 1)",
+      "note": "The inequality is garbled in the print ('x + 2 ≥ + 1'); reconstructed as x + 2 ≥ 2x + 1, which agrees with the book key A. The options are the four number lines in the image."
+    },
+    {
+      "number": 39,
+      "question": "If p and q are two statements, under what condition would p → q be false?",
+      "options": {
+        "A": "If p is true and q is true",
+        "B": "If p is true and q is false",
+        "C": "If p is false and q is false",
+        "D": "If p is false and q is true"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "If p is true and q is false",
+      "book_key": "C",
+      "note": "An implication is false only when p is true and q is false. The book key says C, which is wrong."
+    },
+    {
+      "number": 40,
+      "question": "The diagram shows a trapezium inscribed in a semi-circle. If O is the mid-point of WZ and |WX| = |XY| = |YZ|, calculate the value of m.",
+      "options": {
+        "A": "90°",
+        "B": "60°",
+        "C": "45°",
+        "D": "30°"
+      },
+      "image": "/questions/mathematics/images/2018/q40.jpg",
+      "answer": "B",
+      "answer_text": "60°",
+      "note": "Book key blank; computed. Equal chords WX, XY, YZ each subtend 60° at O, so the marked angle at Z is 60°."
+    },
+    {
+      "number": 41,
+      "question": "Find the inter-quartile range of 1, 3, 4, 5, 8, 9, 10, 11, 12, 14, 16.",
+      "options": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "9"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "8",
+      "note": "Book key blank; computed (Q1 = 4, Q3 = 12)."
+    },
+    {
+      "number": 42,
+      "question": "Donations during the launching of a church project were sent in sealed envelopes. The table shows the distribution of the amount of money in the envelope. How much was the total donation?",
+      "options": {
+        "A": "N26,792.00",
+        "B": "N26,972.00",
+        "C": "N62,792.00",
+        "D": "N62,972.00"
+      },
+      "image": "/questions/mathematics/images/2018/q42.jpg",
+      "answer": "D",
+      "answer_text": "N62,972.00"
+    },
+    {
+      "number": 43,
+      "question": "In the diagram, PQ is a straight line, (n + r) = 130°, (m + n) = 110° and (m + r) = 120°. Find the ratio of m : n : r.",
+      "options": {
+        "A": "2 : 3 : 4",
+        "B": "3 : 4 : 5",
+        "C": "4 : 5 : 6",
+        "D": "5 : 6 : 7"
+      },
+      "image": "/questions/mathematics/images/2018/q43.jpg",
+      "answer": "D",
+      "answer_text": "5 : 6 : 7"
+    },
+    {
+      "number": 44,
+      "question": "If x : y = 1/4 : 3/8 and y : z = 1/3 : 4/9, find x : z.",
+      "options": {
+        "A": "2 : 3",
+        "B": "3 : 4",
+        "C": "3 : 8",
+        "D": "1 : 2"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "1 : 2",
+      "note": "Book key blank; computed (x:y = 2:3, y:z = 3:4)."
+    },
+    {
+      "number": 45,
+      "question": "Find the mean deviation of 20, 30, 25, 40, 35, 50, 45, 40, 20 and 45.",
+      "options": {
+        "A": "8",
+        "B": "9",
+        "C": "10",
+        "D": "12"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "9",
+      "book_key": "C",
+      "note": "Computed: mean = 35, sum of absolute deviations = 90, mean deviation = 9. The book key says C (10), which is wrong."
+    },
+    {
+      "number": 46,
+      "question": "M and N are two subsets of the universal set (U). If n(U) = 48, n(M) = 20, n(N) = 30 and n(M∪N) = 40, find n(M∩N).",
+      "options": {
+        "A": "18",
+        "B": "20",
+        "C": "30",
+        "D": "38"
+      },
+      "image": null,
+      "answer": null,
+      "answer_text": "10 (not among the printed options)",
+      "needs_review": true,
+      "note": "Book key blank. n(M∩N) = 20 + 30 − 40 = 10, which is not among the options, so the question or its options are misprinted."
+    },
+    {
+      "number": 47,
+      "question": "Express 0.612 in the form x/y, where x and y are integers and y ≠ 0.",
+      "options": {
+        "A": "153/250",
+        "B": "68/111",
+        "C": "61/100",
+        "D": "21/33"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "153/250"
+    },
+    {
+      "number": 48,
+      "question": "In the diagram, PQ//RS. Find x in terms of y and z.",
+      "options": {
+        "A": "x = 240° − y − z",
+        "B": "x = 180° − y − z",
+        "C": "x = 360° + y − z",
+        "D": "x = 360° − y − z"
+      },
+      "image": "/questions/mathematics/images/2018/q48.jpg",
+      "answer": "B",
+      "answer_text": "x = 180° − y − z",
+      "note": "Answer taken from the book key; the angle markings in the photographed diagram could not be re-derived independently."
+    },
+    {
+      "number": 49,
+      "question": "The diagonals of a rhombus WXYZ intersect at M. If |MW| = 5 cm and |MX| = 12 cm, calculate its perimeter.",
+      "options": {
+        "A": "42 cm",
+        "B": "48 cm",
+        "C": "52 cm",
+        "D": "60 cm"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "52 cm"
+    },
+    {
+      "number": 50,
+      "question": "The graphs of y = x² and y = x intersect at which of these points?",
+      "options": {
+        "A": "(0, 0), (1, 1)",
+        "B": "(0, 0), (0, 1)",
+        "C": "(1, 0), (0, 0)",
+        "D": "(0, 0), (0, 0)"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "(0, 0), (1, 1)",
+      "note": "Book key blank; computed."
+    }
+  ]
+}

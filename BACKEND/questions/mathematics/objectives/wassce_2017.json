@@ -1,0 +1,671 @@
+{
+  "exam": "WASSCE 2017 General Mathematics/Mathematics (Core) 1 – Objective Test",
+  "subject": "General Mathematics",
+  "year": 2017,
+  "type": "objective",
+  "total_questions": 50,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Express 0.0000407, correct to 2 significant figures.",
+      "options": {
+        "A": "0.0",
+        "B": "0.00004",
+        "C": "0.000041",
+        "D": "0.0000407"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "0.000041"
+    },
+    {
+      "number": 2,
+      "question": "If x varies inversely as y and y varies directly as z, what is the relationship between x and z?",
+      "options": {
+        "A": "x ∝ z",
+        "B": "x ∝ 1/z",
+        "C": "x ∝ z²",
+        "D": "x ∝ 1/z²"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "x ∝ 1/z",
+      "note": "Option (c) is printed as 'a ∝ z²' in the book; read as x ∝ z²."
+    },
+    {
+      "number": 3,
+      "question": "Evaluate (3¼ × 1⅗)/(11⅓ − 5⅓).",
+      "options": {
+        "A": "14/15",
+        "B": "13/15",
+        "C": "4/5",
+        "D": "11/15"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "13/15"
+    },
+    {
+      "number": 4,
+      "question": "Fig. 1 and Fig. 2 are the addition and multiplication tables respectively in modulo 5. Use these tables to solve the equation (n ⊕ 4) ⊕ 3 = 0 (mod 5).",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "image": "/questions/mathematics/images/2017/obj_q4.jpg",
+      "answer": "C",
+      "answer_text": "3"
+    },
+    {
+      "number": 5,
+      "question": "The ages of Tunde and Ola are in the ratio 1 : 2. If the ratio of Ola's age to Musa's age is 4 : 5, what is the ratio of Tunde's age to Musa's age?",
+      "options": {
+        "A": "1 : 4",
+        "B": "1 : 5",
+        "C": "2 : 5",
+        "D": "5 : 2"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "2 : 5"
+    },
+    {
+      "number": 6,
+      "question": "If M = {x : 3 ≤ x < 8} and N = {x : 8 < x ≤ 12}, which of the following is true? I. 8 ∈ M∩N  II. 8 ∈ M∪N  III. M∩N = ∅",
+      "options": {
+        "A": "III only",
+        "B": "I and II only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "III only"
+    },
+    {
+      "number": 7,
+      "question": "Given that a = log 7 and b = log 2, express log 35 in terms of a and b.",
+      "options": {
+        "A": "a + b + 1",
+        "B": "ab − 1",
+        "C": "a − b + 1",
+        "D": "b − a + 1"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "a − b + 1"
+    },
+    {
+      "number": 8,
+      "question": "If x = 2/3 and y = −6, evaluate xy − y/x.",
+      "options": {
+        "A": "0",
+        "B": "5",
+        "C": "8",
+        "D": "9"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "5"
+    },
+    {
+      "number": 9,
+      "question": "Solve the equation: 1/(5x) + 1/x = 3.",
+      "options": {
+        "A": "1/5",
+        "B": "2/5",
+        "C": "3/5",
+        "D": "4/5"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "2/5"
+    },
+    {
+      "number": 10,
+      "question": "A sum of ₦18,100 was shared among 5 boys and 4 girls with each boy taking ₦20.00 more than each girl. Find a boy's share.",
+      "options": {
+        "A": "₦1,820.00",
+        "B": "₦20,000.00",
+        "C": "₦2,020.00",
+        "D": "₦2,040.00"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "₦2,020.00",
+      "book_key": "B",
+      "note": "Printed key says B. The working finds a girl's share x = 2,000, so a boy's share is x + 20 = ₦2,020.00 (option C)."
+    },
+    {
+      "number": 11,
+      "question": "One factor of 7x² + 33x − 10 is",
+      "options": {
+        "A": "7x + 5",
+        "B": "x − 2",
+        "C": "7x − 2",
+        "D": "x − 5"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "7x − 2"
+    },
+    {
+      "number": 12,
+      "question": "Solve: −1/4 < (3/4)(3x − 2) < 1/2.",
+      "options": {
+        "A": "5/9 < x < 8/9",
+        "B": "−8/9 < x < 7/9",
+        "C": "−8/9 < x < 5/9",
+        "D": "−7/9 < x < 8/9"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "5/9 < x < 8/9"
+    },
+    {
+      "number": 13,
+      "question": "Simplify: 3x − (p − x) − (r − p)",
+      "options": {
+        "A": "2x − r",
+        "B": "2x + r",
+        "C": "4x − r",
+        "D": "2x − 2p − r"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "4x − r"
+    },
+    {
+      "number": 14,
+      "question": "An arc of a circle of radius 7.5 cm is 7.5 cm long. Find, correct to the nearest degree, the angle which the arc subtends at the centre of the circle. [Take π = 22/7]",
+      "options": {
+        "A": "29°",
+        "B": "57°",
+        "C": "65°",
+        "D": "115°"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "57°"
+    },
+    {
+      "number": 15,
+      "question": "Water flows out of a pipe at a rate of 40π cm³ per second into an empty cylindrical container of base radius 4 cm. Find the height of water in the container after 4 seconds.",
+      "options": {
+        "A": "10 cm",
+        "B": "14 cm",
+        "C": "16 cm",
+        "D": "20 cm"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "10 cm"
+    },
+    {
+      "number": 16,
+      "question": "The dimensions of a water tank are 13 cm, 10 cm and 70 cm. If it is half-filled with water, calculate the volume of water in litres.",
+      "options": {
+        "A": "4.55 litres",
+        "B": "7.50 litres",
+        "C": "8.10 litres",
+        "D": "9.55 litres"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "4.55 litres"
+    },
+    {
+      "number": 17,
+      "question": "If the total surface area of a solid hemisphere is equal to its volume, find the radius.",
+      "options": {
+        "A": "3.0 cm",
+        "B": "4.5 cm",
+        "C": "5.0 cm",
+        "D": "9.0 cm"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "4.5 cm"
+    },
+    {
+      "number": 18,
+      "question": "Which of the following is true about parallelogram?",
+      "options": {
+        "A": "Opposite angles are supplementary",
+        "B": "Opposite angles are complementary",
+        "C": "Opposite angles are equal",
+        "D": "Opposite angles are reflex angles"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "Opposite angles are equal"
+    },
+    {
+      "number": 19,
+      "question": "The diagram shows a circle centre O. If ∠STR = 29° and ∠RST = 46°, calculate the value of ∠STO.",
+      "options": {
+        "A": "12°",
+        "B": "15°",
+        "C": "29°",
+        "D": "34°"
+      },
+      "image": "/questions/mathematics/images/2017/obj_q19.jpg",
+      "answer": "A",
+      "answer_text": "12°",
+      "note": "The book prints '∠STR = 29)' and '∠RST = 460'; read as 29° and 46°, which matches the diagram and the working."
+    },
+    {
+      "number": 20,
+      "question": "In the diagram, XY is a straight line. ∠POX = ∠POQ and ∠ROY = ∠QOR. Find the value of ∠POQ + ∠ROY.",
+      "options": {
+        "A": "60°",
+        "B": "90°",
+        "C": "100°",
+        "D": "120°"
+      },
+      "image": "/questions/mathematics/images/2017/obj_q20.jpg",
+      "answer": "B",
+      "answer_text": "90°"
+    },
+    {
+      "number": 21,
+      "question": "The diagram shows a circle centre O. If ∠ZYW = 33°, find ∠ZWX.",
+      "options": {
+        "A": "33°",
+        "B": "57°",
+        "C": "90°",
+        "D": "100°"
+      },
+      "image": "/questions/mathematics/images/2017/obj_q21.jpg",
+      "answer": "C",
+      "answer_text": "90°"
+    },
+    {
+      "number": 22,
+      "question": "In the diagram, PQ and PS are tangents to the circle centre O. If ∠PSQ = m, ∠SPQ = n and ∠SQR = 33°, find the value of (m + n).",
+      "options": {
+        "A": "103°",
+        "B": "123°",
+        "C": "133°",
+        "D": "143°"
+      },
+      "image": "/questions/mathematics/images/2017/obj_q22.jpg",
+      "answer": "B",
+      "answer_text": "123°"
+    },
+    {
+      "number": 23,
+      "question": "Calculate the gradient (slope) of the line joining points (−1, 1) and (2, −2).",
+      "options": {
+        "A": "−1",
+        "B": "−1/2",
+        "C": "1/2",
+        "D": "1"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "−1",
+      "note": "The book's working ends with '= 1' after −3/3, but the gradient is −1, and the key is A."
+    },
+    {
+      "number": 24,
+      "question": "If P(2, 3) and Q(2, 5) are points on a graph, calculate the length PQ.",
+      "options": {
+        "A": "6 units",
+        "B": "5 units",
+        "C": "4 units",
+        "D": "2 units"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "2 units"
+    },
+    {
+      "number": 25,
+      "question": "A bearing of 320° expressed as a compass bearing is",
+      "options": {
+        "A": "N 50° W",
+        "B": "N 40° W",
+        "C": "N 50° E",
+        "D": "N 40° E"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "N 40° W"
+    },
+    {
+      "number": 26,
+      "question": "Given that cos 30° = sin 60° = √3/2 and sin 30° = cos 60° = 1/2, evaluate (tan 60° − 1)/(1 − tan 30°).",
+      "options": {
+        "A": "√3 − 2",
+        "B": "2 − √3",
+        "C": "√3",
+        "D": "−2"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "√3"
+    },
+    {
+      "number": 27,
+      "question": "A stationary boat is observed from a height of 100 m. If the horizontal distance between the observer and the boat is 80 m, calculate, correct to two decimal places, the angle of depression of the boat from the point of observation.",
+      "options": {
+        "A": "36.87°",
+        "B": "39.70°",
+        "C": "51.34°",
+        "D": "53.13°"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "51.34°"
+    },
+    {
+      "number": 28,
+      "question": "The average age of a group of 25 girls is 10 years. If one girl, aged 12 years and 4 months joins the group, find, correct to one decimal place, the new average age of the group.",
+      "options": {
+        "A": "10.1 years",
+        "B": "9.3 years",
+        "C": "8.7 years",
+        "D": "8.3 years"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "10.1 years"
+    },
+    {
+      "number": 29,
+      "question": "The bar chart shows the statistics of the number of passes and failures in an examination in a school from 2001 to 2004. What is the ratio of the total number of passes to the total number of failures?",
+      "options": {
+        "A": "60 : 13",
+        "B": "10 : 3",
+        "C": "5 : 1",
+        "D": "40 : 13"
+      },
+      "image": "/questions/mathematics/images/2017/obj_q29.jpg",
+      "answer": "A",
+      "answer_text": "60 : 13",
+      "note": "The book's working gives 285 : 60, which does not match any option exactly (it is about 4.75 : 1, closest to 60 : 13). The printed key is A."
+    },
+    {
+      "number": 30,
+      "question": "The table gives the distribution of marks obtained by a number of pupils in a class test (Marks 0–5; Frequency 7, 4, 18, 12, 8, 11). Find the median of the distribution.",
+      "options": {
+        "A": "4",
+        "B": "3",
+        "C": "2",
+        "D": "1"
+      },
+      "image": "/questions/mathematics/images/2017/obj_q30_31.jpg",
+      "answer": "B",
+      "answer_text": "3"
+    },
+    {
+      "number": 31,
+      "question": "Using the same table as Question 30, find the first quartile.",
+      "options": {
+        "A": "1.0",
+        "B": "1.5",
+        "C": "2.0",
+        "D": "2.5"
+      },
+      "image": "/questions/mathematics/images/2017/obj_q30_31.jpg",
+      "answer": "C",
+      "answer_text": "2.0"
+    },
+    {
+      "number": 32,
+      "question": "In a class of 45 students, 28 offer Chemistry and 25 offer Biology. If each student offers at least one of the two subjects, calculate the probability that a student selected at random from the class offers Chemistry only.",
+      "options": {
+        "A": "2/9",
+        "B": "4/9",
+        "C": "5/9",
+        "D": "7/9"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "4/9"
+    },
+    {
+      "number": 33,
+      "question": "In what number base was the addition 1 + nn = 100, where n > 0, done?",
+      "options": {
+        "A": "n − 1",
+        "B": "n",
+        "C": "n + 1",
+        "D": "n + 2"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "n + 1",
+      "book_key": "B",
+      "note": "Printed key says B. Reading nn as a two-digit numeral, the base must be n + 1: n(n + 1) + n + 1 = (n + 1)², which is 100 in base (n + 1) (option C)."
+    },
+    {
+      "number": 34,
+      "question": "Simplify: √2(√6 + 2√2) − 2√3.",
+      "options": {
+        "A": "4",
+        "B": "√3 + 4",
+        "C": "4√2",
+        "D": "4√3 + 4"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "4",
+      "book_key": "B",
+      "note": "Printed key says B. √12 + 4 − 2√3 = 2√3 + 4 − 2√3 = 4, which is option A."
+    },
+    {
+      "number": 35,
+      "question": "Three exterior angles of a polygon are 30°, 40° and 60°. If the remaining exterior angles are 46° each, name the polygon.",
+      "options": {
+        "A": "Decagon",
+        "B": "Nonagon",
+        "C": "Octagon",
+        "D": "Hexagon"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "Octagon"
+    },
+    {
+      "number": 36,
+      "question": "In the diagram, NQ ∥ TS, ∠RTS = 50° and ∠PRT = 100°. Find the value of ∠NPR.",
+      "options": {
+        "A": "110°",
+        "B": "130°",
+        "C": "140°",
+        "D": "150°"
+      },
+      "image": "/questions/mathematics/images/2017/obj_q36.jpg",
+      "answer": "B",
+      "answer_text": "130°"
+    },
+    {
+      "number": 37,
+      "question": "Simplify the expression (a²b⁴ − b²a⁴)/(ab(a + b)).",
+      "options": {
+        "A": "a² − b²",
+        "B": "b² − a²",
+        "C": "a²b − ab²",
+        "D": "ab² − a²b"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "ab² − a²b"
+    },
+    {
+      "number": 38,
+      "question": "Find the 6th term of the sequence: 2/3, 7/15, 4/15, ...",
+      "options": {
+        "A": "−1/3",
+        "B": "−1/5",
+        "C": "1/15",
+        "D": "1/9"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "−1/3"
+    },
+    {
+      "number": 39,
+      "question": "The diagonal of a square is 60 cm. Calculate its perimeter.",
+      "options": {
+        "A": "20√2",
+        "B": "40√2",
+        "C": "90√2",
+        "D": "120√2"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "120√2"
+    },
+    {
+      "number": 40,
+      "question": "The roots of a quadratic equation are −1/2 and 2/3. Find the equation.",
+      "options": {
+        "A": "6x² − x + 2 = 0",
+        "B": "6x² − x − 2 = 0",
+        "C": "6x² + x − 2 = 0",
+        "D": "6x² + x + 2 = 0"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "6x² − x − 2 = 0"
+    },
+    {
+      "number": 41,
+      "question": "Make x the subject of the relation d = √(6/x − y/2).",
+      "options": {
+        "A": "x = 6/d² + 12/y",
+        "B": "x = 12/(2d² − y)",
+        "C": "x = 12/y − 2d²",
+        "D": "x = 12/(2d² + y)"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "x = 12/(2d² + y)",
+      "book_key": "A",
+      "note": "Printed key appears to be A, but the working ends at x = 12/(2d² + y), which is option D. Options (a) and (c) are hard to read in the photo."
+    },
+    {
+      "number": 42,
+      "question": "Consider the statements: p : it is hot; q : it is raining. Which of the following symbols correctly represents the statement 'It is raining if and only if it is cold'?",
+      "options": {
+        "A": "p ⇔ ~q",
+        "B": "q ⇔ p",
+        "C": "~p ⇔ ~q",
+        "D": "q ⇔ ~p"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "q ⇔ ~p"
+    },
+    {
+      "number": 43,
+      "question": "Given that t = 2⁻ˣ, find 2^(x+1) in terms of t.",
+      "options": {
+        "A": "2/t",
+        "B": "t/2",
+        "C": "1/(2t)",
+        "D": "2t"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "2/t"
+    },
+    {
+      "number": 44,
+      "question": "Find the value of m in the diagram.",
+      "options": {
+        "A": "72°",
+        "B": "68°",
+        "C": "44°",
+        "D": "34°"
+      },
+      "image": "/questions/mathematics/images/2017/obj_q44.jpg",
+      "answer": "C",
+      "answer_text": "44°"
+    },
+    {
+      "number": 45,
+      "question": "Two bottles are drawn with replacement from a crate containing 8 coke, 12 fanta and 4 sprite bottles. What is the probability that the first is coke and the second is not coke?",
+      "options": {
+        "A": "1/12",
+        "B": "1/6",
+        "C": "2/9",
+        "D": "3/8"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "2/9"
+    },
+    {
+      "number": 46,
+      "question": "If the simple interest on a certain amount of money saved in a bank for 5 years at 2½% per annum is ₦500.00, calculate the total amount due after 6 years at the same rate.",
+      "options": {
+        "A": "₦2,500.00",
+        "B": "₦2,600.00",
+        "C": "₦4,500.00",
+        "D": "₦4,600.00"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "₦4,600.00"
+    },
+    {
+      "number": 47,
+      "question": "Calculate the variance of 2, 3, 3, 4, 5, 5, 5, 7, 7 and 9.",
+      "options": {
+        "A": "2.2",
+        "B": "3.4",
+        "C": "4.0",
+        "D": "4.2"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "4.2"
+    },
+    {
+      "number": 48,
+      "question": "A circular pond of radius 4 m has a path of width 2.5 m round it. Find, correct to two decimal places, the area of the path. [Take π = 22/7]",
+      "options": {
+        "A": "7.83 m²",
+        "B": "32.29 m²",
+        "C": "50.29 m²",
+        "D": "82.50 m²"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "82.50 m²"
+    },
+    {
+      "number": 49,
+      "question": "The graph of y = ax² + bx + c is shown in the diagram. Find the minimum value of y.",
+      "options": {
+        "A": "−2.0",
+        "B": "−2.1",
+        "C": "−2.3",
+        "D": "−2.5"
+      },
+      "image": "/questions/mathematics/images/2017/obj_q49.jpg",
+      "answer": "B",
+      "answer_text": "−2.1"
+    },
+    {
+      "number": 50,
+      "question": "In the diagram, RP is a diameter of the circle RSP, RP is produced to T and TS is a tangent to the circle at S. If ∠PRS = 24°, calculate the value of ∠STR.",
+      "options": {
+        "A": "24°",
+        "B": "42°",
+        "C": "48°",
+        "D": "66°"
+      },
+      "image": "/questions/mathematics/images/2017/obj_q50.jpg",
+      "answer": "B",
+      "answer_text": "42°"
+    }
+  ]
+}

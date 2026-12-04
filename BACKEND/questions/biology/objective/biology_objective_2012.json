@@ -1,0 +1,66 @@
+{
+  "year": 2012,
+  "status": "fragment",
+  "total_questions": 5,
+  "notes": [
+    "2012 Paper 2 Objective Test (only fragments visible) (book pages 144)",
+    "2012 objective: only question 1 stem and fragments of Q7-10 are visible; the rest is cut off by the photo edges."
+  ],
+  "source": "pages 144",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "The science of life is referred to as ...",
+      "options": null,
+      "answer": null,
+      "notes": "Only the stem is partly visible at the bottom edge; options cut off.",
+      "question_source": "visible_partial"
+    },
+    {
+      "number": 7,
+      "stem": "The muscle cell fluid of an athlete w[as taken] after a 100m race and was found to [have a high concen]tration of lactic acid. Explain why this. The ...",
+      "options": {
+        "A": "athlete must have eaten food ... just before the race.",
+        "B": "athlete must have injected l[actic acid] just before the race.",
+        "C": "athlete's muscle must have [undergone anaerobic res]piration during the race.",
+        "D": "athlete must have inhaled l... [during] the race."
+      },
+      "answer": null,
+      "notes": "Right edge of the photo cuts every line. Bracketed text is my guess; do not rely on it.",
+      "question_source": "visible_partial"
+    },
+    {
+      "number": 8,
+      "stem": "The graph beside represents the growth pattern of an animal. Which of the following groups of animals shows this pattern of growth?",
+      "options": {
+        "A": "Cestoda",
+        "B": "Reptila",
+        "C": "[cut off]",
+        "D": "[cut off]"
+      },
+      "answer": null,
+      "notes": "Graph labelled 'Growth' is cut off at the right edge.",
+      "question_source": "visible_partial"
+    },
+    {
+      "number": 9,
+      "stem": "The pulmonary circulation [carries] blood to and from the ...",
+      "options": {
+        "A": "brain",
+        "B": "kidneys",
+        "C": "[cut off]",
+        "D": "[cut off]"
+      },
+      "answer": null,
+      "question_source": "visible_partial"
+    },
+    {
+      "number": 10,
+      "stem": "[Table: blood composition of individuals I-IV, columns Plasma, Red ... (cut off)] Which of the individua[ls] ... haemophilia?",
+      "options": null,
+      "answer": null,
+      "notes": "Table partly visible: individuals I-IV all have 'Normal' plasma; other columns cut off.",
+      "question_source": "visible_partial"
+    }
+  ]
+}

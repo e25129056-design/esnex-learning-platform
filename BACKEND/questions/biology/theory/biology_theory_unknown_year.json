@@ -1,0 +1,616 @@
+{
+  "year": "unknown_year",
+  "status": "fragment",
+  "notes": [
+    "Paper 2 theory solutions (year/heading not visible) (book pages 140-142)",
+    "Pages 140-142 are theory solutions only; question wording is inferred and the exam year is not visible (probably 2010)."
+  ],
+  "total_questions": 8,
+  "questions": [
+    {
+      "number": 1,
+      "parts": [
+        {
+          "number": "1(a)",
+          "type": "theory",
+          "question": "[Question not visible] Geotropism experiment with a clinostat - conclusion.",
+          "question_source": "inferred_from_answer",
+          "answer": "...in the stationary clinostat respond to the steady pull of gravity from below. The growth is greater on the upper side and this results in growth curvature vertically downwards. Conclusion - The roots of plants are positively geotropic.",
+          "source_page": "p140",
+          "notes": "Answer starts before the top of the page (cut). Numbering inferred from layout."
+        },
+        {
+          "number": "1(b)",
+          "type": "theory",
+          "question": "Explain how the tongue detects the taste of a bitter substance.",
+          "question_source": "inferred_from_answer",
+          "answer": "The tongue is the organ of taste. Nerve endings or receptors cells of the sense of taste are located in group of cells called taste buds, scattered in several areas on the surface of the tongue. The cells are sensitive to four kinds of tastes namely: sweet, sour, salt, bitter. The cells sensitive to bitter taste occur on the upper part of the back of the tongue. To produce a sensation of bitter taste, the substance must first of all be dissolved in the film of water covering the tongue. The substance in solution then enters the pores of the taste buds triggering nerve impulse to the brain where the bitter taste is determined.",
+          "source_page": "p140"
+        },
+        {
+          "number": "1(c)",
+          "type": "theory",
+          "question": "Name three endocrine glands, the hormone each produces and its function.",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "format": "table",
+            "columns": [
+              "SN",
+              "Endocrine gland",
+              "Hormone produced",
+              "Functions"
+            ],
+            "rows": [
+              [
+                "1",
+                "Thyroid",
+                "Thyroxin",
+                "1. Accelerates the rate of metabolism in the cell. 2. Controls growth."
+              ],
+              [
+                "2",
+                "Pancreas (Islet of Langerhans)",
+                "Insulin",
+                "Converts excess blood sugar to glycogen and therefore low blood glucose. Regulates blood sugar."
+              ],
+              [
+                "3",
+                "Ovary",
+                "Oestrogen",
+                "Development of secondary sexual characters of females."
+              ]
+            ]
+          },
+          "source_page": "p140"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "parts": [
+        {
+          "number": "2(a)",
+          "type": "theory",
+          "question": "Draw and label the mammalian gut.",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "labels": [
+              "Mouth",
+              "Oesophagus (gullet)",
+              "Stomach",
+              "Pancreas",
+              "Colon",
+              "Rectum",
+              "Anus",
+              "Gall bladder",
+              "Liver",
+              "Duodenum",
+              "Ileum"
+            ]
+          },
+          "source_page": "p140",
+          "image": "images/unknown_year_mammalian_gut_diagram.png"
+        },
+        {
+          "number": "2(b)",
+          "type": "theory",
+          "question": "Diseases of the liver and their symptoms.",
+          "question_source": "inferred_from_answer",
+          "answer": [
+            "Cancer of the liver",
+            "Gall stone",
+            "Infective hepatitis",
+            "Jaundice",
+            "Abdominal pains",
+            "Weakness",
+            "Headache",
+            "Anaemia",
+            "Diarrhoea",
+            "Weight loss"
+          ],
+          "source_page": "p140",
+          "notes": "Printed as one numbered list 1-10; items 1-4 look like diseases and 5-10 like symptoms, but the sub-heading between them is not visible."
+        },
+        {
+          "number": "2(c)",
+          "type": "theory",
+          "question": "Deficiency symptoms of the following vitamins: (i) A (ii) C (iii) K.",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "Vitamin A": [
+              "Night blindness",
+              "Reduced resistance",
+              "Defective tooth formation"
+            ],
+            "Vitamin C": [
+              "Scurvy",
+              "Delayed healing of wound",
+              "Internal bleeding of tissues"
+            ],
+            "Vitamin K": [
+              "Failure of blood to clot",
+              "Bleeding"
+            ]
+          },
+          "source_page": "p140"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "parts": [
+        {
+          "number": "3(a)(i)",
+          "type": "theory",
+          "question": "State the second law of thermodynamics.",
+          "question_source": "inferred_from_answer",
+          "answer": "The second law of thermodynamics states that in any conversion of energy from one form to another, there is always a decrease in the amount of useful energy.",
+          "source_page": "p140"
+        },
+        {
+          "number": "3(a)(ii)",
+          "type": "theory",
+          "question": "Explain why the transfer of energy between trophic levels in a food chain is not 100%.",
+          "question_source": "inferred_from_answer",
+          "answer": "The transfer of energy between trophic levels in a food chain is not 100%. Successive levels have less of useful energy and support fewer organisms. Plants or the primary producers have the highest amount of energy. When herbivores feed on plants, the energy level is reduced. When canivores consume the herbivores, the energy level is further reduced.",
+          "source_page": "p140"
+        },
+        {
+          "number": "3(b)",
+          "type": "theory",
+          "question": "(i) Factors that can limit the size of human population. (ii) Ways humans can overcome them.",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "factors": [
+              "Food shortage",
+              "Diseases",
+              "Malnutrition",
+              "War"
+            ],
+            "ways_to_overcome": {
+              "Food shortage": [
+                "Distribution of high quality seeds and other planting stocks, which are high-yielding, by government.",
+                "Distribution of fertilizers and other agro-chemicals at subsidised rate, to increase crop yield.",
+                "Granting of agricultural loan by government, to encourage farmers for greater food productivity."
+              ],
+              "Diseases": [
+                "Improvement in sanitation and the control of infectious diseases.",
+                "Improved hygiene",
+                "Improvement in medical care"
+              ],
+              "Malnutrition": [
+                "Improved feeding habit/balanced diet",
+                "Agricultural revolution"
+              ],
+              "War": [
+                "Ceasefire",
+                "Negotiation"
+              ]
+            }
+          },
+          "source_page": "p140"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "parts": [
+        {
+          "number": "4(a)(i)",
+          "type": "theory",
+          "question": "Define genotype and phenotype.",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "Genotype": "The genetic make up or constitution of an individual inherited from parents.",
+            "Phenotype": "The physical characteristics or appearance of an individual, determined by the genotype and environment."
+          },
+          "source_page": "p140"
+        },
+        {
+          "number": "4(a)(ii)",
+          "type": "theory",
+          "question": "Factors which determine the genotype and phenotype of an individual.",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "Genotype": [
+              "Genes",
+              "Mutation"
+            ],
+            "Phenotype": [
+              "Genes",
+              "Effects of the environment"
+            ]
+          },
+          "source_page": "p140"
+        },
+        {
+          "number": "4(b)",
+          "type": "theory",
+          "question": "Black (BB) × white (bb) dogs: F1 and F2 genetic crosses. If F2 produced 240 puppies, how many are white and how many black?",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "cross_1": {
+              "parents": "BB (black) × bb (white)",
+              "gametes": {
+                "BB": [
+                  "B",
+                  "B"
+                ],
+                "bb": [
+                  "b",
+                  "b"
+                ]
+              },
+              "F1": [
+                "Bb",
+                "Bb",
+                "Bb",
+                "Bb"
+              ],
+              "statement": "F1 generation all black"
+            },
+            "cross_2": {
+              "parents": "Bb × Bb",
+              "gametes": {
+                "Bb": [
+                  "B",
+                  "b"
+                ]
+              },
+              "F2": [
+                "BB",
+                "Bb",
+                "Bb",
+                "bb"
+              ],
+              "F2_phenotype": "3 Black : 1 white",
+              "F2_genotype_ratio": "1:2:1"
+            },
+            "puppies_of_240": {
+              "white": "1/4 × 240 = 60",
+              "black": "3/4 × 240 = 3 × 60 = 180"
+            }
+          },
+          "source_page": "p140",
+          "image": "images/unknown_year_genetic_cross_BB_x_bb_F1_F2.png"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "parts": [
+        {
+          "number": "5(a)",
+          "type": "theory",
+          "question": "(i) Components of a light microscope and their functions.",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "Objective lens": "Magnifies objects to produce a real image of the object.",
+            "Ocular lens or eyepiece": "Acts a magnifying glass for the image produced by the objective, producing a final, much larger virtual image.",
+            "Low power objective": "Used first in order to obtain a general view of the specimen.",
+            "Fine adjustment": "Used to move objective lens to focus the object under high power.",
+            "Coarse adjustment": "Used to move body tube with the low power objective."
+          },
+          "source_page": "p140-141"
+        },
+        {
+          "number": "5(b)",
+          "type": "theory",
+          "question": "Define (i) stimulants (ii) hallucinogens, with examples.",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "Stimulants": {
+              "definition": "Drugs which speed up activity of the brain and nervous system to make a person more alert and awake.",
+              "examples": [
+                "amphetamine",
+                "caffeine",
+                "nicotine",
+                "ecstasy",
+                "cocaine"
+              ]
+            },
+            "Hallucinogens": {
+              "definition": "Drugs which cause visual images that are sensed in the mind but which do not actually exist.",
+              "examples": [
+                "LSD",
+                "cannabis",
+                "ecstasy"
+              ]
+            }
+          },
+          "source_page": "p141"
+        },
+        {
+          "number": "5(c)",
+          "type": "theory",
+          "question": "Effects of the substances in stimulants and hallicinogens on the human body.",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "Stimulants": [
+              "Excitation",
+              "Nausea",
+              "Irritability",
+              "Mental disorder"
+            ],
+            "Hallucinogens": [
+              "Changes in perception",
+              "Anxiety",
+              "Hallucinations",
+              "Panic"
+            ]
+          },
+          "source_page": "p141"
+        },
+        {
+          "number": "5(d)",
+          "type": "theory",
+          "question": "Why is it dangerous to drive after drinking alcohol?",
+          "question_source": "inferred_from_answer",
+          "answer": "Alcohol is a depressant and reduces the activity of the brain and nervous system. It leads to decreased alertness, stupor and loss of control. In this state, accidents are more likely to happen.",
+          "source_page": "p141"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "parts": [
+        {
+          "number": "6(a)(i)",
+          "type": "theory",
+          "question": "Define cross pollination.",
+          "question_source": "inferred_from_answer",
+          "answer": "Cross pollination is the transfer of pollen grains from the anthers to the stigma of another flower of the same or allied species by pollinating agents.",
+          "source_page": "p141"
+        },
+        {
+          "number": "6(a)(ii)",
+          "type": "theory",
+          "question": "Differences between wind-pollinated flowers and insect-pollinated flowers.",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "format": "table",
+            "columns": [
+              "Wind-pollinated flowers",
+              "Insect-pollinated flowers"
+            ],
+            "rows": [
+              [
+                "The flowers are small.",
+                "The flowers are large"
+              ],
+              [
+                "Petals are dull and inconspicuous",
+                "Petals are brightly coloured and conspicuous"
+              ],
+              [
+                "No nectar produced",
+                "Nectar produced"
+              ],
+              [
+                "Produced large quantity of pollen grains",
+                "Produce a small quantity of pollen grains."
+              ],
+              [
+                "Pollen grains are smooth/not sticky.",
+                "Pollen grains are rough/sticky"
+              ],
+              [
+                "Pollen grains are light",
+                "Pollen grains are heavy"
+              ],
+              [
+                "Petals are not scented",
+                "Petals are scented"
+              ],
+              [
+                "Stigma not sticky",
+                "Stigma sticky"
+              ]
+            ]
+          },
+          "source_page": "p141"
+        },
+        {
+          "number": "6(a)(iii)",
+          "type": "theory",
+          "question": "Ways in which flowers are adapted for cross-pollination.",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "Unisexuality": "Either the stamen or stigma only is present on a plant (i.e. flowers with only one reproductive organ).",
+            "Dichogamy": "The maturation of stamens and stigma of a bisexual flower at different times.",
+            "Self-Sterility": "Pollen grains of a flower on the same plant have no fertilizing effect on the stigma of the same flower.",
+            "Heterostyly/Position of stigmas and anthers": "In some erect flowers, the stigmas are kept higher than the stamens so that a visiting insect reaches the stigma before the anthers."
+          },
+          "source_page": "p141"
+        },
+        {
+          "number": "6(b)",
+          "type": "theory",
+          "question": "Draw and label a human molar.",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "labels": [
+              "enamel",
+              "pulp",
+              "dentine",
+              "crown",
+              "root",
+              "gum",
+              "cement"
+            ]
+          },
+          "source_page": "p141",
+          "image": "images/unknown_year_human_molar_diagram.png"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "parts": [
+        {
+          "number": "7(a)(i)",
+          "type": "theory",
+          "question": "Define putrefaction.",
+          "question_source": "inferred_from_answer",
+          "answer": "The process by which putrefying bacteria break down protein and organic compounds into ammonium compounds. Putrefying bacteria are found in the soil and in the mud at the bottom of lakes and rivers.",
+          "source_page": "p141"
+        },
+        {
+          "number": "7(a)(ii)",
+          "type": "theory",
+          "question": "Define nitrogen fixation.",
+          "question_source": "inferred_from_answer",
+          "answer": "The chemical process by which atmospheric nitrogen gas is converted into nitrogen compounds and enters the nitrogen cycle. It is carried out by bacteria in the soil, and in the root nodules on the roots of leguminous plants which contain symbiotic bacteria. Nitrogen fixation also occurs when the electrical discharge of lightening combines the nitrogen and oxygen in the atmosphere.",
+          "source_page": "p141"
+        },
+        {
+          "number": "7(a)(iii)",
+          "type": "theory",
+          "question": "Define nitrification.",
+          "question_source": "inferred_from_answer",
+          "answer": "The process of converting ammonia and ammonium compounds into nitrates. With air in the soil, the ammonium carbonate is converted to nitrites by the bacterium, Nitrosomonas and the nitrites to nitrates by another bacterium, nitrobacter.",
+          "source_page": "p141"
+        },
+        {
+          "number": "7(a)(iv)",
+          "type": "theory",
+          "question": "Define denitrification.",
+          "question_source": "inferred_from_answer",
+          "answer": "The breakdown of nitrates by denitrifying bacteria to release free nitrogen into the atmosphere. Denitrification also occurs through uptake by plants, erosion, leaching and burning.",
+          "source_page": "p141"
+        },
+        {
+          "number": "7(b)",
+          "type": "theory",
+          "question": "Differences between nitrogen fixation and denitrification.",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "format": "table",
+            "columns": [
+              "Nitrogen Fixation",
+              "Denitrification"
+            ],
+            "rows": [
+              [
+                "Adds nitrogen to the soil",
+                "Removes nitrogen from soil"
+              ],
+              [
+                "Free nitrogen gas is converted into nitrates.",
+                "Nitrate is broken down to release free nitrogen."
+              ],
+              [
+                "It involves bacteria in root nodules of leguminous plants",
+                "It does not involve bacteria in root nodules"
+              ],
+              [
+                "It can occur by electrical discharge of lightening",
+                "It cannot occur by electrical discharge of lightening"
+              ]
+            ]
+          },
+          "source_page": "p141"
+        },
+        {
+          "number": "7(c)",
+          "type": "theory",
+          "question": "How does nitrogen from urine get to the roots of plants?",
+          "question_source": "inferred_from_answer",
+          "answer": "Urine is a liquid containing nitrogenous waste materials such as urea, uric acid and ammonia. Putrefying bacteria break down these materials and convert them to ammonium compounds. These bacteria act on the ammonium compounds and convert them into soluble nitrates which are absorbed by the roots of plants.",
+          "source_page": "p141"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "parts": [
+        {
+          "number": "8(a)(i)",
+          "type": "theory",
+          "question": "Define immunity.",
+          "question_source": "inferred_from_answer",
+          "answer": "The ability of an organism to resist infection or disease.",
+          "source_page": "p141"
+        },
+        {
+          "number": "8(a)(ii)",
+          "type": "theory",
+          "question": "Ways by which a person becomes immune to yellow fever.",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "Yellow fever inoculation/vaccination": "The introduction of weakened or dead yellow fever virus which causes yellow fever into a patient's body usually by injection to enable the patient develop antibodies against the disease and so acquires immunity.",
+            "Active natural immunity": "When the body recovers from yellow fever infection, the body has many antibodies in the blood to protect it from further infection for a long time."
+          },
+          "source_page": "p141"
+        },
+        {
+          "number": "8(a)(iii)",
+          "type": "theory",
+          "question": "Diseases for which babies are immunised.",
+          "question_source": "inferred_from_answer",
+          "answer": [
+            "Yellow fever",
+            "Tetanus",
+            "Poliomyelitis",
+            "Measles",
+            "Tuberculosis",
+            "Whooping cough",
+            "Diphtheria",
+            "Small pox",
+            "Influenza"
+          ],
+          "source_page": "p142"
+        },
+        {
+          "number": "8(b)",
+          "type": "theory",
+          "question": "Define translocation.",
+          "question_source": "inferred_from_answer",
+          "answer": "The transport of products of photosynthesis within a plant through the phloem vessels.",
+          "source_page": "p142"
+        },
+        {
+          "number": "8(c)(i)",
+          "type": "theory",
+          "question": "Differences between the transport systems in flowering plants and mammals.",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "format": "table",
+            "columns": [
+              "Flowering plants",
+              "Mammals"
+            ],
+            "rows": [
+              [
+                "Cell sap is the medium of transportation.",
+                "Blood is the medium of transportation."
+              ],
+              [
+                "Water and dissolved mineral salts and manufactured food are transported through different vessels (phloem and xylem)",
+                "Water and dissolved mineral salts and food are transported through the same vessels (veins and arteries)"
+              ],
+              [
+                "Transpiration pull or root pressure produces force for transportation of materials",
+                "Heart produces force for transportation of materials."
+              ]
+            ]
+          },
+          "source_page": "p142"
+        },
+        {
+          "number": "8(c)(ii)",
+          "type": "theory",
+          "question": "Similarities between the transport systems in flowering plants and mammals.",
+          "question_source": "inferred_from_answer",
+          "answer": [
+            "Both transport some materials by diffusion",
+            "Both transport materials in tubular vessels",
+            "Both transport in liquid medium",
+            "Food and hormones are transported in dissolved form."
+          ],
+          "source_page": "p142"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,592 @@
+{
+  "exam": "WASSCE June 2011 General Mathematics 2 – Theory Questions and Answers",
+  "subject": "General Mathematics",
+  "year": 2011,
+  "type": "theory",
+  "total_questions": 13,
+  "questions": [
+    {
+      "number": 1,
+      "question": "(a) Simplify: [(1/2 of 1/4) ÷ 1/3] / [1/6 − 3/4 + 1/2]. (b) Given that √x = 10^(1̄.6741), without using calculators, find the value of x.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Simplify: [(1/2 of 1/4) ÷ 1/3] / [1/6 − 3/4 + 1/2]."
+        },
+        {
+          "label": "b",
+          "text": "Given that √x = 10^(1̄.6741), without using calculators, find the value of x."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "−9/2 (or −4 1/2)",
+          "b": "x = 0.2229"
+        },
+        "working": {
+          "a": [
+            "Numerator: (1/2 of 1/4) ÷ 1/3 = 1/8 ÷ 1/3 = 1/8 × 3 = 3/8",
+            "Denominator: 1/6 − 3/4 + 1/2 = (2 − 9 + 6)/12 = −1/12",
+            "(3/8) ÷ (−1/12) = 3/8 × (−12) = −36/8 = −9/2 or −4 1/2"
+          ],
+          "b": [
+            "Square both sides: (√x)² = (10^(1̄.6741))²",
+            "x = 10^(1̄.6741) × 10^(1̄.6741) = 10^(1̄.6741 + 1̄.6741) = 10^(1̄.3482)",
+            "Checking antilogarithms: antilog of 1̄.3482 = 0.2229",
+            "x = 0.2229"
+          ]
+        }
+      }
+    },
+    {
+      "number": 2,
+      "question": "(a) Make q the subject of the relation t = √(pq/r − r²q). (b) If 9^(1−x) = 27^y and x − y = −1 1/2, find the value of x + y.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Make q the subject of the relation t = √(pq/r − r²q)."
+        },
+        {
+          "label": "b",
+          "text": "If 9^(1−x) = 27^y and x − y = −1 1/2, find the value of x + y."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "q = t²r/(p − r³)",
+          "b": "x + y = 1/2"
+        },
+        "working": {
+          "a": [
+            "Square both sides: t² = pq/r − r²q",
+            "Multiply through by r: t²r = pq − r³q",
+            "t²r = q(p − r³)",
+            "q = t²r/(p − r³)"
+          ],
+          "b": [
+            "9^(1−x) = 27^y gives 3^(2(1−x)) = 3^(3y)",
+            "2 − 2x = 3y ......(iii)",
+            "x − y = −3/2, so x = y − 3/2 ......(iv)",
+            "Substitute (iv) in (iii): 2 − 2(y − 3/2) = 3y",
+            "2 − 2y + 3 = 3y, so 5 = 5y and y = 1",
+            "x = 1 − 3/2 = −1/2",
+            "x + y = −1/2 + 1 = 1/2"
+          ]
+        }
+      }
+    },
+    {
+      "number": 3,
+      "question": "A sector of a circle with radius 21 cm has an area of 280 cm². (a) Calculate, correct to 1 decimal place, the perimeter of the sector. (b) If the sector is bent such that its straight edges coincide to form a cone, calculate, correct to the nearest degree, the vertical angle of the cone. [Take π = 22/7]",
+      "parts": [
+        {
+          "label": "a",
+          "text": "A sector of a circle with radius 21 cm has an area of 280 cm². Calculate, correct to 1 decimal place, the perimeter of the sector."
+        },
+        {
+          "label": "b",
+          "text": "If the sector is bent such that its straight edges coincide to form a cone, calculate, correct to the nearest degree, the vertical angle of the cone. [Take π = 22/7]"
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "68.7 cm",
+          "b": "23°"
+        },
+        "working": {
+          "a": [
+            "Area of sector = (θ/360) × πr²",
+            "280 = (θ/360) × (22/7) × 21 × 21 = (θ/360) × 1386",
+            "θ = (280 × 360)/1386 = 72.72°",
+            "Perimeter = 2r + (θ/360) × 2πr",
+            "= 2(21) + (72.72/360) × 2 × (22/7) × 21",
+            "= 42 + 26.664 = 68.664 ≈ 68.7 cm"
+          ],
+          "b": [
+            "Slant height l = 21 cm. The arc length of the sector (26.664 cm) becomes the circumference of the base of the cone",
+            "2πr = 26.664, so r = 26.664 × 7/44 = 4.243 cm",
+            "sin(half the vertical angle) = 4.243/21 = 0.2020",
+            "Half the vertical angle = 11.66°",
+            "Vertical angle = 2 × 11.66° = 23.3° ≈ 23°"
+          ]
+        }
+      },
+      "note": "The book's key for part (b) is not shown. The answer to (b) was worked out here."
+    },
+    {
+      "number": 4,
+      "question": "(a) In the diagram, PQRST is a quadrilateral. PT ∥ QS, ∠PTQ = 42°, ∠TSQ = 38° and ∠QSR = 30°. If ∠QTS = x and ∠PQT = y, find: (i) x; (ii) y. (b) In the diagram, PQRS is a circle with centre O. If ∠POQ = 150°, ∠QSR = 40° and ∠SQP = 45°, calculate ∠RQS.",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "In the diagram, PQRST is a quadrilateral. PT ∥ QS, ∠PTQ = 42°, ∠TSQ = 38° and ∠QSR = 30°. If ∠QTS = x and ∠PQT = y, find x."
+        },
+        {
+          "label": "a(ii)",
+          "text": "Find y."
+        },
+        {
+          "label": "b",
+          "text": "In the diagram, PQRS is a circle with centre O. If ∠POQ = 150°, ∠QSR = 40° and ∠SQP = 45°, calculate ∠RQS."
+        }
+      ],
+      "image": [
+        "/questions/mathematics/images/2011/theory_q4a.jpg",
+        "/questions/mathematics/images/2011/theory_q4b.jpg"
+      ],
+      "answer": {
+        "final": {
+          "a(i)": "x = 100°",
+          "a(ii)": "y = 78°",
+          "b": "∠RQS = 20°"
+        },
+        "working": {
+          "a(i)": [
+            "∠PTS = ∠TSQ = 38° (alternate angles)",
+            "42° + x° + 38° = 180° (angles on a straight line)",
+            "80° + x = 180°",
+            "x = 180° − 80° = 100°"
+          ],
+          "a(ii)": [
+            "∠SQT = 42° (alternate angles)",
+            "∠SQR = 60° (sum of angles in a triangle: 90° + 30° + 60°)",
+            "y + 42° + 60° = 180° (angles on a straight line)",
+            "y + 102° = 180°, so y = 78°"
+          ],
+          "b": [
+            "∠QSP = 150°/2 = 75° (angle at the centre is twice the angle at the circumference)",
+            "R̂ + P̂ = 180° (opposite angles of a cyclic quadrilateral are supplementary)",
+            "P̂ + 75° + 45° = 180° (sum of angles in a triangle)",
+            "P̂ = 180° − 120° = 60°, so R̂ = 180° − 60° = 120°",
+            "∠RQS = 180° − (40° + 120°) = 20° (sum of angles in a triangle)"
+          ]
+        }
+      },
+      "note": "The book prints '∠POT = y' in part (a), but the working uses ∠PQT = y, so it is written that way. The question has two images, one for (a) and one for (b)."
+    },
+    {
+      "number": 5,
+      "question": "A library received a $1,300 grant. It spends 10% of the grant on magazine subscriptions, 35% on new books, 15% to repair damaged books, 30% to buy new furniture and 10% to train library staff. (a) Represent this information on a pie chart. (b) Calculate, correct to the nearest whole number, the percentage increase of the amount for buying new books over that of new furniture.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Represent this information on a pie chart."
+        },
+        {
+          "label": "b",
+          "text": "Calculate, correct to the nearest whole number, the percentage increase of the amount for buying new books over that of new furniture."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": {
+            "Magazine": "$130 (36°)",
+            "New books": "$455 (126°)",
+            "Damaged books": "$195 (54°)",
+            "New furniture": "$390 (108°)",
+            "Library staff": "$130 (36°)"
+          },
+          "b": "17%"
+        },
+        "working": {
+          "a": [
+            "Magazine = 10/100 × 1300 = $130; angle = 130/1300 × 360° = 36°",
+            "New books = 35/100 × 1300 = $455; angle = 455/1300 × 360° = 126°",
+            "Damaged books = 15/100 × 1300 = $195; angle = 195/1300 × 360° = 54°",
+            "New furniture = 30/100 × 1300 = $390; angle = 390/1300 × 360° = 108°",
+            "Library staff = 10/100 × 1300 = $130; angle = 130/1300 × 360° = 36°"
+          ],
+          "b": [
+            "Percentage increase = (455 − 390)/390 × 100%",
+            "= 16.66% ≈ 17%"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2011/theory_q5_solution_pie.jpg"
+    },
+    {
+      "number": 6,
+      "question": "In a class of 40 students, 18 passed Mathematics, 19 passed Accounts, 16 passed Economics, 5 passed Mathematics and Accounts only, 6 Mathematics only, 9 Accounts only, 2 Accounts and Economics only. If each student offered at least one of the subjects, (a) how many students failed in all the subjects? (b) find the percentage number who failed in at least one of Economics and Mathematics; (c) calculate the probability that a student selected at random failed in Accounts.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "How many students failed in all the subjects?"
+        },
+        {
+          "label": "b",
+          "text": "Find the percentage number who failed in at least one of Economics and Mathematics."
+        },
+        {
+          "label": "c",
+          "text": "Calculate the probability that a student selected at random failed in Accounts."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "4 students",
+          "b": "32.5% (the book's answer)",
+          "c": "21/40 (0.525)"
+        },
+        "working": {
+          "a": [
+            "Let x = students who passed all three, y = Mathematics and Economics only, z = Economics only",
+            "Accounts: x + 5 + 2 + 9 = 19, so x = 3",
+            "Mathematics: y + 6 + x + 5 = 18, so y + 6 + 3 + 5 = 18 and y = 4",
+            "Economics: z + y + x + 2 = 16, so z + 4 + 3 + 2 = 16 and z = 7",
+            "Let a = students who failed all: 40 − a = 6 + 5 + 9 + 2 + 3 + 4 + 7 = 36",
+            "a = 40 − 36 = 4"
+          ],
+          "b": [
+            "The book works out (Mathematics only + Economics only)/Total × 100% = (6 + 7)/40 × 100%",
+            "= 13/40 × 100% = 32 1/2% or 32.5%"
+          ],
+          "c": [
+            "P(failed in Accounts) = (Total − Accounts)/Total = (40 − 19)/40",
+            "= 21/40 = 0.525"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2011/theory_q6_solution_venn.jpg",
+      "note": "In part (b) the book counts only the students in 'Mathematics only' and 'Economics only'. The wording ('failed in at least one of Economics and Mathematics') is ambiguous, so the answer follows the book."
+    },
+    {
+      "number": 7,
+      "question": "(a) Divide (x² − 4)/(x² + x) by (x² − 4x + 4)/(x + 1). (b) The diagram shows the graphs of y = ax² + bx + c and y = mx + k where a, b, c, m and k are constants. Use the graph(s) to: (i) find the roots of the equation ax² + bx + c = mx + k; (ii) determine the values of a, b and c using the coordinates of points L, M and N and hence write down the equation of the curve; (iii) determine the line of symmetry of the curve y = ax² + bx + c.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Divide (x² − 4)/(x² + x) by (x² − 4x + 4)/(x + 1)."
+        },
+        {
+          "label": "b(i)",
+          "text": "The diagram shows the graphs of y = ax² + bx + c and y = mx + k where a, b, c, m and k are constants. Use the graph(s) to find the roots of the equation ax² + bx + c = mx + k."
+        },
+        {
+          "label": "b(ii)",
+          "text": "Determine the values of a, b and c using the coordinates of points L, M and N and hence write down the equation of the curve."
+        },
+        {
+          "label": "b(iii)",
+          "text": "Determine the line of symmetry of the curve y = ax² + bx + c."
+        }
+      ],
+      "image": "/questions/mathematics/images/2011/theory_q7b.jpg",
+      "answer": {
+        "final": {
+          "a": "(x + 2)/(x(x − 2))",
+          "b(i)": "x ≈ 1.4 or x ≈ −1.2 (worked out from the book's curve and line; the book prints x = 2.6 or 0.9)",
+          "b(ii)": "a = −1, b = 1, c = 2; y = −x² + x + 2",
+          "b(iii)": "x = 1/2 (0.5)"
+        },
+        "working": {
+          "a": [
+            "(x² − 4)/(x² + x) ÷ (x² − 4x + 4)/(x + 1)",
+            "= [(x − 2)(x + 2)]/[x(x + 1)] × (x + 1)/(x − 2)²",
+            "= (x + 2)/(x(x − 2))"
+          ],
+          "b(i)": [
+            "The roots are the x-values where the line meets the curve",
+            "Line y = mx + k: m = (y₂ − y₁)/(x₂ − x₁) = (1 − (−1))/(1.3 − (−1.3)) = 2/2.6 = 0.769, k = 0.25",
+            "Curve (from part (ii)): y = −x² + x + 2",
+            "−x² + x + 2 = 0.769x + 0.25, so x² − 0.231x − 1.75 = 0",
+            "x = (0.231 ± √(0.0534 + 7))/2 = (0.231 ± 2.656)/2, so x ≈ 1.44 or x ≈ −1.21"
+          ],
+          "b(ii)": [
+            "From the graph, the curve cuts the x-axis at L (x = −1) and N (x = 2), and the y-axis at M (c = 2)",
+            "(x + 1)(x − 2) = 0, so x² − x − 2 = 0, and −x² + x + 2 = 0",
+            "Comparing with ax² + bx + c: a = −1, b = 1, c = 2",
+            "The equation of the curve is y = −x² + x + 2"
+          ],
+          "b(iii)": [
+            "Line of symmetry: x = −b/(2a) = −1/(2(−1)) = 1/2",
+            "x = 1/2 or 0.5"
+          ]
+        }
+      },
+      "note": "The book's working for (b)(i) uses y = x² − x − 2 (the opposite sign to its own answer in (ii)) and prints x = 2.6 or 0.9. The roots given here come from the book's curve and line and agree with its graph. Please check the graph readings against your copy."
+    },
+    {
+      "number": 8,
+      "question": "(a) Given that sin x = 0.6 and 0° ≤ x ≤ 90°, evaluate 2 cos x + 3 sin x, leaving your answer in the form m/n where m and n are integers. (b) In the diagram, a semi-circle WXYZ with centre O is inscribed in an isosceles triangle ABC. If |AC| = |BC|, |OC| = 30 cm and ∠ACB = 130°, calculate, correct to one decimal place, the (i) radius of the circle; (ii) area of the shaded portion. (Take π = 22/7)",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Given that sin x = 0.6 and 0° ≤ x ≤ 90°, evaluate 2 cos x + 3 sin x, leaving your answer in the form m/n where m and n are integers."
+        },
+        {
+          "label": "b(i)",
+          "text": "In the diagram, a semi-circle WXYZ with centre O is inscribed in an isosceles triangle ABC. If |AC| = |BC|, |OC| = 30 cm and ∠ACB = 130°, calculate, correct to one decimal place, the radius of the circle. (Take π = 22/7)"
+        },
+        {
+          "label": "b(ii)",
+          "text": "Calculate the area of the shaded portion, correct to one decimal place."
+        }
+      ],
+      "image": "/questions/mathematics/images/2011/theory_q8b.jpg",
+      "answer": {
+        "final": {
+          "a": "17/5",
+          "b(i)": "27.2 cm",
+          "b(ii)": "768.4 cm²"
+        },
+        "working": {
+          "a": [
+            "sin x = 0.6 = 6/10 = opposite/hypotenuse",
+            "Adjacent² = 10² − 6² = 100 − 36 = 64, so adjacent = 8",
+            "cos x = 8/10",
+            "2 cos x + 3 sin x = 2(8/10) + 3(6/10) = 16/10 + 18/10 = 34/10 = 17/5"
+          ],
+          "b(i)": [
+            "Join O to X and O to Y. Since |AC| = |BC| and ∠ACB = 130°, ∠XCO = 65°",
+            "In ΔOXC: sin 65° = r/30",
+            "r = 30 sin 65° = 30 × 0.9063 = 27.189",
+            "radius = 27.2 cm"
+          ],
+          "b(ii)": [
+            "Shaded area = area of Δ − area of semi-circle",
+            "Area of Δ = 1/2 × base × height = 1/2 × 2(30 tan 65°) × 30 = 30 × 30 tan 65° = 1930.1",
+            "Area of semi-circle = (1/2)(22/7)r² = 11(30 sin 65°)²/7 = 1161.68",
+            "Shaded area = 1930.1 − 1161.68 = 768.42 ≈ 768.4 cm²"
+          ]
+        }
+      }
+    },
+    {
+      "number": 9,
+      "question": "Using ruler and a pair of compasses only, (a) construct a rhombus PQRS of side 7 cm and ∠PQR = 60°; (b) locate point X such that X lies on the locus of points equidistant from PQ and QR and also equidistant from Q and R; (c) measure |XR|.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Using ruler and a pair of compasses only, construct a rhombus PQRS of side 7 cm and ∠PQR = 60°."
+        },
+        {
+          "label": "b",
+          "text": "Locate point X such that X lies on the locus of points equidistant from PQ and QR and also equidistant from Q and R."
+        },
+        {
+          "label": "c",
+          "text": "Measure |XR|."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "See solution diagram",
+          "b": "See solution diagram",
+          "c": "|XR| ≈ 4.0 cm (the book prints 3.8 cm from its own drawing)"
+        },
+        "working": {
+          "a": [
+            "Draw |QR| = 7 cm. At Q construct 60° and mark P with |QP| = 7 cm",
+            "With compasses open to 7 cm, draw arcs from P and R to meet at S"
+          ],
+          "b": [
+            "The locus of points equidistant from PQ and QR is the bisector of ∠PQR (it runs along the diagonal QS)",
+            "The locus of points equidistant from Q and R is the perpendicular bisector of QR",
+            "X is where these two lines cross"
+          ],
+          "c": [
+            "Measure |XR| on your drawing. By calculation, X is 3.5/cos 30° = 4.04 cm from Q, and |XR| = |XQ|, so |XR| ≈ 4.0 cm"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2011/theory_q9_solution.jpg",
+      "note": "The book measures |XP| = 3.8 cm. A calculation gives |XR| = |XP| = 4.04 cm, so a measured value close to 4.0 cm is expected."
+    },
+    {
+      "number": 10,
+      "question": "(a) The total surface areas of two spheres are in the ratio 9:49. If the radius of the smaller sphere is 12 cm, find, correct to the nearest cm³, the volume of the bigger sphere. (b) A cyclist starts from a point X and rides 3 km due West to a point Y. At Y, he changes direction and rides 5 km North-West to a point Z. (i) How far is he from the starting point, correct to the nearest km? (ii) Find the bearing of Z from X, to the nearest degree.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "The total surface areas of two spheres are in the ratio 9:49. If the radius of the smaller sphere is 12 cm, find, correct to the nearest cm³, the volume of the bigger sphere."
+        },
+        {
+          "label": "b(i)",
+          "text": "A cyclist starts from a point X and rides 3 km due West to a point Y. At Y, he changes direction and rides 5 km North-West to a point Z. How far is he from the starting point, correct to the nearest km?"
+        },
+        {
+          "label": "b(ii)",
+          "text": "Find the bearing of Z from X, to the nearest degree."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "91,989 cm³ (taking π = 22/7)",
+          "b(i)": "7 km",
+          "b(ii)": "298°"
+        },
+        "working": {
+          "a": [
+            "Surface area S = 4πr², so S₁/S₂ = r₁²/r₂² = 9/49",
+            "144/r₂² = 9/49, so r₂² = (144 × 49)/9 = 784 and r₂ = 28 cm",
+            "Volume = (4/3)πr³ = (4/3) × (22/7) × 28³ = (4/3) × (22/7) × 21952",
+            "= 91,989.3 ≈ 91,989 cm³"
+          ],
+          "b(i)": [
+            "In ΔXYZ, |XY| = 3 km, |YZ| = 5 km and ∠XYZ = 135° (the NW direction makes 135° with the line back to X)",
+            "By the cosine rule: |XZ|² = 3² + 5² − 2(3)(5)cos 135° = 34 + 21.21 = 55.21",
+            "|XZ| = √55.21 = 7.43 ≈ 7 km"
+          ],
+          "b(ii)": [
+            "By the sine rule: sin ∠YXZ/5 = sin 135°/7.43, so sin ∠YXZ = 0.4758 and ∠YXZ = 28.4°",
+            "Z lies to the North-West of X, 28.4° North of West",
+            "Bearing of Z from X = 270° + 28.4° = 298.4° ≈ 298°"
+          ]
+        }
+      },
+      "note": "Page 111 of the book (the key for 10, 11 and 12a) was not readable in the photos, so this answer was worked out here and not copied from the book. Please check it against your copy. For (a), π was not given in the question, so π = 22/7 is used. With π = 3.142 the answer is about 91,963 cm³."
+    },
+    {
+      "number": 11,
+      "question": "The table shows the scores obtained when a fair die was thrown a number of times. If the probability of obtaining a 3 is 0.26, find the: (a) median; (b) standard deviation of the distribution.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "The table shows the scores obtained when a fair die was thrown a number of times. If the probability of obtaining a 3 is 0.26, find the median of the distribution."
+        },
+        {
+          "label": "b",
+          "text": "Find the standard deviation of the distribution."
+        }
+      ],
+      "table": {
+        "Score": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "Frequency": [
+          2,
+          5,
+          "x",
+          11,
+          9,
+          10
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "x": 13,
+          "a": "Median = 4",
+          "b": "Standard deviation = √2 ≈ 1.41"
+        },
+        "working": {
+          "a": [
+            "Total frequency = x + (2 + 5 + 11 + 9 + 10) = x + 37",
+            "P(3) = x/(x + 37) = 0.26, so x = 0.26x + 9.62 and 0.74x = 9.62, giving x = 13",
+            "Total = 50. Cumulative frequencies: 2, 7, 20, 31, 40, 50",
+            "The 25th and 26th values both lie in the score 4, so the median = 4"
+          ],
+          "b": [
+            "Mean = Σfx/Σf = (2 + 10 + 39 + 44 + 45 + 60)/50 = 200/50 = 4",
+            "Σf(x − 4)² = 2(9) + 5(4) + 13(1) + 11(0) + 9(1) + 10(4) = 18 + 20 + 13 + 0 + 9 + 40 = 100",
+            "Standard deviation = √(100/50) = √2 = 1.41"
+          ]
+        }
+      },
+      "note": "Page 111 of the book (the key for 10, 11 and 12a) was not readable in the photos, so this answer was worked out here and not copied from the book. Please check it against your copy."
+    },
+    {
+      "number": 12,
+      "question": "(a) The area of trapezium PQRS is 60 cm². PQ ∥ RS, |PQ| = 15 cm, |RS| = 25 cm and ∠PSR = 60°. Calculate the: (i) perpendicular height of PQRS; (ii) |PS|. (b) Ade received 3/5 of a sum of money, Nelly 1/3 of the remainder while Austin took the rest. If Austin's share is greater than Nelly's by ₦3,000, how much did Ade receive?",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "The area of trapezium PQRS is 60 cm². PQ ∥ RS, |PQ| = 15 cm, |RS| = 25 cm and ∠PSR = 60°. Calculate the perpendicular height of PQRS."
+        },
+        {
+          "label": "a(ii)",
+          "text": "Calculate |PS|."
+        },
+        {
+          "label": "b",
+          "text": "Ade received 3/5 of a sum of money, Nelly 1/3 of the remainder while Austin took the rest. If Austin's share is greater than Nelly's by ₦3,000, how much did Ade receive?"
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a(i)": "3 cm",
+          "a(ii)": "3.46 cm (2√3 cm)",
+          "b": "₦13,500"
+        },
+        "working": {
+          "a(i)": [
+            "Area of trapezium = 1/2 (sum of parallel sides) × height",
+            "60 = 1/2 (15 + 25) × h = 20h",
+            "h = 3 cm"
+          ],
+          "a(ii)": [
+            "sin 60° = h/|PS|, so |PS| = 3/sin 60° = 3/0.8660",
+            "|PS| = 3.46 cm"
+          ],
+          "b": [
+            "Let the money be x. Ade's share = 3x/5; remainder = x − 3x/5 = 2x/5",
+            "Nelly's share = 1/3 of 2x/5 = 2x/15",
+            "Austin's share = 2x/5 − 2x/15 = 4x/15",
+            "Austin − Nelly = 3000: 4x/15 − 2x/15 = 3000, so 2x/15 = 3000",
+            "x = 3000 × 15/2 = 22,500",
+            "Ade's share = 3/5 × 22,500 = ₦13,500"
+          ]
+        }
+      },
+      "note": "The book's key for part (a) is on the unreadable page 111, so (a) was worked out here. Part (b) is from the book's key (page 112)."
+    },
+    {
+      "number": 13,
+      "question": "(a) P varies directly as Q and inversely as the square of R. If P = 1 when Q = 8 and R = 2, find the value of Q when P = 3 and R = 5. (b) An aeroplane flies from town A(20°N, 60°E) to town B(20°N, 20°E). (i) If the journey takes 6 hours, calculate, correct to 3 significant figures, the average speed of the aeroplane. (ii) If it then flies due north from town B to town C, 420 km away, calculate, correct to the nearest degree, the latitude of town C. [Take radius of the earth = 6400 km and π = 3.142]",
+      "parts": [
+        {
+          "label": "a",
+          "text": "P varies directly as Q and inversely as the square of R. If P = 1 when Q = 8 and R = 2, find the value of Q when P = 3 and R = 5."
+        },
+        {
+          "label": "b(i)",
+          "text": "An aeroplane flies from town A(20°N, 60°E) to town B(20°N, 20°E). If the journey takes 6 hours, calculate, correct to 3 significant figures, the average speed of the aeroplane. [Take radius of the earth = 6400 km and π = 3.142]"
+        },
+        {
+          "label": "b(ii)",
+          "text": "If it then flies due north from town B to town C, 420 km away, calculate, correct to the nearest degree, the latitude of town C."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "Q = 150",
+          "b(i)": "700 km/h",
+          "b(ii)": "24°N"
+        },
+        "working": {
+          "a": [
+            "P ∝ Q and P ∝ 1/R², so P = kQ/R²",
+            "1 = k(8)/(2)², so 4 = 8k and k = 1/2",
+            "When P = 3 and R = 5: 3 = (1/2)Q/5²",
+            "Q = 3 × 25 × 2 = 150"
+          ],
+          "b(i)": [
+            "Longitude difference = 60° − 20° = 40°",
+            "Distance along the parallel = (θ/360) × 2πR cos 20°",
+            "= (40/360) × 2 × 3.142 × 6400 × cos 20° = 4199.13 km",
+            "Speed = distance/time = 4199.13/6 = 699.85 ≈ 700 km/h (3 s.f.)"
+          ],
+          "b(ii)": [
+            "Flying due north along a meridian, 1° of latitude = (2π × 6400)/360 = 111.7 km",
+            "Change in latitude = 420/111.7 = 3.76°",
+            "Latitude of C = 20° + 3.76° = 23.76° ≈ 24°N"
+          ]
+        }
+      }
+    }
+  ]
+}

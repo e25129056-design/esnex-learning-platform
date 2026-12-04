@@ -1,0 +1,663 @@
+{
+  "exam": "WASSCE 2021 General Mathematics/Mathematics (Core) 1 – Objective Test",
+  "subject": "General Mathematics",
+  "year": 2021,
+  "type": "objective",
+  "total_questions": 50,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Correct 0.007985 to three significant figures.",
+      "options": {
+        "A": "0.0109",
+        "B": "0.0800",
+        "C": "0.00799",
+        "D": "0.008"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "0.00799"
+    },
+    {
+      "number": 2,
+      "question": "Simplify: (11_two)²",
+      "options": {
+        "A": "1001_two",
+        "B": "1101_two",
+        "C": "101_two",
+        "D": "10001_two"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "1001_two"
+    },
+    {
+      "number": 3,
+      "question": "Solve: 2^√(2x+1) = 32",
+      "options": {
+        "A": "13",
+        "B": "24",
+        "C": "12",
+        "D": "11"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "12"
+    },
+    {
+      "number": 4,
+      "question": "If log10 2 = m and log10 3 = n, find log10 24 in terms of m and n.",
+      "options": {
+        "A": "3m + n",
+        "B": "m + 3n",
+        "C": "4mn",
+        "D": "3mn"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "3m + n"
+    },
+    {
+      "number": 5,
+      "question": "Find the 5th term of the sequence: 2, 5, 10, 17, ...",
+      "options": {
+        "A": "22",
+        "B": "24",
+        "C": "36",
+        "D": "26"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "26"
+    },
+    {
+      "number": 6,
+      "question": "If P = {-3<x<1} and Q = {-1<x<3}, where x is a real number, find P∩Q.",
+      "options": {
+        "A": "{-1<x<1}",
+        "B": "{-3<x≤1}",
+        "C": "{-3<x<1}",
+        "D": "{-1≤x≤1}"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "{-1<x<1}",
+      "note": "Option C is printed twice in the book; letters may be off"
+    },
+    {
+      "number": 7,
+      "question": "Factorize 6pq − 3rs − 3ps + 6qr.",
+      "options": {
+        "A": "3(r−p)(2q+s)",
+        "B": "3(p+r)(2q−s)",
+        "C": "3(p−r)(2q−s)",
+        "D": "3(r−p)(s−2q)"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "3(p+r)(2q−s)"
+    },
+    {
+      "number": 8,
+      "question": "What number should be subtracted from the sum of 2 1/6 and 2 7/12 to give 3 1/4?",
+      "options": {
+        "A": "1/3",
+        "B": "1 1/2",
+        "C": "1 1/6",
+        "D": "1/2"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "1 1/2"
+    },
+    {
+      "number": 9,
+      "question": "Mensah is 5 years old and Joyce is thrice as old as Mensah. In how many years will Joyce be twice as old as Mensah?",
+      "options": {
+        "A": "3 years",
+        "B": "10 years",
+        "C": "5 years",
+        "D": "15 years"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "5 years"
+    },
+    {
+      "number": 10,
+      "question": "If 16 × 2^(x+1) = 4^x × 8^(1−x), find the value of x.",
+      "options": {
+        "A": "-4",
+        "B": "4",
+        "C": "1",
+        "D": "-1"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "-1"
+    },
+    {
+      "number": 11,
+      "question": "The circumference of a circular track is 9 km. A cyclist rides round it a number of times and stops after covering a distance of 302 km. How far is the cyclist from the starting point?",
+      "options": {
+        "A": "5 km",
+        "B": "6 km",
+        "C": "7 km",
+        "D": "3 km"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "5 km"
+    },
+    {
+      "number": 12,
+      "question": "Simplify: 2√7 − 14/√7 + 7/√21",
+      "image": null,
+      "answer": "C",
+      "answer_text": "√21/3",
+      "note": "Option text is hard to read in the photo, so the options are a best reading. The expression simplifies to 7√21/21 = √21/3; the book key is C.",
+      "options": {
+        "A": "√21/21",
+        "B": "7√21/21",
+        "C": "√21/3",
+        "D": "3√21/21"
+      }
+    },
+    {
+      "number": 13,
+      "question": "If 4x + 2y = 16 and 6 − 2y = 4, find the value of (y − x).",
+      "options": {
+        "A": "8",
+        "B": "2",
+        "C": "4",
+        "D": "6"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "2",
+      "note": "Printed as '6 − 2y = 4'; the key (2) only works if it is 6x − 2y = 4"
+    },
+    {
+      "number": 14,
+      "question": "Given that R is directly proportional to L and inversely proportional to P, R = 3 when L = 9 and P = 0.8, find R when L = 15 and P = 1.8.",
+      "options": {
+        "A": "2.2",
+        "B": "3.3",
+        "C": "6.6",
+        "D": "0.3"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "2.2"
+    },
+    {
+      "number": 15,
+      "question": "In the diagram, ∠ABC and ∠BCD are right angles, ∠BAD = t and ∠EDF = 70°. Find the value of t.",
+      "options": {
+        "A": "70°",
+        "B": "165°",
+        "C": "140°",
+        "D": "110°"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "110°",
+      "note": "Book text says ∠BCD = t, but the diagram marks t at A Diagram is on page 207, whose photo was not received, so there is no image yet."
+    },
+    {
+      "number": 16,
+      "question": "The sum of the interior angles of a regular polygon with k sides is (3k − 10) right angles. Find the size of the exterior angle.",
+      "options": {
+        "A": "60°",
+        "B": "40°",
+        "C": "90°",
+        "D": "120°"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "60°"
+    },
+    {
+      "number": 17,
+      "question": "Make U the subject of the relation: x = (2U − 3)/(3U + 2)",
+      "options": {
+        "A": "U = (2x+3)/(3x−2)",
+        "B": "U = (2x−3)/(3x−2)",
+        "C": "U = (2x+3)/(2−3x)",
+        "D": "U = (2x+3)/(3x+2)"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "U = (2x+3)/(2−3x)"
+    },
+    {
+      "number": 18,
+      "question": "A trader paid import duty of 38 kobo in the naira on the cost of an engine. If a total of ₦22,800.00 was paid as import duty, calculate the cost of the engine.",
+      "options": {
+        "A": "₦60,000.00",
+        "B": "₦120,000.00",
+        "C": "₦24,000.00",
+        "D": "₦18,000.00"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "₦60,000.00"
+    },
+    {
+      "number": 19,
+      "question": "The height of an equilateral triangle is 10√3 cm. Calculate its perimeter.",
+      "options": {
+        "A": "20 cm",
+        "B": "60 cm",
+        "C": "40 cm",
+        "D": "30 cm"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "60 cm"
+    },
+    {
+      "number": 20,
+      "question": "In ΔLMN, |LM| = 6 cm, ∠LMN = 90°, ∠LNM = x and sin x = 3/5. Find the area of ΔLMN.",
+      "options": {
+        "A": "60 cm²",
+        "B": "48 cm²",
+        "C": "24 cm²",
+        "D": "30 cm²"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "24 cm²"
+    },
+    {
+      "number": 21,
+      "question": "Consider the statements: P: All students offering Literature (L) also offer History (H); Q: Students offering History (H) do not offer Geography (G). Which of the venn diagrams correctly illustrates the two statements?",
+      "image": null,
+      "answer": "C",
+      "answer_text": "Venn diagram C",
+      "note": "Diagram is on page 207, whose photo was not received, so there is no image yet."
+    },
+    {
+      "number": 22,
+      "question": "Find the quadratic equation whose roots are −2q and 5q.",
+      "options": {
+        "A": "x² + 3qx − 10q² = 0",
+        "B": "x² + 3qx + 10q² = 0",
+        "C": "x² − 3qx + 10q² = 0",
+        "D": "x² − 3qx − 10q² = 0"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "x² − 3qx − 10q² = 0"
+    },
+    {
+      "number": 23,
+      "question": "If tan θ = 3/4, 190° < θ < 270°, find the value of cos θ.",
+      "options": {
+        "A": "4/5",
+        "B": "3/5",
+        "C": "-4/5",
+        "D": "-3/5"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "-4/5",
+      "note": "Printed as 'tan θ = 3' in the photo; options imply 3/4"
+    },
+    {
+      "number": 24,
+      "question": "If 2/(x−3) − 3/(x−2) = p/((x−3)(x−2)), find p.",
+      "options": {
+        "A": "(5−x)",
+        "B": "-(x+5)",
+        "C": "(13−x)",
+        "D": "-(5x−13)"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "(5−x)"
+    },
+    {
+      "number": 25,
+      "question": "The diagonals of a rhombus are 12 cm and 5 cm. Calculate its perimeter.",
+      "options": {
+        "A": "26 cm",
+        "B": "24 cm",
+        "C": "17 cm",
+        "D": "34 cm"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "26 cm"
+    },
+    {
+      "number": 26,
+      "question": "In the diagram, ΔXYZ is produced to T. If |XY| = |ZY| and ∠XYT = 40°, find ∠XZT.",
+      "options": {
+        "A": "110°",
+        "B": "130°",
+        "C": "140°",
+        "D": "140°"
+      },
+      "image": "/questions/mathematics/images/2021/obj_q26.jpg",
+      "answer": "A",
+      "answer_text": "110°",
+      "note": "Options C and D are both printed as 140°"
+    },
+    {
+      "number": 27,
+      "question": "A solid brass cube is melted and recast as a solid cone of height h and base radius r. If the height of the cube is h, find r in terms of h.",
+      "options": {
+        "A": "r = h",
+        "B": "r = √(3h/π)",
+        "C": "r = πh",
+        "D": "r = h√(3/π)"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "r = h√(3/π)"
+    },
+    {
+      "number": 28,
+      "question": "Which of the following is not an exterior angle of a regular polygon?",
+      "options": {
+        "A": "66°",
+        "B": "72°",
+        "C": "24°",
+        "D": "15°"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "66°"
+    },
+    {
+      "number": 29,
+      "question": "From a point T, a man moves 12 km due West and then moves 12 km due South to another point Q. Calculate the bearing of T from Q.",
+      "options": {
+        "A": "225°",
+        "B": "315°",
+        "C": "045°",
+        "D": "135°"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "045°"
+    },
+    {
+      "number": 30,
+      "question": "In the diagram, O is the centre of circle PQRS, ∠PQR = 72° and OR // PS. Find ∠OPS.",
+      "options": {
+        "A": "18°",
+        "B": "108°",
+        "C": "54°",
+        "D": "36°"
+      },
+      "image": "/questions/mathematics/images/2021/obj_q30.jpg",
+      "answer": "D",
+      "answer_text": "36°"
+    },
+    {
+      "number": 31,
+      "question": "A trapezium of sides 10 cm and 21 cm and height 8 cm is inscribed in a circle of radius 7 cm. Calculate the area of the region not covered by the trapezium. [Take π = 22/7]",
+      "options": {
+        "A": "84 cm²",
+        "B": "80 cm²",
+        "C": "30 cm²",
+        "D": "94 cm²"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "30 cm²"
+    },
+    {
+      "number": 32,
+      "question": "Find, correct to two decimal places, the mean of 1 1/2, 2 2/3, 3 3/4, 4 4/5 and 5 5/6.",
+      "options": {
+        "A": "3.71",
+        "B": "3.70",
+        "C": "3.69",
+        "D": "3.72"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "3.71"
+    },
+    {
+      "number": 33,
+      "question": "A cyclist moved at a speed of X km/h for 2 hours. He then increased his speed by 2 km/h for the next 3 hours. If the total distance covered is 36 km, calculate his initial speed, X.",
+      "options": {
+        "A": "12 km/h",
+        "B": "3 km/h",
+        "C": "4 km/h",
+        "D": "6 km/h"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "6 km/h"
+    },
+    {
+      "number": 34,
+      "question": "Find the value of (x + y) in the diagram.",
+      "options": {
+        "A": "215°",
+        "B": "70°",
+        "C": "135°",
+        "D": "145°"
+      },
+      "image": "/questions/mathematics/images/2021/obj_q34.jpg",
+      "answer": "A",
+      "answer_text": "215°"
+    },
+    {
+      "number": 35,
+      "question": "In the diagram, MP is a tangent to the circle NQR, ∠PNQ = 64° and |RQ| = |RN|. Find the angle marked t.",
+      "options": {
+        "A": "130°",
+        "B": "115°",
+        "C": "58°",
+        "D": "68°"
+      },
+      "image": "/questions/mathematics/images/2021/obj_q35.jpg",
+      "answer": "C",
+      "answer_text": "58°",
+      "note": "The book's answer key is blank for Q35. Worked out: alternate segment theorem gives ∠NRQ = 64°, and |RQ| = |RN| makes the base angles (180° − 64°)/2 = 58°, so t = 58° (option C)."
+    },
+    {
+      "number": 36,
+      "question": "Find the first quartile of 7, 8, 7, 9, 11, 8, 7, 9, 6 and 8.",
+      "options": {
+        "A": "8.5",
+        "B": "7.0",
+        "C": "7.5",
+        "D": "8.0"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "7.0",
+      "note": "Printed key says C (7.5). Sorted data: 6, 7, 7, 7, 8, 8, 8, 9, 9, 11. The lower half is 6, 7, 7, 7, 8, so the first quartile is 7.0 (option B).",
+      "book_key": "C"
+    },
+    {
+      "number": 37,
+      "question": "In the diagram, PQRS is a circle. Find the value of x.",
+      "options": {
+        "A": "50°",
+        "B": "30°",
+        "C": "80°",
+        "D": "100°"
+      },
+      "image": "/questions/mathematics/images/2021/obj_q37.jpg",
+      "answer": "A",
+      "answer_text": "50°"
+    },
+    {
+      "number": 38,
+      "question": "A cone has a base radius of 8 cm and height 11 cm. Calculate, correct to two decimal places, the curved surface area. [Take π = 22/7]",
+      "options": {
+        "A": "341.98 cm²",
+        "B": "276.57 cm²",
+        "C": "201.14 cm²",
+        "D": "477.71 cm²"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "341.98 cm²"
+    },
+    {
+      "number": 39,
+      "question": "Given that sin x = 3/5, 0° ≤ x ≤ 90°, evaluate (tan x + 2 cos x).",
+      "options": {
+        "A": "2 11/20",
+        "B": "2 7/20",
+        "C": "11/20",
+        "D": "1/20"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "2 7/20"
+    },
+    {
+      "number": 40,
+      "question": "In the diagram, EC is a diameter of the circle ABCDE. If ∠ABC = 158°, find ∠ADE.",
+      "options": {
+        "A": "112°",
+        "B": "90°",
+        "C": "68°",
+        "D": "22°"
+      },
+      "image": "/questions/mathematics/images/2021/obj_q40.jpg",
+      "answer": "C",
+      "answer_text": "68°"
+    },
+    {
+      "number": 41,
+      "question": "The table shows the heights of thirty-seven players of a basketball team (Height 160-165 cm; No. of players 4, 6, 3, 7, 8, 9). Calculate, correct to one decimal place, the mean height of the players.",
+      "options": {
+        "A": "163.0",
+        "B": "162.0",
+        "C": "160.0",
+        "D": "165.0"
+      },
+      "image": "/questions/mathematics/images/2021/obj_q41.jpg",
+      "answer": "A",
+      "answer_text": "163.0"
+    },
+    {
+      "number": 42,
+      "question": "XY is a line segment with the coordinates X(-8, -12) and Y(p, q). If the midpoint of XY is (-4, -2), find the coordinates of Y.",
+      "options": {
+        "A": "(-6, -10)",
+        "B": "(0, 8)",
+        "C": "(4, 10)",
+        "D": "(0, 4)"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "(0, 8)"
+    },
+    {
+      "number": 43,
+      "question": "Five hundred tickets were sold for a concert. Tickets for adults and children were sold at $4.50 and $3.00 respectively. If the total receipts for the concert was $1,987.50, how many tickets for adults were sold?",
+      "options": {
+        "A": "325",
+        "B": "235",
+        "C": "175",
+        "D": "400"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "325"
+    },
+    {
+      "number": 44,
+      "question": "The distance (d) between two villages is more than 18 km but not more than 23 km. Which of these inequalities represents the statement?",
+      "options": {
+        "A": "18 ≤ d ≤ 23",
+        "B": "18 < d < 23",
+        "C": "18 ≤ d < 23",
+        "D": "18 < d ≤ 23"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "18 < d ≤ 23"
+    },
+    {
+      "number": 45,
+      "question": "The pie chart represents the distribution of fruits on display in a shop (Apple 80°, Banana 60°, Orange 100°, Pawpaw). If there are 60 apples on display, how many oranges are there?",
+      "options": {
+        "A": "80",
+        "B": "270",
+        "C": "120",
+        "D": "90"
+      },
+      "image": "/questions/mathematics/images/2021/obj_q45.jpg",
+      "answer": "D",
+      "answer_text": "90"
+    },
+    {
+      "number": 46,
+      "question": "A box contains 40 identical balls of which 10 are red and 12 are blue. If a ball is selected at random from the box, what is the probability that it is neither red nor blue?",
+      "options": {
+        "A": "9/20",
+        "B": "3/10",
+        "C": "1/4",
+        "D": "11/20"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "9/20"
+    },
+    {
+      "number": 47,
+      "question": "A fair die is tossed twice. What is the probability of getting a sum of at least 10?",
+      "options": {
+        "A": "5/36",
+        "B": "2/3",
+        "C": "5/18",
+        "D": "1/6"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "1/6"
+    },
+    {
+      "number": 48,
+      "question": "A man will be (x + 10) years old in 8 years time. If 2 years ago, he was 63 years, find the value of x.",
+      "options": {
+        "A": "55",
+        "B": "63",
+        "C": "57",
+        "D": "67"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "63"
+    },
+    {
+      "number": 49,
+      "question": "The equation of a line is given as 3x − 5y = 7. Find its gradient (slope).",
+      "options": {
+        "A": "5/3",
+        "B": "3/5",
+        "C": "-3/5",
+        "D": "-5/3"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "3/5"
+    },
+    {
+      "number": 50,
+      "question": "For what value of x is (4 − 2x)/(x + 1) undefined?",
+      "options": {
+        "A": "2",
+        "B": "-1",
+        "C": "1",
+        "D": "-2"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "-1"
+    }
+  ]
+}

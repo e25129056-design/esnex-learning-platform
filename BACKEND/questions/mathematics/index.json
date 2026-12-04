@@ -1,0 +1,322 @@
+[
+  {
+    "year": 2007,
+    "folder": "esnex_wassce2007_maths",
+    "zip": "esnex_wassce2007_maths.zip",
+    "objective": {
+      "questions": 50,
+      "with_images": 14,
+      "needs_review": []
+    },
+    "theory": {
+      "questions": 13,
+      "with_images": 7,
+      "needs_review": []
+    }
+  },
+  {
+    "year": 2008,
+    "folder": "esnex_wassce2008_maths",
+    "zip": "esnex_wassce2008_maths.zip",
+    "objective": {
+      "questions": 50,
+      "with_images": 13,
+      "needs_review": [
+        14
+      ]
+    },
+    "theory": {
+      "questions": 13,
+      "with_images": 7,
+      "needs_review": [
+        11
+      ]
+    }
+  },
+  {
+    "year": 2009,
+    "folder": "esnex_wassce2009_maths",
+    "zip": "esnex_wassce2009_maths.zip",
+    "objective": {
+      "questions": 50,
+      "with_images": 17,
+      "needs_review": []
+    },
+    "theory": {
+      "questions": 13,
+      "with_images": 6,
+      "needs_review": []
+    }
+  },
+  {
+    "year": 2010,
+    "folder": "esnex_wassce2010_maths",
+    "zip": "esnex_wassce2010_maths.zip",
+    "objective": {
+      "questions": 50,
+      "with_images": 19,
+      "needs_review": [
+        5,
+        31,
+        33,
+        37,
+        41
+      ]
+    },
+    "theory": {
+      "questions": 13,
+      "with_images": 9,
+      "needs_review": [
+        1,
+        10
+      ]
+    }
+  },
+  {
+    "year": 2011,
+    "folder": "esnex_wassce2011_maths",
+    "zip": "esnex_wassce2011_maths.zip",
+    "objective": {
+      "questions": 50,
+      "with_images": 16,
+      "needs_review": []
+    },
+    "theory": {
+      "questions": 13,
+      "with_images": 6,
+      "needs_review": []
+    }
+  },
+  {
+    "year": 2012,
+    "folder": "esnex_wassce2012_maths",
+    "zip": "esnex_wassce2012_maths.zip",
+    "objective": {
+      "questions": 50,
+      "with_images": 17,
+      "needs_review": []
+    },
+    "theory": {
+      "questions": 13,
+      "with_images": 9,
+      "needs_review": []
+    }
+  },
+  {
+    "year": 2013,
+    "folder": "esnex_wassce2013_maths",
+    "zip": "esnex_wassce2013_maths.zip",
+    "objective": {
+      "questions": 50,
+      "with_images": 17,
+      "needs_review": []
+    },
+    "theory": {
+      "questions": 13,
+      "with_images": 9,
+      "needs_review": []
+    }
+  },
+  {
+    "year": 2014,
+    "folder": "esnex_wassce2014_maths",
+    "zip": "esnex_wassce2014_maths.zip",
+    "objective": {
+      "questions": 50,
+      "with_images": 13,
+      "needs_review": []
+    },
+    "theory": {
+      "questions": 13,
+      "with_images": 6,
+      "needs_review": []
+    }
+  },
+  {
+    "year": 2015,
+    "folder": "esnex_wassce2015_maths",
+    "zip": "esnex_wassce2015_maths.zip",
+    "objective": {
+      "questions": 50,
+      "with_images": 16,
+      "needs_review": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        21,
+        23,
+        32,
+        34,
+        35,
+        39,
+        42,
+        49
+      ]
+    },
+    "theory": {
+      "questions": 13,
+      "with_images": 10,
+      "needs_review": [
+        9
+      ]
+    }
+  },
+  {
+    "year": 2016,
+    "folder": "esnex_wassce2016_maths",
+    "zip": "esnex_wassce2016_maths.zip",
+    "objective": {
+      "questions": 50,
+      "with_images": 16,
+      "needs_review": []
+    },
+    "theory": {
+      "questions": 13,
+      "with_images": 8,
+      "needs_review": []
+    }
+  },
+  {
+    "year": 2017,
+    "folder": "esnex_wassce2017_maths",
+    "zip": "esnex_wassce2017_maths.zip",
+    "objective": {
+      "questions": 50,
+      "with_images": 12,
+      "needs_review": []
+    },
+    "theory": {
+      "questions": 13,
+      "with_images": 7,
+      "needs_review": []
+    }
+  },
+  {
+    "year": 2018,
+    "folder": "esnex_wassce2018_maths",
+    "zip": "esnex_wassce2018_maths.zip",
+    "objective": {
+      "questions": 50,
+      "with_images": 13,
+      "needs_review": [
+        15,
+        20,
+        25,
+        46
+      ]
+    },
+    "theory": {
+      "questions": 13,
+      "with_images": 9,
+      "needs_review": [
+        5
+      ]
+    }
+  },
+  {
+    "year": 2019,
+    "folder": "esnex_wassce2019_maths",
+    "zip": "esnex_wassce2019_maths.zip",
+    "objective": {
+      "questions": 50,
+      "with_images": 8,
+      "needs_review": [
+        6,
+        14,
+        16
+      ]
+    },
+    "theory": {
+      "questions": 13,
+      "with_images": 6,
+      "needs_review": []
+    }
+  },
+  {
+    "year": 2020,
+    "folder": "esnex_wassce2020_maths",
+    "zip": "esnex_wassce2020_maths.zip",
+    "objective": {
+      "questions": 50,
+      "with_images": 12,
+      "needs_review": [
+        6,
+        13,
+        19,
+        20,
+        23,
+        40,
+        42
+      ]
+    },
+    "theory": {
+      "questions": 10,
+      "with_images": 5,
+      "needs_review": [
+        12
+      ]
+    }
+  },
+  {
+    "year": 2021,
+    "folder": "esnex_wassce2021_maths",
+    "zip": "esnex_wassce2021_maths.zip",
+    "objective": {
+      "questions": 50,
+      "with_images": 8,
+      "needs_review": []
+    },
+    "theory": {
+      "questions": 13,
+      "with_images": 7,
+      "needs_review": []
+    }
+  },
+  {
+    "year": 2022,
+    "folder": "esnex_wassce2022_maths",
+    "zip": "esnex_wassce2022_maths.zip",
+    "objective": {
+      "questions": 50,
+      "with_images": 6,
+      "needs_review": []
+    },
+    "theory": {
+      "questions": 9,
+      "with_images": 6,
+      "needs_review": []
+    }
+  },
+  {
+    "year": 2023,
+    "folder": "esnex_wassce2023_maths",
+    "zip": "esnex_wassce2023_maths.zip",
+    "objective": {
+      "questions": 33,
+      "with_images": 6,
+      "needs_review": []
+    },
+    "theory": {
+      "questions": 13,
+      "with_images": 7,
+      "needs_review": []
+    }
+  },
+  {
+    "year": 2024,
+    "folder": "esnex_wassce2024_maths",
+    "zip": "esnex_wassce2024_maths.zip",
+    "objective": {
+      "questions": 50,
+      "with_images": 8,
+      "needs_review": []
+    },
+    "theory": {
+      "questions": 13,
+      "with_images": 5,
+      "needs_review": []
+    }
+  }
+]

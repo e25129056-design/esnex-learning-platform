@@ -1,0 +1,379 @@
+{
+  "exam": "WASSCE",
+  "subject": "General Mathematics (Theory)",
+  "year": 2020,
+  "type": "theory",
+  "total_questions": 13,
+  "questions": [
+    {
+      "number": 1,
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "If A = {multiples of 2}, B = {multiples of 3} and C = {factors of 6} are subsets of μ = {x : 1 ≤ x ≤ 10}, find A', B', C'."
+        },
+        {
+          "label": "b",
+          "text": "Tickets for a movie premiere cost $18.50 each while the bulk purchase price for 5 tickets is $80.00. If a gentleman decides to get a fifth person to join them so that they can share the bulk purchase price equally, how much would each person save?"
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "A' = {1, 3, 5, 7, 9}; B' = {1, 2, 4, 5, 7, 8, 10}; C' = {4, 5, 7, 8, 9, 10}",
+          "b": "$2.50"
+        },
+        "working": {
+          "a": [
+            "μ = {1, 2, ..., 10}",
+            "A = {2, 4, 6, 8, 10}, B = {3, 6, 9}, C = {1, 2, 3, 6}"
+          ],
+          "b": [
+            "Cost of 5 tickets separately = 18.50 × 5 = $92.50",
+            "Total saved = 92.50 - 80 = $12.50",
+            "Saved by each person = 12.50 / 5 = $2.50"
+          ]
+        }
+      }
+    },
+    {
+      "number": 2,
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Given that P = (rk/Q - ms)^(2/3): (i) make Q the subject of the relation; (ii) find, correct to two decimal places, the value of Q when P = 3, m = 15, s = 0.2, k = 4 and r = 10."
+        },
+        {
+          "label": "b",
+          "text": "Given that (x + 2y)/5 = x - 2y, find x : y."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "(i) Q = rk/(P^(3/2) + ms); (ii) Q = 4.88",
+          "b": "x : y = 3 : 1"
+        },
+        "working": {
+          "a": [
+            "P^(3/2) = rk/Q - ms",
+            "P^(3/2) + ms = rk/Q",
+            "Q = rk/(P^(3/2) + ms)",
+            "Q = (10 × 4)/(3^(3/2) + 15 × 0.2) = 40/(5.196152 + 3) = 4.88"
+          ],
+          "b": [
+            "x + 2y = 5x - 10y",
+            "4x = 12y",
+            "x = 3y, so x : y = 3 : 1"
+          ]
+        }
+      },
+      "note": "The exponent in the printed stem is hard to read. The book's working (3^(3/2) = 5.196152 and answer 4.88) corresponds to the bracket raised to 2/3."
+    },
+    {
+      "number": 3,
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "In the diagram, O is the centre of the circle ABCDE, |BC| = |CD| and ∠BCD = 108°. Find ∠CDE."
+        },
+        {
+          "label": "b",
+          "text": "Given that tan x = √3, 0° ≤ x ≤ 90°, evaluate ((cos x)² - sin x)/((sin x)² + cos x)."
+        }
+      ],
+      "image": "/questions/mathematics/images/2020/t03a.jpg",
+      "answer": {
+        "final": {
+          "a": "126°",
+          "b": "(1 - 2√3)/5 ≈ -0.586"
+        },
+        "working": {
+          "a": [
+            "Let ∠CBD = ∠CDB = a",
+            "a + a + 108° = 180°, a = 36°",
+            "∠BDE = 90° (angle in a semicircle, BE is a diameter)",
+            "∠CDE = 90° + 36° = 126°"
+          ],
+          "b": [
+            "tan x = √3, so x = 60°; sin x = √3/2, cos x = 1/2",
+            "((1/2)² - √3/2)/((√3/2)² + 1/2) = (1/4 - √3/2)/(3/4 + 1/2) = (1 - 2√3)/5"
+          ]
+        }
+      },
+      "note": "The question prints ∠BCD = 180°, but the diagram and working use 108°, so 108° is used."
+    },
+    {
+      "number": 4,
+      "question": "The total surface area of a cone of slant height l cm and base radius r cm is 224π cm². If r : l = 2 : 5, find: (a) correct to one decimal place, the value of r; (b) correct to the nearest whole number, the volume of the cone. [Take π = 22/7]",
+      "parts": [
+        {
+          "label": "",
+          "text": ""
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "": "(a) r = 8.0 cm; (b) V ≈ 1229 cm³"
+        },
+        "working": {
+          "": [
+            "r/l = 2/5, so l = 5r/2",
+            "πr² + πrl = 224π → r² + 5r²/2 = 224 → 7r²/2 = 224 → r² = 64, r = 8 cm",
+            "l = 5 × 8/2 = 20 cm",
+            "h = √(20² - 8²) = 18.33 cm",
+            "V = (1/3) × (22/7) × 8 × 8 × 18.33 = 1229 cm³"
+          ]
+        }
+      },
+      "note": "The ratio is printed garbled as 'r = 1:25' and the slant height as '1'. It is read as r : l = 2 : 5, which matches the book working."
+    },
+    {
+      "number": 5,
+      "question": "A die was rolled a number of times. The outcomes are shown in the table. If the probability of obtaining 2 is 0.15, find the: (a) value of m; (b) number of times the die was rolled; (c) probability of obtaining an even number.",
+      "parts": [
+        {
+          "label": "",
+          "text": ""
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "": "(a) m = 30; (b) 200 times; (c) 23/40 (0.575)"
+        },
+        "working": {
+          "": [
+            "Total known = 32 + 25 + 40 + 28 + 45 = 170",
+            "m/(170 + m) = 0.15 → m = 25.5 + 0.15m → 0.85m = 25.5 → m = 30",
+            "Number of rolls = 170 + 30 = 200",
+            "P(even) = (30 + 40 + 45)/200 = 115/200 = 23/40"
+          ]
+        }
+      },
+      "table": {
+        "headers": [
+          "Number",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "rows": [
+          [
+            "Outcomes",
+            "32",
+            "m",
+            "25",
+            "40",
+            "28",
+            "45"
+          ]
+        ]
+      }
+    },
+    {
+      "number": 6,
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Copy and complete the table of values for the relation y = 3 sin 2x. (x = 0°, 15°, 30°, ..., 150°; y = 0.0 at 0°, 1.5 at 75° and -2.6 at 150°)"
+        },
+        {
+          "label": "b",
+          "text": "Using a scale of 2 cm to 15° on the x-axis and 2 cm to 1 unit on the y-axis, draw the graph of y = 3 sin 2x for 0° ≤ x ≤ 150°."
+        },
+        {
+          "label": "c",
+          "text": "Use the graph to find the truth set of: (i) 3 sin 2x + 2 = 0; (ii) (3/2) sin 2x = 0.25."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "y = 0.0, 1.5, 2.6, 3.0, 2.6, 1.5, 0.0, -1.5, -2.6, -3.0, -2.6",
+          "b": "see solution image",
+          "c": "(i) {x : x ≈ 111°}; (ii) {x : x ≈ 4.8°, 85.2°}"
+        },
+        "working": {
+          "a": [
+            "x: 0, 15, 30, 45, 60, 75, 90, 105, 120, 135, 150",
+            "y: 0.0, 1.5, 2.6, 3.0, 2.6, 1.5, 0.0, -1.5, -2.6, -3.0, -2.6"
+          ],
+          "c": [
+            "(i) 3 sin 2x = -2, so y = -2: x ≈ 110.9° (book reads 112° ± 1.5°)",
+            "(ii) sin 2x = 1/6, so y = 0.5: x ≈ 4.8° and 85.2° (book reads 4.5° ± 1.5° and 84.5° ± 1.5°)"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2020/t06_graph.jpg",
+      "note": "The lower part of the book's graph is cut off at the bottom of the photographed page. Part (c) values are computed; the book's graph readings are approximate and shown for comparison."
+    },
+    {
+      "number": 7,
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "The diagram shows a wooden structure in the form of a cone, mounted on a hemispherical base. The vertical height of the cone is 48 m and the base radius is 14 m. Calculate, correct to three significant figures, the surface area of the structure. [Take π = 22/7]"
+        },
+        {
+          "label": "b",
+          "text": "Five years ago, Musah was twice as old as Sesay. If the sum of their ages is 100, find Sesay's present age."
+        }
+      ],
+      "image": "/questions/mathematics/images/2020/t07a.jpg",
+      "answer": {
+        "final": {
+          "a": "3430 m²",
+          "b": "35 years"
+        },
+        "working": {
+          "a": [
+            "l² = 48² + 14² = 2500, l = 50 m",
+            "Curved surface area of cone = πrl = (22/7) × 14 × 50 = 2200 m²",
+            "Surface area of hemisphere = 2πr² = (22/7) × 2 × 14 × 14 = 1232 m²",
+            "Total = 3432 m² ≈ 3430 m² (3 s.f.)"
+          ],
+          "b": [
+            "Let Sesay = x and Musah = y: x + y = 100 ... (1)",
+            "y - 5 = 2(x - 5) → 2x - y = 5 ... (2)",
+            "Adding: 3x = 105, x = 35"
+          ]
+        }
+      }
+    },
+    {
+      "number": 8,
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Ms. Mauren spent 1/4 of her monthly income at a shopping mall, 1/3 at an open market and 2/5 of the remaining amount at a Mechanic workshop. If she had ₦225,000.00 left, find: (i) her monthly income; (ii) the amount spent at the open market."
+        },
+        {
+          "label": "b",
+          "text": "The third term of an Arithmetic Progression (A.P.) is 4m - 2n. If the ninth term of the progression is 2m - 8n, find the common difference in terms of m and n."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "(i) ₦900,000.00; (ii) ₦300,000.00",
+          "b": "d = -(m + 3n)/3 (computed; the book's working for 8(b) is not in the photographed pages)"
+        },
+        "working": {
+          "a": [
+            "Let income = x. Spent: 1/4 x + 1/3 x = 7/12 x, left = 5/12 x",
+            "Mechanic workshop = 2/5 × 5/12 x = x/6",
+            "Left = 5/12 x - x/6 = x/4",
+            "x/4 = 225,000, x = ₦900,000",
+            "Open market = 1/3 × 900,000 = ₦300,000"
+          ],
+          "b": [
+            "T3 = a + 2d = 4m - 2n and T9 = a + 8d = 2m - 8n",
+            "6d = (2m - 8n) - (4m - 2n) = -2m - 6n",
+            "d = -(m + 3n)/3"
+          ]
+        }
+      },
+      "note": "The book's solution to part (b) is on a page that was not photographed, so part (b) is worked out here and not checked against the book."
+    },
+    {
+      "number": 12,
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "In the diagram, AB is a tangent to the circle with centre O and COB is a straight line. If CD // AB and ∠ABE = 40°, find ∠ODE."
+        },
+        {
+          "label": "b",
+          "text": "ABCD is a parallelogram in which |CD| = 7 cm, |AD| = 5 cm and ∠ADC = 125°. (i) Illustrate the information in a diagram. (ii) Find, correct to one decimal place, the area of the parallelogram."
+        },
+        {
+          "label": "c",
+          "text": "If x = ½(1 - √2), evaluate (2x² - 2x)."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "∠ODE = 50° (book's answer; its diagram is not in the photos)",
+          "b": "(ii) 28.7 cm²",
+          "c": "1/2"
+        },
+        "working": {
+          "a": [
+            "∠OCD = ∠ABC = 40°",
+            "∠CDE = 90°",
+            "∠ODE = 90° - 40° = 50°"
+          ],
+          "b": [
+            "∠BCD = 180° - 125° = 55°",
+            "|BE| = 5 sin 55° = 4.0958 cm",
+            "Area = 7 × 4.0958 = 28.70 cm² ≈ 28.7 cm²"
+          ],
+          "c": [
+            "2x² - 2x = 2(1/4)(1 - √2)² - (1 - √2)",
+            "= (1/2)(3 - 2√2) - 1 + √2 = 1/2"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2020/t12_sol.jpg",
+      "note": "The question's own diagram for part (a) and the start of the question are on a page that was not photographed, so part (a) is transcribed from the book's answer only. The question number was not printed at the top of this page; it is 12 because question 13 follows.",
+      "needs_review": true
+    },
+    {
+      "number": 13,
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Using a ruler and a pair of compasses only, construct: (i) (α) ΔABC with |AB| = 7.5 cm, |AC| = 13.5 cm and ∠ABC = 120°; (β) locus, l1, of points equidistant from A and B; (γ) locus, l2, of points equidistant from B and C; (ii) Using N, the point of intersection of l1 and l2 as centre, draw a circle to pass through points A, B and C."
+        },
+        {
+          "label": "b",
+          "text": "Using the method of completing the square, solve 4x² - 4√3 x + 3 = 0, leaving the answer in surd form."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "see solution image",
+          "b": "x = √3/2 (repeated root)"
+        },
+        "working": {
+          "a": [
+            "Construct the triangle, then the perpendicular bisectors of AB and BC",
+            "Their intersection N is the circumcentre; draw the circle through A, B and C"
+          ],
+          "b": [
+            "4x² - 4√3 x = -3",
+            "x² - √3 x = -3/4",
+            "x² - √3 x + (√3/2)² = -3/4 + 3/4",
+            "(x - √3/2)² = 0, so x = √3/2 (repeated)"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2020/t13_sol.jpg",
+      "note": "The question prints '|AB| = 7.5 cm, |AC| = 13.5 cm and ABC = 120°'; the book's construction is shown as the solution image."
+    }
+  ],
+  "missing_question_numbers": [
+    9,
+    10,
+    11
+  ],
+  "missing_parts": [
+    "8(b) book working"
+  ],
+  "notes": "Question 8(b) working and questions 9-11 are on pages that were not photographed."
+}

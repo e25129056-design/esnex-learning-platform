@@ -1,0 +1,22 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+secrete.md
+*.log
+npm-debug.log*
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+.dev.env.json
+.platform_key
+secrete.md
+
+# Local diagnostic output
+request-debug.log
+payment-debug.log
+auth-middleware-module-loaded.log
+debug_server_*.out
+debug_server_*.err

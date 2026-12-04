@@ -1,0 +1,1682 @@
+[
+  {
+    "question_number": 1,
+    "question": "The government revoked the immigrants' work permits.",
+    "options": {
+      "a": "aborted",
+      "b": "removed",
+      "c": "seized",
+      "d": "cancelled"
+    },
+    "answer": "d",
+    "paper_id": 1
+  },
+  {
+    "question_number": 2,
+    "question": "She was full of rage in her letter to him.",
+    "options": {
+      "a": "anger",
+      "b": "criticism",
+      "c": "blame",
+      "d": "sanction"
+    },
+    "answer": "a",
+    "paper_id": 1
+  },
+  {
+    "question_number": 3,
+    "question": "The cloth is coarse in texture.",
+    "options": {
+      "a": "hard",
+      "b": "sharp",
+      "c": "frayed",
+      "d": "rough"
+    },
+    "answer": "d",
+    "paper_id": 1
+  },
+  {
+    "question_number": 4,
+    "question": "We had to solicit funds to execute the project.",
+    "options": {
+      "a": "request",
+      "b": "find",
+      "c": "gather",
+      "d": "mobilise"
+    },
+    "answer": "a",
+    "paper_id": 1
+  },
+  {
+    "question_number": 5,
+    "question": "Buba's father endorsed his wish to marry Ida.",
+    "options": {
+      "a": "approved",
+      "b": "praised",
+      "c": "believed",
+      "d": "encouraged"
+    },
+    "answer": "a",
+    "paper_id": 1
+  },
+  {
+    "question_number": 6,
+    "question": "My uncle put forward a sound proposal which was eagerly accepted by his bank.",
+    "options": {
+      "a": "noisy",
+      "b": "healthy",
+      "c": "sensible",
+      "d": "real"
+    },
+    "answer": "c",
+    "paper_id": 1
+  },
+  {
+    "question_number": 7,
+    "question": "The chairman was given a rousing welcome.",
+    "options": {
+      "a": "vibrant",
+      "b": "befitting",
+      "c": "loud",
+      "d": "rowdy"
+    },
+    "answer": "b",
+    "paper_id": 1
+  },
+  {
+    "question_number": 8,
+    "question": "Mr Okoro has implicit confidence in his son's ability.",
+    "options": {
+      "a": "absolute",
+      "b": "normal",
+      "c": "partial",
+      "d": "faithful"
+    },
+    "answer": "a",
+    "paper_id": 1
+  },
+  {
+    "question_number": 9,
+    "question": "The marathon is a gruelling race.",
+    "options": {
+      "a": "powerful",
+      "b": "exhausting",
+      "c": "interesting",
+      "d": "distant"
+    },
+    "answer": "b",
+    "paper_id": 1
+  },
+  {
+    "question_number": 10,
+    "question": "In his anger, he poured out a lot of invective on the young man.",
+    "options": {
+      "a": "criticisms",
+      "b": "frustrations",
+      "c": "accusations",
+      "d": "insults"
+    },
+    "answer": "d",
+    "paper_id": 1
+  },
+  {
+    "question_number": 11,
+    "question": "The government revoked the immigrants' work permits.",
+    "options": {
+      "a": "aborted",
+      "b": "removed",
+      "c": "seized",
+      "d": "cancelled"
+    },
+    "answer": "d",
+    "paper_id": 2
+  },
+  {
+    "question_number": 12,
+    "question": "She was full of rage in her letter to him.",
+    "options": {
+      "a": "anger",
+      "b": "criticism",
+      "c": "blame",
+      "d": "sanction"
+    },
+    "answer": "a",
+    "paper_id": 2
+  },
+  {
+    "question_number": 13,
+    "question": "The cloth is coarse in texture.",
+    "options": {
+      "a": "hard",
+      "b": "sharp",
+      "c": "frayed",
+      "d": "rough"
+    },
+    "answer": "d",
+    "paper_id": 2
+  },
+  {
+    "question_number": 14,
+    "question": "We had to solicit funds to execute the project.",
+    "options": {
+      "a": "request",
+      "b": "find",
+      "c": "gather",
+      "d": "mobilise"
+    },
+    "answer": "a",
+    "paper_id": 2
+  },
+  {
+    "question_number": 15,
+    "question": "Buba's father endorsed his wish to marry Ida.",
+    "options": {
+      "a": "approved",
+      "b": "praised",
+      "c": "believed",
+      "d": "encouraged"
+    },
+    "answer": "a",
+    "paper_id": 2
+  },
+  {
+    "question_number": 16,
+    "question": "My uncle put forward a sound proposal which was eagerly accepted by his bank.",
+    "options": {
+      "a": "noisy",
+      "b": "healthy",
+      "c": "sensible",
+      "d": "real"
+    },
+    "answer": "c",
+    "paper_id": 2
+  },
+  {
+    "question_number": 17,
+    "question": "The chairman was given a rousing welcome.",
+    "options": {
+      "a": "vibrant",
+      "b": "befitting",
+      "c": "loud",
+      "d": "rowdy"
+    },
+    "answer": "b",
+    "paper_id": 2
+  },
+  {
+    "question_number": 18,
+    "question": "Mr Okoro has implicit confidence in his son's ability.",
+    "options": {
+      "a": "absolute",
+      "b": "normal",
+      "c": "partial",
+      "d": "faithful"
+    },
+    "answer": "a",
+    "paper_id": 2
+  },
+  {
+    "question_number": 19,
+    "question": "The marathon is a gruelling race.",
+    "options": {
+      "a": "powerful",
+      "b": "exhausting",
+      "c": "interesting",
+      "d": "distant"
+    },
+    "answer": "b",
+    "paper_id": 2
+  },
+  {
+    "question_number": 20,
+    "question": "In his anger, he poured out a lot of invective on the young man.",
+    "options": {
+      "a": "criticisms",
+      "b": "frustrations",
+      "c": "accusations",
+      "d": "insults"
+    },
+    "answer": "d",
+    "paper_id": 2
+  },
+  {
+    "question_number": 21,
+    "question": "The government revoked the immigrants' work permits.",
+    "options": {
+      "a": "aborted",
+      "b": "removed",
+      "c": "seized",
+      "d": "cancelled"
+    },
+    "answer": "d",
+    "paper_id": 3
+  },
+  {
+    "question_number": 22,
+    "question": "She was full of rage in her letter to him.",
+    "options": {
+      "a": "anger",
+      "b": "criticism",
+      "c": "blame",
+      "d": "sanction"
+    },
+    "answer": "a",
+    "paper_id": 3
+  },
+  {
+    "question_number": 23,
+    "question": "The cloth is coarse in texture.",
+    "options": {
+      "a": "hard",
+      "b": "sharp",
+      "c": "frayed",
+      "d": "rough"
+    },
+    "answer": "d",
+    "paper_id": 3
+  },
+  {
+    "question_number": 24,
+    "question": "We had to solicit funds to execute the project.",
+    "options": {
+      "a": "request",
+      "b": "find",
+      "c": "gather",
+      "d": "mobilise"
+    },
+    "answer": "a",
+    "paper_id": 3
+  },
+  {
+    "question_number": 25,
+    "question": "Buba's father endorsed his wish to marry Ida.",
+    "options": {
+      "a": "approved",
+      "b": "praised",
+      "c": "believed",
+      "d": "encouraged"
+    },
+    "answer": "a",
+    "paper_id": 3
+  },
+  {
+    "question_number": 26,
+    "question": "My uncle put forward a sound proposal which was eagerly accepted by his bank.",
+    "options": {
+      "a": "noisy",
+      "b": "healthy",
+      "c": "sensible",
+      "d": "real"
+    },
+    "answer": "c",
+    "paper_id": 3
+  },
+  {
+    "question_number": 27,
+    "question": "The chairman was given a rousing welcome.",
+    "options": {
+      "a": "vibrant",
+      "b": "befitting",
+      "c": "loud",
+      "d": "rowdy"
+    },
+    "answer": "b",
+    "paper_id": 3
+  },
+  {
+    "question_number": 28,
+    "question": "Mr Okoro has implicit confidence in his son's ability.",
+    "options": {
+      "a": "absolute",
+      "b": "normal",
+      "c": "partial",
+      "d": "faithful"
+    },
+    "answer": "a",
+    "paper_id": 3
+  },
+  {
+    "question_number": 29,
+    "question": "The marathon is a gruelling race.",
+    "options": {
+      "a": "powerful",
+      "b": "exhausting",
+      "c": "interesting",
+      "d": "distant"
+    },
+    "answer": "b",
+    "paper_id": 3
+  },
+  {
+    "question_number": 30,
+    "question": "In his anger, he poured out a lot of invective on the young man.",
+    "options": {
+      "a": "criticisms",
+      "b": "frustrations",
+      "c": "accusations",
+      "d": "insults"
+    },
+    "answer": "d",
+    "paper_id": 3
+  },
+  {
+    "question_number": 31,
+    "question": "The government revoked the immigrants' work permits.",
+    "options": {
+      "a": "aborted",
+      "b": "removed",
+      "c": "seized",
+      "d": "cancelled"
+    },
+    "answer": "d",
+    "paper_id": 4
+  },
+  {
+    "question_number": 32,
+    "question": "She was full of rage in her letter to him.",
+    "options": {
+      "a": "anger",
+      "b": "criticism",
+      "c": "blame",
+      "d": "sanction"
+    },
+    "answer": "a",
+    "paper_id": 4
+  },
+  {
+    "question_number": 33,
+    "question": "The cloth is coarse in texture.",
+    "options": {
+      "a": "hard",
+      "b": "sharp",
+      "c": "frayed",
+      "d": "rough"
+    },
+    "answer": "d",
+    "paper_id": 4
+  },
+  {
+    "question_number": 34,
+    "question": "We had to solicit funds to execute the project.",
+    "options": {
+      "a": "request",
+      "b": "find",
+      "c": "gather",
+      "d": "mobilise"
+    },
+    "answer": "a",
+    "paper_id": 4
+  },
+  {
+    "question_number": 35,
+    "question": "Buba's father endorsed his wish to marry Ida.",
+    "options": {
+      "a": "approved",
+      "b": "praised",
+      "c": "believed",
+      "d": "encouraged"
+    },
+    "answer": "a",
+    "paper_id": 4
+  },
+  {
+    "question_number": 36,
+    "question": "My uncle put forward a sound proposal which was eagerly accepted by his bank.",
+    "options": {
+      "a": "noisy",
+      "b": "healthy",
+      "c": "sensible",
+      "d": "real"
+    },
+    "answer": "c",
+    "paper_id": 4
+  },
+  {
+    "question_number": 37,
+    "question": "The chairman was given a rousing welcome.",
+    "options": {
+      "a": "vibrant",
+      "b": "befitting",
+      "c": "loud",
+      "d": "rowdy"
+    },
+    "answer": "b",
+    "paper_id": 4
+  },
+  {
+    "question_number": 38,
+    "question": "Mr Okoro has implicit confidence in his son's ability.",
+    "options": {
+      "a": "absolute",
+      "b": "normal",
+      "c": "partial",
+      "d": "faithful"
+    },
+    "answer": "a",
+    "paper_id": 4
+  },
+  {
+    "question_number": 39,
+    "question": "The marathon is a gruelling race.",
+    "options": {
+      "a": "powerful",
+      "b": "exhausting",
+      "c": "interesting",
+      "d": "distant"
+    },
+    "answer": "b",
+    "paper_id": 4
+  },
+  {
+    "question_number": 40,
+    "question": "In his anger, he poured out a lot of invective on the young man.",
+    "options": {
+      "a": "criticisms",
+      "b": "frustrations",
+      "c": "accusations",
+      "d": "insults"
+    },
+    "answer": "d",
+    "paper_id": 4
+  },
+  {
+    "question_number": 41,
+    "question": "The government revoked the immigrants' work permits.",
+    "options": {
+      "a": "aborted",
+      "b": "removed",
+      "c": "seized",
+      "d": "cancelled"
+    },
+    "answer": "d",
+    "paper_id": 5
+  },
+  {
+    "question_number": 42,
+    "question": "She was full of rage in her letter to him.",
+    "options": {
+      "a": "anger",
+      "b": "criticism",
+      "c": "blame",
+      "d": "sanction"
+    },
+    "answer": "a",
+    "paper_id": 5
+  },
+  {
+    "question_number": 43,
+    "question": "The cloth is coarse in texture.",
+    "options": {
+      "a": "hard",
+      "b": "sharp",
+      "c": "frayed",
+      "d": "rough"
+    },
+    "answer": "d",
+    "paper_id": 5
+  },
+  {
+    "question_number": 44,
+    "question": "We had to solicit funds to execute the project.",
+    "options": {
+      "a": "request",
+      "b": "find",
+      "c": "gather",
+      "d": "mobilise"
+    },
+    "answer": "a",
+    "paper_id": 5
+  },
+  {
+    "question_number": 45,
+    "question": "Buba's father endorsed his wish to marry Ida.",
+    "options": {
+      "a": "approved",
+      "b": "praised",
+      "c": "believed",
+      "d": "encouraged"
+    },
+    "answer": "a",
+    "paper_id": 5
+  },
+  {
+    "question_number": 46,
+    "question": "My uncle put forward a sound proposal which was eagerly accepted by his bank.",
+    "options": {
+      "a": "noisy",
+      "b": "healthy",
+      "c": "sensible",
+      "d": "real"
+    },
+    "answer": "c",
+    "paper_id": 5
+  },
+  {
+    "question_number": 47,
+    "question": "The chairman was given a rousing welcome.",
+    "options": {
+      "a": "vibrant",
+      "b": "befitting",
+      "c": "loud",
+      "d": "rowdy"
+    },
+    "answer": "b",
+    "paper_id": 5
+  },
+  {
+    "question_number": 48,
+    "question": "Mr Okoro has implicit confidence in his son's ability.",
+    "options": {
+      "a": "absolute",
+      "b": "normal",
+      "c": "partial",
+      "d": "faithful"
+    },
+    "answer": "a",
+    "paper_id": 5
+  },
+  {
+    "question_number": 49,
+    "question": "The marathon is a gruelling race.",
+    "options": {
+      "a": "powerful",
+      "b": "exhausting",
+      "c": "interesting",
+      "d": "distant"
+    },
+    "answer": "b",
+    "paper_id": 5
+  },
+  {
+    "question_number": 50,
+    "question": "In his anger, he poured out a lot of invective on the young man.",
+    "options": {
+      "a": "criticisms",
+      "b": "frustrations",
+      "c": "accusations",
+      "d": "insults"
+    },
+    "answer": "d",
+    "paper_id": 5
+  },
+  {
+    "question_number": 51,
+    "question": "The government revoked the immigrants' work permits.",
+    "options": {
+      "a": "aborted",
+      "b": "removed",
+      "c": "seized",
+      "d": "cancelled"
+    },
+    "answer": "d",
+    "paper_id": 6
+  },
+  {
+    "question_number": 52,
+    "question": "She was full of rage in her letter to him.",
+    "options": {
+      "a": "anger",
+      "b": "criticism",
+      "c": "blame",
+      "d": "sanction"
+    },
+    "answer": "a",
+    "paper_id": 6
+  },
+  {
+    "question_number": 53,
+    "question": "The cloth is coarse in texture.",
+    "options": {
+      "a": "hard",
+      "b": "sharp",
+      "c": "frayed",
+      "d": "rough"
+    },
+    "answer": "d",
+    "paper_id": 6
+  },
+  {
+    "question_number": 54,
+    "question": "We had to solicit funds to execute the project.",
+    "options": {
+      "a": "request",
+      "b": "find",
+      "c": "gather",
+      "d": "mobilise"
+    },
+    "answer": "a",
+    "paper_id": 6
+  },
+  {
+    "question_number": 55,
+    "question": "Buba's father endorsed his wish to marry Ida.",
+    "options": {
+      "a": "approved",
+      "b": "praised",
+      "c": "believed",
+      "d": "encouraged"
+    },
+    "answer": "a",
+    "paper_id": 6
+  },
+  {
+    "question_number": 56,
+    "question": "My uncle put forward a sound proposal which was eagerly accepted by his bank.",
+    "options": {
+      "a": "noisy",
+      "b": "healthy",
+      "c": "sensible",
+      "d": "real"
+    },
+    "answer": "c",
+    "paper_id": 6
+  },
+  {
+    "question_number": 57,
+    "question": "The chairman was given a rousing welcome.",
+    "options": {
+      "a": "vibrant",
+      "b": "befitting",
+      "c": "loud",
+      "d": "rowdy"
+    },
+    "answer": "b",
+    "paper_id": 6
+  },
+  {
+    "question_number": 58,
+    "question": "Mr Okoro has implicit confidence in his son's ability.",
+    "options": {
+      "a": "absolute",
+      "b": "normal",
+      "c": "partial",
+      "d": "faithful"
+    },
+    "answer": "a",
+    "paper_id": 6
+  },
+  {
+    "question_number": 59,
+    "question": "The marathon is a gruelling race.",
+    "options": {
+      "a": "powerful",
+      "b": "exhausting",
+      "c": "interesting",
+      "d": "distant"
+    },
+    "answer": "b",
+    "paper_id": 6
+  },
+  {
+    "question_number": 60,
+    "question": "In his anger, he poured out a lot of invective on the young man.",
+    "options": {
+      "a": "criticisms",
+      "b": "frustrations",
+      "c": "accusations",
+      "d": "insults"
+    },
+    "answer": "d",
+    "paper_id": 6
+  },
+  {
+    "question_number": 61,
+    "question": "The government revoked the immigrants' work permits.",
+    "options": {
+      "a": "aborted",
+      "b": "removed",
+      "c": "seized",
+      "d": "cancelled"
+    },
+    "answer": "d",
+    "paper_id": 7
+  },
+  {
+    "question_number": 62,
+    "question": "She was full of rage in her letter to him.",
+    "options": {
+      "a": "anger",
+      "b": "criticism",
+      "c": "blame",
+      "d": "sanction"
+    },
+    "answer": "a",
+    "paper_id": 7
+  },
+  {
+    "question_number": 63,
+    "question": "The cloth is coarse in texture.",
+    "options": {
+      "a": "hard",
+      "b": "sharp",
+      "c": "frayed",
+      "d": "rough"
+    },
+    "answer": "d",
+    "paper_id": 7
+  },
+  {
+    "question_number": 64,
+    "question": "We had to solicit funds to execute the project.",
+    "options": {
+      "a": "request",
+      "b": "find",
+      "c": "gather",
+      "d": "mobilise"
+    },
+    "answer": "a",
+    "paper_id": 7
+  },
+  {
+    "question_number": 65,
+    "question": "Buba's father endorsed his wish to marry Ida.",
+    "options": {
+      "a": "approved",
+      "b": "praised",
+      "c": "believed",
+      "d": "encouraged"
+    },
+    "answer": "a",
+    "paper_id": 7
+  },
+  {
+    "question_number": 66,
+    "question": "My uncle put forward a sound proposal which was eagerly accepted by his bank.",
+    "options": {
+      "a": "noisy",
+      "b": "healthy",
+      "c": "sensible",
+      "d": "real"
+    },
+    "answer": "c",
+    "paper_id": 7
+  },
+  {
+    "question_number": 67,
+    "question": "The chairman was given a rousing welcome.",
+    "options": {
+      "a": "vibrant",
+      "b": "befitting",
+      "c": "loud",
+      "d": "rowdy"
+    },
+    "answer": "b",
+    "paper_id": 7
+  },
+  {
+    "question_number": 68,
+    "question": "Mr Okoro has implicit confidence in his son's ability.",
+    "options": {
+      "a": "absolute",
+      "b": "normal",
+      "c": "partial",
+      "d": "faithful"
+    },
+    "answer": "a",
+    "paper_id": 7
+  },
+  {
+    "question_number": 69,
+    "question": "The marathon is a gruelling race.",
+    "options": {
+      "a": "powerful",
+      "b": "exhausting",
+      "c": "interesting",
+      "d": "distant"
+    },
+    "answer": "b",
+    "paper_id": 7
+  },
+  {
+    "question_number": 70,
+    "question": "In his anger, he poured out a lot of invective on the young man.",
+    "options": {
+      "a": "criticisms",
+      "b": "frustrations",
+      "c": "accusations",
+      "d": "insults"
+    },
+    "answer": "d",
+    "paper_id": 7
+  },
+  {
+    "question_number": 71,
+    "question": "The government revoked the immigrants' work permits.",
+    "options": {
+      "a": "aborted",
+      "b": "removed",
+      "c": "seized",
+      "d": "cancelled"
+    },
+    "answer": "d",
+    "paper_id": 8
+  },
+  {
+    "question_number": 72,
+    "question": "She was full of rage in her letter to him.",
+    "options": {
+      "a": "anger",
+      "b": "criticism",
+      "c": "blame",
+      "d": "sanction"
+    },
+    "answer": "a",
+    "paper_id": 8
+  },
+  {
+    "question_number": 73,
+    "question": "The cloth is coarse in texture.",
+    "options": {
+      "a": "hard",
+      "b": "sharp",
+      "c": "frayed",
+      "d": "rough"
+    },
+    "answer": "d",
+    "paper_id": 8
+  },
+  {
+    "question_number": 74,
+    "question": "We had to solicit funds to execute the project.",
+    "options": {
+      "a": "request",
+      "b": "find",
+      "c": "gather",
+      "d": "mobilise"
+    },
+    "answer": "a",
+    "paper_id": 8
+  },
+  {
+    "question_number": 75,
+    "question": "Buba's father endorsed his wish to marry Ida.",
+    "options": {
+      "a": "approved",
+      "b": "praised",
+      "c": "believed",
+      "d": "encouraged"
+    },
+    "answer": "a",
+    "paper_id": 8
+  },
+  {
+    "question_number": 76,
+    "question": "My uncle put forward a sound proposal which was eagerly accepted by his bank.",
+    "options": {
+      "a": "noisy",
+      "b": "healthy",
+      "c": "sensible",
+      "d": "real"
+    },
+    "answer": "c",
+    "paper_id": 8
+  },
+  {
+    "question_number": 77,
+    "question": "The chairman was given a rousing welcome.",
+    "options": {
+      "a": "vibrant",
+      "b": "befitting",
+      "c": "loud",
+      "d": "rowdy"
+    },
+    "answer": "b",
+    "paper_id": 8
+  },
+  {
+    "question_number": 78,
+    "question": "Mr Okoro has implicit confidence in his son's ability.",
+    "options": {
+      "a": "absolute",
+      "b": "normal",
+      "c": "partial",
+      "d": "faithful"
+    },
+    "answer": "a",
+    "paper_id": 8
+  },
+  {
+    "question_number": 79,
+    "question": "The marathon is a gruelling race.",
+    "options": {
+      "a": "powerful",
+      "b": "exhausting",
+      "c": "interesting",
+      "d": "distant"
+    },
+    "answer": "b",
+    "paper_id": 8
+  },
+  {
+    "question_number": 80,
+    "question": "In his anger, he poured out a lot of invective on the young man.",
+    "options": {
+      "a": "criticisms",
+      "b": "frustrations",
+      "c": "accusations",
+      "d": "insults"
+    },
+    "answer": "d",
+    "paper_id": 8
+  },
+  {
+    "question_number": 81,
+    "question": "The government revoked the immigrants' work permits.",
+    "options": {
+      "a": "aborted",
+      "b": "removed",
+      "c": "seized",
+      "d": "cancelled"
+    },
+    "answer": "d",
+    "paper_id": 9
+  },
+  {
+    "question_number": 82,
+    "question": "She was full of rage in her letter to him.",
+    "options": {
+      "a": "anger",
+      "b": "criticism",
+      "c": "blame",
+      "d": "sanction"
+    },
+    "answer": "a",
+    "paper_id": 9
+  },
+  {
+    "question_number": 83,
+    "question": "The cloth is coarse in texture.",
+    "options": {
+      "a": "hard",
+      "b": "sharp",
+      "c": "frayed",
+      "d": "rough"
+    },
+    "answer": "d",
+    "paper_id": 9
+  },
+  {
+    "question_number": 84,
+    "question": "We had to solicit funds to execute the project.",
+    "options": {
+      "a": "request",
+      "b": "find",
+      "c": "gather",
+      "d": "mobilise"
+    },
+    "answer": "a",
+    "paper_id": 9
+  },
+  {
+    "question_number": 85,
+    "question": "Buba's father endorsed his wish to marry Ida.",
+    "options": {
+      "a": "approved",
+      "b": "praised",
+      "c": "believed",
+      "d": "encouraged"
+    },
+    "answer": "a",
+    "paper_id": 9
+  },
+  {
+    "question_number": 86,
+    "question": "My uncle put forward a sound proposal which was eagerly accepted by his bank.",
+    "options": {
+      "a": "noisy",
+      "b": "healthy",
+      "c": "sensible",
+      "d": "real"
+    },
+    "answer": "c",
+    "paper_id": 9
+  },
+  {
+    "question_number": 87,
+    "question": "The chairman was given a rousing welcome.",
+    "options": {
+      "a": "vibrant",
+      "b": "befitting",
+      "c": "loud",
+      "d": "rowdy"
+    },
+    "answer": "b",
+    "paper_id": 9
+  },
+  {
+    "question_number": 88,
+    "question": "Mr Okoro has implicit confidence in his son's ability.",
+    "options": {
+      "a": "absolute",
+      "b": "normal",
+      "c": "partial",
+      "d": "faithful"
+    },
+    "answer": "a",
+    "paper_id": 9
+  },
+  {
+    "question_number": 89,
+    "question": "The marathon is a gruelling race.",
+    "options": {
+      "a": "powerful",
+      "b": "exhausting",
+      "c": "interesting",
+      "d": "distant"
+    },
+    "answer": "b",
+    "paper_id": 9
+  },
+  {
+    "question_number": 90,
+    "question": "In his anger, he poured out a lot of invective on the young man.",
+    "options": {
+      "a": "criticisms",
+      "b": "frustrations",
+      "c": "accusations",
+      "d": "insults"
+    },
+    "answer": "d",
+    "paper_id": 9
+  },
+  {
+    "question_number": 91,
+    "question": "So much effluent has been poured into the stream that its water has become unsafe for drinking.",
+    "options": {
+      "a": "sewage",
+      "b": "disinfectant",
+      "c": "oil",
+      "d": "concoction"
+    },
+    "answer": "a",
+    "paper_id": 10
+  },
+  {
+    "question_number": 92,
+    "question": "The students became restive after the authorities increased their tuition fees.",
+    "options": {
+      "a": "alarmed",
+      "b": "hostile",
+      "c": "noisy",
+      "d": "agitated"
+    },
+    "answer": "d",
+    "paper_id": 10
+  },
+  {
+    "question_number": 93,
+    "question": "Ali plays the guitar with great dexterity.",
+    "options": {
+      "a": "wisdom",
+      "b": "experience",
+      "c": "pride",
+      "d": "skill"
+    },
+    "answer": "d",
+    "paper_id": 10
+  },
+  {
+    "question_number": 94,
+    "question": "Obi's behaviour is questionable.",
+    "options": {
+      "a": "disputable",
+      "b": "worrisome",
+      "c": "dubious",
+      "d": "refutable"
+    },
+    "answer": "c",
+    "paper_id": 10
+  },
+  {
+    "question_number": 95,
+    "question": "The electricity supply in this community is erratic.",
+    "options": {
+      "a": "unpredictable",
+      "b": "disorderly",
+      "c": "low",
+      "d": "temporary"
+    },
+    "answer": "a",
+    "paper_id": 10
+  },
+  {
+    "question_number": 96,
+    "question": "He became really disheartened when he heard the news.",
+    "options": {
+      "a": "defamed",
+      "b": "dishevelled",
+      "c": "depressed",
+      "d": "disturbed"
+    },
+    "answer": "c",
+    "paper_id": 10
+  },
+  {
+    "question_number": 97,
+    "question": "The office has taken stringent measures to protect its facilities.",
+    "options": {
+      "a": "suitable",
+      "b": "right",
+      "c": "strict",
+      "d": "complete"
+    },
+    "answer": "c",
+    "paper_id": 10
+  },
+  {
+    "question_number": 98,
+    "question": "Adaobi was appalled by the shabby appearance of the man who brought her the message from home.",
+    "options": {
+      "a": "shocked",
+      "b": "discouraged",
+      "c": "annoyed",
+      "d": "humiliated"
+    },
+    "answer": "a",
+    "paper_id": 10
+  },
+  {
+    "question_number": 99,
+    "question": "Henry likes to be involved in shady deals.",
+    "options": {
+      "a": "unknown",
+      "b": "undisclosed",
+      "c": "dishonest",
+      "d": "doubtful"
+    },
+    "answer": "c",
+    "paper_id": 10
+  },
+  {
+    "question_number": 100,
+    "question": "A good student should be inquisitive.",
+    "options": {
+      "a": "hardworking",
+      "b": "busy",
+      "c": "curious",
+      "d": "studious"
+    },
+    "answer": "c",
+    "paper_id": 10
+  },
+  {
+    "question_number": 101,
+    "question": "The president of the student union said it was strategic to boycott classes to press home their demands.",
+    "options": {
+      "a": "acceptable",
+      "b": "ethical",
+      "c": "practical",
+      "d": "tactical"
+    },
+    "answer": "d",
+    "paper_id": 11
+  },
+  {
+    "question_number": 102,
+    "question": "The proscription of the political parties was one of the steps taken by the military.",
+    "options": {
+      "a": "launching",
+      "b": "expulsion",
+      "c": "banning",
+      "d": "removal"
+    },
+    "answer": "c",
+    "paper_id": 11
+  },
+  {
+    "question_number": 103,
+    "question": "Farmers sometimes go through the frustrating experience of having to watch their produce rot.",
+    "options": {
+      "a": "disheartening",
+      "b": "dismaying",
+      "c": "annoying",
+      "d": "frightening"
+    },
+    "answer": "a",
+    "paper_id": 11
+  },
+  {
+    "question_number": 104,
+    "question": "The acrobatic displays left the spectators stunned.",
+    "options": {
+      "a": "amused",
+      "b": "enticed",
+      "c": "astonished",
+      "d": "elated"
+    },
+    "answer": "c",
+    "paper_id": 11
+  },
+  {
+    "question_number": 105,
+    "question": "Binette looked quite resplendent in that red dress.",
+    "options": {
+      "a": "expensive",
+      "b": "stunning",
+      "c": "respectable",
+      "d": "conspicuous"
+    },
+    "answer": "b",
+    "paper_id": 11
+  },
+  {
+    "question_number": 106,
+    "question": "It is foolish to depend entirely on mundane things.",
+    "options": {
+      "a": "imported",
+      "b": "material",
+      "c": "attractive",
+      "d": "expensive"
+    },
+    "answer": "b",
+    "paper_id": 11
+  },
+  {
+    "question_number": 107,
+    "question": "Only a pragmatic approach will solve this problem.",
+    "options": {
+      "a": "constant",
+      "b": "careful",
+      "c": "practical",
+      "d": "drastic"
+    },
+    "answer": "c",
+    "paper_id": 11
+  },
+  {
+    "question_number": 108,
+    "question": "The governor rebutted all the allegations against him.",
+    "options": {
+      "a": "rejected",
+      "b": "removed",
+      "c": "revoked",
+      "d": "refuted"
+    },
+    "answer": "d",
+    "paper_id": 11
+  },
+  {
+    "question_number": 109,
+    "question": "He was jailed for failing to obey the court injunction.",
+    "options": {
+      "a": "law",
+      "b": "order",
+      "c": "fine",
+      "d": "proceedings"
+    },
+    "answer": "b",
+    "paper_id": 11
+  },
+  {
+    "question_number": 110,
+    "question": "The World Bank made funds available to the government for poverty alleviation.",
+    "options": {
+      "a": "reduction",
+      "b": "removal",
+      "c": "termination",
+      "d": "elimination"
+    },
+    "answer": "a",
+    "paper_id": 11
+  },
+  {
+    "question_number": 111,
+    "question": "Parents encourage their children to exercise financial prudence.",
+    "options": {
+      "a": "caution",
+      "b": "credence",
+      "c": "sincerity",
+      "d": "precision"
+    },
+    "answer": "a",
+    "paper_id": 12
+  },
+  {
+    "question_number": 112,
+    "question": "Awa deceived Ahmed into handing over all his savings.",
+    "options": {
+      "a": "cooked",
+      "b": "betrayed",
+      "c": "fooled",
+      "d": "cheated"
+    },
+    "answer": "c",
+    "paper_id": 12
+  },
+  {
+    "question_number": 113,
+    "question": "It turned out that the plaintiff's claim was false.",
+    "options": {
+      "a": "surmise",
+      "b": "contention",
+      "c": "allegation",
+      "d": "pronouncement"
+    },
+    "answer": "c",
+    "paper_id": 12
+  },
+  {
+    "question_number": 114,
+    "question": "The aggrieved faction held a clandestine meeting.",
+    "options": {
+      "a": "secret",
+      "b": "quiet",
+      "c": "brief",
+      "d": "quick"
+    },
+    "answer": "a",
+    "paper_id": 12
+  },
+  {
+    "question_number": 115,
+    "question": "Morgan Pharmacy is the sole distributor of the antiviral drug.",
+    "options": {
+      "a": "creditable",
+      "b": "only",
+      "c": "first",
+      "d": "major"
+    },
+    "answer": "b",
+    "paper_id": 12
+  },
+  {
+    "question_number": 116,
+    "question": "Police officers holding batons impounded the banker's car.",
+    "options": {
+      "a": "damaged",
+      "b": "banned",
+      "c": "seized",
+      "d": "collected"
+    },
+    "answer": "c",
+    "paper_id": 12
+  },
+  {
+    "question_number": 117,
+    "question": "The English teacher is always cheerful.",
+    "options": {
+      "a": "satisfied",
+      "b": "zealous",
+      "c": "gleeful",
+      "d": "careful"
+    },
+    "answer": "c",
+    "paper_id": 12
+  },
+  {
+    "question_number": 118,
+    "question": "The Chairman is of the opinion that laying off workers is pernicious to the growth of the company.",
+    "options": {
+      "a": "harmful",
+      "b": "irrelevant",
+      "c": "indispensable",
+      "d": "crucial"
+    },
+    "answer": "a",
+    "paper_id": 12
+  },
+  {
+    "question_number": 119,
+    "question": "She it was that commanded me to leave the room.",
+    "options": {
+      "a": "encouraged",
+      "b": "persuaded",
+      "c": "ordered",
+      "d": "induced"
+    },
+    "answer": "c",
+    "paper_id": 12
+  },
+  {
+    "question_number": 120,
+    "question": "The valedictorian was admired for her perseverance while at school.",
+    "options": {
+      "a": "patience",
+      "b": "humility",
+      "c": "enthusiasm",
+      "d": "tenacity"
+    },
+    "answer": "d",
+    "paper_id": 12
+  },
+  {
+    "question_number": 121,
+    "question": "It was apparent that John damaged the desk.",
+    "options": {
+      "a": "noticed",
+      "b": "evident",
+      "c": "recognized",
+      "d": "acknowledged"
+    },
+    "answer": "b",
+    "paper_id": 13
+  },
+  {
+    "question_number": 122,
+    "question": "Some of the merchant's goods were impounded by the customs officers.",
+    "options": {
+      "a": "intercepted",
+      "b": "delayed",
+      "c": "confiscated",
+      "d": "screened"
+    },
+    "answer": "c",
+    "paper_id": 13
+  },
+  {
+    "question_number": 123,
+    "question": "My trust in Abah suddenly began to wane.",
+    "options": {
+      "a": "dissipate",
+      "b": "disappear",
+      "c": "deteriorate",
+      "d": "decrease"
+    },
+    "answer": "d",
+    "paper_id": 13
+  },
+  {
+    "question_number": 124,
+    "question": "Some believe it is ominous for the owl to perch on the roof of a house.",
+    "options": {
+      "a": "forbidden",
+      "b": "portentous",
+      "c": "prophetic",
+      "d": "suspicious"
+    },
+    "answer": "b",
+    "paper_id": 13
+  },
+  {
+    "question_number": 125,
+    "question": "The new shopping mall is on the fringe of the town.",
+    "options": {
+      "a": "limit",
+      "b": "outside",
+      "c": "middle",
+      "d": "edge"
+    },
+    "answer": "d",
+    "paper_id": 13
+  },
+  {
+    "question_number": 126,
+    "question": "The supervisor spurned the offer of help from the cleaner.",
+    "options": {
+      "a": "rebuffed",
+      "b": "denied",
+      "c": "defied",
+      "d": "refuted"
+    },
+    "answer": "a",
+    "paper_id": 13
+  },
+  {
+    "question_number": 127,
+    "question": "I have eventually found the book.",
+    "options": {
+      "a": "actually",
+      "b": "lately",
+      "c": "presently",
+      "d": "finally"
+    },
+    "answer": "d",
+    "paper_id": 13
+  },
+  {
+    "question_number": 128,
+    "question": "It is not good for a child to be unduly inquisitive.",
+    "options": {
+      "a": "naughty",
+      "b": "playful",
+      "c": "curious",
+      "d": "troublesome"
+    },
+    "answer": "c",
+    "paper_id": 13
+  },
+  {
+    "question_number": 129,
+    "question": "Kofi is rather audacious; he jumps off high fences.",
+    "options": {
+      "a": "daring",
+      "b": "smart",
+      "c": "active",
+      "d": "agile"
+    },
+    "answer": "a",
+    "paper_id": 13
+  },
+  {
+    "question_number": 130,
+    "question": "The criminal approached the crowd menacingly.",
+    "options": {
+      "a": "stealthily",
+      "b": "cunningly",
+      "c": "calculatedly",
+      "d": "threateningly"
+    },
+    "answer": "d",
+    "paper_id": 13
+  },
+  {
+    "question_number": 131,
+    "question": "The headmaster advised his pupils to exhibit some amount of decorum.",
+    "options": {
+      "a": "smartness",
+      "b": "intellect",
+      "c": "gentility",
+      "d": "decency"
+    },
+    "answer": "d",
+    "paper_id": 14
+  },
+  {
+    "question_number": 132,
+    "question": "Ann's behaviour has been weird recently.",
+    "options": {
+      "a": "dangerous",
+      "b": "lousy",
+      "c": "strange",
+      "d": "wicked"
+    },
+    "answer": "c",
+    "paper_id": 14
+  },
+  {
+    "question_number": 133,
+    "question": "Most of his suggestions were absurd.",
+    "options": {
+      "a": "ridiculous",
+      "b": "expressive",
+      "c": "evocative",
+      "d": "unexpected"
+    },
+    "answer": "a",
+    "paper_id": 14
+  },
+  {
+    "question_number": 134,
+    "question": "The electorate misconstrued the intention of the candidate during the debate.",
+    "options": {
+      "a": "misapplied",
+      "b": "misplaced",
+      "c": "misinterpreted",
+      "d": "misdirected"
+    },
+    "answer": "c",
+    "paper_id": 14
+  },
+  {
+    "question_number": 135,
+    "question": "People often describe his father as jocular.",
+    "options": {
+      "a": "hilarious",
+      "b": "caring",
+      "c": "happy",
+      "d": "kind"
+    },
+    "answer": "a",
+    "paper_id": 14
+  },
+  {
+    "question_number": 136,
+    "question": "The professor's explanation was incisive.",
+    "options": {
+      "a": "apt",
+      "b": "brief",
+      "c": "clear",
+      "d": "dull"
+    },
+    "answer": "c",
+    "paper_id": 14
+  },
+  {
+    "question_number": 137,
+    "question": "The recalcitrant boy was not appointed prefect, much to his chagrin.",
+    "options": {
+      "a": "unrepentant",
+      "b": "unruly",
+      "c": "wicked",
+      "d": "dishonest"
+    },
+    "answer": "b",
+    "paper_id": 14
+  },
+  {
+    "question_number": 138,
+    "question": "Solitude is not good for the aged; it makes them lonely.",
+    "options": {
+      "a": "Seclusion",
+      "b": "Grief",
+      "c": "Privacy",
+      "d": "Independence"
+    },
+    "answer": "a",
+    "paper_id": 14
+  },
+  {
+    "question_number": 139,
+    "question": "This type of music is inappropriate for such a solemn ceremony.",
+    "options": {
+      "a": "insufficient",
+      "b": "unsuitable",
+      "c": "indecent",
+      "d": "unfashionable"
+    },
+    "answer": "b",
+    "paper_id": 14
+  },
+  {
+    "question_number": 140,
+    "question": "Improvement in technology has extended the frontiers of knowledge.",
+    "options": {
+      "a": "precincts",
+      "b": "partitions",
+      "c": "bounds",
+      "d": "borders"
+    },
+    "answer": "c",
+    "paper_id": 14
+  }
+]

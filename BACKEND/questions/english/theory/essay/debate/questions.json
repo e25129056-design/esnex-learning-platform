@@ -1,0 +1,112 @@
+
+{
+  "exam": "English Language - Theory (Essay)",
+  "subject": "English Language",
+  "type": "theory",
+  "part": "essay",
+  "category": "debate",
+  "total_questions": 10,
+  "questions": [
+    {
+      "number": 8,
+      "section": "Essay",
+      "category": "debate",
+      "form": "debate",
+      "question": "The Ministry of Education is organising a debate on the topic: \"Women are better leaders than men are\". Write your contribution for or against this assertion.",
+      "for_or_against": true,
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 12,
+      "section": "Essay",
+      "category": "debate",
+      "form": "speech",
+      "question": "You are one of the speakers on the topic: \"Rural life is more enjoyable than Urban life\". Write out your speech for or against this statement.",
+      "for_or_against": true,
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 23,
+      "section": "Essay",
+      "category": "debate",
+      "form": "debate",
+      "question": "The Ministry of Education in collaboration with your country's National Teacher's Union is organising a debate on: \"Teachers contribute more to Students' Failure.\" Write out your contribution for or against this assertion.",
+      "for_or_against": true,
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 28,
+      "section": "Essay",
+      "category": "debate",
+      "form": "debate",
+      "question": "You are the Chief Speaker in a debate on: \"Moral values have eroded from among the youth in our society\". Write out your speech for or against this statement.",
+      "for_or_against": true,
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 33,
+      "section": "Essay",
+      "category": "debate",
+      "form": "debate",
+      "question": "You are the Chief Speaker in a debate on: \"Divorce is a major contributor to loss of morals in our society\". Write out your speech for or against this assertion.",
+      "for_or_against": true,
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 34,
+      "section": "Essay",
+      "category": "debate",
+      "form": "debate",
+      "question": "Your school's Science and Maths Club is organising a debate on: \"Science has done more good than harm to the World\". Write out your argument for or against this assertion.",
+      "for_or_against": true,
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 36,
+      "section": "Essay",
+      "category": "debate",
+      "form": "debate",
+      "question": "You are a Chief Speaker in a debate on: \"Corporal Punishment is necessary to maintain discipline in schools.\" Write out your entry for or against this proposal.",
+      "for_or_against": true,
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 41,
+      "section": "Essay",
+      "category": "debate",
+      "form": "debate",
+      "question": "The Ministry of Youth and Social Welfare is organizing a debate on: \"Laziness breeds Poverty.\" Write out your entry for or against this assertion.",
+      "for_or_against": true,
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 42,
+      "section": "Essay",
+      "category": "debate",
+      "form": "speech",
+      "question": "You have been given an opportunity to address your fellow youth on the benefits that await the youth who is obedient and respectful to elders in society. Write out your speech.",
+      "for_or_against": false,
+      "image": null,
+      "answer": null,
+      "note": "A speech, not a for/against debate."
+    },
+    {
+      "number": 47,
+      "section": "Essay",
+      "category": "debate",
+      "form": "debate",
+      "question": "You are the Chief Speaker in a debate on: \"Life without our Parents is Difficult.\" Write out your speech for or against this assertion.",
+      "for_or_against": true,
+      "image": null,
+      "answer": null
+    }
+  ]
+}

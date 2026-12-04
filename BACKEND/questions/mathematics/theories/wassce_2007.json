@@ -1,0 +1,544 @@
+{
+  "exam": "WASSCE June 2007 General Mathematics 2 – Theory Questions",
+  "subject": "General Mathematics",
+  "year": 2007,
+  "type": "theory",
+  "instructions": "Part I: answer all five questions. Part II: answer five questions only.",
+  "total_questions": 13,
+  "questions": [
+    {
+      "number": 1,
+      "section": "Part I",
+      "question": "(a) Evaluate, without using mathematical tables or calculator, (3.69 × 10⁵) ÷ (1.64 × 10⁻³), leaving your answer in the standard form. (b) A man invested ₦20,000 in bank A and ₦25,000 in bank B at the beginning of a year. Bank A pays simple interest at a rate of y% per annum and B pays 1.5y% per annum. If his total interest at the end of the year from the two banks was ₦4,600, find the value of y.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Evaluate, without using mathematical tables or calculator, (3.69 × 10⁵) ÷ (1.64 × 10⁻³), leaving your answer in the standard form."
+        },
+        {
+          "label": "b",
+          "text": "A man invested ₦20,000 in bank A and ₦25,000 in bank B at the beginning of a year. Bank A pays simple interest at a rate of y% per annum and B pays 1.5y% per annum. If his total interest at the end of the year from the two banks was ₦4,600, find the value of y."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "2.25 × 10⁸",
+          "b": "y = 8"
+        },
+        "working": {
+          "a": [
+            "(3.69 × 10⁵)/(1.64 × 10⁻³) = (3.69/1.64) × 10^(5+3)",
+            "= 2.25 × 10⁸"
+          ],
+          "b": [
+            "Interest on ₦20,000 = (y/100) × 20,000 = 200y",
+            "Interest on ₦25,000 = (1.5y/100) × 25,000 = 375y",
+            "200y + 375y = 4,600",
+            "575y = 4,600",
+            "y = 4600/575 = 8"
+          ]
+        }
+      }
+    },
+    {
+      "number": 2,
+      "section": "Part I",
+      "question": "(a) Simplify: (x² − 8x + 16)/(x² − 7x + 12). (b) If 1/2, 1/x, 1/3 are successive terms of an arithmetic progression (A.P.), show that (2 − x)/(x − 3) = 2/3.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Simplify: (x² − 8x + 16)/(x² − 7x + 12)."
+        },
+        {
+          "label": "b",
+          "text": "If 1/2, 1/x, 1/3 are successive terms of an arithmetic progression (A.P.), show that (2 − x)/(x − 3) = 2/3."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "(x − 4)/(x − 3)",
+          "b": "(2 − x)/(x − 3) = 2/3 (shown)"
+        },
+        "working": {
+          "a": [
+            "(x − 4)(x − 4)/((x − 4)(x − 3))",
+            "= (x − 4)/(x − 3)"
+          ],
+          "b": [
+            "Common difference d = a₂ − a₁ = a₃ − a₂",
+            "1/x − 1/2 = 1/3 − 1/x",
+            "(2 − x)/(2x) = (x − 3)/(3x)",
+            "Cross multiply: 3x(2 − x) = 2x(x − 3)",
+            "(2 − x)/(x − 3) = 2x/(3x) = 2/3"
+          ]
+        }
+      }
+    },
+    {
+      "number": 3,
+      "section": "Part I",
+      "question": "The diagram shows the cross-section of a railway tunnel. If |AB| = 100 m and the radius of the arc is 56 m, calculate, correct to the nearest metre, the perimeter of the cross-section.",
+      "parts": [
+        {
+          "label": "",
+          "text": "The diagram shows the cross-section of a railway tunnel. If |AB| = 100 m and the radius of the arc is 56 m, calculate, correct to the nearest metre, the perimeter of the cross-section."
+        }
+      ],
+      "image": "/questions/mathematics/images/2007/theory_q3.jpg",
+      "answer": {
+        "final": {
+          "": "328 m"
+        },
+        "working": {
+          "": [
+            "In ΔBCD: sin θ = 50/56 = 0.8929, θ = 63.23°",
+            "∠ACB = 2 × 63.23° = 126.46°",
+            "Reflex ∠ACB = 360° − 126.46° = 233.54°",
+            "Length of arc = (233.54/360) × 2 × (22/7) × 56 = 228.35 m",
+            "Perimeter of the tunnel = arc + |AB| = 228.35 + 100 = 328.35 m ≈ 328 m"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2007/theory_q3_solution.jpg"
+    },
+    {
+      "number": 4,
+      "section": "Part I",
+      "question": "Y is 60 km away from X on a bearing of 135°. Z is 80 km away from X on a bearing of 225°. Find the: (a) distance of Z from Y; (b) bearing of Z from Y.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "distance of Z from Y;"
+        },
+        {
+          "label": "b",
+          "text": "bearing of Z from Y."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "100 km",
+          "b": "262°"
+        },
+        "working": {
+          "a": [
+            "∠ZXY = 225° − 135° = 90°",
+            "|ZY|² = 80² + 60² = 6400 + 3600 = 10,000",
+            "|ZY| = √10,000 = 100 km"
+          ],
+          "b": [
+            "tan θ = 80/60 = 1.3333, θ = 53.12°",
+            "Bearing of Z from Y = 360° − (45° + 53.12°) = 261.88° ≈ 262°"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2007/theory_q4_solution.jpg"
+    },
+    {
+      "number": 5,
+      "section": "Part I",
+      "question": "Out of the 24 apples in a box 6 are bad. If three apples are taken from the box at random, with replacement, find the probability that: (a) the first two are good and the third is bad; (b) all the three are bad; (c) all the three are good.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "the first two are good and the third is bad;"
+        },
+        {
+          "label": "b",
+          "text": "all the three are bad;"
+        },
+        {
+          "label": "c",
+          "text": "all the three are good."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "9/64",
+          "b": "1/64",
+          "c": "27/64"
+        },
+        "working": {
+          "a": [
+            "P(good) = 18/24 = 3/4, P(bad) = 6/24 = 1/4",
+            "P(2 good, 1 bad) = 3/4 × 3/4 × 1/4 = 9/64"
+          ],
+          "b": [
+            "P(3 bad) = 1/4 × 1/4 × 1/4 = 1/64"
+          ],
+          "c": [
+            "P(3 good) = 3/4 × 3/4 × 3/4 = 27/64"
+          ]
+        }
+      }
+    },
+    {
+      "number": 6,
+      "section": "Part II",
+      "question": "(a) Simplify: (3 1/12 + 7/8)/(2 1/4 − 1/6). (b) If p = m/2 − n²/(5m), (i) make n the subject of the relation; (ii) find, correct to three significant figures, the value of n when p = 14 and m = −8.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Simplify: (3 1/12 + 7/8)/(2 1/4 − 1/6)."
+        },
+        {
+          "label": "b(i)",
+          "text": "make n the subject of the relation p = m/2 − n²/(5m);"
+        },
+        {
+          "label": "b(ii)",
+          "text": "find, correct to three significant figures, the value of n when p = 14 and m = −8."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "1 9/10 (or 1.9)",
+          "b(i)": "n = ±√(5m(m/2 − p))",
+          "b(ii)": "n = ±26.8"
+        },
+        "working": {
+          "a": [
+            "Numerator: 3 1/12 + 7/8 = 3 (2 + 21)/24 = 3 23/24 = 95/24",
+            "Denominator: 2 1/4 − 1/6 = 2 (3 − 2)/12 = 2 1/12 = 25/12",
+            "95/24 ÷ 25/12 = 95/24 × 12/25 = 19/10 = 1 9/10"
+          ],
+          "b(i)": [
+            "n²/(5m) = m/2 − p",
+            "n² = 5m(m/2 − p)",
+            "n = ±√(5m(m/2 − p))"
+          ],
+          "b(ii)": [
+            "n = ±√(5(−8)(−8/2 − 14)) = ±√((−40)(−18))",
+            "= ±√720 = ±26.8"
+          ]
+        }
+      }
+    },
+    {
+      "number": 7,
+      "section": "Part II",
+      "question": "(a) With the aid of four-figure logarithm tables, evaluate (0.004592)^(1/3). (b) If log₁₀y + 3 log₁₀x = 2, express y in terms of x. (c) Solve the equations: 3x − 2y = 21, 4x + 5y = 5.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "With the aid of four-figure logarithm tables, evaluate (0.004592)^(1/3)."
+        },
+        {
+          "label": "b",
+          "text": "If log₁₀y + 3 log₁₀x = 2, express y in terms of x."
+        },
+        {
+          "label": "c",
+          "text": "Solve the equations: 3x − 2y = 21, 4x + 5y = 5."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "0.1663",
+          "b": "y = 100/x³",
+          "c": "x = 5, y = −3"
+        },
+        "working": {
+          "a": [
+            "log 0.004592 = 3̄.6620",
+            "3̄.6620 ÷ 3 = 1̄.2207",
+            "Antilog 1̄.2207 = 0.1663"
+          ],
+          "b": [
+            "log y + log x³ = 2 log 10",
+            "log (yx³) = log 100",
+            "yx³ = 100, so y = 100/x³"
+          ],
+          "c": [
+            "3x − 2y = 21 ..... (i); 4x + 5y = 5 ..... (ii)",
+            "(i) × 5: 15x − 10y = 105; (ii) × 2: 8x + 10y = 10",
+            "Add: 23x = 115, x = 5",
+            "Substitute in (i): 15 − 2y = 21, −6 = 2y, y = −3"
+          ]
+        }
+      }
+    },
+    {
+      "number": 8,
+      "section": "Part II",
+      "question": "(a) A cylinder with radius 3.5 cm has its two ends closed. If the total surface area is 209 cm², calculate the height of the cylinder. (Take π = 22/7) (b) In the diagram, O is the centre of the circle and ABC is a tangent at B. If ∠BDF = 66° and ∠DBC = 57°, calculate (i) ∠EBF and (ii) ∠BGF.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "A cylinder with radius 3.5 cm has its two ends closed. If the total surface area is 209 cm², calculate the height of the cylinder. (Take π = 22/7)"
+        },
+        {
+          "label": "b(i)",
+          "text": "∠EBF;"
+        },
+        {
+          "label": "b(ii)",
+          "text": "∠BGF."
+        }
+      ],
+      "image": "/questions/mathematics/images/2007/theory_q8b.jpg",
+      "answer": {
+        "final": {
+          "a": "6 cm",
+          "b(i)": "24°",
+          "b(ii)": "99°"
+        },
+        "working": {
+          "a": [
+            "Total surface area = 2πr² + 2πrh = 2πr(r + h)",
+            "209 = 2 × 22/7 × 3.5 × (3.5 + h) = 22(3.5 + h)",
+            "209 = 77 + 22h, so 22h = 132",
+            "h = 6 cm"
+          ],
+          "b(i)": [
+            "∠EBD = 90° (angle in a semicircle)",
+            "∠EDF = 90° − 66° = 24°",
+            "∠EBF = ∠EDF = 24° (angles in the same segment)"
+          ],
+          "b(ii)": [
+            "∠DEB = ∠DBC = 57° (alternate segment theorem)",
+            "∠BGF = 180° − (57° + 24°) = 180° − 81° = 99°"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2007/theory_q8b_solution.jpg"
+    },
+    {
+      "number": 9,
+      "section": "Part II",
+      "question": "(a) Using a ruler and a pair of compasses only, construct: (i) a triangle PQR such that |PQ| = 10 cm, |QR| = 7 cm and ∠PQR = 90°; (ii) the locus l₁ of points equidistant from Q and R; (iii) the locus l₂ of points equidistant from P and Q. (b) Locate the point O equidistant from P, Q and R. (c) With O as centre, draw the circumcircle of the triangle PQR. (d) Measure the radius of the circumcircle.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Using a ruler and a pair of compasses only, construct: (i) a triangle PQR such that |PQ| = 10 cm, |QR| = 7 cm and ∠PQR = 90°; (ii) the locus l₁ of points equidistant from Q and R; (iii) the locus l₂ of points equidistant from P and Q."
+        },
+        {
+          "label": "b",
+          "text": "Locate the point O equidistant from P, Q and R."
+        },
+        {
+          "label": "c",
+          "text": "With O as centre, draw the circumcircle of the triangle PQR."
+        },
+        {
+          "label": "d",
+          "text": "Measure the radius of the circumcircle."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "See the construction in the solution image",
+          "b": "O is where l₁ and l₂ meet (the midpoint of PR)",
+          "c": "Circle through P, Q and R (see solution image)",
+          "d": "≈ 6.1 cm (computed; not printed in the book)"
+        },
+        "working": {
+          "a": [
+            "Draw |PQ| = 10 cm; construct 90° at Q and mark |QR| = 7 cm; join PR",
+            "l₁: perpendicular bisector of QR",
+            "l₂: perpendicular bisector of PQ"
+          ],
+          "b": [
+            "O is the point of intersection of l₁ and l₂"
+          ],
+          "d": [
+            "PR = √(10² + 7²) = √149 = 12.2 cm; the circumradius of a right triangle is half the hypotenuse: 12.2/2 ≈ 6.1 cm"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2007/theory_q9_solution.jpg",
+      "note": "The book's answer page shows the construction but not the measured radius; 6.1 cm is computed here."
+    },
+    {
+      "number": 10,
+      "section": "Part II",
+      "question": "(a) Simplify (x² − y²)/(3x + 3y). (b) In the diagram, PQRS is a rectangle. |PK| = 15 cm, |SK| = |KR| and ∠PKS = 37°. Calculate, correct to three significant figures: (i) |PS|; (ii) |SK|; (iii) the area of the shaded portion.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Simplify (x² − y²)/(3x + 3y)."
+        },
+        {
+          "label": "b(i)",
+          "text": "|PS|;"
+        },
+        {
+          "label": "b(ii)",
+          "text": "|SK|;"
+        },
+        {
+          "label": "b(iii)",
+          "text": "the area of the shaded portion."
+        }
+      ],
+      "image": "/questions/mathematics/images/2007/theory_q10b.jpg",
+      "answer": {
+        "final": {
+          "a": "(x − y)/3",
+          "b(i)": "9.03 cm",
+          "b(ii)": "12.0 cm",
+          "b(iii)": "162 cm²"
+        },
+        "working": {
+          "a": [
+            "(x + y)(x − y)/(3(x + y))  (difference of two squares)",
+            "= (x − y)/3"
+          ],
+          "b(i)": [
+            "sin 37° = |PS|/15",
+            "|PS| = 15 sin 37° = 9.027 cm = 9.03 cm"
+          ],
+          "b(ii)": [
+            "cos 37° = |SK|/15",
+            "|SK| = 15 cos 37° = 11.98 cm = 12.0 cm"
+          ],
+          "b(iii)": [
+            "Length of rectangle = 2 × |SK| = 2 × 11.98 = 23.96 cm",
+            "Area of SPQR = 23.96 × 9.03 = 216.36 cm²",
+            "Area of ΔPSK = ½ × 11.98 × 9.03 = 54.088 cm²",
+            "Area of the shaded region = 216.36 − 54.088 = 162.272 cm² = 162 cm²"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2007/theory_q10b_solution.jpg"
+    },
+    {
+      "number": 11,
+      "section": "Part II",
+      "question": "(a) In the diagram, AOB is a straight line, ∠AOC = 3(x + y)°, ∠COB = 45°, ∠AOD = (5x + y)° and ∠DOB = y°. Find the values of x and y. (b) From two points on opposite sides of a pole 33 m high, the angles of elevation of the top of the pole are 53° and 67°. If the two points and the base of the pole are on the same horizontal level, calculate, correct to three significant figures, the distance between the two points.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "In the diagram, AOB is a straight line, ∠AOC = 3(x + y)°, ∠COB = 45°, ∠AOD = (5x + y)° and ∠DOB = y°. Find the values of x and y."
+        },
+        {
+          "label": "b",
+          "text": "From two points on opposite sides of a pole 33 m high, the angles of elevation of the top of the pole are 53° and 67°. If the two points and the base of the pole are on the same horizontal level, calculate, correct to three significant figures, the distance between the two points."
+        }
+      ],
+      "image": "/questions/mathematics/images/2007/theory_q11a.jpg",
+      "answer": {
+        "final": {
+          "a": "x = 30°, y = 15°",
+          "b": "38.9 m"
+        },
+        "working": {
+          "a": [
+            "3(x + y) + 45 = 180 (angles on a straight line), so 3x + 3y = 135",
+            "(5x + y) + y = 180, so 5x + 2y = 180",
+            "Solve: 6x + 6y = 270 and 15x + 6y = 540, subtract: −9x = −270, x = 30°",
+            "5(30) + 2y = 180, 2y = 30, y = 15°"
+          ],
+          "b": [
+            "Let BD = x and CD = y",
+            "tan 53° = 33/x, so x = 33/tan 53° = 24.87 m",
+            "tan 67° = 33/y, so y = 33/tan 67° = 14.01 m",
+            "|BC| = x + y = 24.87 + 14.01 = 38.9 m (3 s.f.)"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2007/theory_q11b_solution.jpg"
+    },
+    {
+      "number": 12,
+      "section": "Part II",
+      "question": "(a) The 3rd and 8th terms of an arithmetic progression (A.P.) are −9 and 26 respectively. Find the: (i) common difference; (ii) first term. (b) In the diagram, PQ ∥ YZ, |XP| = 2 cm, |PY| = 3 cm, |PQ| = 6 cm and the area of ΔXPQ = 24 cm². Calculate the area of the trapezium PQZY.",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "common difference;"
+        },
+        {
+          "label": "a(ii)",
+          "text": "first term."
+        },
+        {
+          "label": "b",
+          "text": "In the diagram, PQ ∥ YZ, |XP| = 2 cm, |PY| = 3 cm, |PQ| = 6 cm and the area of ΔXPQ = 24 cm². Calculate the area of the trapezium PQZY."
+        }
+      ],
+      "image": "/questions/mathematics/images/2007/theory_q12b.jpg",
+      "answer": {
+        "final": {
+          "a(i)": "d = 7",
+          "a(ii)": "a = −23",
+          "b": "126 cm²"
+        },
+        "working": {
+          "a(i)": [
+            "T₈ = a + 7d = 26 and T₃ = a + 2d = −9",
+            "Subtract: 5d = 35, so d = 7"
+          ],
+          "a(ii)": [
+            "a + 2(7) = −9",
+            "a = −9 − 14 = −23"
+          ],
+          "b": [
+            "XP/XY = 2/5 (XY = 2 + 3 = 5)",
+            "Area of ΔXPQ/Area of ΔXYZ = (2/5)² = 4/25",
+            "24/Area of ΔXYZ = 4/25, so Area of ΔXYZ = 24 × 25/4 = 150 cm²",
+            "Area of trapezium PQZY = 150 − 24 = 126 cm²"
+          ]
+        }
+      }
+    },
+    {
+      "number": 13,
+      "section": "Part II",
+      "question": "In a College, the number of absentees recorded over a period of 30 days was as shown in the frequency distribution table. Calculate the: (a) mean; (b) standard deviation, correct to two decimal places.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "mean;"
+        },
+        {
+          "label": "b",
+          "text": "standard deviation, correct to two decimal places."
+        }
+      ],
+      "table": {
+        "Number of absentees": [
+          "0 − 4",
+          "5 − 9",
+          "10 − 14",
+          "15 − 19",
+          "20 − 24"
+        ],
+        "Number of days": [
+          1,
+          5,
+          10,
+          9,
+          5
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "14",
+          "b": "5.26"
+        },
+        "working": {
+          "a": [
+            "Mid-values: 2, 7, 12, 17, 22; f: 1, 5, 10, 9, 5 (Σf = 30)",
+            "Σfx = 2 + 35 + 120 + 153 + 110 = 420",
+            "Mean = Σfx/Σf = 420/30 = 14"
+          ],
+          "b": [
+            "x − x̄: −12, −7, −2, 3, 8",
+            "f(x − x̄)²: 144, 245, 40, 81, 320; sum = 830",
+            "Standard deviation = √(Σf(x − x̄)²/Σf) = √(830/30)",
+            "= √27.66 = 5.26"
+          ]
+        }
+      }
+    }
+  ]
+}

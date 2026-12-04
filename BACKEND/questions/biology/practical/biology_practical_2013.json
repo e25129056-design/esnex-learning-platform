@@ -1,0 +1,124 @@
+{
+  "year": 2013,
+  "status": "fragment",
+  "notes": [
+    "Practical solutions (continuation, likely 2013 Paper 1) (book pages 158)",
+    "2013 objective: only Q1 and the diagram for Q2-3 are visible; 2015 objective: only Q1 (options partly cut)."
+  ],
+  "total_questions": 1,
+  "practical_set": [
+    {
+      "number": "unnumbered",
+      "parts": [
+        {
+          "number": "(a)(ii)",
+          "type": "practical",
+          "question": "Specimens used for protection.",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "Specimen L": "Skin of a goat/sheep/cow",
+            "Specimen M": "Quill feather",
+            "Specimen N": "Shell of a snail"
+          },
+          "source_page": "p158"
+        },
+        {
+          "number": "(a)(iii)",
+          "type": "practical",
+          "question": "Specimens used for movement.",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "Specimen M": "feather (quill)",
+            "Specimen S": "Hind wing of a cockroach"
+          },
+          "source_page": "p158"
+        },
+        {
+          "number": "(b)",
+          "type": "practical",
+          "question": "Observable features with reasons (for reproduction / for movement).",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "For reproduction": {
+              "Specimen P (Irish potato)": "Presence of buds/eyes; for sprouting to produce new shoot",
+              "Specimen Q (twig of Hibiscus/Bougainvillea)": "Had buds, for sprouting",
+              "Specimen R (cutting of cassava)": "Has buds, for sprouting"
+            },
+            "For movement": {
+              "Specimen M (quill feather)": "Flat and air-tight for flight",
+              "Specimen S (hind wing of cockroach)": "Light and flexible for flight"
+            }
+          },
+          "source_page": "p158",
+          "notes": "Printed text for R reads 'for sprouting for movement'; the 'For movement' heading appears to start a new group."
+        },
+        {
+          "number": "(c)(i)",
+          "type": "practical",
+          "question": "Similarities between specimens P and R.",
+          "question_source": "inferred_from_answer",
+          "answer": [
+            "Both specimens have buds for reproduction",
+            "Both are stems",
+            "Both have lenticels"
+          ],
+          "source_page": "p158"
+        },
+        {
+          "number": "(c)(ii)",
+          "type": "practical",
+          "question": "Difference between specimens P and R.",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "format": "table",
+            "columns": [
+              "Specimen P (Irish Potato)",
+              "Specimen R (Cutting of Cassava)"
+            ],
+            "rows": [
+              [
+                "Buds buried in tuber",
+                "Buds protrude from the stem"
+              ],
+              [
+                "Buds covered with scale leaves",
+                "Buds not covered with scale leaves"
+              ],
+              [
+                "Stores food",
+                "Does not store food"
+              ]
+            ]
+          },
+          "source_page": "p158"
+        },
+        {
+          "number": "(d)(i)",
+          "type": "practical",
+          "question": "Adaptation of specimen M (quill feather) to its function.",
+          "question_source": "inferred_from_answer",
+          "answer": [
+            "Vane is stiff to enable it withstand air pressure during flight",
+            "Vane is broad, to provide a large surface area for air lift",
+            "Vane is made up of barbs interlocked by barbules, providing air-tight surface for flight",
+            "The quill is light and hollow, for bouyancy",
+            "It is water-proof, to prevent birds from getting wet/soaked."
+          ],
+          "source_page": "p158"
+        },
+        {
+          "number": "(d)(ii)",
+          "type": "practical",
+          "question": "Arrange specimens in increasing order of complexity.",
+          "question_source": "inferred_from_answer",
+          "answer": {
+            "order": "S → N → M → L",
+            "as_organisms": "Cockroach → Snail → Bird → Goat/sheep/cow"
+          },
+          "source_page": "p158"
+        }
+      ]
+    }
+  ],
+  "questions_in_set": 1
+}

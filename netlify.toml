@@ -1,0 +1,13 @@
+[build]
+  command = "npm run build"
+  publish = "FRONTEND/esnex-frontend/dist"
+
+# The React SPA fallback only. For split Netlify/Render deployment, set
+# VITE_API_URL in Netlify to https://YOUR-RENDER-SERVICE.onrender.com/api.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[build.environment]
+  NODE_VERSION = "22"

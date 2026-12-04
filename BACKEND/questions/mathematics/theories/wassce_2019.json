@@ -1,0 +1,539 @@
+{
+  "exam": "WASSCE",
+  "subject": "General Mathematics (Theory)",
+  "year": 2019,
+  "type": "theory",
+  "total_questions": 13,
+  "questions": [
+    {
+      "number": 1,
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Given that 110_x = 40_five, find the value of x."
+        },
+        {
+          "label": "b",
+          "text": "Simplify 15/√75 + √108 + √432, leaving the answer in the form a√b, where a and b are positive integers."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "x = 4",
+          "b": "19√3"
+        },
+        "working": {
+          "a": [
+            "x² + x + 0 = 4 × 5",
+            "x² + x - 20 = 0",
+            "(x + 5)(x - 4) = 0",
+            "x = 4"
+          ],
+          "b": [
+            "15/√75 = 15/(5√3) = 3/√3 = √3",
+            "√108 = 6√3, √432 = 12√3",
+            "√3 + 6√3 + 12√3 = 19√3"
+          ]
+        }
+      },
+      "note": "The book's intermediate line for 15/√75 shows '3' instead of √3, but its final answer 19√3 is correct."
+    },
+    {
+      "number": 2,
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Find the equation of the line which passes through the points A(-2, 7) and B(2, -3)."
+        },
+        {
+          "label": "b",
+          "text": "Given that (5b - a)/(8b + 3a) = 1/5, find, correct to two decimal places, the value of a/b."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "5x + 2y - 4 = 0 (i.e. y = -5x/2 + 2)",
+          "b": "a/b = 2.13"
+        },
+        "working": {
+          "a": [
+            "Gradient = (-3 - 7)/(2 + 2) = -5/2",
+            "y + 3 = -5/2 (x - 2)",
+            "2y + 6 = -5x + 10",
+            "5x + 2y - 4 = 0"
+          ],
+          "b": [
+            "5(5b - a) = 8b + 3a",
+            "25b - 5a = 8b + 3a",
+            "17b = 8a",
+            "a/b = 17/8 = 2.125 ≈ 2.13"
+          ]
+        }
+      },
+      "note": "The book's last line of 2(a) is garbled ('2y = 5x - 4 = 0'); the correct line is 5x + 2y - 4 = 0."
+    },
+    {
+      "number": 3,
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Ali, Musha and Yusif shared #420,000.00 in the ratio 3 : 5 : 8 respectively. Find the sum of Ali and Yusif's share."
+        },
+        {
+          "label": "b",
+          "text": "Solve: 2(1/8)^x = 32^(x-1)."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "#288,750.00",
+          "b": "x = 3/4"
+        },
+        "working": {
+          "a": [
+            "Total ratio = 16",
+            "Ali = 3/16 × 420,000 = #78,750",
+            "Yusif = 8/16 × 420,000 = #210,000",
+            "Sum = #288,750"
+          ],
+          "b": [
+            "2 × 2^(-3x) = 2^(5x - 5)",
+            "1 - 3x = 5x - 5",
+            "-8x = -6",
+            "x = 3/4"
+          ]
+        }
+      },
+      "note": "Part (a) printed ratio 3:5:8 and the book's working uses 42,000 in one line, but the final sum #288,750 is correct for #420,000."
+    },
+    {
+      "number": 4,
+      "question": "In the diagram, PQRS is a quadrilateral, <PQR = <PRS = 90°, |PQ| = 3 cm, |QR| = 4 cm and |PS| = 13 cm. Find the area of the quadrilateral.",
+      "parts": [
+        {
+          "label": "",
+          "text": ""
+        }
+      ],
+      "image": "/questions/mathematics/images/2019/t04.jpg",
+      "answer": {
+        "final": {
+          "": "36 cm²"
+        },
+        "working": {
+          "": [
+            "PR = √(3² + 4²) = 5 cm",
+            "RS = √(13² - 5²) = 12 cm",
+            "Area of ΔPQR = ½ × 4 × 3 = 6 cm²",
+            "Area of ΔPRS = ½ × 5 × 12 = 30 cm²",
+            "Total = 36 cm²"
+          ]
+        }
+      }
+    },
+    {
+      "number": 5,
+      "question": "Three red balls, five green balls and a number of blue balls are put together in a sack. One ball is picked at random from the sack. If the probability of picking a red ball is 1/6, find:",
+      "parts": [
+        {
+          "label": "a",
+          "text": "the number of blue balls in the sack."
+        },
+        {
+          "label": "b",
+          "text": "the probability of picking a green ball."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "10 blue balls",
+          "b": "5/18 (0.2778)"
+        },
+        "working": {
+          "a": [
+            "Let blue balls = x; total = 8 + x",
+            "3/(8 + x) = 1/6",
+            "8 + x = 18, x = 10"
+          ],
+          "b": [
+            "Total = 18",
+            "P(green) = 5/18 ≈ 0.2778"
+          ]
+        }
+      }
+    },
+    {
+      "number": 6,
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "The force of attraction, F, between two bodies varies directly as the product of their masses, m1 and m2, and inversely as the square of the distance, d, between them. Given that F = 20 N, when m1 = 25 kg, m2 = 10 kg and d = 5 m, find: (i) an expression for F in terms of m1, m2 and d; (ii) the distance, d, when F = 30 N, m1 = 7.5 kg and m2 = 4 kg."
+        },
+        {
+          "label": "b",
+          "text": "Find the value of x in the diagram."
+        }
+      ],
+      "image": "/questions/mathematics/images/2019/t06_b.jpg",
+      "answer": {
+        "final": {
+          "a": "(i) F = 2 m1 m2 / d²; (ii) d = √2 ≈ 1.414 m",
+          "b": "x = 68°"
+        },
+        "working": {
+          "a": [
+            "F = k m1 m2 / d²",
+            "20 = k(25)(10)/25 → k = 2",
+            "30 = 2(7.5)(4)/d² → d² = 2, d = 1.414 m"
+          ],
+          "b": [
+            "Angles of a pentagon sum to 540°",
+            "x + (x+20) + (x+40) + (x+60) + (x+80) = 540",
+            "5x + 200 = 540, x = 68°"
+          ]
+        }
+      }
+    },
+    {
+      "number": 7,
+      "question": "The data show the marks obtained by 50 students in a Biology test (52, 56, 25, 56, 68, 73, 66, 64, 56, 48, 20, 39, 9, 50, 46, 54, 54, 40, 50, 96, 36, 44, 18, 97, 65, 21, 60, 44, 54, 32, 92, 49, 37, 94, 72, 88, 89, 35, 59, 34, 15, 88, 53, 16, 84, 52, 72, 46, 60, 42).",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Construct a frequency distribution table using the class intervals 0-9, 10-19, 20-29, ...."
+        },
+        {
+          "label": "b",
+          "text": "Draw a cumulative frequency curve for the distribution."
+        },
+        {
+          "label": "c",
+          "text": "Use the graph to estimate the: (i) median; (ii) percentage of students who scored at least 66 marks, correct to the nearest whole number."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "see table",
+          "b": "see solution image",
+          "c": "(i) median ≈ 52.5; (ii) ≈ 25% from the graph (13 of 50 = 26% from the raw data)"
+        },
+        "working": {
+          "a": [
+            "Frequencies: 1, 3, 3, 6, 8, 12, 6, 3, 4, 4",
+            "Cumulative: 1, 4, 7, 13, 21, 33, 39, 42, 46, 50"
+          ],
+          "b": [
+            "Plot cumulative frequency against class upper boundaries 9.5, 19.5, ..., 99.5"
+          ],
+          "c": [
+            "Median = 25th value ≈ 52.5 ± 0.5",
+            "From the graph: 50 - 37.5 = 12.5 students, 12.5/50 × 100 = 25% ± 1 (raw data gives 13 students = 26%)"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2019/t07_graph.jpg",
+      "table": {
+        "headers": [
+          "Marks",
+          "Tally",
+          "Freq.",
+          "Cumulative Frequency",
+          "Class less than"
+        ],
+        "rows": [
+          [
+            "0-9",
+            null,
+            1,
+            1,
+            "9.5"
+          ],
+          [
+            "10-19",
+            null,
+            3,
+            4,
+            "19.5"
+          ],
+          [
+            "20-29",
+            null,
+            3,
+            7,
+            "29.5"
+          ],
+          [
+            "30-39",
+            null,
+            6,
+            13,
+            "39.5"
+          ],
+          [
+            "40-49",
+            null,
+            8,
+            21,
+            "49.5"
+          ],
+          [
+            "50-59",
+            null,
+            12,
+            33,
+            "59.5"
+          ],
+          [
+            "60-69",
+            null,
+            6,
+            39,
+            "69.5"
+          ],
+          [
+            "70-79",
+            null,
+            3,
+            42,
+            "79.5"
+          ],
+          [
+            "80-89",
+            null,
+            4,
+            46,
+            "89.5"
+          ],
+          [
+            "90-99",
+            null,
+            4,
+            50,
+            "99.5"
+          ]
+        ]
+      },
+      "note": "The tally column of the book's table is not transcribed. The frequencies were recounted from the data and match the book."
+    },
+    {
+      "number": 8,
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Solve the inequality (1/3)x - (1/4)(x + 2) ≥ 3x - 1⅓"
+        },
+        {
+          "label": "b",
+          "text": "In the diagram, ABC is a right-angled triangle on a horizontal ground. |AD| is a vertical tower. <BAC = 90°, <ACB = 35°, <ABD = 52° and |BC| = 66 m. Find, correct to two decimal places: (i) the height of the tower; (ii) the angle of elevation of the top of the tower from C."
+        }
+      ],
+      "image": "/questions/mathematics/images/2019/t08_b.jpg",
+      "answer": {
+        "final": {
+          "a": "x ≤ 2/7",
+          "b": "(i) 48.45 m (book gives 48.46); (ii) 41.87°"
+        },
+        "working": {
+          "a": [
+            "Multiply by 12: 4x - 3(x + 2) ≥ 36x - 16",
+            "x - 6 ≥ 36x - 16",
+            "-35x ≥ -10",
+            "x ≤ 2/7"
+          ],
+          "b": [
+            "AB = 66 sin 35° = 37.86 m",
+            "AD = AB tan 52° = 48.45 m",
+            "AC = 66 cos 35° = 54.06 m",
+            "tan θ = AD/AC = 0.8962, θ = 41.87°"
+          ]
+        }
+      },
+      "note": "Computed AD = 48.45 m (unrounded). The book gets 48.46 from the rounded AB = 37.86; the angle 41.87° agrees."
+    },
+    {
+      "number": 9,
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Copy and complete the table of values for y = 2cos x + 3sin x for 0° ≤ x ≤ 360°. (x = 0°, 60°, 120°, 180°, 240°, 300°, 360°; y = 2.0 at 0° and -3.6 at 240°)"
+        },
+        {
+          "label": "b",
+          "text": "Using a scale of 2 cm to 60° on the x-axis and 2 cm to 1 unit on the y-axis, draw the graph of y = 2cos x + 3sin x for 0° ≤ x ≤ 360°."
+        },
+        {
+          "label": "c",
+          "text": "Using the graph: (i) solve 2cos x + 3sin x = -1; (ii) find, correct to one decimal place, the value of y when x = 342°."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "y = 2.0, 3.6, 1.6, -2.0, -3.6, -1.6, 2.0",
+          "b": "see solution image",
+          "c": "(i) x ≈ 162° and 310° (book: 162° ± 6° and 312° ± 6°); (ii) y ≈ 1.0 (book: 0.8 ± 0.1)"
+        },
+        "working": {
+          "a": [
+            "x: 0, 60, 120, 180, 240, 300, 360",
+            "y: 2.0, 3.6, 1.6, -2.0, -3.6, -1.6, 2.0"
+          ],
+          "c": [
+            "Draw y = -1 and read the intersections with the curve",
+            "Computed roots: x = 162.4° and 310.2°",
+            "y(342°) = 0.975 ≈ 1.0"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2019/t09_graph.jpg",
+      "note": "The table values were computed. The book's graph readings for 9(c) are approximate; the computed values are given and the book's readings are shown for reference."
+    },
+    {
+      "number": 10,
+      "question": "A woman bought 130 kg of tomatoes for #52,000.00. She sold half of the tomatoes at a profit of 30%. The rest of the tomatoes began to go bad, so she then reduced the selling price per kg by 12%. Calculate:",
+      "parts": [
+        {
+          "label": "a",
+          "text": "the new selling price per kg."
+        },
+        {
+          "label": "b",
+          "text": "the percentage profit on the entire sales if she threw away 5 kg of bad tomatoes."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "#457.60",
+          "b": "17.8%"
+        },
+        "working": {
+          "a": [
+            "Cost per kg = 52,000/130 = #400",
+            "Selling price at 30% profit = 1.3 × 400 = #520",
+            "New price = 0.88 × 520 = #457.60"
+          ],
+          "b": [
+            "First 65 kg: 65 × 520 = #33,800",
+            "Remaining 60 kg: 60 × 457.60 = #27,456",
+            "Total = #61,256; profit = #9,256",
+            "% profit = 9,256/52,000 × 100 = 17.8%"
+          ]
+        }
+      }
+    },
+    {
+      "number": 11,
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "The third and sixth terms of a Geometric progression (G.P) are 1/4 and 1/32 respectively. Find: (i) the first term and the common ratio; (ii) the seventh term."
+        },
+        {
+          "label": "b",
+          "text": "Given that 2 and -3 are the roots of the equation ax² + bx + c = 0, find the values of a, b and c."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "(i) a = 1, r = 1/2; (ii) 1/64",
+          "b": "a = 1, b = 1, c = -6"
+        },
+        "working": {
+          "a": [
+            "ar² = 1/4, ar⁵ = 1/32",
+            "r³ = 1/8, r = 1/2, a = 1",
+            "U7 = ar⁶ = (1/2)⁶ = 1/64"
+          ],
+          "b": [
+            "Sum of roots = -1, product = -6",
+            "x² - (-1)x - 6 = 0 → x² + x - 6 = 0",
+            "a = 1, b = 1, c = -6"
+          ]
+        }
+      }
+    },
+    {
+      "number": 12,
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Given that sin y = 8/17, find the value of tan y / (1 + 2 tan y)."
+        },
+        {
+          "label": "b",
+          "text": "An amount of #300,000.00 was shared among Otobo, Ada and Adeola. Otobo received #60,000.00, Ada received 5/12 of the remainder, while the rest went to Adeola. In what ratio was the money shared?"
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "8/31",
+          "b": "3 : 5 : 7"
+        },
+        "working": {
+          "a": [
+            "Adjacent = √(17² - 8²) = 15",
+            "tan y = 8/15",
+            "(8/15)/(1 + 16/15) = 8/31"
+          ],
+          "b": [
+            "Remainder = 240,000",
+            "Ada = 5/12 × 240,000 = 100,000",
+            "Adeola = 140,000",
+            "60,000 : 100,000 : 140,000 = 3 : 5 : 7"
+          ]
+        }
+      }
+    },
+    {
+      "number": 13,
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "In the diagram, RS and RT are tangents to the circle with centre O. <TUS = 68°, <SRT = x, and <UTO = y. Find the value of x."
+        },
+        {
+          "label": "b",
+          "text": "Two tanks A and B are filled to capacity with diesel. Tank A holds 600 litres of diesel more than tank B. If 100 litres of diesel was pumped out of each tank, tank A would then contain 3 times as much diesel as tank B. Find the capacity of each tank."
+        }
+      ],
+      "image": "/questions/mathematics/images/2019/t13_a.jpg",
+      "answer": {
+        "final": {
+          "a": "x = 44°",
+          "b": "Tank A = 1000 litres, Tank B = 400 litres"
+        },
+        "working": {
+          "a": [
+            "<SOT = 2 × 68° = 136°",
+            "<OSR = <OTR = 90°",
+            "x + 90 + 90 + 136 = 360",
+            "x = 44°"
+          ],
+          "b": [
+            "a = 600 + b",
+            "a - 100 = 3(b - 100)",
+            "600 + b - 100 = 3b - 300",
+            "2b = 800, b = 400, a = 1000"
+          ]
+        }
+      }
+    }
+  ]
+}

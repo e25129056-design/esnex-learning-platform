@@ -1,0 +1,34 @@
+{
+  "year": 2013,
+  "status": "fragment",
+  "total_questions": 2,
+  "notes": [
+    "2013 Paper 2 Objective Test (partial) (book pages 150)",
+    "2013 objective: only Q1 and the diagram for Q2-3 are visible; 2015 objective: only Q1 (options partly cut)."
+  ],
+  "source": "pages 150",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "In which of the following levels of classification are the members most similar?",
+      "options": {
+        "A": "Order",
+        "B": "Genus",
+        "C": "Species",
+        "D": "Phylum"
+      },
+      "answer": null,
+      "notes": "Answer key for 2013 not in the photos (species is the usual answer).",
+      "question_source": "visible"
+    },
+    {
+      "number": "2-3",
+      "image": "images/2013_spirogyra_cell_2013_Q2_3.png",
+      "stem": "Use the diagram below to answer questions 2 and 3. (Cell with labelled parts I-V; question text for Q2 and Q3 is on the next page, not photographed.)",
+      "options": null,
+      "answer": null,
+      "notes": "Diagram labels I, II, III, IV and V (arrow). The cell shows spiral chloroplast bands (Spirogyra-type filament cell).",
+      "question_source": "visible"
+    }
+  ]
+}

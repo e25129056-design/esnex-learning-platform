@@ -1,0 +1,589 @@
+{
+  "exam": "WASSCE 2023 Mathematics 2 – Essay Questions and Answers",
+  "subject": "General Mathematics",
+  "year": 2023,
+  "type": "theory",
+  "total_questions": 13,
+  "questions": [
+    {
+      "number": 1,
+      "question": "(a) A car travels a distance of 112 km at an average speed of 70 km/h. It then travels further for 60 km at an average speed of 50 km/h. Calculate, for the entire journey, the total time taken. (b) If x/y = 2 and y/z = 3, find the value of (x + y)/(y + z).",
+      "parts": [
+        {
+          "label": "a",
+          "text": "A car travels a distance of 112 km at an average speed of 70 km/h. It then travels further for 60 km at an average speed of 50 km/h. Calculate, for the entire journey, the total time taken."
+        },
+        {
+          "label": "b",
+          "text": "If x/y = 2 and y/z = 3, find the value of (x + y)/(y + z)."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "2 hours 48 minutes",
+          "b": "9/4 (2¼ or 2.25)"
+        },
+        "working": {
+          "a": [
+            "Time = distance / speed",
+            "t₁ = 112/70",
+            "t₂ = 60/50",
+            "Total time = 112/70 + 60/50 = 1.6 + 1.2 = 2.8 hours",
+            "= 2 hours 48 minutes"
+          ],
+          "b": [
+            "(x + y)/(y + z) = (x/y + 1)/(1 + z/y)   [divide top and bottom by y]",
+            "x/y = 2, and y/z = 3 so z/y = 1/3",
+            "= (2 + 1)/(1 + 1/3)",
+            "= 3/(4/3)",
+            "= 9/4 = 2¼ or 2.25"
+          ]
+        }
+      },
+      "note": "In the book's working the left side is printed as (x + y)/70, which is a misprint for (x + y)/(y + z)."
+    },
+    {
+      "number": 2,
+      "question": "In a football match, the tickets for children and adults were sold at D3.00 and D5.00 respectively. If 400 people attended the football match and D1,700.00 was collected in ticket sales, (a) how many tickets were sold to adults? (b) Mr. Sonko sold 250 tickets. If 175 of the tickets were for adults, how many sales did he make altogether?",
+      "parts": [
+        {
+          "label": "a",
+          "text": "how many tickets were sold to adults?"
+        },
+        {
+          "label": "b",
+          "text": "Mr. Sonko sold 250 tickets. If 175 of the tickets were for adults, how many sales did he make altogether?"
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "250 tickets",
+          "b": "D1,100.00"
+        },
+        "working": {
+          "a": [
+            "Let x = children's tickets and y = adults' tickets",
+            "x + y = 400 ......(1)",
+            "3x + 5y = 1700 ......(2)",
+            "(2) − 3 × (1): 2y = 500",
+            "y = 250, x = 150",
+            "Tickets sold to adults = 250"
+          ],
+          "b": [
+            "Children = 250 − 175 = 75",
+            "Sales = 3(75) + 5(175) = 225 + 875",
+            "= D1,100.00"
+          ]
+        }
+      }
+    },
+    {
+      "number": 3,
+      "question": "In the diagram, PQR is an equilateral triangle of side 18 cm. M is the midpoint of QR. An arc of a circle with centre P touches QR at M and meets PQ at A and PR at B. Calculate, correct to two decimal places, the area of the shaded region. [Take π = 22/7]",
+      "image": "/questions/mathematics/images/2023/theory_q3.jpg",
+      "answer": {
+        "final": {
+          "": "13.01 cm²"
+        },
+        "working": {
+          "": [
+            "From ΔPMR: |MP|² + 9² = 18², so |MP|² = 243 and |MP| = 9√3 cm",
+            "Since ΔPQR is equilateral, all angles = 60°",
+            "Area of sector PAMB = (60/360) × 22/7 × (9√3)² = 127.2857 cm²",
+            "Area of ΔPQR = ½ × 18 × 9√3 = 140.2961 cm²",
+            "Shaded region = 140.2961 − 127.2857 = 13.0104",
+            "= 13.01 cm²"
+          ]
+        }
+      },
+      "note": "The book prints '|MP|² = 9√3 cm' (it should be |MP| = 9√3 cm) and gives the area of ΔPQR in 'cm' (it should be cm²). The numbers are correct."
+    },
+    {
+      "number": 4,
+      "question": "In the diagram, P, Q, R and S are points on the circle centre K. KR is a bisector of ∠SRQ, ∠KSP = 41° and ∠SKR = 80°. Find: (a) ∠RQP; (b) ∠SPQ.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "∠RQP;"
+        },
+        {
+          "label": "b",
+          "text": "∠SPQ."
+        }
+      ],
+      "image": "/questions/mathematics/images/2023/theory_q4.jpg",
+      "answer": {
+        "final": {
+          "a": "∠RQP = 89°",
+          "b": "∠SPQ = 80°"
+        },
+        "working": {
+          "a": [
+            "∠KRS = ∠KSR (KR and KS are radii, so ΔKRS is isosceles)",
+            "2∠KSR + 80° = 180°",
+            "2∠KSR = 100°, so ∠KSR = 50°",
+            "∠RSP = ∠KSR + ∠KSP = 50° + 41° = 91°",
+            "RQPS is a cyclic quadrilateral: ∠RQP + (50° + 41°) = 180°",
+            "∠RQP = 180° − 91° = 89°"
+          ],
+          "b": [
+            "∠SRQ = 2∠KRS = 2 × 50° = 100°",
+            "∠SRQ + ∠SPQ = 180° (opposite angles of a cyclic quadrilateral)",
+            "100° + ∠SPQ = 180°",
+            "∠SPQ = 80°"
+          ]
+        }
+      }
+    },
+    {
+      "number": 5,
+      "question": "A boy stands at a point M on the same horizontal level as the foot, T, of a vertical building. He observes an object on the top, P of the building at an angle of elevation of 66°. He moves directly backwards to a new point C and observes the same object at an angle of elevation of 53°. If |MT| = 50 m. (a) illustrate the information in a diagram. (b) calculate, correct to one decimal place; (i) the height of the building; (ii) |MC|",
+      "parts": [
+        {
+          "label": "a",
+          "text": "illustrate the information in a diagram."
+        },
+        {
+          "label": "b(i)",
+          "text": "the height of the building;"
+        },
+        {
+          "label": "b(ii)",
+          "text": "|MC|"
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "See solution diagram",
+          "b(i)": "112.3 m",
+          "b(ii)": "34.6 m"
+        },
+        "working": {
+          "b(i)": [
+            "tan 66° = |PT|/50",
+            "|PT| = 50 × tan 66° = 112.3 m"
+          ],
+          "b(ii)": [
+            "Let |MC| = x",
+            "tan 53° = 112.3/(x + 50)",
+            "1.327(x + 50) = 112.3",
+            "1.327x + 66.35 = 112.3",
+            "1.327x = 45.95",
+            "x = 34.627",
+            "|MC| = 34.6 m"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2023/theory_q5_solution.jpg",
+      "note": "The book also gives an ALITER diagram that adds the height h of the boy's eye. It still uses 112.3 m in the calculation for |MC|, so the answers are the same."
+    },
+    {
+      "number": 6,
+      "question": "(a) M = {n : 2n − 3 ≤ 37}, where n is a counting number. (i) Write down all the elements in M. (ii) If a number is selected at random from M, what is the probability that it is a: (α) multiple of 3; (β) factor of 10. (b) A shopowner gave an end-of-year bonus to two of his attendants, Kontor and Gapson in the ratio of their ages. Kontor's age is one and half times that of Kontor who is 20 years old. If Kontor received Le 200,000,000. Find; (i) the total amount shared; (ii) Gapson's share.",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "Write down all the elements in M."
+        },
+        {
+          "label": "a(ii)(α)",
+          "text": "probability that a number selected at random from M is a multiple of 3;"
+        },
+        {
+          "label": "a(ii)(β)",
+          "text": "probability that a number selected at random from M is a factor of 10."
+        },
+        {
+          "label": "b(i)",
+          "text": "the total amount shared;"
+        },
+        {
+          "label": "b(ii)",
+          "text": "Gapson's share."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a(i)": "M = {1, 2, 3, ..., 20}",
+          "a(ii)(α)": "3/10",
+          "a(ii)(β)": "1/5",
+          "b(i)": "Le 333,333.33 (book's main answer); Le 500,000.00 (book's ALITER)",
+          "b(ii)": "Le 133,333.33 (book's main answer); Le 300,000.00 (book's ALITER)"
+        },
+        "working": {
+          "a": [
+            "2n − 3 ≤ 37",
+            "2n ≤ 40",
+            "n ≤ 20",
+            "(i) M = {1, 2, 3, ..., 20}",
+            "(ii)(α) multiples of 3: 3, 6, 9, 12, 15, 18, so P = 6/20 = 3/10",
+            "(ii)(β) factors of 10: 1, 2, 5, 10, so P = 4/20 = 1/5"
+          ],
+          "b main": [
+            "Kontor : Gapson = 3 : 2",
+            "Let the amount shared = x",
+            "(3/5)x = 200,000",
+            "x = Le 333,333.33",
+            "(ii) Gapson's share = 333,333.33 − 200,000 = Le 133,333.33"
+          ],
+          "b ALITER": [
+            "Gapson : Kontor = 3 : 2",
+            "Kontor's share = (2/5)x = 200,000",
+            "x = 200,000 × 5/2 = Le 500,000.00",
+            "(ii) Gapson's share = (3/5) × 500,000 = Le 300,000.00"
+          ]
+        }
+      },
+      "note": "The question as printed is inconsistent with the book's answers. It says 'Kontor's age is one and half times that of Kontor who is 20 years old' (one of the two names is a misprint) and gives Le 200,000,000, while the answers use Le 200,000. The book's main answer reads it as Kontor : Gapson = 3 : 2 and its ALITER as Gapson : Kontor = 3 : 2. Decide which reading you want to teach. If Gapson is the one who is 1.5 times Kontor's age (20), the ALITER is the right one."
+    },
+    {
+      "number": 7,
+      "question": "(a) The sum of three numbers is 81. The second number is twice the first. Given that the third number is 6 more than the second, find the numbers. (b) Given the points P(3, 5) and Q(−5, 7) on the cartesian plane such that R(x, y) is the midpoint of PQ, find the equation of the line that passes through R and perpendicular to PQ.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "The sum of three numbers is 81. The second number is twice the first. Given that the third number is 6 more than the second, find the numbers."
+        },
+        {
+          "label": "b",
+          "text": "Given the points P(3, 5) and Q(−5, 7) on the cartesian plane such that R(x, y) is the midpoint of PQ, find the equation of the line that passes through R and perpendicular to PQ."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "15, 30 and 36",
+          "b": "y = 4x + 10"
+        },
+        "working": {
+          "a": [
+            "Let the numbers be x, y and z",
+            "x + y + z = 81",
+            "x + 2x + (2x + 6) = 81",
+            "5x + 6 = 81",
+            "5x = 75, x = 15",
+            "The numbers are 15, 30 and 36"
+          ],
+          "b": [
+            "Midpoint R = ((3 − 5)/2, (5 + 7)/2) = (−1, 6)",
+            "Gradient of PQ = (5 − 7)/(3 − (−5)) = −2/8 = −1/4",
+            "Gradient of the perpendicular line = 4",
+            "y = 6 + 4(x − (−1)) = 6 + 4x + 4",
+            "y = 4x + 10"
+          ]
+        }
+      }
+    },
+    {
+      "number": 8,
+      "question": "(a) Copy and complete the table of values for y = 2x² − x − 4 for −3 ≤ x ≤ 3. (b) Using a scale of 2 cm to 1 unit on the x-axis and 2 cm to 2 units on the y-axis, draw the graph of y = 2x² − x − 4 for −3 ≤ x ≤ 3. (c) Use the graph to find the: (i) roots of the equation 2x² − x − 4 = 0; (ii) values of x for which y increases as x increases; (iii) minimum point of y.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Copy and complete the table of values for y = 2x² − x − 4 for −3 ≤ x ≤ 3."
+        },
+        {
+          "label": "b",
+          "text": "Using a scale of 2 cm to 1 unit on the x-axis and 2 cm to 2 units on the y-axis, draw the graph of y = 2x² − x − 4 for −3 ≤ x ≤ 3."
+        },
+        {
+          "label": "c(i)",
+          "text": "roots of the equation 2x² − x − 4 = 0;"
+        },
+        {
+          "label": "c(ii)",
+          "text": "values of x for which y increases as x increases;"
+        },
+        {
+          "label": "c(iii)",
+          "text": "minimum point of y."
+        }
+      ],
+      "table": {
+        "x": [
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ],
+        "y": [
+          17,
+          null,
+          null,
+          -4,
+          null,
+          null,
+          null
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": {
+            "x": [
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3
+            ],
+            "y": [
+              17,
+              6,
+              -1,
+              -4,
+              -3,
+              2,
+              11
+            ]
+          },
+          "b": "See the graph (solution image)",
+          "c(i)": "x = −1.2 ± 0.1 and x = 1.7 ± 0.1",
+          "c(ii)": "0.2 ± 0.1 < x ≤ 3 ± 0.1",
+          "c(iii)": "(0.2 ± 0.1, −4 ± 0.2)"
+        },
+        "working": {
+          "a": [
+            "x = −2: 2(4) + 2 − 4 = 6",
+            "x = −1: 2(1) + 1 − 4 = −1",
+            "x = 1: 2 − 1 − 4 = −3",
+            "x = 2: 8 − 2 − 4 = 2",
+            "x = 3: 18 − 3 − 4 = 11"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2023/theory_q8_graph.jpg"
+    },
+    {
+      "number": 9,
+      "question": "The table shows the height of teak trees harvested by a farmer. (a) Find the median height. (b) Calculate, correct to one decimal place, the (i) mean; (ii) standard deviation.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Find the median height."
+        },
+        {
+          "label": "b(i)",
+          "text": "mean;"
+        },
+        {
+          "label": "b(ii)",
+          "text": "standard deviation."
+        }
+      ],
+      "table": {
+        "Height (m)": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "Number of trees": [
+          4,
+          6,
+          4,
+          5,
+          6,
+          2
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "5 m",
+          "b(i)": "5.3 m",
+          "b(ii)": "1.6 m"
+        },
+        "working": {
+          "a": [
+            "Total number of trees = 4 + 6 + 4 + 5 + 6 + 2 = 27",
+            "Median position = ((n + 1)/2)th = (27 + 1)/2 = 14th position",
+            "Cumulative frequencies: 4, 10, 14, ... so the 14th tree is 5 m",
+            "Median height = 5 m"
+          ],
+          "b(i)": [
+            "Σf = 27, Σfx = 144",
+            "Mean = 144/27 = 5.3 m"
+          ],
+          "b(ii)": [
+            "Σfx² = 834",
+            "Standard deviation = √(Σfx²/Σf − (Σfx/Σf)²) = √(834/27 − (144/27)²)",
+            "= √2.444 = 1.563",
+            "= 1.6 (1 d.p.)",
+            "ALITER: Σf(x − x̄)² = 66.003, SD = √(66.003/27) = 1.5633 = 1.6"
+          ]
+        }
+      },
+      "note": "The book prints the intermediate step as √2.297 and 1.566. The exact values are √2.444 and 1.563. Both round to 1.6, so the final answer is unchanged."
+    },
+    {
+      "number": 10,
+      "question": "In a town, Chief X resides 60 m away on a bearing of 057° from the palace P, while Chief Y resides on a bearing of 150° from the same palace P. The residences of X and Y are 180 m apart. (a) Illustrate the information in a diagram. (b) Find, correct to three significant figures, the; (i) bearing of X from Y; (ii) distance between P and Y.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Illustrate the information in a diagram."
+        },
+        {
+          "label": "b(i)",
+          "text": "bearing of X from Y;"
+        },
+        {
+          "label": "b(ii)",
+          "text": "distance between P and Y."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "See solution diagram",
+          "b(i)": "349°",
+          "b(ii)": "167 m"
+        },
+        "working": {
+          "b(i)": [
+            "∠XPY = 150° − 57° = 93°",
+            "sin 93°/180 = sin Y/60 (sine rule, Y = ∠PYX)",
+            "sin Y = 0.33287",
+            "Y = sin⁻¹(0.33287) = 19.44°",
+            "Bearing of X from Y = 270° + 60° + 19.44° = 349°"
+          ],
+          "b(ii)": [
+            "sin(180° − 93° − 19.44°)/|PY| = sin 93°/180",
+            "sin 67.56°/|PY| = sin 93°/180",
+            "|PY| = (180 × 0.92428)/0.998629",
+            "= 166.598 = 167 m"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2023/theory_q10_solution.jpg"
+    },
+    {
+      "number": 11,
+      "question": "(a) Two regular polygons P and Q are such that the number of sides of P is twice the number of sides of Q. The difference between the exterior angle of Q and P is 45°. Find the number of sides of P. (b) The area of a semi-circle is 32π cm². Find, in terms of π, the circumference of the semi-circle.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Two regular polygons P and Q are such that the number of sides of P is twice the number of sides of Q. The difference between the exterior angle of Q and P is 45°. Find the number of sides of P."
+        },
+        {
+          "label": "b",
+          "text": "The area of a semi-circle is 32π cm². Find, in terms of π, the circumference of the semi-circle."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "8 sides",
+          "b": "(8π + 16) cm"
+        },
+        "working": {
+          "a": [
+            "Let Q have x sides, so P has 2x sides",
+            "360°/x − 360°/(2x) = 45°",
+            "2(360°) − 360° = 45°(2x)",
+            "720° − 360° = 90°(x)",
+            "90°(x) = 360°, so x = 4",
+            "Number of sides of P = 2 × 4 = 8"
+          ],
+          "b": [
+            "πr²/2 = 32π",
+            "r² = 64, r = 8, d = 16",
+            "Length of arc of semi-circle = 2πr/2 = (2π × 8)/2 = 8π",
+            "Circumference (perimeter) of semi-circle = (8π + 16) cm"
+          ]
+        }
+      },
+      "note": "The photographed question prints the area as '3.2π cm²', but the book's answer uses 32π, so '3.2π' is a misprint. I used 32π."
+    },
+    {
+      "number": 12,
+      "question": "(a) In the diagram, P, Q, R and S are points on the circle with centre O. QR ∥ OS, ∠QOR = 2m, ∠QPR = n and ∠SOR = 54°. Find the values of m and n. (b) The length of a rectangle is 4 cm more than the width. If the perimeter is 40 cm, find the area.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Find the values of m and n."
+        },
+        {
+          "label": "b",
+          "text": "The length of a rectangle is 4 cm more than the width. If the perimeter is 40 cm, find the area."
+        }
+      ],
+      "image": "/questions/mathematics/images/2023/theory_q12.jpg",
+      "answer": {
+        "final": {
+          "a": "m = 36°, n = 36°",
+          "b": "96 cm²"
+        },
+        "working": {
+          "a": [
+            "∠SOR = ∠QRO = 54° (alternate angles, QR ∥ OS)",
+            "ΔORQ is isosceles (OQ = OR), so ∠OQR = 54°",
+            "2m + 54° + 54° = 180°",
+            "2m + 108° = 180°",
+            "2m = 72°, m = 36°",
+            "n = 36° (angle at the circumference is half the angle at the centre)"
+          ],
+          "b": [
+            "Let the width = w, so the length = w + 4",
+            "2w + 2(w + 4) = 40",
+            "4w + 8 = 40",
+            "4w = 32, w = 8 cm",
+            "Area = (4 + 8)(8) = 12 × 8 = 96 cm²"
+          ]
+        }
+      },
+      "note": "In the diagram the angle at P is labelled m, but the question calls it n. In the book's answer n = 36°, which equals m."
+    },
+    {
+      "number": 13,
+      "question": "(a) In the diagram, the radius of the sector of circle centre O, is 7 cm and ∠MON is 60°. Find, correct to one decimal place, the area of the shaded portion. [Take π = 22/7] (b) The x and y intercepts of a straight line are −3/4 and 2/7 respectively. Find the equation of the line.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Find, correct to one decimal place, the area of the shaded portion."
+        },
+        {
+          "label": "b",
+          "text": "The x and y intercepts of a straight line are −3/4 and 2/7 respectively. Find the equation of the line."
+        }
+      ],
+      "image": "/questions/mathematics/images/2023/theory_q13a.jpg",
+      "answer": {
+        "final": {
+          "a": "15.1 cm²",
+          "b": "21y − 8x − 6 = 0"
+        },
+        "working": {
+          "a": [
+            "Area of sector ONM = (60/360) × 22/7 × 7² = 25.67 cm²",
+            "From ΔONT: cos 60° = |OT|/7, so |OT| = 7 × cos 60° = 3.5 cm",
+            "sin 60° = |NT|/|ON|, so |NT| = 7 sin 60° = 6.062 cm",
+            "Area of ΔONT = ½ × 3.5 × 6.062 = 10.61 cm²",
+            "Area of shaded portion = area of sector ONM − area of ΔONT = 25.67 − 10.61 = 15.06 cm²",
+            "= 15.1 cm²"
+          ],
+          "b": [
+            "The line passes through (−3/4, 0) and (0, 2/7)",
+            "m = (2/7 − 0)/(0 − (−3/4)) = (2/7)/(3/4) = 8/21",
+            "y = 0 + (8/21)(x + 3/4)",
+            "21y = 8x + 6",
+            "21y − 8x − 6 = 0"
+          ]
+        }
+      },
+      "note": "In the photo the right edge of the question text is cut off by the page edge ('Find' is truncated). I completed it as 'Find, correct to one decimal place, the area of the shaded portion.'"
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "exam": "WASSCE June 2009 General Mathematics 1 – Objective Test",
+  "subject": "General Mathematics",
+  "year": 2009,
+  "type": "objective",
+  "total_questions": 50,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Simplify: (3½ + 4⅓) ÷ (⅚ − ⅔)",
+      "options": {
+        "A": "1¼",
+        "B": "8½",
+        "C": "35",
+        "D": "47"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "47"
+    },
+    {
+      "number": 2,
+      "question": "In a particular year, the exchange rate of Naira (₦) varies directly with the Dollar ($). If ₦1122 is equivalent to $8, find the Naira equivalent of $36.",
+      "options": {
+        "A": "₦8976",
+        "B": "₦5049",
+        "C": "₦140.25",
+        "D": "₦31.17"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "₦5049"
+    },
+    {
+      "number": 3,
+      "question": "If log 2 = x, log 3 = y and log 7 = z, find, in terms of x, y and z, the value of log(28/3).",
+      "options": {
+        "A": "2x + y − z",
+        "B": "2x + z − y",
+        "C": "x + y − 2z",
+        "D": "x + z − y"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "2x + z − y"
+    },
+    {
+      "number": 4,
+      "question": "Arrange the following numbers in descending order of magnitude: 22_three, 34_five, 21_six",
+      "options": {
+        "A": "21_six, 22_three, 34_five",
+        "B": "21_six, 34_five, 22_three",
+        "C": "22_three, 34_five, 21_six",
+        "D": "34_five, 21_six, 22_three"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "34_five, 21_six, 22_three"
+    },
+    {
+      "number": 5,
+      "question": "Find the value to which ₦3000.00 will amount in 5 years at 6% per annum simple interest.",
+      "options": {
+        "A": "₦3,900.00",
+        "B": "₦3,750.00",
+        "C": "₦3,600.00",
+        "D": "₦3,300.00"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "₦3,900.00"
+    },
+    {
+      "number": 6,
+      "question": "Express the square root of 0.000144 in the standard form.",
+      "options": {
+        "A": "1.2 × 10⁻⁴",
+        "B": "1.2 × 10⁻³",
+        "C": "1.2 × 10⁻²",
+        "D": "1.2 × 10⁻¹"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "1.2 × 10⁻²"
+    },
+    {
+      "number": 7,
+      "question": "Two sets are disjoint if",
+      "options": {
+        "A": "they are both empty",
+        "B": "their union is an empty set",
+        "C": "their intersection is an empty set",
+        "D": "one of them is a subset of the other"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "their intersection is an empty set"
+    },
+    {
+      "number": 8,
+      "question": "Solve the following simultaneous equations: 2x + 3y = 7, x + 5y = 0.",
+      "options": {
+        "A": "x = 5, y = −1",
+        "B": "x = 1/5, y = −1",
+        "C": "x = −1/5, y = 1",
+        "D": "x = −5, y = 1"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "x = 5, y = −1"
+    },
+    {
+      "number": 9,
+      "question": "If 3/(2x) − 2/(3x) = 4, solve for x.",
+      "options": {
+        "A": "4/5",
+        "B": "4/13",
+        "C": "5/24",
+        "D": "13/24"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "5/24"
+    },
+    {
+      "number": 10,
+      "question": "The following is the graph of a quadratic function (y = x² − 5x + 4). Use it to answer questions 10 and 11. Find the co-ordinates of point P.",
+      "options": {
+        "A": "(0, 4)",
+        "B": "(4, 0)",
+        "C": "(0, −4)",
+        "D": "(−4, 0)"
+      },
+      "image": "/questions/mathematics/images/2009/obj_q10_11.jpg",
+      "answer": "A",
+      "answer_text": "(0, 4)"
+    },
+    {
+      "number": 11,
+      "question": "Using the same graph as Question 10, find the values of x when y = 0.",
+      "options": {
+        "A": "1, 3",
+        "B": "1, 4",
+        "C": "2, 3",
+        "D": "1, 6"
+      },
+      "image": "/questions/mathematics/images/2009/obj_q10_11.jpg",
+      "answer": "B",
+      "answer_text": "1, 4"
+    },
+    {
+      "number": 12,
+      "question": "Five bottles of Fanta and two packets of biscuits cost Gh¢6.00. Three bottles of Fanta and four packets of biscuits cost Gh¢5.00. Find the cost of a bottle of Fanta.",
+      "options": {
+        "A": "Gh¢0.50",
+        "B": "Gh¢1.00",
+        "C": "Gh¢1.50",
+        "D": "Gh¢5.00"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "Gh¢1.00",
+      "note": "The book's working uses different figures (46 and 45) but ends with the same answer, Gh¢1.00; with 6.00 and 5.00 the answer is also 1.00."
+    },
+    {
+      "number": 13,
+      "question": "If (2x + 3)³ = 125, find the value of x.",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "1"
+    },
+    {
+      "number": 14,
+      "question": "Factorize x² − 2x − 3xy + 6y completely.",
+      "options": {
+        "A": "(x − 2)(3x − y)",
+        "B": "(x − 3y)(x − 2)",
+        "C": "(x − 2)(x + 3y)",
+        "D": "(3x + y)(x − 2)"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "(x − 3y)(x − 2)"
+    },
+    {
+      "number": 15,
+      "question": "Which of the following illustrates the solution of (3x + 4)/2 < x + 3?",
+      "options": {
+        "A": "Diagram A",
+        "B": "Diagram B",
+        "C": "Diagram C",
+        "D": "Diagram D"
+      },
+      "image": "/questions/mathematics/images/2009/obj_q15.jpg",
+      "answer": "D",
+      "answer_text": "Diagram D"
+    },
+    {
+      "number": 16,
+      "question": "The diameter of a bicycle wheel is 42 cm. If the wheel makes 16 complete revolutions, what will be the total distance covered by the wheel? [Take π = 22/7]",
+      "options": {
+        "A": "672 cm",
+        "B": "1056 cm",
+        "C": "2112 cm",
+        "D": "4224 cm"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "2112 cm"
+    },
+    {
+      "number": 17,
+      "question": "PQRS is a trapezium. QR ∥ PS, |PQ| = 5 cm, |QR| = 6 cm, ∠QPS = 42°. Use the information to answer questions 17 and 18. Calculate the perpendicular distance between the parallel sides.",
+      "options": {
+        "A": "3.35 cm",
+        "B": "3.72 cm",
+        "C": "4.50 cm",
+        "D": "4.62 cm"
+      },
+      "image": "/questions/mathematics/images/2009/obj_q17_18.jpg",
+      "answer": "A",
+      "answer_text": "3.35 cm",
+      "note": "The book prints '|PS| = 42°'; the diagram shows 42° at P, so it is read as ∠QPS = 42°."
+    },
+    {
+      "number": 18,
+      "question": "Using the same trapezium PQRS as Question 17 (|PS| = 10 cm), calculate, correct to the nearest cm², the area of the trapezium.",
+      "options": {
+        "A": "27 cm²",
+        "B": "30 cm²",
+        "C": "36 cm²",
+        "D": "37 cm²"
+      },
+      "image": "/questions/mathematics/images/2009/obj_q17_18.jpg",
+      "answer": "A",
+      "answer_text": "27 cm²"
+    },
+    {
+      "number": 19,
+      "question": "In the diagram, |TP| = 12 cm and it is 6 cm from O, the centre. Calculate ∠TOP.",
+      "options": {
+        "A": "120°",
+        "B": "90°",
+        "C": "60°",
+        "D": "45°"
+      },
+      "image": "/questions/mathematics/images/2009/obj_q19.jpg",
+      "answer": "B",
+      "answer_text": "90°"
+    },
+    {
+      "number": 20,
+      "question": "The interior angles of a pentagon are (2x + 5)°, (x + 20)°, x°, (3x − 20)° and (x + 15)°. Find the value of x.",
+      "options": {
+        "A": "80°",
+        "B": "70°",
+        "C": "65°",
+        "D": "40°"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "65°"
+    },
+    {
+      "number": 21,
+      "question": "In the diagram, IG is parallel to JE, ∠JEF = 120° and ∠FHG = 130°. Find the angle marked t.",
+      "options": {
+        "A": "40°",
+        "B": "70°",
+        "C": "80°",
+        "D": "100°"
+      },
+      "image": "/questions/mathematics/images/2009/obj_q21.jpg",
+      "answer": "B",
+      "answer_text": "70°"
+    },
+    {
+      "number": 22,
+      "question": "If M and N are two fixed points in a plane, find the locus L = {P : |PM| = |PN|}.",
+      "options": {
+        "A": "A line equal to MN",
+        "B": "A line parallel to MN",
+        "C": "Perpendicular bisector of MN",
+        "D": "A circle centre P, radius MN"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "Perpendicular bisector of MN"
+    },
+    {
+      "number": 23,
+      "question": "Find the value of x in the diagram.",
+      "options": {
+        "A": "50°",
+        "B": "30°",
+        "C": "22°",
+        "D": "17°"
+      },
+      "image": "/questions/mathematics/images/2009/obj_q23.jpg",
+      "answer": "D",
+      "answer_text": "17°"
+    },
+    {
+      "number": 24,
+      "question": "In the diagram, |SQ| = 4 cm, |PT| = 7 cm, |TR| = 5 cm and ST ∥ QR. If |SP| = x cm, find the value of x.",
+      "options": {
+        "A": "5.6",
+        "B": "6.5",
+        "C": "6.6",
+        "D": "6.8"
+      },
+      "image": "/questions/mathematics/images/2009/obj_q24.jpg",
+      "answer": "A",
+      "answer_text": "5.6"
+    },
+    {
+      "number": 25,
+      "question": "Given that sin 60° = √3/2 and cos 60° = 1/2, evaluate (1 − sin 60°)/(1 + cos 60°).",
+      "options": {
+        "A": "(2 + √3)/3",
+        "B": "(1 − √3)/3",
+        "C": "(1 + √3)/3",
+        "D": "(2 − √3)/3"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "(2 − √3)/3"
+    },
+    {
+      "number": 26,
+      "question": "Use the diagram to find the bearing of X from Y.",
+      "options": {
+        "A": "300°",
+        "B": "240°",
+        "C": "120°",
+        "D": "60°"
+      },
+      "image": "/questions/mathematics/images/2009/obj_q26_27.jpg",
+      "answer": "B",
+      "answer_text": "240°"
+    },
+    {
+      "number": 27,
+      "question": "Using the same diagram as Question 26, if |XY| = 50 m, how far east of X is Y?",
+      "options": {
+        "A": "25.5 m",
+        "B": "40.6 m",
+        "C": "40.8 m",
+        "D": "43.3 m"
+      },
+      "image": "/questions/mathematics/images/2009/obj_q26_27.jpg",
+      "answer": "D",
+      "answer_text": "43.3 m"
+    },
+    {
+      "number": 28,
+      "question": "In an examination, Kofi scored x% in Physics, 50% in Chemistry and 70% in Biology. If his mean score for the three subjects was 55%, find x.",
+      "options": {
+        "A": "40",
+        "B": "45",
+        "C": "55",
+        "D": "60"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "45"
+    },
+    {
+      "number": 29,
+      "question": "What is the median of the following scores: 22, 41, 35, 63, 82, 74?",
+      "options": {
+        "A": "82",
+        "B": "52",
+        "C": "49",
+        "D": "22"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "52"
+    },
+    {
+      "number": 30,
+      "question": "Express 2.7864 × 10⁻³ to two significant figures.",
+      "options": {
+        "A": "0.28",
+        "B": "0.27",
+        "C": "0.0028",
+        "D": "0.0027"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "0.0028"
+    },
+    {
+      "number": 31,
+      "question": "If 9^(2x) = ⅓(27^x), find x.",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "−1",
+        "D": "−2"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "−1"
+    },
+    {
+      "number": 32,
+      "question": "If 85% of x is ₦3230, what is the value of x?",
+      "options": {
+        "A": "₦2745.50",
+        "B": "₦3714.50",
+        "C": "₦3800.00",
+        "D": "₦4845.00"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "₦3800.00"
+    },
+    {
+      "number": 33,
+      "question": "The capacity of a water tank is 1,800 litres. If the tank is in the form of a cuboid with base 600 cm by 150 cm, find the height of the tank.",
+      "options": {
+        "A": "2 cm",
+        "B": "20 cm",
+        "C": "200 cm",
+        "D": "2000 cm"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "20 cm"
+    },
+    {
+      "number": 34,
+      "question": "An arc of a circle subtends an angle of 60° at the centre. If the radius of the circle is 3 cm, find, in terms of π, the length of the arc.",
+      "options": {
+        "A": "π cm",
+        "B": "2π cm",
+        "C": "3π cm",
+        "D": "6π cm"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "π cm"
+    },
+    {
+      "number": 35,
+      "question": "Solve: (2x + 1)/6 − (3x − 1)/4 = 0.",
+      "options": {
+        "A": "1",
+        "B": "1/5",
+        "C": "−1/5",
+        "D": "−1"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "1"
+    },
+    {
+      "number": 36,
+      "question": "If x is a positive integer, list the values of x which satisfy the equations 3x − 4 < 6 and x − 1 > 0.",
+      "options": {
+        "A": "{1, 2, 3}",
+        "B": "{2, 3}",
+        "C": "{2, 3, 4}",
+        "D": "{2, 3, 4, 5}"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "{2, 3}"
+    },
+    {
+      "number": 37,
+      "question": "If c and k are the roots of 6 − x − x² = 0, find c + k.",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "−1",
+        "D": "−3"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "−1"
+    },
+    {
+      "number": 38,
+      "question": "In the diagram, angle 200° is subtended at the centre of the circle. Find the value of x.",
+      "options": {
+        "A": "30°",
+        "B": "50°",
+        "C": "80°",
+        "D": "100°"
+      },
+      "image": "/questions/mathematics/images/2009/obj_q38.jpg",
+      "answer": "B",
+      "answer_text": "50°"
+    },
+    {
+      "number": 39,
+      "question": "Each of the interior angles of a regular polygon is 140°. Calculate the sum of all the interior angles of the polygon.",
+      "options": {
+        "A": "1080°",
+        "B": "1260°",
+        "C": "1800°",
+        "D": "2160°"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "1260°"
+    },
+    {
+      "number": 40,
+      "question": "A bucket holds 10 litres of water. How many buckets of water will fill a reservoir of size 8 m × 7 m × 5 m? (1 litre = 1000 cm³)",
+      "options": {
+        "A": "28",
+        "B": "280",
+        "C": "2800",
+        "D": "28000"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "28000"
+    },
+    {
+      "number": 41,
+      "question": "A box contains black, white and red identical balls. The probability of picking a black ball at random from the box is 3/10 and the probability of picking a white ball at random is 2/5. If there are 30 balls in the box, how many of them are red?",
+      "options": {
+        "A": "3",
+        "B": "7",
+        "C": "9",
+        "D": "12"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "9"
+    },
+    {
+      "number": 42,
+      "question": "The pie chart shows the distribution of 4320 students who graduated from four Departments in a University. How many students graduated from the Science Department?",
+      "options": {
+        "A": "840",
+        "B": "864",
+        "C": "920",
+        "D": "960"
+      },
+      "image": "/questions/mathematics/images/2009/obj_q42_43.jpg",
+      "answer": "B",
+      "answer_text": "864"
+    },
+    {
+      "number": 43,
+      "question": "Using the same pie chart as Question 42, if a student is picked at random from the four Departments, what is the probability that he is not from the Education Department?",
+      "options": {
+        "A": "3/10",
+        "B": "2/9",
+        "C": "5/18",
+        "D": "7/10"
+      },
+      "image": "/questions/mathematics/images/2009/obj_q42_43.jpg",
+      "answer": "D",
+      "answer_text": "7/10",
+      "book_key": "A",
+      "note": "Printed key says A (3/10), but the working only finds P(Education) = 108/360 = 3/10. The question asks for NOT from Education, which is 1 − 3/10 = 7/10 (option D)."
+    },
+    {
+      "number": 44,
+      "question": "Simplify: ½√32 − √18 + √2",
+      "options": {
+        "A": "0",
+        "B": "√2",
+        "C": "2√2",
+        "D": "4√2"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "0"
+    },
+    {
+      "number": 45,
+      "question": "From the diagram, which of the following statements is/are correct? I. XQ is a radius of a circle centre Q. II. |XQ| = |QY|. III. |QX| = |XY|.",
+      "options": {
+        "A": "I only",
+        "B": "I and II only",
+        "C": "II and III only",
+        "D": "I, II and III"
+      },
+      "image": "/questions/mathematics/images/2009/obj_q45.jpg",
+      "answer": "B",
+      "answer_text": "I and II only"
+    },
+    {
+      "number": 46,
+      "question": "Find the value of x in the diagram.",
+      "options": {
+        "A": "50°",
+        "B": "60°",
+        "C": "70°",
+        "D": "80°"
+      },
+      "image": "/questions/mathematics/images/2009/obj_q46_47.jpg",
+      "answer": "C",
+      "answer_text": "70°"
+    },
+    {
+      "number": 47,
+      "question": "The angles of a triangle are (x + 10)°, (2x − 40)° and (3x − 90)°. Which of the following accurately describes the triangle?",
+      "options": {
+        "A": "It is a scalene triangle",
+        "B": "It is a right angled isosceles triangle",
+        "C": "It is an equilateral triangle",
+        "D": "It is an isosceles triangle but not right angled"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "It is an equilateral triangle"
+    },
+    {
+      "number": 48,
+      "question": "Which shaded region in the following diagrams represents (P ∪ Q) ∩ R?",
+      "options": {
+        "A": "Diagram A",
+        "B": "Diagram B",
+        "C": "Diagram C",
+        "D": "Diagram D"
+      },
+      "image": "/questions/mathematics/images/2009/obj_q48.jpg",
+      "answer": "C",
+      "answer_text": "Diagram C"
+    },
+    {
+      "number": 49,
+      "question": "Simplify: (x − 3y)² − (x + 3y)²",
+      "options": {
+        "A": "2(x + 3y)",
+        "B": "2(x − 3y)",
+        "C": "−12xy",
+        "D": "6xy"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "−12xy"
+    },
+    {
+      "number": 50,
+      "question": "Find the quadratic equation whose roots are −½ and 3.",
+      "options": {
+        "A": "2x² − 2x + 3 = 0",
+        "B": "2x² − 2x − 3 = 0",
+        "C": "2x² − 5x + 3 = 0",
+        "D": "2x² − 5x − 3 = 0"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "2x² − 5x − 3 = 0"
+    }
+  ]
+}

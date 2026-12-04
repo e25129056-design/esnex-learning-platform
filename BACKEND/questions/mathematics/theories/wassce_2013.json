@@ -1,0 +1,583 @@
+{
+  "exam": "WASSCE June 2013 General Mathematics 2 – Theory Questions",
+  "subject": "General Mathematics",
+  "year": 2013,
+  "type": "theory",
+  "instructions": "Part I: answer all five questions. Part II: answer five questions only.",
+  "total_questions": 13,
+  "questions": [
+    {
+      "number": 1,
+      "section": "Part I",
+      "question": "(a) Simplify, without using tables or calculator: ¾(3⅜ + 1⅝)/(2⅛ − 1½). (b) Given that log₁₀2 = 0.3010 and log₁₀3 = 0.4771, evaluate correct to 2 significant figures and without using tables or calculator, log₁₀1.125.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Simplify, without using tables or calculator: ¾(3⅜ + 1⅝)/(2⅛ − 1½)."
+        },
+        {
+          "label": "b",
+          "text": "Given that log₁₀2 = 0.3010 and log₁₀3 = 0.4771, evaluate correct to 2 significant figures and without using tables or calculator, log₁₀1.125."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "6",
+          "b": "0.051 (0.0512)"
+        },
+        "working": {
+          "a": [
+            "Numerator: ¾(27/8 + 13/8) = ¾ × 40/8 = 15/4",
+            "Denominator: 17/8 − 12/8 = 5/8",
+            "(15/4) ÷ (5/8) = 15/4 × 8/5 = 6"
+          ],
+          "b": [
+            "1.125 = 1125/1000 = 9/8",
+            "log₁₀(9/8) = log₁₀9 − log₁₀8 = 2 log₁₀3 − 3 log₁₀2",
+            "= 2(0.4771) − 3(0.3010) = 0.9542 − 0.9030 = 0.0512",
+            "= 0.051 (2 s.f.)"
+          ]
+        }
+      },
+      "note": "The exact form of the expression in 1(a) is hard to read in the photo; it is reconstructed from the book's working."
+    },
+    {
+      "number": 2,
+      "section": "Part I",
+      "question": "(a) Salem, Sunday and Shaka shared a sum of ₦1,100.00. For every ₦2.00 that Salem gets, Sunday gets 50 kobo and for every ₦4.00 Sunday gets, Shaka gets ₦2.00. Find Shaka's share. (b) Solve: 7x + 4 < ½(4x + 3).",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Salem, Sunday and Shaka shared a sum of ₦1,100.00. For every ₦2.00 that Salem gets, Sunday gets 50 kobo and for every ₦4.00 Sunday gets, Shaka gets ₦2.00. Find Shaka's share."
+        },
+        {
+          "label": "b",
+          "text": "Solve: 7x + 4 < ½(4x + 3)."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "₦100",
+          "b": "x < −½"
+        },
+        "working": {
+          "a": [
+            "When Salem gets ₦2 (200k), Sunday gets 50k, so Salem : Sunday = 4 : 1",
+            "When Sunday gets ₦4 (400k), Shaka gets ₦2 (200k), so Sunday : Shaka = 2 : 1",
+            "Salem : Sunday : Shaka = 8 : 2 : 1",
+            "Shaka's share = 1/11 × ₦1,100 = ₦100"
+          ],
+          "b": [
+            "7x + 4 < 2x + 3/2",
+            "7x − 2x < 3/2 − 4",
+            "5x < −5/2",
+            "x < −5/2 × 1/5 = −½"
+          ]
+        }
+      }
+    },
+    {
+      "number": 3,
+      "section": "Part I",
+      "question": "(a) The present ages of a father and his son are in the ratio 10 : 3. If the son is 15 years old now, in how many years will the ratio of their ages be 2 : 1? (b) The arithmetic mean of x, y and z is 6 while that of x, y, z, t, u, v and w is 9. Calculate the arithmetic mean of t, u, v and w.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "The present ages of a father and his son are in the ratio 10 : 3. If the son is 15 years old now, in how many years will the ratio of their ages be 2 : 1?"
+        },
+        {
+          "label": "b",
+          "text": "The arithmetic mean of x, y and z is 6 while that of x, y, z, t, u, v and w is 9. Calculate the arithmetic mean of t, u, v and w."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "20 years",
+          "b": "11.25"
+        },
+        "working": {
+          "a": [
+            "Father's age = 10/3 × 15 = 50 years",
+            "In y years: (50 + y)/(15 + y) = 2/1",
+            "50 + y = 30 + 2y, so y = 20 years"
+          ],
+          "b": [
+            "x + y + z = 18 ..... (1)",
+            "(x + y + z + t + u + v + w)/7 = 9, so the total = 63",
+            "t + u + v + w = 63 − 18 = 45",
+            "Mean = 45/4 = 11.25"
+          ]
+        }
+      }
+    },
+    {
+      "number": 4,
+      "section": "Part I",
+      "question": "The area of a circle is 154 cm². It is divided into three sectors such that two of the sectors are equal in size and the third sector is three times the size of the other two put together. Calculate the perimeter of the third sector. [Take π = 22/7]",
+      "parts": [
+        {
+          "label": "",
+          "text": "The area of a circle is 154 cm². It is divided into three sectors such that two of the sectors are equal in size and the third sector is three times the size of the other two put together. Calculate the perimeter of the third sector. [Take π = 22/7]"
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "": "47 cm"
+        },
+        "working": {
+          "": [
+            "154 = πr², so r² = 154 × 7/22 = 49 and r = 7 cm",
+            "Let each of the two equal sectors be x°: 8x° = 360°, so x = 45°",
+            "The third sector = 3(45° + 45°) = 270°",
+            "Arc length = (270/360) × 2 × (22/7) × 7 = 33 cm",
+            "Perimeter of sector = 2r + arc = 14 + 33 = 47 cm"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2013/theory_q4_solution.jpg"
+    },
+    {
+      "number": 5,
+      "section": "Part I",
+      "question": "A boy 1.2 m tall, stands 6 m away from the foot of a vertical lamp pole 4.2 m long. If the lamp is at the tip of the pole, (a) represent this information in a diagram; (b) calculate the: (i) length of the shadow cast by the boy; (ii) angle of elevation of the lamp from the tip of the shadow, correct to the nearest degree.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "represent this information in a diagram;"
+        },
+        {
+          "label": "b(i)",
+          "text": "length of the shadow cast by the boy;"
+        },
+        {
+          "label": "b(ii)",
+          "text": "angle of elevation of the lamp from the tip of the shadow, correct to the nearest degree."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "See the solution diagram",
+          "b(i)": "2.4 m",
+          "b(ii)": "27°"
+        },
+        "working": {
+          "b(i)": [
+            "Let the shadow be x: tan θ = 4.2/(6 + x) = 1.2/x",
+            "4.2x = 1.2(6 + x)",
+            "4.2x − 1.2x = 7.2, so 3.0x = 7.2",
+            "x = 2.4 m"
+          ],
+          "b(ii)": [
+            "tan θ = 1.2/x = 1.2/2.4 = 0.5",
+            "θ = tan⁻¹ 0.5 = 26.6° ≈ 27°"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2013/theory_q5_solution.jpg"
+    },
+    {
+      "number": 6,
+      "section": "Part II",
+      "question": "(a) Two positive whole numbers P and q are such that P is greater than q and their sum is equal to three times their difference. (i) Express P in terms of q. (ii) Hence, evaluate (p² + q²)/(pq). (b) A man sold 100 articles at 25 for ₦66.00 and made a gain of 32%. Calculate his gain or loss percent if he sold them at 20 for ₦50.00.",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "Express P in terms of q."
+        },
+        {
+          "label": "a(ii)",
+          "text": "Hence, evaluate (p² + q²)/(pq)."
+        },
+        {
+          "label": "b",
+          "text": "A man sold 100 articles at 25 for ₦66.00 and made a gain of 32%. Calculate his gain or loss percent if he sold them at 20 for ₦50.00."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a(i)": "p = 2q",
+          "a(ii)": "5/2 (2½)",
+          "b": "25% gain"
+        },
+        "working": {
+          "a(i)": [
+            "p + q = 3(p − q)",
+            "p + q = 3p − 3q, so 4q = 2p",
+            "p = 2q"
+          ],
+          "a(ii)": [
+            "(p² + q²)/(pq) = (4q² + q²)/(2q × q) = 5q²/2q² = 5/2"
+          ],
+          "b": [
+            "Selling price (first case) = 100/25 × ₦66.00 = ₦264.00",
+            "32% gain: (264 − cp)/cp = 32/100, so 26400 − 100cp = 32cp, cp = ₦200",
+            "Selling price (second case) = 100/20 × ₦50.00 = ₦250",
+            "Gain % = (50/200) × 100 = 25%"
+          ]
+        }
+      }
+    },
+    {
+      "number": 7,
+      "section": "Part II",
+      "question": "(a) Copy and complete the table of values for the relation y = 3x² − 5x − 7 (x = −3 to 4). (b) Using scales of 2 cm to 1 unit on the x-axis and 2 cm to 5 units on the y-axis, draw the graph of y = 3x² − 5x − 7 for −3 ≤ x ≤ 4. (c) From your graph: (i) find the roots of the equation 3x² − 5x − 7 = 0; (ii) estimate the minimum value of y; (iii) calculate the gradient of the curve at the point x = 2.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Copy and complete the table of values for the relation y = 3x² − 5x − 7 (x = −3 to 4)."
+        },
+        {
+          "label": "b",
+          "text": "Using scales of 2 cm to 1 unit on the x-axis and 2 cm to 5 units on the y-axis, draw the graph of y = 3x² − 5x − 7 for −3 ≤ x ≤ 4."
+        },
+        {
+          "label": "c(i)",
+          "text": "find the roots of the equation 3x² − 5x − 7 = 0;"
+        },
+        {
+          "label": "c(ii)",
+          "text": "estimate the minimum value of y;"
+        },
+        {
+          "label": "c(iii)",
+          "text": "calculate the gradient of the curve at the point x = 2."
+        }
+      ],
+      "table": {
+        "x": [
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "y": [
+          "35",
+          "",
+          "",
+          "-7",
+          "-9",
+          "",
+          "5",
+          ""
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "y = 35, 15, 1, −7, −9, −5, 5, 21",
+          "b": "Graph of y = 3x² − 5x − 7 (see solution image)",
+          "c(i)": "x = −0.9 or x = 2.6",
+          "c(ii)": "y ≈ −9.2",
+          "c(iii)": "≈ 6.9"
+        },
+        "working": {
+          "a": [
+            "x = −3: 27 + 15 − 7 = 35",
+            "x = −2: 12 + 10 − 7 = 15",
+            "x = −1: 3 + 5 − 7 = 1",
+            "x = 2: 12 − 10 − 7 = −5",
+            "x = 3: 27 − 15 − 7 = 5",
+            "x = 4: 48 − 20 − 7 = 21"
+          ],
+          "c(i)": [
+            "The roots are where the graph cuts the x-axis: x = −0.9 and x = 2.6"
+          ],
+          "c(ii)": [
+            "Minimum value of y = −9.21 (read from the graph)"
+          ],
+          "c(iii)": [
+            "Gradient at x = 2 = (y₂ − y₁)/(x₂ − x₁) from the tangent drawn at x = 2",
+            "= (4 − (−8.5))/(3.3 − 1.5) = 12.5/1.8 = 6.9"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2013/theory_q7_solution.jpg",
+      "note": "The book prints the minimum value as '9.21'; since the curve's minimum is below the x-axis it is −9.21."
+    },
+    {
+      "number": 8,
+      "section": "Part II",
+      "question": "(a) If (3 − x), 6, (7 − 5x) are consecutive terms of a geometric progression (G.P) with constant ratio r > 0, find the: (i) values of x; (ii) constant ratio. (b) In the diagram, |AB| = 3 cm, |BC| = 4 cm, |CD| = 6 cm and |DA| = 7 cm. Calculate ∠ADC, correct to the nearest degree.",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "values of x;"
+        },
+        {
+          "label": "a(ii)",
+          "text": "constant ratio."
+        },
+        {
+          "label": "b",
+          "text": "In the diagram, |AB| = 3 cm, |BC| = 4 cm, |CD| = 6 cm and |DA| = 7 cm. Calculate ∠ADC, correct to the nearest degree."
+        }
+      ],
+      "image": "/questions/mathematics/images/2013/theory_q8b.jpg",
+      "answer": {
+        "final": {
+          "a(i)": "x = 5 or x = −3/5",
+          "a(ii)": "r = 5/3",
+          "b": "44°"
+        },
+        "working": {
+          "a(i)": [
+            "6/(3 − x) = (7 − 5x)/6",
+            "36 = (3 − x)(7 − 5x) = 21 − 22x + 5x²",
+            "5x² − 22x − 15 = 0",
+            "x = (22 ± √(484 + 300))/10 = (22 ± 28)/10",
+            "x = 5 or x = −3/5"
+          ],
+          "a(ii)": [
+            "r = 6/(3 − x); with x = 5, r = −3 (rejected since r > 0)",
+            "With x = −3/5: r = 6/(3 + 3/5) = 6/(18/5) = 5/3"
+          ],
+          "b": [
+            "In ΔABC (right angle at B): |AC|² = 3² + 4² = 25, so |AC| = 5 cm",
+            "In ΔACD: cos D = (6² + 7² − 5²)/(2 × 6 × 7) = 60/84 = 0.714",
+            "∠ADC = cos⁻¹ 0.714 = 44.4° ≈ 44°"
+          ]
+        }
+      }
+    },
+    {
+      "number": 9,
+      "section": "Part II",
+      "question": "(a) Using ruler and a pair of compasses only, construct: (i) a trapezium WXYZ such that |WX| = 10.2 cm, |XY| = 5.6 cm, |YZ| = 5.8 cm, ∠WXY = 60° and WX is parallel to YZ; (ii) a perpendicular from Z to meet WX at N. (b) Measure: (i) |WZ|; (ii) |ZN|.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Using ruler and a pair of compasses only, construct: (i) a trapezium WXYZ such that |WX| = 10.2 cm, |XY| = 5.6 cm, |YZ| = 5.8 cm, ∠WXY = 60° and WX is parallel to YZ; (ii) a perpendicular from Z to meet WX at N."
+        },
+        {
+          "label": "b(i)",
+          "text": "|WZ|;"
+        },
+        {
+          "label": "b(ii)",
+          "text": "|ZN|."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "See the construction in the solution image",
+          "b(i)": "|WZ| = 5.25 cm",
+          "b(ii)": "|ZN| = 4.86 cm"
+        },
+        "working": {
+          "a": [
+            "Draw |WX| = 10.2 cm",
+            "Construct 60° at X and mark |XY| = 5.6 cm",
+            "Draw a line through Y parallel to WX and mark |YZ| = 5.8 cm",
+            "Join W to Z; drop the perpendicular from Z to meet WX at N"
+          ],
+          "b(i)": [
+            "By measurement |WZ| = 5.25 cm"
+          ],
+          "b(ii)": [
+            "By measurement |ZN| = 4.86 cm"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2013/theory_q9_solution.jpg"
+    },
+    {
+      "number": 10,
+      "section": "Part II",
+      "question": "(a) A segment of a circle is cut off from a rectangular board as shown in the diagram. If the radius of the circle is 1½ times the length of the chord, calculate, correct to 2 decimal places, the perimeter of the remaining portion. [Take π = 22/7] (b) Evaluate without using calculators or tables, (3/√3)(2/√3 − √12/6).",
+      "parts": [
+        {
+          "label": "a",
+          "text": "A segment of a circle is cut off from a rectangular board as shown in the diagram. If the radius of the circle is 1½ times the length of the chord, calculate, correct to 2 decimal places, the perimeter of the remaining portion. [Take π = 22/7]"
+        },
+        {
+          "label": "b",
+          "text": "Evaluate without using calculators or tables, (3/√3)(2/√3 − √12/6)."
+        }
+      ],
+      "image": "/questions/mathematics/images/2013/theory_q10a.jpg",
+      "answer": {
+        "final": {
+          "a": "68.26 cm",
+          "b": "1"
+        },
+        "working": {
+          "a": [
+            "Length of the chord = 22 − (5 + 3) = 14 cm",
+            "Radius = 3/2 × 14 = 21 cm",
+            "Chord AB = 2r sin(θ/2): 14 = 42 sin(θ/2), sin(θ/2) = 0.3333",
+            "θ/2 = 19.451°, so θ = 38.90°",
+            "Length of the arc = (38.90/360) × 2 × (22/7) × 21 = 14.263 cm",
+            "Perimeter of the remaining portion = 22 + 12 + 3 + 14.263 + 5 + 12 = 68.263 cm = 68.26 cm"
+          ],
+          "b": [
+            "2/√3 − √12/6 = 2/√3 − 2√3/6 = 2/√3 − 1/√3 = 1/√3",
+            "(3/√3) × (1/√3) = 3/3 = 1"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2013/theory_q10a_solution.jpg",
+      "note": "In 10(b) the minus sign printed before the 2 is not part of the book's working; its working is (3/√3)(2/√3 − √12/6) = 1. The book writes the perimeter as 22 + 12 + 12 + 8 + 14.263; the straight edges of the board total 22 + 12 + 3 + 5 + 12 = 54, which gives the same result."
+    },
+    {
+      "number": 11,
+      "section": "Part II",
+      "question": "The frequency distribution table shows the marks obtained by 100 students in a Mathematics test (Marks (%) 1−10 to 91−100; Frequency 2, 3, 5, 13, 19, 31, 13, 9, 4, 1). (a) Draw a cumulative curve for the distribution. (b) Use the graph to find the: (i) 60th percentile; (ii) probability that a student passed the test if the pass mark was fixed at 35%.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Draw a cumulative curve for the distribution."
+        },
+        {
+          "label": "b(i)",
+          "text": "60th percentile;"
+        },
+        {
+          "label": "b(ii)",
+          "text": "probability that a student passed the test if the pass mark was fixed at 35%."
+        }
+      ],
+      "table": {
+        "Marks (%)": [
+          "1−10",
+          "11−20",
+          "21−30",
+          "31−40",
+          "41−50",
+          "51−60",
+          "61−70",
+          "71−80",
+          "81−90",
+          "91−100"
+        ],
+        "Frequency": [
+          2,
+          3,
+          5,
+          13,
+          19,
+          31,
+          13,
+          9,
+          4,
+          1
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "Cumulative frequency curve (see solution image)",
+          "b(i)": "56.5",
+          "b(ii)": "0.87"
+        },
+        "working": {
+          "a": [
+            "Class boundaries and cumulative frequencies: 0.5−10.5: 2; 10.5−20.5: 5; 20.5−30.5: 10; 30.5−40.5: 23; 40.5−50.5: 42; 50.5−60.5: 73; 60.5−70.5: 86; 70.5−80.5: 95; 80.5−90.5: 99; 90.5−100.5: 100",
+            "Plot cumulative frequency against the upper class boundaries"
+          ],
+          "b(i)": [
+            "The 60th percentile is where the line from the cumulative frequency of 60 touches the curve, i.e. 56.5"
+          ],
+          "b(ii)": [
+            "If the pass mark is 35%, the cumulative frequency is 13 (class mark 31 − 40)",
+            "Number who passed = 100 − 13 = 87",
+            "Probability = 87/100 = 0.87"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2013/theory_q11_solution.jpg",
+      "note": "The book's cumulative frequency table gives 13 at the 30.5 boundary in the working text, while its table shows 10 at 30.5 and 23 at 40.5; the book's own answer of 0.87 is kept."
+    },
+    {
+      "number": 12,
+      "section": "Part II",
+      "question": "An aeroplane flies due north from a town T on the equator at a speed of 950 km per hour for 4 hours to another town P. It then flies eastwards to town Q on longitude 65°E. If the longitude of T is 15°E: (a) represent this information in a diagram; (b) calculate the: (i) latitude of P, correct to the nearest degree; (ii) distance between P and Q, correct to 4 significant figures. [Take π = 22/7, radius of the earth = 6400 km]",
+      "parts": [
+        {
+          "label": "a",
+          "text": "represent this information in a diagram;"
+        },
+        {
+          "label": "b(i)",
+          "text": "latitude of P, correct to the nearest degree;"
+        },
+        {
+          "label": "b(ii)",
+          "text": "distance between P and Q, correct to 4 significant figures."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "See the solution diagram",
+          "b(i)": "34°N",
+          "b(ii)": "4632 km"
+        },
+        "working": {
+          "b(i)": [
+            "Distance = speed × time = 950 × 4 = 3800 km",
+            "d = (θ/360) × 2πr: 3800 = (θ/360) × 2 × (22/7) × 6400",
+            "θ = (2520 × 3800)/281600 = 34.01°",
+            "Latitude of P = 34°N"
+          ],
+          "b(ii)": [
+            "Longitude difference = 65° − 15° = 50°",
+            "d = (θ/360) × 2πR cos 34.01° = (50/360) × 2 × (22/7) × 6400 × cos 34.01°",
+            "= 4631.53 ≈ 4632 km"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2013/theory_q12_solution.jpg"
+    },
+    {
+      "number": 13,
+      "section": "Part II",
+      "question": "When one end of a ladder, LM, is placed against a vertical wall at a point 5 metres above the ground, the ladder makes an angle of 37° with the horizontal ground. (a) Represent this information in a diagram. (b) Calculate, correct to 3 significant figures, the length of the ladder. (c) If the foot of the ladder is pushed towards the wall by 2 metres, calculate, correct to the nearest degree, the angle which the ladder now makes with the ground.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Represent this information in a diagram."
+        },
+        {
+          "label": "b",
+          "text": "Calculate, correct to 3 significant figures, the length of the ladder."
+        },
+        {
+          "label": "c",
+          "text": "If the foot of the ladder is pushed towards the wall by 2 metres, calculate, correct to the nearest degree, the angle which the ladder now makes with the ground."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "See the solution diagram",
+          "b": "8.31 m",
+          "c": "56°"
+        },
+        "working": {
+          "b": [
+            "sin 37° = 5/|LM|",
+            "|LM| = 5/sin 37° = 5/0.6018 = 8.308 ≈ 8.31 m"
+          ],
+          "c": [
+            "cos 37° = |AM|/|LM|, so |AM| = 8.308 × cos 37° = 8.308 × 0.7986 = 6.6348 m",
+            "New |AM| = 6.6348 − 2 = 4.6348 m",
+            "cos y = 4.6348/8.308 = 0.5579",
+            "y = cos⁻¹ 0.5579 = 56.08° ≈ 56°"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2013/theory_q13_solution.jpg"
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "year": 2020,
+  "status": "complete",
+  "notes": [
+    "Theory Q5 (and any Part II questions) and Practical Q3 are not in the photos."
+  ],
+  "practical_set": [
+    {
+      "number": 1,
+      "paper": "Paper 3 Practical",
+      "part": "I (for all candidates)",
+      "topic": "Food tests and fungi",
+      "intro": "Study specimens A, C and D and answer questions 1(a) to 1(f).",
+      "specimens": {
+        "A": "Clayey soil",
+        "B": "A solution of egg albumen",
+        "C": "Freshly plucked mushroom",
+        "D": "Giant land snail",
+        "E": "Transverse section of ripe pawpaw fruit",
+        "F": "Transverse section of ripe tomato fruit",
+        "G": "Fresh pod of cowpea plant",
+        "H": "Complete, green pod of pride of Barbados plant",
+        "P": "Potassium permanganate solution",
+        "Q": "Granulated sugar",
+        "R": "5-day old boiled egg/rotten egg with shell intact",
+        "S": "Lime/lemon juice"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "Place two drops of specimen B on a white tile and add two drops of iodine solution. Complete the table with the test, observation and inference.",
+              "answer": {
+                "test": "Two drops of iodine solution was added to two drops of specimen B on a white tile",
+                "observation": "Brown/yellow colour remains unchanged/no visible reaction",
+                "inference": "Starch absent"
+              }
+            },
+            {
+              "label": "(ii)",
+              "question": "Put 5ml of specimen B into a test tube and add 2ml of sodium hydroxide solution followed by three drops of copper (II) tetraoxosulphate (VI) solution and shake. Complete the table with the test, observation and inference.",
+              "answer": {
+                "test": "5 ml of specimen B was put into a test tube + 2 ml of sodium hydroxide solution + 3 drops of copper(II) tetraoxosulphate(VI) solution and then shaken",
+                "observation": "Violet or purple colour was formed",
+                "inference": "Protein present"
+              }
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "Give the name of each of the tests in 1(a)(i) and 1(a)(ii).",
+          "answer": {
+            "(i)": "Iodine test/Test for starch",
+            "(ii)": "Biuret test/Test for protein"
+          }
+        },
+        {
+          "label": "(c)",
+          "question": "State two ways by which specimen C is of economic importance.",
+          "answer": [
+            "It is used as food/source of food",
+            "It facilitates decay",
+            "It facilitates cycling of nutrient",
+            "It is used in the manufacture of drugs/medicines",
+            "Its cultivation provides employment/source of income"
+          ],
+          "marking_note": "Any two."
+        },
+        {
+          "label": "(d)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "Name the kingdom to which specimen C belongs.",
+              "answer": "Fungi/Mycota"
+            },
+            {
+              "label": "(ii)",
+              "question": "State three reasons for the answer in 1(d)(i).",
+              "answer": [
+                "It is filamentous",
+                "It possesses hypha/mycelia",
+                "Presence of chitin/glucans/protein",
+                "Absence of chlorophyll",
+                "Heterotrophic/Saprophytic mode of nutrition",
+                "Asexual reproduction by means of spores/conjugation"
+              ],
+              "marking_note": "Any three."
+            },
+            {
+              "label": "(iii)",
+              "question": "Name four organisms that belong to the same kingdom as specimen C.",
+              "answer": [
+                "Puffball",
+                "Toadstool",
+                "Mucor/Mould",
+                "Yeast",
+                "Aspergillus",
+                "Smut",
+                "Penicillium",
+                "Puccinia/black rust",
+                "Rhizopus",
+                "Bracket fungus"
+              ],
+              "marking_note": "Any four."
+            }
+          ]
+        },
+        {
+          "label": "(e)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "Name the phylum to which specimen D belongs.",
+              "answer": "Mollusca"
+            },
+            {
+              "label": "(ii)",
+              "question": "State three reasons for the answer in 1(e)(i).",
+              "answer": [
+                "Possession of a mantle",
+                "Possession of a soft body mass/viscera hump and muscular foot",
+                "Body divided into head, viscera hump and muscular foot",
+                "Possession of shell",
+                "Possession of tentacles",
+                "Possession of muscular foot"
+              ],
+              "marking_note": "Any three."
+            }
+          ]
+        },
+        {
+          "label": "(f)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "Explain briefly the role of specimen C in nutrient cycling.",
+              "answer": "It is a decomposer; it releases nutrients into the soil which plants absorb for growth."
+            },
+            {
+              "label": "(ii)",
+              "question": "What is the mode of nutrition of specimen C?",
+              "answer": "Saprophytic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "paper": "Paper 3 Practical",
+      "part": "II",
+      "topic": "Fruits (specimens E, F, H)",
+      "intro": "Study specimens E, F and H and answer questions 2(a) to 2(f).",
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "What types of fruits are specimens E, F and H?",
+          "answer": {
+            "E (pawpaw fruit)": "Berry",
+            "F (tomato fruit)": "Berry",
+            "H (pod of pride of Barbados)": "Legume"
+          }
+        },
+        {
+          "label": "(b)",
+          "question": "Name the type of placentation possessed by each of specimens E and F.",
+          "answer": {
+            "E": "Parietal",
+            "F": "Axile"
+          }
+        },
+        {
+          "label": "(c)",
+          "question": "Name one agent of dispersal each of specimens E, F and H.",
+          "answer": {
+            "E": "Human, birds, squirrels",
+            "F": "Human, birds",
+            "H": "Explosive mechanism"
+          }
+        },
+        {
+          "label": "(d)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "Explain briefly how specimen E is dispersed.",
+              "answer": "When ripe, the epicarp is brightly coloured. This attracts humans and other animals to consume its succulent parts (mesocarp and endocarp). The seeds are then discarded or planted in the case of human."
+            },
+            {
+              "label": "(ii)",
+              "question": "State two types of nutrients present in specimen E.",
+              "answer": [
+                "Water",
+                "Protein",
+                "Carbohydrate",
+                "Vitamins",
+                "Mineral salts",
+                "Riboflavin"
+              ],
+              "marking_note": "Any two."
+            }
+          ]
+        },
+        {
+          "label": "(e)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "Name the colour of specimen H.",
+              "answer": "Green"
+            },
+            {
+              "label": "(ii)",
+              "question": "State the significance of the colour.",
+              "answer": "It shows that the fruit contains chlorophyll."
+            }
+          ]
+        },
+        {
+          "label": "(f)",
+          "question": "Using the scalpel/blunt knife provided, cut open specimen H along the line of split from one side only.",
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "Name the type of placentation found in specimen H.",
+              "answer": "Marginal"
+            },
+            {
+              "label": "(ii)",
+              "question": "Make a drawing, 6cm to 8cm long of the two split halves of specimen H while still joined at one length and label fully.",
+              "answer": "Diagram of the longitudinal section of specimen H (pod of pride of Barbados); labels: remains of style, pericarp/fruit wall, seed, seed chamber, suture, placenta, remains of calyx, fruit stalk.",
+              "answer_image": "images/2020_pr_q2f_pod_answer.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "paper": "Paper 3 Practical",
+      "part": "III (for candidates in Nigeria and Gambia)",
+      "topic": "Diffusion and fingerprints",
+      "intro": "Study specimens P, Q and R and answer questions 4(a) to 4(d).",
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Use the information below to complete the following table. (i) Add two drops of specimen P into a beaker containing water, leave it undisturbed and note the time it takes to completely disperse in water. (ii) Add a levelled teaspoonful of specimen Q into another beaker containing water, stir for one second and note the time it takes to completely dissolve. (iii) Cut open specimen R and note the time the odour was perceived. (iv) Give the medium of spread for each of the tests in 4(a)(i) to 4(a)(iii).",
+          "answer": [
+            {
+              "specimen": "P",
+              "test": "2 drops of specimen P + water",
+              "observation_time_seconds": "5 - 10",
+              "medium_of_spread": "liquid/water",
+              "sense_organ": "Eye(s)"
+            },
+            {
+              "specimen": "Q",
+              "test": "levelled teaspoonful of specimen Q + water",
+              "observation_time_seconds": "300 - 1800",
+              "medium_of_spread": "liquid/water",
+              "sense_organ": "Eye(s)"
+            },
+            {
+              "specimen": "R",
+              "test": "specimen R was cut open",
+              "observation_time_seconds": "0.1 - 2",
+              "medium_of_spread": null,
+              "sense_organ": "Nose",
+              "note": "Medium of spread is blank in the printed solution."
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "Name the biological phenomenon that occurred in 4(a)(iii).",
+          "answer": "Diffusion"
+        },
+        {
+          "label": "(c)",
+          "question": "State two factors each that will increase the rate of the phenomenon named in 4(b) for each of the activities in 4(a)(i), (ii) and (iii).",
+          "answer": {
+            "(i)": [
+              "Decreased concentration of the potassium permanganate",
+              "Shaking or stirring",
+              "Increase in temperature"
+            ],
+            "(ii)": [
+              "Increase in temperature",
+              "Shaking and stirring",
+              "Grinding/increasing the surface area of specimen Q to reduce the molecular size",
+              "Reduced quantity of specimen Q"
+            ],
+            "(iii)": [
+              "Increased air current/breeze",
+              "Increased temperature/heat",
+              "Increased quantity of specimen R"
+            ]
+          },
+          "marking_note": "Any two per activity."
+        },
+        {
+          "label": "(d)",
+          "question": "Gently place your thumb on the inked stamp pad provided.",
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "Neatly thumbprint clearly showing the pattern in the box below.",
+              "answer": "Thumbprint",
+              "answer_image": "images/2020_pr_q4d_thumbprint.png"
+            },
+            {
+              "label": "(ii)",
+              "question": "Name the type of pattern in the fingerprint in the thumbprint above.",
+              "answer": "Whorl",
+              "note": "Printed in the book as 'Name of protein of fingerprint - Whorl'."
+            },
+            {
+              "label": "(iii)",
+              "question": "List three other types of fingerprints.",
+              "answer": [
+                "Loop",
+                "Arch",
+                "Contour",
+                "Double loop"
+              ]
+            },
+            {
+              "label": "(iv)",
+              "question": "State three advantages of fingerprints.",
+              "answer": [
+                "For crime detection",
+                "It provides accountability/biometric proof",
+                "It is used for securing of documents",
+                "It is easy to use",
+                "It uses small/little storage space",
+                "It is used for personal identification and validation on documents",
+                "It is highly accurate and cannot be forged",
+                "It is unique and non-transferrable"
+              ],
+              "marking_note": "Any three."
+            },
+            {
+              "label": "(v)",
+              "question": "What type of variation is fingerprint?",
+              "answer": "Discontinuous/Morphological"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions_in_set": 3
+}

@@ -1,0 +1,674 @@
+{
+  "exam": "WASSCE June 2011 General Mathematics 1 – Objective Test",
+  "subject": "General Mathematics",
+  "year": 2011,
+  "type": "objective",
+  "total_questions_in_paper": 50,
+  "questions_included": 50,
+  "missing_question_numbers": [],
+  "questions": [
+    {
+      "number": 1,
+      "question": "If ₦112.00 exchanges for D14.95, calculate the value of D1.00 in naira.",
+      "options": {
+        "A": "0.13",
+        "B": "7.49",
+        "C": "8.00",
+        "D": "13.00"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "7.49"
+    },
+    {
+      "number": 2,
+      "question": "Solve for x in the equation: (3/5)(2x − 1) = (1/4)(5x − 3).",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "3"
+    },
+    {
+      "number": 3,
+      "question": "Given that cos x° = 1/r, express tan x° in terms of r.",
+      "options": {
+        "A": "1/√r",
+        "B": "√r",
+        "C": "√(r² + 1)",
+        "D": "√(r² − 1)"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "√(r² − 1)"
+    },
+    {
+      "number": 4,
+      "question": "The diagram shows a cyclic quadrilateral PQRS with its diagonals intersecting at K. Which of the following triangles is similar to triangle QKR?",
+      "options": {
+        "A": "ΔPQK",
+        "B": "ΔPSK",
+        "C": "ΔSKR",
+        "D": "ΔPSR"
+      },
+      "image": "/questions/mathematics/images/2011/obj_q4.jpg",
+      "answer": "B",
+      "answer_text": "ΔPSK"
+    },
+    {
+      "number": 5,
+      "question": "In the diagram, OP and OR are radii, |PQ| = |QR| and reflex ∠POR is 240°. Calculate the value of x.",
+      "options": {
+        "A": "60°",
+        "B": "50°",
+        "C": "50°",
+        "D": "45°"
+      },
+      "image": "/questions/mathematics/images/2011/obj_q5.jpg",
+      "answer": "A",
+      "answer_text": "60°",
+      "note": "The book prints options B and C both as 50°. The answer is A either way."
+    },
+    {
+      "number": 6,
+      "question": "If a number is chosen at random from the set {x : 4 ≤ x ≤ 15}, find the probability that it is a multiple of 3 or a multiple of 4.",
+      "options": {
+        "A": "1/12",
+        "B": "5/12",
+        "C": "1/2",
+        "D": "11/12"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "5/12",
+      "note": "The book's key adds 4/12 + 2/12 = 1/2 (option C), which counts 12 twice. The set {4, ..., 15} has 12 numbers, and the multiples of 3 or 4 are 6, 8, 9, 12, 15, so the correct answer is 5/12 (option B)."
+    },
+    {
+      "number": 7,
+      "question": "Solve the equations: 3x − 2y = 7; x + 2y = −3.",
+      "options": {
+        "A": "x = 1, y = −2",
+        "B": "x = 1, y = 3",
+        "C": "x = −2, y = −1",
+        "D": "x = 4, y = −3"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "x = 1, y = −2"
+    },
+    {
+      "number": 8,
+      "question": "One of the factors of (mn − nq − n² + mq) is (m − n). The other factor is:",
+      "options": {
+        "A": "(n − q)",
+        "B": "(q − n)",
+        "C": "(n + q)",
+        "D": "(q − m)"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "(n + q)"
+    },
+    {
+      "number": 9,
+      "question": "A cylindrical container has a base radius of 14 cm and height 18 cm. How many litres, correct to the nearest litre, of liquid can it hold? [Take π = 22/7]",
+      "options": {
+        "A": "11",
+        "B": "14",
+        "C": "16",
+        "D": "18"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "11"
+    },
+    {
+      "number": 10,
+      "question": "Find the size of the angle marked x in the diagram.",
+      "options": {
+        "A": "108°",
+        "B": "112°",
+        "C": "128°",
+        "D": "142°"
+      },
+      "image": "/questions/mathematics/images/2011/obj_q10.jpg",
+      "answer": "C",
+      "answer_text": "128°"
+    },
+    {
+      "number": 11,
+      "question": "A regular polygon of n sides has each exterior angle equal to 45°. Find the value of n.",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "12",
+        "D": "15"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "8"
+    },
+    {
+      "number": 12,
+      "question": "Esther was facing S 20° W. She turned 90° in the clockwise direction. What direction is she facing?",
+      "options": {
+        "A": "N 70° W",
+        "B": "S 70° E",
+        "C": "N 20° W",
+        "D": "S 20° E"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "N 70° W",
+      "note": "The book's key says she now faces N 70° W."
+    },
+    {
+      "number": 13,
+      "question": "The histogram shows the age distribution of members of a club. How many members are in the club?",
+      "options": {
+        "A": "52",
+        "B": "50",
+        "C": "48",
+        "D": "40"
+      },
+      "image": "/questions/mathematics/images/2011/obj_q13_14.jpg",
+      "answer": "B",
+      "answer_text": "50",
+      "note": "The histogram gives class frequencies 2, 5, 8, 12, 11, 7, 3, 2 (total 50)."
+    },
+    {
+      "number": 14,
+      "question": "The histogram shows the age distribution of members of a club. What is their modal age?",
+      "options": {
+        "A": "44.5",
+        "B": "42.5",
+        "C": "41.5",
+        "D": "40.5"
+      },
+      "image": "/questions/mathematics/images/2011/obj_q13_14.jpg",
+      "answer": "D",
+      "answer_text": "40.5",
+      "note": "The modal class is 40.5 to 45.5 (frequency 12). The book gives 40.5 as the modal age."
+    },
+    {
+      "number": 15,
+      "question": "The cross section of a uniform prism is a right-angled triangle with sides 3 cm, 4 cm and 5 cm. If its length is 10 cm, calculate the total surface area.",
+      "options": {
+        "A": "142 cm²",
+        "B": "132 cm²",
+        "C": "122 cm²",
+        "D": "112 cm²"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "132 cm²"
+    },
+    {
+      "number": 16,
+      "question": "Form the equation whose roots are x = 1/2 and −2/3.",
+      "options": {
+        "A": "6x² − x + 2 = 0",
+        "B": "6x² − x − 2 = 0",
+        "C": "6x² + x + 2 = 0",
+        "D": "6x² + x − 2 = 0"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "6x² + x − 2 = 0"
+    },
+    {
+      "number": 17,
+      "question": "Simplify: log √27 / log √81",
+      "options": {
+        "A": "3",
+        "B": "2",
+        "C": "3/2",
+        "D": "3/4"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "3/4"
+    },
+    {
+      "number": 18,
+      "question": "Which of these angles can be constructed using ruler and a pair of compasses only?",
+      "options": {
+        "A": "115°",
+        "B": "125°",
+        "C": "135°",
+        "D": "145°"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "135°",
+      "note": "The book's key says 135° because 180° − 45° = 135° (a 45° angle is constructed by bisecting 90°)."
+    },
+    {
+      "number": 19,
+      "question": "The perimeter of a sector of a circle of radius 4 cm is (π + 8) cm. Calculate the angle of the sector.",
+      "options": {
+        "A": "45°",
+        "B": "60°",
+        "C": "75°",
+        "D": "90°"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "45°"
+    },
+    {
+      "number": 20,
+      "question": "The length of a piece of stick is 1.75 m. A girl measured it as 1.80 m. Find the percentage error.",
+      "options": {
+        "A": "284/7 %",
+        "B": "29/7 %",
+        "C": "5%",
+        "D": "20/7 %"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "20/7 %"
+    },
+    {
+      "number": 21,
+      "question": "What is the value of 3 in the number 42.7531?",
+      "options": {
+        "A": "3/10000",
+        "B": "3/1000",
+        "C": "3/100",
+        "D": "3/10"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "3/1000",
+      "note": "The book's key marks A for this question, but its own working shows the value is 3/1000. In the printed options that is B, so the answer is B. Please check your copy."
+    },
+    {
+      "number": 22,
+      "question": "The height of a cylinder is equal to its radius. If the volume is 0.216π m³, calculate the radius.",
+      "options": {
+        "A": "0.46 m",
+        "B": "0.60 m",
+        "C": "0.87 m",
+        "D": "1.80 m"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "0.60 m"
+    },
+    {
+      "number": 23,
+      "question": "In the diagram, MN ∥ OP, ∠NMQ = 65° and ∠QOP = 125°. What is the size of ∠MQR?",
+      "options": {
+        "A": "110°",
+        "B": "120°",
+        "C": "130°",
+        "D": "160°"
+      },
+      "image": "/questions/mathematics/images/2011/obj_q23.jpg",
+      "answer": "B",
+      "answer_text": "120°"
+    },
+    {
+      "number": 24,
+      "question": "A circle is divided into two sectors in the ratio 3:7. If the radius of the circle is 7 cm, calculate the length of the minor arc of the circle.",
+      "options": {
+        "A": "18.85 cm",
+        "B": "13.20 cm",
+        "C": "12.30 cm",
+        "D": "11.30 cm"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "13.20 cm"
+    },
+    {
+      "number": 25,
+      "question": "Use the cumulative frequency curve to estimate the median of the data represented on the graph.",
+      "options": {
+        "A": "35.5",
+        "B": "36.5",
+        "C": "37.5",
+        "D": "38.5"
+      },
+      "image": "/questions/mathematics/images/2011/obj_q25_26.jpg",
+      "answer": "A",
+      "answer_text": "35.5"
+    },
+    {
+      "number": 26,
+      "question": "Use the cumulative frequency curve to find the 80th percentile.",
+      "options": {
+        "A": "45.5",
+        "B": "46.5",
+        "C": "47.5",
+        "D": "48.5"
+      },
+      "image": "/questions/mathematics/images/2011/obj_q25_26.jpg",
+      "answer": "C",
+      "answer_text": "47.5"
+    },
+    {
+      "number": 27,
+      "question": "From the diagram, which of the following statements are true? I. m = q  II. n = q  III. n + p = 180°  IV. p + m = 180°",
+      "options": {
+        "A": "I and III",
+        "B": "I and IV",
+        "C": "II and III",
+        "D": "II and IV"
+      },
+      "image": "/questions/mathematics/images/2011/obj_q27.jpg",
+      "answer": "B",
+      "answer_text": "I and IV",
+      "note": "The book's key does not give a letter. In a parallelogram, opposite angles are equal (m = q and n = p) and adjacent angles add up to 180° (p + m = 180°), so I and IV are true."
+    },
+    {
+      "number": 28,
+      "question": "Factorize the expression: am + bn − an − bm.",
+      "options": {
+        "A": "(a − b)(m + n)",
+        "B": "(a − b)(m − n)",
+        "C": "(a + b)(m − n)",
+        "D": "(a + b)(m + n)"
+      },
+      "image": "/questions/mathematics/images/2011/obj_q28_30.jpg",
+      "answer": "B",
+      "answer_text": "(a − b)(m − n)"
+    },
+    {
+      "number": 29,
+      "question": "The graph represents the relation y = x² − 3x − 3. Find the values of x for which x² − 3x = 7.",
+      "options": {
+        "A": "−1.55, 4.55",
+        "B": "1.55, −4.55",
+        "C": "−1.55, −4.55",
+        "D": "1.55, 4.55"
+      },
+      "image": "/questions/mathematics/images/2011/obj_q28_30.jpg",
+      "answer": "A",
+      "answer_text": "−1.55, 4.55"
+    },
+    {
+      "number": 30,
+      "question": "The graph represents the relation y = x² − 3x − 3. What is the equation of the line of symmetry of the graph?",
+      "options": {
+        "A": "y = 0.5",
+        "B": "x = 1.0",
+        "C": "x = 1.5",
+        "D": "y = 4.6"
+      },
+      "image": "/questions/mathematics/images/2011/obj_q28_30.jpg",
+      "answer": "C",
+      "answer_text": "x = 1.5"
+    },
+    {
+      "number": 31,
+      "question": "Simplify: m/n + (m − 1)/(5n) − (m − 2)/(10n), where n ≠ 0.",
+      "options": {
+        "A": "(m − 3)/(10n)",
+        "B": "11m/(10n)",
+        "C": "(m + 1)/(10n)",
+        "D": "(11m + 4)/(10n)"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "11m/(10n)"
+    },
+    {
+      "number": 32,
+      "question": "If √72 + √32 − 3√18 = x√8, find the value of x.",
+      "options": {
+        "A": "1",
+        "B": "3/4",
+        "C": "1/2",
+        "D": "1/4"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "1/2"
+    },
+    {
+      "number": 33,
+      "question": "G varies directly as the square of H. If G is 4 when H is 3, find H when G = 100.",
+      "options": {
+        "A": "15",
+        "B": "25",
+        "C": "75",
+        "D": "225"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "15",
+      "note": "H² = 100 × 9/4 = 225, so H = 15."
+    },
+    {
+      "number": 34,
+      "question": "Given that n(P) = 19, n(P ∪ Q) = 38 and n(P ∩ Q) = 7, find n(Q).",
+      "options": {
+        "A": "26",
+        "B": "31",
+        "C": "36",
+        "D": "50"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "26"
+    },
+    {
+      "number": 35,
+      "question": "What must be added to (2x − 3y) to get (x − 2y)?",
+      "options": {
+        "A": "5y − x",
+        "B": "y − x",
+        "C": "x − 5x",
+        "D": "x − y"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "y − x"
+    },
+    {
+      "number": 36,
+      "question": "Simplify: 1 3/4 − (2 1/3 + 4)",
+      "options": {
+        "A": "3 5/12",
+        "B": "2 7/12",
+        "C": "−4 7/12",
+        "D": "−5 5/12"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "−4 7/12"
+    },
+    {
+      "number": 37,
+      "question": "In the diagram, STUV is a straight line. ∠TSY = ∠UXY = 40° and ∠VUW = 110°. Calculate ∠TYW.",
+      "options": {
+        "A": "150°",
+        "B": "140°",
+        "C": "130°",
+        "D": "120°"
+      },
+      "image": "/questions/mathematics/images/2011/obj_q37.jpg",
+      "answer": "A",
+      "answer_text": "150°"
+    },
+    {
+      "number": 38,
+      "question": "Given that 124ₓ = 7(14ₓ), find the value of x.",
+      "options": {
+        "A": "12",
+        "B": "11",
+        "C": "9",
+        "D": "8"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "8"
+    },
+    {
+      "number": 39,
+      "question": "Find the smaller value of x that satisfies the equation: x² + 7x + 10 = 0.",
+      "options": {
+        "A": "−5",
+        "B": "−2",
+        "C": "2",
+        "D": "5"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "−5"
+    },
+    {
+      "number": 40,
+      "question": "The perpendicular bisectors of the sides of an acute-angled triangle are drawn. Which of these statements is correct? They intersect:",
+      "options": {
+        "A": "on one of the vertices",
+        "B": "at a midpoint of a side",
+        "C": "inside the triangle",
+        "D": "outside the triangle"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "inside the triangle"
+    },
+    {
+      "number": 41,
+      "question": "A rectangular garden measures 18.6 m by 12.5 m. Calculate, correct to three significant figures, the area of the garden.",
+      "options": {
+        "A": "230 m²",
+        "B": "231 m²",
+        "C": "232 m²",
+        "D": "233 m²"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "233 m²",
+      "note": "18.6 × 12.5 = 232.5, which is 233 m² to 3 s.f."
+    },
+    {
+      "number": 42,
+      "question": "John pours 96 litres of red oil into a rectangular container with length 220 cm and breadth 40 cm. Calculate, correct to the nearest cm, the height of the oil in the container.",
+      "options": {
+        "A": "11 m",
+        "B": "18 cm",
+        "C": "21 cm",
+        "D": "34 cm"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "11 m",
+      "note": "The book prints option A as '11 m', which is a misprint for 11 cm. Answer: 96,000 cm³ ÷ (220 × 40) = 10.9 ≈ 11 cm."
+    },
+    {
+      "number": 43,
+      "question": "In a quiz competition, a student answers n questions correctly and was given D(n + 50) for each question correctly answered. If he gets D600.00 altogether, how many questions did he answer correctly?",
+      "options": {
+        "A": "18",
+        "B": "15",
+        "C": "12",
+        "D": "10"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "10"
+    },
+    {
+      "number": 44,
+      "question": "The Venn diagram shows the number of students in a class who like reading (R), dancing (D) and swimming (S). How many students like dancing and swimming?",
+      "options": {
+        "A": "7",
+        "B": "9",
+        "C": "11",
+        "D": "13"
+      },
+      "image": "/questions/mathematics/images/2011/obj_q44.jpg",
+      "answer": "A",
+      "answer_text": "7",
+      "note": "The book's key works out n(S ∩ D) = 5 + 2 = 7."
+    },
+    {
+      "number": 45,
+      "question": "A shopkeeper allows a discount of 15% on the marked price of a mobile phone. If a customer paid GH₵170.00 for a mobile phone, what was the marked price of the phone?",
+      "options": {
+        "A": "GH₵144.50",
+        "B": "GH₵195.40",
+        "C": "GH₵200.00",
+        "D": "GH₵255.00"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "GH₵200.00"
+    },
+    {
+      "number": 46,
+      "question": "If 27ˣ = 9ʸ, find the value of x/y.",
+      "options": {
+        "A": "1/3",
+        "B": "2/3",
+        "C": "1 1/2",
+        "D": "3"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "2/3"
+    },
+    {
+      "number": 47,
+      "question": "In the diagram, PQ ∥ TS, PR ∥ TU, reflex angle QPS = 245°, angle PST = 115°, ∠STU = 65° and ∠RPS = x. Find the value of x.",
+      "options": {
+        "A": "80°",
+        "B": "70°",
+        "C": "60°",
+        "D": "50°"
+      },
+      "image": "/questions/mathematics/images/2011/obj_q47.jpg",
+      "answer": "D",
+      "answer_text": "50°"
+    },
+    {
+      "number": 48,
+      "question": "Illustrate the inequality −1 < 3x + 5 < 14 on a number line.",
+      "options": {
+        "A": "Number line A – see image",
+        "B": "Number line B – see image",
+        "C": "Number line C – see image",
+        "D": "Number line D – see image"
+      },
+      "image": "/questions/mathematics/images/2011/obj_q48.jpg",
+      "answer": "B",
+      "answer_text": "Number line B: open circles at −2 and 3, i.e. −2 < x < 3",
+      "note": "The book's key gives −2 < x < 3 without a letter. Number line B shows open circles at −2 and 3."
+    },
+    {
+      "number": 49,
+      "question": "A boy looks through a window of a building and sees a mango fruit on the ground 50 m away from the foot of the building. If the window is 9 m from the ground, calculate, correct to the nearest degree, the angle of depression of the mango from the window.",
+      "options": {
+        "A": "9°",
+        "B": "10°",
+        "C": "11°",
+        "D": "12°"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "10°"
+    },
+    {
+      "number": 50,
+      "question": "If E = MN/(S + N) and E = 75, M = 120, N = 5000, find S.",
+      "options": {
+        "A": "1000",
+        "B": "2000",
+        "C": "3000",
+        "D": "4000"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "3000"
+    }
+  ]
+}

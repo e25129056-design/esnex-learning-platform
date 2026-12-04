@@ -1,0 +1,10 @@
+{
+  "name": "ESNex Learning",
+  "description": "A full-stack learning platform for courses and assessments.",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

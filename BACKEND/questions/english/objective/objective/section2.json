@@ -1,0 +1,1682 @@
+[
+  {
+    "question_number": 1,
+    "question": "The bride has ............ with her former lover.",
+    "options": {
+      "a": "eloped",
+      "b": "disappeared",
+      "c": "cleared",
+      "d": "escaped"
+    },
+    "answer": "a",
+    "paper_id": 1
+  },
+  {
+    "question_number": 2,
+    "question": "Rewarding hardworking people ............ them to do more.",
+    "options": {
+      "a": "permits",
+      "b": "motivates",
+      "c": "forces",
+      "d": "mandates"
+    },
+    "answer": "b",
+    "paper_id": 1
+  },
+  {
+    "question_number": 3,
+    "question": "The strife between them has deepened so much that ............ is almost impossible.",
+    "options": {
+      "a": "a unification",
+      "b": "an adjudication",
+      "c": "a reconciliation",
+      "d": "an agreement"
+    },
+    "answer": "c",
+    "paper_id": 1
+  },
+  {
+    "question_number": 4,
+    "question": "The dinosaur has long become ............ .",
+    "options": {
+      "a": "extinguished",
+      "b": "extinct",
+      "c": "exhausted",
+      "d": "expired"
+    },
+    "answer": "b",
+    "paper_id": 1
+  },
+  {
+    "question_number": 5,
+    "question": "There is an interesting article in the ............ issue of \"West Africa\".",
+    "options": {
+      "a": "existing",
+      "b": "current",
+      "c": "contemporary",
+      "d": "actual"
+    },
+    "answer": "b",
+    "paper_id": 1
+  },
+  {
+    "question_number": 6,
+    "question": "The two trade unions decided to ............ in order to form a stronger organization.",
+    "options": {
+      "a": "intermix",
+      "b": "amalgamate",
+      "c": "connect",
+      "d": "join"
+    },
+    "answer": "b",
+    "paper_id": 1
+  },
+  {
+    "question_number": 7,
+    "question": "Two ............ of the army were despatched to deal with the enemy troops.",
+    "options": {
+      "a": "battalions",
+      "b": "batches",
+      "c": "groups",
+      "d": "gangs"
+    },
+    "answer": "a",
+    "paper_id": 1
+  },
+  {
+    "question_number": 8,
+    "question": "The political party leader is not happy as many of the members have ............ to the opposing party.",
+    "options": {
+      "a": "run",
+      "b": "departed",
+      "c": "changed",
+      "d": "defected"
+    },
+    "answer": "d",
+    "paper_id": 1
+  },
+  {
+    "question_number": 9,
+    "question": "Many countries no longer have ............ punishment as the penalty for murder.",
+    "options": {
+      "a": "mortal",
+      "b": "corporal",
+      "c": "capital",
+      "d": "fatal"
+    },
+    "answer": "c",
+    "paper_id": 1
+  },
+  {
+    "question_number": 10,
+    "question": "The little boy ............ the disease from his mother.",
+    "options": {
+      "a": "contracted",
+      "b": "contacted",
+      "c": "received",
+      "d": "attracted"
+    },
+    "answer": "a",
+    "paper_id": 1
+  },
+  {
+    "question_number": 11,
+    "question": "The bride has ............ with her former lover.",
+    "options": {
+      "a": "eloped",
+      "b": "disappeared",
+      "c": "cleared",
+      "d": "escaped"
+    },
+    "answer": "a",
+    "paper_id": 2
+  },
+  {
+    "question_number": 12,
+    "question": "Rewarding hardworking people ............ them to do more.",
+    "options": {
+      "a": "permits",
+      "b": "motivates",
+      "c": "forces",
+      "d": "mandates"
+    },
+    "answer": "b",
+    "paper_id": 2
+  },
+  {
+    "question_number": 13,
+    "question": "The strife between them has deepened so much that ............ is almost impossible.",
+    "options": {
+      "a": "a unification",
+      "b": "an adjudication",
+      "c": "a reconciliation",
+      "d": "an agreement"
+    },
+    "answer": "c",
+    "paper_id": 2
+  },
+  {
+    "question_number": 14,
+    "question": "The dinosaur has long become ............ .",
+    "options": {
+      "a": "extinguished",
+      "b": "extinct",
+      "c": "exhausted",
+      "d": "expired"
+    },
+    "answer": "b",
+    "paper_id": 2
+  },
+  {
+    "question_number": 15,
+    "question": "There is an interesting article in the ............ issue of \"West Africa\".",
+    "options": {
+      "a": "existing",
+      "b": "current",
+      "c": "contemporary",
+      "d": "actual"
+    },
+    "answer": "b",
+    "paper_id": 2
+  },
+  {
+    "question_number": 16,
+    "question": "The two trade unions decided to ............ in order to form a stronger organization.",
+    "options": {
+      "a": "intermix",
+      "b": "amalgamate",
+      "c": "connect",
+      "d": "join"
+    },
+    "answer": "b",
+    "paper_id": 2
+  },
+  {
+    "question_number": 17,
+    "question": "Two ............ of the army were despatched to deal with the enemy troops.",
+    "options": {
+      "a": "battalions",
+      "b": "batches",
+      "c": "groups",
+      "d": "gangs"
+    },
+    "answer": "a",
+    "paper_id": 2
+  },
+  {
+    "question_number": 18,
+    "question": "The political party leader is not happy as many of the members have ............ to the opposing party.",
+    "options": {
+      "a": "run",
+      "b": "departed",
+      "c": "changed",
+      "d": "defected"
+    },
+    "answer": "d",
+    "paper_id": 2
+  },
+  {
+    "question_number": 19,
+    "question": "Many countries no longer have ............ punishment as the penalty for murder.",
+    "options": {
+      "a": "mortal",
+      "b": "corporal",
+      "c": "capital",
+      "d": "fatal"
+    },
+    "answer": "c",
+    "paper_id": 2
+  },
+  {
+    "question_number": 20,
+    "question": "The little boy ............ the disease from his mother.",
+    "options": {
+      "a": "contracted",
+      "b": "contacted",
+      "c": "received",
+      "d": "attracted"
+    },
+    "answer": "a",
+    "paper_id": 2
+  },
+  {
+    "question_number": 21,
+    "question": "The bride has ............ with her former lover.",
+    "options": {
+      "a": "eloped",
+      "b": "disappeared",
+      "c": "cleared",
+      "d": "escaped"
+    },
+    "answer": "a",
+    "paper_id": 3
+  },
+  {
+    "question_number": 22,
+    "question": "Rewarding hardworking people ............ them to do more.",
+    "options": {
+      "a": "permits",
+      "b": "motivates",
+      "c": "forces",
+      "d": "mandates"
+    },
+    "answer": "b",
+    "paper_id": 3
+  },
+  {
+    "question_number": 23,
+    "question": "The strife between them has deepened so much that ............ is almost impossible.",
+    "options": {
+      "a": "a unification",
+      "b": "an adjudication",
+      "c": "a reconciliation",
+      "d": "an agreement"
+    },
+    "answer": "c",
+    "paper_id": 3
+  },
+  {
+    "question_number": 24,
+    "question": "The dinosaur has long become ............ .",
+    "options": {
+      "a": "extinguished",
+      "b": "extinct",
+      "c": "exhausted",
+      "d": "expired"
+    },
+    "answer": "b",
+    "paper_id": 3
+  },
+  {
+    "question_number": 25,
+    "question": "There is an interesting article in the ............ issue of \"West Africa\".",
+    "options": {
+      "a": "existing",
+      "b": "current",
+      "c": "contemporary",
+      "d": "actual"
+    },
+    "answer": "b",
+    "paper_id": 3
+  },
+  {
+    "question_number": 26,
+    "question": "The two trade unions decided to ............ in order to form a stronger organization.",
+    "options": {
+      "a": "intermix",
+      "b": "amalgamate",
+      "c": "connect",
+      "d": "join"
+    },
+    "answer": "b",
+    "paper_id": 3
+  },
+  {
+    "question_number": 27,
+    "question": "Two ............ of the army were despatched to deal with the enemy troops.",
+    "options": {
+      "a": "battalions",
+      "b": "batches",
+      "c": "groups",
+      "d": "gangs"
+    },
+    "answer": "a",
+    "paper_id": 3
+  },
+  {
+    "question_number": 28,
+    "question": "The political party leader is not happy as many of the members have ............ to the opposing party.",
+    "options": {
+      "a": "run",
+      "b": "departed",
+      "c": "changed",
+      "d": "defected"
+    },
+    "answer": "d",
+    "paper_id": 3
+  },
+  {
+    "question_number": 29,
+    "question": "Many countries no longer have ............ punishment as the penalty for murder.",
+    "options": {
+      "a": "mortal",
+      "b": "corporal",
+      "c": "capital",
+      "d": "fatal"
+    },
+    "answer": "c",
+    "paper_id": 3
+  },
+  {
+    "question_number": 30,
+    "question": "The little boy ............ the disease from his mother.",
+    "options": {
+      "a": "contracted",
+      "b": "contacted",
+      "c": "received",
+      "d": "attracted"
+    },
+    "answer": "a",
+    "paper_id": 3
+  },
+  {
+    "question_number": 31,
+    "question": "The bride has ............ with her former lover.",
+    "options": {
+      "a": "eloped",
+      "b": "disappeared",
+      "c": "cleared",
+      "d": "escaped"
+    },
+    "answer": "a",
+    "paper_id": 4
+  },
+  {
+    "question_number": 32,
+    "question": "Rewarding hardworking people ............ them to do more.",
+    "options": {
+      "a": "permits",
+      "b": "motivates",
+      "c": "forces",
+      "d": "mandates"
+    },
+    "answer": "b",
+    "paper_id": 4
+  },
+  {
+    "question_number": 33,
+    "question": "The strife between them has deepened so much that ............ is almost impossible.",
+    "options": {
+      "a": "a unification",
+      "b": "an adjudication",
+      "c": "a reconciliation",
+      "d": "an agreement"
+    },
+    "answer": "c",
+    "paper_id": 4
+  },
+  {
+    "question_number": 34,
+    "question": "The dinosaur has long become ............ .",
+    "options": {
+      "a": "extinguished",
+      "b": "extinct",
+      "c": "exhausted",
+      "d": "expired"
+    },
+    "answer": "b",
+    "paper_id": 4
+  },
+  {
+    "question_number": 35,
+    "question": "There is an interesting article in the ............ issue of \"West Africa\".",
+    "options": {
+      "a": "existing",
+      "b": "current",
+      "c": "contemporary",
+      "d": "actual"
+    },
+    "answer": "b",
+    "paper_id": 4
+  },
+  {
+    "question_number": 36,
+    "question": "The two trade unions decided to ............ in order to form a stronger organization.",
+    "options": {
+      "a": "intermix",
+      "b": "amalgamate",
+      "c": "connect",
+      "d": "join"
+    },
+    "answer": "b",
+    "paper_id": 4
+  },
+  {
+    "question_number": 37,
+    "question": "Two ............ of the army were despatched to deal with the enemy troops.",
+    "options": {
+      "a": "battalions",
+      "b": "batches",
+      "c": "groups",
+      "d": "gangs"
+    },
+    "answer": "a",
+    "paper_id": 4
+  },
+  {
+    "question_number": 38,
+    "question": "The political party leader is not happy as many of the members have ............ to the opposing party.",
+    "options": {
+      "a": "run",
+      "b": "departed",
+      "c": "changed",
+      "d": "defected"
+    },
+    "answer": "d",
+    "paper_id": 4
+  },
+  {
+    "question_number": 39,
+    "question": "Many countries no longer have ............ punishment as the penalty for murder.",
+    "options": {
+      "a": "mortal",
+      "b": "corporal",
+      "c": "capital",
+      "d": "fatal"
+    },
+    "answer": "c",
+    "paper_id": 4
+  },
+  {
+    "question_number": 40,
+    "question": "The little boy ............ the disease from his mother.",
+    "options": {
+      "a": "contracted",
+      "b": "contacted",
+      "c": "received",
+      "d": "attracted"
+    },
+    "answer": "a",
+    "paper_id": 4
+  },
+  {
+    "question_number": 41,
+    "question": "The bride has ............ with her former lover.",
+    "options": {
+      "a": "eloped",
+      "b": "disappeared",
+      "c": "cleared",
+      "d": "escaped"
+    },
+    "answer": "a",
+    "paper_id": 5
+  },
+  {
+    "question_number": 42,
+    "question": "Rewarding hardworking people ............ them to do more.",
+    "options": {
+      "a": "permits",
+      "b": "motivates",
+      "c": "forces",
+      "d": "mandates"
+    },
+    "answer": "b",
+    "paper_id": 5
+  },
+  {
+    "question_number": 43,
+    "question": "The strife between them has deepened so much that ............ is almost impossible.",
+    "options": {
+      "a": "a unification",
+      "b": "an adjudication",
+      "c": "a reconciliation",
+      "d": "an agreement"
+    },
+    "answer": "c",
+    "paper_id": 5
+  },
+  {
+    "question_number": 44,
+    "question": "The dinosaur has long become ............ .",
+    "options": {
+      "a": "extinguished",
+      "b": "extinct",
+      "c": "exhausted",
+      "d": "expired"
+    },
+    "answer": "b",
+    "paper_id": 5
+  },
+  {
+    "question_number": 45,
+    "question": "There is an interesting article in the ............ issue of \"West Africa\".",
+    "options": {
+      "a": "existing",
+      "b": "current",
+      "c": "contemporary",
+      "d": "actual"
+    },
+    "answer": "b",
+    "paper_id": 5
+  },
+  {
+    "question_number": 46,
+    "question": "The two trade unions decided to ............ in order to form a stronger organization.",
+    "options": {
+      "a": "intermix",
+      "b": "amalgamate",
+      "c": "connect",
+      "d": "join"
+    },
+    "answer": "b",
+    "paper_id": 5
+  },
+  {
+    "question_number": 47,
+    "question": "Two ............ of the army were despatched to deal with the enemy troops.",
+    "options": {
+      "a": "battalions",
+      "b": "batches",
+      "c": "groups",
+      "d": "gangs"
+    },
+    "answer": "a",
+    "paper_id": 5
+  },
+  {
+    "question_number": 48,
+    "question": "The political party leader is not happy as many of the members have ............ to the opposing party.",
+    "options": {
+      "a": "run",
+      "b": "departed",
+      "c": "changed",
+      "d": "defected"
+    },
+    "answer": "d",
+    "paper_id": 5
+  },
+  {
+    "question_number": 49,
+    "question": "Many countries no longer have ............ punishment as the penalty for murder.",
+    "options": {
+      "a": "mortal",
+      "b": "corporal",
+      "c": "capital",
+      "d": "fatal"
+    },
+    "answer": "c",
+    "paper_id": 5
+  },
+  {
+    "question_number": 50,
+    "question": "The little boy ............ the disease from his mother.",
+    "options": {
+      "a": "contracted",
+      "b": "contacted",
+      "c": "received",
+      "d": "attracted"
+    },
+    "answer": "a",
+    "paper_id": 5
+  },
+  {
+    "question_number": 51,
+    "question": "The bride has ............ with her former lover.",
+    "options": {
+      "a": "eloped",
+      "b": "disappeared",
+      "c": "cleared",
+      "d": "escaped"
+    },
+    "answer": "a",
+    "paper_id": 6
+  },
+  {
+    "question_number": 52,
+    "question": "Rewarding hardworking people ............ them to do more.",
+    "options": {
+      "a": "permits",
+      "b": "motivates",
+      "c": "forces",
+      "d": "mandates"
+    },
+    "answer": "b",
+    "paper_id": 6
+  },
+  {
+    "question_number": 53,
+    "question": "The strife between them has deepened so much that ............ is almost impossible.",
+    "options": {
+      "a": "a unification",
+      "b": "an adjudication",
+      "c": "a reconciliation",
+      "d": "an agreement"
+    },
+    "answer": "c",
+    "paper_id": 6
+  },
+  {
+    "question_number": 54,
+    "question": "The dinosaur has long become ............ .",
+    "options": {
+      "a": "extinguished",
+      "b": "extinct",
+      "c": "exhausted",
+      "d": "expired"
+    },
+    "answer": "b",
+    "paper_id": 6
+  },
+  {
+    "question_number": 55,
+    "question": "There is an interesting article in the ............ issue of \"West Africa\".",
+    "options": {
+      "a": "existing",
+      "b": "current",
+      "c": "contemporary",
+      "d": "actual"
+    },
+    "answer": "b",
+    "paper_id": 6
+  },
+  {
+    "question_number": 56,
+    "question": "The two trade unions decided to ............ in order to form a stronger organization.",
+    "options": {
+      "a": "intermix",
+      "b": "amalgamate",
+      "c": "connect",
+      "d": "join"
+    },
+    "answer": "b",
+    "paper_id": 6
+  },
+  {
+    "question_number": 57,
+    "question": "Two ............ of the army were despatched to deal with the enemy troops.",
+    "options": {
+      "a": "battalions",
+      "b": "batches",
+      "c": "groups",
+      "d": "gangs"
+    },
+    "answer": "a",
+    "paper_id": 6
+  },
+  {
+    "question_number": 58,
+    "question": "The political party leader is not happy as many of the members have ............ to the opposing party.",
+    "options": {
+      "a": "run",
+      "b": "departed",
+      "c": "changed",
+      "d": "defected"
+    },
+    "answer": "d",
+    "paper_id": 6
+  },
+  {
+    "question_number": 59,
+    "question": "Many countries no longer have ............ punishment as the penalty for murder.",
+    "options": {
+      "a": "mortal",
+      "b": "corporal",
+      "c": "capital",
+      "d": "fatal"
+    },
+    "answer": "c",
+    "paper_id": 6
+  },
+  {
+    "question_number": 60,
+    "question": "The little boy ............ the disease from his mother.",
+    "options": {
+      "a": "contracted",
+      "b": "contacted",
+      "c": "received",
+      "d": "attracted"
+    },
+    "answer": "a",
+    "paper_id": 6
+  },
+  {
+    "question_number": 61,
+    "question": "The bride has ............ with her former lover.",
+    "options": {
+      "a": "eloped",
+      "b": "disappeared",
+      "c": "cleared",
+      "d": "escaped"
+    },
+    "answer": "a",
+    "paper_id": 7
+  },
+  {
+    "question_number": 62,
+    "question": "Rewarding hardworking people ............ them to do more.",
+    "options": {
+      "a": "permits",
+      "b": "motivates",
+      "c": "forces",
+      "d": "mandates"
+    },
+    "answer": "b",
+    "paper_id": 7
+  },
+  {
+    "question_number": 63,
+    "question": "The strife between them has deepened so much that ............ is almost impossible.",
+    "options": {
+      "a": "a unification",
+      "b": "an adjudication",
+      "c": "a reconciliation",
+      "d": "an agreement"
+    },
+    "answer": "c",
+    "paper_id": 7
+  },
+  {
+    "question_number": 64,
+    "question": "The dinosaur has long become ............ .",
+    "options": {
+      "a": "extinguished",
+      "b": "extinct",
+      "c": "exhausted",
+      "d": "expired"
+    },
+    "answer": "b",
+    "paper_id": 7
+  },
+  {
+    "question_number": 65,
+    "question": "There is an interesting article in the ............ issue of \"West Africa\".",
+    "options": {
+      "a": "existing",
+      "b": "current",
+      "c": "contemporary",
+      "d": "actual"
+    },
+    "answer": "b",
+    "paper_id": 7
+  },
+  {
+    "question_number": 66,
+    "question": "The two trade unions decided to ............ in order to form a stronger organization.",
+    "options": {
+      "a": "intermix",
+      "b": "amalgamate",
+      "c": "connect",
+      "d": "join"
+    },
+    "answer": "b",
+    "paper_id": 7
+  },
+  {
+    "question_number": 67,
+    "question": "Two ............ of the army were despatched to deal with the enemy troops.",
+    "options": {
+      "a": "battalions",
+      "b": "batches",
+      "c": "groups",
+      "d": "gangs"
+    },
+    "answer": "a",
+    "paper_id": 7
+  },
+  {
+    "question_number": 68,
+    "question": "The political party leader is not happy as many of the members have ............ to the opposing party.",
+    "options": {
+      "a": "run",
+      "b": "departed",
+      "c": "changed",
+      "d": "defected"
+    },
+    "answer": "d",
+    "paper_id": 7
+  },
+  {
+    "question_number": 69,
+    "question": "Many countries no longer have ............ punishment as the penalty for murder.",
+    "options": {
+      "a": "mortal",
+      "b": "corporal",
+      "c": "capital",
+      "d": "fatal"
+    },
+    "answer": "c",
+    "paper_id": 7
+  },
+  {
+    "question_number": 70,
+    "question": "The little boy ............ the disease from his mother.",
+    "options": {
+      "a": "contracted",
+      "b": "contacted",
+      "c": "received",
+      "d": "attracted"
+    },
+    "answer": "a",
+    "paper_id": 7
+  },
+  {
+    "question_number": 71,
+    "question": "The bride has ............ with her former lover.",
+    "options": {
+      "a": "eloped",
+      "b": "disappeared",
+      "c": "cleared",
+      "d": "escaped"
+    },
+    "answer": "a",
+    "paper_id": 8
+  },
+  {
+    "question_number": 72,
+    "question": "Rewarding hardworking people ............ them to do more.",
+    "options": {
+      "a": "permits",
+      "b": "motivates",
+      "c": "forces",
+      "d": "mandates"
+    },
+    "answer": "b",
+    "paper_id": 8
+  },
+  {
+    "question_number": 73,
+    "question": "The strife between them has deepened so much that ............ is almost impossible.",
+    "options": {
+      "a": "a unification",
+      "b": "an adjudication",
+      "c": "a reconciliation",
+      "d": "an agreement"
+    },
+    "answer": "c",
+    "paper_id": 8
+  },
+  {
+    "question_number": 74,
+    "question": "The dinosaur has long become ............ .",
+    "options": {
+      "a": "extinguished",
+      "b": "extinct",
+      "c": "exhausted",
+      "d": "expired"
+    },
+    "answer": "b",
+    "paper_id": 8
+  },
+  {
+    "question_number": 75,
+    "question": "There is an interesting article in the ............ issue of \"West Africa\".",
+    "options": {
+      "a": "existing",
+      "b": "current",
+      "c": "contemporary",
+      "d": "actual"
+    },
+    "answer": "b",
+    "paper_id": 8
+  },
+  {
+    "question_number": 76,
+    "question": "The two trade unions decided to ............ in order to form a stronger organization.",
+    "options": {
+      "a": "intermix",
+      "b": "amalgamate",
+      "c": "connect",
+      "d": "join"
+    },
+    "answer": "b",
+    "paper_id": 8
+  },
+  {
+    "question_number": 77,
+    "question": "Two ............ of the army were despatched to deal with the enemy troops.",
+    "options": {
+      "a": "battalions",
+      "b": "batches",
+      "c": "groups",
+      "d": "gangs"
+    },
+    "answer": "a",
+    "paper_id": 8
+  },
+  {
+    "question_number": 78,
+    "question": "The political party leader is not happy as many of the members have ............ to the opposing party.",
+    "options": {
+      "a": "run",
+      "b": "departed",
+      "c": "changed",
+      "d": "defected"
+    },
+    "answer": "d",
+    "paper_id": 8
+  },
+  {
+    "question_number": 79,
+    "question": "Many countries no longer have ............ punishment as the penalty for murder.",
+    "options": {
+      "a": "mortal",
+      "b": "corporal",
+      "c": "capital",
+      "d": "fatal"
+    },
+    "answer": "c",
+    "paper_id": 8
+  },
+  {
+    "question_number": 80,
+    "question": "The little boy ............ the disease from his mother.",
+    "options": {
+      "a": "contracted",
+      "b": "contacted",
+      "c": "received",
+      "d": "attracted"
+    },
+    "answer": "a",
+    "paper_id": 8
+  },
+  {
+    "question_number": 81,
+    "question": "The bride has ............ with her former lover.",
+    "options": {
+      "a": "eloped",
+      "b": "disappeared",
+      "c": "cleared",
+      "d": "escaped"
+    },
+    "answer": "a",
+    "paper_id": 9
+  },
+  {
+    "question_number": 82,
+    "question": "Rewarding hardworking people ............ them to do more.",
+    "options": {
+      "a": "permits",
+      "b": "motivates",
+      "c": "forces",
+      "d": "mandates"
+    },
+    "answer": "b",
+    "paper_id": 9
+  },
+  {
+    "question_number": 83,
+    "question": "The strife between them has deepened so much that ............ is almost impossible.",
+    "options": {
+      "a": "a unification",
+      "b": "an adjudication",
+      "c": "a reconciliation",
+      "d": "an agreement"
+    },
+    "answer": "c",
+    "paper_id": 9
+  },
+  {
+    "question_number": 84,
+    "question": "The dinosaur has long become ............ .",
+    "options": {
+      "a": "extinguished",
+      "b": "extinct",
+      "c": "exhausted",
+      "d": "expired"
+    },
+    "answer": "b",
+    "paper_id": 9
+  },
+  {
+    "question_number": 85,
+    "question": "There is an interesting article in the ............ issue of \"West Africa\".",
+    "options": {
+      "a": "existing",
+      "b": "current",
+      "c": "contemporary",
+      "d": "actual"
+    },
+    "answer": "b",
+    "paper_id": 9
+  },
+  {
+    "question_number": 86,
+    "question": "The two trade unions decided to ............ in order to form a stronger organization.",
+    "options": {
+      "a": "intermix",
+      "b": "amalgamate",
+      "c": "connect",
+      "d": "join"
+    },
+    "answer": "b",
+    "paper_id": 9
+  },
+  {
+    "question_number": 87,
+    "question": "Two ............ of the army were despatched to deal with the enemy troops.",
+    "options": {
+      "a": "battalions",
+      "b": "batches",
+      "c": "groups",
+      "d": "gangs"
+    },
+    "answer": "a",
+    "paper_id": 9
+  },
+  {
+    "question_number": 88,
+    "question": "The political party leader is not happy as many of the members have ............ to the opposing party.",
+    "options": {
+      "a": "run",
+      "b": "departed",
+      "c": "changed",
+      "d": "defected"
+    },
+    "answer": "d",
+    "paper_id": 9
+  },
+  {
+    "question_number": 89,
+    "question": "Many countries no longer have ............ punishment as the penalty for murder.",
+    "options": {
+      "a": "mortal",
+      "b": "corporal",
+      "c": "capital",
+      "d": "fatal"
+    },
+    "answer": "c",
+    "paper_id": 9
+  },
+  {
+    "question_number": 90,
+    "question": "The little boy ............ the disease from his mother.",
+    "options": {
+      "a": "contracted",
+      "b": "contacted",
+      "c": "received",
+      "d": "attracted"
+    },
+    "answer": "a",
+    "paper_id": 9
+  },
+  {
+    "question_number": 91,
+    "question": "I could not read what he wrote because his handwriting was ...........",
+    "options": {
+      "a": "tiny",
+      "b": "eligible",
+      "c": "untidy",
+      "d": "illegible"
+    },
+    "answer": "d",
+    "paper_id": 10
+  },
+  {
+    "question_number": 92,
+    "question": "When all the items on the agenda had been discussed, the meeting was ...........",
+    "options": {
+      "a": "dismissed",
+      "b": "postponed",
+      "c": "adjourned",
+      "d": "dissolved"
+    },
+    "answer": "c",
+    "paper_id": 10
+  },
+  {
+    "question_number": 93,
+    "question": "Occasionally, universities award .......... degrees to outstanding personalities.",
+    "options": {
+      "a": "ceremonial",
+      "b": "honorary",
+      "c": "temporary",
+      "d": "respectable"
+    },
+    "answer": "b",
+    "paper_id": 10
+  },
+  {
+    "question_number": 94,
+    "question": "His thoughtlessness is simply beyond ...........",
+    "options": {
+      "a": "idea",
+      "b": "assurance",
+      "c": "belief",
+      "d": "fate"
+    },
+    "answer": "c",
+    "paper_id": 10
+  },
+  {
+    "question_number": 95,
+    "question": "Many doctors have .......... to western countries for better opportunities.",
+    "options": {
+      "a": "migrated",
+      "b": "travelled",
+      "c": "immigrated",
+      "d": "fled"
+    },
+    "answer": "a",
+    "paper_id": 10
+  },
+  {
+    "question_number": 96,
+    "question": "The younger brother insisted that he should be a .......... to the account.",
+    "options": {
+      "a": "partner",
+      "b": "signatory",
+      "c": "guarantor",
+      "d": "participant"
+    },
+    "answer": "b",
+    "paper_id": 10
+  },
+  {
+    "question_number": 97,
+    "question": "The military was able to .......... the plan to overthrow the government.",
+    "options": {
+      "a": "fight",
+      "b": "disrupt",
+      "c": "thwart",
+      "d": "disturb"
+    },
+    "answer": "c",
+    "paper_id": 10
+  },
+  {
+    "question_number": 98,
+    "question": "She gave her poem to her teacher to .......... for the school magazine.",
+    "options": {
+      "a": "read",
+      "b": "edit",
+      "c": "correct",
+      "d": "label"
+    },
+    "answer": "b",
+    "paper_id": 10
+  },
+  {
+    "question_number": 99,
+    "question": "Freedom of movement is a .......... right of every citizen.",
+    "options": {
+      "a": "negotiated",
+      "b": "fundamental",
+      "c": "privileged",
+      "d": "foremost"
+    },
+    "answer": "b",
+    "paper_id": 10
+  },
+  {
+    "question_number": 100,
+    "question": "The governor granted the political prisoners ...........",
+    "options": {
+      "a": "asylum",
+      "b": "acquittal",
+      "c": "amnesty",
+      "d": "bail"
+    },
+    "answer": "c",
+    "paper_id": 10
+  },
+  {
+    "question_number": 101,
+    "question": "The recent floods in some countries have .......... many lives.",
+    "options": {
+      "a": "claimed",
+      "b": "drowned",
+      "c": "buried",
+      "d": "injured"
+    },
+    "answer": "a",
+    "paper_id": 11
+  },
+  {
+    "question_number": 102,
+    "question": "He does not smoke so the gift of an ashtray will not be quite ...........",
+    "options": {
+      "a": "admirable",
+      "b": "applicable",
+      "c": "appropriate",
+      "d": "attractive"
+    },
+    "answer": "c",
+    "paper_id": 11
+  },
+  {
+    "question_number": 103,
+    "question": "The reviewer did an excellent job at the book ...........",
+    "options": {
+      "a": "launch",
+      "b": "premiere",
+      "c": "session",
+      "d": "briefing"
+    },
+    "answer": "a",
+    "paper_id": 11
+  },
+  {
+    "question_number": 104,
+    "question": "The governor filed an .......... against the ruling of the tribunal.",
+    "options": {
+      "a": "injunction",
+      "b": "objection",
+      "c": "application",
+      "d": "appeal"
+    },
+    "answer": "d",
+    "paper_id": 11
+  },
+  {
+    "question_number": 105,
+    "question": "At the terminus, all passengers on the train will have to ...........",
+    "options": {
+      "a": "alight",
+      "b": "disembark",
+      "c": "descend",
+      "d": "dismount"
+    },
+    "answer": "a",
+    "paper_id": 11
+  },
+  {
+    "question_number": 106,
+    "question": "Reading the .......... of the famous king, one would see that he had many things to hide.",
+    "options": {
+      "a": "memoirs",
+      "b": "chronicles",
+      "c": "life",
+      "d": "monument"
+    },
+    "answer": "a",
+    "paper_id": 11
+  },
+  {
+    "question_number": 107,
+    "question": "The smaller boys had always drawn back in fear when the bully raised a fist, but this time they did not ...........",
+    "options": {
+      "a": "advance",
+      "b": "agree",
+      "c": "retaliate",
+      "d": "recoil"
+    },
+    "answer": "d",
+    "paper_id": 11
+  },
+  {
+    "question_number": 108,
+    "question": "The old man prayed for the .......... of his sins before he died.",
+    "options": {
+      "a": "omission",
+      "b": "commission",
+      "c": "permission",
+      "d": "remission"
+    },
+    "answer": "d",
+    "paper_id": 11
+  },
+  {
+    "question_number": 109,
+    "question": "Inflation has caused the cost of goods to ...........",
+    "options": {
+      "a": "escalate",
+      "b": "ascend",
+      "c": "intensify",
+      "d": "progress"
+    },
+    "answer": "a",
+    "paper_id": 11
+  },
+  {
+    "question_number": 110,
+    "question": "The economy of the country has remained .......... despite the crisis.",
+    "options": {
+      "a": "strong",
+      "b": "realistic",
+      "c": "tough",
+      "d": "firm"
+    },
+    "answer": "a",
+    "paper_id": 11
+  },
+  {
+    "question_number": 111,
+    "question": "The aggrieved customers staged a fierce .......... on the street.",
+    "options": {
+      "a": "fight",
+      "b": "protest",
+      "c": "argument",
+      "d": "contest"
+    },
+    "answer": "b",
+    "paper_id": 12
+  },
+  {
+    "question_number": 112,
+    "question": "The accused was brought before the jury for a court ...........",
+    "options": {
+      "a": "sitting",
+      "b": "hearing",
+      "c": "judging",
+      "d": "proceeding"
+    },
+    "answer": "b",
+    "paper_id": 12
+  },
+  {
+    "question_number": 113,
+    "question": "From his .......... one can tell that he is an athlete.",
+    "options": {
+      "a": "physique",
+      "b": "stature",
+      "c": "gait",
+      "d": "anatomy"
+    },
+    "answer": "a",
+    "paper_id": 12
+  },
+  {
+    "question_number": 114,
+    "question": "The death of that journalist is still .......... in mystery.",
+    "options": {
+      "a": "conveyed",
+      "b": "shadowed",
+      "c": "shrouded",
+      "d": "confined"
+    },
+    "answer": "c",
+    "paper_id": 12
+  },
+  {
+    "question_number": 115,
+    "question": "The defendant was charged with .......... because he caused his neighbour's death.",
+    "options": {
+      "a": "fratricide",
+      "b": "patricide",
+      "c": "genocide",
+      "d": "homicide"
+    },
+    "answer": "d",
+    "paper_id": 12
+  },
+  {
+    "question_number": 116,
+    "question": "Seeing a young crop .......... from the soil is a rare experience.",
+    "options": {
+      "a": "trail",
+      "b": "sprout",
+      "c": "project",
+      "d": "creep"
+    },
+    "answer": "b",
+    "paper_id": 12
+  },
+  {
+    "question_number": 117,
+    "question": "Lawyers are still making efforts to interpret the new ...........",
+    "options": {
+      "a": "language",
+      "b": "technique",
+      "c": "system",
+      "d": "statute"
+    },
+    "answer": "d",
+    "paper_id": 12
+  },
+  {
+    "question_number": 118,
+    "question": "The cargo was intercepted on sea by ...........",
+    "options": {
+      "a": "pirates",
+      "b": "thieves",
+      "c": "terrorists",
+      "d": "robbers"
+    },
+    "answer": "a",
+    "paper_id": 12
+  },
+  {
+    "question_number": 119,
+    "question": "The doctors .......... Bola's grandmother after the heart attack.",
+    "options": {
+      "a": "regenerated",
+      "b": "resuscitated",
+      "c": "resurrected",
+      "d": "revivified"
+    },
+    "answer": "b",
+    "paper_id": 12
+  },
+  {
+    "question_number": 120,
+    "question": "Because the couple cannot agree on many things, their relationship is now ...........",
+    "options": {
+      "a": "stressed",
+      "b": "uneasy",
+      "c": "strained",
+      "d": "tensed"
+    },
+    "answer": "c",
+    "paper_id": 12
+  },
+  {
+    "question_number": 121,
+    "question": "The incumbent chairman won the election by a .......... of twenty votes.",
+    "options": {
+      "a": "surplus",
+      "b": "consensus",
+      "c": "space",
+      "d": "margin"
+    },
+    "answer": "d",
+    "paper_id": 13
+  },
+  {
+    "question_number": 122,
+    "question": "Since all items on the agenda had been discussed, the meeting was ...........",
+    "options": {
+      "a": "dismissed",
+      "b": "suspended",
+      "c": "adjourned",
+      "d": "dissolved"
+    },
+    "answer": "c",
+    "paper_id": 13
+  },
+  {
+    "question_number": 123,
+    "question": "The police explained that all the aggrieved persons should seek .......... in the court of law.",
+    "options": {
+      "a": "redress",
+      "b": "litigation",
+      "c": "address",
+      "d": "restoration"
+    },
+    "answer": "a",
+    "paper_id": 13
+  },
+  {
+    "question_number": 124,
+    "question": "Our principal has a large .......... of cows.",
+    "options": {
+      "a": "gang",
+      "b": "herd",
+      "c": "skein",
+      "d": "flock"
+    },
+    "answer": "b",
+    "paper_id": 13
+  },
+  {
+    "question_number": 125,
+    "question": "The first storey building in Nigeria stands as a historic ...........",
+    "options": {
+      "a": "effigy",
+      "b": "artefact",
+      "c": "monument",
+      "d": "edifice"
+    },
+    "answer": "c",
+    "paper_id": 13
+  },
+  {
+    "question_number": 126,
+    "question": "I returned from the vacation refreshed and ...........",
+    "options": {
+      "a": "rejuvenated",
+      "b": "revived",
+      "c": "reloaded",
+      "d": "remodelled"
+    },
+    "answer": "a",
+    "paper_id": 13
+  },
+  {
+    "question_number": 127,
+    "question": "She was advised to see a .......... because she had an unusual skin disease.",
+    "options": {
+      "a": "cardiologist",
+      "b": "dermatologist",
+      "c": "gynaecologist",
+      "d": "ophthalmologist"
+    },
+    "answer": "b",
+    "paper_id": 13
+  },
+  {
+    "question_number": 128,
+    "question": "The doctor's .......... was that the patient was suffering from cancer.",
+    "options": {
+      "a": "prediction",
+      "b": "prescription",
+      "c": "diagnosis",
+      "d": "analysis"
+    },
+    "answer": "c",
+    "paper_id": 13
+  },
+  {
+    "question_number": 129,
+    "question": "Tom's father gave him a valuable gift as an .......... to make him work harder in school.",
+    "options": {
+      "a": "incentive",
+      "b": "attraction",
+      "c": "interest",
+      "d": "offer"
+    },
+    "answer": "a",
+    "paper_id": 13
+  },
+  {
+    "question_number": 130,
+    "question": "We have not yet heard the weather ...........",
+    "options": {
+      "a": "forecast",
+      "b": "broadcast",
+      "c": "prediction",
+      "d": "announcement"
+    },
+    "answer": "a",
+    "paper_id": 13
+  },
+  {
+    "question_number": 131,
+    "question": "Mountainous regions are prone to volcanic ...........",
+    "options": {
+      "a": "emissions",
+      "b": "release",
+      "c": "discharge",
+      "d": "eruptions"
+    },
+    "answer": "d",
+    "paper_id": 14
+  },
+  {
+    "question_number": 132,
+    "question": "Some students are fond of .......... away their money on frivolous things.",
+    "options": {
+      "a": "putting",
+      "b": "donating",
+      "c": "giving",
+      "d": "frittering"
+    },
+    "answer": "d",
+    "paper_id": 14
+  },
+  {
+    "question_number": 133,
+    "question": "The doctor had earlier warned that the patient might develop an .......... to Septrin.",
+    "options": {
+      "a": "addiction",
+      "b": "infection",
+      "c": "allergy",
+      "d": "illness"
+    },
+    "answer": "c",
+    "paper_id": 14
+  },
+  {
+    "question_number": 134,
+    "question": "We need you to be the .........., in case the actor is unable to make it.",
+    "options": {
+      "a": "miscast",
+      "b": "cameo",
+      "c": "actress",
+      "d": "understudy"
+    },
+    "answer": "d",
+    "paper_id": 14
+  },
+  {
+    "question_number": 135,
+    "question": "The revelations rendered her .......... for reelection questionable.",
+    "options": {
+      "a": "opportunity",
+      "b": "eligibility",
+      "c": "morality",
+      "d": "competence"
+    },
+    "answer": "b",
+    "paper_id": 14
+  },
+  {
+    "question_number": 136,
+    "question": "The .......... of a higher turnover next year may be affected by the spiral inflation.",
+    "options": {
+      "a": "calculation",
+      "b": "budget",
+      "c": "forecast",
+      "d": "suggestion"
+    },
+    "answer": "c",
+    "paper_id": 14
+  },
+  {
+    "question_number": 137,
+    "question": "The new manager did not .......... responsibilities because she felt she can do everything by herself.",
+    "options": {
+      "a": "delegate",
+      "b": "distribute",
+      "c": "share",
+      "d": "provide"
+    },
+    "answer": "a",
+    "paper_id": 14
+  },
+  {
+    "question_number": 138,
+    "question": "The man was honoured for fighting .......... in the war.",
+    "options": {
+      "a": "gallantly",
+      "b": "properly",
+      "c": "practically",
+      "d": "furiously"
+    },
+    "answer": "a",
+    "paper_id": 14
+  },
+  {
+    "question_number": 139,
+    "question": "There will be a yearly .......... to determine each employee's contribution to the organisation.",
+    "options": {
+      "a": "placement",
+      "b": "interview",
+      "c": "assessment",
+      "d": "supervision"
+    },
+    "answer": "c",
+    "paper_id": 14
+  },
+  {
+    "question_number": 140,
+    "question": "The teacher reached the .......... of his career before he retired.",
+    "options": {
+      "a": "ultimate",
+      "b": "end",
+      "c": "top",
+      "d": "peak"
+    },
+    "answer": "d",
+    "paper_id": 14
+  }
+]

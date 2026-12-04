@@ -1,0 +1,389 @@
+{
+  "year": 2016,
+  "status": "partial",
+  "notes": [
+    "2016 Paper 2 Theory Section A (questions and solutions) (book pages 174-175)",
+    "2016 objective: questions 21-45 are on p.173 which was not photographed; only their answer-key letters are recorded (question_source = not_in_photos).",
+    "2016 practical: only the questions are in the photos; solutions are on the next page(s)."
+  ],
+  "total_questions": 4,
+  "questions": [
+    {
+      "number": 1,
+      "parts": [
+        {
+          "number": "1(a)(i)",
+          "type": "theory",
+          "question": "List three forms in which living cells exist.",
+          "question_source": "visible_in_book (p.174)",
+          "answer": [
+            "Single/free-living",
+            "colony/colonial",
+            "Filamentous/filament"
+          ],
+          "source_page": "p174"
+        },
+        {
+          "number": "1(a)(ii)",
+          "type": "theory",
+          "question": "Give one example each of the forms listed in 1(a)(i).",
+          "question_source": "visible_in_book (p.174)",
+          "answer": {
+            "Single/free-living": [
+              "Amoeba",
+              "Chlamydomonas",
+              "Paramecium"
+            ],
+            "Colony/colonial": [
+              "Eudorina",
+              "Pandorina",
+              "Volvox"
+            ],
+            "Filamentous/filament": [
+              "Spirogyra",
+              "Chladophora (Cladophora)"
+            ]
+          },
+          "source_page": "p174"
+        },
+        {
+          "number": "1(b)",
+          "type": "theory",
+          "question": "Make a diagram 6cm-10cm long of a typical plant cell and label fully.",
+          "question_source": "visible_in_book (p.174)",
+          "answer": {
+            "labels": [
+              "Cell wall",
+              "Vacuole",
+              "Chloroplast",
+              "Mitochondrion",
+              "Nucleus",
+              "Nucleolus",
+              "Golgi body",
+              "Cell membrane"
+            ],
+            "caption": "Plant cell"
+          },
+          "source_page": "p174",
+          "image": "images/2016_plant_cell_diagram_2016.png"
+        },
+        {
+          "number": "1(c)(i)",
+          "type": "theory",
+          "question": "In a tabular form, state three differences between a plant cell and an animal cell.",
+          "question_source": "visible_in_book (p.174)",
+          "answer": {
+            "format": "table",
+            "columns": [
+              "Plant cells",
+              "Animal cells"
+            ],
+            "rows": [
+              [
+                "Comparatively large in size",
+                "Comparatively small in size"
+              ],
+              [
+                "Presence of cellulose cell wall",
+                "Absence of cellulose cell wall"
+              ],
+              [
+                "Presence of plastids e.g. chloroplasts",
+                "Absence of plastids"
+              ],
+              [
+                "Presence of large permanent central vacuoles",
+                "Vacuoles may or may not be present; if present are usually small and temporary."
+              ],
+              [
+                "Have less dense protoplasm",
+                "Have more dense protoplasm"
+              ],
+              [
+                "Store carbohydrates as starch granules.",
+                "Store carbohydrates as glycogen."
+              ],
+              [
+                "Store lipids as oil",
+                "Store lipids as fat"
+              ],
+              [
+                "Mostly rectangular in shape",
+                "Mostly spherical in shape"
+              ],
+              [
+                "Centriole absent",
+                "Centriole present"
+              ],
+              [
+                "Cytoplasm pushed to the cell wall",
+                "Cytoplasm spread all over the cell."
+              ]
+            ]
+          },
+          "source_page": "p174",
+          "notes": "Book lists ten; question asks for three."
+        },
+        {
+          "number": "1(c)(ii)",
+          "type": "theory",
+          "question": "State three similarities between a plant cell and an animal cell.",
+          "question_source": "visible_in_book (p.174)",
+          "answer": [
+            "Both have cell membrane",
+            "Both have nucleus",
+            "Both have mitochondria",
+            "Both have endoplasmic reticula",
+            "Both have golgi bodies",
+            "Both have ribosomes",
+            "Both have chromatids and nucleolus in their nuclei",
+            "Both have nuclear membrane"
+          ],
+          "source_page": "p174"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "parts": [
+        {
+          "number": "2(a)",
+          "type": "theory",
+          "question": "In sequence, name the organs that continue the alimentary canal of humans.",
+          "question_source": "visible_in_book (p.174)",
+          "answer": [
+            "Mouth/buccal cavity",
+            "Oesophagus/gullet",
+            "Stomach",
+            "Duodenum",
+            "Ileum/Jejunum/Small intestine",
+            "Caecum/Colon/Large intestine",
+            "Rectum"
+          ],
+          "source_page": "p174"
+        },
+        {
+          "number": "2(b)(i)",
+          "type": "theory",
+          "question": "State three structural differences between the alimentary canal of a bird and human.",
+          "question_source": "visible_in_book (p.174)",
+          "answer": {
+            "format": "table",
+            "columns": [
+              "Bird",
+              "Human"
+            ],
+            "rows": [
+              [
+                "Beak present/mouth modified to beak",
+                "Beak absent/mouth present"
+              ],
+              [
+                "Teeth absent",
+                "Teeth present"
+              ],
+              [
+                "Anal pore modified to cloaca",
+                "Anal pore modified into anus"
+              ]
+            ]
+          },
+          "source_page": "p174"
+        },
+        {
+          "number": "2(b)(ii)",
+          "type": "theory",
+          "question": "State three structural similarities between the alimentary canal of a bird and human.",
+          "question_source": "visible_in_book (p.174)",
+          "answer": [
+            "They both have mouth",
+            "Oesophagus",
+            "Stomach"
+          ],
+          "source_page": "p175",
+          "notes": "List starts at the top edge of p.175; may continue above the visible part."
+        },
+        {
+          "number": "2(c)",
+          "type": "theory",
+          "question": "Explain briefly how the dentition of herbivores is adapted for feeding.",
+          "question_source": "visible_in_book (p.174)",
+          "answer": [
+            "Elongated/curved incisor; for cutting grass/herbs",
+            "Thick horny pad; against which the lower incisors bite",
+            "Absence of canines/presence of diastema; allows tongue to roll the cropped grass",
+            "Broad surfaces of the cheek teeth/molars; for grinding/chewing",
+            "Ridges/furrows on cheek teeth/molars; for grinding/chewing"
+          ],
+          "source_page": "p175"
+        },
+        {
+          "number": "2(d)",
+          "type": "theory",
+          "question": "State two roles of the pancreas in digestion.",
+          "question_source": "visible_in_book (p.174)",
+          "answer": [
+            "Produces pancreatic juices which contain enzymes",
+            "Trypsin in the pancreatic juice digest protein to peptide/peptones",
+            "Sodium bicarbonate in the pancreatic juice neutralizes the Hcl from the stomach/produces alkaline medium"
+          ],
+          "source_page": "p175"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "parts": [
+        {
+          "number": "3(a)(i)",
+          "type": "theory",
+          "question": "What is habitat?",
+          "question_source": "visible_in_book (p.174)",
+          "answer": "The natural dwelling place of an organism or a place where an organism lives successfully.",
+          "source_page": "p175"
+        },
+        {
+          "number": "3(a)(ii)",
+          "type": "theory",
+          "question": "Explain briefly three roles of a decomposer in an ecosystem.",
+          "question_source": "visible_in_book (p.174)",
+          "answer": "Decomposer are organisms which bring about the decay of dead parts/whole of plants/animals to produce manure/humus. They release nutrients in them into the soils, which are absorbed by roots of plants and used to build new plant tissues thus help in nutrient recycling.",
+          "source_page": "p175"
+        },
+        {
+          "number": "3(b)",
+          "type": "theory",
+          "question": "Explain briefly energy flow in a freshwater habitat.",
+          "question_source": "visible_in_book (p.174)",
+          "answer": "Simple aquatic plants such as pistia, spirogyra, etc. use energy from the sun to photosynthesize. The food produced is eaten by primary consumer (i.e small aquatic animals). The small aquatic animals would be eaten by bigger aquatic animals or secondary consumers. Tertiary consumer or a much bigger fish will feed on the secondary consumer. In the process of feeding, energy flows from one trophic level to another and decreases progressively. When the plants and animals die, they decompose and energy is lost.",
+          "source_page": "p175"
+        },
+        {
+          "number": "3(c)(i)",
+          "type": "theory",
+          "question": "State three harmful effects of micro-organisms to plants.",
+          "question_source": "visible_in_book (p.174)",
+          "answer": [
+            "They cause diseases",
+            "They can cause undesirable quantities of plants/plant products",
+            "They cause spoilage",
+            "They lead to wastage",
+            "Reduction in yield"
+          ],
+          "source_page": "p175"
+        },
+        {
+          "number": "3(c)(ii)",
+          "type": "theory",
+          "question": "State six beneficial effects of micro-organisms to humans.",
+          "question_source": "visible_in_book (p.174)",
+          "answer": [
+            "Bacteria/decomposer help to decompose dead organisms to release nutrients.",
+            "Bacteria is used in cleaning mopping up oil spillage",
+            "Used in fermentation of food (cocoa beans, garri, locust beans)",
+            "Used to make vinegar",
+            "Used in making alcoholic beverages/wine/beer/spirit",
+            "Used in making some antibiotics, e.g Penicillin"
+          ],
+          "source_page": "p175"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "parts": [
+        {
+          "number": "4(a)(i)",
+          "type": "theory",
+          "question": "Explain the term agglutination as used in blood transfusion.",
+          "question_source": "visible_in_book (p.174)",
+          "answer": "The clumping together of antigens of red blood cells with the corresponding antibodies in the plasma of incompatible blood group",
+          "source_page": "p175"
+        },
+        {
+          "number": "4(a)(ii)",
+          "type": "theory",
+          "question": "Copy and complete the table of blood transfusion between donors and recipients using (+) for compatibility and (-) for incompatibility.",
+          "question_source": "visible_in_book (p.174)",
+          "answer": {
+            "format": "table",
+            "columns": [
+              "Donor \\ Recipient",
+              "A",
+              "B",
+              "AB",
+              "O"
+            ],
+            "rows": [
+              [
+                "A",
+                "+",
+                "-",
+                "+",
+                "-"
+              ],
+              [
+                "B",
+                "-",
+                "+",
+                "+",
+                "-"
+              ],
+              [
+                "AB",
+                "-",
+                "-",
+                "+",
+                "-"
+              ],
+              [
+                "O",
+                "+",
+                "+",
+                "+",
+                "+"
+              ]
+            ]
+          },
+          "source_page": "p175",
+          "image": "images/2016_blood_transfusion_table_2016.png",
+          "notes": "Cell values read from a slightly skewed photo; they match standard ABO compatibility."
+        },
+        {
+          "number": "4(b)(i)",
+          "type": "theory",
+          "question": "Explain how mosquito larva is adapted for obtaining food.",
+          "question_source": "visible_in_book (p.174)",
+          "answer": [
+            "Posses a pair of ciliated mouth brushes, for creating water current to carry water with food particles into the mouth",
+            "Its mouth brushes filter food out of water and sweep it into the mouth"
+          ],
+          "source_page": "p175"
+        },
+        {
+          "number": "4(b)(ii)",
+          "type": "theory",
+          "question": "Explain how dodder plant is adapted for obtaining food.",
+          "question_source": "visible_in_book (p.174)",
+          "answer": [
+            "Possess haustoria, for penetrating host plant tissue to obtaining food/water"
+          ],
+          "source_page": "p175"
+        },
+        {
+          "number": "4(b)(iii)",
+          "type": "theory",
+          "question": "Explain how grasshopper is adapted for obtaining food.",
+          "question_source": "visible_in_book (p.174)",
+          "answer": [
+            "Possess mandibles/heavy toothed jaw-like structures, for cutting crushing food/plant materials",
+            "Possess maxillae for directing food to mandibles/cutting/grinding food",
+            "Labrum for holding food/plant materials",
+            "Labium for guiding foods/prevent it from falling off"
+          ],
+          "source_page": "p175"
+        }
+      ]
+    }
+  ]
+}

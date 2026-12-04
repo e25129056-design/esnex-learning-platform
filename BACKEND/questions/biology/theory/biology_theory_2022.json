@@ -1,0 +1,192 @@
+{
+  "year": 2022,
+  "status": "partial",
+  "total_questions": 2,
+  "instruction": "Only the tail of the 2022 marking solutions was photographed (end of Q4 and Q5). Question wording is inferred from the answers.",
+  "questions": [
+    {
+      "number": 4,
+      "parts": [
+        {
+          "label": "(d)",
+          "question_inferred": true,
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Define blood transfusion.",
+              "answer": "The act of administering blood, from a healthy donor to a patient/recipient that needs/requires it."
+            },
+            {
+              "label": "ii",
+              "question": "Define antigen.",
+              "answer": "A substance/protein found on the surface of the red blood cells, that could stimulate or trigger the production of antibodies in the body/blood plasma."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "parts": [
+        {
+          "label": "(a)",
+          "question_inferred": true,
+          "question": "Differences and similarities between the alimentary canals of earthworm and cockroach.",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Differences",
+              "table": {
+                "columns": [
+                  "Earthworm",
+                  "Cockroach"
+                ],
+                "answer_rows": [
+                  [
+                    "Alimentary canal not divided/simple",
+                    "Alimentary canal divided into foregut, midgut and hindgut/developed"
+                  ],
+                  [
+                    "No malpighian tubules attached",
+                    "Malpighian tubules attached"
+                  ],
+                  [
+                    "Simple/sucking mouth parts",
+                    "Elaborate/biting/chewing mouthparts"
+                  ],
+                  [
+                    "Absence of mesenteric caecum",
+                    "Presence of mesenteric caecum"
+                  ]
+                ]
+              }
+            },
+            {
+              "label": "ii",
+              "question": "Similarities",
+              "answer": [
+                "Both have mouth",
+                "Both have oesophagus",
+                "Both have crop",
+                "Both have small intestine",
+                "Both have anus"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question_inferred": true,
+          "question": "Water cycle / water in living things.",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Name the substance cycled.",
+              "answer": "Water"
+            },
+            {
+              "label": "ii",
+              "question": "Ways in which water enters and leaves living things.",
+              "answer": [
+                "Plants and animals produce water as a by-product of respiration",
+                "Plants absorb water; animals drink water for body metabolism",
+                "Plants give off water through transpiration",
+                "Animals give off water by perspiration/sweating/urinating/excretion"
+              ]
+            },
+            {
+              "label": "iii",
+              "question": "Name the processes X, Y and Z (water cycle diagram, not photographed).",
+              "answer": {
+                "X": "Condensation",
+                "Y": "Evaporation",
+                "Z": "Evaporation"
+              }
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "question_inferred": true,
+          "question": "Name organs associated with excretion in humans and three diseases that affect each organ.",
+          "table": {
+            "columns": [
+              "Organ associated with excretion in humans",
+              "Three diseases each that affect the organ"
+            ],
+            "answer_rows": [
+              [
+                "Kidneys",
+                "Nephritis; kidney stones; diuresis; kidney cancer; polycystic kidney disease; diabetes insipidus"
+              ],
+              [
+                "Liver",
+                "Cirrhosis; hepatitis; jaundice; dropsy; gall stones; diabetes mellitus; cancer"
+              ],
+              [
+                "Skin",
+                "Scabies; ringworm; acne; eczema; boil; leprosy; cancer; dermatitis"
+              ],
+              [
+                "Lungs",
+                "Bronchitis; cancer; asthma; tuberculosis; pulmonary fibrosis"
+              ]
+            ]
+          }
+        },
+        {
+          "label": "(d)",
+          "question_inferred": true,
+          "question": "Decay",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Define decay.",
+              "answer": "The breakdown of complex organic matter into small/simple compounds so that their nutrient can be absorbed."
+            },
+            {
+              "label": "ii",
+              "question": "Name organisms responsible for decay.",
+              "answer": [
+                "Bacteria",
+                "Fungi",
+                "Saprophytes",
+                "Detritivores/decomposers"
+              ]
+            },
+            {
+              "label": "iii",
+              "question": "Factors affecting decay.",
+              "answer": [
+                "Temperature/heat/warmth",
+                "Amount of oxygen",
+                "Amount of water",
+                "Osmotic pressure"
+              ]
+            },
+            {
+              "label": "iv",
+              "question": "Name elements recycled by decay.",
+              "answer": [
+                "Carbon",
+                "Nitrogen"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(e)",
+          "question_inferred": true,
+          "question": "Nutrition of carnivorous plants.",
+          "answer": [
+            "They obtain nutrients from trapped insects and other small animals",
+            "The trapped insects are digested by proteolytic enzymes extracellularly",
+            "And the amino acids are absorbed",
+            "Carnivorous plants grow on soils that are poor in nitrogen",
+            "Animal proteins supplement the nitrogenous compounds"
+          ]
+        }
+      ]
+    }
+  ]
+}

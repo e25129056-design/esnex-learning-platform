@@ -1,0 +1,652 @@
+{
+  "exam": "WASSCE 2022 General Mathematics/Mathematics (Core) 1 – Objective Test",
+  "subject": "General Mathematics",
+  "year": 2022,
+  "type": "objective",
+  "total_questions": 50,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Evaluate, correct to four significant figures, (573.06 × 184.25).",
+      "options": {
+        "A": "105600.00",
+        "B": "105622.00",
+        "C": "105500.00",
+        "D": "105532.00"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "105600.00"
+    },
+    {
+      "number": 2,
+      "question": "Change 432_five to a number in base three.",
+      "options": {
+        "A": "10100_three",
+        "B": "11100_three",
+        "C": "11101_three",
+        "D": "10110_three"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "11100_three"
+    },
+    {
+      "number": 3,
+      "question": "Given that A and B are sets such that n(A) = 8, n(B) = 12 and n(A∩B) = 3, find n(A∪B).",
+      "options": {
+        "A": "15",
+        "B": "17",
+        "C": "20",
+        "D": "23"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "17"
+    },
+    {
+      "number": 4,
+      "question": "If √24 + √96 − √600 = y√6, find the value of y.",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "-2",
+        "D": "-4"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "-4"
+    },
+    {
+      "number": 5,
+      "question": "Evaluate 23 × 54 (mod 7).",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "5",
+        "D": "6"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "3"
+    },
+    {
+      "number": 6,
+      "question": "If 4^(3x) = 16^(x+1), find the value of x.",
+      "image": null,
+      "answer": "B",
+      "answer_text": "2 (computed)",
+      "note": "Options are not legible in the photo. 4^(3x) = 16^(x+1) gives 6x = 4x + 4, so x = 2; the book key is B."
+    },
+    {
+      "number": 7,
+      "question": "A weaver bought a bundle of grass for $50.00 from which he made 8 mats. If each mat was sold for $15.00, find the percentage profit.",
+      "options": {
+        "A": "240%",
+        "B": "140%",
+        "C": "120%",
+        "D": "40%"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "140%"
+    },
+    {
+      "number": 8,
+      "question": "Find the 17th term of the Arithmetic Progression (A.P.): -6, -1, 4, ...",
+      "options": {
+        "A": "-91",
+        "B": "-86",
+        "C": "74",
+        "D": "79"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "74"
+    },
+    {
+      "number": 9,
+      "question": "M varies directly as n and inversely as the square of p. If M = 3 when n = 2 and p = 1, find M in terms of n and p.",
+      "options": {
+        "A": "M = 3n/(2p²)",
+        "B": "M = 2n/(3p²)",
+        "C": "M = 2n/(3p)",
+        "D": "M = 3n²/(2p²)"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "M = 3n/(2p²)"
+    },
+    {
+      "number": 10,
+      "question": "If a = 3 and b = -7, find the value of (5b + (a+b)²)/(a−b)².",
+      "options": {
+        "A": "0.51",
+        "B": "0.19",
+        "C": "-0.19",
+        "D": "-0.51"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "-0.19"
+    },
+    {
+      "number": 11,
+      "question": "Three boys shared D 10,500.00 in the ratio 6 : 7 : 8. Find the largest share.",
+      "options": {
+        "A": "D 4,000.00",
+        "B": "D 5,000.00",
+        "C": "D 4,500.00",
+        "D": "D 3,500.00"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "D 4,000.00"
+    },
+    {
+      "number": 12,
+      "question": "The length of a piece of stick is 1.75 m. A boy measured it as 1.80 m. Find the percentage error.",
+      "options": {
+        "A": "4 4/7%",
+        "B": "2 6/7%",
+        "C": "2 7/9%",
+        "D": "4 7/9%"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "2 6/7%"
+    },
+    {
+      "number": 13,
+      "question": "If 5x + 3y = 4 and 5x − 3y = 2, what is the value of (25x² − 9y²)?",
+      "options": {
+        "A": "20",
+        "B": "16",
+        "C": "2",
+        "D": "8"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "8"
+    },
+    {
+      "number": 14,
+      "question": "Mary has $3.00 more than Ben but $5.00 less than Jane. If Mary has $x, how much does Jane and Ben have altogether?",
+      "options": {
+        "A": "$(2x−8)",
+        "B": "$(2x+8)",
+        "C": "$(2x−2)",
+        "D": "$(2x+2)"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "$(2x+2)"
+    },
+    {
+      "number": 15,
+      "question": "Consider the statements: p: Stephen is intelligent; q: Stephen is good at Mathematics. If p ⇒ q, which of the following is a valid conclusion?",
+      "image": null,
+      "answer": "C",
+      "answer_text": "If Stephen is not good at Mathematics, then he is not intelligent",
+      "note": "Options were not copied from the photo. The valid conclusion from p ⇒ q is the contrapositive: 'If Stephen is not good at Mathematics, then he is not intelligent'. The book key is C, so check that this is option C in the book."
+    },
+    {
+      "number": 16,
+      "question": "What value of p will make (x² − 4x + p) a perfect square?",
+      "options": {
+        "A": "-2",
+        "B": "16",
+        "C": "4",
+        "D": "-8"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "4"
+    },
+    {
+      "number": 17,
+      "question": "Find the value of x such that 1/x + 4/(3x) − 5/(6x) + 1 is zero.",
+      "image": null,
+      "answer": "C",
+      "answer_text": "−3/2",
+      "note": "Printed key says B (1/4). 1/x + 4/(3x) − 5/(6x) + 1 = 3/(2x) + 1 = 0 gives x = −3/2, which is option C.",
+      "options": {
+        "A": "1/6",
+        "B": "1/4",
+        "C": "−3/2",
+        "D": "−7/6"
+      },
+      "book_key": "B"
+    },
+    {
+      "number": 18,
+      "question": "Make t the subject of k = m√((t − p)/r).",
+      "options": {
+        "A": "t = (rk² + p)/m²",
+        "B": "t = (rk² + pm²)/m²",
+        "C": "t = (rk² − p)/m²",
+        "D": "t = (rk² + p²)/m²"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "t = (rk² + pm²)/m²"
+    },
+    {
+      "number": 19,
+      "question": "In the diagram, |XY| = |YZ| and ∠XYZ = 130°. Find the value of y.",
+      "options": {
+        "A": "50°",
+        "B": "65°",
+        "C": "25°",
+        "D": "155°"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "155°",
+      "note": "Diagram is on page 214, whose photo was not received, so there is no image yet."
+    },
+    {
+      "number": 20,
+      "question": "An exterior angle of a regular polygon is 22.5°. Find the number of sides.",
+      "options": {
+        "A": "13",
+        "B": "14",
+        "C": "15",
+        "D": "16"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "16"
+    },
+    {
+      "number": 21,
+      "question": "In the diagram, ∠POQ = 150° and the radius of the circle PSQR is 4.2 cm. [Take π = 22/7] Find the length of the minor arc PRQ.",
+      "options": {
+        "A": "11.00 cm",
+        "B": "15.40 cm",
+        "C": "17.64 cm",
+        "D": "23.10 cm"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "11.00 cm",
+      "note": "Diagram is on page 214, whose photo was not received, so there is no image yet."
+    },
+    {
+      "number": 22,
+      "question": "In the diagram, ∠POQ = 150° and the radius of the circle PSQR is 4.2 cm. [Take π = 22/7] Find the area of the sector OPSQ.",
+      "options": {
+        "A": "15.40 cm²",
+        "B": "17.64 cm²",
+        "C": "23.10 cm²",
+        "D": "32.34 cm²"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "32.34 cm²",
+      "note": "Diagram is on page 214, whose photo was not received, so there is no image yet."
+    },
+    {
+      "number": 23,
+      "question": "A ladder 6 m long leans against a vertical wall at an angle 53° to the horizontal. How high up the wall does the ladder reach?",
+      "options": {
+        "A": "3.611 m",
+        "B": "4.521 m",
+        "C": "3.962 m",
+        "D": "4.792 m"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "4.792 m",
+      "note": "Printed key says C (3.962 m). Height = 6 sin 53° = 4.792 m (option D); 6 cos 53° = 3.611 m.",
+      "book_key": "C"
+    },
+    {
+      "number": 24,
+      "question": "A cylinder, opened at one end, has a radius of 3.5 cm and height 8 cm. Calculate the total surface area. [Take π = 22/7]",
+      "options": {
+        "A": "126.5 cm²",
+        "B": "165.0 cm²",
+        "C": "212.0 cm²",
+        "D": "214.5 cm²"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "214.5 cm²"
+    },
+    {
+      "number": 25,
+      "question": "In the diagram, ∠ZWY and ∠WYX are right angles. Find the perimeter of WXYZ.",
+      "options": {
+        "A": "30 cm",
+        "B": "32 cm",
+        "C": "35 cm",
+        "D": "37 cm"
+      },
+      "image": "/questions/mathematics/images/2022/obj_q25.jpg",
+      "answer": "B",
+      "answer_text": "32 cm"
+    },
+    {
+      "number": 26,
+      "question": "The length of a rectangle is 10 cm. If its perimeter is 28 cm, find the area.",
+      "options": {
+        "A": "30 cm²",
+        "B": "40 cm²",
+        "C": "60 cm²",
+        "D": "80 cm²"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "40 cm²"
+    },
+    {
+      "number": 27,
+      "question": "In the diagram, MRW and MNST are straight lines. |MN| = |NR|, ∠MNR = 110° and ∠WRS = 86°. Find the value of x.",
+      "options": {
+        "A": "86°",
+        "B": "70°",
+        "C": "51°",
+        "D": "42°"
+      },
+      "image": "/questions/mathematics/images/2022/obj_q27.jpg",
+      "answer": "C",
+      "answer_text": "51°"
+    },
+    {
+      "number": 28,
+      "question": "A boy 1.4 m tall stood 10 m away from a tree of height 12 m. Calculate, correct to the nearest degree, the angle of elevation of the top of the tree from the boy's eyes.",
+      "options": {
+        "A": "71°",
+        "B": "47°",
+        "C": "19°",
+        "D": "8°"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "47°",
+      "note": "Printed as 'A boy 14 m tall'; read as 1.4 m, which gives tan θ = (12 − 1.4)/10 and θ = 47°, matching the key (B)."
+    },
+    {
+      "number": 29,
+      "question": "Given that sin (5x − 28)° = cos (3x − 50)°, 0° ≤ x ≤ 90°, find the value of x.",
+      "options": {
+        "A": "39",
+        "B": "32",
+        "C": "21",
+        "D": "14"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "21"
+    },
+    {
+      "number": 30,
+      "question": "In the diagram, MNR is a tangent to the circle with centre O at N and ∠NOS = 108°. Find ∠OSN.",
+      "options": {
+        "A": "72°",
+        "B": "42°",
+        "C": "36°",
+        "D": "18°"
+      },
+      "image": "/questions/mathematics/images/2022/obj_q30_31.jpg",
+      "answer": "C",
+      "answer_text": "36°"
+    },
+    {
+      "number": 31,
+      "question": "In the diagram, MNR is a tangent to the circle with centre O at N and ∠NOS = 108°. Find ∠SNR.",
+      "options": {
+        "A": "36°",
+        "B": "42°",
+        "C": "54°",
+        "D": "72°"
+      },
+      "image": "/questions/mathematics/images/2022/obj_q30_31.jpg",
+      "answer": "C",
+      "answer_text": "54°"
+    },
+    {
+      "number": 32,
+      "question": "Mrs Gabriel is pregnant. The probability that she will give birth to a girl is 1/2 and the probability that the baby will have blue eyes is 1/4. What is the probability that she will give birth to a girl with blue eyes?",
+      "image": null,
+      "answer": "C",
+      "answer_text": "1/8",
+      "options": {
+        "A": "1",
+        "B": "3/4",
+        "C": "1/8",
+        "D": "1/4"
+      }
+    },
+    {
+      "number": 33,
+      "question": "The mean of a set of 10 numbers is 56. If the mean of the first nine numbers is 55, find the 10th number.",
+      "options": {
+        "A": "75",
+        "B": "65",
+        "C": "55",
+        "D": "45"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "65"
+    },
+    {
+      "number": 34,
+      "question": "Simplify: (2 − 18m²)/(1 + 3m)",
+      "options": {
+        "A": "2(1+3m)",
+        "B": "2(1+3m²)",
+        "C": "2(1−3m)",
+        "D": "2(1−3m²)"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "2(1−3m)"
+    },
+    {
+      "number": 35,
+      "question": "The diagram shows triangle PQR inscribed in a circle. PS is a tangent to the circle at P. Find ∠PRQ.",
+      "image": "/questions/mathematics/images/2022/obj_q35.jpg",
+      "answer": "A",
+      "note": "The book prints no options for this question (the number 36 in the line 'Find ∠PRQ' looks like a typesetting error). The answer is the book's key letter only."
+    },
+    {
+      "number": 36,
+      "question": "In the diagram, triangle MNR is inscribed in circle MNR and PQ is a straight line. If ∠MRN = 41° and ∠PMR = 141°, find ∠QNR.",
+      "image": "/questions/mathematics/images/2022/obj_q36.jpg",
+      "answer": "B",
+      "answer_text": "80°",
+      "note": "The photo shows '= 41° and = 141°' with the angle symbols missing in the second part; read as ∠PMR = 141°. Check: ∠NMR = 39°, so ∠QNR = 39° + 41° = 80° (B), matching the key.",
+      "options": {
+        "A": "39°",
+        "B": "80°",
+        "C": "110°",
+        "D": "141°"
+      }
+    },
+    {
+      "number": 37,
+      "question": "Solve (y + 2)/4 − (y − 1)/3 > 1",
+      "options": {
+        "A": "y < -10",
+        "B": "y < -2",
+        "C": "y < 2",
+        "D": "y < 10"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "y < -2"
+    },
+    {
+      "number": 38,
+      "question": "The ages (years) of some members in a singing group are: 12, 47, 49, 15, 43, 41, 13, 39, 43, 41 and 36. Find the lower quartile.",
+      "options": {
+        "A": "12",
+        "B": "13",
+        "C": "15",
+        "D": "20"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "15"
+    },
+    {
+      "number": 39,
+      "question": "The ages (years) of some members in a singing group are: 12, 47, 49, 15, 43, 41, 13, 39, 43, 41 and 36. Find the mean.",
+      "options": {
+        "A": "33.35",
+        "B": "35.54",
+        "C": "34.45",
+        "D": "36.44"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "34.45"
+    },
+    {
+      "number": 40,
+      "question": "Find, correct to two decimal places, the volume of a sphere whose radius is 3 cm. [Take π = 22/7]",
+      "options": {
+        "A": "72.57 cm³",
+        "B": "88.12 cm³",
+        "C": "10529 cm³",
+        "D": "113.14 cm³"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "113.14 cm³"
+    },
+    {
+      "number": 41,
+      "question": "The lengths of the parallel sides of a trapezium are 9 cm and 12 cm. If the area of the trapezium is 105 cm², find the perpendicular distance between the parallel sides.",
+      "options": {
+        "A": "5 cm",
+        "B": "7 cm",
+        "C": "10 cm",
+        "D": "15 cm"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "10 cm"
+    },
+    {
+      "number": 42,
+      "question": "Find the volume of a cone of radius 3.5 cm and vertical height 12 cm. [Take π = 22/7]",
+      "options": {
+        "A": "15.5 cm³",
+        "B": "21.0 cm³",
+        "C": "142.0 cm³",
+        "D": "154.0 cm³"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "154.0 cm³"
+    },
+    {
+      "number": 43,
+      "question": "A local community has two newspapers: the Morning Times and the Evening Dispatch. The Morning Times is read by 45% of households and the Evening Dispatch by 60%. If 20% of the households read both papers, find the probability that a particular household reads at least one paper.",
+      "options": {
+        "A": "0.45",
+        "B": "0.65",
+        "C": "0.85",
+        "D": "0.95"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "0.85"
+    },
+    {
+      "number": 44,
+      "question": "A rectangle has width 3/4 cm and an area 3 3/8 cm². Find the length.",
+      "options": {
+        "A": "6 cm",
+        "B": "4 1/2 cm",
+        "C": "2 5/8 cm",
+        "D": "12 cm"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "4 1/2 cm"
+    },
+    {
+      "number": 45,
+      "question": "The mean of two numbers x and y is 4. Find the mean of the four numbers x, 2x, y and 2y.",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "6",
+        "D": "8"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "6"
+    },
+    {
+      "number": 46,
+      "question": "The straight line y = mx − 4 passes through the point (-4, 16). Calculate the gradient of the line.",
+      "options": {
+        "A": "-5",
+        "B": "-3",
+        "C": "3",
+        "D": "5"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "-5"
+    },
+    {
+      "number": 47,
+      "question": "If the equations x² − 5x + 6 = 0 and x² + px + 6 = 0 have common roots, find the value of p.",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "-6",
+        "D": "-5"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "-5"
+    },
+    {
+      "number": 48,
+      "question": "A trader made a loss of 15% when an article was sold. Find the ratio of the selling price to the cost price.",
+      "options": {
+        "A": "3 : 20",
+        "B": "3 : 17",
+        "C": "17 : 20",
+        "D": "20 : 23"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "17 : 20"
+    },
+    {
+      "number": 49,
+      "question": "Given that log_3 27 = 2x + 1, find the value of x.",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "1"
+    },
+    {
+      "number": 50,
+      "question": "Solve: 6x² = 5x − 1",
+      "image": null,
+      "answer": "C",
+      "answer_text": "x = 1/2, 1/3",
+      "options": {
+        "A": "x = 2, 3",
+        "B": "x = 0, 3",
+        "C": "x = 1/2, 1/3",
+        "D": "x = 1/2, −1/3"
+      }
+    }
+  ]
+}

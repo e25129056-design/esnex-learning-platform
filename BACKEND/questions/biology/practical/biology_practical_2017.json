@@ -1,0 +1,425 @@
+{
+  "year": 2017,
+  "status": "complete",
+  "notes": [
+    "Section A theory Q5 and practical Q3 are not in the photos.",
+    "Items with a 'review_flag' need a quick check against the book."
+  ],
+  "practical_set": [
+    {
+      "number": 1,
+      "section": "A (All candidates)",
+      "parts": [
+        {
+          "label": "a",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "Name the phylum to which specimens C and E belong",
+              "answer": "Arthropoda (C = Butterfly, E = Grasshopper)"
+            },
+            {
+              "label": "ii",
+              "text": "State two reasons for the answer in 1(a)(i)",
+              "answer": [
+                "They have metameric segmented bodies",
+                "They have jointed appendages",
+                "Presence of chitinous exoskeleton"
+              ],
+              "note": "Book lists three; any two required."
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "text": "State three observable structural differences between the following specimens.",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "C and D",
+              "answer_table": {
+                "headers": [
+                  "C (Butterfly)",
+                  "D (Caterpillar)"
+                ],
+                "rows": [
+                  [
+                    "Wings present",
+                    "Wings absent"
+                  ],
+                  [
+                    "Proboscis present",
+                    "Mandibles are present"
+                  ],
+                  [
+                    "Legs are longer",
+                    "Legs are shorter"
+                  ],
+                  [
+                    "Claspers are absent",
+                    "Claspers are present"
+                  ]
+                ]
+              }
+            },
+            {
+              "label": "ii",
+              "text": "C and E",
+              "answer_table": {
+                "headers": [
+                  "C (Butterfly)",
+                  "E (Grasshopper)"
+                ],
+                "rows": [
+                  [
+                    "Wing is membranous",
+                    "Less membranous wings"
+                  ],
+                  [
+                    "Presence of proboscis",
+                    "Presence of mandibles"
+                  ],
+                  [
+                    "Hindlimbs/legs smaller",
+                    "Hindlimbs/legs larger and elongated"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "text": "What is the relationship between specimens C and D?",
+          "answer": "Specimen C (Butterfly) is the adult/imago of D (Caterpillar); specimen D (Caterpillar) is the larval stage of C (Butterfly)."
+        },
+        {
+          "label": "d",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "Name the habitat of specimen D.",
+              "answer": "Garden/citrus leaves/vegetables/leaves/fruits/green plants."
+            },
+            {
+              "label": "ii",
+              "text": "State two ways in which specimen D is adapted to its habitat.",
+              "answer": [
+                "Presence of mandibles for chewing",
+                "It has three pairs of true legs with claws, for locomotion",
+                "It has claspers for attachment to vegetation/twig",
+                "It has osmeterium as defence mechanism, which emits foul smell to scare away predators"
+              ],
+              "note": "Book lists four; any two required."
+            }
+          ]
+        },
+        {
+          "label": "e",
+          "text": "Make a drawing, 8cm - 10cm long of the dorsal view of specimen C and label fully.",
+          "answer": "Diagram of the dorsal view of specimen C (Butterfly)",
+          "image": "images/2017_prac_1e_butterfly_dorsal.jpg",
+          "image_labels": [
+            "Antenna",
+            "Head",
+            "Fore-wings",
+            "Compound eye",
+            "Thorax",
+            "Abdomen",
+            "Hind-wings",
+            "Jointed leg"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "section": "A (All candidates)",
+      "parts": [
+        {
+          "label": "intro",
+          "text": "Study specimens F and G carefully and answer questions 2(a) and 2(b)."
+        },
+        {
+          "label": "a",
+          "text": "State three observable features of biological importance in:",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "Specimen F",
+              "answer": [
+                "Main root/tap root/swollen/root tuber",
+                "Part of main root tapering",
+                "Presence of foliage leaves",
+                "Presence of short stem (green)"
+              ],
+              "specimen": "Carrot"
+            },
+            {
+              "label": "ii",
+              "text": "Specimen G",
+              "answer": [
+                "Swollen stem/stem tuber",
+                "Presence of buds/'eyes'",
+                "Presence of lenticels",
+                "Presence of scale leaves"
+              ],
+              "specimen": "Irish potato"
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "Classify specimens F and G as either stem tuber or root tuber.",
+              "answer": {
+                "Specimen F (Carrot)": "Root tuber",
+                "Specimen G (Irish potato)": "Stem tuber"
+              }
+            },
+            {
+              "label": "ii",
+              "text": "Give two reasons each for the answer in 2(b)(i).",
+              "answer": {
+                "Specimen F (Carrot)": [
+                  "Swollen tap root",
+                  "Presence of lateral roots",
+                  "Has a reduced stem (above the swollen tap root)"
+                ],
+                "Specimen G (Irish potato)": [
+                  "Swollen stem/tuber",
+                  "Presence of bud(s)/'eye'",
+                  "Presence of lenticels",
+                  "Presence of scale leaves"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "label": "intro2",
+          "text": "Study specimens H and J and answer questions 2(c) to 2(e)."
+        },
+        {
+          "label": "c",
+          "text": "Classify specimens H and J into the class to which both belong.",
+          "answer": "Insecta"
+        },
+        {
+          "label": "d",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "State four observable differences between specimens H and J.",
+              "answer_table": {
+                "headers": [
+                  "H (Adult mosquito)",
+                  "J (Adult cockroach)"
+                ],
+                "rows": [
+                  [
+                    "Smaller in size",
+                    "Big/larger in size"
+                  ],
+                  [
+                    "Shorter antennae",
+                    "Longer antennae"
+                  ],
+                  [
+                    "Absence of hard hing wing",
+                    "Presence of hard hing wing"
+                  ],
+                  [
+                    "A pair of wings",
+                    "Two pairs of wings"
+                  ]
+                ]
+              },
+              "note": "'hing wing' as printed (probably 'hind wing')."
+            },
+            {
+              "label": "ii",
+              "text": "State four observable similarities between specimens H and J.",
+              "answer": [
+                "Presence of a pair of compound eyes",
+                "Body is divided into three divisions (head, thorax and abdomen)",
+                "Presence of a pair of antennae",
+                "They have segmented body",
+                "Presence of jointed appendages"
+              ],
+              "note": "Book lists five; any four required."
+            }
+          ]
+        },
+        {
+          "label": "e",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "State the feeding habits of each of specimens H and J.",
+              "answer": {
+                "Specimen H (Adult mosquito)": "Piercing and sucking",
+                "Specimen J (Adult cockroach)": "Biting and chewing"
+              }
+            },
+            {
+              "label": "ii",
+              "text": "Name two observable features used for feeding in specimen J.",
+              "answer": [
+                "Mandibles",
+                "Maxillae",
+                "Labium",
+                "Labrum"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "section": "C (For candidates in Nigeria, Sierra Leone, The Gambia and Liberia)",
+      "parts": [
+        {
+          "label": "intro",
+          "text": "Study specimen R and answer questions 4(a) to 4(c)."
+        },
+        {
+          "label": "a",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "Name the phylum of specimen R.",
+              "answer": "Annelida (Specimen R = Earthworm)"
+            },
+            {
+              "label": "ii",
+              "text": "State two reasons for the answer in 4(a)(i)",
+              "answer": [
+                "Presence of metameric segmentation",
+                "It is metamerically symmetrical",
+                "Body is long and cylindrical"
+              ],
+              "note": "Book lists three; any two required."
+            },
+            {
+              "label": "iii",
+              "text": "State the habitat of specimen R.",
+              "answer": [
+                "Under decaying leaves",
+                "Wet/moist soil",
+                "In open savanna/beneath the tall grasses",
+                "In the forest in decaying tree stumps"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "State two structural features that adapt specimen R to its habitat.",
+              "answer": [
+                "Bristle-like chaetae/setae for locomotion",
+                "Moist skin for gaseous exchange",
+                "Pointed anterior for burrowing into the soil"
+              ],
+              "note": "Book lists three; any two required."
+            },
+            {
+              "label": "ii",
+              "text": "State three ways in which specimen R is of economic importance.",
+              "answer": [
+                "It aerates the soil",
+                "It enriches/improves soil fertility",
+                "Used as bait for fishing",
+                "As food for some birds"
+              ],
+              "note": "Book lists four; any three required."
+            }
+          ]
+        },
+        {
+          "label": "c",
+          "text": "Make a drawing, 8cm - 10cm long of the dorsal view of specimen R and label fully.",
+          "answer": "Diagram of the dorsal view of specimen R (Earthworm)",
+          "image": "images/2017_prac_4c_earthworm_dorsal.jpg",
+          "image_labels": [
+            "Prostomium",
+            "Mouth",
+            "Chaetae",
+            "Female opening",
+            "Male opening",
+            "Segments",
+            "Clitellum",
+            "Anus",
+            "Pygidium"
+          ]
+        },
+        {
+          "label": "intro2",
+          "text": "Study specimens S and T and answer questions 4(d) to 4(e)."
+        },
+        {
+          "label": "d",
+          "text": "What type of fruits are specimens S and T?",
+          "answer": {
+            "Specimen S (Unripe mango fruit)": "Drupe",
+            "Specimen T (Tomato fruit)": "Berry"
+          }
+        },
+        {
+          "label": "e",
+          "text": "",
+          "subparts": [
+            {
+              "label": "i",
+              "text": "State four observable difference between specimens S and T.",
+              "answer_table": {
+                "headers": [
+                  "S (Unripe mango fruit)",
+                  "T (Tomato fruit)"
+                ],
+                "rows": [
+                  [
+                    "Green in colour",
+                    "Red/yellow in colour"
+                  ],
+                  [
+                    "One-seeded",
+                    "Many-seeded"
+                  ],
+                  [
+                    "Fibrous mesocarp",
+                    "Succulent mesocarp"
+                  ]
+                ]
+              },
+              "note": "Only three differences are printed in the book."
+            },
+            {
+              "label": "ii",
+              "text": "State three observable similarities between specimens S and T.",
+              "answer": [
+                "Both are fruits",
+                "Both have seeds",
+                "Both have three layers - epicarp, mesocarp and endocarp"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions_in_set": 3
+}

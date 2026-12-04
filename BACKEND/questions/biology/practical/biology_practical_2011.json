@@ -1,0 +1,423 @@
+{
+  "year": 2011,
+  "status": "partial",
+  "notes": [
+    "2011 Paper 1 Practical (questions and solutions) (book pages 142-144)",
+    "2011 practical: answers continue on p.144 (urban disposal of sewage, importance of refuse to farmers) - partly cut at the bottom of the photo."
+  ],
+  "total_questions": 3,
+  "practical_set": [
+    {
+      "number": 1,
+      "parts": [
+        {
+          "number": "1(a)",
+          "type": "practical",
+          "question": "Study specimens A, B, C and D. Copy and complete the table: specimen, part modified to form specimen, mode of propagation, stored material.",
+          "question_source": "visible_in_book (p.142)",
+          "answer": {
+            "format": "table",
+            "columns": [
+              "Specimen",
+              "Part modified to form specimen",
+              "Mode of propagation",
+              "Stored material"
+            ],
+            "rows": [
+              [
+                "A (cactus plant)",
+                "Stem",
+                "Stem cutting",
+                "Water"
+              ],
+              [
+                "B (onion bulb with roots)",
+                "Bulb",
+                "Natural vegetative propagation",
+                "Sugar"
+              ],
+              [
+                "C (rhizome of ginger)",
+                "Stem/root (Rhizome)",
+                "Natural vegetative propagation",
+                "Food reserves oil and starch"
+              ],
+              [
+                "D (carrot)",
+                "Root",
+                "Natural vegetative propagation",
+                "Glucose"
+              ]
+            ]
+          },
+          "source_page": "p142-143"
+        },
+        {
+          "number": "1(b)",
+          "type": "practical",
+          "question": "In a tabular form state four observable differences between specimens A and C.",
+          "question_source": "visible_in_book (p.142)",
+          "answer": {
+            "format": "table",
+            "columns": [
+              "Specimen A (cactus plant)",
+              "Specimen C (rhizome of ginger)"
+            ],
+            "rows": [
+              [
+                "Has succulent stem.",
+                "Does not have succulent stem"
+              ],
+              [
+                "Greenish in colour/chlorophyllous",
+                "Brownish in colour/non-chlorophyllous"
+              ],
+              [
+                "Presence of spines.",
+                "Absence of spines"
+              ],
+              [
+                "Lacks scale leaves",
+                "Presence of scale leaves"
+              ],
+              [
+                "Lack adventitious roots",
+                "Has adventitious roots."
+              ]
+            ]
+          },
+          "source_page": "p143",
+          "notes": "Book lists five differences; question asks for four."
+        },
+        {
+          "number": "1(c)",
+          "type": "practical",
+          "question": "Crush a small portion of specimen D and divide into three parts: (i) iodine test, (ii) NaOH + 1% copper(II) sulphate test, (iii) smear on filter paper for 5 minutes. Record test, observation, inference.",
+          "question_source": "visible_in_book (p.142)",
+          "answer": {
+            "format": "table",
+            "columns": [
+              "Test",
+              "Observation",
+              "Inference"
+            ],
+            "rows": [
+              [
+                "(i) Portion of D and two drops of iodine solution",
+                "Blue-black colour obtained",
+                "Presence of starch confirmed"
+              ],
+              [
+                "(ii) Portions of D plus 1ml of water, add a few drops of NaOH solution and 1% copper sulphate",
+                "No colour change",
+                "Protein absent"
+              ],
+              [
+                "(iii) Crush and smear a portion of D on the filter paper and leave for five(5) minutes",
+                "Paper stained orange",
+                "Fat absent"
+              ]
+            ]
+          },
+          "source_page": "p143",
+          "notes": "Results copied as printed in the book."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "parts": [
+        {
+          "number": "2(a)(i)",
+          "type": "practical",
+          "question": "What class of organisms do specimens E and F belong to?",
+          "question_source": "visible_in_book (p.142)",
+          "answer": "Specimens E (cockroach) and F (soldier termite) belong to the class Insecta",
+          "source_page": "p143"
+        },
+        {
+          "number": "2(a)(ii)",
+          "type": "practical",
+          "question": "State three similarities between specimens E and F.",
+          "question_source": "visible_in_book (p.142)",
+          "answer": [
+            "Both have three body divisions (head, thorax and abdomen)",
+            "Both have three pairs of legs.",
+            "Both have segmented bodies.",
+            "Both are covered with exo-skeleton",
+            "Both have a pair of antannae"
+          ],
+          "source_page": "p143"
+        },
+        {
+          "number": "2(a)(iii)",
+          "type": "practical",
+          "question": "In a tabular form, state three differences between specimens E and F.",
+          "question_source": "visible_in_book (p.142)",
+          "answer": {
+            "format": "table",
+            "columns": [
+              "Specimen E (Cockroach)",
+              "Specimen F (Soldier termite)"
+            ],
+            "rows": [
+              [
+                "Has small mandibles.",
+                "Has prominent mandibles"
+              ],
+              [
+                "Has a small head",
+                "Has a large head"
+              ],
+              [
+                "Eyes present.",
+                "Eyes absent"
+              ],
+              [
+                "Wings present",
+                "Wings absent"
+              ]
+            ]
+          },
+          "source_page": "p143"
+        },
+        {
+          "number": "2(b)(i)",
+          "type": "practical",
+          "question": "State two ways in which specimen E is of economic importance.",
+          "question_source": "visible_in_book (p.142)",
+          "answer": [
+            "It is a disease carrier/vector.",
+            "It destroys books/furnitures.",
+            "It destroys foodstuff.",
+            "It destroys clothes."
+          ],
+          "source_page": "p143"
+        },
+        {
+          "number": "2(b)(ii)",
+          "type": "practical",
+          "question": "State two ways in which specimen F is of economic importance.",
+          "question_source": "visible_in_book (p.142)",
+          "answer": [
+            "Destruction of wooden structures/books/clothes/leather.",
+            "Destruction of crops/plants",
+            "Serves as source of protein/food/feed",
+            "Application of insecticide in its control is expensive.",
+            "Aids soil aeration through tunnelling."
+          ],
+          "source_page": "p143"
+        },
+        {
+          "number": "2(c)(i)",
+          "type": "practical",
+          "question": "State one observable feature each of specimens E and F and how these features adapt the specimens against predation.",
+          "question_source": "visible_in_book (p.142)",
+          "answer": {
+            "Specimen E (Cockroach)": [
+              "Possession of antennae which are sensitive to touch and used to perceive odour and vibrations.",
+              "Presence of legs for running and climbing",
+              "Presence of wings for flight.",
+              "Dorso-ventrally flat body to pass through crevices."
+            ],
+            "Specimen F (Soldier termite)": [
+              "Possession of large jaws for offensive and defensive.",
+              "Presence of legs for movement"
+            ]
+          },
+          "source_page": "p143"
+        },
+        {
+          "number": "2(c)(ii)",
+          "type": "practical",
+          "question": "Name the habitats of specimens E and F.",
+          "question_source": "visible_in_book (p.142)",
+          "answer": {
+            "Specimen E": "Dark corners crevices shelves/cupboards/cartons containing food stuff or books/dirty places/toilet.",
+            "Specimen F": "Mound/termitarium"
+          },
+          "source_page": "p143"
+        },
+        {
+          "number": "2(d)",
+          "type": "practical",
+          "question": "Remove all the wings of specimen E. Make a drawing 8-10 cm long of the dorsal view of specimen E and label fully.",
+          "question_source": "visible_in_book (p.142)",
+          "answer": {
+            "diagram": "Dorsal view of specimen E (cockroach)",
+            "labels": [
+              "Head",
+              "Eye",
+              "Prothorax",
+              "Mesothorax",
+              "Metathorax",
+              "Heart",
+              "Abdomen",
+              "Spiracle",
+              "Hind leg",
+              "Cercus",
+              "Anal style"
+            ]
+          },
+          "source_page": "p143",
+          "image": "images/2011_cockroach_dorsal_view_diagram.png"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "parts": [
+        {
+          "number": "3(a)",
+          "type": "practical",
+          "question": "Name the type of refuse in specimens: (i) J; (ii) K.",
+          "question_source": "visible_in_book (p.142)",
+          "answer": {
+            "J": "Garbage, Paper, Polythene, Plastics, Tincans",
+            "K": "Dissolved and suspended solids, oily water, micro-organisms"
+          },
+          "source_page": "p143"
+        },
+        {
+          "number": "3(b)(i)",
+          "type": "practical",
+          "question": "List three animal vectors of disease causing organisms that breed on each of specimens J and K.",
+          "question_source": "visible_in_book (p.142)",
+          "answer": {
+            "J (Refuse)": [
+              "Flies/houseflies",
+              "rats",
+              "cockroach",
+              "mosquitoes"
+            ],
+            "K (Sewage)": [
+              "Houseflies",
+              "Mosquitoes"
+            ]
+          },
+          "source_page": "p143"
+        },
+        {
+          "number": "3(b)(ii)",
+          "type": "practical",
+          "question": "Name four diseases each caused by the animal vectors associated with each of specimens J and K.",
+          "question_source": "visible_in_book (p.142)",
+          "answer": {
+            "J": [
+              "Cholera",
+              "Diarrhoea",
+              "Dysentery",
+              "Malaria",
+              "Food poisoning"
+            ],
+            "K": [
+              "Diarrhoea",
+              "Dysentery",
+              "Cholera",
+              "Typhoid",
+              "Malaria"
+            ]
+          },
+          "source_page": "p143"
+        },
+        {
+          "number": "3(c)",
+          "type": "practical",
+          "question": "Name one method of disposal of each of specimens J and K in: (i) rural areas; (ii) urban areas.",
+          "question_source": "visible_in_book (p.142)",
+          "answer": {
+            "J": {
+              "Rural": [
+                "Throwing away into distant open land to decay.",
+                "Burning in dumpsites.",
+                "Compositing."
+              ],
+              "Urban": [
+                "Dumping in isolated areas far from human habitation.",
+                "Recycling to produce useful items.",
+                "Taking away by agencies to dumpsites at the outskirt of the town where refuse is burnt or used for land filling.",
+                "Burning in incinerators"
+              ]
+            },
+            "K": {
+              "Rural": [
+                "Pit latrines",
+                "Surface latrines",
+                "Bucket latrines",
+                "Flush toilets/water system toilets"
+              ],
+              "Urban": [
+                "Water closet/water flushing system",
+                "Municipal treatment process",
+                "Proper drainage from homes through a network of gutters into a flowing river or the ocean."
+              ]
+            }
+          },
+          "source_page": "p143-144",
+          "notes": "K urban list continues at the top of the next page (p.144)."
+        },
+        {
+          "number": "3(d)(i)",
+          "type": "practical",
+          "question": "State four effects of improper disposal of specimen K.",
+          "question_source": "visible_in_book (p.142)",
+          "answer": [
+            "Flies and mosquitoes will breed abundantely, thereby posing health danger.",
+            "Flies spread pathogenic microbes in the sewage to man.",
+            "Offensive odours are produced",
+            "Reduces oxygen in water.",
+            "Destructiion of fish and other lifeforms.",
+            "Contaminates water bodies and make them unfit for human use."
+          ],
+          "source_page": "p144"
+        },
+        {
+          "number": "3(d)(ii)",
+          "type": "practical",
+          "question": "In a tabular form, state five differences between specimens J and K.",
+          "question_source": "visible_in_book (p.142)",
+          "answer": {
+            "format": "table",
+            "columns": [
+              "Specimen J (Refuse)",
+              "Specimen K (Sewage)"
+            ],
+            "rows": [
+              [
+                "Contains solid waste.",
+                "Contains liquid waste"
+              ],
+              [
+                "Contains papers",
+                "Does not contain paper"
+              ],
+              [
+                "Does not contain oily water.",
+                "Contains oily water"
+              ],
+              [
+                "Does not contain dissolved and suspended solids",
+                "Contains dissolved and suspended solids"
+              ],
+              [
+                "Contains both biodegradables and non-biodegradables",
+                "Contains only biodegradables"
+              ]
+            ]
+          },
+          "source_page": "p144"
+        },
+        {
+          "number": "3(d)(iii)",
+          "type": "practical",
+          "question": "Outline one way in which specimen J is of importance to farmers.",
+          "question_source": "visible_in_book (p.142)",
+          "answer": "Compositing - Making of decaying plants and vegetables into compost to improve soil fertility.",
+          "source_page": "p144",
+          "notes": "Printed spelling 'Compositing' = composting. Text below it is cut off by the photo edge."
+        }
+      ]
+    }
+  ],
+  "questions_in_set": 3
+}

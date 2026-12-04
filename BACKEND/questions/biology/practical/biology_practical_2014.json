@@ -1,0 +1,268 @@
+{
+  "year": 2014,
+  "status": "partial",
+  "notes": [
+    "2014 Paper 1 Practical solutions (Section A, all candidates) (book pages 164 (questions p.161))",
+    "Question text for 2014 theory and practical solutions now comes from the book's own question pages (p.160-161); earlier 'inferred' wording was replaced.",
+    "2014 Paper 1 Practical Q3 (specimens H, J, K, Ghana only) has questions but no solutions in these photos.",
+    "2014 objective: printed answer key is complete (Q1-50). Q3, Q5 and Q12 keys look doubtful (see key_note). Q13 option A is cut off in the photo."
+  ],
+  "total_questions": 3,
+  "practical_set": [
+    {
+      "number": 1,
+      "parts": [
+        {
+          "number": "1(a)(i)",
+          "type": "practical",
+          "question": "1(a)(i) Classify specimen A into its division and class.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": {
+            "Division": "Tracheophyta",
+            "Class": "Angiospermae"
+          },
+          "source_page": "p164"
+        },
+        {
+          "number": "1(a)(ii)",
+          "type": "practical",
+          "question": "1(a)(ii) State three observable features of specimen A which are characteristics of the class mentioned in 1(a)(i) above.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "Presence of true roots",
+            "Presence of true stem",
+            "Well developed leaves"
+          ],
+          "source_page": "p164"
+        },
+        {
+          "number": "1(b)(i)",
+          "type": "practical",
+          "question": "1(b) State the relationship between specimens A and: (i) Specimen B; (ii) Specimen C; (iii) Specimen D.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": {
+            "B": "Male flower",
+            "C": "Female flower",
+            "D": "Grain/fruit of specimen A at maturity."
+          },
+          "source_page": "p164"
+        },
+        {
+          "number": "1(c)(i)",
+          "type": "practical",
+          "question": "1(c)(i) From your observations of specimens B and C, what type of plant is specimen A?",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": "Specimen A is a monoecious plant.",
+          "source_page": "p164"
+        },
+        {
+          "number": "1(c)(ii)",
+          "type": "practical",
+          "question": "1(c)(ii)-(iii) Suggest the agent of pollination of specimen B; state two reasons for the answer.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "The male and female flowers are found on the same plant.",
+            "The male and female flowers are borne on separate parts of the plant."
+          ],
+          "source_page": "p164",
+          "notes": "Book labels these reasons as (c)(ii) but they justify the answer 'monoecious'; the question asks for pollination agent in (c)(ii)-(iii) (answer not given in book)."
+        },
+        {
+          "number": "1(d)",
+          "type": "practical",
+          "question": "1(d) Classify specimen D fully according to origin and structure.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": {
+            "Fruit": "True fruit",
+            "Structure": "Simple fruit",
+            "Dry fruit": "Indehiscent fruit"
+          },
+          "source_page": "p164",
+          "notes": "Figure shown beside this answer: female flower/inflorescence of a maize plant (labels: style, bract, peduncle)."
+        },
+        {
+          "number": "1(e)",
+          "type": "practical",
+          "question": "1(e) Make a drawing 8cm - 10cm long of specimen C and label fully.",
+          "question_source": "visible_in_book (p.161)",
+          "answer": {
+            "diagram": "Female flower/inflorescence of a maize plant",
+            "labels": [
+              "style",
+              "bract",
+              "peduncle"
+            ]
+          },
+          "source_page": "p164",
+          "image": "images/2014_maize_female_inflorescence.png"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "parts": [
+        {
+          "number": "2(a)(i)",
+          "type": "practical",
+          "question": "2(a)(i) State the class to which each of specimens E and F belong.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": {
+            "E": "Mammalia",
+            "F": "Aves"
+          },
+          "source_page": "p164"
+        },
+        {
+          "number": "2(a)(ii)",
+          "type": "practical",
+          "question": "2(a)(ii) List four observable features each of specimens E and F.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "Presence of hair or fur on the skin",
+            "Presence of mammary glands",
+            "Presence of external ear or pinnae",
+            "Body division into four parts; head, neck, trunk and tail."
+          ],
+          "source_page": "p164"
+        },
+        {
+          "number": "2(a)(iii)",
+          "type": "practical",
+          "question": "2(a)(ii) (continued) List four observable features each of specimens E and F.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "Presence of wings covered with feathers",
+            "Mouth parts modified to form beak",
+            "Presence of scales on the neck",
+            "Presence of limbs with five digits."
+          ],
+          "source_page": "p164",
+          "notes": "Printed as in book (scales are on the legs/shanks in real fowl). Book's answer numbering differs slightly from the question numbering."
+        },
+        {
+          "number": "2(b)(i)",
+          "type": "practical",
+          "question": "2(b)(i) Classify specimen G into its phylum and class.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": {
+            "Phylum": "Arthropoda",
+            "Class": "Insecta"
+          },
+          "source_page": "p164"
+        },
+        {
+          "number": "2(b)(ii)",
+          "type": "practical",
+          "question": "2(b)(ii) State four observable features of specimen G.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "It has three body divisions - head, thorax and abdomen",
+            "Presence of a pair of antennae",
+            "Presence of a pair of compound eyes",
+            "Presence of two pair of wings."
+          ],
+          "source_page": "p164"
+        },
+        {
+          "number": "2(b)(iii)",
+          "type": "practical",
+          "question": "2(b)(iii) Name one habitat of specimen G.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": "Nest made of mud",
+          "source_page": "p164"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "parts": [
+        {
+          "number": "4(a)(i)",
+          "type": "practical",
+          "question": "4(a)(i) State the habitats of specimens L, M and N.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": {
+            "L (grass species)": "Open grassland/farm/forest/field/garden.",
+            "M (grasshopper)": "Grassland/farm/field/garden.",
+            "N (mushroom)": "Decaying organic matter/substrate."
+          },
+          "source_page": "p164"
+        },
+        {
+          "number": "4(a)(ii)",
+          "type": "practical",
+          "question": "4(a)(ii) State the modes of nutrition of specimens L, M and N.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": {
+            "L": "Autotrophic/holophytic/photosynthetic",
+            "M": "Heterotrophic",
+            "N": "Saprophytic"
+          },
+          "source_page": "p164"
+        },
+        {
+          "number": "4(a)(iii)",
+          "type": "practical",
+          "question": "4(a)(iii) Explain how each of specimens L and M are adapted to their modes of feeding.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": {
+            "L": [
+              "Thin/flat blade to facilitate diffusion of gases",
+              "Green colour/chlorophyll; to absorb sunlight for photosynthesis",
+              "Large surface area; to absorb maximum sunlight",
+              "Presence of veins; for transport of water/manufactured food."
+            ],
+            "M": [
+              "Mouthparts adapted for feeding on vegetation/biting and chewing.",
+              "Mouthparts consist of an upper lip or labrum, above the mouth.",
+              "A pair of powerful mandibles on each side of the mouth, with their outer edges toothed and serrated, used for cutting and crushing food.",
+              "A pair of first maxillae, beside the mouth, each equiped with a sensory palp. The maxillae are used together with mandible to cut and crush food. The palps contain nerve endings sensitive to chemicals and touch.",
+              "A lower lip or labium, below the mouth, formed from the joining of the two bases of the second maxillae."
+            ]
+          },
+          "source_page": "p164"
+        },
+        {
+          "number": "4(b)(i)",
+          "type": "practical",
+          "question": "4(b)(i) Describe briefly the relationship that exists among specimens L, M and N.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": {
+            "explanation": "In an ecosystem, (L) absorbs energy from the sun and manufactures organic substances (food) using carbon dioxide, water and mineral salts. L, is therefore a producer. M is a consumer which depends on the producer for its food, to get energy. It gives out carbon dioxide used in photosynthesis by L. L gives out oxygen which is used by M in respiration. When L and M die, they are acted upon by N, a decomposer to release mineral salts/elements into the ecosystem.",
+            "food_chain": "L → M → N",
+            "roles": {
+              "L": "Producer",
+              "M": "Consumer",
+              "N": "Decomposer"
+            }
+          },
+          "source_page": "p164"
+        },
+        {
+          "number": "4(b)(ii)",
+          "type": "practical",
+          "question": "4(b)(ii) State two ways in which specimen M is of economic importance.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "For food/as a source of protein",
+            "Destruction of crops/vegetation/pest"
+          ],
+          "source_page": "p164"
+        },
+        {
+          "number": "4(b)(iii)",
+          "type": "practical",
+          "question": "4(b)(iii) State one way in which specimen M can be controlled.",
+          "question_source": "visible_in_book (p.160/161)",
+          "answer": [
+            "Use of pesticides/insecticides",
+            "Biological control/use of predators",
+            "Laying of poison bait."
+          ],
+          "source_page": "p164"
+        }
+      ]
+    }
+  ],
+  "questions_in_set": 3
+}

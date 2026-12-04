@@ -1,0 +1,588 @@
+{
+  "exam": "WASSCE",
+  "subject": "General Mathematics 2 (Theory)",
+  "year": 2008,
+  "session": "June",
+  "type": "theory",
+  "total_questions": 13,
+  "structure": "Part I: answer all five questions (1-5). Part II: answer five questions only (6-13).",
+  "questions": [
+    {
+      "number": 1,
+      "section": "Part I (answer all)",
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Without using calculator or tables, find the value of log 3.6 given that log 2 = 0.3010, log 3 = 0.4771 and log 5 = 0.6990."
+        },
+        {
+          "label": "b",
+          "text": "If all numbers in the equation y/(y + 101) = 11/10010 are in base two, solve for y."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "0.5562",
+          "b": "y = 1 (in base two)"
+        },
+        "working": {
+          "a": [
+            "log 3.6 = log (2 × 9/5) = log (2 × 3²/5)",
+            "= log 2 + 2 log 3 - log 5",
+            "= 0.3010 + 2(0.4771) - 0.6990 = 0.5562"
+          ],
+          "b": [
+            "Cross-multiply: 11y + 1111 = 10010y",
+            "1111 = 10010y - 11y = 1111y",
+            "y = 1111/1111 = 1"
+          ]
+        }
+      }
+    },
+    {
+      "number": 2,
+      "section": "Part I (answer all)",
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Solve the inequality: (2/5)(x - 2) - (1/6)(x + 5) ≤ 0."
+        },
+        {
+          "label": "b",
+          "text": "Given that P = (x² - y²)/(x² + xy): (i) express P in its simplest form; (ii) find the value of P if x = -4 and y = -6."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "x ≤ 7",
+          "b": "(i) P = (x - y)/x; (ii) P = -1/2"
+        },
+        "working": {
+          "a": [
+            "Multiply by 30: 12(x - 2) - 5(x + 5) ≤ 0",
+            "12x - 24 - 5x - 25 ≤ 0",
+            "7x ≤ 49, x ≤ 7"
+          ],
+          "b": [
+            "P = (x + y)(x - y)/(x(x + y)) = (x - y)/x",
+            "P = (-4 + 6)/(-4) = 2/(-4) = -1/2"
+          ]
+        }
+      }
+    },
+    {
+      "number": 3,
+      "section": "Part I (answer all)",
+      "question": "The table below shows how a man spends his income in a month: Food N4,500; House rent N3,000; Provisions N2,500; Electricity N2,000; Transportation N5,000; Others N3,000 (total N20,000).",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Represent the information on a pie chart."
+        },
+        {
+          "label": "b",
+          "text": "What percentage of his income is spent on transportation?"
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "see pie chart: Food 81°, House rent 54°, Provisions 45°, Electricity 36°, Transportation 90°, Others 54°",
+          "b": "25%"
+        },
+        "working": {
+          "a": [
+            "Food = 4500/20000 × 360° = 81°",
+            "House rent = 3000/20000 × 360° = 54°",
+            "Provisions = 2500/20000 × 360° = 45°",
+            "Electricity = 2000/20000 × 360° = 36°",
+            "Transportation = 5000/20000 × 360° = 90°",
+            "Others = 3000/20000 × 360° = 54°"
+          ],
+          "b": [
+            "5000/20000 × 100% = 25%"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2008/t03.jpg",
+      "table": {
+        "headers": [
+          "Item",
+          "Amount spent (N)"
+        ],
+        "rows": [
+          [
+            "Food",
+            4500
+          ],
+          [
+            "House rent",
+            3000
+          ],
+          [
+            "Provisions",
+            2500
+          ],
+          [
+            "Electricity",
+            2000
+          ],
+          [
+            "Transportation",
+            5000
+          ],
+          [
+            "Others",
+            3000
+          ],
+          [
+            "Total",
+            20000
+          ]
+        ]
+      }
+    },
+    {
+      "number": 4,
+      "section": "Part I (answer all)",
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "A pentagon is such that one of its exterior angles is 60°. Two others are (90 - m)° each while the remaining angles are (30 + 2m)° each. Find the value of m."
+        },
+        {
+          "label": "b",
+          "text": "In the diagram, PQR is a straight line, |QR| = √3 cm and |SQ| = 2 cm. Calculate, correct to one decimal place, ∠PQS."
+        }
+      ],
+      "image": "/questions/mathematics/images/2008/t04b.jpg",
+      "answer": {
+        "final": {
+          "a": "m = 30",
+          "b": "∠PQS = 150.0°"
+        },
+        "working": {
+          "a": [
+            "Sum of exterior angles = 360°",
+            "60 + 2(90 - m) + 2(30 + 2m) = 360",
+            "300 + 2m = 360, m = 30"
+          ],
+          "b": [
+            "In ΔQRS, cos Q = √3/2 = 0.8660, so ∠SQR = 30°",
+            "∠PQS = 180° - 30° = 150.0° (angles on a straight line)"
+          ]
+        }
+      }
+    },
+    {
+      "number": 5,
+      "section": "Part I (answer all)",
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "A rectangular field is l metres long and b metres wide. Its perimeter is 280 metres. If the length is two and a half times its breadth, find the values of l and b."
+        },
+        {
+          "label": "b",
+          "text": "The base of a pyramid is a 4.5 m by 2.5 m rectangle. The height of the pyramid is 4 m. Calculate its volume."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "l = 100 m, b = 40 m",
+          "b": "15 m³"
+        },
+        "working": {
+          "a": [
+            "2l + 2b = 280 and l = 2.5b",
+            "2(2.5b) + 2b = 280, 7b = 280",
+            "b = 40 m, l = 2.5 × 40 = 100 m"
+          ],
+          "b": [
+            "V = (1/3) × l × b × h = (1/3) × 4.5 × 2.5 × 4 = 15 m³"
+          ]
+        }
+      },
+      "note": "The printed stem says 'a 4.5m rectangle' (the second side is lost in the photo); the book's working uses 4.5 m by 2.5 m."
+    },
+    {
+      "number": 6,
+      "section": "Part II (answer five)",
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "If 2^(x+y) = 16 and 4^(x-y) = 1/32, find the value of x and y."
+        },
+        {
+          "label": "b",
+          "text": "P, Q and R are related in such a way that P ∝ Q²/R. When P = 36, Q = 3 and R = 4. Calculate Q when P = 200 and R = 2."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "x = 3/4, y = 3 1/4",
+          "b": "Q = ±5"
+        },
+        "working": {
+          "a": [
+            "x + y = 4 ... (i)",
+            "2(x - y) = -5, so 2x - 2y = -5 ... (ii)",
+            "x = 4 - y; 2(4 - y) - 2y = -5, 8 - 4y = -5, y = 13/4",
+            "x = 4 - 13/4 = 3/4"
+          ],
+          "b": [
+            "P = KQ²/R, so K = PR/Q² = 36 × 4/9 = 16",
+            "Q² = PR/K = 200 × 2/16 = 25",
+            "Q = ±5"
+          ]
+        }
+      }
+    },
+    {
+      "number": 7,
+      "section": "Part II (answer five)",
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Solve, correct to two decimal places, the equation 4x² = 11x + 21."
+        },
+        {
+          "label": "b",
+          "text": "A man invests £1500 for two years at compound interest. After one year, his money amounts to £1560. Find the: (i) rate of interest; (ii) interest for the second year."
+        },
+        {
+          "label": "c",
+          "text": "A car costs N300,000.00. It depreciates by 25% in the first year and 20% in the second year. Find its value after 2 years."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "x = 4.05 or x = -1.30",
+          "b": "(i) 4%; (ii) £62.40",
+          "c": "N180,000.00"
+        },
+        "working": {
+          "a": [
+            "4x² - 11x - 21 = 0",
+            "x = (11 ± √(121 + 336))/8 = (11 ± 21.377)/8",
+            "x = 4.05 or -1.30"
+          ],
+          "b": [
+            "(i) I = 1560 - 1500 = 60; 60 = 1500 × R × 1/100, R = 4%",
+            "(ii) I = 1560 × 4 × 1/100 = £62.40"
+          ],
+          "c": [
+            "After year 1: 300,000 - 25% = 225,000",
+            "After year 2: 225,000 - 20% = 180,000"
+          ]
+        }
+      },
+      "note": "The first page break cuts the stem; part (b) is reconstructed from the book's working ('rate of interest' and 'interest for the second year')."
+    },
+    {
+      "number": 8,
+      "section": "Part II (answer five)",
+      "question": "The ages, in years, of 50 teachers in a school are given below: 21 37 49 27 49 42 26 33 46 40 / 50 29 23 24 29 31 36 22 27 38 / 30 26 42 39 34 23 21 32 41 46 / 46 31 33 29 28 43 47 40 34 44 / 26 38 34 49 45 27 25 33 39 40.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Form a frequency distribution of the data using the intervals: 21 - 25, 26 - 30, 31 - 35, etc."
+        },
+        {
+          "label": "b",
+          "text": "Draw the histogram of the distribution."
+        },
+        {
+          "label": "c",
+          "text": "Use your histogram to estimate the mode."
+        },
+        {
+          "label": "d",
+          "text": "Calculate the mean age."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "see table: frequencies 7, 11, 9, 9, 6, 8",
+          "b": "see solution image",
+          "c": "Mode ≈ 28.8 years",
+          "d": "Mean = 35 years"
+        },
+        "working": {
+          "a": [
+            "Class marks: 23, 28, 33, 38, 43, 48",
+            "Frequencies recounted from the data: 7, 11, 9, 9, 6, 8"
+          ],
+          "c": [
+            "L1 = 25.5, f0 = 11, f1 = 7, f2 = 9, t = 5",
+            "Mode = 25.5 + ((11 - 7)/(22 - 7 - 9)) × 5 = 28.8"
+          ],
+          "d": [
+            "Mean = Σfx/Σf = 1750/50 = 35 years (class-mark estimate)"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2008/t08_hist.jpg",
+      "table": {
+        "headers": [
+          "Group (data)",
+          "Class mark (x)",
+          "Freq. (f)",
+          "fx"
+        ],
+        "rows": [
+          [
+            "21-25",
+            23,
+            7,
+            161
+          ],
+          [
+            "26-30",
+            28,
+            11,
+            308
+          ],
+          [
+            "31-35",
+            33,
+            9,
+            297
+          ],
+          [
+            "36-40",
+            38,
+            9,
+            342
+          ],
+          [
+            "41-45",
+            43,
+            6,
+            258
+          ],
+          [
+            "46-50",
+            48,
+            8,
+            384
+          ],
+          [
+            "Total",
+            "",
+            50,
+            1750
+          ]
+        ]
+      },
+      "note": "The frequencies were recounted from the data. The book's table gives 7, 11, 9, 9, 6, 8; they match. The tally column is not transcribed. Mean from the raw data is 34.88."
+    },
+    {
+      "number": 9,
+      "section": "Part II (answer five)",
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "The triangle ABC has sides AB = 17 m, BC = 12 m and AC = 10 m. Calculate the: (i) largest angle of the triangle; (ii) area of the triangle."
+        },
+        {
+          "label": "b",
+          "text": "From a point T on a horizontal ground, the angle of elevation of the top R of a tower RS, 38 m high is 63°. Calculate, correct to the nearest metre, the distance between T and S."
+        }
+      ],
+      "image": "/questions/mathematics/images/2008/t09a.jpg",
+      "answer": {
+        "final": {
+          "a": "(i) ∠ACB = 100.81° (100.8°); (ii) 58.94 m²",
+          "b": "19 m"
+        },
+        "working": {
+          "a": [
+            "Largest angle is opposite the longest side AB",
+            "cos ACB = (12² + 10² - 17²)/(2 × 12 × 10) = -45/240 = -0.1875",
+            "∠ACB = 100.81°",
+            "Area = (1/2) ab sin C = (1/2) × 12 × 10 × sin 100.81° = 58.94 m²"
+          ],
+          "b": [
+            "tan 63° = 38/x",
+            "x = 38/tan 63° = 19.36 ≈ 19 m"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2008/t09b.jpg"
+    },
+    {
+      "number": 10,
+      "section": "Part II (answer five)",
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Using ruler and a pair of compasses only, construct: (i) a quadrilateral PQRS such that |PQ| = 7 cm, ∠QPS = 60°, |PS| = 6.5 cm, ∠PQR = 135° and |QS| = |QR|; (ii) locus l1 of points equidistant from P and Q; (iii) locus l2 of points equidistant from P and S."
+        },
+        {
+          "label": "b",
+          "text": "(i) Label the point T where l1 and l2 intersect. (ii) With centre T and radius |TP|, construct a circle l3."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "see solution image",
+          "b": "see solution image"
+        },
+        "working": {
+          "a": [
+            "Draw PQ = 7 cm; at P draw 60° and mark S with PS = 6.5 cm",
+            "At Q construct 135° and mark R on it with QR = QS",
+            "l1 is the perpendicular bisector of PQ; l2 is the perpendicular bisector of PS"
+          ],
+          "b": [
+            "T is the intersection of l1 and l2",
+            "Circle l3 has centre T and radius TP and passes through P, Q and S"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2008/t10.jpg"
+    },
+    {
+      "number": 11,
+      "section": "Part II (answer five)",
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "In the diagram, AB // CD and BC // FE. ∠CDE = 75° and ∠DEF = 26°. Find the angles marked x and y."
+        },
+        {
+          "label": "b",
+          "text": "The diagram shows a circle ABCD with centre O and radius 7 cm. The reflex angle AOC = 190° and angle DAO = 35°. Find: (i) ∠ABC; (ii) ∠ADC."
+        },
+        {
+          "label": "c",
+          "text": "Using the diagram in 11(b) above, calculate, correct to 3 significant figures, the length of: (i) arc ABC; (ii) the chord AD. [Take π = 3.142]"
+        }
+      ],
+      "image": "/questions/mathematics/images/2008/t11b.jpg",
+      "answer": {
+        "final": {
+          "a": "x = 49°, y = 311° (the reflex angle at C)",
+          "b": "(i) ∠ABC = 95°; (ii) ∠ADC = 85°",
+          "c": "(i) 20.8 cm; (ii) 11.5 cm"
+        },
+        "working": {
+          "a": [
+            "105° + 26° + x = 180° (using the 105° = 180° - 75°), so x = 49°",
+            "131° + 131° + 49° + 360° - y = 360°... , so y = 311°"
+          ],
+          "b": [
+            "(i) ∠ABC = (1/2) × reflex ∠AOC = (1/2) × 190° = 95°",
+            "(ii) ∠ADC = (1/2)(360° - 190°) = 85°"
+          ],
+          "c": [
+            "(i) Arc ABC = (170/360) × 2πr = (170/360) × 2 × 3.142 × 7 = 20.8 cm (the book writes 22/7)",
+            "(ii) AD = 2 × 7 × cos 35° = 11.5 cm"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2008/t11a_sol.jpg",
+      "note": "Part (a) is the book's working; its diagram is in the solution image. The question diagram for part (a) was also photographed (images/t11a_q.jpg).",
+      "needs_review": true
+    },
+    {
+      "number": 12,
+      "section": "Part II (answer five)",
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Copy and complete the table of values for y = 3 sin x + 2 cos x for 0° ≤ x ≤ 360°."
+        },
+        {
+          "label": "b",
+          "text": "Using a scale of 2 cm to 60° on x-axis and 2 cm to 1 unit on y-axis, draw the graph of y = 3 sin x + 2 cos x for 0° ≤ x ≤ 360°."
+        },
+        {
+          "label": "c",
+          "text": "Use your graph to solve the equation 3 sin x + 2 cos x = 1.5."
+        },
+        {
+          "label": "d",
+          "text": "Find the range of values of x for which 3 sin x + 2 cos x < -1."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "y = 2.00, 3.60, 1.60, -2.00, -3.60, -1.60, 2.00",
+          "b": "see solution image",
+          "c": "x ≈ 123° or 350° (book); computed 121.7° and 350.9°",
+          "d": "165° < x < 309° (book); computed 162.4° < x < 310.2°"
+        },
+        "working": {
+          "a": [
+            "x: 0, 60, 120, 180, 240, 300, 360",
+            "3 sin x: 0, 2.598, 2.598, 0, -2.598, -2.598, 0",
+            "2 cos x: 2, 1, -1, -2, -1, 1, 2",
+            "y: 2.00, 3.598, 1.598, -2.00, -3.598, -1.598, 2.00"
+          ],
+          "c": [
+            "Draw y = 1.5 and read x1 = 120 + (1/5) × 15 = 123°, x2 = 360 - (2/3) × 15 = 350°"
+          ],
+          "d": [
+            "Draw y = -1: 180 - 15 < x < 300 + (3/5) × 15, i.e. 165° < x < 309°"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2008/t12_graph.jpg",
+      "note": "The table values were computed. The book's graph readings are approximate; the computed roots are given next to them."
+    },
+    {
+      "number": 13,
+      "section": "Part II (answer five)",
+      "question": "",
+      "parts": [
+        {
+          "label": "a",
+          "text": "If 3, x, y, 18 are the Arithmetic Progression (A.P), find the values of x and y."
+        },
+        {
+          "label": "b",
+          "text": "(i) The sum of the second and third terms of a geometric progression is six times the fourth term. Find the two possible values of the common ratio. (ii) If the second term is 8 and the common ratio is positive, find the first six terms."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "x = 8, y = 13",
+          "b": "(i) r = 1/2 or r = -1/3; (ii) 16, 8, 4, 2, 1, 1/2"
+        },
+        "working": {
+          "a": [
+            "x - 3 = y - x = 18 - y",
+            "2x - y = 3 ... (1); 2y - x = 18 ... (2)",
+            "From (2) × 2 + (1): 3y = 39, y = 13; 2x - 13 = 3, x = 8"
+          ],
+          "b": [
+            "ar + ar² = 6ar³, so 1 + r = 6r²",
+            "6r² - r - 1 = 0, (2r - 1)(3r + 1) = 0, r = 1/2 or -1/3",
+            "T2 = (1/2)a = 8, a = 16: 16, 8, 4, 2, 1, 1/2"
+          ]
+        }
+      }
+    }
+  ]
+}

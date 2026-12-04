@@ -1,0 +1,154 @@
+
+
+{
+  "exam": "English Language - Theory (Essay)",
+  "subject": "English Language",
+  "type": "theory",
+  "part": "essay",
+  "category": "story",
+  "total_questions": 15,
+  "questions": [
+    {
+      "number": 7,
+      "section": "Essay",
+      "category": "story",
+      "form": null,
+      "question": "Write a story to demonstrate the saying: \"No condition is permanent.\" Your story should be good enough for publication in a national newspaper and should be able to teach moral lessons.",
+      "image": null,
+      "answer": null,
+      "note": "In the book photo the first line of this question has a strike-through mark. The full question is kept; confirm whether it should be shown to students."
+    },
+    {
+      "number": 11,
+      "section": "Essay",
+      "category": "story",
+      "form": null,
+      "question": "Write a story to demonstrate the saying: \"One good turn deserves another\". Your write-up should be suitable for publication in your school magazine.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 13,
+      "section": "Essay",
+      "category": "story",
+      "form": null,
+      "question": "Write a story which illustrates the saying: \"Still waters run deep.\" Your write-up should be suitable for publication in a school magazine.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 18,
+      "section": "Essay",
+      "category": "story",
+      "form": null,
+      "question": "Write a story, real or imagined, to illustrate the saying: \"A bird in hand is worth two, in bush.\" Your story should be good enough for publication in a national newspaper.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 25,
+      "section": "Essay",
+      "category": "story",
+      "form": null,
+      "question": "Write a story which ends with the words: \"I thank God forsaving me from such danger.\" Your story should be good enough for publication in a national magazine.",
+      "ends_with": "I thank God forsaving me from such danger.",
+      "image": null,
+      "answer": null,
+      "note": "The book prints \"forsaving\" (probably \"for saving\"); kept as printed."
+    },
+    {
+      "number": 30,
+      "section": "Essay",
+      "category": "story",
+      "form": null,
+      "question": "Write a story, real or imaginary, to demonstrate the saying: \"Hardwork yields good harvest\". Your write-up should be suitable for publication in a national magazine.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 37,
+      "section": "Essay",
+      "category": "story",
+      "form": null,
+      "question": "Write a story to illustrate the saying: \"You reap what you sow\". Your entry should be good enough for publication in your school magazine.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 43,
+      "section": "Essay",
+      "category": "story",
+      "form": null,
+      "question": "Write a story which ends with the words \"The Teacher's Role in my Life is Invaluable\". Your write-up should be suitable for publication in your school magazine.",
+      "ends_with": "The Teacher's Role in my Life is Invaluable",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 44,
+      "section": "Essay",
+      "category": "story",
+      "form": null,
+      "question": "Write a story to illustrate the saying: \"Little drops of Water make a mighty Ocean.\" Your presentation should be good enough for publication in your school magazine and should contain moral lessons.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 46,
+      "section": "Essay",
+      "category": "story",
+      "form": null,
+      "question": "Write a story to illustrate the saying: \"Those who live in glass houses should not throw stones\". Your story should be good enough for publication in a national newspaper.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 55,
+      "section": "Essay",
+      "category": "story",
+      "form": null,
+      "question": "Write a story, real or imagined, to illustrate the saying: \"To be forewarned is to be forearmed\".",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 60,
+      "section": "Essay",
+      "category": "story",
+      "form": null,
+      "question": "Write a story which ends with the words: \"...my teacher made WAEC seize my results.\" Your story should be good enough for publication in a school magazine.",
+      "ends_with": "...my teacher made WAEC seize my results.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 64,
+      "section": "Essay",
+      "category": "story",
+      "form": null,
+      "question": "Write a story to demonstrate the saying: \"Where there is a will, there is a way.\" Your story should be good enough for publication in a national newspaper.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 66,
+      "section": "Essay",
+      "category": "story",
+      "form": null,
+      "question": "Write a story, real or imagined, which begins with the words: \"Beware of Bad Friends!\" Your write-up should be good enough for publication in a school magazine.",
+      "begins_with": "Beware of Bad Friends!",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 75,
+      "section": "Essay",
+      "category": "story",
+      "form": null,
+      "question": "Write a story, real or imagined, which ends with the words: \"Indeed, I wasted all my time browsing the internet instead of reading my books.\" Your story should be good enough to teach your fellow students good moral lessons.",
+      "ends_with": "Indeed, I wasted all my time browsing the internet instead of reading my books.",
+      "image": null,
+      "answer": null
+    }
+  ]
+}

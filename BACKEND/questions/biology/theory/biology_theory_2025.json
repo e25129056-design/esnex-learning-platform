@@ -1,0 +1,507 @@
+{
+  "year": 2025,
+  "status": "complete",
+  "total_questions": 5,
+  "instruction": "Answer questions as directed (printed as Paper 2 Theory Questions, with marking solutions).",
+  "questions": [
+    {
+      "number": 1,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Explain briefly the term excretion.",
+          "answer": "Excretion is the process by which living organisms eliminate waste products produced from metabolism or chemical reactions in the body to maintain internal balance or homeostasis."
+        },
+        {
+          "label": "(b)",
+          "question": "Name two excretory products each of:",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "mammals",
+              "answer": [
+                "Carbon(IV) oxide",
+                "Salts",
+                "Bile pigments",
+                "Water",
+                "Urea/uric acid/ammonia"
+              ]
+            },
+            {
+              "label": "ii",
+              "question": "plants",
+              "answer": [
+                "Oxygen",
+                "Carbon(IV) oxide",
+                "Resins",
+                "Alkaloids",
+                "Water",
+                "Tannins"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": "Complete the table below.",
+          "table": {
+            "columns": [
+              "Organism",
+              "Excretory structure involved in excretion",
+              "Mechanism involved in excretion",
+              "Adaptation of the structure for excretion"
+            ],
+            "given_in_question": "Paramecium adaptation (Thin semi-permeable membrane) and Leaf of plant mechanism (Transpiration) are pre-filled; the rest is blank.",
+            "answer_rows": [
+              [
+                "Planaria",
+                "Flame cell/protonephridium",
+                "Ultrafiltration/protonephridia system",
+                "Presence of cilia/thin permeable membrane"
+              ],
+              [
+                "Paramecium",
+                "Contractile vacuole",
+                "Osmosis/diffusion",
+                "Thin semi-permeable membrane"
+              ],
+              [
+                "Leaf of plant",
+                "Stomatal pore/stomata",
+                "Transpiration",
+                "Presence of guard cells"
+              ],
+              [
+                "Earthworm",
+                "Nephridium/Nephridia",
+                "Tubular secretion/ultrafiltration/selective reabsorption",
+                "Coiled/ciliated excretory tubules/richly supplied with blood vessels"
+              ]
+            ]
+          }
+        },
+        {
+          "label": "(d)",
+          "question": "State three functions of the kidney in humans.",
+          "answer": [
+            "Excretion/removal of urea/waste products",
+            "Osmoregulation",
+            "Salt/ion balance",
+            "Regulation of blood pH",
+            "Regulation of blood pressure",
+            "Production of hormones"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "State two differences between photosynthetic mode of nutrition and chemosynthetic mode of nutrition.",
+          "table": {
+            "columns": [
+              "Photosynthetic nutrition",
+              "Chemosynthetic nutrition"
+            ],
+            "answer_rows": [
+              [
+                "Energy is obtained from light/sunlight",
+                "Energy is obtained from chemicals/inorganic substances"
+              ],
+              [
+                "Chlorophyll is required",
+                "Chlorophyll is not required"
+              ],
+              [
+                "Raw materials are carbon(IV) oxide and water",
+                "Raw materials are carbon(IV) oxide and inorganic compounds/ammonia"
+              ],
+              [
+                "Involves trapping of light/sunlight",
+                "Involves the oxidation of inorganic substances"
+              ],
+              [
+                "Oxygen is released as by-product",
+                "Oxygen is not released as by-product"
+              ],
+              [
+                "Carried out by (green) plants/cyanobacteria/green algae",
+                "Carried out by chemosynthetic bacteria/archaea"
+              ]
+            ]
+          }
+        },
+        {
+          "label": "(b)",
+          "question": "Saprophytes",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "What are saprophytic organisms?",
+              "answer": "Organisms that obtain their nutrients from dead and decaying organic matter through external digestion."
+            },
+            {
+              "label": "ii",
+              "question": "Give two examples of saprophytes.",
+              "answer": [
+                "Rhizopus/bread mould/mold",
+                "Mushroom",
+                "Yeast",
+                "Mycorrhiza",
+                "Mucor",
+                "Toadstool",
+                "Orchids"
+              ]
+            },
+            {
+              "label": "iii",
+              "question": "Explain briefly the mode of feeding in saprophytes.",
+              "answer": "Saprophytes feed on dead organic matter. They secrete digestive enzymes on the food material, which break the food into simple soluble substances. Digestion is extracellular, i.e. outside the body. The soluble end-product is absorbed/assimilated into the body through the cell membrane."
+            },
+            {
+              "label": "iv",
+              "question": "State three ways by which saprophytes are of economic importance.",
+              "answer": [
+                "They cause decay of organic matter to increase soil manure/fertility/nutrients",
+                "They reduce the level of refuse/waste in the environment",
+                "Some saprophytes, e.g. mushrooms, are edible",
+                "They are used in industries for fermentation",
+                "They cause spoilage of food"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": "State three characteristic features of carnivorous plants.",
+          "answer": [
+            "They have attractive mechanisms/bright colour to lure preys",
+            "They have special devices/structures for trapping and digesting insects/small animals",
+            "They usually grow in areas/habitats deficient in nitrogen",
+            "They obtain nitrogen supplements from insects/small animals",
+            "They secrete enzymes/rely on symbiotic bacteria to break down their prey"
+          ]
+        },
+        {
+          "label": "(d)",
+          "question": "State the feeding habit of:",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "butterfly",
+              "answer": "Fluid feeding/sucking"
+            },
+            {
+              "label": "ii",
+              "question": "mosquito larva",
+              "answer": "Filter feeding"
+            },
+            {
+              "label": "iii",
+              "question": "mucor",
+              "answer": "Saprophytic"
+            },
+            {
+              "label": "iv",
+              "question": "housefly",
+              "answer": "Fluid feeding/sponging"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Explain briefly how carbon(IV) oxide and oxygen are balanced in nature.",
+          "answer": "During photosynthesis, plants take up carbon(IV) oxide from the atmosphere and release oxygen. Animals take up the released oxygen and release carbon(IV) oxide during respiration."
+        },
+        {
+          "label": "(b)",
+          "question": "List five factors that affect the distribution of plants in their habitats.",
+          "answer": [
+            "Rainfall",
+            "Temperature",
+            "Light/sunlight",
+            "Edaphic/Soil",
+            "Topography",
+            "Wind"
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": "Overcrowding",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "What is overcrowding in an ecosystem?",
+              "answer": "Overcrowding is when the population of organisms in a habitat increases beyond its carrying capacity, such that the resources in the habitat are not enough to support all the individuals in the population."
+            },
+            {
+              "label": "ii",
+              "question": "List five effects of overcrowding in an ecosystem.",
+              "answer": [
+                "Decrease in reproduction/natality/fecundity",
+                "High mortality rate",
+                "Food shortage/competition for food",
+                "Increase in competition for resources",
+                "Shortage of other resources/water/soil nutrients/light, etc.",
+                "Cannibalism",
+                "Restricted living space for feeding",
+                "Emigration"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(d)",
+          "question": "Density factors",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Distinguish between density-dependent factors and density-independent factors in an ecosystem.",
+              "answer": "Density-dependent factors are forces that affect population in intensity as population density changes; the effects are determined by the size of the population. Density-independent factors affect the growth of the population irrespective of its size."
+            },
+            {
+              "label": "ii",
+              "question": "Give two examples of density-dependent factors.",
+              "answer": [
+                "Competition",
+                "Diseases",
+                "Parasitism",
+                "Waste accumulation/pollution"
+              ],
+              "extra_note_in_solution": "Density-dependent and density-independent factors maintain dynamic equilibrium by increasing or decreasing the population size (e.g. death rate, birth rate, migration) of each population in the community."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "stem": "A tall man and a tall woman have a child that is short.",
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Height of the child",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "State two factors that could be responsible for the height of their child.",
+              "answer": [
+                "Malnutrition/inadequate feeding",
+                "Environmental factors",
+                "Chronic malabsorption of nutrients",
+                "Genetic factors/mutation",
+                "Recessive gene for shortness",
+                "Chronic illness"
+              ]
+            },
+            {
+              "label": "ii",
+              "question": "With the aid of a genetic diagram, give the genotypes of their offspring if the allele for tallness is T.",
+              "answer": {
+                "parental_genotype": "Man Tt x Woman Tt",
+                "gametes": "T, t x T, t",
+                "offspring_genotypes": [
+                  "TT",
+                  "Tt",
+                  "Tt",
+                  "tt"
+                ]
+              }
+            },
+            {
+              "label": "iii",
+              "question": "Give the genotype of the child that is short.",
+              "answer": "tt"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "Genotype and variation",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Define the term genotype.",
+              "answer": "The genetic makeup of an organism, which is the combination of alleles that an individual inherits from their parents."
+            },
+            {
+              "label": "ii",
+              "question": "List two factors that could cause variation in a character within the same species.",
+              "answer": [
+                "Nutrition",
+                "Genetic factor/mutation/crossing over/inherited genes",
+                "Lifestyle/habits",
+                "Diseases/infections",
+                "Climate/weather/environment"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": "Alleles",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Define the term allele.",
+              "answer": "A pair of contrasting/alternative forms of the same gene, occupying the same position/locus on a pair of homologous chromosomes, inherited from each parent."
+            },
+            {
+              "label": "ii",
+              "question": "State two differences between genotype and phenotype.",
+              "table": {
+                "columns": [
+                  "Genotype",
+                  "Phenotype"
+                ],
+                "answer_rows": [
+                  [
+                    "The genetic makeup of an organism/the alleles an organism carries",
+                    "The observable/physical appearance of an organism"
+                  ],
+                  [
+                    "Inherited from parents",
+                    "Product of genotype and environmental influences"
+                  ],
+                  [
+                    "Represented by allele combinations/AA, Aa, aa",
+                    "Includes traits like height, blood type, eye colour, etc."
+                  ],
+                  [
+                    "Not directly visible",
+                    "Can be seen or measured"
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "State five effects of high temperature on organisms in their habitats.",
+          "answer": [
+            "Heat stress/overheating",
+            "Death",
+            "Increased rate of transpiration/sweating",
+            "Migration/species redistribution",
+            "Outbreak of diseases/epidemic",
+            "Disrupted life cycle/growth pattern",
+            "Altered metabolism/reduced metabolic rate",
+            "Dehydration",
+            "Enzyme denaturation"
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "Mention five effects of bush burning on the ecosystem.",
+          "answer": [
+            "Air pollution",
+            "Loss of biodiversity",
+            "Drought",
+            "Flooding",
+            "Disruption of food chains",
+            "Change in species composition/distribution",
+            "Emission of greenhouse gases",
+            "Spread of pests and diseases"
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": "State four roles of the World Health Organization in the control of pandemic diseases.",
+          "answer": [
+            "Global surveillance/monitoring",
+            "Quarantine/inoculation",
+            "Vaccine development/distribution",
+            "Promotion of health research/technical expertise/training of health workers",
+            "Establishment of health protocols/standards/guidelines",
+            "Keeping of health records/statistics",
+            "Coordination of international response",
+            "Establish equity and advocacy for vulnerable populations"
+          ]
+        },
+        {
+          "label": "(d)",
+          "question": "Adaptations",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Explain briefly countershading as an adaptive feature of Tilapia in freshwater habitats.",
+              "answer": "Tilapia has a darker colouration on its upper/dorsal side which blends with the dark/murky bottom of the water when viewed from above, and a lighter colouration on its belly/ventral side. This makes it blend with the bright surface/sky when viewed from below."
+            },
+            {
+              "label": "ii",
+              "question": "Explain briefly seasonal migration in birds.",
+              "answer": "This is the regular long-distance movement of birds between their breeding grounds and non-breeding areas, in response to changes in seasons."
+            }
+          ]
+        },
+        {
+          "label": "(e)",
+          "question": "Name:",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "five groups of microorganisms",
+              "answer": [
+                "Algae",
+                "Bacteria",
+                "Fungi",
+                "Protozoa",
+                "Viruses"
+              ]
+            },
+            {
+              "label": "ii",
+              "question": "two groups among the groups named in 5(e)(i) which have members that are pathogenic",
+              "answer": [
+                "Bacteria",
+                "Fungi",
+                "Protozoa",
+                "Viruses"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(f)",
+          "question": "A patient with blood group O requires blood transfusion.",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Name two blood groups that the patient should not be transfused with.",
+              "answer": [
+                "A",
+                "B",
+                "AB"
+              ]
+            },
+            {
+              "label": "ii",
+              "question": "State two likely effects that the transfusion of any of the blood groups named in 5(f)(i) would have on the patient.",
+              "answer": [
+                "Agglutination/clumping of blood",
+                "Asphyxiation",
+                "Severe pain",
+                "Low blood pressure/hypotension",
+                "Shock/coma",
+                "Death"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

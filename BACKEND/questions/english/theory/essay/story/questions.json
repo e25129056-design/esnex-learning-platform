@@ -1,0 +1,158 @@
+
+{
+  "exam": "English Language - Theory (Essay)",
+  "subject": "English Language",
+  "type": "theory",
+  "part": "essay",
+  "category": "article",
+  "total_questions": 16,
+  "questions": [
+    {
+      "number": 9,
+      "section": "Essay",
+      "category": "article",
+      "form": "article",
+      "question": "Write an article suitable for publication in a West Africa magazine on the problems of electricity and its effects on development in West Africa. Suggest how this problem can best be solved.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 17,
+      "section": "Essay",
+      "category": "article",
+      "form": "essay",
+      "question": "Write an essay on: \"Police Corruption\" in your country. Point out its effects on the government and the public. State what needs to be done to minimize the trend.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 19,
+      "section": "Essay",
+      "category": "article",
+      "form": "essay",
+      "question": "The Ministry of Youth and Social Welfare is organising an essay competition on: \"Rights go with Responsibilities.\" Write your entry.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 20,
+      "section": "Essay",
+      "category": "article",
+      "form": "article",
+      "question": "The rising cost of food items is a major concern in your country. Write an article suitable for publication in a national newspaper on the causes of this, and suggest what should be done to minimize the trend.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 27,
+      "section": "Essay",
+      "category": "article",
+      "form": "article",
+      "question": "Environmental pollution has become a major concern for everyone in your country. As a concerned citizen, write an article for publication in any of the local newspapers on the causes, and suggest what should be done to improve the situation.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 35,
+      "section": "Essay",
+      "category": "article",
+      "form": "essay",
+      "question": "Your school Literary and Debating Society is organising an essay competition on \"Teenage Pregnancy\" Write out your entry.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 39,
+      "section": "Essay",
+      "category": "article",
+      "form": "article",
+      "question": "Write an article for publication in your school magazine on the topic: \"It pays to be disciplined.\"",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 40,
+      "section": "Essay",
+      "category": "article",
+      "form": "report/essay",
+      "question": "An International School in your area once invited you to its cultural awareness show which you attended. Write out your observation about the show, with particular reference to the differences between your culture and those of the other countries.",
+      "image": null,
+      "answer": null,
+      "note": "No form (letter, article, etc.) is stated in the question. Treated as an article/essay."
+    },
+    {
+      "number": 48,
+      "section": "Essay",
+      "category": "article",
+      "form": "essay",
+      "question": "It has been observed that very many students simply choose question number five in section a, even without knowing what to do. Moved by this, write an essay on narrative write-up and advise your fellow students on how to go about it.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 52,
+      "section": "Essay",
+      "category": "article",
+      "form": "essay",
+      "question": "The Ministry of Education is organising an essay competition on: \" Moral Instruction\" should be re-introduced in schools. Write your entry.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 53,
+      "section": "Essay",
+      "category": "article",
+      "form": "article",
+      "question": "You have noticed that people now move from the village to the city in search of better life. As a concerned citizen, write an article suitable for publication on the causes of this, and highlight what should be done to minimize rural urban drift.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 54,
+      "section": "Essay",
+      "category": "article",
+      "form": "article",
+      "question": "You are the Secretary General of your community's collective fund contribution commonly known as thrift. Write out ways you can help generate more funds and the way it can benefit every member.",
+      "image": null,
+      "answer": null,
+      "note": "No form is stated in the question. Treated as an article/essay."
+    },
+    {
+      "number": 57,
+      "section": "Essay",
+      "category": "article",
+      "form": "article",
+      "question": "Recently, there has been a sharp increase in house-rent in your country. Write an article suitable for publication in a national newspaper, stating the causes of this and what should be done to put the situation under control.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 59,
+      "section": "Essay",
+      "category": "article",
+      "form": "article",
+      "question": "Nowadays, malaria is a major threat to people in your area. As a concerned person, highlight the causes of this and suggest ways of improving the health situation in your area.",
+      "image": null,
+      "answer": null,
+      "note": "No form is stated in the question. Treated as an article (a letter to an official is also acceptable)."
+    },
+    {
+      "number": 65,
+      "section": "Essay",
+      "category": "article",
+      "form": "article",
+      "question": "As the government of your country expands educational opportunities, job places are getting narrower. As a concerned person, write an article for publication in a local newspaper on ways of increasing employment opportunities for school leavers.",
+      "image": null,
+      "answer": null
+    },
+    {
+      "number": 70,
+      "section": "Essay",
+      "category": "article",
+      "form": "article",
+      "question": "You have observed with shock that agriculture is on the decline in your country. Write an article suitable for publication in a national newspaper to highlight the current situation, and suggest the way forward.",
+      "image": null,
+      "answer": null
+    }
+  ]
+}

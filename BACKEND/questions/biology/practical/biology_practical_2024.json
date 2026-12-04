@@ -1,0 +1,430 @@
+{
+  "year": 2024,
+  "status": "complete",
+  "instruction": "Practical questions based on specimens B, D, E, F, H, K, L, M, P and Q. Physical specimens are not reproduced; identification from the marking solution is given.",
+  "practical_set": [
+    {
+      "number": 1,
+      "stem": "Study specimens B, D and E and answer questions 1(a) to 1(f).",
+      "specimen_identification": {
+        "B": "Whole liver from a domestic fowl (with greenish gall bladder attached)",
+        "D": "Gizzard",
+        "E": "Intestine"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Name the Phylum and Class of the organism that possesses specimen D.",
+          "answer": {
+            "Phylum": "Chordata/Vertebrata",
+            "Class": "Aves"
+          }
+        },
+        {
+          "label": "(b)",
+          "question": "State three observable features of specimen B.",
+          "answer": [
+            "It is lobed/cone shaped",
+            "It is reddish/dark red in colour",
+            "It is soft but firm/spongy to touch",
+            "It has a greenish sac/gall bladder attached to it"
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": "Functions and adaptations",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Give three functions of specimen B to the organism from which it was obtained.",
+              "answer": [
+                "It stores glycogen/regulation of blood sugar level",
+                "Formation of red blood cells/erythrocytes in embryo",
+                "Deamination of proteins/excretion of nitrogenous wastes",
+                "Formation of fibrinogen",
+                "Production of heat, for maintenance",
+                "It destroys worn-out red blood cells"
+              ]
+            },
+            {
+              "label": "ii",
+              "question": "State one function each of specimens D and E to the organism from which they were obtained.",
+              "answer": {
+                "D (gizzard)": "Digestion of food/breakdown of food into smaller particles/grinds food/stores vitamins",
+                "E (intestine)": "Used for digestion/absorption of food/nutrients/production of enzymes"
+              }
+            },
+            {
+              "label": "iii",
+              "question": "Mention one adaptation each of specimens D and E to the functions stated in 1(c)(ii).",
+              "answer": {
+                "D (gizzard)": [
+                  "Possession of muscular walls which contract and relax to grind food",
+                  "It contains small stones/gastrolith/chitinous plates for grinding of food"
+                ],
+                "E (intestine)": [
+                  "It is fairly long and has villi to create a large surface area for the absorption of food"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "label": "(d)",
+          "question": "Fluid test",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Use the office pin provided to prick the dark green structure attached to specimen B. Touch the fluid oozing from the structure with each of the red and blue litmus papers at intervals. Record the observations and inferences on the table below.",
+              "table": {
+                "columns": [
+                  "Test",
+                  "Observation",
+                  "Inference"
+                ],
+                "answer_rows": [
+                  [
+                    "Red litmus paper + fluid",
+                    "Fluid turns litmus paper blue",
+                    "Is a base/alkaline/basic"
+                  ],
+                  [
+                    "Blue litmus paper + fluid",
+                    "Blue litmus paper remains unchanged",
+                    "Base/alkaline/not acidic"
+                  ]
+                ]
+              }
+            },
+            {
+              "label": "ii",
+              "question": "Give three functions of the fluid tested in 1(d)(i) to the organism that possesses it.",
+              "answer": [
+                "It neutralizes acid food from the stomach",
+                "It removes toxins/waste products",
+                "It provides alkaline medium for pancreatic enzymes to work",
+                "It emulsifies fat"
+              ],
+              "answer_note": "The book labels this answer 'Functions of bile'."
+            }
+          ]
+        },
+        {
+          "label": "(e)",
+          "question": "Systems",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Name the biological system in the body of vertebrates that specimens D and E belong to.",
+              "answer": "Digestive system"
+            },
+            {
+              "label": "ii",
+              "question": "Which of specimens B, D or E is absent in humans?",
+              "answer": "D/gizzard"
+            }
+          ]
+        },
+        {
+          "label": "(f)",
+          "question": "Feeding",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Name one mode of feeding of the organism that possesses specimen E.",
+              "answer": [
+                "Holozoic",
+                "Heterotrophic",
+                "Omnivorous"
+              ]
+            },
+            {
+              "label": "ii",
+              "question": "Name one type of food that the organism that possesses specimen D consumes.",
+              "answer": [
+                "Grains",
+                "Seeds",
+                "Insects",
+                "Worms"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "stem": "Study specimens F, H and K and answer questions 2(a) to 2(d).",
+      "specimen_identification": {
+        "F": "Ginger rhizome",
+        "H": "Leaf of Bryophyllum",
+        "K": "Cassava tuber"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "State four functions of specimen H to the plant from which it was obtained.",
+          "answer": [
+            "It carries out photosynthesis/manufactures food",
+            "It is used for exchange of gases through the stomata",
+            "It is used for vegetative propagation/asexual reproduction",
+            "It stores water",
+            "It is used for transpiration"
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "Specimens F and K",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "State one function each of specimens F and K to the plants from which they were obtained.",
+              "answer": {
+                "F (ginger rhizome)": [
+                  "It is used for vegetative propagation",
+                  "It serves as food storage organ",
+                  "It is used for anchorage"
+                ],
+                "K (cassava tuber)": [
+                  "It is used for storage of food",
+                  "It is used for anchorage"
+                ]
+              }
+            },
+            {
+              "label": "ii",
+              "question": "Give one reason each for the answers in 2(b)(i).",
+              "answer": {
+                "F (ginger rhizome)": [
+                  "Rhizome located underground",
+                  "Presence of buds",
+                  "Presence of stored food/water"
+                ],
+                "K (cassava tuber)": [
+                  "Presence of lateral roots",
+                  "Presence of swollen root"
+                ]
+              }
+            },
+            {
+              "label": "iii",
+              "question": "What part of the plant is modified for the function stated in 2(b)(i)?",
+              "answer": {
+                "F": "Stem",
+                "K": "Root"
+              }
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": "Differences and similarities",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "State four observable differences between specimens F and K.",
+              "table": {
+                "columns": [
+                  "F/Ginger rhizome",
+                  "K/Cassava tuber"
+                ],
+                "answer_rows": [
+                  [
+                    "Buds present",
+                    "Buds absent"
+                  ],
+                  [
+                    "Nodes present",
+                    "Nodes absent"
+                  ],
+                  [
+                    "Internodes present",
+                    "Internodes absent"
+                  ],
+                  [
+                    "Presence of adventitious roots",
+                    "Presence of lateral roots"
+                  ],
+                  [
+                    "Smaller in size",
+                    "Bigger in size"
+                  ]
+                ]
+              }
+            },
+            {
+              "label": "ii",
+              "question": "State one similarity between specimens F and K.",
+              "answer": [
+                "Both are storage organs/store food",
+                "Both are swollen",
+                "Both contain carbohydrates"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(d)",
+          "question": "Make a drawing, 6cm to 8cm long of specimen H and label fully.",
+          "answer": "Drawing of a Bryophyllum leaf with labels: tip/apex, new plant, lamina/leaf blade, leaf margin, midrib, bud/leaf bud, leaf stalk/petiole, vein, serrated edge, adventitious root.",
+          "image": "images/2024_p3_q2d_bryophyllum_leaf.png"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "stem": "Study specimens L, M, P and Q and answer questions 3(a) to 3(d).",
+      "specimen_identification": {
+        "L": "Thoracic vertebra",
+        "M": "Humerus bone",
+        "P": "Femur bone",
+        "Q": "Lumbar vertebra"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Name the region of the human body where each of specimens L and Q are located.",
+          "answer": {
+            "L (thoracic vertebra)": "Chest/thorax/thoracic region",
+            "Q (lumbar vertebra)": "Abdominal region/between thoracic and sacral vertebrae"
+          }
+        },
+        {
+          "label": "(b)",
+          "question": "Vertebrae L and Q",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "State four observable differences between specimens L and Q.",
+              "table": {
+                "columns": [
+                  "L/Thoracic vertebra",
+                  "Q/Lumbar vertebra"
+                ],
+                "answer_rows": [
+                  [
+                    "Has small centrum",
+                    "Has large centrum"
+                  ],
+                  [
+                    "Has long neural spine",
+                    "Has short neural spine"
+                  ],
+                  [
+                    "Anapophysis absent",
+                    "Anapophysis present"
+                  ],
+                  [
+                    "Has long transverse process",
+                    "Has short transverse process"
+                  ],
+                  [
+                    "Demifacets present",
+                    "Demifacets absent"
+                  ],
+                  [
+                    "Has metapophysis",
+                    "Lacks metapophysis"
+                  ]
+                ]
+              },
+              "answer_note": "Transcribed as printed; the metapophysis row is hard to read in the photo."
+            },
+            {
+              "label": "ii",
+              "question": "State four observable similarities between specimens L and Q.",
+              "answer": [
+                "Both possess neural spine",
+                "Both possess centrum",
+                "Both possess neural canal",
+                "Both possess transverse process",
+                "Both possess neural arch",
+                "Both possess facets"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": "Articulation",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Name two bones each that articulate with specimens M and P.",
+              "answer": {
+                "M (humerus)": [
+                  "Scapula",
+                  "Clavicle",
+                  "Ulna"
+                ],
+                "P (femur)": [
+                  "Pelvis/pelvic girdle"
+                ]
+              },
+              "answer_note": "Only part of the P answer is printed in the photographed pages."
+            },
+            {
+              "label": "ii",
+              "question": "Name one vertebra each that is located before and after each of specimens L and Q in the vertebral column.",
+              "answer": {
+                "L (thoracic vertebra)": {
+                  "before": "Cervical vertebra",
+                  "after": "Lumbar vertebra"
+                },
+                "Q (lumbar vertebra)": {
+                  "before": "Thoracic vertebra",
+                  "after": "Sacral vertebra"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "label": "(d)",
+          "question": "Complete the table by using tick to indicate presence and cross (X) to indicate absence of the following features in each of specimens L, M, P and Q.",
+          "table": {
+            "columns": [
+              "Specimen",
+              "neural canal",
+              "rounded head",
+              "neural spine",
+              "long shaft"
+            ],
+            "given_in_question": "A few cells are pre-filled as examples (e.g. M rounded head tick, L neural spine tick, Q long shaft X). The printed example also shows an X for L under neural canal, which conflicts with the solution table - please check the book.",
+            "answer_rows": [
+              [
+                "L/Thoracic vertebra",
+                "tick",
+                "X",
+                "tick",
+                "X"
+              ],
+              [
+                "M/Humerus bone",
+                "(X)",
+                "tick",
+                "X",
+                "tick"
+              ],
+              [
+                "P/Femur bone",
+                "X",
+                "tick",
+                "X",
+                "tick"
+              ],
+              [
+                "Q/Lumbar vertebra",
+                "tick",
+                "X",
+                "tick",
+                "(X)"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "questions_in_set": 3
+}

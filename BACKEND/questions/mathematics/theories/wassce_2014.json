@@ -1,0 +1,712 @@
+{
+  "exam": "WASSCE June 2014 General Mathematics 2 – Theory Questions and Answers",
+  "subject": "General Mathematics",
+  "year": 2014,
+  "type": "theory",
+  "total_questions": 13,
+  "questions": [
+    {
+      "number": 1,
+      "question": "(a) Without using tables or calculator, simplify: (0.6 × 32 × 0.004)/(1.2 × 0.008 × 0.16), leaving the answer in standard form (scientific notation). (b) In the diagram, EF is parallel to GH. If ∠AEF = 3x°, ∠ABC = 120° and ∠CHG = 7x°, find the value of ∠GHB.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Without using tables or calculator, simplify: (0.6 × 32 × 0.004)/(1.2 × 0.008 × 0.16), leaving the answer in standard form (scientific notation)."
+        },
+        {
+          "label": "b",
+          "text": "In the diagram, EF is parallel to GH. If ∠AEF = 3x°, ∠ABC = 120° and ∠CHG = 7x°, find the value of ∠GHB."
+        }
+      ],
+      "image": "/questions/mathematics/images/2014/theory_q1b.jpg",
+      "answer": {
+        "final": {
+          "a": "5 × 10¹",
+          "b": "∠GHB = 75°"
+        },
+        "working": {
+          "a": [
+            "Write each number in standard form:",
+            "numerator = 6×10⁻¹ × 3.2×10¹ × 4×10⁻³, denominator = 1.2×10⁰ × 8×10⁻³ × 1.6×10⁻¹",
+            "= (6 × 32 × 4)/(12 × 8 × 16) × 10² = 0.5 × 10²",
+            "= 5 × 10¹"
+          ],
+          "b": [
+            "Draw a line MN through B parallel to EF and GH",
+            "∠GHB = 180° − 7x° (angles on a straight line)",
+            "∠HBN = 180° − 7x° (alternate angles)",
+            "∠EBN = 3x° (corresponding angles)",
+            "∠EBN + ∠HBN = ∠ABC = 120°",
+            "3x° + (180° − 7x°) = 120°",
+            "180° − 4x° = 120°, so 4x° = 60° and x = 15°",
+            "∠GHB = 180° − 7 × 15° = 180° − 105° = 75°"
+          ]
+        }
+      }
+    },
+    {
+      "number": 2,
+      "question": "(a) Simplify 3√75 − √12 + √108, leaving the answer in surd form (radicals). (b) If 124ₙ = 232₅, find n.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Simplify 3√75 − √12 + √108, leaving the answer in surd form (radicals)."
+        },
+        {
+          "label": "b",
+          "text": "If 124ₙ = 232₅ (base five), find n."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "19√3",
+          "b": "n = 7"
+        },
+        "working": {
+          "a": [
+            "3√75 − √12 + √108 = 3√(25×3) − √(4×3) + √(36×3)",
+            "= 3 × 5√3 − 2√3 + 6√3",
+            "= 15√3 − 2√3 + 6√3",
+            "= √3(15 − 2 + 6)",
+            "= 19√3"
+          ],
+          "b": [
+            "124ₙ = 1×n² + 2×n¹ + 4×n⁰ = n² + 2n + 4",
+            "232₅ = 2×5² + 3×5¹ + 2×5⁰ = 50 + 15 + 2 = 67",
+            "n² + 2n + 4 = 67",
+            "n² + 2n − 63 = 0",
+            "n² + 9n − 7n − 63 = 0",
+            "n(n + 9) − 7(n + 9) = 0",
+            "(n − 7)(n + 9) = 0",
+            "n = 7 (n cannot be negative)"
+          ]
+        }
+      }
+    },
+    {
+      "number": 3,
+      "question": "(a) Solve the simultaneous equations: 1/x + 1/y = 5 and 1/y − 1/x = 1. (b) A man drives from Ibadan to Oyo, a distance of 48 km in 45 minutes. If he drives at 72 km/h where the surface is good and 48 km/h where it is bad, find the number of kilometres of good surface.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Solve the simultaneous equations: 1/x + 1/y = 5 and 1/y − 1/x = 1."
+        },
+        {
+          "label": "b",
+          "text": "A man drives from Ibadan to Oyo, a distance of 48 km in 45 minutes. If he drives at 72 km/h where the surface is good and 48 km/h where it is bad, find the number of kilometres of good surface."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "x = 1/2 and y = 1/3",
+          "b": "36 km"
+        },
+        "working": {
+          "a": [
+            "Let p = 1/x and q = 1/y",
+            "p + q = 5 ......(1)",
+            "q − p = 1 ......(2)",
+            "From (2), q = 1 + p",
+            "Substitute 1 + p for q in (1): p + 1 + p = 5",
+            "2p = 4, so p = 2",
+            "q = 1 + 2 = 3",
+            "1/x = 2, so x = 1/2; 1/y = 3, so y = 1/3"
+          ],
+          "b": [
+            "Total time = 45 minutes = 0.75 h",
+            "Let the distance on good surface be x km, so the bad surface is (48 − x) km",
+            "Let the time on good surface be t h, so the time on bad surface is (0.75 − t) h",
+            "Good surface: 72 = x/t, so x = 72t ......(1)",
+            "Bad surface: 48 = (48 − x)/(0.75 − t) ......(2)",
+            "48(0.75 − t) = 48 − x, so 36 − 48t = 48 − x",
+            "Substitute 72t for x: 36 − 48t = 48 − 72t",
+            "72t − 48t = 48 − 36, so 24t = 12 and t = 0.5 h",
+            "From (1), x = 72 × 0.5 = 36 km"
+          ]
+        }
+      }
+    },
+    {
+      "number": 4,
+      "question": "(a) In the diagram, O is the centre of the circle of radius r cm and ∠XOY = 90°. If the area of the shaded part is 504 cm², calculate the value of r. [Take π = 22/7] (b) Two isosceles triangles PQR and PQS are drawn on opposite sides of a common base PQ. If ∠PQR = 66° and ∠PSQ = 109°, calculate the value of ∠RQS.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "In the diagram, O is the centre of the circle of radius r cm and ∠XOY = 90°. If the area of the shaded part is 504 cm², calculate the value of r. [Take π = 22/7]"
+        },
+        {
+          "label": "b",
+          "text": "Two isosceles triangles PQR and PQS are drawn on opposite sides of a common base PQ. If ∠PQR = 66° and ∠PSQ = 109°, calculate the value of ∠RQS."
+        }
+      ],
+      "image": "/questions/mathematics/images/2014/theory_q4a.jpg",
+      "answer": {
+        "final": {
+          "a": "r = 42 cm",
+          "b": "∠RQS = 101.5°"
+        },
+        "working": {
+          "a": [
+            "Area of shaded segment = area of sector XOY − area of ΔOXY",
+            "504 = (90°/360°) × (22/7) × r² − ½ r² sin 90°",
+            "504 = (1/4)(22/7)r² − ½r²",
+            "= r²(22/28 − 1/2) = r²(11/14 − 7/14) = r² × 4/14",
+            "r² = (504 × 14)/4 = 1764",
+            "r = √1764 = 42 cm"
+          ],
+          "b": [
+            "In triangle PQS: a₁ = a₂ (base angles of an isosceles triangle)",
+            "a₁ + a₂ + 109° = 180° (sum of angles of a triangle)",
+            "2a₁ = 180° − 109° = 71°, so a₁ = 35.5°",
+            "∠RQS = 66° + a₁ = 66° + 35.5° = 101.5°"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2014/theory_q4b_solution.jpg",
+      "note": "The question for part (b) has no diagram in the book. The solution image shows the book's diagram."
+    },
+    {
+      "number": 5,
+      "question": "A building contractor tendered for two independent contracts, X and Y. The probability that he will win contract X is 0.5 and that he will not win contract Y is 0.3. What is the probability that he will win: (a) both contracts; (b) exactly one of the contracts; (c) neither of the contracts?",
+      "parts": [
+        {
+          "label": "a",
+          "text": "What is the probability that he will win both contracts?"
+        },
+        {
+          "label": "b",
+          "text": "What is the probability that he will win exactly one of the contracts?"
+        },
+        {
+          "label": "c",
+          "text": "What is the probability that he will win neither of the contracts?"
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "0.35",
+          "b": "0.5",
+          "c": "0.15"
+        },
+        "working": {
+          "a": [
+            "Let A and B be the events that he wins X and Y",
+            "P(A) = 0.5, P(A′) = 0.5; P(B′) = 0.3, so P(B) = 0.7",
+            "P(both) = P(A) × P(B) = 0.5 × 0.7 = 0.35"
+          ],
+          "b": [
+            "P(exactly one) = P(A) × P(B′) + P(A′) × P(B)",
+            "= 0.5 × 0.3 + 0.5 × 0.7 = 0.15 + 0.35 = 0.5"
+          ],
+          "c": [
+            "Neither means not X and not Y",
+            "P(A′) × P(B′) = 0.5 × 0.3 = 0.15"
+          ]
+        }
+      }
+    },
+    {
+      "number": 6,
+      "question": "(a) If 3/(2p − 1/2) = (1/3)/(p/4 + 1), find p. (b) A television set was marked for sale at GH₵760.00 in order to make a profit of 20%. The television set was actually sold at a discount of 5%. Calculate, correct to 2 significant figures, the actual percentage profit.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "If 3/(2p − 1/2) = (1/3)/(p/4 + 1), find p."
+        },
+        {
+          "label": "b",
+          "text": "A television set was marked for sale at GH₵760.00 in order to make a profit of 20%. The television set was actually sold at a discount of 5%. Calculate, correct to 2 significant figures, the actual percentage profit."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "p = −38",
+          "b": "14%"
+        },
+        "working": {
+          "a": [
+            "Cross-multiply: 3(p/4 + 1) = (1/3)(2p − 1/2)",
+            "3p/4 + 3 = 2p/3 − 1/6",
+            "Multiply through by 12 (LCM of 4, 3 and 6): 9p + 36 = 8p − 2",
+            "9p − 8p = −2 − 36",
+            "p = −38"
+          ],
+          "b": [
+            "Let the cost price be GH₵x. Percentage profit = (selling price − cost price)/cost price × 100%",
+            "20% = ((760 − x)/x) × 100%, so x = 5(760 − x)/1 → 6x = 3800 → x = GH₵633.33",
+            "Discount = 5% of 760 = GH₵38, so actual selling price = 760 − 38 = GH₵722",
+            "Actual profit = 722 − 633.33 = GH₵88.67",
+            "Actual percentage profit = (88.67/633.33) × 100% = 14.0006% ≈ 14% (2 s.f.)"
+          ]
+        }
+      }
+    },
+    {
+      "number": 7,
+      "question": "(a) Copy and complete the table of values for the relation y = 2 sin x + 1. (b) Using scales of 2 cm to 30° on the x-axis and 2 cm to 1 unit on the y-axis, draw the graph of y = 2 sin x + 1 for 0° ≤ x ≤ 270°. (c) Use the graph to find the values of x for which sin x = 1/4.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Copy and complete the table of values for the relation y = 2 sin x + 1."
+        },
+        {
+          "label": "b",
+          "text": "Using scales of 2 cm to 30° on the x-axis and 2 cm to 1 unit on the y-axis, draw the graph of y = 2 sin x + 1 for 0° ≤ x ≤ 270°."
+        },
+        {
+          "label": "c",
+          "text": "Use the graph to find the values of x for which sin x = 1/4."
+        }
+      ],
+      "table": {
+        "x": [
+          0,
+          30,
+          60,
+          90,
+          120,
+          150,
+          180,
+          210,
+          240,
+          270
+        ],
+        "y": [
+          1,
+          null,
+          null,
+          null,
+          2.7,
+          null,
+          null,
+          0,
+          -0.7,
+          null
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": {
+            "x": [
+              0,
+              30,
+              60,
+              90,
+              120,
+              150,
+              180,
+              210,
+              240,
+              270
+            ],
+            "y": [
+              1,
+              2,
+              2.7,
+              3,
+              2.7,
+              2,
+              1,
+              0,
+              -0.7,
+              -1
+            ]
+          },
+          "b": "See the graph (solution image)",
+          "c": "x = 15° and x = 168°"
+        },
+        "working": {
+          "c": [
+            "sin x = 1/4, so 2 sin x = 1/2",
+            "Add 1 to both sides: 2 sin x + 1 = 1 1/2",
+            "Draw the line y = 1.5 on the same axes as y = 2 sin x + 1",
+            "The line cuts the curve at P and Q where x = 15° and x = 168°"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2014/theory_q7b_solution_graph.jpg",
+      "note": "Only 1.0 (0°), 2.7 (120°), 0.0 (210°) and −0.7 (240°) are printed in the question table. The other cells are blank in the book (some have handwritten values). The completed row comes from the book's key."
+    },
+    {
+      "number": 8,
+      "question": "(a) Copy and complete the following table for multiplication modulo 11. Use the table to: (i) evaluate (9 ⊗ 5) ⊗ (10 ⊗ 10); (ii) find the truth set of: I. 10 ⊗ m = 2, II. n ⊗ n = 4. (b) When a fraction is reduced to its lowest term, it is equal to 3/4. The numerator of the fraction when doubled would be 34 greater than the denominator. Find the fraction.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Copy and complete the following table for multiplication modulo 11."
+        },
+        {
+          "label": "a(i)",
+          "text": "Use the table to evaluate (9 ⊗ 5) ⊗ (10 ⊗ 10)."
+        },
+        {
+          "label": "a(ii)",
+          "text": "Use the table to find the truth set of: I. 10 ⊗ m = 2; II. n ⊗ n = 4."
+        },
+        {
+          "label": "b",
+          "text": "When a fraction is reduced to its lowest term, it is equal to 3/4. The numerator of the fraction when doubled would be 34 greater than the denominator. Find the fraction."
+        }
+      ],
+      "table": {
+        "operation": "multiplication modulo 11",
+        "columns": [
+          1,
+          5,
+          9,
+          10
+        ],
+        "rows": {
+          "1": [
+            1,
+            5,
+            9,
+            10
+          ],
+          "5": [
+            5,
+            null,
+            null,
+            null
+          ],
+          "9": [
+            9,
+            null,
+            null,
+            null
+          ],
+          "10": [
+            10,
+            null,
+            null,
+            null
+          ]
+        }
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": {
+            "columns": [
+              1,
+              5,
+              9,
+              10
+            ],
+            "rows": {
+              "1": [
+                1,
+                5,
+                9,
+                10
+              ],
+              "5": [
+                5,
+                3,
+                1,
+                6
+              ],
+              "9": [
+                9,
+                1,
+                4,
+                2
+              ],
+              "10": [
+                10,
+                6,
+                2,
+                1
+              ]
+            }
+          },
+          "a(i)": "1",
+          "a(ii)": "I. m = 9; II. n = 9",
+          "b": "51/68"
+        },
+        "working": {
+          "a": [
+            "Multiply each pair and take the remainder on division by 11, e.g. 5 × 5 = 25 = 3, 5 × 9 = 45 = 1, 5 × 10 = 50 = 6, 9 × 9 = 81 = 4, 9 × 10 = 90 = 2, 10 × 10 = 100 = 1"
+          ],
+          "a(i)": [
+            "9 ⊗ 5 = 1 and 10 ⊗ 10 = 1 (from the table)",
+            "(1) ⊗ (1) = 1"
+          ],
+          "a(ii)": [
+            "I. From the table, 10 ⊗ 9 = 2, so m = 9",
+            "II. From the table, 9 ⊗ 9 = 4, so n = 9"
+          ],
+          "b": [
+            "Let the fraction be m/n = 3/4, so n = 4m/3 ......(1)",
+            "2m = n + 34 ......(2)",
+            "Substitute 4m/3 for n in (2): 2m = 4m/3 + 34",
+            "6m = 4m + 102, so 2m = 102 and m = 51",
+            "From (1), n = (4/3) × 51 = 4 × 17 = 68",
+            "The fraction is 51/68"
+          ]
+        }
+      },
+      "note": "The key's working writes (9⊗5)⊗(10⊗6), but the question and the table give 10 ⊗ 10. The answer is 1 either way."
+    },
+    {
+      "number": 9,
+      "question": "(a) In the Venn diagram, P, Q and R are subsets of the universal set U. If n(U) = 125, find: (i) the value of x; (ii) n(P ∪ Q ∩ R′). (b) In the diagram, O is the centre of the circle. If WX is parallel to YZ and ∠WXY = 50°, find the value of: (i) ∠WYZ; (ii) ∠YEZ.",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "In the Venn diagram, P, Q and R are subsets of the universal set U. If n(U) = 125, find the value of x."
+        },
+        {
+          "label": "a(ii)",
+          "text": "Find n(P ∪ Q ∩ R′)."
+        },
+        {
+          "label": "b(i)",
+          "text": "In the diagram, O is the centre of the circle. If WX is parallel to YZ and ∠WXY = 50°, find the value of ∠WYZ."
+        },
+        {
+          "label": "b(ii)",
+          "text": "Find the value of ∠YEZ."
+        }
+      ],
+      "image": [
+        "/questions/mathematics/images/2014/theory_q9a.jpg",
+        "/questions/mathematics/images/2014/theory_q9b.jpg"
+      ],
+      "answer": {
+        "final": {
+          "a(i)": "x = 4",
+          "a(ii)": "38",
+          "b(i)": "∠WYZ = 40°",
+          "b(ii)": "∠YEZ = 60°"
+        },
+        "working": {
+          "a(i)": [
+            "Add all regions: (16 − 2x) + (6 + x) + (19 − 3x) + 5x + 7x + 8x + 4x + 4 = 125",
+            "45 + 20x = 125",
+            "20x = 80",
+            "x = 4"
+          ],
+          "a(ii)": [
+            "(P ∪ Q) ∩ R′ = the regions in P or Q that are not in R",
+            "= (16 − 2x) + 5x + (6 + x)",
+            "= (16 − 2×4) + 5×4 + (6 + 4)",
+            "= 8 + 20 + 10 = 38"
+          ],
+          "b(i)": [
+            "∠XYW = 90° (angle in a semicircle; XW is a diameter)",
+            "∠XWY + 90° + 50° = 180° (sum of angles of a triangle), so ∠XWY = 40°",
+            "∠WYZ = ∠XWY = 40° (alternate angles; XW ∥ YZ)"
+          ],
+          "b(ii)": [
+            "∠WOZ = 2 × 40° = 80° (angle at centre = 2 × angle at circumference)",
+            "∠WEO = 180° − (40° + 80°) = 60°",
+            "∠YEZ = ∠WEO = 60° (vertically opposite angles)"
+          ]
+        }
+      },
+      "note": "The book prints ∠WYZ = 50° in the question, but the diagram marks 50° at X and the working uses ∠WXY = 50°, so it is written that way. The question has two images (the Venn diagram for (a) and the circle for (b))."
+    },
+    {
+      "number": 10,
+      "question": "(a) Solve: (x − 2)(x − 3) = 12. (b) In the diagram, M and N are the centres of two circles of equal radii 7 cm. The circles intercept at P and Q. If ∠PMQ = ∠PNQ = 60°, calculate, correct to the nearest whole number, the area of the shaded portion. [Take π = 22/7]",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Solve: (x − 2)(x − 3) = 12."
+        },
+        {
+          "label": "b",
+          "text": "In the diagram, M and N are the centres of two circles of equal radii 7 cm. The circles intercept at P and Q. If ∠PMQ = ∠PNQ = 60°, calculate, correct to the nearest whole number, the area of the shaded portion. [Take π = 22/7]"
+        }
+      ],
+      "image": "/questions/mathematics/images/2014/theory_q10b.jpg",
+      "answer": {
+        "final": {
+          "a": "x = −1 or x = 6",
+          "b": "9 cm²"
+        },
+        "working": {
+          "a": [
+            "x² − 3x − 2x + 6 = 12",
+            "x² − 5x − 6 = 0",
+            "x² − 6x + x − 6 = 0",
+            "x(x − 6) + 1(x − 6) = 0",
+            "(x + 1)(x − 6) = 0",
+            "x = −1 or x = 6"
+          ],
+          "b": [
+            "The shaded portion is made of two equal segments, A and B",
+            "Area of segment A = (60°/360°) × πr² − ½r² sin 60°",
+            "= (1/6) × (22/7) × 7 × 7 − ½ × 7 × 7 × 0.8660",
+            "= 25.667 − 21.217 = 4.45 cm²",
+            "Segment B = 4.45 cm² also",
+            "Shaded area = 4.45 + 4.45 = 8.9 cm² ≈ 9 cm² (nearest whole number)"
+          ]
+        }
+      }
+    },
+    {
+      "number": 11,
+      "question": "(a) The table shows the distribution of outcomes when a die is thrown 50 times. Calculate the: (i) mean deviation of the distribution; (ii) probability that a score selected at random is at least a 4.",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "The table shows the distribution of outcomes when a die is thrown 50 times. Calculate the mean deviation of the distribution."
+        },
+        {
+          "label": "a(ii)",
+          "text": "Calculate the probability that a score selected at random is at least a 4."
+        }
+      ],
+      "table": {
+        "Scores": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "Frequency": [
+          2,
+          5,
+          13,
+          11,
+          9,
+          10
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a(i)": "Mean = 4; mean deviation = 1.16 (the book prints 1.38)",
+          "a(ii)": "3/5 (0.6)"
+        },
+        "working": {
+          "a(i)": [
+            "Σf = 50 and Σfx = 2 + 10 + 39 + 44 + 45 + 60 = 200",
+            "Mean x̄ = Σfx/Σf = 200/50 = 4",
+            "d = x − 4: −3, −2, −1, 0, 1, 2; |d|: 3, 2, 1, 0, 1, 2",
+            "f|d|: 6, 10, 13, 0, 9, 20, so Σf|d| = 58",
+            "Mean deviation = Σf|d|/Σf = 58/50 = 1.16"
+          ],
+          "a(ii)": [
+            "Let E be the event of getting a score of at least 4",
+            "n(E) = 11 + 9 + 10 = 30",
+            "P(E) = n(E)/n(S) = 30/50 = 3/5 or 0.6"
+          ]
+        }
+      },
+      "note": "The book adds the f|d| column as 69 and gets 1.38, but 6 + 10 + 13 + 0 + 9 + 20 = 58. The correct mean deviation is 58/50 = 1.16. Please check this against your own copy before using the book's figure."
+    },
+    {
+      "number": 12,
+      "question": "(a) Given that 5 cos (x + 8.5)° − 1 = 0, 0° < x ≤ 90°, calculate, correct to the nearest degree, the value of x. (b) The bearing of Q from P is 150° and the bearing of P from R is 015°. If Q and R are 24 km and 32 km respectively from P: (i) represent this information in a diagram; (ii) calculate the distance between Q and R, correct to two decimal places; (iii) find the bearing of R from Q, correct to the nearest degree.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Given that 5 cos (x + 8.5)° − 1 = 0, 0° < x ≤ 90°, calculate, correct to the nearest degree, the value of x."
+        },
+        {
+          "label": "b(i)",
+          "text": "The bearing of Q from P is 150° and the bearing of P from R is 015°. If Q and R are 24 km and 32 km respectively from P, represent this information in a diagram."
+        },
+        {
+          "label": "b(ii)",
+          "text": "Calculate the distance between Q and R, correct to two decimal places."
+        },
+        {
+          "label": "b(iii)",
+          "text": "Find the bearing of R from Q, correct to the nearest degree."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "x = 70°",
+          "b(i)": "See solution diagram",
+          "b(ii)": "22.67 km",
+          "b(iii)": "244°"
+        },
+        "working": {
+          "a": [
+            "5 cos(x + 8.5)° = 1",
+            "cos(x + 8.5)° = 1/5 = 0.2",
+            "(x + 8.5)° = cos⁻¹(0.2) = 78.46°",
+            "x = 78.46° − 8.5° = 69.96° ≈ 70°"
+          ],
+          "b(i)": [
+            "Draw a north line at P and mark Q at 150° with |PQ| = 24 km",
+            "The bearing of P from R is 015°, so R is on bearing 195° from P with |PR| = 32 km",
+            "The angle QPR = 195° − 150° = 45°"
+          ],
+          "b(ii)": [
+            "By the cosine rule: |QR|² = 32² + 24² − 2 × 32 × 24 × cos 45°",
+            "= 1024 + 576 − 1536 × 0.7071 = 1600 − 1086.1056 = 513.8944",
+            "|QR| = √513.8944 ≈ 22.67 km"
+          ],
+          "b(iii)": [
+            "By the sine rule: sin α/32 = sin 45°/22.67, so sin α = 32 sin 45°/22.67",
+            "α = 86.29° (angle PQR)",
+            "Reflex ∠NQR = 360° − (86.29° + 30°) = 243.71°",
+            "The bearing of R from Q is 244° (nearest degree)"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2014/theory_q12b_solution.jpg"
+    },
+    {
+      "number": 13,
+      "question": "(a) Two functions, f and g, are defined by f : x → 2x² − 1 and g : x → 3x + 2 where x is a real number. (i) If f(x − 1) − 7 = 0, find the values of x. (ii) Evaluate: (f(−1/2) · g(3)) / (f(4) − g(5)). (b) An operation (*) is defined on the set R of real numbers by m (*) n = −n/(m² + 1), where m, n ∈ R. If −3, −10 ∈ R, show whether or not (*) is commutative.",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "Two functions, f and g, are defined by f : x → 2x² − 1 and g : x → 3x + 2 where x is a real number. If f(x − 1) − 7 = 0, find the values of x."
+        },
+        {
+          "label": "a(ii)",
+          "text": "Evaluate: (f(−1/2) · g(3)) / (f(4) − g(5))."
+        },
+        {
+          "label": "b",
+          "text": "An operation (*) is defined on the set R of real numbers by m (*) n = −n/(m² + 1), where m, n ∈ R. If −3, −10 ∈ R, show whether or not (*) is commutative."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a(i)": "x = 3 or x = −1",
+          "a(ii)": "−11/28",
+          "b": "(*) is not commutative, since −3 (*) −10 = 1 but −10 (*) −3 = 3/101"
+        },
+        "working": {
+          "a(i)": [
+            "f(x − 1) = 2(x − 1)² − 1, so 2(x − 1)² − 1 − 7 = 0",
+            "2(x² − 2x + 1) − 8 = 0",
+            "2x² − 4x − 6 = 0, so x² − 2x − 3 = 0",
+            "(x − 3)(x + 1) = 0",
+            "x = 3 or x = −1"
+          ],
+          "a(ii)": [
+            "f(−1/2) = 2(−1/2)² − 1 = 1/2 − 1 = −1/2",
+            "g(3) = 3(3) + 2 = 11, f(4) = 2(4)² − 1 = 31, g(5) = 3(5) + 2 = 17",
+            "(−1/2 × 11)/(31 − 17) = (−11/2)/14",
+            "= −11/28"
+          ],
+          "b": [
+            "−3 (*) −10 = −(−10)/((−3)² + 1) = 10/10 = 1",
+            "−10 (*) −3 = −(−3)/((−10)² + 1) = 3/101",
+            "−3 (*) −10 ≠ −10 (*) −3",
+            "Hence the binary operation (*) is not commutative"
+          ]
+        }
+      }
+    }
+  ]
+}

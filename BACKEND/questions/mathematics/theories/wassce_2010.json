@@ -1,0 +1,573 @@
+{
+  "exam": "WASSCE June 2010 General Mathematics 2 – Theory Questions and Answers",
+  "subject": "General Mathematics",
+  "year": 2010,
+  "type": "theory",
+  "instructions": "Part I: answer all five questions. Part II: answer five questions only.",
+  "total_questions": 13,
+  "questions": [
+    {
+      "number": 1,
+      "section": "Part I",
+      "question": "A = {2, 4, 6, 8}, B = {2, 3, 7, 9} and C = {x: 3 < x < 9} are subsets of the universal set U = {2, 3, 4, 5, 6, 7, 8, 9}. Find (a) A ∩ (B′ ∪ C′); (b) (A ∪ B) ∩ (B ∪ C).",
+      "parts": [
+        {
+          "label": "a",
+          "text": "A ∩ (B′ ∪ C′)"
+        },
+        {
+          "label": "b",
+          "text": "(A ∪ B) ∩ (B ∪ C)"
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "{ } (empty set), as printed in the book answer",
+          "b": "{2, 3, 4, 6, 7, 8, 9}"
+        },
+        "working": {
+          "a": [
+            "B′ = {4, 5, 6, 8}, C = {4, 5, 6, 7, 8}, C′ = {2, 3, 9}",
+            "Book: B′ ∩ C′ = { }, so A ∩ (B′ ∩ C′) = { } (φ)",
+            "If the symbol is really ∪ as printed in the question, B′ ∪ C′ = {2, 3, 4, 5, 6, 8, 9} and A ∩ (B′ ∪ C′) = {2, 4, 6, 8}"
+          ],
+          "b": [
+            "A ∪ B = {2, 3, 4, 6, 7, 8, 9}",
+            "B ∪ C = {2, 3, 4, 5, 6, 7, 8, 9}",
+            "(A ∪ B) ∩ (B ∪ C) = {2, 3, 4, 6, 7, 8, 9}"
+          ]
+        }
+      },
+      "note": "The question prints B′ ∪ C′ for part (a), but the book answer works with B′ ∩ C′ and gives { }. Both are shown in the working. Check against the original paper.",
+      "needs_review": true
+    },
+    {
+      "number": 2,
+      "section": "Part I",
+      "question": "(a) The angle of depression of a boat from the mid-point of a vertical cliff is 35°. If the boat is 120 m from the foot of the cliff, calculate the height of the cliff. (b) Towns P and Q are x km apart. Two motorists set out at the same time from P to Q at steady speeds of 60 km/h and 80 km/h. The faster motorist got to Q 30 minutes earlier than the other. Find the value of x.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Calculate the height of the cliff."
+        },
+        {
+          "label": "b",
+          "text": "Find the value of x."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "168.04 m (accept 168.05 m)",
+          "b": "120 km"
+        },
+        "working": {
+          "a": [
+            "Height of the mid-point: tan 35° = h/120, h = 120 tan 35° = 84.02 m",
+            "Height of the cliff = 2 × 84.02 = 168.04 m"
+          ],
+          "b": [
+            "Time for P = x/60 h, time for Q = x/80 h",
+            "x/60 - x/80 = 30/60 = ½",
+            "4x - 3x = 120 (multiplying by 240)",
+            "x = 120 km"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2010/theory_q2_solution.jpg"
+    },
+    {
+      "number": 3,
+      "section": "Part I",
+      "question": "(a) In the diagram, ∠PQR = 125°, ∠QRS = r, ∠RST = 80° and ∠STU = 44°. Calculate the value of r. (b) In the diagram TS is a tangent to the circle at A. AB // CE, ∠AEC = 5x°, ∠ADB = 60° and ∠TAE = x. Find the value of x.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Calculate the value of r."
+        },
+        {
+          "label": "b",
+          "text": "Find the value of x."
+        }
+      ],
+      "image": "/questions/mathematics/images/2010/theory_q3.jpg",
+      "answer": {
+        "final": {
+          "a": "91°",
+          "b": "15°"
+        },
+        "working": {
+          "a": [
+            "Draw a line through R parallel to PQ and ST",
+            "r = (180° - 125°) + (180° - 80° - 44°) = 55° + 36° = 91°"
+          ],
+          "b": [
+            "∠BAS = ∠ADB = 60° (alternate segment)",
+            "∠BAE = 180° - 5x (adjacent angles on a straight line, AB // CE)",
+            "∠BAS + ∠BAE + ∠EAT = 180°",
+            "60° + 180° - 5x + x = 180°",
+            "240° - 4x = 180°, so 4x = 60° and x = 15°"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2010/theory_q3_solution.jpg"
+    },
+    {
+      "number": 4,
+      "section": "Part I",
+      "question": "The diagram shows a cone with slant height 10.5 cm. If the curved surface area of the cone is 115.5 cm², calculate, correct to 3 significant figures, the: (a) base radius, r; (b) height, h; (c) volume of the cone. [Take π = 22/7]",
+      "parts": [
+        {
+          "label": "a",
+          "text": "base radius, r"
+        },
+        {
+          "label": "b",
+          "text": "height, h"
+        },
+        {
+          "label": "c",
+          "text": "volume of the cone"
+        }
+      ],
+      "image": "/questions/mathematics/images/2010/theory_q4.jpg",
+      "answer": {
+        "final": {
+          "a": "3.50 cm",
+          "b": "9.90 cm",
+          "c": "127 cm³"
+        },
+        "working": {
+          "a": [
+            "C.S.A. = πrl, so 115.5 = 22/7 × r × 10.5 = 33r",
+            "r = 115.5/33 = 3.50 cm"
+          ],
+          "b": [
+            "h² + 3.5² = 10.5²",
+            "h² = 110.25 - 12.25 = 98",
+            "h = √98 = 9.90 cm"
+          ],
+          "c": [
+            "V = ⅓πr²h = ⅓ × 22/7 × 3.5 × 3.5 × 9.90",
+            "V = 127.05 ≈ 127 cm³"
+          ]
+        }
+      }
+    },
+    {
+      "number": 5,
+      "section": "Part I",
+      "question": "Two fair dice are thrown. M is the event described by \"the sum of the scores is 10\" and N is the event described by \"the difference between the scores is 3\". (a) Write out the elements of M and N. (b) Find the probability of M or N. (c) Are M and N mutually exclusive? Give reasons.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Write out the elements of M and N."
+        },
+        {
+          "label": "b",
+          "text": "Find the probability of M or N."
+        },
+        {
+          "label": "c",
+          "text": "Are M and N mutually exclusive? Give reasons."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "M = {(4,6), (5,5), (6,4)}; N = {(1,4), (2,5), (3,6), (4,1), (5,2), (6,3)}",
+          "b": "1/4",
+          "c": "Yes, because M and N have no common element (n(M ∩ N) = 0)"
+        },
+        "working": {
+          "a": [
+            "Pairs summing to 10 give M; pairs with difference 3 give N"
+          ],
+          "b": [
+            "Total sample space = 36, n(M) = 3, n(N) = 6",
+            "P(M or N) = P(M) + P(N) = 3/36 + 6/36 = 9/36 = 1/4"
+          ],
+          "c": [
+            "M ∩ N = { }, so the events cannot occur together: mutually exclusive"
+          ]
+        }
+      }
+    },
+    {
+      "number": 6,
+      "section": "Part II",
+      "question": "(a) The scale of a map is 1 : 20,000. Calculate the area, in square centimetres, on the map of a forest reserve which covers 85 km². (b) A rectangular playing field is 18 m wide. It is surrounded by a path 6 m wide such that its area is equal to the area of the path. Calculate the length of the field. (c) The diagram shows a circle, centre O. If ∠POQ = x°, the diameter of the circle is 7 cm and the area of the shaded portion is 27.5 cm². Find, correct to the nearest degree, the value of x. [Take π = 22/7]",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Area on the map of the forest reserve, in cm²."
+        },
+        {
+          "label": "b",
+          "text": "Length of the field."
+        },
+        {
+          "label": "c",
+          "text": "Value of x, correct to the nearest degree."
+        }
+      ],
+      "image": "/questions/mathematics/images/2010/theory_q6c.jpg",
+      "answer": {
+        "final": {
+          "a": "2125 cm²",
+          "b": "60 m",
+          "c": "103°"
+        },
+        "working": {
+          "a": [
+            "1 km = 100,000 cm, so 20,000 cm on the map = 20,000/100,000 km = 0.2 km",
+            "Linear scale: 1 cm on the map = 0.2 km, so 1 cm² = 0.04 km²",
+            "Area on the map = 85 ÷ 0.04 = 2125 cm²"
+          ],
+          "b": [
+            "Let the length of the field be a. Field area = 18a",
+            "Path = 2(30 × 6) + 2(6 × a) = 360 + 12a",
+            "Area of field = area of path: 18a = 12a + 360, so 6a = 360 and a = 60 m"
+          ],
+          "c": [
+            "Radius = 3.5 cm; area of circle = 22/7 × 3.5² = 38.5 cm²",
+            "Shaded = major sector: (360 - x)/360 × 38.5 = 27.5",
+            "360 - x = 27.5 × 360/38.5 = 257.14, so x = 102.86 ≈ 103°"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2010/theory_q6_solution.jpg",
+      "note": "Part (a) working was re-derived from the scale, because the book solution is hard to read; the answer is 2125 cm²."
+    },
+    {
+      "number": 7,
+      "section": "Part II",
+      "question": "(a) Madam Kwakyewaa imported a quantity of frozen fish costing GH¢400.00. The goods attracted an import duty of 15% of its cost. She also paid a sales tax of 10% of the total cost of the goods including the import duty and then sold the goods for GH¢660.00. Calculate her percentage profit. (b) In a school, there are 1000 boys and a number of girls. The 48% of the total number of students that were successful in an examination was made up of 50% of the boys and 40% of the girls. Find the number of girls in the school.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Calculate her percentage profit."
+        },
+        {
+          "label": "b",
+          "text": "Find the number of girls in the school."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "30.43%",
+          "b": "250"
+        },
+        "working": {
+          "a": [
+            "Import duty = 15/100 × 400 = GH¢60.00",
+            "Cost including duty = 460.00; sales tax = 10/100 × 460 = GH¢46.00",
+            "Total cost = 400 + 60 + 46 = GH¢506.00",
+            "Profit = 660 - 506 = GH¢154.00",
+            "% profit = 154/506 × 100 = 30.43%"
+          ],
+          "b": [
+            "Let the number of girls be x; total students = 1000 + x",
+            "48/100 (1000 + x) = 50/100 × 1000 + 40/100 × x",
+            "48(1000 + x) = 50000 + 40x",
+            "48000 + 48x = 50000 + 40x, so 8x = 2000",
+            "x = 250"
+          ]
+        }
+      }
+    },
+    {
+      "number": 8,
+      "section": "Part II",
+      "question": "Using ruler and a pair of compasses only, (a) construct (i) a quadrilateral PQRS with ∠PSR = 90°, |RS| = 9 cm, |QR| = 8.4 cm, |PQ| = 5.4 cm and |PS| = 6 cm; (ii) the bisectors of ∠RSP and ∠SPQ to meet at X; (iii) the perpendicular XT to meet PS at T. (b) Measure |XT|.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Construct the quadrilateral PQRS, the bisectors of ∠RSP and ∠SPQ meeting at X, and the perpendicular XT to PS."
+        },
+        {
+          "label": "b",
+          "text": "Measure |XT|."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "Construction (see the solution image)",
+          "b": "3.4 cm"
+        },
+        "working": {
+          "a": [
+            "Draw RS = 9 cm; construct 90° at S and mark P with SP = 6 cm",
+            "From P and R, arcs of 5.4 cm and 8.4 cm meet at Q",
+            "Bisect ∠RSP and ∠SPQ to meet at X; drop the perpendicular from X to PS to meet it at T"
+          ],
+          "b": [
+            "|XT| = 3.4 cm (from the book construction; accept values close to this)"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2010/theory_q8_solution.jpg",
+      "note": "This is a construction question; the book solution figure is included as the solution image."
+    },
+    {
+      "number": 9,
+      "section": "Part II",
+      "question": "In the diagram, |AB| = 8 km, |BC| = 13 km, the bearing of A from B is 310° and the bearing of B from C is 230°. Calculate, correct to 3 significant figures, (a) the distance AC; (b) the bearing of C from A; (c) how far east of B, C is.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "the distance AC"
+        },
+        {
+          "label": "b",
+          "text": "the bearing of C from A"
+        },
+        {
+          "label": "c",
+          "text": "how far east of B, C is"
+        }
+      ],
+      "image": "/questions/mathematics/images/2010/theory_q9.jpg",
+      "answer": {
+        "final": {
+          "a": "16.4 km",
+          "b": "079°",
+          "c": "9.96 km"
+        },
+        "working": {
+          "a": [
+            "∠ABC = 100°",
+            "b² = 8² + 13² - 2 × 8 × 13 cos 100° = 64 + 169 + 208 cos 80° = 233 + 36.1088 = 269.1088",
+            "AC = √269.1088 = 16.4 km"
+          ],
+          "b": [
+            "sin A / 13 = sin 100° / 16.4, so sin A = 13 sin 80°/16.4 and ∠CAB = 51.32°",
+            "Bearing of C from A = 180° - (50° + 51.32°) = 78.68° ≈ 079°"
+          ],
+          "c": [
+            "BD / 13 = cos 40°, so BD = 13 × 0.7660 = 9.958 ≈ 9.96 km east of B"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2010/theory_q9_solution.jpg"
+    },
+    {
+      "number": 10,
+      "section": "Part II",
+      "question": "(a) Copy and complete the table of values for the relation y = -x² + x + 2 for -3 ≤ x ≤ 3. (b) Using scales of 2 cm to 1 unit on the x-axis and 2 cm to 2 units on the y-axis, draw a graph of the relation y = -x² + x + 2. (c) From the graph, find the: (i) minimum value of y; (ii) roots of the equation x² - x - 2 = 0; (iii) gradient of the curve at x = -0.5.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Complete the table of values."
+        },
+        {
+          "label": "b",
+          "text": "Draw the graph."
+        },
+        {
+          "label": "c(i)",
+          "text": "minimum value of y"
+        },
+        {
+          "label": "c(ii)",
+          "text": "roots of the equation x² - x - 2 = 0"
+        },
+        {
+          "label": "c(iii)",
+          "text": "gradient of the curve at x = -0.5"
+        }
+      ],
+      "table": {
+        "x": [
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ],
+        "y": [
+          -10,
+          -4,
+          0,
+          2,
+          2,
+          0,
+          -4
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "y = -10, -4, 0, 2, 2, 0, -4 for x = -3, -2, -1, 0, 1, 2, 3",
+          "b": "Graph (see the solution image)",
+          "c(i)": "No minimum value exists (the curve has a maximum of about 2.25); on the interval, the least y is -10 at x = -3",
+          "c(ii)": "x = -1 or x = 2",
+          "c(iii)": "2.0 (book graph reads 2.1)"
+        },
+        "working": {
+          "a": [
+            "x = -3: y = -9 - 3 + 2 = -10; x = -1: y = -1 - 1 + 2 = 0",
+            "x = 1: y = -1 + 1 + 2 = 2; x = 2: y = -4 + 2 + 2 = 0"
+          ],
+          "c(ii)": [
+            "x² - x - 2 = 0 ⇔ -x² + x + 2 = 0, so the roots are where the curve cuts the x-axis: x = -1 or x = 2"
+          ],
+          "c(iii)": [
+            "dy/dx = -2x + 1, so at x = -0.5 the gradient is 2",
+            "The book reads the tangent from the graph as 4.2/2 = 2.1"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2010/theory_q10_solution.jpg",
+      "note": "The book gives 2.1 for the gradient from its tangent; the exact value is 2.0, so either is accepted. The book says \"minimum value does not exist\" and gives -10 as the minimum on the plotted range.",
+      "needs_review": true
+    },
+    {
+      "number": 11,
+      "section": "Part II",
+      "question": "(a) In the diagram, ∠PTQ = ∠PSR = 90°, |PQ| = 10 cm, |PS| = 14.4 cm and |TQ| = 6 cm. Calculate the area of quadrilateral QRST. (b) Two opposite sides of a square are each decreased by 10% while the other two are each increased by 15% to form a rectangle. Find the ratio of the area of the rectangle to that of the square.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Calculate the area of quadrilateral QRST."
+        },
+        {
+          "label": "b",
+          "text": "Find the ratio of the area of the rectangle to that of the square."
+        }
+      ],
+      "image": "/questions/mathematics/images/2010/theory_q11a.jpg",
+      "answer": {
+        "final": {
+          "a": "53.76 cm²",
+          "b": "1.035 : 1 (207 : 200)"
+        },
+        "working": {
+          "a": [
+            "PT² = 10² - 6² = 64, PT = 8 cm",
+            "Triangles PTQ and PSR are similar: PT/PS = TQ/SR, so 8/14.4 = 6/SR and SR = 10.8 cm",
+            "Area of QRST = ½(6 + 10.8) × 6.4 = 53.76 cm² (TS = 14.4 - 8 = 6.4 cm)",
+            "Check: area ΔPSR - area ΔPTQ = 77.76 - 24 = 53.76 cm²"
+          ],
+          "b": [
+            "Let the side of the square be x; area = x²",
+            "Rectangle sides: 0.9x and 1.15x, so area = 1.035x²",
+            "Ratio = 1.035x² : x² = 1.035 : 1 (accept 207 : 200)"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2010/theory_q11_solution.jpg"
+    },
+    {
+      "number": 12,
+      "section": "Part II",
+      "question": "The frequency distribution of the weight of 100 participants in a high jump competition is as shown below: Weight (kg) 20-29, 30-39, 40-49, 50-59, 60-69, 70-79 with numbers 10, 18, 22, 25, 16, 9. (a) Construct the cumulative frequency table. (b) Draw the cumulative frequency curve. (c) From the curve, estimate the: (i) median; (ii) semi-interquartile range; (iii) probability that a participant chosen at random weighs at least 60 kg.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Construct the cumulative frequency table."
+        },
+        {
+          "label": "b",
+          "text": "Draw the cumulative frequency curve."
+        },
+        {
+          "label": "c(i)",
+          "text": "median"
+        },
+        {
+          "label": "c(ii)",
+          "text": "semi-interquartile range"
+        },
+        {
+          "label": "c(iii)",
+          "text": "probability that a participant weighs at least 60 kg"
+        }
+      ],
+      "table": {
+        "Weight (kg)": [
+          "20-29",
+          "30-39",
+          "40-49",
+          "50-59",
+          "60-69",
+          "70-79"
+        ],
+        "Number of participants": [
+          10,
+          18,
+          22,
+          25,
+          16,
+          9
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "cf = 10, 28, 50, 75, 91, 100",
+          "b": "Curve (see the solution image)",
+          "c(i)": "49.5 kg",
+          "c(ii)": "10.5 kg",
+          "c(iii)": "1/4"
+        },
+        "working": {
+          "a": [
+            "Class boundaries: 19.5-29.5, 29.5-39.5, 39.5-49.5, 49.5-59.5, 59.5-69.5, 69.5-79.5",
+            "Cumulative frequencies: 10, 28, 50, 75, 91, 100"
+          ],
+          "c(i)": [
+            "Median = Q₂ = value at 50 on the curve = 49.5 kg"
+          ],
+          "c(ii)": [
+            "Q₁ = 38.5 kg, Q₃ = 59.5 kg",
+            "S.I.R. = ½(Q₃ - Q₁) = ½(59.5 - 38.5) = ½ × 21 = 10.5 kg"
+          ],
+          "c(iii)": [
+            "P(≥ 60 kg) = 25/100 = 1/4"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2010/theory_q12_solution.jpg"
+    },
+    {
+      "number": 13,
+      "section": "Part II",
+      "question": "(a) The third term of a Geometric Progression (G.P) is 24 and its seventh term is 4²⁰⁄₂₇. Find its first term. (b) Given that y varies directly as x and inversely as the square of z. If y = 4, when x = 3 and z = 1, find y when x = 3 and z = 2.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Find the first term of the G.P."
+        },
+        {
+          "label": "b",
+          "text": "Find y when x = 3 and z = 2."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "54",
+          "b": "1"
+        },
+        "working": {
+          "a": [
+            "ar² = 24 …(1); ar⁶ = 4²⁰⁄₂₇ = 128/27 …(2)",
+            "(2) ÷ (1): r⁴ = 128/(27 × 24) = 16/81, so r = 2/3",
+            "Substitute in (1): a(2/3)² = 24, a = 24 ÷ 4/9 = 54"
+          ],
+          "b": [
+            "y = kx/z²; 4 = 3k/1, so k = 4/3",
+            "y = 4x/(3z²); when x = 3, z = 2: y = (4 × 3)/(3 × 4) = 1"
+          ]
+        }
+      },
+      "note": "The printed question text is partly cut off in the photo; it is reconstructed from the worked answer (ar² = 24 and ar⁶ = 4²⁰⁄₂₇)."
+    }
+  ]
+}

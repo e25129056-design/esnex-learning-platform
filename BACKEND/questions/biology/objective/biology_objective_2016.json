@@ -1,0 +1,530 @@
+{
+  "year": 2016,
+  "status": "complete",
+  "total_questions": 50,
+  "notes": [
+    "2016 Paper 2 Objective Test (50 questions) with printed solutions (book pages 172-174)",
+    "2016 objective: questions 21-45 are on p.173 which was not photographed; only their answer-key letters are recorded (question_source = not_in_photos)."
+  ],
+  "source": "pages 172-174",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "An example of an organism that exist as a colony is",
+      "options": {
+        "A": "Spirogyra",
+        "B": "Paramecium",
+        "C": "Euglena",
+        "D": "Volvox"
+      },
+      "answer": "D",
+      "question_source": "visible"
+    },
+    {
+      "number": 2,
+      "stem": "Gymnosperms bear naked seeds because they lack",
+      "options": {
+        "A": "ovary",
+        "B": "colourful flowers",
+        "C": "pollen grains",
+        "D": "stigma"
+      },
+      "answer": "A",
+      "question_source": "visible"
+    },
+    {
+      "number": 3,
+      "stem": "DNA formation is associated with",
+      "options": {
+        "A": "Golgi bodies",
+        "B": "lysosomes",
+        "C": "mitochondria",
+        "D": "nucleus"
+      },
+      "answer": "D",
+      "question_source": "visible"
+    },
+    {
+      "number": 4,
+      "shared_stem": {
+        "text": "Plant A was seen to appear as Plant B after seven hours. Study the diagrams carefully and answer questions 4 and 5."
+      },
+      "image": "images/2016_wilting_plants_A_B_Q4_5.png",
+      "stem": "The term that can be used to describe what happened to Plant A after seven hours is",
+      "options": {
+        "A": "wilting",
+        "B": "competition",
+        "C": "transpiration",
+        "D": "Osmosis"
+      },
+      "answer": "A",
+      "question_source": "visible"
+    },
+    {
+      "number": 5,
+      "shared_stem": {
+        "text": "Plant A was seen to appear as Plant B after seven hours. Study the diagrams carefully and answer questions 4 and 5."
+      },
+      "image": "images/2016_wilting_plants_A_B_Q4_5.png",
+      "stem": "The environmental factors responsible for the condition in plant B are",
+      "options": {
+        "A": "low humidity and low temperature",
+        "B": "high humidity and low temperature",
+        "C": "low humidity and high temperature",
+        "D": "high humidity and high temperature"
+      },
+      "answer": "C",
+      "question_source": "visible"
+    },
+    {
+      "number": 6,
+      "stem": "Hydra is considered to be at a tissue level of organization of life because it",
+      "options": {
+        "A": "has numerous cells that perform different functions",
+        "B": "has developed organs and systems",
+        "C": "has a poorly developed nervous system",
+        "D": "reproduce by budding"
+      },
+      "answer": "A",
+      "question_source": "visible"
+    },
+    {
+      "number": 7,
+      "shared_stem": {
+        "text": "Study the diagram beside and answer questions 7 and 8. (I = yeast-like cell, II = blood cell with lobed nucleus)"
+      },
+      "image": "images/2016_cells_I_II_Q7_8.png",
+      "stem": "Which of the following statements about the diagrams is correct?",
+      "options": {
+        "A": "they are both organs",
+        "B": "One of them is an organism",
+        "C": "They both form part of tissues",
+        "D": "They are harmful to humans"
+      },
+      "answer": "B",
+      "question_source": "visible"
+    },
+    {
+      "number": 8,
+      "shared_stem": {
+        "text": "Study the diagram beside and answer questions 7 and 8. (I = yeast-like cell, II = blood cell with lobed nucleus)"
+      },
+      "image": "images/2016_cells_I_II_Q7_8.png",
+      "stem": "A decrease in the number of II will result in",
+      "options": {
+        "A": "an increase in urine production",
+        "B": "an increase in energy production",
+        "C": "a decreased population",
+        "D": "decreased immunity"
+      },
+      "answer": "D",
+      "question_source": "visible"
+    },
+    {
+      "number": 9,
+      "stem": "Flaccidity in plants is associated with",
+      "options": {
+        "A": "cessation of photosynthesis",
+        "B": "wilting",
+        "C": "turgidity",
+        "D": "discolouration of leaves"
+      },
+      "answer": "B",
+      "question_source": "visible"
+    },
+    {
+      "number": 10,
+      "stem": "Which of the following substances is not usually present in the urine of a healthy person?",
+      "options": {
+        "A": "Urea",
+        "B": "Mineral salts",
+        "C": "Glucose",
+        "D": "Water"
+      },
+      "answer": "C",
+      "question_source": "visible"
+    },
+    {
+      "number": 11,
+      "stem": "Muscles act in opposite direction in order to",
+      "options": {
+        "A": "cause a bone to move",
+        "B": "prevent dislocation at joints",
+        "C": "prevent muscle fatigue",
+        "D": "regulate bodily activities"
+      },
+      "answer": "A",
+      "question_source": "visible"
+    },
+    {
+      "number": 12,
+      "stem": "Lateral meristem in flowering plants is found in the",
+      "options": {
+        "A": "cortex",
+        "B": "pericycle",
+        "C": "cambium",
+        "D": "pith"
+      },
+      "answer": "C",
+      "question_source": "visible"
+    },
+    {
+      "number": 13,
+      "stem": "The cells and tissues of the nose, throat, chest diaphragm and lungs form the",
+      "options": {
+        "A": "circulatory system",
+        "B": "respiratory system",
+        "C": "transport system",
+        "D": "digestive system"
+      },
+      "answer": "B",
+      "question_source": "visible"
+    },
+    {
+      "number": 14,
+      "stem": "The exchange of gases between the environment and the respiratory organs of vertebrates is referred to as",
+      "options": {
+        "A": "inhalation",
+        "B": "respiration",
+        "C": "expiration",
+        "D": "breathing"
+      },
+      "answer": "D",
+      "question_source": "visible"
+    },
+    {
+      "number": 15,
+      "stem": "The maintenance of a constant internal environment in an organism is known as",
+      "options": {
+        "A": "homeostasis",
+        "B": "homoiothermy",
+        "C": "diuresis",
+        "D": "dialysis"
+      },
+      "answer": "A",
+      "question_source": "visible"
+    },
+    {
+      "number": 16,
+      "stem": "Which of the following organs is responsible for the production of insulin?",
+      "options": {
+        "A": "Spleen",
+        "B": "Adrenal gland",
+        "C": "Thyroid gland",
+        "D": "Pancreas"
+      },
+      "answer": "D",
+      "question_source": "visible"
+    },
+    {
+      "number": 17,
+      "stem": "Which of the following actions is not a voluntary action?",
+      "options": {
+        "A": "Stealing",
+        "B": "Sneezing",
+        "C": "Fighting",
+        "D": "Cheating"
+      },
+      "answer": "B",
+      "question_source": "visible"
+    },
+    {
+      "number": 18,
+      "stem": "In both dicotyledonous and monocotyledonous plants, the root hairs originate from the",
+      "options": {
+        "A": "piliferous layer",
+        "B": "epidermal layer",
+        "C": "endodermal layer",
+        "D": "cortical layer"
+      },
+      "answer": "A",
+      "question_source": "visible"
+    },
+    {
+      "number": 19,
+      "stem": "Which of the following parts of the ear does not contain endolymph?",
+      "options": {
+        "A": "Semi-circular canals",
+        "B": "Utriculus",
+        "C": "Tympanum",
+        "D": "Sacculus"
+      },
+      "answer": "C",
+      "question_source": "visible"
+    },
+    {
+      "number": 20,
+      "image": "images/2016_placentation_Q20.png",
+      "stem": "The type of placentation illustrated in the diagram below is",
+      "options": {
+        "A": "marginal",
+        "B": "parietal",
+        "C": "axile",
+        "D": "basal"
+      },
+      "answer": "D",
+      "notes": "Diagram shows an ovary with a central ovule mass; key says D.",
+      "question_source": "visible"
+    },
+    {
+      "number": 21,
+      "stem": null,
+      "options": null,
+      "answer": "D",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 22,
+      "stem": null,
+      "options": null,
+      "answer": "A",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 23,
+      "stem": null,
+      "options": null,
+      "answer": "A",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 24,
+      "stem": null,
+      "options": null,
+      "answer": "D",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 25,
+      "stem": null,
+      "options": null,
+      "answer": "D",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 26,
+      "stem": null,
+      "options": null,
+      "answer": "D",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 27,
+      "stem": null,
+      "options": null,
+      "answer": "C",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 28,
+      "stem": null,
+      "options": null,
+      "answer": "C",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 29,
+      "stem": null,
+      "options": null,
+      "answer": "C",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 30,
+      "stem": null,
+      "options": null,
+      "answer": "B",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 31,
+      "stem": null,
+      "options": null,
+      "answer": "C",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 32,
+      "stem": null,
+      "options": null,
+      "answer": "A",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 33,
+      "stem": null,
+      "options": null,
+      "answer": "A",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 34,
+      "stem": null,
+      "options": null,
+      "answer": "B",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 35,
+      "stem": null,
+      "options": null,
+      "answer": "B",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 36,
+      "stem": null,
+      "options": null,
+      "answer": "B",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 37,
+      "stem": null,
+      "options": null,
+      "answer": "B",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 38,
+      "stem": null,
+      "options": null,
+      "answer": "D",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 39,
+      "stem": null,
+      "options": null,
+      "answer": "A",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 40,
+      "stem": null,
+      "options": null,
+      "answer": "C",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 41,
+      "stem": null,
+      "options": null,
+      "answer": "A",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 42,
+      "stem": null,
+      "options": null,
+      "answer": "C",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 43,
+      "stem": null,
+      "options": null,
+      "answer": "C",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 44,
+      "stem": null,
+      "options": null,
+      "answer": "A",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 45,
+      "stem": null,
+      "options": null,
+      "answer": "A",
+      "notes": "Only the answer key (p.174) is available; question page 173 was not photographed.",
+      "question_source": "not_in_photos"
+    },
+    {
+      "number": 46,
+      "stem": "Scientists who study genetics are known as",
+      "options": {
+        "A": "genealogist",
+        "B": "geneticist",
+        "C": "mendelists",
+        "D": "genescientists"
+      },
+      "answer": "B",
+      "question_source": "visible"
+    },
+    {
+      "number": 47,
+      "stem": "Which of the following scientists did not contribute to the developement of genetics?",
+      "options": {
+        "A": "Wilhem Johannsen",
+        "B": "Thomas Morgan",
+        "C": "Gregor Mendel",
+        "D": "Felix Durjadin"
+      },
+      "answer": "D",
+      "question_source": "visible"
+    },
+    {
+      "number": 48,
+      "stem": "Which of the following terms is associated with natural selections?",
+      "options": {
+        "A": "Adaptive radiation",
+        "B": "Differential reproduction",
+        "C": "Population variability",
+        "D": "Survival of the fittest"
+      },
+      "answer": "D",
+      "question_source": "visible"
+    },
+    {
+      "number": 49,
+      "stem": "In which of the following insects is group instinct not displayed?",
+      "options": {
+        "A": "Soldier ants",
+        "B": "Cockroaches",
+        "C": "Honeybees",
+        "D": "Termites"
+      },
+      "answer": "B",
+      "question_source": "visible"
+    },
+    {
+      "number": 50,
+      "stem": "The inability of an organism to adapt to its habitat can lead to",
+      "options": {
+        "A": "dormancy",
+        "B": "adaptation",
+        "C": "extinction",
+        "D": "survival"
+      },
+      "answer": "C",
+      "question_source": "visible"
+    }
+  ]
+}

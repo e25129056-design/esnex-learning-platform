@@ -1,0 +1,571 @@
+{
+  "year": 2021,
+  "status": "complete",
+  "total_questions": 6,
+  "notes": [],
+  "questions": [
+    {
+      "number": 1,
+      "section": "Section B",
+      "part": "I",
+      "topic": "Blood",
+      "intro": "A sample of human blood was put in a test tube and allowed to spin in a centrifuge. The components of the blood sample were clearly separated.",
+      "image": null,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "List the four main components of blood that would be in the test tube.",
+          "answer": [
+            "Red blood cells / erythrocytes",
+            "White blood cells / leucocytes",
+            "Platelets / thrombocytes",
+            "Blood plasma"
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "Name the component of the blood that:",
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "would form the top layer in the test tube;",
+              "answer": [
+                "Blood plasma"
+              ]
+            },
+            {
+              "label": "(ii)",
+              "question": "destroys pathogen;",
+              "answer": [
+                "White blood cells / leucocytes"
+              ]
+            },
+            {
+              "label": "(iii)",
+              "question": "is biconcave in shape;",
+              "answer": [
+                "Red blood cells / erythrocytes"
+              ]
+            },
+            {
+              "label": "(iv)",
+              "question": "would be relatively low in a haemophilic condition;",
+              "answer": [
+                "Platelets / thrombocytes"
+              ]
+            },
+            {
+              "label": "(v)",
+              "question": "is produced in the bone marrow;",
+              "answer": [
+                "Platelets / thrombocytes",
+                "White blood cells / leucocytes",
+                "Red blood cells / erythrocytes"
+              ]
+            },
+            {
+              "label": "(vi)",
+              "question": "is a thrombocyte;",
+              "answer": [
+                "Platelets"
+              ]
+            },
+            {
+              "label": "(vii)",
+              "question": "is nucleated.",
+              "answer": [
+                "White blood cells / leucocytes"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": "Mention three chemical substances transported by the blood component named in 1(b)(i).",
+          "answer": [
+            "Hormones (thyroxine / adrenaline / insulin / progesterone) / blood plasma",
+            "Digested food substances / nutrients / glucose / amino acids",
+            "Antibodies / antigens",
+            "Oxygen / carbon(IV) oxide / dissolved gases",
+            "Toxins",
+            "Mineral salts / salt / magnesium / copper / zinc / potassium",
+            "Urea / uric acid",
+            "Water",
+            "Vitamins"
+          ],
+          "marking_note": "Any three of the listed acceptable answers."
+        },
+        {
+          "label": "(d)",
+          "question": "List four diseases associated with blood.",
+          "answer": [
+            "Sickle cell anaemia",
+            "Anaemia",
+            "Hepatitis",
+            "Leukaemia / blood cancer",
+            "Haemophilia",
+            "AIDS",
+            "Malaria"
+          ],
+          "marking_note": "Any four."
+        },
+        {
+          "label": "(e)",
+          "question": "Explain briefly why a disease of the blood could be dangerous.",
+          "answer": "The blood is a medium of transportation in the body. It makes contact with major organs of the body and makes it easy for a disease to be transmitted. Blood disease could attack any component of blood and threatens life."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "section": "Section B",
+      "part": "I",
+      "topic": "Dentition, photosynthesis",
+      "intro": null,
+      "image": null,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "What is dentition in animals?",
+          "answer": "Dentition is the type/shapes, number and arrangement of teeth in the mouth/jaws of animals."
+        },
+        {
+          "label": "(b)",
+          "question": "Describe briefly the generalised structure of a tooth in animals.",
+          "answer": "The tooth is made up of the crown, neck and root. The crown is the visible part of the tooth. It is covered by the hardest substance called enamel. The neck of the tooth is surrounded by the gum while the root is embedded in the jawbone. Beneath the enamel is the hard dentine which forms the bulk of the tooth. The pulp cavity contains blood capillaries and sensory ending of nerves. The cement or periodontal membrane covers the root of the tooth in the jawbone."
+        },
+        {
+          "label": "(c)",
+          "question": "List three food substances that plants manufacture from glucose.",
+          "answer": [
+            "Sucrose/maltose",
+            "Starch",
+            "Cellulose",
+            "Oil",
+            "Proteins"
+          ],
+          "marking_note": "Any three."
+        },
+        {
+          "label": "(d)",
+          "question": "Make a diagram, 6cm to 8cm long of an experimental set-up to show that oxygen is produced during photosynthesis.",
+          "answer": "See diagram: inverted test tube over an inverted filter funnel, placed over water plant/pond weed (Elodea) in a beaker of water rich in CO2/pond water, in sunlight; bubbles of gas (oxygen) collect in the inverted test tube.",
+          "answer_image": "images/2021_th_q2d_oxygen_experiment_answer.png"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "section": "Section B",
+      "part": "I",
+      "topic": "Decomposers and refuse dump",
+      "intro": null,
+      "image": null,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Complete the table below by placing each of the following organisms under the appropriate heading: Algae, Bacteria, Dog, Water lettuce, Tadpole, Cat, Lemna, Waterleaf, Mucor, Mushroom.",
+          "answer": {
+            "Decomposer": [
+              "Mucor",
+              "Bacteria",
+              "Mushroom"
+            ],
+            "Producer": [
+              "Algae",
+              "Waterleaf",
+              "Water lettuce",
+              "Lemna"
+            ],
+            "Consumer": [
+              "Dog",
+              "Cat",
+              "Tadpole"
+            ]
+          }
+        },
+        {
+          "label": "(b)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "Name four products of decomposition.",
+              "answer": [
+                "Humus",
+                "Heat/energy",
+                "Carbon(IV)oxide",
+                "Hydrogen sulphide",
+                "Mineral salt/plant nutrients",
+                "Methane",
+                "Ammonia",
+                "Water vapour/water"
+              ],
+              "marking_note": "Any four."
+            },
+            {
+              "label": "(ii)",
+              "question": "Mention three roles of decomposers on a refuse dump.",
+              "answer": [
+                "They feed on dead/decaying organisms on a refuse dump",
+                "They reduce the bulky nature of the debris/dump",
+                "They facilitate the recycling of nutrients in the ecosystem",
+                "They form a link in a food chain",
+                "They form a link between biotic and abiotic factor in an ecosystem",
+                "They release inorganic components from organic materials"
+              ],
+              "marking_note": "Any three."
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": "List three materials found in a refuse dump which would not be affected by the action of decomposers.",
+          "answer": [
+            "Rubber/tyres",
+            "Stones",
+            "Plastics",
+            "Glass/bottles",
+            "Ceramics",
+            "Nylon/polythene",
+            "Metals/irons/tin/zinc/aluminium"
+          ],
+          "marking_note": "Any three."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "section": "Section B",
+      "part": "I",
+      "topic": "Conservation of wildlife and natural resources",
+      "intro": null,
+      "image": null,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Complete the table by naming five wildlife animals in West Africa and one body part each that makes them endangered because of the activities of humans.",
+          "answer": [
+            {
+              "animal": "Lion",
+              "body_part": "Canine tooth/teeth/skin/mane/fur/claws/bones"
+            },
+            {
+              "animal": "Peacock",
+              "body_part": "Feather"
+            },
+            {
+              "animal": "Crocodile",
+              "body_part": "Skin/flesh/meat/teeth"
+            },
+            {
+              "animal": "Zebra",
+              "body_part": "Skin/flesh"
+            },
+            {
+              "animal": "Elephant",
+              "body_part": "Tusk/flesh"
+            },
+            {
+              "animal": "Rhinoceros",
+              "body_part": "Horn/flesh"
+            },
+            {
+              "animal": "Tiger",
+              "body_part": "Skin/teeth"
+            },
+            {
+              "animal": "Parrot",
+              "body_part": "Red feather"
+            },
+            {
+              "animal": "Snake",
+              "body_part": "Skin/flesh"
+            },
+            {
+              "animal": "Pangolin",
+              "body_part": "Skin"
+            }
+          ],
+          "marking_note": "Any five (the book spells 'Pangolene')."
+        },
+        {
+          "label": "(b)",
+          "question": "State three effects each of the following factors on the conservation of natural resources:",
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "Poor economy of a nation;",
+              "answer": [
+                "It leads to lack of funding in creating awareness/educating people on the importance of conservation",
+                "It leads to inability to execute or enforce conservation strategies",
+                "It leads to poor implementation/enforcement of policies/laws",
+                "It leads to inability to set up forest/game reserves",
+                "It leads to inability to employ guards",
+                "It affects the feeding of animal species in game reserves",
+                "It affects the maintenance/acquisition of enough land for game reserves",
+                "It affects the habitat of species"
+              ]
+            },
+            {
+              "label": "(ii)",
+              "question": "Poaching.",
+              "answer": [
+                "It leads to the death of endangered species",
+                "It leads to reduced population/extinction of species",
+                "It affects tourism/economy of a nation",
+                "It disrupts the natural food chain",
+                "It leads to spread of diseases from wildlife animals to humans"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": "State four roles played by the Government in conservation of natural resources.",
+          "answer": [
+            "Enactment and enforcement of conservation laws",
+            "Formulating policies against poaching/overgrazing/over fishing",
+            "Formulating policies for tree planting campaign/protecting soil from erosion",
+            "Creating ranches to avoid overgrazing",
+            "Training officials to guard game reserves/fish ponds",
+            "Educating the general public on conservation of resources",
+            "Setting up surveillance equipment for security officers in game reserves",
+            "Setting up forests/game reserves/fish ponds"
+          ],
+          "marking_note": "Any four."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "section": "Section B",
+      "part": "II (heading not visible in photo; inferred)",
+      "topic": "DNA, genetics, biofuel, species extinction",
+      "intro": "The diagram below is an illustration of part of a DNA molecule. Study it and answer questions 5(a) and 5(b).",
+      "image": "images/2021_th_q5_dna_molecule.png",
+      "solution_available": false,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Name the component which each of the following symbols represents.",
+          "symbols_image": "images/2021_th_q5a_symbols.png",
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "circle symbol"
+            },
+            {
+              "label": "(ii)",
+              "question": "pentagon-arrow symbol"
+            },
+            {
+              "label": "(iii)",
+              "question": "rectangle symbol"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "Name the bond between two of the symbols in 5(a)(iii) as represented in the diagram."
+            },
+            {
+              "label": "(ii)",
+              "question": "Name the enzyme that breaks the bond named in 5(b)(i) during DNA replication."
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": "What is magnification as used in biological drawing?"
+        },
+        {
+          "label": "(d)",
+          "question": "Name the membrane covering each of the following organs in humans: (i) brain (ii) heart (iii) lung (iv) kidney."
+        },
+        {
+          "label": "(e)",
+          "question": "Distinguish between test cross and back cross as used in genetics.",
+          "note": "Printed as 'black cross' in the book."
+        },
+        {
+          "label": "(f)",
+          "question": "What is generation time as used in bacterial culture?"
+        },
+        {
+          "label": "(g)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "What is biofuel?"
+            },
+            {
+              "label": "(ii)",
+              "question": "Name two types of biofuel."
+            }
+          ]
+        },
+        {
+          "label": "(h)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "Give four causes of species extinction."
+            },
+            {
+              "label": "(ii)",
+              "question": "State five ways by which species extinction can be reduced."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "section": "Section B",
+      "part": "III",
+      "topic": "Nutrient cycles, irritability, animal behaviour",
+      "intro": null,
+      "image": null,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Complete the table below by naming the nutrient cycle that involve each of the given processes and give three other processes involved in the named nutrient cycle.",
+          "answer": [
+            {
+              "process": "Combustion",
+              "nutrient_cycle": "Carbon cycle",
+              "other_processes": [
+                "Photosynthesis",
+                "Decomposition/decay",
+                "Respiration",
+                "Fossilization",
+                "Burning",
+                "Volcanic eruption"
+              ]
+            },
+            {
+              "process": "Precipitation",
+              "nutrient_cycle": "Water cycle",
+              "other_processes": [
+                "Condensation/clouds gathering",
+                "Evaporation",
+                "Perspiration",
+                "Transpiration"
+              ]
+            },
+            {
+              "process": "Lightning",
+              "nutrient_cycle": "Nitrogen cycle",
+              "other_processes": [
+                "Denitrification",
+                "Nitrification",
+                "Decay/decomposition",
+                "Ammonification",
+                "Putrefaction"
+              ]
+            }
+          ],
+          "marking_note": "Give any three other processes per cycle."
+        },
+        {
+          "label": "(b)",
+          "question": null,
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "What is irritability?",
+              "answer": "This is the response to changes in stimulus/stimuli in the environment."
+            },
+            {
+              "label": "(ii)",
+              "question": "Complete the table below by stating the type of response elicited by each of the given actions.",
+              "answer": [
+                {
+                  "action": "Euglena moving towards source of light",
+                  "type_of_response": "Positive phototaxism/phototactic"
+                },
+                {
+                  "action": "Opening and closing of mimosa plant leaves",
+                  "type_of_response": "Nastic movement/Nastism/Nastic"
+                },
+                {
+                  "action": "Mosquitoes avoiding repellants",
+                  "type_of_response": "Negative chemotaxism/chemotactic"
+                },
+                {
+                  "action": "Earthworm moving away from light",
+                  "type_of_response": "Negative phototaxism/phototactic"
+                },
+                {
+                  "action": "Sperm cell moving towards chemical substances of an ovum",
+                  "type_of_response": "Positive chemotaxism/chemotactic"
+                },
+                {
+                  "action": "Four o'Clock plant opening at 4:00pm",
+                  "type_of_response": "Nastic movement/Nastism"
+                },
+                {
+                  "action": "Shoot of bean seedling growing towards sunlight",
+                  "type_of_response": "Positive phototropism/phototropic"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": "Name three animals each that exhibit:",
+          "sub": [
+            {
+              "label": "(i)",
+              "question": "territoriality;",
+              "answer": [
+                "Male fish/Tilapia",
+                "Male Agama Lizard/Crocodiles",
+                "Birds",
+                "Man/dogs/monkeys/hippopotamus/apes/wolves/antelopes/baboons/lions"
+              ]
+            },
+            {
+              "label": "(ii)",
+              "question": "seasonal migration;",
+              "answer": [
+                "Catfish/mudfish",
+                "Swallow",
+                "Salmon",
+                "Desert locust",
+                "Wildebeest",
+                "White egret",
+                "White stock bird",
+                "Quelea",
+                "Eel"
+              ]
+            },
+            {
+              "label": "(iii)",
+              "question": "display.",
+              "answer": [
+                "Humans",
+                "Ostrich",
+                "Peacock",
+                "Domestic fowl",
+                "Pigeon",
+                "Turkey",
+                "Dove",
+                "Penguins",
+                "Lizard"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

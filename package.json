@@ -1,0 +1,32 @@
+{
+  "name": "esnex-technologies-center",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ESNEX Technologies Learning Platform — local development workspace",
+  "scripts": {
+    "setup:local": "node scripts/setup-local.js",
+    "install:all": "npm --prefix BACKEND install --ignore-scripts && npm --prefix FRONTEND/esnex-frontend install --ignore-scripts",
+    "postinstall": "npm run install:all",
+    "dev": "node scripts/dev.js",
+    "dev:backend": "npm --prefix BACKEND run dev",
+    "dev:frontend": "npm --prefix FRONTEND/esnex-frontend run dev",
+    "start": "npm --prefix BACKEND start",
+    "build": "npm run build:frontend",
+    "build:all": "npm run build:frontend",
+    "build:frontend": "npm --prefix FRONTEND/esnex-frontend run build",
+    "lint": "npm --prefix FRONTEND/esnex-frontend run lint",
+    "test:cms-persistence": "node BACKEND/tests/homepage_cms_persistence.test.js",
+    "test:payment-regression": "node BACKEND/tests/test_esnex_payment_system.js",
+    "test:wassce": "node --test BACKEND/tests/wassce_import.test.js BACKEND/tests/wassce_api.test.js",
+    "import:wassce-maths": "node BACKEND/scripts/import_wassce_questions.js",
+    "health:local": "node scripts/check-local.js",
+    "test:acceptance-audit": "node BACKEND/tests/acceptance_audit.test.js",
+    "test:payment-integration": "node BACKEND/tests/payment_integration_test.js",
+    "test:payment-urls": "node BACKEND/tests/modemPayUrls.test.js"
+  },
+  "engines": {
+    "node": ">=20.19.0 <23",
+    "npm": ">=10"
+  },
+  "license": "ISC"
+}

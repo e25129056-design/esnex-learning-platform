@@ -1,0 +1,823 @@
+{
+  "exam": "WASSCE 2016 Mathematics 2 – Essay Questions and Answers",
+  "subject": "General Mathematics",
+  "year": 2016,
+  "type": "theory",
+  "total_questions": 13,
+  "questions": [
+    {
+      "number": 1,
+      "question": "(a) Without using Mathematical tables or calculators, evaluate (0.09 × 1.21)/(3.3 × 0.00025), leaving the answer in standard form (Scientific Notation). (b) A principal of GH₵5,600 was deposited for 3 years at compound interest. If the interest earned was GH₵1,200.00, find, correct to 3 significant figures, the interest rate per annum.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Without using Mathematical tables or calculators, evaluate (0.09 × 1.21)/(3.3 × 0.00025), leaving the answer in standard form (Scientific Notation)."
+        },
+        {
+          "label": "b",
+          "text": "A principal of GH₵5,600 was deposited for 3 years at compound interest. If the interest earned was GH₵1,200.00, find, correct to 3 significant figures, the interest rate per annum."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "1.32 × 10²",
+          "b": "6.69% per annum"
+        },
+        "working": {
+          "a": [
+            "(0.09 × 1.21)/(3.3 × 0.00025) = (9 × 10⁻² × 121 × 10⁻²)/(33 × 10⁻¹ × 25 × 10⁻⁵)",
+            "= (33 × 10⁻⁴)/(25 × 10⁻⁶)   [9 × 121 ÷ 33 = 33]",
+            "= (33/25) × 10²",
+            "= 1.32 × 10²"
+          ],
+          "b": [
+            "Amount, A = Principal + Interest = 5600 + 1200 = GH₵6,800; n = 3 years",
+            "A = P(1 + r/100)ⁿ",
+            "6800 = 5600(1 + r/100)³",
+            "(1 + r/100)³ = 6800/5600 = 1.214",
+            "1 + r/100 = ∛1.214 ≈ 1.06685",
+            "r/100 = 0.06685",
+            "r = 6.685 ≈ 6.69 (3 s.f.)"
+          ]
+        }
+      }
+    },
+    {
+      "number": 2,
+      "question": "(a) Solve: 7(x + 4) − (2/3)(x − 6) ≤ 2[x − 3(x + 5)]. (b) A transport company has a total of 20 vehicles made up of tricycles and taxicabs. Each tricycle carries 2 passengers while each taxicab carries four passengers. If the 20 vehicles carry a total of 66 passengers at a time, how many tricycles does the company have?",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Solve: 7(x + 4) − (2/3)(x − 6) ≤ 2[x − 3(x + 5)]."
+        },
+        {
+          "label": "b",
+          "text": "A transport company has a total of 20 vehicles made up of tricycles and taxicabs. Each tricycle carries 2 passengers while each taxicab carries four passengers. If the 20 vehicles carry a total of 66 passengers at a time, how many tricycles does the company have?"
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "x ≤ −6",
+          "b": "7 tricycles"
+        },
+        "working": {
+          "a": [
+            "Multiply through by 3 to clear the fraction:",
+            "21(x + 4) − 2(x − 6) ≤ 6{x − 3(x + 5)}",
+            "21x + 84 − 2x + 12 ≤ 6x − 18x − 90",
+            "19x + 96 ≤ −12x − 90",
+            "19x + 12x ≤ −90 − 96",
+            "31x ≤ −186",
+            "x ≤ −6"
+          ],
+          "b": [
+            "Let c = number of tricycles and b = number of taxicabs",
+            "c + b = 20 ......(1)",
+            "2c + 4b = 66 ......(2)",
+            "From (1), b = 20 − c",
+            "Substitute 20 − c for b in (2): 2c + 4(20 − c) = 66",
+            "2c + 80 − 4c = 66",
+            "−2c = −14",
+            "c = 7",
+            "The company has 7 tricycles (and 13 taxicabs)"
+          ]
+        }
+      }
+    },
+    {
+      "number": 3,
+      "question": "(a) In the diagram, ∠RTS = 28°, ∠VRM = 46°, MQ is a tangent to the circle VRSTU at the point R. Find ∠VUS. (b) A cylinder tin, 7 cm high, is closed at one end. If its total surface area is 462 cm², calculate its radius. [Take π = 22/7]",
+      "parts": [
+        {
+          "label": "a",
+          "text": "In the diagram, ∠RTS = 28°, ∠VRM = 46°, MQ is a tangent to the circle VRSTU at the point R. Find ∠VUS."
+        },
+        {
+          "label": "b",
+          "text": "A cylinder tin, 7 cm high, is closed at one end. If its total surface area is 462 cm², calculate its radius. [Take π = 22/7]"
+        }
+      ],
+      "image": "/questions/mathematics/images/2016/theory_q3.jpg",
+      "answer": {
+        "final": {
+          "a": "∠VUS = 74°",
+          "b": "radius = 7 cm"
+        },
+        "working": {
+          "a": [
+            "α = ∠RTS = 28° (angles in alternate segment)",
+            "46° + β + 28° = 180° (angles on a straight line)",
+            "β = 180° − (46° + 28°) = 106°",
+            "x + β = 180° (opposite angles of a cyclic quadrilateral)",
+            "x + 106° = 180°, so x = 74°",
+            "∠VUS = 74°"
+          ],
+          "b": [
+            "Total surface area of cylinder closed at one end = curved surface area + area of the closed end",
+            "= 2πrh + πr² = πr(2h + r)",
+            "462 = (22r/7)(2 × 7 + r) = (22r/7)(14 + r)",
+            "147 = 14r + r²  [multiply by 7/22]",
+            "r² + 14r − 147 = 0",
+            "r² + 21r − 7r − 147 = 0",
+            "(r − 7)(r + 21) = 0",
+            "r = 7 or r = −21",
+            "The radius cannot be negative, so r = 7 cm"
+          ]
+        }
+      },
+      "note": "The diagram has some handwritten blue marks from the book's owner. They are not part of the question."
+    },
+    {
+      "number": 4,
+      "question": "The table shows the outcome when a die is thrown a number of times. If the probability of obtaining a 3 is 0.225; (a) How many times was the die thrown? (b) Calculate the probability that a trial chosen at random gives a score of an even number or a prime number.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "How many times was the die thrown?"
+        },
+        {
+          "label": "b",
+          "text": "Calculate the probability that a trial chosen at random gives a score of an even number or a prime number."
+        }
+      ],
+      "table": {
+        "Scores": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "Frequency": [
+          25,
+          30,
+          "x",
+          28,
+          40,
+          32
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "200 times",
+          "b": "7/8 (0.875)"
+        },
+        "working": {
+          "a": [
+            "Total frequency = x + (25 + 30 + 28 + 40 + 32) = x + 155",
+            "P(3) = x/(x + 155) = 0.225 = 9/40",
+            "9(x + 155) = 40x",
+            "9x + 1395 = 40x",
+            "31x = 1395",
+            "x = 45",
+            "Total number of throws = 45 + 155 = 200"
+          ],
+          "b": [
+            "Set of even numbers N = {2, 4, 6}; set of prime numbers M = {2, 3, 5}",
+            "N ∪ M = {2, 3, 4, 5, 6}",
+            "n(N ∪ M) = 30 + 45 + 28 + 40 + 32 = 175",
+            "P(N ∪ M) = n(N ∪ M)/Σf = 175/200 = 0.875 = 7/8"
+          ]
+        }
+      },
+      "note": "The book's working starts with '0.255 = x/(x + 155)'. That is a misprint for 0.225 (the next line uses 9/40 = 0.225)."
+    },
+    {
+      "number": 5,
+      "question": "(a) In the diagram, PQST is a parallelogram, PR is a straight line, |TS| = 8 cm, |SM| = 6 cm and area of triangle PSR = 36 cm². Find the value of |QR|. (b) A tree and a flagpole are on the same horizontal ground. A bird on top of the tree observes the top and bottom of the flagpole below it at angles of 45° and 60° respectively. If the tree is 10.65 m high, calculate, correct to 3 significant figures, the height of the flagpole.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "In the diagram, PQST is a parallelogram, PR is a straight line, |TS| = 8 cm, |SM| = 6 cm and area of triangle PSR = 36 cm². Find the value of |QR|."
+        },
+        {
+          "label": "b",
+          "text": "A tree and a flagpole are on the same horizontal ground. A bird on top of the tree observes the top and bottom of the flagpole below it at angles of 45° and 60° respectively. If the tree is 10.65 m high, calculate, correct to 3 significant figures, the height of the flagpole."
+        }
+      ],
+      "image": "/questions/mathematics/images/2016/theory_q5a.jpg",
+      "answer": {
+        "final": {
+          "a": "|QR| = 4 cm",
+          "b": "4.50 m"
+        },
+        "working": {
+          "a": [
+            "Area of ΔPSR = ½ × |PR| × 6",
+            "36 = 3 × |PR|",
+            "|PR| = 36/3 = 12 cm",
+            "But |PQ| = |TS| = 8 cm (opposite sides of a parallelogram)",
+            "|QR| = |PR| − |PQ| = 12 − 8 = 4 cm"
+          ],
+          "b": [
+            "Let P be the bird (top of the tree PQ), T the top and B the bottom of the flagpole, and O the point on the tree level with T",
+            "tan 60° = 10.65/|QB| (alternate angles), so |QB| = 10.65/1.732 ≈ 6.149 m",
+            "|PO| = |QB| = 6.149 m (opposite sides of a rectangle)",
+            "In ΔPOT: tan 45° = |TO|/6.149, so |TO| = 6.149 × 1 = 6.149 m",
+            "|OB| = |PQ| = 10.65 m (opposite sides of a rectangle)",
+            "Height of flagpole h = |OB| − |OT| = 10.65 − 6.149 = 4.501",
+            "h ≈ 4.50 m (3 s.f.)"
+          ]
+        }
+      },
+      "note": "The diagram for part (b) is not in the book's question. The book only draws it with its working."
+    },
+    {
+      "number": 6,
+      "question": "(a) Find the sum of the Arithmetic Progression (AP) 1, 3, 5, ..., 101. (b) Out of the 95 travellers interviewed, 7 travelled by bus and train only, 3 by train and car only and 8 travelled by all three means of transport. The number, x, of travellers who travelled by bus only was equal to the number who travelled by bus and car only. If 47 people travelled by bus and 30 by train: (i) represent this information in a Venn diagram; (ii) calculate the: i. value of x; ii. number who travelled by at least two means.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Find the sum of the Arithmetic Progression (AP) 1, 3, 5, ..., 101."
+        },
+        {
+          "label": "b(i)",
+          "text": "Out of the 95 travellers interviewed, 7 travelled by bus and train only, 3 by train and car only and 8 travelled by all three means of transport. The number, x, of travellers who travelled by bus only was equal to the number who travelled by bus and car only. If 47 people travelled by bus and 30 by train: represent this information in a Venn diagram."
+        },
+        {
+          "label": "b(ii)i",
+          "text": "Calculate the value of x."
+        },
+        {
+          "label": "b(ii)ii",
+          "text": "Calculate the number who travelled by at least two means."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "2601",
+          "b(i)": "See solution Venn diagram",
+          "b(ii)i": "x = 16",
+          "b(ii)ii": "34 travellers"
+        },
+        "working": {
+          "a": [
+            "First, find the number of terms using Tₙ = a + (n − 1)d",
+            "101 = 1 + (n − 1) × 2",
+            "100 = 2(n − 1)",
+            "50 = n − 1, so n = 51",
+            "Sₙ = (n/2)(a + Tₙ) = (51/2)(1 + 101)",
+            "= (51/2) × 102 = 2601"
+          ],
+          "b(i)": [
+            "Let n(U) = total number of travellers = 95, n(B) = bus = 47, n(C) = car, n(T) = train = 30",
+            "Bus only = x, bus and car only = x, bus and train only = 7, all three = 8, train and car only = 3"
+          ],
+          "b(ii)i": [
+            "From the Venn diagram: x + x + 7 + 8 = n(B) = 47",
+            "2x + 15 = 47",
+            "2x = 32",
+            "x = 16"
+          ],
+          "b(ii)ii": [
+            "Number who travelled by at least two means = 16 + 7 + 3 + 8 = 34"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2016/theory_q6b_solution.jpg"
+    },
+    {
+      "number": 7,
+      "question": "(a) Using completing the squares method, solve, correct to 2 decimal places, (x − 2)/4 = (x + 2)/(2x). (b) In the diagram, PQRST is a circle with centre O. If PS is a diameter, RS ∥ QT, |RQ| = |RS| and ∠QTS = 52°, find: (i) ∠SQT; (ii) ∠PQT.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Using completing the squares method, solve, correct to 2 decimal places, (x − 2)/4 = (x + 2)/(2x)."
+        },
+        {
+          "label": "b(i)",
+          "text": "In the diagram, PQRST is a circle with centre O. If PS is a diameter, RS ∥ QT, |RQ| = |RS| and ∠QTS = 52°, find ∠SQT."
+        },
+        {
+          "label": "b(ii)",
+          "text": "∠PQT."
+        }
+      ],
+      "image": "/questions/mathematics/images/2016/theory_q7b.jpg",
+      "answer": {
+        "final": {
+          "a": "x = 4.83 or x = −0.83",
+          "b(i)": "∠SQT = 26°",
+          "b(ii)": "∠PQT = 64°"
+        },
+        "working": {
+          "a": [
+            "(x − 2)/4 = (x + 2)/(2x)",
+            "2x(x − 2) = 4(x + 2)",
+            "2x² − 4x = 4x + 8",
+            "2x² − 8x − 8 = 0",
+            "Divide both sides by 2: x² − 4x − 4 = 0",
+            "x² − 4x + (−2)² = 4 + (−2)²",
+            "(x − 2)² = 8",
+            "x − 2 = ±√8 = ±2.828",
+            "x = 2 + 2.828 = 4.828 or x = 2 − 2.828 = −0.828",
+            "x ≈ 4.83 or −0.83 (2 d.p.)"
+          ],
+          "b(i)": [
+            "∠QRS = 180° − 52° = 128° (opposite angles of a cyclic quadrilateral)",
+            "x₁ = x₂ (base angles of isosceles Δ)",
+            "x₁ + x₂ + 128° = 180° (sum of angles of a Δ)",
+            "2x₂ = 180° − 128° = 52°",
+            "x₂ = 26°",
+            "∠SQT = x₃ = x₂ = 26° (alternate angles)"
+          ],
+          "b(ii)": [
+            "∠PQS = 90° (angle in a semi-circle)",
+            "∠PQT = 90° − 26° = 64°"
+          ]
+        }
+      },
+      "note": "In the photo the line '... |RS| and ∠QTS = 52°' is cut by the page edge. The condition |RQ| = |RS| is taken from the tick marks on the diagram and the book's working (isosceles triangle QRS). The diagram has some handwritten marks that are not part of the question."
+    },
+    {
+      "number": 8,
+      "question": "(a) In the diagram, ∠KLM = x, ∠LMK = y, ∠KJH = r and ∠KGF = 110°. If 2x = r = y, find the value of x. (b) Ten boys and twelve girls collected donations for a project. The total amount collected by the boys was ₦600.00 greater than that collected by the girls. If the average collection of the boys was ₦100.00 greater than the average collection of the girls, how much was collected by the two groups?",
+      "parts": [
+        {
+          "label": "a",
+          "text": "In the diagram, ∠KLM = x, ∠LMK = y, ∠KJH = r and ∠KGF = 110°. If 2x = r = y, find the value of x."
+        },
+        {
+          "label": "b",
+          "text": "Ten boys and twelve girls collected donations for a project. The total amount collected by the boys was ₦600.00 greater than that collected by the girls. If the average collection of the boys was ₦100.00 greater than the average collection of the girls, how much was collected by the two groups?"
+        }
+      ],
+      "image": "/questions/mathematics/images/2016/theory_q8a.jpg",
+      "answer": {
+        "final": {
+          "a": "x = 22°",
+          "b": "₦5,400.00"
+        },
+        "working": {
+          "a": [
+            "α = 180° − 110° = 70° (angles on a straight line)",
+            "θ = y (vertically opposite angles)",
+            "β = θ + α (sum of interior opposite angles), so β = y + 70° ......(1)",
+            "x + r + β = 180° (sum of angles of a Δ) ......(2)",
+            "Substitute y + 70° for β in (2): x + r + (y + 70°) = 180°",
+            "But 2x = r = y (given)",
+            "x + 2x + (2x + 70°) = 180°",
+            "5x + 70° = 180°",
+            "5x = 110°",
+            "x = 22°"
+          ],
+          "b": [
+            "Let x naira be the donation collected by the girls. Then the boys collected (x + 600) naira",
+            "Let y be the average collection of the girls. Then the boys' average = y + 100",
+            "Girls: x/12 = y, so x = 12y ......(1)",
+            "Boys: (x + 600)/10 = y + 100, so x + 600 = 10(y + 100) ......(2)",
+            "Substitute 12y for x in (2): 12y + 600 = 10y + 1000",
+            "12y − 10y = 1000 − 600",
+            "2y = 400, so y = 200",
+            "From (1), x = 12 × 200 = 2400",
+            "Girls collected ₦2,400; boys collected ₦2,400 + ₦600 = ₦3,000",
+            "Total collected by the two groups = ₦2,400 + ₦3,000 = ₦5,400"
+          ]
+        }
+      }
+    },
+    {
+      "number": 9,
+      "question": "The weight (in kg) of 50 contestants at a competition is as follows (data below). (a) Construct a frequency table for the discrete data. (b) Calculate, correct to 2 decimal places, the: (i) mean; (ii) standard deviation of the data.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Construct a frequency table for the discrete data."
+        },
+        {
+          "label": "b(i)",
+          "text": "Calculate, correct to 2 decimal places, the mean."
+        },
+        {
+          "label": "b(ii)",
+          "text": "Calculate, correct to 2 decimal places, the standard deviation of the data."
+        }
+      ],
+      "data": {
+        "description": "Weights (in kg) of 50 contestants, listed in 5 rows of 10, as printed in the book",
+        "rows": [
+          [
+            65,
+            66,
+            67,
+            66,
+            64,
+            66,
+            65,
+            63,
+            65,
+            68
+          ],
+          [
+            64,
+            62,
+            66,
+            64,
+            67,
+            65,
+            64,
+            66,
+            65,
+            67
+          ],
+          [
+            65,
+            67,
+            66,
+            64,
+            65,
+            64,
+            66,
+            65,
+            64,
+            65
+          ],
+          [
+            66,
+            65,
+            64,
+            65,
+            63,
+            63,
+            67,
+            65,
+            63,
+            64
+          ],
+          [
+            66,
+            64,
+            68,
+            65,
+            63,
+            65,
+            64,
+            67,
+            66,
+            64
+          ]
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": {
+            "Weight (kg)": [
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68
+            ],
+            "Frequency": [
+              1,
+              5,
+              12,
+              14,
+              10,
+              6,
+              2
+            ]
+          },
+          "b(i)": "65.06 kg",
+          "b(ii)": "1.36 kg"
+        },
+        "working": {
+          "a": [
+            "Count how many times each weight appears (total frequency = 50)"
+          ],
+          "b(i)": [
+            "Using an assumed mean A = 65 kg, d = x − A",
+            "x: 62, 63, 64, 65, 66, 67, 68",
+            "f: 1, 5, 12, 14, 10, 6, 2   (Σf = 50)",
+            "fx: 62, 315, 768, 910, 660, 402, 136   (Σfx = 3253)",
+            "Mean x̄ = Σfx/Σf = 3253/50 = 65.06 kg"
+          ],
+          "b(ii)": [
+            "d = x − A: −3, −2, −1, 0, 1, 2, 3",
+            "fd: −3, −10, −12, 0, 10, 12, 6   (Σfd = 3)",
+            "fd²: 9, 20, 12, 0, 10, 24, 18   (Σfd² = 93)",
+            "Standard deviation = √(Σfd²/Σf − (Σfd/Σf)²)",
+            "= √(93/50 − (3/50)²)",
+            "= √(1.86 − 0.0036) = √1.8564 ≈ 1.3625",
+            "≈ 1.36 kg (2 d.p.)"
+          ]
+        }
+      },
+      "note": "The values are read from the printed grid. The counts match the book's frequency table (1, 5, 12, 14, 10, 6, 2)."
+    },
+    {
+      "number": 10,
+      "question": "Using ruler and a pair of compasses only, (a) construct: (i) ΔXYZ such that |XY| = 10 cm, ∠XYZ = 30° and ∠YXZ = 45°; (ii) locus, l₁, of points equidistant from Y and Z; (iii) locus, l₂, of points parallel to XY through Z. (b) Locate point M, the point of intersection of l₁ and l₂. (c) Measure ∠ZMY.",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "Construct ΔXYZ such that |XY| = 10 cm, ∠XYZ = 30° and ∠YXZ = 45°."
+        },
+        {
+          "label": "a(ii)",
+          "text": "Construct the locus, l₁, of points equidistant from Y and Z."
+        },
+        {
+          "label": "a(iii)",
+          "text": "Construct the locus, l₂, of points parallel to XY through Z."
+        },
+        {
+          "label": "b",
+          "text": "Locate point M, the point of intersection of l₁ and l₂."
+        },
+        {
+          "label": "c",
+          "text": "Measure ∠ZMY."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a(i)": "See solution diagram",
+          "a(ii)": "See solution diagram",
+          "a(iii)": "See solution diagram",
+          "b": "See solution diagram",
+          "c": "∠ZMY = 120°"
+        },
+        "working": {
+          "a(i)": [
+            "Draw |XY| = 10 cm",
+            "At X construct 45° and at Y construct 30°; the two arms meet at Z"
+          ],
+          "a(ii)": [
+            "l₁ is the perpendicular bisector of YZ"
+          ],
+          "a(iii)": [
+            "l₂ is the line through Z parallel to XY"
+          ],
+          "b": [
+            "M is where l₁ and l₂ cross"
+          ],
+          "c": [
+            "Measuring with a protractor gives ∠ZMY = 120°"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2016/theory_q10_solution.jpg",
+      "note": "The question runs over two pages (the end of part (a)(i) is at the top of page 171). The book gives only the construction and the measured angle, so the steps above are a short description of the construction."
+    },
+    {
+      "number": 11,
+      "question": "(a) If (3p + 4q)/(3p − 4q) = 2, find p:q. (b) The diagram shows the cross section of a bridge with a semi-circular hollow in the middle. If the perimeter of the cross section is 34 cm, calculate the: (i) length PQ; (ii) area of the cross section. [Take π = 22/7]",
+      "parts": [
+        {
+          "label": "a",
+          "text": "If (3p + 4q)/(3p − 4q) = 2, find p:q."
+        },
+        {
+          "label": "b(i)",
+          "text": "The diagram shows the cross section of a bridge with a semi-circular hollow in the middle. If the perimeter of the cross section is 34 cm, calculate the length PQ."
+        },
+        {
+          "label": "b(ii)",
+          "text": "Calculate the area of the cross section. [Take π = 22/7]"
+        }
+      ],
+      "image": "/questions/mathematics/images/2016/theory_q11b.jpg",
+      "answer": {
+        "final": {
+          "a": "p:q = 4:1",
+          "b(i)": "|PQ| = 11 m",
+          "b(ii)": "24.75 m²"
+        },
+        "working": {
+          "a": [
+            "3p + 4q = 2(3p − 4q)",
+            "3p + 4q = 6p − 8q",
+            "3p − 6p = −8q − 4q",
+            "−3p = −12q",
+            "p = 4q",
+            "p/q = 4q/q = 4/1",
+            "p:q = 4:1"
+          ],
+          "b(i)": [
+            "Let x = |PQ|, y = length of the semi-circular arc and d = diameter of the semi-circle",
+            "Perimeter = 4 + x + 4 + 2 + y + 2, so 34 = 12 + x + y",
+            "x + y = 22, so y = 22 − x ......(1)",
+            "|PQ| = |UR| (opposite sides of a rectangle): x = 2 + d + 2, so d = x − 4 ......(2)",
+            "Radius r = (x − 4)/2 m, and the arc of the semi-circle = πr = 22 − x",
+            "(22/7) × ((x − 4)/2) = 22 − x",
+            "11(x − 4) = 7(22 − x)",
+            "11x − 44 = 154 − 7x",
+            "18x = 198, so x = 11",
+            "|PQ| = 11 m"
+          ],
+          "b(ii)": [
+            "Area = area of rectangle PQRU − area of semi-circle",
+            "= |PQ| × |QR| − πr²/2",
+            "= 11 × 4 − π × ((11 − 4)/2)² ÷ 2",
+            "= 44 − (22/7) × (49/4) × (1/2)",
+            "= 44 − 19.25",
+            "= 24.75 m²"
+          ]
+        }
+      },
+      "note": "The question says the perimeter is 34 cm, but the diagram and the book's working are in metres (m)."
+    },
+    {
+      "number": 12,
+      "question": "(a) Copy and complete the table of values, correct to one decimal place, for the relation y = 3 sin x + 2 cos x for 0° ≤ x ≤ 360°. (b) Using scales of 2 cm to 30° on the x-axis and 2 cm to 1 unit on the y-axis, draw the graph of the relation y = 3 sin x + 2 cos x for 0° ≤ x ≤ 360°. (c) Use the graph to solve: (i) 3 sin x + 2 cos x = 0; (ii) 2 + 2 cos x + 3 sin x = 0.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Copy and complete the table of values, correct to one decimal place, for the relation y = 3 sin x + 2 cos x for 0° ≤ x ≤ 360°."
+        },
+        {
+          "label": "b",
+          "text": "Using scales of 2 cm to 30° on the x-axis and 2 cm to 1 unit on the y-axis, draw the graph of the relation y = 3 sin x + 2 cos x for 0° ≤ x ≤ 360°."
+        },
+        {
+          "label": "c(i)",
+          "text": "Use the graph to solve 3 sin x + 2 cos x = 0."
+        },
+        {
+          "label": "c(ii)",
+          "text": "Use the graph to solve 2 + 2 cos x + 3 sin x = 0."
+        }
+      ],
+      "table": {
+        "x": [
+          0,
+          30,
+          60,
+          90,
+          120,
+          150,
+          180,
+          210,
+          240,
+          270,
+          300,
+          330,
+          360
+        ],
+        "y": [
+          2,
+          null,
+          null,
+          3,
+          1.6,
+          null,
+          -2,
+          null,
+          -3.6,
+          -3,
+          null,
+          null,
+          2
+        ]
+      },
+      "image": "/questions/mathematics/images/2016/theory_q12_table.jpg",
+      "answer": {
+        "final": {
+          "a": {
+            "x": [
+              0,
+              30,
+              60,
+              90,
+              120,
+              150,
+              180,
+              210,
+              240,
+              270,
+              300,
+              330,
+              360
+            ],
+            "y": [
+              2,
+              3.2,
+              3.6,
+              3,
+              1.6,
+              -0.2,
+              -2,
+              -3.2,
+              -3.6,
+              -3,
+              -1.6,
+              0.2,
+              2
+            ]
+          },
+          "b": "See the graph (solution image)",
+          "c(i)": "x = 147° and x = 325.5°",
+          "c(ii)": "x = 180° and x = 292.5°"
+        },
+        "working": {
+          "c(i)": [
+            "3 sin x + 2 cos x = 0 is where the curve cuts the x-axis",
+            "At A (x ≈ 147°) and B (x ≈ 325.5°)"
+          ],
+          "c(ii)": [
+            "Rearrange 2 + 2 cos x + 3 sin x = 0 as 3 sin x + 2 cos x = −2",
+            "Add the line y = −2 to the graph",
+            "The line meets the curve at C (x = 180°) and D (x ≈ 292.5°)"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2016/theory_q12_solution_graph.jpg",
+      "note": "In the book the graph is printed sideways on page 176. The solution image has been turned upright. Readings from a graph are approximate."
+    },
+    {
+      "number": 13,
+      "question": "(a) Find the equation of a straight line which passes through the point (2, −3) and is parallel to the line 2x + y = 6. (b) The operation Δ is defined on the set T = {2, 3, 5, 7} by xΔy = (x + y + xy) mod 8. (i) Construct a modulo 8 table for the operation Δ on the set T. (ii) Use the table to find: i. 2Δ(5Δ7); ii. 2Δn = 5Δ7.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Find the equation of a straight line which passes through the point (2, −3) and is parallel to the line 2x + y = 6."
+        },
+        {
+          "label": "b(i)",
+          "text": "The operation Δ is defined on the set T = {2, 3, 5, 7} by xΔy = (x + y + xy) mod 8. Construct a modulo 8 table for the operation Δ on the set T."
+        },
+        {
+          "label": "b(ii)i",
+          "text": "Use the table to find 2Δ(5Δ7)."
+        },
+        {
+          "label": "b(ii)ii",
+          "text": "Use the table to find n, if 2Δn = 5Δ7."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "2x + y = 1",
+          "b(i)": {
+            "operation": "xΔy = (x + y + xy) mod 8",
+            "columns (2nd number)": [
+              2,
+              3,
+              5,
+              7
+            ],
+            "rows (1st number)": {
+              "2": [
+                0,
+                3,
+                1,
+                7
+              ],
+              "3": [
+                3,
+                7,
+                7,
+                7
+              ],
+              "5": [
+                1,
+                7,
+                3,
+                7
+              ],
+              "7": [
+                7,
+                7,
+                7,
+                7
+              ]
+            }
+          },
+          "b(ii)i": "7",
+          "b(ii)ii": "n = 7"
+        },
+        "working": {
+          "a": [
+            "Change 2x + y = 6 to gradient-intercept form: y = −2x + 6",
+            "So m₁ = −2 and c = 6",
+            "A parallel line has the same gradient, m₂ = −2",
+            "y − y₁ = m₂(x − x₁)",
+            "y − (−3) = −2(x − 2)",
+            "y + 3 = −2x + 4",
+            "2x + y = 1"
+          ],
+          "b(ii)i": [
+            "2Δ(5Δ7) = 2Δ(7)   [5Δ7 = 7 from the table]",
+            "= 7"
+          ],
+          "b(ii)ii": [
+            "2Δn = 5Δ7 = 7",
+            "From the table, 2Δ7 = 7",
+            "n = 7 (by comparison)"
+          ]
+        }
+      }
+    }
+  ]
+}

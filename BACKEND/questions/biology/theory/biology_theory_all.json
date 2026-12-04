@@ -1,0 +1,4910 @@
+[
+ {
+  "year": "unknown_year",
+  "status": "fragment",
+  "notes": [
+   "Paper 2 theory solutions (year/heading not visible) (book pages 140-142)",
+   "Pages 140-142 are theory solutions only; question wording is inferred and the exam year is not visible (probably 2010)."
+  ],
+  "total_questions": 8,
+  "questions": [
+   {
+    "number": 1,
+    "parts": [
+     {
+      "number": "1(a)",
+      "type": "theory",
+      "question": "[Question not visible] Geotropism experiment with a clinostat - conclusion.",
+      "question_source": "inferred_from_answer",
+      "answer": "...in the stationary clinostat respond to the steady pull of gravity from below. The growth is greater on the upper side and this results in growth curvature vertically downwards. Conclusion - The roots of plants are positively geotropic.",
+      "source_page": "p140",
+      "notes": "Answer starts before the top of the page (cut). Numbering inferred from layout."
+     },
+     {
+      "number": "1(b)",
+      "type": "theory",
+      "question": "Explain how the tongue detects the taste of a bitter substance.",
+      "question_source": "inferred_from_answer",
+      "answer": "The tongue is the organ of taste. Nerve endings or receptors cells of the sense of taste are located in group of cells called taste buds, scattered in several areas on the surface of the tongue. The cells are sensitive to four kinds of tastes namely: sweet, sour, salt, bitter. The cells sensitive to bitter taste occur on the upper part of the back of the tongue. To produce a sensation of bitter taste, the substance must first of all be dissolved in the film of water covering the tongue. The substance in solution then enters the pores of the taste buds triggering nerve impulse to the brain where the bitter taste is determined.",
+      "source_page": "p140"
+     },
+     {
+      "number": "1(c)",
+      "type": "theory",
+      "question": "Name three endocrine glands, the hormone each produces and its function.",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "format": "table",
+       "columns": [
+        "SN",
+        "Endocrine gland",
+        "Hormone produced",
+        "Functions"
+       ],
+       "rows": [
+        [
+         "1",
+         "Thyroid",
+         "Thyroxin",
+         "1. Accelerates the rate of metabolism in the cell. 2. Controls growth."
+        ],
+        [
+         "2",
+         "Pancreas (Islet of Langerhans)",
+         "Insulin",
+         "Converts excess blood sugar to glycogen and therefore low blood glucose. Regulates blood sugar."
+        ],
+        [
+         "3",
+         "Ovary",
+         "Oestrogen",
+         "Development of secondary sexual characters of females."
+        ]
+       ]
+      },
+      "source_page": "p140"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "parts": [
+     {
+      "number": "2(a)",
+      "type": "theory",
+      "question": "Draw and label the mammalian gut.",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "labels": [
+        "Mouth",
+        "Oesophagus (gullet)",
+        "Stomach",
+        "Pancreas",
+        "Colon",
+        "Rectum",
+        "Anus",
+        "Gall bladder",
+        "Liver",
+        "Duodenum",
+        "Ileum"
+       ]
+      },
+      "source_page": "p140",
+      "image": "images/unknown_year_mammalian_gut_diagram.png"
+     },
+     {
+      "number": "2(b)",
+      "type": "theory",
+      "question": "Diseases of the liver and their symptoms.",
+      "question_source": "inferred_from_answer",
+      "answer": [
+       "Cancer of the liver",
+       "Gall stone",
+       "Infective hepatitis",
+       "Jaundice",
+       "Abdominal pains",
+       "Weakness",
+       "Headache",
+       "Anaemia",
+       "Diarrhoea",
+       "Weight loss"
+      ],
+      "source_page": "p140",
+      "notes": "Printed as one numbered list 1-10; items 1-4 look like diseases and 5-10 like symptoms, but the sub-heading between them is not visible."
+     },
+     {
+      "number": "2(c)",
+      "type": "theory",
+      "question": "Deficiency symptoms of the following vitamins: (i) A (ii) C (iii) K.",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "Vitamin A": [
+        "Night blindness",
+        "Reduced resistance",
+        "Defective tooth formation"
+       ],
+       "Vitamin C": [
+        "Scurvy",
+        "Delayed healing of wound",
+        "Internal bleeding of tissues"
+       ],
+       "Vitamin K": [
+        "Failure of blood to clot",
+        "Bleeding"
+       ]
+      },
+      "source_page": "p140"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "parts": [
+     {
+      "number": "3(a)(i)",
+      "type": "theory",
+      "question": "State the second law of thermodynamics.",
+      "question_source": "inferred_from_answer",
+      "answer": "The second law of thermodynamics states that in any conversion of energy from one form to another, there is always a decrease in the amount of useful energy.",
+      "source_page": "p140"
+     },
+     {
+      "number": "3(a)(ii)",
+      "type": "theory",
+      "question": "Explain why the transfer of energy between trophic levels in a food chain is not 100%.",
+      "question_source": "inferred_from_answer",
+      "answer": "The transfer of energy between trophic levels in a food chain is not 100%. Successive levels have less of useful energy and support fewer organisms. Plants or the primary producers have the highest amount of energy. When herbivores feed on plants, the energy level is reduced. When canivores consume the herbivores, the energy level is further reduced.",
+      "source_page": "p140"
+     },
+     {
+      "number": "3(b)",
+      "type": "theory",
+      "question": "(i) Factors that can limit the size of human population. (ii) Ways humans can overcome them.",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "factors": [
+        "Food shortage",
+        "Diseases",
+        "Malnutrition",
+        "War"
+       ],
+       "ways_to_overcome": {
+        "Food shortage": [
+         "Distribution of high quality seeds and other planting stocks, which are high-yielding, by government.",
+         "Distribution of fertilizers and other agro-chemicals at subsidised rate, to increase crop yield.",
+         "Granting of agricultural loan by government, to encourage farmers for greater food productivity."
+        ],
+        "Diseases": [
+         "Improvement in sanitation and the control of infectious diseases.",
+         "Improved hygiene",
+         "Improvement in medical care"
+        ],
+        "Malnutrition": [
+         "Improved feeding habit/balanced diet",
+         "Agricultural revolution"
+        ],
+        "War": [
+         "Ceasefire",
+         "Negotiation"
+        ]
+       }
+      },
+      "source_page": "p140"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "parts": [
+     {
+      "number": "4(a)(i)",
+      "type": "theory",
+      "question": "Define genotype and phenotype.",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "Genotype": "The genetic make up or constitution of an individual inherited from parents.",
+       "Phenotype": "The physical characteristics or appearance of an individual, determined by the genotype and environment."
+      },
+      "source_page": "p140"
+     },
+     {
+      "number": "4(a)(ii)",
+      "type": "theory",
+      "question": "Factors which determine the genotype and phenotype of an individual.",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "Genotype": [
+        "Genes",
+        "Mutation"
+       ],
+       "Phenotype": [
+        "Genes",
+        "Effects of the environment"
+       ]
+      },
+      "source_page": "p140"
+     },
+     {
+      "number": "4(b)",
+      "type": "theory",
+      "question": "Black (BB) × white (bb) dogs: F1 and F2 genetic crosses. If F2 produced 240 puppies, how many are white and how many black?",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "cross_1": {
+        "parents": "BB (black) × bb (white)",
+        "gametes": {
+         "BB": [
+          "B",
+          "B"
+         ],
+         "bb": [
+          "b",
+          "b"
+         ]
+        },
+        "F1": [
+         "Bb",
+         "Bb",
+         "Bb",
+         "Bb"
+        ],
+        "statement": "F1 generation all black"
+       },
+       "cross_2": {
+        "parents": "Bb × Bb",
+        "gametes": {
+         "Bb": [
+          "B",
+          "b"
+         ]
+        },
+        "F2": [
+         "BB",
+         "Bb",
+         "Bb",
+         "bb"
+        ],
+        "F2_phenotype": "3 Black : 1 white",
+        "F2_genotype_ratio": "1:2:1"
+       },
+       "puppies_of_240": {
+        "white": "1/4 × 240 = 60",
+        "black": "3/4 × 240 = 3 × 60 = 180"
+       }
+      },
+      "source_page": "p140",
+      "image": "images/unknown_year_genetic_cross_BB_x_bb_F1_F2.png"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "parts": [
+     {
+      "number": "5(a)",
+      "type": "theory",
+      "question": "(i) Components of a light microscope and their functions.",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "Objective lens": "Magnifies objects to produce a real image of the object.",
+       "Ocular lens or eyepiece": "Acts a magnifying glass for the image produced by the objective, producing a final, much larger virtual image.",
+       "Low power objective": "Used first in order to obtain a general view of the specimen.",
+       "Fine adjustment": "Used to move objective lens to focus the object under high power.",
+       "Coarse adjustment": "Used to move body tube with the low power objective."
+      },
+      "source_page": "p140-141"
+     },
+     {
+      "number": "5(b)",
+      "type": "theory",
+      "question": "Define (i) stimulants (ii) hallucinogens, with examples.",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "Stimulants": {
+        "definition": "Drugs which speed up activity of the brain and nervous system to make a person more alert and awake.",
+        "examples": [
+         "amphetamine",
+         "caffeine",
+         "nicotine",
+         "ecstasy",
+         "cocaine"
+        ]
+       },
+       "Hallucinogens": {
+        "definition": "Drugs which cause visual images that are sensed in the mind but which do not actually exist.",
+        "examples": [
+         "LSD",
+         "cannabis",
+         "ecstasy"
+        ]
+       }
+      },
+      "source_page": "p141"
+     },
+     {
+      "number": "5(c)",
+      "type": "theory",
+      "question": "Effects of the substances in stimulants and hallicinogens on the human body.",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "Stimulants": [
+        "Excitation",
+        "Nausea",
+        "Irritability",
+        "Mental disorder"
+       ],
+       "Hallucinogens": [
+        "Changes in perception",
+        "Anxiety",
+        "Hallucinations",
+        "Panic"
+       ]
+      },
+      "source_page": "p141"
+     },
+     {
+      "number": "5(d)",
+      "type": "theory",
+      "question": "Why is it dangerous to drive after drinking alcohol?",
+      "question_source": "inferred_from_answer",
+      "answer": "Alcohol is a depressant and reduces the activity of the brain and nervous system. It leads to decreased alertness, stupor and loss of control. In this state, accidents are more likely to happen.",
+      "source_page": "p141"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "parts": [
+     {
+      "number": "6(a)(i)",
+      "type": "theory",
+      "question": "Define cross pollination.",
+      "question_source": "inferred_from_answer",
+      "answer": "Cross pollination is the transfer of pollen grains from the anthers to the stigma of another flower of the same or allied species by pollinating agents.",
+      "source_page": "p141"
+     },
+     {
+      "number": "6(a)(ii)",
+      "type": "theory",
+      "question": "Differences between wind-pollinated flowers and insect-pollinated flowers.",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "format": "table",
+       "columns": [
+        "Wind-pollinated flowers",
+        "Insect-pollinated flowers"
+       ],
+       "rows": [
+        [
+         "The flowers are small.",
+         "The flowers are large"
+        ],
+        [
+         "Petals are dull and inconspicuous",
+         "Petals are brightly coloured and conspicuous"
+        ],
+        [
+         "No nectar produced",
+         "Nectar produced"
+        ],
+        [
+         "Produced large quantity of pollen grains",
+         "Produce a small quantity of pollen grains."
+        ],
+        [
+         "Pollen grains are smooth/not sticky.",
+         "Pollen grains are rough/sticky"
+        ],
+        [
+         "Pollen grains are light",
+         "Pollen grains are heavy"
+        ],
+        [
+         "Petals are not scented",
+         "Petals are scented"
+        ],
+        [
+         "Stigma not sticky",
+         "Stigma sticky"
+        ]
+       ]
+      },
+      "source_page": "p141"
+     },
+     {
+      "number": "6(a)(iii)",
+      "type": "theory",
+      "question": "Ways in which flowers are adapted for cross-pollination.",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "Unisexuality": "Either the stamen or stigma only is present on a plant (i.e. flowers with only one reproductive organ).",
+       "Dichogamy": "The maturation of stamens and stigma of a bisexual flower at different times.",
+       "Self-Sterility": "Pollen grains of a flower on the same plant have no fertilizing effect on the stigma of the same flower.",
+       "Heterostyly/Position of stigmas and anthers": "In some erect flowers, the stigmas are kept higher than the stamens so that a visiting insect reaches the stigma before the anthers."
+      },
+      "source_page": "p141"
+     },
+     {
+      "number": "6(b)",
+      "type": "theory",
+      "question": "Draw and label a human molar.",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "labels": [
+        "enamel",
+        "pulp",
+        "dentine",
+        "crown",
+        "root",
+        "gum",
+        "cement"
+       ]
+      },
+      "source_page": "p141",
+      "image": "images/unknown_year_human_molar_diagram.png"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "parts": [
+     {
+      "number": "7(a)(i)",
+      "type": "theory",
+      "question": "Define putrefaction.",
+      "question_source": "inferred_from_answer",
+      "answer": "The process by which putrefying bacteria break down protein and organic compounds into ammonium compounds. Putrefying bacteria are found in the soil and in the mud at the bottom of lakes and rivers.",
+      "source_page": "p141"
+     },
+     {
+      "number": "7(a)(ii)",
+      "type": "theory",
+      "question": "Define nitrogen fixation.",
+      "question_source": "inferred_from_answer",
+      "answer": "The chemical process by which atmospheric nitrogen gas is converted into nitrogen compounds and enters the nitrogen cycle. It is carried out by bacteria in the soil, and in the root nodules on the roots of leguminous plants which contain symbiotic bacteria. Nitrogen fixation also occurs when the electrical discharge of lightening combines the nitrogen and oxygen in the atmosphere.",
+      "source_page": "p141"
+     },
+     {
+      "number": "7(a)(iii)",
+      "type": "theory",
+      "question": "Define nitrification.",
+      "question_source": "inferred_from_answer",
+      "answer": "The process of converting ammonia and ammonium compounds into nitrates. With air in the soil, the ammonium carbonate is converted to nitrites by the bacterium, Nitrosomonas and the nitrites to nitrates by another bacterium, nitrobacter.",
+      "source_page": "p141"
+     },
+     {
+      "number": "7(a)(iv)",
+      "type": "theory",
+      "question": "Define denitrification.",
+      "question_source": "inferred_from_answer",
+      "answer": "The breakdown of nitrates by denitrifying bacteria to release free nitrogen into the atmosphere. Denitrification also occurs through uptake by plants, erosion, leaching and burning.",
+      "source_page": "p141"
+     },
+     {
+      "number": "7(b)",
+      "type": "theory",
+      "question": "Differences between nitrogen fixation and denitrification.",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "format": "table",
+       "columns": [
+        "Nitrogen Fixation",
+        "Denitrification"
+       ],
+       "rows": [
+        [
+         "Adds nitrogen to the soil",
+         "Removes nitrogen from soil"
+        ],
+        [
+         "Free nitrogen gas is converted into nitrates.",
+         "Nitrate is broken down to release free nitrogen."
+        ],
+        [
+         "It involves bacteria in root nodules of leguminous plants",
+         "It does not involve bacteria in root nodules"
+        ],
+        [
+         "It can occur by electrical discharge of lightening",
+         "It cannot occur by electrical discharge of lightening"
+        ]
+       ]
+      },
+      "source_page": "p141"
+     },
+     {
+      "number": "7(c)",
+      "type": "theory",
+      "question": "How does nitrogen from urine get to the roots of plants?",
+      "question_source": "inferred_from_answer",
+      "answer": "Urine is a liquid containing nitrogenous waste materials such as urea, uric acid and ammonia. Putrefying bacteria break down these materials and convert them to ammonium compounds. These bacteria act on the ammonium compounds and convert them into soluble nitrates which are absorbed by the roots of plants.",
+      "source_page": "p141"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "parts": [
+     {
+      "number": "8(a)(i)",
+      "type": "theory",
+      "question": "Define immunity.",
+      "question_source": "inferred_from_answer",
+      "answer": "The ability of an organism to resist infection or disease.",
+      "source_page": "p141"
+     },
+     {
+      "number": "8(a)(ii)",
+      "type": "theory",
+      "question": "Ways by which a person becomes immune to yellow fever.",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "Yellow fever inoculation/vaccination": "The introduction of weakened or dead yellow fever virus which causes yellow fever into a patient's body usually by injection to enable the patient develop antibodies against the disease and so acquires immunity.",
+       "Active natural immunity": "When the body recovers from yellow fever infection, the body has many antibodies in the blood to protect it from further infection for a long time."
+      },
+      "source_page": "p141"
+     },
+     {
+      "number": "8(a)(iii)",
+      "type": "theory",
+      "question": "Diseases for which babies are immunised.",
+      "question_source": "inferred_from_answer",
+      "answer": [
+       "Yellow fever",
+       "Tetanus",
+       "Poliomyelitis",
+       "Measles",
+       "Tuberculosis",
+       "Whooping cough",
+       "Diphtheria",
+       "Small pox",
+       "Influenza"
+      ],
+      "source_page": "p142"
+     },
+     {
+      "number": "8(b)",
+      "type": "theory",
+      "question": "Define translocation.",
+      "question_source": "inferred_from_answer",
+      "answer": "The transport of products of photosynthesis within a plant through the phloem vessels.",
+      "source_page": "p142"
+     },
+     {
+      "number": "8(c)(i)",
+      "type": "theory",
+      "question": "Differences between the transport systems in flowering plants and mammals.",
+      "question_source": "inferred_from_answer",
+      "answer": {
+       "format": "table",
+       "columns": [
+        "Flowering plants",
+        "Mammals"
+       ],
+       "rows": [
+        [
+         "Cell sap is the medium of transportation.",
+         "Blood is the medium of transportation."
+        ],
+        [
+         "Water and dissolved mineral salts and manufactured food are transported through different vessels (phloem and xylem)",
+         "Water and dissolved mineral salts and food are transported through the same vessels (veins and arteries)"
+        ],
+        [
+         "Transpiration pull or root pressure produces force for transportation of materials",
+         "Heart produces force for transportation of materials."
+        ]
+       ]
+      },
+      "source_page": "p142"
+     },
+     {
+      "number": "8(c)(ii)",
+      "type": "theory",
+      "question": "Similarities between the transport systems in flowering plants and mammals.",
+      "question_source": "inferred_from_answer",
+      "answer": [
+       "Both transport some materials by diffusion",
+       "Both transport materials in tubular vessels",
+       "Both transport in liquid medium",
+       "Food and hormones are transported in dissolved form."
+      ],
+      "source_page": "p142"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "year": 2014,
+  "status": "partial",
+  "notes": [
+   "2014 Paper 2 Theory solutions (book pages 161-163 (questions p.160-161, answers p.162-163))",
+   "Question text for 2014 theory and practical solutions now comes from the book's own question pages (p.160-161); earlier 'inferred' wording was replaced.",
+   "2014 Paper 1 Practical Q3 (specimens H, J, K, Ghana only) has questions but no solutions in these photos.",
+   "2014 objective: printed answer key is complete (Q1-50). Q3, Q5 and Q12 keys look doubtful (see key_note). Q13 option A is cut off in the photo."
+  ],
+  "total_questions": 6,
+  "questions": [
+   {
+    "number": 1,
+    "parts": [
+     {
+      "number": "1(a)(i)",
+      "type": "theory",
+      "question": "1(a)(i) List three characteristics of living organisms.",
+      "question_source": "visible_in_book (p.160)",
+      "answer": [
+       "Nutrition / Feeding",
+       "Respiration",
+       "Excretion",
+       "Growth",
+       "Irritability",
+       "Movement",
+       "Reproduction"
+      ],
+      "source_page": "p161",
+      "notes": "Book lists seven; question asks for three."
+     },
+     {
+      "number": "1(a)(ii)",
+      "type": "theory",
+      "question": "1(a)(ii) Brief explanation of the characteristic: Nutrition",
+      "question_source": "visible_in_book (p.161)",
+      "answer": "The process of taking in of food and utilising it. Plants make their own food using simple inorganic substances and the sun's energy, while animals obtain ready-made food from their surroundings.",
+      "source_page": "p161"
+     },
+     {
+      "number": "1(a)(3)",
+      "type": "theory",
+      "question": "1(a)(ii) Brief explanation of the characteristic: Excretion",
+      "question_source": "visible_in_book (p.161)",
+      "answer": "The removal of waste products of metabolism from the body of living organisms.",
+      "source_page": "p162"
+     },
+     {
+      "number": "1(a)(4)",
+      "type": "theory",
+      "question": "1(a)(ii) Brief explanation of the characteristic: Growth",
+      "question_source": "visible_in_book (p.161)",
+      "answer": "The permanent or irreversible increase in size or dry-weight, as a result of synthesis of new body materials, increase in number of cells and enlargement and cell differentiation.",
+      "source_page": "p162"
+     },
+     {
+      "number": "1(a)(5)",
+      "type": "theory",
+      "question": "1(a)(ii) Brief explanation of the characteristic: Irritability",
+      "question_source": "visible_in_book (p.161)",
+      "answer": "The ability to detect and respond to stimuli or changes in the environment.",
+      "source_page": "p162"
+     },
+     {
+      "number": "1(a)(6)",
+      "type": "theory",
+      "question": "1(a)(ii) Brief explanation of the characteristic: Movement",
+      "question_source": "visible_in_book (p.161)",
+      "answer": "Any activity which result is a change of shape, form or position of an organism or part of it.",
+      "source_page": "p162"
+     },
+     {
+      "number": "1(a)(7)",
+      "type": "theory",
+      "question": "1(a)(ii) Brief explanation of the characteristic: Reproduction",
+      "question_source": "visible_in_book (p.161)",
+      "answer": "The process by which an organism gives rise or birth to young ones of its own kind or species.",
+      "source_page": "p162"
+     },
+     {
+      "number": "1(a)(2)",
+      "type": "theory",
+      "question": "1(a)(ii) Brief explanation of the characteristic: Respiration",
+      "question_source": "inferred_from_answer",
+      "answer": "The process of releasing energy from organic molecules through exchange of gases/oxidative breakdown of simple food substances such as glucose in cells to release energy for life activities.",
+      "source_page": "p162",
+      "notes": "Beginning on p.161, continued on p.162."
+     },
+     {
+      "number": "1(b)",
+      "type": "theory",
+      "question": "1(b) In a tabular form, state four differences between plants and animals.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": {
+       "format": "table",
+       "columns": [
+        "Plants",
+        "Animals"
+       ],
+       "rows": [
+        [
+         "Movement highly restricted.",
+         "Movement not restricted"
+        ],
+        [
+         "Mode of nutrition is autotrophic.",
+         "Mode of nutrition is heterotrophic"
+        ],
+        [
+         "Store carbohydrates as starch",
+         "Store carbohydrates as glycogen"
+        ],
+        [
+         "Growth is indefinite i.e. continuous throughout life.",
+         "Growth is definite i.e. not continuous throughout life"
+        ],
+        [
+         "Respond slowly to stimuli.",
+         "Respond rapidly to stimuli"
+        ],
+        [
+         "Have no specialised sense organs.",
+         "Have specialised sense organs"
+        ],
+        [
+         "Cells have rigid cell wall due to the presence of cellulose.",
+         "Do not have cell walls"
+        ],
+        [
+         "Organs are usually external.",
+         "Organs are usually internal"
+        ]
+       ]
+      },
+      "source_page": "p162"
+     },
+     {
+      "number": "1(c)(i)",
+      "type": "theory",
+      "question": "1(c)(i) Name one organism that exhibits both plants and animal features.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "Euglena",
+       "Chlamydomonas"
+      ],
+      "source_page": "p162"
+     },
+     {
+      "number": "1(c)(ii)",
+      "type": "theory",
+      "question": "1(c)(ii) State four animal features and two plant features possessed by the organisms named in 1(c)(i) above.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "Presence of pellicle",
+       "Presence of eye-spot",
+       "Presence of flagellum",
+       "Presence of gullet",
+       "Presence of contractile vacuole"
+      ],
+      "source_page": "p162"
+     },
+     {
+      "number": "1(c)(iii)",
+      "type": "theory",
+      "question": "Plant features of Euglena.",
+      "question_source": "inferred_from_answer",
+      "answer": [
+       "Presence of chloroplasts",
+       "Presence of paramylum (paramylon) granules",
+       "Presence of pyrenoid"
+      ],
+      "source_page": "p162"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "parts": [
+     {
+      "number": "2(a)(i)",
+      "type": "theory",
+      "question": "2(a) Define the following terms: (i) elimination",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": "The passing of undigested material out of the digestive compartment.",
+      "source_page": "p162"
+     },
+     {
+      "number": "2(a)(ii)",
+      "type": "theory",
+      "question": "2(a) Define the following terms: (ii) excretion",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": "The disposal of nitrogen containing waste products of metabolism.",
+      "source_page": "p162"
+     },
+     {
+      "number": "2(a)(iii)",
+      "type": "theory",
+      "question": "2(a) Define the following terms: (iii) secretion",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": "The discharge of molecules synthesized by a cell.",
+      "source_page": "p162"
+     },
+     {
+      "number": "2(b)",
+      "type": "theory",
+      "question": "2(b) Describe the digestion of boiled fish in the gut of humans.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": "Boiled fish is essentially a protein diet. In the mouth the boiled fish is masticated, rolled into a bolus by the tongue and swallowed. It passes through the gullet by peristalsis into the stomach. The walls of the stomach churn the food and further break it down to smaller particles. The stomach produces gastric juices which contains dilute HCl, pepsin and rennin. The pepsin breaks down the protein to polypeptides/peptides. The partially digested food is moved to the duodenum, the first part of the small intestine which triggers the pancreas to produce pancreatic juice, containing amylopsin/amylase, trypsin and lipase. Trypsin convert polypeptides/peptones to amino acids, the end-product of protein (boiled fish) digestion.",
+      "source_page": "p162",
+      "notes": "Answer continues from the left column to the right column of p.162."
+     },
+     {
+      "number": "2(c)",
+      "type": "theory",
+      "question": "2(c) Make a diagram 8cm - 10cm long of a longitudinal section of a villus and label fully.",
+      "question_source": "visible_in_book (p.160)",
+      "answer": {
+       "diagram": "Longitudinal section of a VILLUS",
+       "labels": [
+        "lacteal duct",
+        "epithelium",
+        "blood capillaries",
+        "vein",
+        "lymphatic vessels leading to vein",
+        "artery"
+       ]
+      },
+      "source_page": "p162",
+      "image": "images/2014_villus_longitudinal_section.png"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "parts": [
+     {
+      "number": "3(a)(i)",
+      "type": "theory",
+      "question": "3(a) Explain briefly the following ecological terms: (i) biosphere",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": "The part of the earth or atmosphere that support the existence of living things.",
+      "source_page": "p162"
+     },
+     {
+      "number": "3(a)(ii)",
+      "type": "theory",
+      "question": "3(a) Explain briefly the following ecological terms: (ii) habitat",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": "A part of the environment within an eco-system where an organism lives naturally. It provides food, shelter and breeding site for many organisms within it.",
+      "source_page": "p162"
+     },
+     {
+      "number": "3(b)",
+      "type": "theory",
+      "question": "3(b) Describe the mode of nutrition in a named carnivorous plant.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": "The plant traps and chokes small insects to death with its sticky leaves and glandular hairs. Thereafter, proteolytic enzyme are secreted on the entrapped insects, digested to amino acids and absorbed by the plant.",
+      "source_page": "p162"
+     },
+     {
+      "number": "3(c)",
+      "type": "theory",
+      "question": "3(c) State three reasons why the dispersal of fruits and seeds are important.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "It prevents overcrowding/reduces competition for light/nutrients.",
+       "It enables plants to colonize new habitats.",
+       "It minimizes the spread of epidemic disease.",
+       "It encourages destruction of species in the event of local hazards."
+      ],
+      "source_page": "p162",
+      "notes": "Point 4 printed as 'destruction'; likely intended 'prevents destruction/extinction' — check against your textbook."
+     },
+     {
+      "number": "3(d)",
+      "type": "theory",
+      "question": "3(d) State six methods of conserving soil.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "Afforestation",
+       "Contour ploughing",
+       "Strip cultivation",
+       "Terracing",
+       "Mulching",
+       "Cover cropping",
+       "Planting of leguminous crops",
+       "Crop rotation",
+       "Application of manures/fertilizers",
+       "Shifting cultivation",
+       "Bush fallowing",
+       "Avoiding over-grazing"
+      ],
+      "source_page": "p162"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "parts": [
+     {
+      "number": "4(a)(i)",
+      "type": "theory",
+      "question": "4(a)(i) Explain the term co-dominance.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": "A condition in a heterozygote in which both alleles have equal dominance and the phenotype is a mixture of the opposing characters.",
+      "source_page": "p162"
+     },
+     {
+      "number": "4(a)(ii)",
+      "type": "theory",
+      "question": "4(a)(ii) Calculate the number of individual with co-dominant blood group.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": {
+       "working": [
+        "Co-dominant blood group = AB = 32.8%",
+        "32.8/100 × 250 = 8200/100 = 82"
+       ],
+       "final": "82",
+       "extra_printed": "250 − 82 = 168 (number without the co-dominant group)"
+      },
+      "source_page": "p162",
+      "notes": "Table: A 8.0%, B 14.0%, AB 32.8%, O 45.2% of 250 people (images/blood_group_table_Q4.png).",
+      "image": "images/2014_blood_group_table_Q4.png"
+     },
+     {
+      "number": "4(a)(iii)",
+      "type": "theory",
+      "question": "4(a)(iii) What is the total number of individuals in the table that are able to donate blood to an accident victim with blood group B?",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": {
+       "working": [
+        "Blood Group B (14.0) + Blood Group O (45.2) = 59.2",
+        "59.2/100 × 250 = 14800/100 = 148"
+       ],
+       "final": "148"
+      },
+      "source_page": "p162"
+     },
+     {
+      "number": "4(b)",
+      "type": "theory",
+      "question": "4(b) A man whose blood group is heterozygous A is married to a woman whose blood group is AB. With the aid of a genetic diagram, suggest the possible blood group of their children.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": {
+       "parents": "AO × AB",
+       "gametes": {
+        "AO": [
+         "A",
+         "O"
+        ],
+        "AB": [
+         "A",
+         "B"
+        ]
+       },
+       "children": [
+        "AA",
+        "AO",
+        "AB",
+        "BO"
+       ],
+       "statement": "Possible blood group of their children: AA, AO, AB and BO."
+      },
+      "source_page": "p162",
+      "image": "images/2014_blood_group_cross_AO_x_AB.png",
+      "notes": "Printed answer lists 'AA' and 'BO' (standard notation would be AA, AO, AB, BO)."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "parts": [
+     {
+      "number": "5(a)",
+      "type": "theory",
+      "question": "5(a) State five precautions that should be taken when using a light microscope.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "Proper handling of the microscope",
+       "Ensure that the lenses are thoroughly clean.",
+       "The microscope should be placed about 5cm from the edge of the table.",
+       "Secure the slide with clips.",
+       "The objective should not be allowed to touch the cover slip to prevent the danger of crushing the slide."
+      ],
+      "source_page": "p163",
+      "notes": "Item 1 'Proper handling of the microscope' is printed as the lead line of the list."
+     },
+     {
+      "number": "5(b)",
+      "type": "theory",
+      "question": "5(b) In a tabular form, outline three differences between Osteichthyes and Chondrichthyes.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": {
+       "format": "table",
+       "columns": [
+        "Osteichthyes",
+        "Chondrichthyes"
+       ],
+       "rows": [
+        [
+         "Body covered with scales that over lap",
+         "Have sharp, tooth like scales that do not over-lap"
+        ],
+        [
+         "Have gill cover (operculum)",
+         "Have no gill cover, but gill slits."
+        ],
+        [
+         "Have swim bladder",
+         "Have no swim bladder"
+        ],
+        [
+         "Have endoskeleton made of bone.",
+         "Have endoskeleton made of cartilage"
+        ],
+        [
+         "Have flexible fins",
+         "Have stiff fins"
+        ]
+       ]
+      },
+      "source_page": "p163"
+     },
+     {
+      "number": "5(c)",
+      "type": "theory",
+      "question": "5(c) State two reasons why Bryophytes are confined to damp habitats.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "They need water for reproduction: the sperm cell requires water through which it can swim to reach and fertilize the female cell.",
+       "To prevent drying out/desiccation",
+       "Spores need moisture to germinate"
+      ],
+      "source_page": "p163"
+     },
+     {
+      "number": "5(d)",
+      "type": "theory",
+      "question": "5(d) Name three organisms that reproduce by conjugation.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "Spirogyra",
+       "Paramecium",
+       "Mucor"
+      ],
+      "source_page": "p163"
+     },
+     {
+      "number": "5(e)",
+      "type": "theory",
+      "question": "5(e) State three secondary sexual characteristics in girls.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "Sex organs enlarge, ovaries produce eggs and menstrual cycle begins.",
+       "Pubic and armpit hair start to grow",
+       "Widening of the hips",
+       "Breast and nipples develop"
+      ],
+      "source_page": "p163"
+     },
+     {
+      "number": "5(f)(i)",
+      "type": "theory",
+      "question": "5(f)(i) Name the biological phenomenon used to describe loss of water from plants when transpiration is impossible.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": "Guttation",
+      "source_page": "p163",
+      "notes": "Answer taken from the book's heading '(f)(i) Guttation'; definition text itself not printed."
+     },
+     {
+      "number": "5(f)(ii)",
+      "type": "theory",
+      "question": "5(f)(ii) State two conditions under which the phenomenon named in 5(f)(i) occurs.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "Warm and moist soil",
+       "Humid atmosphere"
+      ],
+      "source_page": "p163"
+     },
+     {
+      "number": "5(g)",
+      "type": "theory",
+      "question": "5(g) State three ways in which photosynthesis is important to the environment.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "Production of energy: it is the only means simple inorganic materials are converted into useful energy (glucose) and stored in foods.",
+       "It releases oxygen as a by-product, used in respiration.",
+       "Removal of carbon-dioxide: it uses up large quantities of carbon-dioxide, thereby purifying the air and checking global warming.",
+       "Glucose, a product of photosynthesis is a starting material for the synthesis of proteins, fats, oil and vitamins which serve as food for both plants and animals."
+      ],
+      "source_page": "p163"
+     },
+     {
+      "number": "5(h)",
+      "type": "theory",
+      "question": "5(h) Name three examples of drugs which are commonly abused.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "Cocaine",
+       "Amphetamines",
+       "Opium",
+       "Heroin"
+      ],
+      "source_page": "p163"
+     },
+     {
+      "number": "5(i)",
+      "type": "theory",
+      "question": "5(i) State two beneficial effects and one harmful effect of bees to humans. (beneficial effects)",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "Production of honey for human consumption",
+       "Pollination of flowers"
+      ],
+      "source_page": "p163"
+     },
+     {
+      "number": "5(i)",
+      "type": "theory",
+      "question": "5(i) State two beneficial effects and one harmful effect of bees to humans. (harmful effect)",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "Painful sting"
+      ],
+      "source_page": "p163"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "parts": [
+     {
+      "number": "6(a)",
+      "type": "theory",
+      "question": "6(a) State five reasons why animals move from place to place.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "To search for food and other adventures",
+       "To exercise their body in order to keep fit",
+       "To respond to changes in the environment",
+       "To avoid danger",
+       "To search for mates/reproduction"
+      ],
+      "source_page": "p163"
+     },
+     {
+      "number": "6(b)",
+      "type": "theory",
+      "question": "6(b) State one function each of the following structures found in plants: (i) epidermis; (ii) phloem; (iii) sclerenchyma.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": {
+       "Epidermis": [
+        "Protects the inner tissues from dessication and mechanical damage",
+        "It disallows the entry of disease-causing micro-organisms from entering the inner tissues."
+       ],
+       "Phloem": [
+        "Transportation of manufactured food downward to other tissues (Translocation)"
+       ],
+       "Sclerenchyma": [
+        "It provides strength and support to plants"
+       ]
+      },
+      "source_page": "p163"
+     },
+     {
+      "number": "6(c)(i)",
+      "type": "theory",
+      "question": "6(c) Give two examples each of the following types of organisms: (i) parasitic plants",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "Mistleto",
+       "Cassytha filiformis (Dodder plant)"
+      ],
+      "source_page": "p163",
+      "notes": "'Mistleto' = mistletoe."
+     },
+     {
+      "number": "6(c)(ii)",
+      "type": "theory",
+      "question": "6(c) Give two examples each of the following types of organisms: (ii) saprophytes",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "Rhizopus",
+       "Mucor",
+       "Mushroom",
+       "Yeast"
+      ],
+      "source_page": "p163"
+     },
+     {
+      "number": "6(d)",
+      "type": "theory",
+      "question": "6(d) State two adaptive features of plants which inhabit salt water swamp.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "Possession of breathing roots or pneumatophores",
+       "Possession of leathery leaves with waxy cuticle and sunken stomata to prevent excessive loss of water.",
+       "Possession of succulent stems and leaves to store water to dilute the salts that enter their bodies."
+      ],
+      "source_page": "p163"
+     },
+     {
+      "number": "6(e)",
+      "type": "theory",
+      "question": "6(e) State two factors each which result in: (i) increase; (ii) decrease, in population density.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": {
+       "increase": {
+        "Natality": "Production of new individuals by birth.",
+        "Immigration": "Movement of individuals into a population."
+       },
+       "decrease": {
+        "Mortality": "Rate of removal of individuals from a population by death.",
+        "Emigration": "Movement of individuals out of a population."
+       }
+      },
+      "source_page": "p163"
+     },
+     {
+      "number": "6(f)",
+      "type": "theory",
+      "question": "6(f) Mention four ways in which modern agricultural activities may threaten the survival of species.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": {
+       "Use of herbicides": "Chemical weed killers may accumulate in the soil to levels harmful to crops and man.",
+       "Herbicide run-off": "Herbicides may be washed from farms into streams and rivers where they pollute water.",
+       "Biotechnology": "Genes from transgenic organisms could escape and be transferred to wild plants or animals causing damage to natural ecosystem.",
+       "Commercial agriculture": "Leads to destruction of forests and trees, the habitats of many species."
+      },
+      "source_page": "p163"
+     },
+     {
+      "number": "6(g)",
+      "type": "theory",
+      "question": "6(g) State three reasons why mitosis is important to living organisms.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "It ensures that the diploid number of cells is retained from generation to generation.",
+       "Growth: multicellular organisms grow due to many cells produced through mitotic division.",
+       "Asexual reproduction: binary or multiple fission in simple organism is as a result of mitotic division."
+      ],
+      "source_page": "p163"
+     },
+     {
+      "number": "6(h)",
+      "type": "theory",
+      "question": "6(h) State three causes of food spoilage.",
+      "question_source": "visible_in_book (p.160/161)",
+      "answer": [
+       "Damage in the field by adverse weather",
+       "Late harvesting/premature harvesting",
+       "Damage by pest in the field or in storage",
+       "Poor preservation/poor storage",
+       "Poor transportation leads to decay of perishable food in transit."
+      ],
+      "source_page": "p163",
+      "notes": "Item 5 is at the top of page 164."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "year": 2016,
+  "status": "partial",
+  "notes": [
+   "2016 Paper 2 Theory Section A (questions and solutions) (book pages 174-175)",
+   "2016 objective: questions 21-45 are on p.173 which was not photographed; only their answer-key letters are recorded (question_source = not_in_photos).",
+   "2016 practical: only the questions are in the photos; solutions are on the next page(s)."
+  ],
+  "total_questions": 4,
+  "questions": [
+   {
+    "number": 1,
+    "parts": [
+     {
+      "number": "1(a)(i)",
+      "type": "theory",
+      "question": "List three forms in which living cells exist.",
+      "question_source": "visible_in_book (p.174)",
+      "answer": [
+       "Single/free-living",
+       "colony/colonial",
+       "Filamentous/filament"
+      ],
+      "source_page": "p174"
+     },
+     {
+      "number": "1(a)(ii)",
+      "type": "theory",
+      "question": "Give one example each of the forms listed in 1(a)(i).",
+      "question_source": "visible_in_book (p.174)",
+      "answer": {
+       "Single/free-living": [
+        "Amoeba",
+        "Chlamydomonas",
+        "Paramecium"
+       ],
+       "Colony/colonial": [
+        "Eudorina",
+        "Pandorina",
+        "Volvox"
+       ],
+       "Filamentous/filament": [
+        "Spirogyra",
+        "Chladophora (Cladophora)"
+       ]
+      },
+      "source_page": "p174"
+     },
+     {
+      "number": "1(b)",
+      "type": "theory",
+      "question": "Make a diagram 6cm-10cm long of a typical plant cell and label fully.",
+      "question_source": "visible_in_book (p.174)",
+      "answer": {
+       "labels": [
+        "Cell wall",
+        "Vacuole",
+        "Chloroplast",
+        "Mitochondrion",
+        "Nucleus",
+        "Nucleolus",
+        "Golgi body",
+        "Cell membrane"
+       ],
+       "caption": "Plant cell"
+      },
+      "source_page": "p174",
+      "image": "images/2016_plant_cell_diagram_2016.png"
+     },
+     {
+      "number": "1(c)(i)",
+      "type": "theory",
+      "question": "In a tabular form, state three differences between a plant cell and an animal cell.",
+      "question_source": "visible_in_book (p.174)",
+      "answer": {
+       "format": "table",
+       "columns": [
+        "Plant cells",
+        "Animal cells"
+       ],
+       "rows": [
+        [
+         "Comparatively large in size",
+         "Comparatively small in size"
+        ],
+        [
+         "Presence of cellulose cell wall",
+         "Absence of cellulose cell wall"
+        ],
+        [
+         "Presence of plastids e.g. chloroplasts",
+         "Absence of plastids"
+        ],
+        [
+         "Presence of large permanent central vacuoles",
+         "Vacuoles may or may not be present; if present are usually small and temporary."
+        ],
+        [
+         "Have less dense protoplasm",
+         "Have more dense protoplasm"
+        ],
+        [
+         "Store carbohydrates as starch granules.",
+         "Store carbohydrates as glycogen."
+        ],
+        [
+         "Store lipids as oil",
+         "Store lipids as fat"
+        ],
+        [
+         "Mostly rectangular in shape",
+         "Mostly spherical in shape"
+        ],
+        [
+         "Centriole absent",
+         "Centriole present"
+        ],
+        [
+         "Cytoplasm pushed to the cell wall",
+         "Cytoplasm spread all over the cell."
+        ]
+       ]
+      },
+      "source_page": "p174",
+      "notes": "Book lists ten; question asks for three."
+     },
+     {
+      "number": "1(c)(ii)",
+      "type": "theory",
+      "question": "State three similarities between a plant cell and an animal cell.",
+      "question_source": "visible_in_book (p.174)",
+      "answer": [
+       "Both have cell membrane",
+       "Both have nucleus",
+       "Both have mitochondria",
+       "Both have endoplasmic reticula",
+       "Both have golgi bodies",
+       "Both have ribosomes",
+       "Both have chromatids and nucleolus in their nuclei",
+       "Both have nuclear membrane"
+      ],
+      "source_page": "p174"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "parts": [
+     {
+      "number": "2(a)",
+      "type": "theory",
+      "question": "In sequence, name the organs that continue the alimentary canal of humans.",
+      "question_source": "visible_in_book (p.174)",
+      "answer": [
+       "Mouth/buccal cavity",
+       "Oesophagus/gullet",
+       "Stomach",
+       "Duodenum",
+       "Ileum/Jejunum/Small intestine",
+       "Caecum/Colon/Large intestine",
+       "Rectum"
+      ],
+      "source_page": "p174"
+     },
+     {
+      "number": "2(b)(i)",
+      "type": "theory",
+      "question": "State three structural differences between the alimentary canal of a bird and human.",
+      "question_source": "visible_in_book (p.174)",
+      "answer": {
+       "format": "table",
+       "columns": [
+        "Bird",
+        "Human"
+       ],
+       "rows": [
+        [
+         "Beak present/mouth modified to beak",
+         "Beak absent/mouth present"
+        ],
+        [
+         "Teeth absent",
+         "Teeth present"
+        ],
+        [
+         "Anal pore modified to cloaca",
+         "Anal pore modified into anus"
+        ]
+       ]
+      },
+      "source_page": "p174"
+     },
+     {
+      "number": "2(b)(ii)",
+      "type": "theory",
+      "question": "State three structural similarities between the alimentary canal of a bird and human.",
+      "question_source": "visible_in_book (p.174)",
+      "answer": [
+       "They both have mouth",
+       "Oesophagus",
+       "Stomach"
+      ],
+      "source_page": "p175",
+      "notes": "List starts at the top edge of p.175; may continue above the visible part."
+     },
+     {
+      "number": "2(c)",
+      "type": "theory",
+      "question": "Explain briefly how the dentition of herbivores is adapted for feeding.",
+      "question_source": "visible_in_book (p.174)",
+      "answer": [
+       "Elongated/curved incisor; for cutting grass/herbs",
+       "Thick horny pad; against which the lower incisors bite",
+       "Absence of canines/presence of diastema; allows tongue to roll the cropped grass",
+       "Broad surfaces of the cheek teeth/molars; for grinding/chewing",
+       "Ridges/furrows on cheek teeth/molars; for grinding/chewing"
+      ],
+      "source_page": "p175"
+     },
+     {
+      "number": "2(d)",
+      "type": "theory",
+      "question": "State two roles of the pancreas in digestion.",
+      "question_source": "visible_in_book (p.174)",
+      "answer": [
+       "Produces pancreatic juices which contain enzymes",
+       "Trypsin in the pancreatic juice digest protein to peptide/peptones",
+       "Sodium bicarbonate in the pancreatic juice neutralizes the Hcl from the stomach/produces alkaline medium"
+      ],
+      "source_page": "p175"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "parts": [
+     {
+      "number": "3(a)(i)",
+      "type": "theory",
+      "question": "What is habitat?",
+      "question_source": "visible_in_book (p.174)",
+      "answer": "The natural dwelling place of an organism or a place where an organism lives successfully.",
+      "source_page": "p175"
+     },
+     {
+      "number": "3(a)(ii)",
+      "type": "theory",
+      "question": "Explain briefly three roles of a decomposer in an ecosystem.",
+      "question_source": "visible_in_book (p.174)",
+      "answer": "Decomposer are organisms which bring about the decay of dead parts/whole of plants/animals to produce manure/humus. They release nutrients in them into the soils, which are absorbed by roots of plants and used to build new plant tissues thus help in nutrient recycling.",
+      "source_page": "p175"
+     },
+     {
+      "number": "3(b)",
+      "type": "theory",
+      "question": "Explain briefly energy flow in a freshwater habitat.",
+      "question_source": "visible_in_book (p.174)",
+      "answer": "Simple aquatic plants such as pistia, spirogyra, etc. use energy from the sun to photosynthesize. The food produced is eaten by primary consumer (i.e small aquatic animals). The small aquatic animals would be eaten by bigger aquatic animals or secondary consumers. Tertiary consumer or a much bigger fish will feed on the secondary consumer. In the process of feeding, energy flows from one trophic level to another and decreases progressively. When the plants and animals die, they decompose and energy is lost.",
+      "source_page": "p175"
+     },
+     {
+      "number": "3(c)(i)",
+      "type": "theory",
+      "question": "State three harmful effects of micro-organisms to plants.",
+      "question_source": "visible_in_book (p.174)",
+      "answer": [
+       "They cause diseases",
+       "They can cause undesirable quantities of plants/plant products",
+       "They cause spoilage",
+       "They lead to wastage",
+       "Reduction in yield"
+      ],
+      "source_page": "p175"
+     },
+     {
+      "number": "3(c)(ii)",
+      "type": "theory",
+      "question": "State six beneficial effects of micro-organisms to humans.",
+      "question_source": "visible_in_book (p.174)",
+      "answer": [
+       "Bacteria/decomposer help to decompose dead organisms to release nutrients.",
+       "Bacteria is used in cleaning mopping up oil spillage",
+       "Used in fermentation of food (cocoa beans, garri, locust beans)",
+       "Used to make vinegar",
+       "Used in making alcoholic beverages/wine/beer/spirit",
+       "Used in making some antibiotics, e.g Penicillin"
+      ],
+      "source_page": "p175"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "parts": [
+     {
+      "number": "4(a)(i)",
+      "type": "theory",
+      "question": "Explain the term agglutination as used in blood transfusion.",
+      "question_source": "visible_in_book (p.174)",
+      "answer": "The clumping together of antigens of red blood cells with the corresponding antibodies in the plasma of incompatible blood group",
+      "source_page": "p175"
+     },
+     {
+      "number": "4(a)(ii)",
+      "type": "theory",
+      "question": "Copy and complete the table of blood transfusion between donors and recipients using (+) for compatibility and (-) for incompatibility.",
+      "question_source": "visible_in_book (p.174)",
+      "answer": {
+       "format": "table",
+       "columns": [
+        "Donor \\ Recipient",
+        "A",
+        "B",
+        "AB",
+        "O"
+       ],
+       "rows": [
+        [
+         "A",
+         "+",
+         "-",
+         "+",
+         "-"
+        ],
+        [
+         "B",
+         "-",
+         "+",
+         "+",
+         "-"
+        ],
+        [
+         "AB",
+         "-",
+         "-",
+         "+",
+         "-"
+        ],
+        [
+         "O",
+         "+",
+         "+",
+         "+",
+         "+"
+        ]
+       ]
+      },
+      "source_page": "p175",
+      "image": "images/2016_blood_transfusion_table_2016.png",
+      "notes": "Cell values read from a slightly skewed photo; they match standard ABO compatibility."
+     },
+     {
+      "number": "4(b)(i)",
+      "type": "theory",
+      "question": "Explain how mosquito larva is adapted for obtaining food.",
+      "question_source": "visible_in_book (p.174)",
+      "answer": [
+       "Posses a pair of ciliated mouth brushes, for creating water current to carry water with food particles into the mouth",
+       "Its mouth brushes filter food out of water and sweep it into the mouth"
+      ],
+      "source_page": "p175"
+     },
+     {
+      "number": "4(b)(ii)",
+      "type": "theory",
+      "question": "Explain how dodder plant is adapted for obtaining food.",
+      "question_source": "visible_in_book (p.174)",
+      "answer": [
+       "Possess haustoria, for penetrating host plant tissue to obtaining food/water"
+      ],
+      "source_page": "p175"
+     },
+     {
+      "number": "4(b)(iii)",
+      "type": "theory",
+      "question": "Explain how grasshopper is adapted for obtaining food.",
+      "question_source": "visible_in_book (p.174)",
+      "answer": [
+       "Possess mandibles/heavy toothed jaw-like structures, for cutting crushing food/plant materials",
+       "Possess maxillae for directing food to mandibles/cutting/grinding food",
+       "Labrum for holding food/plant materials",
+       "Labium for guiding foods/prevent it from falling off"
+      ],
+      "source_page": "p175"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "year": 2017,
+  "status": "complete",
+  "total_questions": 5,
+  "notes": [
+   "Section A theory Q5 and practical Q3 are not in the photos.",
+   "Items with a 'review_flag' need a quick check against the book."
+  ],
+  "questions": [
+   {
+    "number": 1,
+    "section": "A",
+    "parts": [
+     {
+      "label": "a",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "What is classification of living things?",
+        "answer": "Classification of living things is the sorting/grouping/arranging of living things (in groups), according to their common or similar characteristics."
+       },
+       {
+        "label": "ii",
+        "text": "Name the scientist that developed the Binomial system of classification",
+        "answer": "Carolus Linnaeus"
+       },
+       {
+        "label": "iii",
+        "text": "State three reasons why it is necessary to classify living things",
+        "answer": [
+         "To put every living organism into a systematic order.",
+         "For easy identification of similar living things",
+         "To indicate/show the relationships between different categories of living organisms",
+         "For easy research"
+        ],
+        "note": "Book lists four; any three required."
+       },
+       {
+        "label": "iv",
+        "text": "List seven major groups into which Taxonomists classify living things in order hierarchy.",
+        "answer": [
+         "Kingdom",
+         "Phylum/Division",
+         "Class",
+         "Order",
+         "Family",
+         "Genus",
+         "Species"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "b",
+      "text": "State two features each which viruses have in common with:",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "Living things",
+        "answer": [
+         "Presence of protoplasm/protein coat/membrane",
+         "Contain DNA/RNA/nucleic acid"
+        ]
+       },
+       {
+        "label": "ii",
+        "text": "Non-Living things",
+        "answer": [
+         "Appear as crystals",
+         "Lack organelles"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "c",
+      "text": "Name two viral diseases each of;",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "Plants",
+        "answer": [
+         "Cassava mosaic",
+         "bean mosaic",
+         "cacao swollen shoot",
+         "groundnut rosette",
+         "maize streak",
+         "cucumber mosaic"
+        ]
+       },
+       {
+        "label": "ii",
+        "text": "Humans",
+        "answer": [
+         "Poliomyelitis/Polio",
+         "Chicken pox",
+         "Mumps",
+         "Measles",
+         "Influenza/Flu",
+         "AIDS",
+         "Ebola",
+         "Infective hepatitis",
+         "Lassa fever",
+         "Avian influenza or Bird flu"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "section": "A",
+    "parts": [
+     {
+      "label": "a",
+      "text": "State four characteristics of enzymes.",
+      "answer": [
+       "They are biological catalysts that alter or speed up the rate of biological reactions",
+       "They remain chemically unchanged at the end of a reaction",
+       "Their actions are reversible",
+       "They are specific in action/act on specific substances",
+       "Some require co-enzymes to function"
+      ],
+      "note": "Book lists five; any four required."
+     },
+     {
+      "label": "b",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "List two digestive enzymes produced in the duodenum of humans",
+        "answer": [
+         "Amylase",
+         "Trypsin/Chymotrypsin",
+         "Lipase"
+        ]
+       },
+       {
+        "label": "ii",
+        "text": "Name the substrate that each enzyme listed in 2(b)(i) acts on",
+        "answer": {
+         "Amylase": "starch",
+         "Trypsin/Chymotrypsin": "protein",
+         "Lipase": "Fatty acid and glycerol"
+        },
+        "review_flag": "Book gives 'fatty acid and glycerol' for lipase, but that is its product (substrate is fats/oils)."
+       },
+       {
+        "label": "iii",
+        "text": "State the products of each enzyme activity in 2(b)(ii).",
+        "answer": null,
+        "note": "The printed solutions give a single answer list under (ii); products are not listed separately in the photo."
+       }
+      ]
+     },
+     {
+      "label": "c",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "State one way in which chlorophyll is important in plants",
+        "answer": "It absorbs/traps sunlight for photosynthesis"
+       },
+       {
+        "label": "ii",
+        "text": "Name two macroelements that are required for the formation of chlorophyll in plants",
+        "answer": [
+         "Nitrogen",
+         "Magnesium",
+         "Iron"
+        ],
+        "note": "Book lists three; any two required."
+       },
+       {
+        "label": "iii",
+        "text": "State one deficiency symptom of each macroelement named in 2(c)(ii).",
+        "answer": {
+         "Nitrogen": [
+          "Chlorosis/yellowing of leaves",
+          "Stunted growth",
+          "Poor flower/fruit development"
+         ],
+         "Magnesium": [
+          "Poor growth",
+          "Chlorosis/yellowing of leaves"
+         ],
+         "Iron": [
+          "Poor growth",
+          "Chlorosis/yellowing of leaves"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "label": "d",
+      "text": "Outline the procedure used for testing for starch in a leaf.",
+      "answer": [
+       "Detach/pluck off the leaf to be tested from the plant after 4-6 hours of exposure to sunlight to photosynthesize/form starch",
+       "Put the leaf in boiling water for about 30 seconds to kill the cells",
+       "Put the boiled leaf in 70% warm alcohol/methylated spirit in a water-bath to decolorize the leaf",
+       "Rinse the decolorized/brittle leaf in running cold water to soften the leaf tissues/remove alcohol",
+       "Spread out on white tiles/watch glass and add a few drops of iodine solution",
+       "Allow to stand for a few minutes",
+       "It turns blue-black showing/indicating presence of starch."
+      ]
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "section": "A",
+    "parts": [
+     {
+      "label": "a",
+      "text": "Name one instrument used for collecting:",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "Soil organisms from a soil sample;",
+        "answer": [
+         "Sieve",
+         "Tullgren funnel"
+        ]
+       },
+       {
+        "label": "ii",
+        "text": "Tiny insects from a leaf or a stem",
+        "answer": "Pooter"
+       }
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Make a diagram 6cm - 8cm long of the instrument named in 3(a)(ii) and label fully.",
+      "answer": "Diagram of a Pooter",
+      "image": "images/2017_q3b_pooter.jpg",
+      "image_labels": [
+       "Suction tube",
+       "Open end to mouth for sucking",
+       "Gauze/netting",
+       "Open end for insect passage",
+       "Bung/cork",
+       "Collecting tube",
+       "Specimen tube"
+      ]
+     },
+     {
+      "label": "c",
+      "text": "Explain briefly the relationship between three examples of symbiotic organisms",
+      "answer": {
+       "Trichonympha (in termite gut)": "Protozoa living in the gut of a termite; helps the termite to digest cellulose, while the protozoa enjoy protection and food in return from the termite.",
+       "Sea anemone and hermit crab": "Sea anemone attaches itself to the shell of the hermit crab, thereby enjoying pieces of leftover food. The hermit crab in turn enjoys protection against predators as the sea anemone's stings prevent predators from harming it.",
+       "Algae and fungi in a lichen": "Lichen is made up of a fungus and a unicellular alga living together. The green alga produces food/photosynthesizes for the association; the fungus protects the alga/absorbs water from the surroundings.",
+       "Rhizobium sp.": "Nitrogen-fixing bacteria in root nodules of leguminous plants. The Rhizobium fixes atmospheric nitrogen directly into the plant while Rhizobium enjoys shelter/food/nutrients from the plant."
+      },
+      "note": "Book gives four examples; three required."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "section": "A",
+    "parts": [
+     {
+      "label": "a",
+      "text": "A child belongs to blood group O and the mother belongs to group B. With the aid of a genetic cross, State the possible blood groups of the father.",
+      "answer": {
+       "mother": "Group B (genotype BO)",
+       "crosses": [
+        {
+         "father_group": "A",
+         "parental_genotypes": "AO x BO",
+         "gametes": "A, O x B, O",
+         "offspring": [
+          "AB",
+          "AO",
+          "BO",
+          "OO"
+         ],
+         "image": "images/2017_q4a_cross_father_A.jpg"
+        },
+        {
+         "father_group": "B",
+         "parental_genotypes": "BO x BO",
+         "gametes": "B, O x B, O",
+         "offspring": [
+          "BB",
+          "BO",
+          "BO",
+          "OO"
+         ],
+         "image": "images/2017_q4a_cross_father_B.jpg"
+        },
+        {
+         "father_group": "O",
+         "parental_genotypes": "OO x BO",
+         "gametes": "O, O x B, O",
+         "offspring": [
+          "BO",
+          "OO",
+          "BO",
+          "OO"
+         ],
+         "image": "images/2017_q4a_cross_father_O.jpg",
+         "note": "Offspring computed; labels hard to read in the photo."
+        }
+       ],
+       "conclusion": "Father can be group A (AO), B (BO) or O (OO)."
+      }
+     },
+     {
+      "label": "b",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "Name two forms of adaptive communication in animals",
+        "answer": [
+         "Smell/chemical/pheromones",
+         "tactile",
+         "electrical signal",
+         "display"
+        ],
+        "note": "Book lists four; any two required."
+       },
+       {
+        "label": "ii",
+        "text": "State two reasons why organisms communicate with one another",
+        "answer": [
+         "For food",
+         "Mating/reproduction",
+         "Territorial defence",
+         "Danger/threats/predators",
+         "Tracking routes"
+        ],
+        "note": "Book lists five; any two required."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "section": "C (For Candidates in Nigeria)",
+    "parts": [
+     {
+      "label": "a",
+      "text": "Explain briefly the process of perceiving smell in humans",
+      "answer": "The chemical substances/odour carried in the air pass through the nasal cavity. The molecules dissolve in the moist membrane of the nasal cavity and sensory cells are stimulated. Impulses are formed and passed through the nerve endings to the olfactory nerves, which pass into the cerebrum of the brain. The brain interprets the impulses and the sensation of smell is produced/smell is perceived."
+     },
+     {
+      "label": "b",
+      "text": "State the adaptive features of the egg of a domestic fowl",
+      "answer": [
+       "Porous shell - for gaseous exchange/provides shelter/protects the embryo against mechanical damage/desiccation.",
+       "Shell membranes - allow gaseous exchange/for protection",
+       "Yolk - contains high level of proteins and fats/provides food for embryonic growth",
+       "Egg white/albumen - consists of water to absorb shock/protein/food",
+       "Air space - provides surface for gaseous exchange",
+       "Chalaza - holds the yolk/embryo in position"
+      ]
+     },
+     {
+      "label": "c",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "What is Autotrophs?",
+        "answer": "Organisms that do not rely on other organisms for food/they manufacture their own food from simple inorganic compounds. They may be chemosynthetic or photosynthetic."
+       },
+       {
+        "label": "ii",
+        "text": "Name two unicellular organisms that are autotrophs",
+        "answer": [
+         "Chlamydomonas",
+         "Euglena",
+         "blue-green algae/Anabaena",
+         "Nostoc/Oscillatoria",
+         "Chlorella/diatoms",
+         "Nitrosomonas",
+         "Nitrobacter"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "d",
+      "text": "State five functions of the World Health Organization",
+      "answer": [
+       "Provides grants for medical research",
+       "Improves public health/promotes environmental health",
+       "Prevents the spread of diseases/vaccination",
+       "Informs/creates awareness/educates the public of any research findings/outbreak of diseases",
+       "Keep world health statistics."
+      ]
+     },
+     {
+      "label": "e",
+      "text": "Name two examples each of plants and animals that live in a freshwater pond",
+      "answer": {
+       "Plants": [
+        "water arum",
+        "diatoms",
+        "ceratophyllum/hornwort",
+        "arrowhead/sedge",
+        "pistia",
+        "salvinia/utricularia/bladderwort",
+        "water fern",
+        "water lily",
+        "wolffia/duckweed"
+       ],
+       "Animals": [
+        "Cyclops",
+        "Daphnia/water flea",
+        "Hippopotamus",
+        "tadpoles",
+        "pond skaters",
+        "crocodile",
+        "water snake",
+        "water bugs",
+        "zooplanktons",
+        "mosquito larvae",
+        "scorpions",
+        "leeches",
+        "water snails",
+        "catfish/tilapia/fishes"
+       ]
+      }
+     },
+     {
+      "label": "f",
+      "text": "In the tabular structure, state five differences between the skin of a mammal and the epidermis of a leaf.",
+      "answer_table": {
+       "headers": [
+        "Skin of a mammal",
+        "Epidermis of a leaf"
+       ],
+       "rows": [
+        [
+         "Skin is made up of many layers/cells",
+         "Made up of a single layer of cells"
+        ],
+        [
+         "Presence of sweat gland",
+         "Absence of sweat gland"
+        ],
+        [
+         "Presence of sweat pore",
+         "Absence of sweat pore"
+        ],
+        [
+         "Presence of sebaceous gland",
+         "Absence of sebaceous gland"
+        ],
+        [
+         "Absence of cuticle",
+         "Presence of cuticle"
+        ]
+       ]
+      },
+      "note": "Left-column text partly obscured in the photo; reconstructed."
+     },
+     {
+      "label": "g",
+      "text": "A farmer has two plots of land; plots A and B. On plot A, the farmer planted several seeds of maize. On plot B, the farmer planted several seeds of maize and pepper in a small area. What type of competition would be observed on Plot A and B?",
+      "answer": {
+       "Plot A": "Intraspecific/intraspecies competition",
+       "Plot B": "Interspecific/interspecies competition"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "year": 2018,
+  "status": "complete",
+  "total_questions": 5,
+  "notes": [
+   "Question 5 (Section B theory) and the solutions to practical Q2 and Q4 are not in the photos.",
+   "Items with a 'review_flag' need a quick check against the book."
+  ],
+  "questions": [
+   {
+    "number": 1,
+    "section": "A",
+    "parts": [
+     {
+      "label": "a",
+      "text": "Explain briefly how the structure of each of the following cells relate to their functions:",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "Sperm cell",
+        "answer": [
+         "Acrosome at the tip of the head which contains lytic enzyme that aid penetration into the egg cell during fertilization.",
+         "Mitochondria contain respiratory enzymes/for respiration that provide energy for locomotion/movement.",
+         "Nucleus - contains haploid number of chromosome/genetic material/DNA",
+         "Long tail, for swimming movement."
+        ]
+       },
+       {
+        "label": "ii",
+        "text": "Palisade cell",
+        "answer": [
+         "Tightly packed cells with vast number of chloroplast to absorb sunlight."
+        ]
+       }
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Make a drawing, 8 cm long, of the front view of the human female reproductive system and label fully.",
+      "answer": "Diagram of the front view of the Human female reproductive system.",
+      "image": "images/2018_q1b_female_reproductive_system.jpg",
+      "image_labels": [
+       "Funnel of oviduct",
+       "Oviduct",
+       "Ovary",
+       "Uterus",
+       "Cervix",
+       "Vagina",
+       "Vulva"
+      ]
+     },
+     {
+      "label": "c",
+      "text": "State two differences between reproduction in mammals and in amphibians.",
+      "answer_table": {
+       "headers": [
+        "Mammals",
+        "Amphibians"
+       ],
+       "rows": [
+        [
+         "Does not involve laying of eggs (except the monotreme)",
+         "Involves laying of eggs"
+        ],
+        [
+         "Fertilization is internal",
+         "Fertilization is external"
+        ],
+        [
+         "Embryo develops in the uterus",
+         "Embryo develops in water"
+        ],
+        [
+         "Show parental care",
+         "Show no parental care"
+        ],
+        [
+         "Feeding of embryo from the mother",
+         "Feeding of embryo from yolk and albumen"
+        ],
+        [
+         "Does not involve metamorphosis",
+         "Involves metamorphosis"
+        ]
+       ]
+      }
+     },
+     {
+      "label": "d",
+      "text": "State two methods of birth control in humans.",
+      "answer": [
+       "Abstinence",
+       "Female condom/femidom",
+       "Pills/oral contraceptive",
+       "Injections/depo-proveral"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "section": "A",
+    "parts": [
+     {
+      "label": "a",
+      "text": "Name the gases involved in the photosynthesis of a plant.",
+      "answer": [
+       "Carbon dioxide",
+       "Oxygen"
+      ]
+     },
+     {
+      "label": "b",
+      "text": "State one role of each of the gases named in 2(a).",
+      "answer": {
+       "Carbon dioxide": "used to produce starch",
+       "Oxygen": "used by the plant for respiration"
+      }
+     },
+     {
+      "label": "c",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "What is variegated leaf?",
+        "answer": "A leaf in which chlorophyll is distributed in parches, e.g. ice plant, caladium and croton"
+       },
+       {
+        "label": "ii",
+        "text": "Which part of the variegated leaf would test positive when treated with iodine solution?",
+        "answer": "The green part containing chlorophyll"
+       },
+       {
+        "label": "iii",
+        "text": "State two reasons for the answer in 2(c)(ii).",
+        "answer": [
+         "Starch is formed only in the parts with chlorophyll",
+         "The white part (non-green parts) do not contain chlorophyll needed for the formation of starch"
+        ]
+       },
+       {
+        "label": "iv",
+        "text": "Name one mineral element required by plants for the formation of the part that would test positive in 2(c)(ii).",
+        "answer": [
+         "Magnesium",
+         "Iron"
+        ],
+        "note": "Book lists both Magnesium and Iron."
+       }
+      ]
+     },
+     {
+      "label": "d",
+      "text": "The table below indicates different methods by which organisms obtain food. Place the following organisms under the heading in the table below: Human, Mushroom, Venus flytrap, Waterleaf plant, Tapeworm, Elephant grass, Housefly, Lichen, Spirogyra, Rhizopus.",
+      "organisms": [
+       "Human",
+       "Mushroom",
+       "Venus flytrap",
+       "Waterleaf plant",
+       "Tapeworm",
+       "Elephant grass",
+       "Housefly",
+       "Lichen",
+       "Spirogyra",
+       "Rhizopus"
+      ],
+      "answer_table": {
+       "table_title": "Mode of Nutrition",
+       "answer": {
+        "Holozoic": [
+         "Human",
+         "Venus flytrap",
+         "Housefly"
+        ],
+        "Parasitic": [
+         "Tapeworm"
+        ],
+        "Symbiotic": [
+         "Lichen"
+        ],
+        "Saprophytic": [
+         "Mushroom",
+         "Rhizopus"
+        ],
+        "Autotrophic": [
+         "Waterleaf plant",
+         "Elephant grass",
+         "Spirogyra"
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "section": "A",
+    "parts": [
+     {
+      "label": "a",
+      "text": "Explain briefly the following terms",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "renewable natural resources;",
+        "answer": "Natural resources that can be renewed or replaced"
+       },
+       {
+        "label": "ii",
+        "text": "non-renewable natural resources",
+        "answer": "Natural resources that cannot be replaced/recovered once they have been used up."
+       }
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Give two example of each of;",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "renewable natural resources;",
+        "answer": [
+         "Plants",
+         "animals (wildlife)",
+         "water",
+         "air",
+         "soil"
+        ]
+       },
+       {
+        "label": "ii",
+        "text": "non-renewable natural resources",
+        "answer": [
+         "Petroleum",
+         "coal",
+         "tin",
+         "copper",
+         "uranium",
+         "natural gas"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "c",
+      "text": "State five ways of conserving forests.",
+      "answer": [
+       "Reforestation - planting of new trees in a place where the original trees have been cut down",
+       "Establishment of forest reserves",
+       "Prevention of bush fires",
+       "Education/public enlightenment campaign",
+       "Use of alternative source of fuel, such as cooking gas, kerosene and electricity for cooking and heating."
+      ]
+     },
+     {
+      "label": "d",
+      "text": "State four effects of adding animals manure to garden soil.",
+      "answer": [
+       "It binds light garden soil",
+       "It opens compact soil",
+       "It makes the soil to readily absorb and retain moisture",
+       "It adds nutrients to the soil/increase soil fertility",
+       "It balances the acid/base condition of the soil"
+      ]
+     },
+     {
+      "label": "e",
+      "text": "Give the possible genotypes in humans",
+      "answer_table": {
+       "headers": [
+        "Genotype",
+        "Meaning"
+       ],
+       "rows": [
+        [
+         "AA",
+         "Normal haemoglobin"
+        ],
+        [
+         "AS",
+         "Carrier"
+        ],
+        [
+         "SS",
+         "Sufferer/Sickler"
+        ],
+        [
+         "AA/AO",
+         "Blood group A"
+        ],
+        [
+         "BB/BO",
+         "Blood group B"
+        ],
+        [
+         "AB/AB",
+         "Blood group AB"
+        ],
+        [
+         "O/OO",
+         "Blood group O"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "section": "A",
+    "parts": [
+     {
+      "label": "a",
+      "text": "Explain briefly the following terms:",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "Gene",
+        "answer": "A section of DNA which codes for the formation of a protein controlling a particular trait of the organism"
+       },
+       {
+        "label": "ii",
+        "text": "Hybrid",
+        "answer": "Offspring/progeny produced from a cross between two parents with contrasting characters"
+       },
+       {
+        "label": "iii",
+        "text": "Trait",
+        "answer": "Characteristic of an organism controlled by pairs of genes"
+       }
+      ]
+     },
+     {
+      "label": "b",
+      "text": "Two heterozygous yellow flowers are crossed. Using a genetic diagram, state the phenotypic and genotypic ratios of the first filial generation.",
+      "answer": {
+       "parents": "Yy x Yy",
+       "gametes_parent_1": [
+        "Y",
+        "y"
+       ],
+       "gametes_parent_2": [
+        "Y",
+        "y"
+       ],
+       "f1_genotypes": [
+        "YY",
+        "Yy",
+        "Yy",
+        "yy"
+       ],
+       "phenotypic_ratio": "3:1",
+       "genotypic_ratio": "1:2:1"
+      },
+      "image": "images/2018_q4b_yy_cross_gametes.jpg"
+     },
+     {
+      "label": "c",
+      "text": "State four transmittable characters in plants",
+      "answer": [
+       "flower colour",
+       "seed colour",
+       "seed shape",
+       "pod shape",
+       "pod colour",
+       "stem length",
+       "leaf size",
+       "flower position"
+      ],
+      "note": "Book lists eight; any four required."
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "section": "C (For Candidates in Nigeria)",
+    "parts": [
+     {
+      "label": "a",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "Explain briefly chemosynthesis as a mode of nutrition",
+        "answer": "Chemosynthesis is the process by which some organisms make their own food from inorganic raw materials, using energy released from inorganic reactions which they bring about."
+       },
+       {
+        "label": "ii",
+        "text": "Give two examples of organisms that carry out chemosynthesis",
+        "answer": [
+         "Nitrosomonas",
+         "Nitrobacter",
+         "sulphur bacteria",
+         "iron bacteria",
+         "nitrococcus"
+        ],
+        "note": "Photo also shows the word 'fungi' in this list - please check the book."
+       }
+      ]
+     },
+     {
+      "label": "b",
+      "text": "List three gases in the atmosphere with their percentage composition.",
+      "answer_table": {
+       "headers": [
+        "Gases in the atmosphere",
+        "Percentage composition"
+       ],
+       "rows": [
+        [
+         "Nitrogen",
+         "78% - 79%"
+        ],
+        [
+         "Oxygen",
+         "21%"
+        ],
+        [
+         "Carbon dioxide",
+         "0.03%"
+        ]
+       ]
+      }
+     },
+     {
+      "label": "c",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "State four characteristics of a salt marsh habitat",
+        "answer": [
+         "The land is low-lying and forms a belt along coastline of big rivers with many creeks and lagoons.",
+         "Rainfall is heavy and frequent. The mean annual rainfall may sometimes be above 200 (unit unclear in photo).",
+         "The soil is always wet with some parts permanently water logged.",
+         "They are flooded periodically by salt water from the sea making them saline or salty.",
+         "Climate is hot with high relative humidity throughout the year."
+        ],
+        "note": "Book lists five; any four required."
+       },
+       {
+        "label": "ii",
+        "text": "Explain briefly how plants are modified for anchorage in a salt marsh habitat.",
+        "answer": [
+         "Development of stilt root for firm anchorage to the soil to prevent being washed away by tidal floods.",
+         "Some develop extensive fibrous roots for firm anchorage e.g. raphia palm and coconut palms."
+        ]
+       }
+      ]
+     },
+     {
+      "label": "d",
+      "text": "",
+      "subparts": [
+       {
+        "label": "i",
+        "text": "List four bacterial diseases associated with poor food hygiene",
+        "answer": [
+         "Cholera",
+         "typhoid fever",
+         "tuberculosis",
+         "dysentery"
+        ]
+       },
+       {
+        "label": "ii",
+        "text": "State three effects of poor food hygiene",
+        "answer": [
+         "Damage to food items",
+         "Contamination of food",
+         "Food spoilage",
+         "It encourages houseflies which spread intestinal disease",
+         "Worm infestation"
+        ],
+        "note": "Book lists five; any three required."
+       }
+      ]
+     },
+     {
+      "label": "e",
+      "text": "A person was involved in a car accident and became unconscious due to excessive blood loss. Explain briefly how the blood lost could be restored.",
+      "answer": "The patient's blood could be restored through blood transfusion. However, before the transfusion it is important to test the compatibility of the donor's and recipient's blood to prevent clumping or agglutination of the red blood cells in the blood vessel of the recipient should the antibodies react with the antigens."
+     },
+     {
+      "label": "f",
+      "text": "State three differences between tillage and bush burning as farming practices.",
+      "answer_table": {
+       "headers": [
+        "Tillage",
+        "Bush burning"
+       ],
+       "rows": [
+        [
+         "It helps to loosen the soil",
+         "Does not loosen the soil"
+        ],
+        [
+         "It changes the structure and texture of the soil",
+         "It does not affect the structure and texture of the soil"
+        ],
+        [
+         "It exposes soil organisms",
+         "Does not expose soil organisms"
+        ],
+        [
+         "Does not consume/burn humus",
+         "It consumes/burns humus, causing loss of soil fertility"
+        ],
+        [
+         "Does not destroy useful organisms in the soil",
+         "Destroys useful organisms in the soil"
+        ]
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "year": 2020,
+  "status": "partial",
+  "total_questions": 5,
+  "notes": [
+   "Theory Q5 (and any Part II questions) and Practical Q3 are not in the photos."
+  ],
+  "questions": [
+   {
+    "number": 1,
+    "section": "Section B",
+    "part": "I",
+    "topic": "Human ear",
+    "intro": null,
+    "image": null,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Explain briefly how the human ear carries out its function of balancing.",
+      "answer": "Balancing is the process by which the brain detects the position of the head in order to coordinate the muscles to keep the body upright. Head movement in any direction affects the fluid (endolymph) in the three semi-circular canals, which are at right angles to each other. The movement triggers the sensory/hair cells in the ampulla to build up impulses which travel through the auditory nerve to the brain. The brain then interprets the impulses and relays them to the muscles of the body for balancing."
+     },
+     {
+      "label": "(b)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "Make a drawing 8cm - 10cm long of the structure of the human ear and label fully.",
+        "answer": "Diagram of the human ear; labels include pinna, auditory meatus, ear drum, auditory ossicles (malleus/hammer, incus/anvil, stapes/stirrup), oval window (fenestra ovalis), round window (fenestra rotunda), eustachian tube, three semicircular canals, utriculus, saccule, ampulla, ductus, endolymphatic duct, auditory nerves, cochlea, endolymph, perilymph.",
+        "answer_image": "images/2020_th_q1b_ear_answer.png"
+       },
+       {
+        "label": "(ii)",
+        "question": "Describe briefly the structure of the middle ear in human.",
+        "answer": "The middle ear is an oval and air filled cavity which connects the ear drum to the oval window (fenestra ovalis). It contains three small bones, namely, hammer (malleus), anvil (incus) and stapes (stirrup). The three bones are collectively known as ossicles, which amplify sound. The malleus is attached to the tympanic membrane or ear drum. Each of these bones has direct contact with the one next to it. The round window (fenestra rotunda) connects the middle ear to the inner ear. The eustachian tube is found at the base of the middle ear and links the ear to the back of the throat or pharynx. It helps to equalise the air pressure on both sides of the ear drum."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "section": "Section B",
+    "part": "I",
+    "topic": "Deficiency diseases and food tests",
+    "intro": null,
+    "image": null,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "What is a deficiency disease?",
+        "answer": "A deficiency disease is a disease caused by lack of, or insufficient or inadequate supply of, a specific vitamin or other nutrients or food substances."
+       },
+       {
+        "label": "(ii)",
+        "question": "Complete the table below by naming five nutrient deficiency diseases in humans and stating one remedy each for the disease.",
+        "answer": [
+         {
+          "disease": "Cretinism/stunted growth",
+          "remedy": "Consumption of food rich in iodine, e.g. sea food"
+         },
+         {
+          "disease": "Goitre",
+          "remedy": "Intake of iodized salt/sea food"
+         },
+         {
+          "disease": "Beri-beri",
+          "remedy": "Intake of food rich in vitamin B"
+         },
+         {
+          "disease": "Anaemia",
+          "remedy": "Consumption of food rich in iron"
+         },
+         {
+          "disease": "Marasmus",
+          "remedy": "Intake of protein and carbohydrate foods"
+         },
+         {
+          "disease": "Rickets",
+          "remedy": "Eating food rich in calcium/phosphorus/vitamin D"
+         },
+         {
+          "disease": "Kwashiorkor",
+          "remedy": "Giving infants food rich in protein"
+         },
+         {
+          "disease": "Pellagra",
+          "remedy": "Fortifying diet with niacin/vitamin K"
+         },
+         {
+          "disease": "Night blindness",
+          "remedy": "Consumption of food rich in vitamin A"
+         },
+         {
+          "disease": "Scurvy",
+          "remedy": "Intake of foods/fruits rich in vitamin C"
+         }
+        ],
+        "marking_note": "Any five."
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "Outline a chemical test for:",
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "starch in a tuber of yam",
+        "answer": "The yam tuber is peeled and sliced. A few drops of iodine solution is added to the sliced yam. Colour change to blue-black indicates the presence of starch."
+       },
+       {
+        "label": "(ii)",
+        "question": "glucose in orange fruit",
+        "answer": "The orange fruit is cut and its juice is extracted into a beaker or test tube. A few drops of Benedict's solution (or Fehling's Solutions A and B) are added to an equal volume of orange juice. Apply heat gently. A red/orange/brick-red precipitate shows the presence of glucose."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "section": "Section B",
+    "part": "I",
+    "topic": "Diseases, vectors and food preservation",
+    "intro": null,
+    "image": null,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Complete the table below (Disease, Causative organism, Vector, Control). The book gives Cholera, Trypanosome, Female Anopheles mosquito and Ringworm/None as the clues.",
+      "answer": [
+       {
+        "disease": "Cholera",
+        "causative_organism": "Vibrio cholerae",
+        "vector": "Housefly/Cockroach",
+        "control": "Good sanitation/good personal hygiene/inoculation/vaccination"
+       },
+       {
+        "disease": "Trypanosomiasis/sleeping sickness",
+        "causative_organism": "Trypanosome (given)",
+        "vector": "Tsetsefly/Glossina",
+        "control": "Destroying habitat of vector/clearing the vegetation/killing the vector/eradicate flies"
+       },
+       {
+        "disease": "Malaria",
+        "causative_organism": "Plasmodium sp.",
+        "vector": "Female Anopheles mosquito (given)",
+        "control": "Proper sanitation/use of recommended insecticides/fumigation/clearing of bushes/drainage of breeding sites/sleeping under nets"
+       },
+       {
+        "disease": "Ringworm",
+        "causative_organism": "Tinea sp./fungi/microsporium",
+        "vector": "None (given)",
+        "control": "Good personal hygiene; avoid contact with infected persons/materials/use of drugs/griseofulvin"
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "Explain briefly the biological basis of preventing foods using each of the following methods:",
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "salting",
+        "answer": "Salt removes water or moisture from food by osmosis. This prevents micro-organisms from growing on food by dehydrating and killing them."
+       },
+       {
+        "label": "(ii)",
+        "question": "irradiation",
+        "answer": "This involves the exposure of food to high energy radiation (gamma rays/X-rays) to destroy the micro-organisms in food and prevents the entry of new ones. This allows long storage periods."
+       },
+       {
+        "label": "(iii)",
+        "question": "smoking",
+        "answer": "Smoking reduces the water content of food, creating unfavourable conditions for microbial growth and survival. Smoke contains poisonous chemicals (phenols and carbon) which kill microbes on the surface of food."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "section": "Section B",
+    "part": "I",
+    "topic": "Genetics and vertebrate classes",
+    "intro": null,
+    "image": null,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Explain briefly",
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "independent assortment of genes",
+        "answer": "Independent assortment of genes is the random selection of genes during meiosis to produce gametes, where only one of a pair of genes is found in any one gamete. In dihybrid inheritance in any one heterozygote, the pairs of alleles are found on different pairs of chromosomes. Only four types of gametes are produced in approximately equal numbers."
+       },
+       {
+        "label": "(ii)",
+        "question": "the reason blood group O in humans can only exist in homozygous form while blood groups A and B can exist both in homozygous and heterozygous forms.",
+        "answer": "Blood grouping in humans is determined by three alternative genes/alleles (A, B and O). A person can only have two alleles of the genes on a pair of homologous chromosomes. Genes A and B are dominant/co-dominant; gene O is recessive to both A and B. Hence it is possible to have blood group A as AA (homozygous) or AO (heterozygous), and blood group B as BB or BO. Blood group O can only exist genotypically as OO, since it lacks antigen A or B; it can only exist in the homozygous form (recessive state).",
+        "note": "Transcribed from a partly blurred photo."
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "Complete the table below by naming the classes of vertebrates in their evolutionary trend and giving one example each of the classes.",
+      "answer": [
+       {
+        "class": "Pisces/Osteichthyes/Chondrichthyes",
+        "examples": [
+         "Tilapia",
+         "Tuna",
+         "Salmon",
+         "Shark",
+         "Dogfish",
+         "Catfish",
+         "Skate",
+         "Ray"
+        ]
+       },
+       {
+        "class": "Amphibia",
+        "examples": [
+         "Frog",
+         "Toad",
+         "Newt",
+         "Salamander"
+        ]
+       },
+       {
+        "class": "Reptilia",
+        "examples": [
+         "Snake",
+         "Lizard",
+         "Turtle",
+         "Tortoise",
+         "Crocodile",
+         "Wall gecko"
+        ]
+       },
+       {
+        "class": "Aves",
+        "examples": [
+         "Domestic fowl",
+         "Eagle",
+         "Vulture",
+         "Pigeon",
+         "Dove",
+         "Parrot",
+         "Hawk"
+        ]
+       },
+       {
+        "class": "Mammalia",
+        "examples": [
+         "Human",
+         "Monkey",
+         "Goat",
+         "Cattle",
+         "Rat",
+         "Dog",
+         "Rabbit",
+         "Cat"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "section": "Section B",
+    "part": "III",
+    "topic": "Reproduction, ecology and germination",
+    "intro": null,
+    "image": null,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Explain briefly the following types of fertilization in animals:",
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "external fertilization;",
+        "answer": "This involves the release of eggs by the female to the outside where the male sheds its sperms on them for fertilization outside the body of the female."
+       },
+       {
+        "label": "(ii)",
+        "question": "internal fertilization.",
+        "answer": "This involves the release of eggs by the female internally and the discharge of sperms by the male inside the female where fertilization occurs."
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "Name two groups of animals each that exhibit the following types of fertilization in 6(a):",
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "external fertilization;",
+        "answer": [
+         "Fish/Pisces",
+         "Amphibians"
+        ]
+       },
+       {
+        "label": "(ii)",
+        "question": "internal fertilization.",
+        "answer": [
+         "Reptiles",
+         "Birds/Aves",
+         "Mammals"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "If the placenta in a pregnant woman is detached from the uterine wall, give three effects this would have on the foetus.",
+        "answer": [
+         "Stoppage of exchange of dissolved food substances/oxygen/antibodies between the foetus and its mother",
+         "Removal of metabolic wastes will cease",
+         "No more production of hormone/progesterone",
+         "Might lead to the death of foetus/miscarriage/abortion/stillbirth"
+        ]
+       },
+       {
+        "label": "(ii)",
+        "question": "Name three other features present in the uterus of a pregnant woman that are useful for the development of the foetus.",
+        "answer": [
+         "Chorion",
+         "Umbilical cord",
+         "Allantois",
+         "Amnion",
+         "Amniotic fluid"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(d)",
+      "question": "Explain briefly how the activities of organisms bring dynamic equilibrium in the habitat.",
+      "answer": "Nature does not encourage any population to exceed the carrying capacity of the habitat. Living organisms play an important role in the regulation of the abundance of organisms in the habitat. Interactions among various populations in the habitat lead to competition which may result in the elimination of one species or its restriction to a non-competitive position. Plants sometimes compete by producing toxic chemicals that inhibit neighbouring plants. There also exists a predator-prey relationship between animals which brings about biological equilibrium. The abiotic factors of the habitat also constitute environmental resistance which controls the population of organisms. The resultant effect of the various factors is that at a point, the population size of living organisms tends towards a dynamic equilibrium referred to as balance in nature."
+     },
+     {
+      "label": "(e)",
+      "question": "State four problems that organisms in the intertidal zone of a marine habitat could encounter.",
+      "answer": [
+       "Fluctuation of water temperature",
+       "Tendency of being flushed or carried away by waves",
+       "Oxygen deficiency",
+       "Desiccation/drying up",
+       "Exposure to air",
+       "Low light intensity for producers",
+       "Changes in osmotic balance",
+       "Reduced visibility in animals"
+      ],
+      "marking_note": "Any four."
+     },
+     {
+      "label": "(f)",
+      "question": "Explain briefly the reason the following factors are necessary for germination:",
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "moisture",
+        "answer": "A seed absorbs moisture and swells up, making the testa more permeable to oxygen and carbon dioxide. Swelling of the seed helps to rupture the testa before germination starts. The absorbed moisture activates the enzymes for metabolism leading to germination."
+       },
+       {
+        "label": "(ii)",
+        "question": "viable seed",
+        "answer": "A viable seed has a living or healthy embryo, with intact and healthy cotyledon(s) or endosperm."
+       }
+      ]
+     },
+     {
+      "label": "(g)",
+      "question": "Explain briefly the reason light energy is considered a limiting factor in the production of food by autotrophs.",
+      "answer": "The sun is the source of light energy. Light is an important factor for the process of photosynthesis by autotrophs, which manufacture food. At optimum temperature, an increase in light intensity leads to an increase in the rate of photosynthesis, but this is only up to a point beyond which any further increase in light intensity would have little or no effect."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "year": 2021,
+  "status": "complete",
+  "total_questions": 6,
+  "notes": [],
+  "questions": [
+   {
+    "number": 1,
+    "section": "Section B",
+    "part": "I",
+    "topic": "Blood",
+    "intro": "A sample of human blood was put in a test tube and allowed to spin in a centrifuge. The components of the blood sample were clearly separated.",
+    "image": null,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "List the four main components of blood that would be in the test tube.",
+      "answer": [
+       "Red blood cells / erythrocytes",
+       "White blood cells / leucocytes",
+       "Platelets / thrombocytes",
+       "Blood plasma"
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "Name the component of the blood that:",
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "would form the top layer in the test tube;",
+        "answer": [
+         "Blood plasma"
+        ]
+       },
+       {
+        "label": "(ii)",
+        "question": "destroys pathogen;",
+        "answer": [
+         "White blood cells / leucocytes"
+        ]
+       },
+       {
+        "label": "(iii)",
+        "question": "is biconcave in shape;",
+        "answer": [
+         "Red blood cells / erythrocytes"
+        ]
+       },
+       {
+        "label": "(iv)",
+        "question": "would be relatively low in a haemophilic condition;",
+        "answer": [
+         "Platelets / thrombocytes"
+        ]
+       },
+       {
+        "label": "(v)",
+        "question": "is produced in the bone marrow;",
+        "answer": [
+         "Platelets / thrombocytes",
+         "White blood cells / leucocytes",
+         "Red blood cells / erythrocytes"
+        ]
+       },
+       {
+        "label": "(vi)",
+        "question": "is a thrombocyte;",
+        "answer": [
+         "Platelets"
+        ]
+       },
+       {
+        "label": "(vii)",
+        "question": "is nucleated.",
+        "answer": [
+         "White blood cells / leucocytes"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": "Mention three chemical substances transported by the blood component named in 1(b)(i).",
+      "answer": [
+       "Hormones (thyroxine / adrenaline / insulin / progesterone) / blood plasma",
+       "Digested food substances / nutrients / glucose / amino acids",
+       "Antibodies / antigens",
+       "Oxygen / carbon(IV) oxide / dissolved gases",
+       "Toxins",
+       "Mineral salts / salt / magnesium / copper / zinc / potassium",
+       "Urea / uric acid",
+       "Water",
+       "Vitamins"
+      ],
+      "marking_note": "Any three of the listed acceptable answers."
+     },
+     {
+      "label": "(d)",
+      "question": "List four diseases associated with blood.",
+      "answer": [
+       "Sickle cell anaemia",
+       "Anaemia",
+       "Hepatitis",
+       "Leukaemia / blood cancer",
+       "Haemophilia",
+       "AIDS",
+       "Malaria"
+      ],
+      "marking_note": "Any four."
+     },
+     {
+      "label": "(e)",
+      "question": "Explain briefly why a disease of the blood could be dangerous.",
+      "answer": "The blood is a medium of transportation in the body. It makes contact with major organs of the body and makes it easy for a disease to be transmitted. Blood disease could attack any component of blood and threatens life."
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "section": "Section B",
+    "part": "I",
+    "topic": "Dentition, photosynthesis",
+    "intro": null,
+    "image": null,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "What is dentition in animals?",
+      "answer": "Dentition is the type/shapes, number and arrangement of teeth in the mouth/jaws of animals."
+     },
+     {
+      "label": "(b)",
+      "question": "Describe briefly the generalised structure of a tooth in animals.",
+      "answer": "The tooth is made up of the crown, neck and root. The crown is the visible part of the tooth. It is covered by the hardest substance called enamel. The neck of the tooth is surrounded by the gum while the root is embedded in the jawbone. Beneath the enamel is the hard dentine which forms the bulk of the tooth. The pulp cavity contains blood capillaries and sensory ending of nerves. The cement or periodontal membrane covers the root of the tooth in the jawbone."
+     },
+     {
+      "label": "(c)",
+      "question": "List three food substances that plants manufacture from glucose.",
+      "answer": [
+       "Sucrose/maltose",
+       "Starch",
+       "Cellulose",
+       "Oil",
+       "Proteins"
+      ],
+      "marking_note": "Any three."
+     },
+     {
+      "label": "(d)",
+      "question": "Make a diagram, 6cm to 8cm long of an experimental set-up to show that oxygen is produced during photosynthesis.",
+      "answer": "See diagram: inverted test tube over an inverted filter funnel, placed over water plant/pond weed (Elodea) in a beaker of water rich in CO2/pond water, in sunlight; bubbles of gas (oxygen) collect in the inverted test tube.",
+      "answer_image": "images/2021_th_q2d_oxygen_experiment_answer.png"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "section": "Section B",
+    "part": "I",
+    "topic": "Decomposers and refuse dump",
+    "intro": null,
+    "image": null,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Complete the table below by placing each of the following organisms under the appropriate heading: Algae, Bacteria, Dog, Water lettuce, Tadpole, Cat, Lemna, Waterleaf, Mucor, Mushroom.",
+      "answer": {
+       "Decomposer": [
+        "Mucor",
+        "Bacteria",
+        "Mushroom"
+       ],
+       "Producer": [
+        "Algae",
+        "Waterleaf",
+        "Water lettuce",
+        "Lemna"
+       ],
+       "Consumer": [
+        "Dog",
+        "Cat",
+        "Tadpole"
+       ]
+      }
+     },
+     {
+      "label": "(b)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "Name four products of decomposition.",
+        "answer": [
+         "Humus",
+         "Heat/energy",
+         "Carbon(IV)oxide",
+         "Hydrogen sulphide",
+         "Mineral salt/plant nutrients",
+         "Methane",
+         "Ammonia",
+         "Water vapour/water"
+        ],
+        "marking_note": "Any four."
+       },
+       {
+        "label": "(ii)",
+        "question": "Mention three roles of decomposers on a refuse dump.",
+        "answer": [
+         "They feed on dead/decaying organisms on a refuse dump",
+         "They reduce the bulky nature of the debris/dump",
+         "They facilitate the recycling of nutrients in the ecosystem",
+         "They form a link in a food chain",
+         "They form a link between biotic and abiotic factor in an ecosystem",
+         "They release inorganic components from organic materials"
+        ],
+        "marking_note": "Any three."
+       }
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": "List three materials found in a refuse dump which would not be affected by the action of decomposers.",
+      "answer": [
+       "Rubber/tyres",
+       "Stones",
+       "Plastics",
+       "Glass/bottles",
+       "Ceramics",
+       "Nylon/polythene",
+       "Metals/irons/tin/zinc/aluminium"
+      ],
+      "marking_note": "Any three."
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "section": "Section B",
+    "part": "I",
+    "topic": "Conservation of wildlife and natural resources",
+    "intro": null,
+    "image": null,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Complete the table by naming five wildlife animals in West Africa and one body part each that makes them endangered because of the activities of humans.",
+      "answer": [
+       {
+        "animal": "Lion",
+        "body_part": "Canine tooth/teeth/skin/mane/fur/claws/bones"
+       },
+       {
+        "animal": "Peacock",
+        "body_part": "Feather"
+       },
+       {
+        "animal": "Crocodile",
+        "body_part": "Skin/flesh/meat/teeth"
+       },
+       {
+        "animal": "Zebra",
+        "body_part": "Skin/flesh"
+       },
+       {
+        "animal": "Elephant",
+        "body_part": "Tusk/flesh"
+       },
+       {
+        "animal": "Rhinoceros",
+        "body_part": "Horn/flesh"
+       },
+       {
+        "animal": "Tiger",
+        "body_part": "Skin/teeth"
+       },
+       {
+        "animal": "Parrot",
+        "body_part": "Red feather"
+       },
+       {
+        "animal": "Snake",
+        "body_part": "Skin/flesh"
+       },
+       {
+        "animal": "Pangolin",
+        "body_part": "Skin"
+       }
+      ],
+      "marking_note": "Any five (the book spells 'Pangolene')."
+     },
+     {
+      "label": "(b)",
+      "question": "State three effects each of the following factors on the conservation of natural resources:",
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "Poor economy of a nation;",
+        "answer": [
+         "It leads to lack of funding in creating awareness/educating people on the importance of conservation",
+         "It leads to inability to execute or enforce conservation strategies",
+         "It leads to poor implementation/enforcement of policies/laws",
+         "It leads to inability to set up forest/game reserves",
+         "It leads to inability to employ guards",
+         "It affects the feeding of animal species in game reserves",
+         "It affects the maintenance/acquisition of enough land for game reserves",
+         "It affects the habitat of species"
+        ]
+       },
+       {
+        "label": "(ii)",
+        "question": "Poaching.",
+        "answer": [
+         "It leads to the death of endangered species",
+         "It leads to reduced population/extinction of species",
+         "It affects tourism/economy of a nation",
+         "It disrupts the natural food chain",
+         "It leads to spread of diseases from wildlife animals to humans"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": "State four roles played by the Government in conservation of natural resources.",
+      "answer": [
+       "Enactment and enforcement of conservation laws",
+       "Formulating policies against poaching/overgrazing/over fishing",
+       "Formulating policies for tree planting campaign/protecting soil from erosion",
+       "Creating ranches to avoid overgrazing",
+       "Training officials to guard game reserves/fish ponds",
+       "Educating the general public on conservation of resources",
+       "Setting up surveillance equipment for security officers in game reserves",
+       "Setting up forests/game reserves/fish ponds"
+      ],
+      "marking_note": "Any four."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "section": "Section B",
+    "part": "II (heading not visible in photo; inferred)",
+    "topic": "DNA, genetics, biofuel, species extinction",
+    "intro": "The diagram below is an illustration of part of a DNA molecule. Study it and answer questions 5(a) and 5(b).",
+    "image": "images/2021_th_q5_dna_molecule.png",
+    "solution_available": false,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Name the component which each of the following symbols represents.",
+      "symbols_image": "images/2021_th_q5a_symbols.png",
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "circle symbol"
+       },
+       {
+        "label": "(ii)",
+        "question": "pentagon-arrow symbol"
+       },
+       {
+        "label": "(iii)",
+        "question": "rectangle symbol"
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "Name the bond between two of the symbols in 5(a)(iii) as represented in the diagram."
+       },
+       {
+        "label": "(ii)",
+        "question": "Name the enzyme that breaks the bond named in 5(b)(i) during DNA replication."
+       }
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": "What is magnification as used in biological drawing?"
+     },
+     {
+      "label": "(d)",
+      "question": "Name the membrane covering each of the following organs in humans: (i) brain (ii) heart (iii) lung (iv) kidney."
+     },
+     {
+      "label": "(e)",
+      "question": "Distinguish between test cross and back cross as used in genetics.",
+      "note": "Printed as 'black cross' in the book."
+     },
+     {
+      "label": "(f)",
+      "question": "What is generation time as used in bacterial culture?"
+     },
+     {
+      "label": "(g)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "What is biofuel?"
+       },
+       {
+        "label": "(ii)",
+        "question": "Name two types of biofuel."
+       }
+      ]
+     },
+     {
+      "label": "(h)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "Give four causes of species extinction."
+       },
+       {
+        "label": "(ii)",
+        "question": "State five ways by which species extinction can be reduced."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "section": "Section B",
+    "part": "III",
+    "topic": "Nutrient cycles, irritability, animal behaviour",
+    "intro": null,
+    "image": null,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Complete the table below by naming the nutrient cycle that involve each of the given processes and give three other processes involved in the named nutrient cycle.",
+      "answer": [
+       {
+        "process": "Combustion",
+        "nutrient_cycle": "Carbon cycle",
+        "other_processes": [
+         "Photosynthesis",
+         "Decomposition/decay",
+         "Respiration",
+         "Fossilization",
+         "Burning",
+         "Volcanic eruption"
+        ]
+       },
+       {
+        "process": "Precipitation",
+        "nutrient_cycle": "Water cycle",
+        "other_processes": [
+         "Condensation/clouds gathering",
+         "Evaporation",
+         "Perspiration",
+         "Transpiration"
+        ]
+       },
+       {
+        "process": "Lightning",
+        "nutrient_cycle": "Nitrogen cycle",
+        "other_processes": [
+         "Denitrification",
+         "Nitrification",
+         "Decay/decomposition",
+         "Ammonification",
+         "Putrefaction"
+        ]
+       }
+      ],
+      "marking_note": "Give any three other processes per cycle."
+     },
+     {
+      "label": "(b)",
+      "question": null,
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "What is irritability?",
+        "answer": "This is the response to changes in stimulus/stimuli in the environment."
+       },
+       {
+        "label": "(ii)",
+        "question": "Complete the table below by stating the type of response elicited by each of the given actions.",
+        "answer": [
+         {
+          "action": "Euglena moving towards source of light",
+          "type_of_response": "Positive phototaxism/phototactic"
+         },
+         {
+          "action": "Opening and closing of mimosa plant leaves",
+          "type_of_response": "Nastic movement/Nastism/Nastic"
+         },
+         {
+          "action": "Mosquitoes avoiding repellants",
+          "type_of_response": "Negative chemotaxism/chemotactic"
+         },
+         {
+          "action": "Earthworm moving away from light",
+          "type_of_response": "Negative phototaxism/phototactic"
+         },
+         {
+          "action": "Sperm cell moving towards chemical substances of an ovum",
+          "type_of_response": "Positive chemotaxism/chemotactic"
+         },
+         {
+          "action": "Four o'Clock plant opening at 4:00pm",
+          "type_of_response": "Nastic movement/Nastism"
+         },
+         {
+          "action": "Shoot of bean seedling growing towards sunlight",
+          "type_of_response": "Positive phototropism/phototropic"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": "Name three animals each that exhibit:",
+      "sub": [
+       {
+        "label": "(i)",
+        "question": "territoriality;",
+        "answer": [
+         "Male fish/Tilapia",
+         "Male Agama Lizard/Crocodiles",
+         "Birds",
+         "Man/dogs/monkeys/hippopotamus/apes/wolves/antelopes/baboons/lions"
+        ]
+       },
+       {
+        "label": "(ii)",
+        "question": "seasonal migration;",
+        "answer": [
+         "Catfish/mudfish",
+         "Swallow",
+         "Salmon",
+         "Desert locust",
+         "Wildebeest",
+         "White egret",
+         "White stock bird",
+         "Quelea",
+         "Eel"
+        ]
+       },
+       {
+        "label": "(iii)",
+        "question": "display.",
+        "answer": [
+         "Humans",
+         "Ostrich",
+         "Peacock",
+         "Domestic fowl",
+         "Pigeon",
+         "Turkey",
+         "Dove",
+         "Penguins",
+         "Lizard"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "year": 2022,
+  "status": "partial",
+  "total_questions": 2,
+  "instruction": "Only the tail of the 2022 marking solutions was photographed (end of Q4 and Q5). Question wording is inferred from the answers.",
+  "questions": [
+   {
+    "number": 4,
+    "parts": [
+     {
+      "label": "(d)",
+      "question_inferred": true,
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Define blood transfusion.",
+        "answer": "The act of administering blood, from a healthy donor to a patient/recipient that needs/requires it."
+       },
+       {
+        "label": "ii",
+        "question": "Define antigen.",
+        "answer": "A substance/protein found on the surface of the red blood cells, that could stimulate or trigger the production of antibodies in the body/blood plasma."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "parts": [
+     {
+      "label": "(a)",
+      "question_inferred": true,
+      "question": "Differences and similarities between the alimentary canals of earthworm and cockroach.",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Differences",
+        "table": {
+         "columns": [
+          "Earthworm",
+          "Cockroach"
+         ],
+         "answer_rows": [
+          [
+           "Alimentary canal not divided/simple",
+           "Alimentary canal divided into foregut, midgut and hindgut/developed"
+          ],
+          [
+           "No malpighian tubules attached",
+           "Malpighian tubules attached"
+          ],
+          [
+           "Simple/sucking mouth parts",
+           "Elaborate/biting/chewing mouthparts"
+          ],
+          [
+           "Absence of mesenteric caecum",
+           "Presence of mesenteric caecum"
+          ]
+         ]
+        }
+       },
+       {
+        "label": "ii",
+        "question": "Similarities",
+        "answer": [
+         "Both have mouth",
+         "Both have oesophagus",
+         "Both have crop",
+         "Both have small intestine",
+         "Both have anus"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question_inferred": true,
+      "question": "Water cycle / water in living things.",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Name the substance cycled.",
+        "answer": "Water"
+       },
+       {
+        "label": "ii",
+        "question": "Ways in which water enters and leaves living things.",
+        "answer": [
+         "Plants and animals produce water as a by-product of respiration",
+         "Plants absorb water; animals drink water for body metabolism",
+         "Plants give off water through transpiration",
+         "Animals give off water by perspiration/sweating/urinating/excretion"
+        ]
+       },
+       {
+        "label": "iii",
+        "question": "Name the processes X, Y and Z (water cycle diagram, not photographed).",
+        "answer": {
+         "X": "Condensation",
+         "Y": "Evaporation",
+         "Z": "Evaporation"
+        }
+       }
+      ]
+     },
+     {
+      "label": "(c)",
+      "question_inferred": true,
+      "question": "Name organs associated with excretion in humans and three diseases that affect each organ.",
+      "table": {
+       "columns": [
+        "Organ associated with excretion in humans",
+        "Three diseases each that affect the organ"
+       ],
+       "answer_rows": [
+        [
+         "Kidneys",
+         "Nephritis; kidney stones; diuresis; kidney cancer; polycystic kidney disease; diabetes insipidus"
+        ],
+        [
+         "Liver",
+         "Cirrhosis; hepatitis; jaundice; dropsy; gall stones; diabetes mellitus; cancer"
+        ],
+        [
+         "Skin",
+         "Scabies; ringworm; acne; eczema; boil; leprosy; cancer; dermatitis"
+        ],
+        [
+         "Lungs",
+         "Bronchitis; cancer; asthma; tuberculosis; pulmonary fibrosis"
+        ]
+       ]
+      }
+     },
+     {
+      "label": "(d)",
+      "question_inferred": true,
+      "question": "Decay",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Define decay.",
+        "answer": "The breakdown of complex organic matter into small/simple compounds so that their nutrient can be absorbed."
+       },
+       {
+        "label": "ii",
+        "question": "Name organisms responsible for decay.",
+        "answer": [
+         "Bacteria",
+         "Fungi",
+         "Saprophytes",
+         "Detritivores/decomposers"
+        ]
+       },
+       {
+        "label": "iii",
+        "question": "Factors affecting decay.",
+        "answer": [
+         "Temperature/heat/warmth",
+         "Amount of oxygen",
+         "Amount of water",
+         "Osmotic pressure"
+        ]
+       },
+       {
+        "label": "iv",
+        "question": "Name elements recycled by decay.",
+        "answer": [
+         "Carbon",
+         "Nitrogen"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(e)",
+      "question_inferred": true,
+      "question": "Nutrition of carnivorous plants.",
+      "answer": [
+       "They obtain nutrients from trapped insects and other small animals",
+       "The trapped insects are digested by proteolytic enzymes extracellularly",
+       "And the amino acids are absorbed",
+       "Carnivorous plants grow on soils that are poor in nitrogen",
+       "Animal proteins supplement the nitrogenous compounds"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "year": 2024,
+  "status": "complete",
+  "total_questions": 5,
+  "instruction": "Answer questions as directed (printed as Paper 2 Theory Questions, with marking solutions).",
+  "questions": [
+   {
+    "number": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "State one function each of the following parts of the nephron:",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "glomerulus",
+        "answer": "It carries out ultrafiltration / filters the blood passing through it"
+       },
+       {
+        "label": "ii",
+        "question": "Bowman's capsule",
+        "answer": "Receives filtrate from the glomerulus"
+       },
+       {
+        "label": "iii",
+        "question": "proximal convoluted tubule",
+        "answer": "Carries out selective reabsorption / reabsorbs certain substances / amino acids, vitamins, etc."
+       },
+       {
+        "label": "iv",
+        "question": "distal convoluted tubule",
+        "answer": "It reabsorbs water and also causes secretion of molecules / ions"
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "Complete the table below.",
+      "table": {
+       "columns": [
+        "Organisms",
+        "Structure for excretion",
+        "Form in which waste is excreted by organism"
+       ],
+       "given_in_question": "Contractile vacuole (first row), Liquid (Human row) and Stomatal pore (last row) are pre-filled; the rest is blank.",
+       "answer_rows": [
+        [
+         "Amoeba/Paramecium",
+         "Contractile vacuole",
+         "Gaseous/Liquid"
+        ],
+        [
+         "Flatworm",
+         "Flame cell",
+         "Liquid"
+        ],
+        [
+         "Earthworm",
+         "Nephridium/Nephridia",
+         "Liquid"
+        ],
+        [
+         "Cockroach",
+         "Malpighian tubule",
+         "Solid"
+        ],
+        [
+         "Human",
+         "Skin/kidney/lung",
+         "Liquid/Gaseous"
+        ],
+        [
+         "(Green) plant",
+         "Stomatal pore",
+         "Gaseous/Gas"
+        ]
+       ]
+      }
+     },
+     {
+      "label": "(c)",
+      "question": "List five excretory products of plants.",
+      "answer": [
+       "Resin",
+       "Oxygen",
+       "Tannin(s)",
+       "Oils",
+       "Water",
+       "Cocaine",
+       "Oxalic acid",
+       "Latex",
+       "Carbon(IV) oxide",
+       "Alkaloids/quinine/morphine"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "stem": "An individual ate a hot and large meal of cassava with salty groundnut soup. The individual was sweating profusely and did not drink water after the meal.",
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "State one role each played by the following organs involved in the activity above: i. mouth; ii. skin; iii. tongue; iv. kidney; v. stomach; vi. small intestine; vii. large intestine; viii. liver.",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "mouth",
+        "answer": [
+         "Contains tongue used for rolling and manipulating food",
+         "Saliva moistens/softens the food",
+         "It contains teeth for mastication/grinding of the food"
+        ]
+       },
+       {
+        "label": "ii",
+        "question": "skin",
+        "answer": [
+         "It excretes sweat/controls body temperature",
+         "It excretes excess salt/eliminates excretory waste"
+        ]
+       },
+       {
+        "label": "iii",
+        "question": "tongue",
+        "answer": [
+         "It tastes the food",
+         "It rolls the food into bolus",
+         "It pushes the food down into the gullet"
+        ]
+       },
+       {
+        "label": "iv",
+        "question": "kidney",
+        "answer": [
+         "It carries out osmoregulation",
+         "It reabsorbs water",
+         "It excretes excess salt/excess water"
+        ]
+       },
+       {
+        "label": "v",
+        "question": "stomach",
+        "answer": [
+         "Serves as temporary storage of the food",
+         "It churns the food and turns it into chyme",
+         "It secretes dilute hydrochloric acid which kills bacteria and neutralises the action of ptyalin"
+        ]
+       },
+       {
+        "label": "vi",
+        "question": "small intestine",
+        "answer": [
+         "The site where digestion is completed",
+         "Maltose/converts maltose to glucose",
+         "Erepsin/converts polypeptides to amino acids"
+        ]
+       },
+       {
+        "label": "vii",
+        "question": "large intestine",
+        "answer": [
+         "It receives undigested food",
+         "It absorbs water from undigested food",
+         "It moves waste to the rectum as faeces for expulsion through the anus"
+        ]
+       },
+       {
+        "label": "viii",
+        "question": "liver",
+        "answer": [
+         "It deaminates excess amino acid",
+         "It detoxifies toxic substances",
+         "It produces bile for emulsification of fat"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "Name three of the organs listed in 2(a) that contain enzymes needed to breakdown the food.",
+      "answer": [
+       "Mouth",
+       "Stomach",
+       "Small intestine"
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": "Name three digestive enzymes that would be involved in the digestion of the meal.",
+      "answer": [
+       "Ptyalin/salivary amylase",
+       "Amylase/pancreatic amylase",
+       "Lipase",
+       "Protease"
+      ]
+     },
+     {
+      "label": "(d)",
+      "question": "Name two end products of the meal after digestion.",
+      "answer": [
+       "Glucose",
+       "Fatty acid/glycerol",
+       "Amino acid"
+      ]
+     },
+     {
+      "label": "(e)",
+      "question": "Effects of the meal",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "State one effect that the excess salt in the meal might have on the individual.",
+        "answer": [
+         "Headache",
+         "High blood pressure",
+         "Stomach cancer",
+         "Heart failure",
+         "Dehydration",
+         "Stroke"
+        ]
+       },
+       {
+        "label": "ii",
+        "question": "State three advantages that the individual would derive from the meal.",
+        "answer": [
+         "Maintenance of good health",
+         "It enhances energy and mood",
+         "It provides materials for growth/repair/replacement of worn-out tissues",
+         "It prevents cardiovascular diseases",
+         "Used to manage diabetes",
+         "Strengthens the immune system",
+         "It improves digestion"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "A piece of raw meat was left in an uncovered bowl for seven days. Use the information to answer questions 3(a) and 3(b).",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "State four likely changes that would be observed in the meat.",
+        "answer": [
+         "Change in texture/slimy texture",
+         "Offensive smell/bad odour",
+         "Change in colour/greenish colour/rot",
+         "Presence of microbial growth",
+         "Presence of water surrounding the meat",
+         "Presence of maggot"
+        ]
+       },
+       {
+        "label": "ii",
+        "question": "Name the biological process that led to the changes that are observed in the meat.",
+        "answer": "Decomposition/Decay/Putrefaction"
+       },
+       {
+        "label": "iii",
+        "question": "On the table below list four methods of preserving meat to prevent it from the changes stated in 3(a)(i) and mention the principle involved in the preservation methods.",
+        "table": {
+         "columns": [
+          "Four methods of preserving the meat",
+          "One principle involved in the preservation method"
+         ],
+         "answer_rows": [
+          [
+           "Freezing",
+           "Reducing the growth of microorganisms"
+          ],
+          [
+           "Drying",
+           "Removal of moisture/water content to prevent growth/multiplication of microbes"
+          ],
+          [
+           "Salting",
+           "Salt kills the microorganisms by increasing the osmotic pressure in the meat"
+          ],
+          [
+           "Frying",
+           "Involves the immersion of foods in boiling oils/dehydrates the items and decreases microbial growth"
+          ],
+          [
+           "Canning",
+           "Involves heating to kill microorganisms in a vacuum under pressure"
+          ],
+          [
+           "Smoking",
+           "Reduces the water content of the meat; kills the microorganisms/prevents the entry of new ones"
+          ]
+         ]
+        }
+       },
+       {
+        "label": "iv",
+        "question": "Name two environmental factors that may be responsible for the changes in 3(a)(i).",
+        "answer": [
+         "Moisture",
+         "Temperature",
+         "Oxygen",
+         "Humidity"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "Name one method of preserving the following food items:",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "dried maize grains",
+        "answer": [
+         "Pack in low-humid containers/silos/barns",
+         "Sun drying",
+         "Storage chemical treatment"
+        ]
+       },
+       {
+        "label": "ii",
+        "question": "fresh tomatoes",
+        "answer": [
+         "Canning",
+         "Freezing/refrigeration",
+         "Drying"
+        ]
+       },
+       {
+        "label": "iii",
+        "question": "vegetables",
+        "answer": [
+         "Curing",
+         "Freezing/refrigeration",
+         "Drying"
+        ]
+       },
+       {
+        "label": "iv",
+        "question": "beans",
+        "answer": [
+         "Pack in low-humid containers/silos",
+         "Sun drying",
+         "Storage chemical treatment"
+        ]
+       },
+       {
+        "label": "v",
+        "question": "milk",
+        "answer": [
+         "Pasteurization",
+         "Drying",
+         "Canning"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Cell division",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Complete the table below by stating the type of cell division and the type of set of chromosomes for the listed cells.",
+        "table": {
+         "columns": [
+          "Cell",
+          "Type of cell division",
+          "Set of chromosomes"
+         ],
+         "given_in_question": "Onion cell - mitosis and Cheek cell - diploid are pre-filled.",
+         "answer_rows": [
+          [
+           "Onion cell",
+           "Mitosis",
+           "Diploid"
+          ],
+          [
+           "Sperm cell",
+           "Meiosis",
+           "Haploid"
+          ],
+          [
+           "Pollen grain",
+           "Meiosis",
+           "Haploid"
+          ],
+          [
+           "Ovum",
+           "Meiosis",
+           "Haploid"
+          ],
+          [
+           "Guard cell",
+           "Mitosis",
+           "Diploid"
+          ],
+          [
+           "Cheek cell",
+           "Mitosis",
+           "Diploid"
+          ]
+         ]
+        }
+       },
+       {
+        "label": "ii",
+        "question": "What is mitosis?",
+        "answer": "A type of cell division in which a cell replicates its chromosomes and segregates them, thereby producing two identical daughter cells with the same number of chromosomes as the parent cell."
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "Explain briefly how parents with blood group A or B could have an off-spring with blood group O.",
+      "answer": "Parents with blood group A would have genotype AO while the parents with blood group B would have genotype BO. When an individual with blood group AO mates with an individual with blood group BO, the offspring could be AB, BO, AO and OO.",
+      "genetic_diagram": {
+       "parents": "AO x BO",
+       "gametes": "A, O x B, O",
+       "offspring": [
+        "AB",
+        "AO",
+        "BO",
+        "OO"
+       ]
+      },
+      "answer_note": "In the book this answer and diagram are printed under (b) and (c) of the solution."
+     },
+     {
+      "label": "(c)",
+      "question": "Explain briefly how genes are involved in the process of evolution.",
+      "answer": null,
+      "answer_note": "No matching answer is printed in the solutions (the (c) slot in the book shows the genetic cross for (b))."
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Competition",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "What is competition?",
+        "answer": "The struggle for limited resources by organisms living in the same habitat. It could be between organisms of the same species or of different species."
+       },
+       {
+        "label": "ii",
+        "question": "List two types of competition.",
+        "answer": [
+         "Intra-specific/intra-species competition",
+         "Inter-specific/inter-species competition"
+        ]
+       },
+       {
+        "label": "iii",
+        "question": "List four factors that organisms compete for in a habitat.",
+        "answer": [
+         "Food",
+         "Mate",
+         "Space/territory/shelter",
+         "Water",
+         "Minerals/inorganic substances",
+         "Light"
+        ]
+       },
+       {
+        "label": "iv",
+        "question": "Explain briefly the relationship between competition and succession.",
+        "answer": "Succession is the changes that occur in population of organisms in a habitat until a climax is reached. Competition for scarce resources leads to death or elimination or emigration of weak organisms. Changes are brought about by the replacement of the old species by the new ones. The new species adapt better than the old ones, giving rise to succession."
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "Structural adaptation",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "What is structural adaptation?",
+        "answer": "The possession of special structure(s) which allows the organism to survive and reproduce successfully in its habitat."
+       },
+       {
+        "label": "ii",
+        "question": "State four types of structural adaptations in animals.",
+        "answer": [
+         "Adaptation for obtaining food",
+         "Adaptation for controlling body temperature",
+         "Adaptation for water conservation",
+         "Adaptation for securing mate",
+         "Adaptation for offence and defence"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": "List four features of variation in humans that are used in crime detection.",
+      "answer": [
+       "Facial expression",
+       "Hair colour",
+       "Blood group",
+       "Finger print",
+       "Eye colour",
+       "DNA",
+       "Skin colour",
+       "Gender/sex difference"
+      ]
+     },
+     {
+      "label": "(d)",
+      "question": "Complete the table below by listing three types of adaptive colouration in animals and give one example each of animals that show the colouration.",
+      "table": {
+       "columns": [
+        "Three types of adaptive colouration in animals",
+        "One example of animal that shows the type of colouration"
+       ],
+       "answer_rows": [
+        [
+         "Countershading/disruptive colouration",
+         "Fishes in water"
+        ],
+        [
+         "Warning colouration",
+         "Variegated grasshopper"
+        ],
+        [
+         "Protective/cryptic colouration/concealing colouration",
+         "Green snakes in green grasses, lizards, lady bird, beetle"
+        ],
+        [
+         "Camouflage",
+         "Chameleon"
+        ],
+        [
+         "Luring colouration",
+         "Carnivorous spider"
+        ],
+        [
+         "Mimicry",
+         "Moth, grasshopper"
+        ]
+       ]
+      }
+     },
+     {
+      "label": "(e)",
+      "question": "Give three examples of plants found in a tropical Rainforest.",
+      "answer": [
+       "Oil palm",
+       "Iroko",
+       "Umbrella tree",
+       "African walnut",
+       "Mahogany",
+       "Obeche",
+       "Opepe",
+       "Orchids"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "year": 2025,
+  "status": "complete",
+  "total_questions": 5,
+  "instruction": "Answer questions as directed (printed as Paper 2 Theory Questions, with marking solutions).",
+  "questions": [
+   {
+    "number": 1,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Explain briefly the term excretion.",
+      "answer": "Excretion is the process by which living organisms eliminate waste products produced from metabolism or chemical reactions in the body to maintain internal balance or homeostasis."
+     },
+     {
+      "label": "(b)",
+      "question": "Name two excretory products each of:",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "mammals",
+        "answer": [
+         "Carbon(IV) oxide",
+         "Salts",
+         "Bile pigments",
+         "Water",
+         "Urea/uric acid/ammonia"
+        ]
+       },
+       {
+        "label": "ii",
+        "question": "plants",
+        "answer": [
+         "Oxygen",
+         "Carbon(IV) oxide",
+         "Resins",
+         "Alkaloids",
+         "Water",
+         "Tannins"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": "Complete the table below.",
+      "table": {
+       "columns": [
+        "Organism",
+        "Excretory structure involved in excretion",
+        "Mechanism involved in excretion",
+        "Adaptation of the structure for excretion"
+       ],
+       "given_in_question": "Paramecium adaptation (Thin semi-permeable membrane) and Leaf of plant mechanism (Transpiration) are pre-filled; the rest is blank.",
+       "answer_rows": [
+        [
+         "Planaria",
+         "Flame cell/protonephridium",
+         "Ultrafiltration/protonephridia system",
+         "Presence of cilia/thin permeable membrane"
+        ],
+        [
+         "Paramecium",
+         "Contractile vacuole",
+         "Osmosis/diffusion",
+         "Thin semi-permeable membrane"
+        ],
+        [
+         "Leaf of plant",
+         "Stomatal pore/stomata",
+         "Transpiration",
+         "Presence of guard cells"
+        ],
+        [
+         "Earthworm",
+         "Nephridium/Nephridia",
+         "Tubular secretion/ultrafiltration/selective reabsorption",
+         "Coiled/ciliated excretory tubules/richly supplied with blood vessels"
+        ]
+       ]
+      }
+     },
+     {
+      "label": "(d)",
+      "question": "State three functions of the kidney in humans.",
+      "answer": [
+       "Excretion/removal of urea/waste products",
+       "Osmoregulation",
+       "Salt/ion balance",
+       "Regulation of blood pH",
+       "Regulation of blood pressure",
+       "Production of hormones"
+      ]
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "State two differences between photosynthetic mode of nutrition and chemosynthetic mode of nutrition.",
+      "table": {
+       "columns": [
+        "Photosynthetic nutrition",
+        "Chemosynthetic nutrition"
+       ],
+       "answer_rows": [
+        [
+         "Energy is obtained from light/sunlight",
+         "Energy is obtained from chemicals/inorganic substances"
+        ],
+        [
+         "Chlorophyll is required",
+         "Chlorophyll is not required"
+        ],
+        [
+         "Raw materials are carbon(IV) oxide and water",
+         "Raw materials are carbon(IV) oxide and inorganic compounds/ammonia"
+        ],
+        [
+         "Involves trapping of light/sunlight",
+         "Involves the oxidation of inorganic substances"
+        ],
+        [
+         "Oxygen is released as by-product",
+         "Oxygen is not released as by-product"
+        ],
+        [
+         "Carried out by (green) plants/cyanobacteria/green algae",
+         "Carried out by chemosynthetic bacteria/archaea"
+        ]
+       ]
+      }
+     },
+     {
+      "label": "(b)",
+      "question": "Saprophytes",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "What are saprophytic organisms?",
+        "answer": "Organisms that obtain their nutrients from dead and decaying organic matter through external digestion."
+       },
+       {
+        "label": "ii",
+        "question": "Give two examples of saprophytes.",
+        "answer": [
+         "Rhizopus/bread mould/mold",
+         "Mushroom",
+         "Yeast",
+         "Mycorrhiza",
+         "Mucor",
+         "Toadstool",
+         "Orchids"
+        ]
+       },
+       {
+        "label": "iii",
+        "question": "Explain briefly the mode of feeding in saprophytes.",
+        "answer": "Saprophytes feed on dead organic matter. They secrete digestive enzymes on the food material, which break the food into simple soluble substances. Digestion is extracellular, i.e. outside the body. The soluble end-product is absorbed/assimilated into the body through the cell membrane."
+       },
+       {
+        "label": "iv",
+        "question": "State three ways by which saprophytes are of economic importance.",
+        "answer": [
+         "They cause decay of organic matter to increase soil manure/fertility/nutrients",
+         "They reduce the level of refuse/waste in the environment",
+         "Some saprophytes, e.g. mushrooms, are edible",
+         "They are used in industries for fermentation",
+         "They cause spoilage of food"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": "State three characteristic features of carnivorous plants.",
+      "answer": [
+       "They have attractive mechanisms/bright colour to lure preys",
+       "They have special devices/structures for trapping and digesting insects/small animals",
+       "They usually grow in areas/habitats deficient in nitrogen",
+       "They obtain nitrogen supplements from insects/small animals",
+       "They secrete enzymes/rely on symbiotic bacteria to break down their prey"
+      ]
+     },
+     {
+      "label": "(d)",
+      "question": "State the feeding habit of:",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "butterfly",
+        "answer": "Fluid feeding/sucking"
+       },
+       {
+        "label": "ii",
+        "question": "mosquito larva",
+        "answer": "Filter feeding"
+       },
+       {
+        "label": "iii",
+        "question": "mucor",
+        "answer": "Saprophytic"
+       },
+       {
+        "label": "iv",
+        "question": "housefly",
+        "answer": "Fluid feeding/sponging"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Explain briefly how carbon(IV) oxide and oxygen are balanced in nature.",
+      "answer": "During photosynthesis, plants take up carbon(IV) oxide from the atmosphere and release oxygen. Animals take up the released oxygen and release carbon(IV) oxide during respiration."
+     },
+     {
+      "label": "(b)",
+      "question": "List five factors that affect the distribution of plants in their habitats.",
+      "answer": [
+       "Rainfall",
+       "Temperature",
+       "Light/sunlight",
+       "Edaphic/Soil",
+       "Topography",
+       "Wind"
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": "Overcrowding",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "What is overcrowding in an ecosystem?",
+        "answer": "Overcrowding is when the population of organisms in a habitat increases beyond its carrying capacity, such that the resources in the habitat are not enough to support all the individuals in the population."
+       },
+       {
+        "label": "ii",
+        "question": "List five effects of overcrowding in an ecosystem.",
+        "answer": [
+         "Decrease in reproduction/natality/fecundity",
+         "High mortality rate",
+         "Food shortage/competition for food",
+         "Increase in competition for resources",
+         "Shortage of other resources/water/soil nutrients/light, etc.",
+         "Cannibalism",
+         "Restricted living space for feeding",
+         "Emigration"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(d)",
+      "question": "Density factors",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Distinguish between density-dependent factors and density-independent factors in an ecosystem.",
+        "answer": "Density-dependent factors are forces that affect population in intensity as population density changes; the effects are determined by the size of the population. Density-independent factors affect the growth of the population irrespective of its size."
+       },
+       {
+        "label": "ii",
+        "question": "Give two examples of density-dependent factors.",
+        "answer": [
+         "Competition",
+         "Diseases",
+         "Parasitism",
+         "Waste accumulation/pollution"
+        ],
+        "extra_note_in_solution": "Density-dependent and density-independent factors maintain dynamic equilibrium by increasing or decreasing the population size (e.g. death rate, birth rate, migration) of each population in the community."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "stem": "A tall man and a tall woman have a child that is short.",
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "Height of the child",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "State two factors that could be responsible for the height of their child.",
+        "answer": [
+         "Malnutrition/inadequate feeding",
+         "Environmental factors",
+         "Chronic malabsorption of nutrients",
+         "Genetic factors/mutation",
+         "Recessive gene for shortness",
+         "Chronic illness"
+        ]
+       },
+       {
+        "label": "ii",
+        "question": "With the aid of a genetic diagram, give the genotypes of their offspring if the allele for tallness is T.",
+        "answer": {
+         "parental_genotype": "Man Tt x Woman Tt",
+         "gametes": "T, t x T, t",
+         "offspring_genotypes": [
+          "TT",
+          "Tt",
+          "Tt",
+          "tt"
+         ]
+        }
+       },
+       {
+        "label": "iii",
+        "question": "Give the genotype of the child that is short.",
+        "answer": "tt"
+       }
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "Genotype and variation",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Define the term genotype.",
+        "answer": "The genetic makeup of an organism, which is the combination of alleles that an individual inherits from their parents."
+       },
+       {
+        "label": "ii",
+        "question": "List two factors that could cause variation in a character within the same species.",
+        "answer": [
+         "Nutrition",
+         "Genetic factor/mutation/crossing over/inherited genes",
+         "Lifestyle/habits",
+         "Diseases/infections",
+         "Climate/weather/environment"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": "Alleles",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Define the term allele.",
+        "answer": "A pair of contrasting/alternative forms of the same gene, occupying the same position/locus on a pair of homologous chromosomes, inherited from each parent."
+       },
+       {
+        "label": "ii",
+        "question": "State two differences between genotype and phenotype.",
+        "table": {
+         "columns": [
+          "Genotype",
+          "Phenotype"
+         ],
+         "answer_rows": [
+          [
+           "The genetic makeup of an organism/the alleles an organism carries",
+           "The observable/physical appearance of an organism"
+          ],
+          [
+           "Inherited from parents",
+           "Product of genotype and environmental influences"
+          ],
+          [
+           "Represented by allele combinations/AA, Aa, aa",
+           "Includes traits like height, blood type, eye colour, etc."
+          ],
+          [
+           "Not directly visible",
+           "Can be seen or measured"
+          ]
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "parts": [
+     {
+      "label": "(a)",
+      "question": "State five effects of high temperature on organisms in their habitats.",
+      "answer": [
+       "Heat stress/overheating",
+       "Death",
+       "Increased rate of transpiration/sweating",
+       "Migration/species redistribution",
+       "Outbreak of diseases/epidemic",
+       "Disrupted life cycle/growth pattern",
+       "Altered metabolism/reduced metabolic rate",
+       "Dehydration",
+       "Enzyme denaturation"
+      ]
+     },
+     {
+      "label": "(b)",
+      "question": "Mention five effects of bush burning on the ecosystem.",
+      "answer": [
+       "Air pollution",
+       "Loss of biodiversity",
+       "Drought",
+       "Flooding",
+       "Disruption of food chains",
+       "Change in species composition/distribution",
+       "Emission of greenhouse gases",
+       "Spread of pests and diseases"
+      ]
+     },
+     {
+      "label": "(c)",
+      "question": "State four roles of the World Health Organization in the control of pandemic diseases.",
+      "answer": [
+       "Global surveillance/monitoring",
+       "Quarantine/inoculation",
+       "Vaccine development/distribution",
+       "Promotion of health research/technical expertise/training of health workers",
+       "Establishment of health protocols/standards/guidelines",
+       "Keeping of health records/statistics",
+       "Coordination of international response",
+       "Establish equity and advocacy for vulnerable populations"
+      ]
+     },
+     {
+      "label": "(d)",
+      "question": "Adaptations",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Explain briefly countershading as an adaptive feature of Tilapia in freshwater habitats.",
+        "answer": "Tilapia has a darker colouration on its upper/dorsal side which blends with the dark/murky bottom of the water when viewed from above, and a lighter colouration on its belly/ventral side. This makes it blend with the bright surface/sky when viewed from below."
+       },
+       {
+        "label": "ii",
+        "question": "Explain briefly seasonal migration in birds.",
+        "answer": "This is the regular long-distance movement of birds between their breeding grounds and non-breeding areas, in response to changes in seasons."
+       }
+      ]
+     },
+     {
+      "label": "(e)",
+      "question": "Name:",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "five groups of microorganisms",
+        "answer": [
+         "Algae",
+         "Bacteria",
+         "Fungi",
+         "Protozoa",
+         "Viruses"
+        ]
+       },
+       {
+        "label": "ii",
+        "question": "two groups among the groups named in 5(e)(i) which have members that are pathogenic",
+        "answer": [
+         "Bacteria",
+         "Fungi",
+         "Protozoa",
+         "Viruses"
+        ]
+       }
+      ]
+     },
+     {
+      "label": "(f)",
+      "question": "A patient with blood group O requires blood transfusion.",
+      "subparts": [
+       {
+        "label": "i",
+        "question": "Name two blood groups that the patient should not be transfused with.",
+        "answer": [
+         "A",
+         "B",
+         "AB"
+        ]
+       },
+       {
+        "label": "ii",
+        "question": "State two likely effects that the transfusion of any of the blood groups named in 5(f)(i) would have on the patient.",
+        "answer": [
+         "Agglutination/clumping of blood",
+         "Asphyxiation",
+         "Severe pain",
+         "Low blood pressure/hypotension",
+         "Shock/coma",
+         "Death"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

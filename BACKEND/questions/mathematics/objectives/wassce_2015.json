@@ -1,0 +1,524 @@
+{
+  "exam": "WASSCE",
+  "subject": "General Mathematics 1 (Objective Test)",
+  "year": 2015,
+  "session": "June",
+  "type": "objective",
+  "total_questions": 50,
+  "warning": "The original objective question pages (stems and options A-D) were not in the photos. Each 'question' below is reconstructed from the worked answer, 'options' is null, and 'answer' is the letter the book prints beside the worked answer.",
+  "questions": [
+    {
+      "number": 1,
+      "question": "Using the set {2, 3, 4, ..., 18} (rough-work list), find the highest value of x in 7 + x ≡ 4 (mod 9).",
+      "options": null,
+      "image": null,
+      "answer": "C",
+      "answer_text": "15",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 2,
+      "question": "Find the values of m and n if 11011_two + 11111_two + 10000_two = 10m10n0_two.",
+      "options": null,
+      "image": null,
+      "answer": "C",
+      "answer_text": "m = 0, n = 1",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 3,
+      "question": "If N1.00 = $0.075, how many naira are equal to $15,000?",
+      "options": null,
+      "image": null,
+      "answer": "B",
+      "answer_text": "N200,000",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 4,
+      "question": "Solve for x: (27^x × 3^(1−x)) / 9^(2x) = 1.",
+      "options": null,
+      "image": null,
+      "answer": "B",
+      "answer_text": "x = 1/2",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 5,
+      "question": "Find the 7th term of the sequence 2, 5, 10, 17, 26, 37, ...",
+      "options": null,
+      "image": null,
+      "answer": "C",
+      "answer_text": "50",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 6,
+      "question": "If log_x 64 = 3, find x log_2 8 ... (evaluate log_2 8^x).",
+      "options": null,
+      "image": null,
+      "answer": "C",
+      "answer_text": "12",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed. The letter is read from the edge of the page.",
+      "needs_review": true,
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 7,
+      "question": "If 2^n = y, express 2^(2 + n/3) in terms of y.",
+      "options": null,
+      "image": null,
+      "answer": "A",
+      "answer_text": "4y^(1/3)",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed. The letter is read from the edge of the page.",
+      "needs_review": true,
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 8,
+      "question": "Factorize 6ax − 12by − 9ay + 8bx.",
+      "options": null,
+      "image": null,
+      "answer": "B",
+      "answer_text": "(3a + 4b)(2x − 3y)",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed. The letter is read from the edge of the page.",
+      "needs_review": true,
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 9,
+      "question": "Find the quadratic equation whose roots are 3/4 and −4.",
+      "options": null,
+      "image": null,
+      "answer": "C",
+      "answer_text": "4x² + 13x − 12 = 0",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed. The letter is read from the edge of the page.",
+      "needs_review": true,
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 10,
+      "question": "If m = 4, n = 9 and r = 16, evaluate m/n − 1 7/9 + n/r.",
+      "options": null,
+      "image": null,
+      "answer": "C",
+      "answer_text": "−37/48",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed. The letter is cut off in the photo; C is assumed from the neighbouring answers.",
+      "needs_review": true,
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 11,
+      "question": "A positive number added to 42 gives the square of the number. Find the number.",
+      "options": null,
+      "image": null,
+      "answer": "C",
+      "answer_text": "7",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 12,
+      "question": "Find the values of x at the intersection of y = x² − x − 2 and y = 2x − 1.",
+      "options": null,
+      "image": null,
+      "answer": "B",
+      "answer_text": "x² − 3x − 1 = 0",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 13,
+      "question": "A cone has volume 38 1/2 cm³ and height 3 cm. Find the base radius. [π = 22/7]",
+      "options": null,
+      "image": null,
+      "answer": "B",
+      "answer_text": "3 1/2 cm",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 14,
+      "question": "Find the perimeter of the sector AOB with radius 6 cm and angle 60°.",
+      "options": null,
+      "image": "/questions/mathematics/images/2015/q14.jpg",
+      "answer": "A",
+      "answer_text": "2(π + 6) cm",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 15,
+      "question": "A rectangular tank 2 m by 7 m by 11 m is emptied into a cylindrical tank of height 4 m. Find the radius of the cylinder. [π = 22/7]",
+      "options": null,
+      "image": null,
+      "answer": "C",
+      "answer_text": "3 1/2 m",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 16,
+      "question": "In the diagram, PQ // RS and O is the centre of the circle, ∠OMN = ∠ONM = 40°. Find ∠POM.",
+      "options": null,
+      "image": "/questions/mathematics/images/2015/q16.jpg",
+      "answer": "A",
+      "answer_text": "40°",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 17,
+      "question": "In the diagram, PTR is a tangent to the circle at T and ∠TON = 108°. Find ∠PTN.",
+      "options": null,
+      "image": "/questions/mathematics/images/2015/q17.jpg",
+      "answer": "B",
+      "answer_text": "126°",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 18,
+      "question": "In the diagram, with parallel lines and ∠P = 48°, find x.",
+      "options": null,
+      "image": "/questions/mathematics/images/2015/q18.jpg",
+      "answer": "B",
+      "answer_text": "132°",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 19,
+      "question": "In the diagram (centre O, ∠SOT = 76°, ∠PRT = 33°), find ∠PTR.",
+      "options": null,
+      "image": "/questions/mathematics/images/2015/q19_20.jpg",
+      "answer": "C",
+      "answer_text": "57°",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 20,
+      "question": "In the diagram of Question 19, find ∠PRS.",
+      "options": null,
+      "image": "/questions/mathematics/images/2015/q19_20.jpg",
+      "answer": "B",
+      "answer_text": "71°",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 21,
+      "question": "Find the gradient of the line joining (0, 3) and (5/4, 11/2).",
+      "options": null,
+      "image": null,
+      "answer": "(not shown)",
+      "answer_text": "2",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed. The answer letter is not visible in the photo.",
+      "needs_review": true,
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 22,
+      "question": "Find the equation of the line through (0, 3) and (5/4, 11/2). What is y when x = 2?",
+      "options": null,
+      "image": null,
+      "answer": "B",
+      "answer_text": "y = 2x + 3 (y = 7 when x = 2)",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 23,
+      "question": "If tan x = 2/3, evaluate 2 sin x (given in the right-angled triangle with sides 2 and 3).",
+      "options": null,
+      "image": "/questions/mathematics/images/2015/q23.jpg",
+      "answer": "(not shown)",
+      "answer_text": "4√13/13",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed. The answer letter is not visible in the photo.",
+      "needs_review": true,
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 24,
+      "question": "In the diagram, PQRS is a unit square and X is the midpoint of PQ. Find α, correct to the nearest degree.",
+      "options": null,
+      "image": "/questions/mathematics/images/2015/q24.jpg",
+      "answer": "C",
+      "answer_text": "63°",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 25,
+      "question": "A man walks from K and the angle of elevation of C (800 m high) is 30°. Find |KC|.",
+      "options": null,
+      "image": "/questions/mathematics/images/2015/q25.jpg",
+      "answer": "D",
+      "answer_text": "1600 m",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 26,
+      "question": "In a school with student population of 810, find the sectoral angle for a class of 72 students.",
+      "options": null,
+      "image": null,
+      "answer": "A",
+      "answer_text": "32°",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 27,
+      "question": "Find the third quartile Q3 of the distribution (20 scores).",
+      "options": null,
+      "image": null,
+      "answer": "B",
+      "answer_text": "63",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 28,
+      "question": "Find the mean of the scores 0-4, 5-9, 10-14 with frequencies 2, 1, 2.",
+      "options": null,
+      "image": null,
+      "answer": "D",
+      "answer_text": "7",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 29,
+      "question": "P(Kebba hits) = 2/3, P(Ebrima) = 3/4, P(Omar) = 4/5. Find the probability that only Kebba hits the target.",
+      "options": null,
+      "image": null,
+      "answer": "C",
+      "answer_text": "1/30",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 30,
+      "question": "In the diagram, with |VW| ∥ |ZY|, |XW| = 6 cm, |XY| = 16 cm and |XZ| = 12 cm, find |VX|.",
+      "options": null,
+      "image": "/questions/mathematics/images/2015/q30.jpg",
+      "answer": "D",
+      "answer_text": "8 cm",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 31,
+      "question": "Tom is 5 years younger than Bade. If Tom's age is x = 25 − n, find Bade's present age.",
+      "options": null,
+      "image": null,
+      "answer": "A",
+      "answer_text": "(30 − n) years",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 32,
+      "question": "Simplify √(2 + √3)/√3 ... (rationalise) and find m + n in m√6/3 + n√3.",
+      "options": null,
+      "image": null,
+      "answer": "C",
+      "answer_text": "1 1/3",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed. The stem is partly lost between pages; only the working is visible.",
+      "needs_review": true,
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 33,
+      "question": "In the given diagram with angles m, 90°, 2m, n and (3n − 20)° on straight lines, find n.",
+      "options": null,
+      "image": null,
+      "answer": "A",
+      "answer_text": "35°",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 34,
+      "question": "Make K the subject of T = √((TK − H)/(K − H)).",
+      "options": null,
+      "image": null,
+      "answer": "A",
+      "answer_text": "K = H(T² − 1)/(T² − T)",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed. The final expression is as printed in the book; algebraically K = H(T² − 1)/(T² − T) is as given, though a simpler form is H(T + 1)/T.",
+      "needs_review": true,
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 35,
+      "question": "(Answer key D; the question is not shown on the photographed pages.)",
+      "options": null,
+      "image": null,
+      "answer": "D",
+      "answer_text": null,
+      "note": "Only the letter D is given for this question.",
+      "needs_review": true,
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 36,
+      "question": "The area of rhombus ABCD is 110 cm². If |BD| = 20 cm (BH = HD = 10 cm) and |AC| = (2x + 1) cm, find x.",
+      "options": null,
+      "image": "/questions/mathematics/images/2015/q36.jpg",
+      "answer": "A",
+      "answer_text": "x = 5",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 37,
+      "question": "Simplify (3x − y)/xy − (2x + 3y)/2xy + 1/2.",
+      "options": null,
+      "image": null,
+      "answer": "D",
+      "answer_text": "(4x − 5y + xy)/2xy",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 38,
+      "question": "Solve y/2 + 1/8 > 5y/8.",
+      "options": null,
+      "image": null,
+      "answer": "A",
+      "answer_text": "y < 1",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 39,
+      "question": "A farmer used 2/5 of his land for ... and 1/3 of the remainder for ...; the rest for maize. What fraction was used for maize?",
+      "options": null,
+      "image": null,
+      "answer": "B",
+      "answer_text": "2/5",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed. The stem is partly reconstructed; the working shows M = x − 2x/5 − (1/3)(3x/5) = 2x/5.",
+      "needs_review": true,
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 40,
+      "question": "R varies directly as D². If R = 4 litres when D = 15 km, find D when R = 9 litres.",
+      "options": null,
+      "image": null,
+      "answer": "A",
+      "answer_text": "22 1/2 km",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 41,
+      "question": "A trader bought 100 oranges at 5 for N40.00 and sold them at 20 for N120. Find the percentage loss.",
+      "options": null,
+      "image": null,
+      "answer": "D",
+      "answer_text": "25%",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed. The letter D is read next to the working.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 42,
+      "question": "Which set represents P′ ∩ Q ∩ R′ (Venn diagram)?",
+      "options": null,
+      "image": null,
+      "answer": "A",
+      "answer_text": null,
+      "note": "The question (a Venn-diagram question) is not shown; only the letter is visible, and it is ambiguous.",
+      "needs_review": true,
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 43,
+      "question": "Solve the simultaneous equations p/4 + 3q = 10 and 2p − q/3 = 7 for p.",
+      "options": null,
+      "image": null,
+      "answer": "A",
+      "answer_text": "p = 4",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 44,
+      "question": "Find the mean deviation of the numbers 5, 3, 0, 7, 2, 1.",
+      "options": null,
+      "image": null,
+      "answer": "B",
+      "answer_text": "2",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 45,
+      "question": "A floor 3.5 m by 2.2 m has a 0.5 m margin around a carpet. Find the area of the margin.",
+      "options": null,
+      "image": "/questions/mathematics/images/2015/q45.jpg",
+      "answer": "A",
+      "answer_text": "4.7 m²",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 46,
+      "question": "Two angles of a pentagon are in the ratio 2 : 3; the remaining angles are 60° each. Find the smaller of the two.",
+      "options": null,
+      "image": "/questions/mathematics/images/2015/q46.jpg",
+      "answer": "D",
+      "answer_text": "144°",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed. The triangle count in the book says the angles sum to 540° so 5x + 180 = 540.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 47,
+      "question": "A letter is selected from the English alphabet. What is the probability that it is from the word MATHEMATICS?",
+      "options": null,
+      "image": null,
+      "answer": "C",
+      "answer_text": "4/13",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 48,
+      "question": "In the diagram, a chord AB of a circle (centre O) is 16√3 cm and its distance from O is 10 cm. Find the radius, correct to the nearest cm.",
+      "options": null,
+      "image": "/questions/mathematics/images/2015/q48.jpg",
+      "answer": "B",
+      "answer_text": "17 cm",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 49,
+      "question": "Statement X: locally manufactured tyres fall into a category of tyres that are attractive; Statement Y: many (not all) locally manufactured tyres do not last long. Which Venn diagram illustrates this?",
+      "options": null,
+      "image": "/questions/mathematics/images/2015/q49.jpg",
+      "answer": "A",
+      "answer_text": null,
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed. The options are Venn diagrams on a page that was not photographed.",
+      "needs_review": true,
+      "answer_source": "book's worked-answer letter"
+    },
+    {
+      "number": 50,
+      "question": "In ΔXYZ, ∠Y = 68°, XQ and ZQ bisect ∠X and ∠Z. Find ∠XQZ.",
+      "options": null,
+      "image": "/questions/mathematics/images/2015/q50.jpg",
+      "answer": "D",
+      "answer_text": "124°",
+      "note": "Reconstructed from the book's worked answer; the original question text and options are on a page that was not photographed.",
+      "answer_source": "book's worked-answer letter"
+    }
+  ]
+}

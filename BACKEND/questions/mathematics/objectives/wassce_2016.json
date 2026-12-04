@@ -1,0 +1,699 @@
+{
+  "exam": "WASSCE 2016 General Mathematics/Mathematics (Core) 1 – Objective Test",
+  "subject": "General Mathematics",
+  "year": 2016,
+  "type": "objective",
+  "total_questions_in_paper": 50,
+  "questions_included": 50,
+  "missing_question_numbers": [],
+  "missing_note": "Q27: only the answer (D, 69°) is known. Options A to C are not visible in the photo.",
+  "answer_key_for_missing": {},
+  "questions": [
+    {
+      "number": 1,
+      "question": "If 23ₓ + 101ₓ = 130ₓ, find the value of x.",
+      "options": {
+        "A": "7",
+        "B": "6",
+        "C": "5",
+        "D": "4"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "4"
+    },
+    {
+      "number": 2,
+      "question": "Simplify: (3/4 − 2/3) × 1 1/5",
+      "options": {
+        "A": "1/60",
+        "B": "5/72",
+        "C": "1/10",
+        "D": "1 7/10"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "1/10"
+    },
+    {
+      "number": 3,
+      "question": "Simplify: (10√3/√5 − √15)²",
+      "options": {
+        "A": "75.00",
+        "B": "15.00",
+        "C": "8.66",
+        "D": "3.87"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "15.00"
+    },
+    {
+      "number": 4,
+      "question": "The distance, d, through which a stone falls from rest varies directly as the square of the time, t, taken. If the stone falls 45 cm in 3 seconds, how far will it fall in 6 seconds?",
+      "options": {
+        "A": "90 cm",
+        "B": "135 cm",
+        "C": "180 cm",
+        "D": "225 cm"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "180 cm"
+    },
+    {
+      "number": 5,
+      "question": "Which of the following is a valid conclusion from the premise, “Nigerian footballers are good footballers”?",
+      "options": {
+        "A": "Joseph plays football in Nigeria therefore he is a good footballer",
+        "B": "Joseph is a good footballer therefore he is a Nigerian footballer",
+        "C": "Joseph is a Nigerian footballer therefore he is a good footballer",
+        "D": "Joseph plays good football therefore he is a Nigerian footballer"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "Joseph is a Nigerian footballer therefore he is a good footballer"
+    },
+    {
+      "number": 6,
+      "question": "On a map, 1 cm represents 5 km. Find the area on the map that represents 100 km².",
+      "options": {
+        "A": "2 cm²",
+        "B": "4 cm²",
+        "C": "8 cm²",
+        "D": "16 cm²"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "4 cm²"
+    },
+    {
+      "number": 7,
+      "question": "Simplify: (3^(n−1) × 27^(n+1)) / 81ⁿ",
+      "options": {
+        "A": "3^(2n)",
+        "B": "9",
+        "C": "3ⁿ",
+        "D": "3^(n+1)"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "9"
+    },
+    {
+      "number": 8,
+      "question": "What sum of money will amount to D10,400.00 in 5 years at 6% simple interest?",
+      "options": {
+        "A": "D8,000.00",
+        "B": "D10,000.00",
+        "C": "D12,000.00",
+        "D": "D16,000.00"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "D8,000.00"
+    },
+    {
+      "number": 9,
+      "question": "Which of the following number lines illustrates the solution of the inequality 4 ≤ (1/3)(2x − 1) < 5?",
+      "options": {
+        "A": "Number line (a) – see image",
+        "B": "Number line (b) – see image",
+        "C": "Number line (c) – see image",
+        "D": "Number line (d) – see image"
+      },
+      "image": "/questions/mathematics/images/2016/obj_q9.jpg",
+      "answer": "D",
+      "answer_text": "Number line (d): closed circle at 6½ and open circle at 8, i.e. 6½ ≤ x < 8",
+      "note": "The options are number lines, so they are shown in the image. Number line (d) is the correct one."
+    },
+    {
+      "number": 10,
+      "question": "The roots of a quadratic equation are 4/3 and −3/7. Find the equation.",
+      "options": {
+        "A": "21x² − 19x − 12 = 0",
+        "B": "21x² + 37x − 12 = 0",
+        "C": "21x² − x + 12 = 0",
+        "D": "21x² + 7x − 4 = 0"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "21x² − 19x − 12 = 0"
+    },
+    {
+      "number": 11,
+      "question": "Find the values of y for which the expression (y² − 9y + 18)/(y² + 4y − 21) is undefined.",
+      "options": {
+        "A": "6, −7",
+        "B": "3, −6",
+        "C": "3, −7",
+        "D": "−3, −7"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "3, −7"
+    },
+    {
+      "number": 12,
+      "question": "Given that 2x + y = 7 and 3x − 2y = 3, by how much is 7x greater than 10?",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "7",
+        "D": "17"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "7"
+    },
+    {
+      "number": 13,
+      "question": "Simplify: 2/(1 − x) − 1/x",
+      "options": {
+        "A": "(x + 1)/(x(1 − x))",
+        "B": "(3x − 1)/(x(1 − x))",
+        "C": "(3x + 1)/(x(1 − x))",
+        "D": "(x − 1)/(x(1 − x))"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "(3x − 1)/(x(1 − x))"
+    },
+    {
+      "number": 14,
+      "question": "Make s the subject of the relation: p = s + sm²/(nr)",
+      "options": {
+        "A": "s = mrp/(nr + m²)",
+        "B": "s = (nr + m²)/(mrp)",
+        "C": "s = nrp/(mr + m²)",
+        "D": "s = nrp/(nr + m²)"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "s = nrp/(nr + m²)"
+    },
+    {
+      "number": 15,
+      "question": "Factorize: (2x + 3y)² − (x − 4y)²",
+      "options": {
+        "A": "(3x − y)(x + 7y)",
+        "B": "(3x + y)(2x − 7y)",
+        "C": "(3x + y)(x − 7y)",
+        "D": "(3x − y)(2x + 7y)"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "(3x − y)(x + 7y)"
+    },
+    {
+      "number": 16,
+      "question": "The curved surface area of a cylinder, 5 cm high, is 110 cm². Find the radius of its base. [Take π = 22/7]",
+      "options": {
+        "A": "2.6 cm",
+        "B": "3.5 cm",
+        "C": "3.6 cm",
+        "D": "7.0 cm"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "3.5 cm"
+    },
+    {
+      "number": 17,
+      "question": "The volume of a pyramid with height 15 cm is 90 cm³. If its base is a rectangle with dimensions x cm by 6 cm, find the value of x.",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "6",
+        "D": "8"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "3"
+    },
+    {
+      "number": 18,
+      "question": "In the diagram, YW is a tangent to the circle at X, |UV| = |VX| and ∠VXW = 50°. Find the value of ∠UXY.",
+      "options": {
+        "A": "70°",
+        "B": "80°",
+        "C": "105°",
+        "D": "110°"
+      },
+      "image": "/questions/mathematics/images/2016/obj_q18.jpg",
+      "answer": "B",
+      "answer_text": "80°"
+    },
+    {
+      "number": 19,
+      "question": "In the diagram, PF, QT, RG intersect at S and PQ ∥ RG. If ∠SPQ = 113° and ∠RST = 22°, find ∠PSQ.",
+      "options": {
+        "A": "22°",
+        "B": "45°",
+        "C": "67°",
+        "D": "89°"
+      },
+      "image": "/questions/mathematics/images/2016/obj_q19.jpg",
+      "answer": "B",
+      "answer_text": "45°",
+      "note": "The book prints ∠RST = 220 and 'PG//RG'; the diagram shows 22° and PQ ∥ RG, so the question is written that way."
+    },
+    {
+      "number": 20,
+      "question": "In the diagram, O is the centre of the circle, ∠XOZ = (10m)° and ∠XWZ = m°. Calculate the value of m.",
+      "options": {
+        "A": "30",
+        "B": "36",
+        "C": "40",
+        "D": "72"
+      },
+      "image": "/questions/mathematics/images/2016/obj_q20.jpg",
+      "answer": "A",
+      "answer_text": "30",
+      "note": "The book prints '(10cm)°'; the diagram and solution use (10m)°, so the question is written that way."
+    },
+    {
+      "number": 21,
+      "question": "Kweku walked 8 m up a slope and was 3 m above the ground. If he walks 12 m further up the slope, how far above the ground will he be?",
+      "options": {
+        "A": "4.5 m",
+        "B": "6.0 m",
+        "C": "7.5 m",
+        "D": "9.0 m"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "7.5 m",
+      "note": "The book's diagram for this question appears only with the solution (page 166)."
+    },
+    {
+      "number": 22,
+      "question": "In the diagram, TS is a tangent to the circle at S. |PR| = |SR| and ∠PQR = 117°. Calculate ∠PST.",
+      "options": {
+        "A": "54°",
+        "B": "44°",
+        "C": "34°",
+        "D": "27°"
+      },
+      "image": "/questions/mathematics/images/2016/obj_q22.jpg",
+      "answer": "A",
+      "answer_text": "54°",
+      "note": "The end of the line is cut off in the photo. The equal sides are taken as |PR| = |SR| from the diagram tick marks and the book's solution."
+    },
+    {
+      "number": 23,
+      "question": "In the diagram, PR ∥ SV ∥ WY, TX ∥ QY, ∠PQT = 48° and ∠TXW = 60°. Find ∠TQU.",
+      "options": {
+        "A": "120°",
+        "B": "108°",
+        "C": "72°",
+        "D": "60°"
+      },
+      "image": "/questions/mathematics/images/2016/obj_q23.jpg",
+      "answer": "C",
+      "answer_text": "72°"
+    },
+    {
+      "number": 24,
+      "question": "A straight line passes through the points P(1, 2) and Q(5, 8). Calculate the gradient of the line PQ.",
+      "options": {
+        "A": "3/5",
+        "B": "2/3",
+        "C": "3/2",
+        "D": "5/3"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "3/2"
+    },
+    {
+      "number": 25,
+      "question": "A straight line passes through the points P(1, 2) and Q(5, 8). Calculate the length PQ.",
+      "options": {
+        "A": "4√11",
+        "B": "4√10",
+        "C": "2√17",
+        "D": "2√13"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "2√13"
+    },
+    {
+      "number": 26,
+      "question": "In the diagram, TX is perpendicular to UW, |UX| = 1 cm and |TX| = |WX| = √3 cm. Find ∠UTW.",
+      "options": {
+        "A": "135°",
+        "B": "105°",
+        "C": "75°",
+        "D": "60°"
+      },
+      "image": "/questions/mathematics/images/2016/obj_q26.jpg",
+      "answer": "C",
+      "answer_text": "75°"
+    },
+    {
+      "number": 27,
+      "question": "If cos θ = x and sin 60° = x + 0.5, 0° < θ < 90°, find, correct to the nearest degree, the value of θ.",
+      "options": null,
+      "image": null,
+      "answer": "D",
+      "answer_text": "69°",
+      "note": "Options A to C are not visible in the photo (the table for Q28 and Q29 sits right under the question). Only the answer key (D = 69°) is known. Please check the book."
+    },
+    {
+      "number": 28,
+      "question": "The table shows the ages of students in a club. How many students are in the club?",
+      "options": {
+        "A": "50",
+        "B": "55",
+        "C": "60",
+        "D": "65"
+      },
+      "image": "/questions/mathematics/images/2016/obj_q28_29_table.jpg",
+      "table": {
+        "Age (years)": [
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "Frequency": [
+          10,
+          24,
+          8,
+          5,
+          3
+        ]
+      },
+      "answer": "A",
+      "answer_text": "50"
+    },
+    {
+      "number": 29,
+      "question": "The table shows the ages of students in a club. Find the median age.",
+      "options": {
+        "A": "13",
+        "B": "14",
+        "C": "15",
+        "D": "16"
+      },
+      "image": "/questions/mathematics/images/2016/obj_q28_29_table.jpg",
+      "table": {
+        "Age (years)": [
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "Frequency": [
+          10,
+          24,
+          8,
+          5,
+          3
+        ]
+      },
+      "answer": "B",
+      "answer_text": "14"
+    },
+    {
+      "number": 30,
+      "question": "The figure is a pie chart which represents the expenditure of a family in a year. If the total income of the family was Le 10,800,000.00, how much was spent on food?",
+      "options": {
+        "A": "Le 2,250,000.00",
+        "B": "Le 2,700,000.00",
+        "C": "Le 3,600,000.00",
+        "D": "Le 4,500,000.00"
+      },
+      "image": "/questions/mathematics/images/2016/obj_q30.jpg",
+      "answer": "C",
+      "answer_text": "Le 3,600,000.00"
+    },
+    {
+      "number": 31,
+      "question": "A fair die is thrown two times. What is the probability that the sum of the scores is at least 10?",
+      "options": {
+        "A": "5/36",
+        "B": "1/6",
+        "C": "5/18",
+        "D": "2/3"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "1/6"
+    },
+    {
+      "number": 32,
+      "question": "The marks of eight students in a test are: 10, 4, 5, 3, 14, 13, 16 and 7. Find the range.",
+      "options": {
+        "A": "16",
+        "B": "14",
+        "C": "13",
+        "D": "11"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "13"
+    },
+    {
+      "number": 33,
+      "question": "If log₂ (3x − 1) = 5, find x.",
+      "options": {
+        "A": "2.00",
+        "B": "3.67",
+        "C": "8.67",
+        "D": "11.00"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "11.00"
+    },
+    {
+      "number": 34,
+      "question": "A sphere of radius r cm has the same volume as a cylinder of radius 3 cm and height 4 cm. Find the value of r.",
+      "options": {
+        "A": "2/3",
+        "B": "2",
+        "C": "3",
+        "D": "6"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "3"
+    },
+    {
+      "number": 35,
+      "question": "Express 1975 correct to 2 significant figures.",
+      "options": {
+        "A": "20",
+        "B": "1,900",
+        "C": "1,980",
+        "D": "2,000"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "2,000"
+    },
+    {
+      "number": 36,
+      "question": "In the diagram, MOPQ is a trapezium with QP ∥ MO, MQ ∥ NP, NQ ∥ OP, |QP| = 9 cm and the height of ΔQNP = 6 cm. Calculate the area of the trapezium.",
+      "options": {
+        "A": "96 cm²",
+        "B": "90 cm²",
+        "C": "81 cm²",
+        "D": "27 cm²"
+      },
+      "image": "/questions/mathematics/images/2016/obj_q36.jpg",
+      "answer": "C",
+      "answer_text": "81 cm²",
+      "note": "The photo shows 'QP//MO, MQ// NP, NQ//OP'; the second line is partly cut at the page edge."
+    },
+    {
+      "number": 37,
+      "question": "The perimeter of a sector of a circle of radius 21 cm is 64 cm. Find the angle of the sector. [Take π = 22/7]",
+      "options": {
+        "A": "70°",
+        "B": "60°",
+        "C": "55°",
+        "D": "42°"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "60°"
+    },
+    {
+      "number": 38,
+      "question": "Examine M′ ∩ N from the Venn diagram.",
+      "options": {
+        "A": "{f, g}",
+        "B": "{e}",
+        "C": "{e, f, g}",
+        "D": "{e, f, g}"
+      },
+      "image": "/questions/mathematics/images/2016/obj_q38.jpg",
+      "answer": "A",
+      "answer_text": "{f, g}",
+      "note": "Options C and D both look like {e, f, g} in the photo. The answer is A either way."
+    },
+    {
+      "number": 39,
+      "question": "If 20 (mod 9) is equivalent to y (mod 6), find y.",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "2"
+    },
+    {
+      "number": 40,
+      "question": "Simplify: ((p − r)² − r²)/(2p² − 4pr)",
+      "options": {
+        "A": "1/2",
+        "B": "p − 2r",
+        "C": "1/(p − 2r)",
+        "D": "2p/(p − 2r)"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "1/2"
+    },
+    {
+      "number": 41,
+      "question": "In the diagram, O is the centre of the circle, ∠QPS = 100°, ∠PSQ = 60° and ∠QSR = 80°. Calculate ∠SQR.",
+      "options": {
+        "A": "20°",
+        "B": "40°",
+        "C": "60°",
+        "D": "80°"
+      },
+      "image": "/questions/mathematics/images/2016/obj_q41.jpg",
+      "answer": "A",
+      "answer_text": "20°"
+    },
+    {
+      "number": 42,
+      "question": "A bag contains 5 red and 4 blue identical balls. If two balls are selected at random from the bag, one after the other, with replacement, find the probability that the first is red and the second is blue.",
+      "options": {
+        "A": "2/9",
+        "B": "5/18",
+        "C": "20/81",
+        "D": "5/9"
+      },
+      "image": null,
+      "answer": "C",
+      "answer_text": "20/81"
+    },
+    {
+      "number": 43,
+      "question": "The relation y = x² + 2x + k passes through the point (2, 0). Find the value of k.",
+      "options": {
+        "A": "−8",
+        "B": "−4",
+        "C": "4",
+        "D": "8"
+      },
+      "image": null,
+      "answer": "A",
+      "answer_text": "−8"
+    },
+    {
+      "number": 44,
+      "question": "Find the next three terms of the sequence: 0, 1, 1, 2, 3, 5, 8 ...",
+      "options": {
+        "A": "13, 19, 23",
+        "B": "9, 11, 13",
+        "C": "11, 15, 19",
+        "D": "13, 21, 34"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "13, 21, 34"
+    },
+    {
+      "number": 45,
+      "question": "Find the lower quartile of the distribution illustrated by the cumulative frequency curve.",
+      "options": {
+        "A": "17.5",
+        "B": "19.0",
+        "C": "27.5",
+        "D": "28.0"
+      },
+      "image": "/questions/mathematics/images/2016/obj_q45.jpg",
+      "answer": "B",
+      "answer_text": "19.0"
+    },
+    {
+      "number": 46,
+      "question": "The ratio of the exterior angle to the interior angle of a regular polygon is 1:11. How many sides has the polygon?",
+      "options": {
+        "A": "30",
+        "B": "24",
+        "C": "18",
+        "D": "12"
+      },
+      "image": null,
+      "answer": "B",
+      "answer_text": "24"
+    },
+    {
+      "number": 47,
+      "question": "Halima is n years old. Her brother's age is 5 years more than half of her age. How old is her brother?",
+      "options": {
+        "A": "n/2 + 5/2",
+        "B": "n/2 − 5",
+        "C": "5 − n/2",
+        "D": "n/2 + 5"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "n/2 + 5"
+    },
+    {
+      "number": 48,
+      "question": "In the diagram, MN is a chord of a circle KMN, centre O and radius 10 cm. If ∠MON = 140°, find, correct to the nearest cm, the length of the chord MN.",
+      "options": {
+        "A": "19 cm",
+        "B": "18 cm",
+        "C": "17 cm",
+        "D": "12 cm"
+      },
+      "image": "/questions/mathematics/images/2016/obj_q48.jpg",
+      "answer": "A",
+      "answer_text": "19 cm"
+    },
+    {
+      "number": 49,
+      "question": "An object is 6 m away from the base of a mast. If the angle of depression of the object from the top of the mast is 50°, find, correct to 2 decimal places, the height of the mast.",
+      "options": {
+        "A": "8.60 m",
+        "B": "7.83 m",
+        "C": "7.51 m",
+        "D": "7.15 m"
+      },
+      "image": null,
+      "answer": "D",
+      "answer_text": "7.15 m",
+      "note": "The book's diagram for this question appears only with the solution (page 169)."
+    },
+    {
+      "number": 50,
+      "question": "From the diagram, which of the following is true?",
+      "options": {
+        "A": "m + n + p = 180°",
+        "B": "m + n = 180°",
+        "C": "m = p + n",
+        "D": "n = m + p"
+      },
+      "image": "/questions/mathematics/images/2016/obj_q50.jpg",
+      "answer": "D",
+      "answer_text": "n = m + p"
+    }
+  ]
+}

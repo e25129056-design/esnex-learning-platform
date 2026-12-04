@@ -1,0 +1,1682 @@
+[
+  {
+    "question_number": 1,
+    "question": "The doctor does not think the patient will recover; the signs are ominous rather than .......... .",
+    "options": {
+      "a": "obvious",
+      "b": "feasible",
+      "c": "encouraging",
+      "d": "gloomy"
+    },
+    "answer": "c",
+    "paper_id": 1
+  },
+  {
+    "question_number": 2,
+    "question": "You should not say things that will enrage the children, rather than ............. them.",
+    "options": {
+      "a": "silence",
+      "b": "celebrate",
+      "c": "pacify",
+      "d": "honour"
+    },
+    "answer": "c",
+    "paper_id": 1
+  },
+  {
+    "question_number": 3,
+    "question": "Ada is very presumptuous, but her brother is .......... .",
+    "options": {
+      "a": "conceited",
+      "b": "modest",
+      "c": "overbearing",
+      "d": "audacious"
+    },
+    "answer": "b",
+    "paper_id": 1
+  },
+  {
+    "question_number": 4,
+    "question": "The lies she told will merely exacerbate the situation rather than ............. it.",
+    "options": {
+      "a": "aid",
+      "b": "improve",
+      "c": "reduce",
+      "d": "appease"
+    },
+    "answer": "b",
+    "paper_id": 1
+  },
+  {
+    "question_number": 5,
+    "question": "Although the economy is now weak, it was once ............ .",
+    "options": {
+      "a": "bouncing",
+      "b": "agile",
+      "c": "flourishing",
+      "d": "glamorous"
+    },
+    "answer": "c",
+    "paper_id": 1
+  },
+  {
+    "question_number": 6,
+    "question": "The hope with which he assumed office contrasts with the ............ with which he is leaving.",
+    "options": {
+      "a": "distress",
+      "b": "distrust",
+      "c": "despair",
+      "d": "disgust"
+    },
+    "answer": "c",
+    "paper_id": 1
+  },
+  {
+    "question_number": 7,
+    "question": "Tindani's explanations are always vague but Baba's are often .............. .",
+    "options": {
+      "a": "bizarre",
+      "b": "confusing",
+      "c": "clear",
+      "d": "brief"
+    },
+    "answer": "c",
+    "paper_id": 1
+  },
+  {
+    "question_number": 8,
+    "question": "Their present .......... lifestyle is quite different from the extravagant one they were used to.",
+    "options": {
+      "a": "frugal",
+      "b": "humble",
+      "c": "indigent",
+      "d": "pitiable"
+    },
+    "answer": "a",
+    "paper_id": 1
+  },
+  {
+    "question_number": 9,
+    "question": "Mary's .............. mood was ruined by her sick father's pathetic condition.",
+    "options": {
+      "a": "cheerful",
+      "b": "real",
+      "c": "marvellous",
+      "d": "strong"
+    },
+    "answer": "a",
+    "paper_id": 1
+  },
+  {
+    "question_number": 10,
+    "question": "While the chairman is very rigid in decision making, his deputy is rather ............ .",
+    "options": {
+      "a": "elastic",
+      "b": "flexible",
+      "c": "mobile",
+      "d": "reserved"
+    },
+    "answer": "b",
+    "paper_id": 1
+  },
+  {
+    "question_number": 11,
+    "question": "The doctor does not think the patient will recover; the signs are ominous rather than .......... .",
+    "options": {
+      "a": "obvious",
+      "b": "feasible",
+      "c": "encouraging",
+      "d": "gloomy"
+    },
+    "answer": "c",
+    "paper_id": 2
+  },
+  {
+    "question_number": 12,
+    "question": "You should not say things that will enrage the children, rather than ............. them.",
+    "options": {
+      "a": "silence",
+      "b": "celebrate",
+      "c": "pacify",
+      "d": "honour"
+    },
+    "answer": "c",
+    "paper_id": 2
+  },
+  {
+    "question_number": 13,
+    "question": "Ada is very presumptuous, but her brother is .......... .",
+    "options": {
+      "a": "conceited",
+      "b": "modest",
+      "c": "overbearing",
+      "d": "audacious"
+    },
+    "answer": "b",
+    "paper_id": 2
+  },
+  {
+    "question_number": 14,
+    "question": "The lies she told will merely exacerbate the situation rather than ............. it.",
+    "options": {
+      "a": "aid",
+      "b": "improve",
+      "c": "reduce",
+      "d": "appease"
+    },
+    "answer": "b",
+    "paper_id": 2
+  },
+  {
+    "question_number": 15,
+    "question": "Although the economy is now weak, it was once ............ .",
+    "options": {
+      "a": "bouncing",
+      "b": "agile",
+      "c": "flourishing",
+      "d": "glamorous"
+    },
+    "answer": "c",
+    "paper_id": 2
+  },
+  {
+    "question_number": 16,
+    "question": "The hope with which he assumed office contrasts with the ............ with which he is leaving.",
+    "options": {
+      "a": "distress",
+      "b": "distrust",
+      "c": "despair",
+      "d": "disgust"
+    },
+    "answer": "c",
+    "paper_id": 2
+  },
+  {
+    "question_number": 17,
+    "question": "Tindani's explanations are always vague but Baba's are often .............. .",
+    "options": {
+      "a": "bizarre",
+      "b": "confusing",
+      "c": "clear",
+      "d": "brief"
+    },
+    "answer": "c",
+    "paper_id": 2
+  },
+  {
+    "question_number": 18,
+    "question": "Their present .......... lifestyle is quite different from the extravagant one they were used to.",
+    "options": {
+      "a": "frugal",
+      "b": "humble",
+      "c": "indigent",
+      "d": "pitiable"
+    },
+    "answer": "a",
+    "paper_id": 2
+  },
+  {
+    "question_number": 19,
+    "question": "Mary's .............. mood was ruined by her sick father's pathetic condition.",
+    "options": {
+      "a": "cheerful",
+      "b": "real",
+      "c": "marvellous",
+      "d": "strong"
+    },
+    "answer": "a",
+    "paper_id": 2
+  },
+  {
+    "question_number": 20,
+    "question": "While the chairman is very rigid in decision making, his deputy is rather ............ .",
+    "options": {
+      "a": "elastic",
+      "b": "flexible",
+      "c": "mobile",
+      "d": "reserved"
+    },
+    "answer": "b",
+    "paper_id": 2
+  },
+  {
+    "question_number": 21,
+    "question": "The doctor does not think the patient will recover; the signs are ominous rather than .......... .",
+    "options": {
+      "a": "obvious",
+      "b": "feasible",
+      "c": "encouraging",
+      "d": "gloomy"
+    },
+    "answer": "c",
+    "paper_id": 3
+  },
+  {
+    "question_number": 22,
+    "question": "You should not say things that will enrage the children, rather than ............. them.",
+    "options": {
+      "a": "silence",
+      "b": "celebrate",
+      "c": "pacify",
+      "d": "honour"
+    },
+    "answer": "c",
+    "paper_id": 3
+  },
+  {
+    "question_number": 23,
+    "question": "Ada is very presumptuous, but her brother is .......... .",
+    "options": {
+      "a": "conceited",
+      "b": "modest",
+      "c": "overbearing",
+      "d": "audacious"
+    },
+    "answer": "b",
+    "paper_id": 3
+  },
+  {
+    "question_number": 24,
+    "question": "The lies she told will merely exacerbate the situation rather than ............. it.",
+    "options": {
+      "a": "aid",
+      "b": "improve",
+      "c": "reduce",
+      "d": "appease"
+    },
+    "answer": "b",
+    "paper_id": 3
+  },
+  {
+    "question_number": 25,
+    "question": "Although the economy is now weak, it was once ............ .",
+    "options": {
+      "a": "bouncing",
+      "b": "agile",
+      "c": "flourishing",
+      "d": "glamorous"
+    },
+    "answer": "c",
+    "paper_id": 3
+  },
+  {
+    "question_number": 26,
+    "question": "The hope with which he assumed office contrasts with the ............ with which he is leaving.",
+    "options": {
+      "a": "distress",
+      "b": "distrust",
+      "c": "despair",
+      "d": "disgust"
+    },
+    "answer": "c",
+    "paper_id": 3
+  },
+  {
+    "question_number": 27,
+    "question": "Tindani's explanations are always vague but Baba's are often .............. .",
+    "options": {
+      "a": "bizarre",
+      "b": "confusing",
+      "c": "clear",
+      "d": "brief"
+    },
+    "answer": "c",
+    "paper_id": 3
+  },
+  {
+    "question_number": 28,
+    "question": "Their present .......... lifestyle is quite different from the extravagant one they were used to.",
+    "options": {
+      "a": "frugal",
+      "b": "humble",
+      "c": "indigent",
+      "d": "pitiable"
+    },
+    "answer": "a",
+    "paper_id": 3
+  },
+  {
+    "question_number": 29,
+    "question": "Mary's .............. mood was ruined by her sick father's pathetic condition.",
+    "options": {
+      "a": "cheerful",
+      "b": "real",
+      "c": "marvellous",
+      "d": "strong"
+    },
+    "answer": "a",
+    "paper_id": 3
+  },
+  {
+    "question_number": 30,
+    "question": "While the chairman is very rigid in decision making, his deputy is rather ............ .",
+    "options": {
+      "a": "elastic",
+      "b": "flexible",
+      "c": "mobile",
+      "d": "reserved"
+    },
+    "answer": "b",
+    "paper_id": 3
+  },
+  {
+    "question_number": 31,
+    "question": "The doctor does not think the patient will recover; the signs are ominous rather than .......... .",
+    "options": {
+      "a": "obvious",
+      "b": "feasible",
+      "c": "encouraging",
+      "d": "gloomy"
+    },
+    "answer": "c",
+    "paper_id": 4
+  },
+  {
+    "question_number": 32,
+    "question": "You should not say things that will enrage the children, rather than ............. them.",
+    "options": {
+      "a": "silence",
+      "b": "celebrate",
+      "c": "pacify",
+      "d": "honour"
+    },
+    "answer": "c",
+    "paper_id": 4
+  },
+  {
+    "question_number": 33,
+    "question": "Ada is very presumptuous, but her brother is .......... .",
+    "options": {
+      "a": "conceited",
+      "b": "modest",
+      "c": "overbearing",
+      "d": "audacious"
+    },
+    "answer": "b",
+    "paper_id": 4
+  },
+  {
+    "question_number": 34,
+    "question": "The lies she told will merely exacerbate the situation rather than ............. it.",
+    "options": {
+      "a": "aid",
+      "b": "improve",
+      "c": "reduce",
+      "d": "appease"
+    },
+    "answer": "b",
+    "paper_id": 4
+  },
+  {
+    "question_number": 35,
+    "question": "Although the economy is now weak, it was once ............ .",
+    "options": {
+      "a": "bouncing",
+      "b": "agile",
+      "c": "flourishing",
+      "d": "glamorous"
+    },
+    "answer": "c",
+    "paper_id": 4
+  },
+  {
+    "question_number": 36,
+    "question": "The hope with which he assumed office contrasts with the ............ with which he is leaving.",
+    "options": {
+      "a": "distress",
+      "b": "distrust",
+      "c": "despair",
+      "d": "disgust"
+    },
+    "answer": "c",
+    "paper_id": 4
+  },
+  {
+    "question_number": 37,
+    "question": "Tindani's explanations are always vague but Baba's are often .............. .",
+    "options": {
+      "a": "bizarre",
+      "b": "confusing",
+      "c": "clear",
+      "d": "brief"
+    },
+    "answer": "c",
+    "paper_id": 4
+  },
+  {
+    "question_number": 38,
+    "question": "Their present .......... lifestyle is quite different from the extravagant one they were used to.",
+    "options": {
+      "a": "frugal",
+      "b": "humble",
+      "c": "indigent",
+      "d": "pitiable"
+    },
+    "answer": "a",
+    "paper_id": 4
+  },
+  {
+    "question_number": 39,
+    "question": "Mary's .............. mood was ruined by her sick father's pathetic condition.",
+    "options": {
+      "a": "cheerful",
+      "b": "real",
+      "c": "marvellous",
+      "d": "strong"
+    },
+    "answer": "a",
+    "paper_id": 4
+  },
+  {
+    "question_number": 40,
+    "question": "While the chairman is very rigid in decision making, his deputy is rather ............ .",
+    "options": {
+      "a": "elastic",
+      "b": "flexible",
+      "c": "mobile",
+      "d": "reserved"
+    },
+    "answer": "b",
+    "paper_id": 4
+  },
+  {
+    "question_number": 41,
+    "question": "The doctor does not think the patient will recover; the signs are ominous rather than .......... .",
+    "options": {
+      "a": "obvious",
+      "b": "feasible",
+      "c": "encouraging",
+      "d": "gloomy"
+    },
+    "answer": "c",
+    "paper_id": 5
+  },
+  {
+    "question_number": 42,
+    "question": "You should not say things that will enrage the children, rather than ............. them.",
+    "options": {
+      "a": "silence",
+      "b": "celebrate",
+      "c": "pacify",
+      "d": "honour"
+    },
+    "answer": "c",
+    "paper_id": 5
+  },
+  {
+    "question_number": 43,
+    "question": "Ada is very presumptuous, but her brother is .......... .",
+    "options": {
+      "a": "conceited",
+      "b": "modest",
+      "c": "overbearing",
+      "d": "audacious"
+    },
+    "answer": "b",
+    "paper_id": 5
+  },
+  {
+    "question_number": 44,
+    "question": "The lies she told will merely exacerbate the situation rather than ............. it.",
+    "options": {
+      "a": "aid",
+      "b": "improve",
+      "c": "reduce",
+      "d": "appease"
+    },
+    "answer": "b",
+    "paper_id": 5
+  },
+  {
+    "question_number": 45,
+    "question": "Although the economy is now weak, it was once ............ .",
+    "options": {
+      "a": "bouncing",
+      "b": "agile",
+      "c": "flourishing",
+      "d": "glamorous"
+    },
+    "answer": "c",
+    "paper_id": 5
+  },
+  {
+    "question_number": 46,
+    "question": "The hope with which he assumed office contrasts with the ............ with which he is leaving.",
+    "options": {
+      "a": "distress",
+      "b": "distrust",
+      "c": "despair",
+      "d": "disgust"
+    },
+    "answer": "c",
+    "paper_id": 5
+  },
+  {
+    "question_number": 47,
+    "question": "Tindani's explanations are always vague but Baba's are often .............. .",
+    "options": {
+      "a": "bizarre",
+      "b": "confusing",
+      "c": "clear",
+      "d": "brief"
+    },
+    "answer": "c",
+    "paper_id": 5
+  },
+  {
+    "question_number": 48,
+    "question": "Their present .......... lifestyle is quite different from the extravagant one they were used to.",
+    "options": {
+      "a": "frugal",
+      "b": "humble",
+      "c": "indigent",
+      "d": "pitiable"
+    },
+    "answer": "a",
+    "paper_id": 5
+  },
+  {
+    "question_number": 49,
+    "question": "Mary's .............. mood was ruined by her sick father's pathetic condition.",
+    "options": {
+      "a": "cheerful",
+      "b": "real",
+      "c": "marvellous",
+      "d": "strong"
+    },
+    "answer": "a",
+    "paper_id": 5
+  },
+  {
+    "question_number": 50,
+    "question": "While the chairman is very rigid in decision making, his deputy is rather ............ .",
+    "options": {
+      "a": "elastic",
+      "b": "flexible",
+      "c": "mobile",
+      "d": "reserved"
+    },
+    "answer": "b",
+    "paper_id": 5
+  },
+  {
+    "question_number": 51,
+    "question": "The doctor does not think the patient will recover; the signs are ominous rather than .......... .",
+    "options": {
+      "a": "obvious",
+      "b": "feasible",
+      "c": "encouraging",
+      "d": "gloomy"
+    },
+    "answer": "c",
+    "paper_id": 6
+  },
+  {
+    "question_number": 52,
+    "question": "You should not say things that will enrage the children, rather than ............. them.",
+    "options": {
+      "a": "silence",
+      "b": "celebrate",
+      "c": "pacify",
+      "d": "honour"
+    },
+    "answer": "c",
+    "paper_id": 6
+  },
+  {
+    "question_number": 53,
+    "question": "Ada is very presumptuous, but her brother is .......... .",
+    "options": {
+      "a": "conceited",
+      "b": "modest",
+      "c": "overbearing",
+      "d": "audacious"
+    },
+    "answer": "b",
+    "paper_id": 6
+  },
+  {
+    "question_number": 54,
+    "question": "The lies she told will merely exacerbate the situation rather than ............. it.",
+    "options": {
+      "a": "aid",
+      "b": "improve",
+      "c": "reduce",
+      "d": "appease"
+    },
+    "answer": "b",
+    "paper_id": 6
+  },
+  {
+    "question_number": 55,
+    "question": "Although the economy is now weak, it was once ............ .",
+    "options": {
+      "a": "bouncing",
+      "b": "agile",
+      "c": "flourishing",
+      "d": "glamorous"
+    },
+    "answer": "c",
+    "paper_id": 6
+  },
+  {
+    "question_number": 56,
+    "question": "The hope with which he assumed office contrasts with the ............ with which he is leaving.",
+    "options": {
+      "a": "distress",
+      "b": "distrust",
+      "c": "despair",
+      "d": "disgust"
+    },
+    "answer": "c",
+    "paper_id": 6
+  },
+  {
+    "question_number": 57,
+    "question": "Tindani's explanations are always vague but Baba's are often .............. .",
+    "options": {
+      "a": "bizarre",
+      "b": "confusing",
+      "c": "clear",
+      "d": "brief"
+    },
+    "answer": "c",
+    "paper_id": 6
+  },
+  {
+    "question_number": 58,
+    "question": "Their present .......... lifestyle is quite different from the extravagant one they were used to.",
+    "options": {
+      "a": "frugal",
+      "b": "humble",
+      "c": "indigent",
+      "d": "pitiable"
+    },
+    "answer": "a",
+    "paper_id": 6
+  },
+  {
+    "question_number": 59,
+    "question": "Mary's .............. mood was ruined by her sick father's pathetic condition.",
+    "options": {
+      "a": "cheerful",
+      "b": "real",
+      "c": "marvellous",
+      "d": "strong"
+    },
+    "answer": "a",
+    "paper_id": 6
+  },
+  {
+    "question_number": 60,
+    "question": "While the chairman is very rigid in decision making, his deputy is rather ............ .",
+    "options": {
+      "a": "elastic",
+      "b": "flexible",
+      "c": "mobile",
+      "d": "reserved"
+    },
+    "answer": "b",
+    "paper_id": 6
+  },
+  {
+    "question_number": 61,
+    "question": "The doctor does not think the patient will recover; the signs are ominous rather than .......... .",
+    "options": {
+      "a": "obvious",
+      "b": "feasible",
+      "c": "encouraging",
+      "d": "gloomy"
+    },
+    "answer": "c",
+    "paper_id": 7
+  },
+  {
+    "question_number": 62,
+    "question": "You should not say things that will enrage the children, rather than ............. them.",
+    "options": {
+      "a": "silence",
+      "b": "celebrate",
+      "c": "pacify",
+      "d": "honour"
+    },
+    "answer": "c",
+    "paper_id": 7
+  },
+  {
+    "question_number": 63,
+    "question": "Ada is very presumptuous, but her brother is .......... .",
+    "options": {
+      "a": "conceited",
+      "b": "modest",
+      "c": "overbearing",
+      "d": "audacious"
+    },
+    "answer": "b",
+    "paper_id": 7
+  },
+  {
+    "question_number": 64,
+    "question": "The lies she told will merely exacerbate the situation rather than ............. it.",
+    "options": {
+      "a": "aid",
+      "b": "improve",
+      "c": "reduce",
+      "d": "appease"
+    },
+    "answer": "b",
+    "paper_id": 7
+  },
+  {
+    "question_number": 65,
+    "question": "Although the economy is now weak, it was once ............ .",
+    "options": {
+      "a": "bouncing",
+      "b": "agile",
+      "c": "flourishing",
+      "d": "glamorous"
+    },
+    "answer": "c",
+    "paper_id": 7
+  },
+  {
+    "question_number": 66,
+    "question": "The hope with which he assumed office contrasts with the ............ with which he is leaving.",
+    "options": {
+      "a": "distress",
+      "b": "distrust",
+      "c": "despair",
+      "d": "disgust"
+    },
+    "answer": "c",
+    "paper_id": 7
+  },
+  {
+    "question_number": 67,
+    "question": "Tindani's explanations are always vague but Baba's are often .............. .",
+    "options": {
+      "a": "bizarre",
+      "b": "confusing",
+      "c": "clear",
+      "d": "brief"
+    },
+    "answer": "c",
+    "paper_id": 7
+  },
+  {
+    "question_number": 68,
+    "question": "Their present .......... lifestyle is quite different from the extravagant one they were used to.",
+    "options": {
+      "a": "frugal",
+      "b": "humble",
+      "c": "indigent",
+      "d": "pitiable"
+    },
+    "answer": "a",
+    "paper_id": 7
+  },
+  {
+    "question_number": 69,
+    "question": "Mary's .............. mood was ruined by her sick father's pathetic condition.",
+    "options": {
+      "a": "cheerful",
+      "b": "real",
+      "c": "marvellous",
+      "d": "strong"
+    },
+    "answer": "a",
+    "paper_id": 7
+  },
+  {
+    "question_number": 70,
+    "question": "While the chairman is very rigid in decision making, his deputy is rather ............ .",
+    "options": {
+      "a": "elastic",
+      "b": "flexible",
+      "c": "mobile",
+      "d": "reserved"
+    },
+    "answer": "b",
+    "paper_id": 7
+  },
+  {
+    "question_number": 71,
+    "question": "The doctor does not think the patient will recover; the signs are ominous rather than .......... .",
+    "options": {
+      "a": "obvious",
+      "b": "feasible",
+      "c": "encouraging",
+      "d": "gloomy"
+    },
+    "answer": "c",
+    "paper_id": 8
+  },
+  {
+    "question_number": 72,
+    "question": "You should not say things that will enrage the children, rather than ............. them.",
+    "options": {
+      "a": "silence",
+      "b": "celebrate",
+      "c": "pacify",
+      "d": "honour"
+    },
+    "answer": "c",
+    "paper_id": 8
+  },
+  {
+    "question_number": 73,
+    "question": "Ada is very presumptuous, but her brother is .......... .",
+    "options": {
+      "a": "conceited",
+      "b": "modest",
+      "c": "overbearing",
+      "d": "audacious"
+    },
+    "answer": "b",
+    "paper_id": 8
+  },
+  {
+    "question_number": 74,
+    "question": "The lies she told will merely exacerbate the situation rather than ............. it.",
+    "options": {
+      "a": "aid",
+      "b": "improve",
+      "c": "reduce",
+      "d": "appease"
+    },
+    "answer": "b",
+    "paper_id": 8
+  },
+  {
+    "question_number": 75,
+    "question": "Although the economy is now weak, it was once ............ .",
+    "options": {
+      "a": "bouncing",
+      "b": "agile",
+      "c": "flourishing",
+      "d": "glamorous"
+    },
+    "answer": "c",
+    "paper_id": 8
+  },
+  {
+    "question_number": 76,
+    "question": "The hope with which he assumed office contrasts with the ............ with which he is leaving.",
+    "options": {
+      "a": "distress",
+      "b": "distrust",
+      "c": "despair",
+      "d": "disgust"
+    },
+    "answer": "c",
+    "paper_id": 8
+  },
+  {
+    "question_number": 77,
+    "question": "Tindani's explanations are always vague but Baba's are often .............. .",
+    "options": {
+      "a": "bizarre",
+      "b": "confusing",
+      "c": "clear",
+      "d": "brief"
+    },
+    "answer": "c",
+    "paper_id": 8
+  },
+  {
+    "question_number": 78,
+    "question": "Their present .......... lifestyle is quite different from the extravagant one they were used to.",
+    "options": {
+      "a": "frugal",
+      "b": "humble",
+      "c": "indigent",
+      "d": "pitiable"
+    },
+    "answer": "a",
+    "paper_id": 8
+  },
+  {
+    "question_number": 79,
+    "question": "Mary's .............. mood was ruined by her sick father's pathetic condition.",
+    "options": {
+      "a": "cheerful",
+      "b": "real",
+      "c": "marvellous",
+      "d": "strong"
+    },
+    "answer": "a",
+    "paper_id": 8
+  },
+  {
+    "question_number": 80,
+    "question": "While the chairman is very rigid in decision making, his deputy is rather ............ .",
+    "options": {
+      "a": "elastic",
+      "b": "flexible",
+      "c": "mobile",
+      "d": "reserved"
+    },
+    "answer": "b",
+    "paper_id": 8
+  },
+  {
+    "question_number": 81,
+    "question": "The doctor does not think the patient will recover; the signs are ominous rather than .......... .",
+    "options": {
+      "a": "obvious",
+      "b": "feasible",
+      "c": "encouraging",
+      "d": "gloomy"
+    },
+    "answer": "c",
+    "paper_id": 9
+  },
+  {
+    "question_number": 82,
+    "question": "You should not say things that will enrage the children, rather than ............. them.",
+    "options": {
+      "a": "silence",
+      "b": "celebrate",
+      "c": "pacify",
+      "d": "honour"
+    },
+    "answer": "c",
+    "paper_id": 9
+  },
+  {
+    "question_number": 83,
+    "question": "Ada is very presumptuous, but her brother is .......... .",
+    "options": {
+      "a": "conceited",
+      "b": "modest",
+      "c": "overbearing",
+      "d": "audacious"
+    },
+    "answer": "b",
+    "paper_id": 9
+  },
+  {
+    "question_number": 84,
+    "question": "The lies she told will merely exacerbate the situation rather than ............. it.",
+    "options": {
+      "a": "aid",
+      "b": "improve",
+      "c": "reduce",
+      "d": "appease"
+    },
+    "answer": "b",
+    "paper_id": 9
+  },
+  {
+    "question_number": 85,
+    "question": "Although the economy is now weak, it was once ............ .",
+    "options": {
+      "a": "bouncing",
+      "b": "agile",
+      "c": "flourishing",
+      "d": "glamorous"
+    },
+    "answer": "c",
+    "paper_id": 9
+  },
+  {
+    "question_number": 86,
+    "question": "The hope with which he assumed office contrasts with the ............ with which he is leaving.",
+    "options": {
+      "a": "distress",
+      "b": "distrust",
+      "c": "despair",
+      "d": "disgust"
+    },
+    "answer": "c",
+    "paper_id": 9
+  },
+  {
+    "question_number": 87,
+    "question": "Tindani's explanations are always vague but Baba's are often .............. .",
+    "options": {
+      "a": "bizarre",
+      "b": "confusing",
+      "c": "clear",
+      "d": "brief"
+    },
+    "answer": "c",
+    "paper_id": 9
+  },
+  {
+    "question_number": 88,
+    "question": "Their present .......... lifestyle is quite different from the extravagant one they were used to.",
+    "options": {
+      "a": "frugal",
+      "b": "humble",
+      "c": "indigent",
+      "d": "pitiable"
+    },
+    "answer": "a",
+    "paper_id": 9
+  },
+  {
+    "question_number": 89,
+    "question": "Mary's .............. mood was ruined by her sick father's pathetic condition.",
+    "options": {
+      "a": "cheerful",
+      "b": "real",
+      "c": "marvellous",
+      "d": "strong"
+    },
+    "answer": "a",
+    "paper_id": 9
+  },
+  {
+    "question_number": 90,
+    "question": "While the chairman is very rigid in decision making, his deputy is rather ............ .",
+    "options": {
+      "a": "elastic",
+      "b": "flexible",
+      "c": "mobile",
+      "d": "reserved"
+    },
+    "answer": "b",
+    "paper_id": 9
+  },
+  {
+    "question_number": 91,
+    "question": "While Mr. Ade is .........., his son is a novice.",
+    "options": {
+      "a": "enlightened",
+      "b": "competent",
+      "c": "clever",
+      "d": "experienced"
+    },
+    "answer": "d",
+    "paper_id": 10
+  },
+  {
+    "question_number": 92,
+    "question": "It is better to use persuasion rather than .......... to get witnesses to court.",
+    "options": {
+      "a": "effort",
+      "b": "coercion",
+      "c": "influence",
+      "d": "pressure"
+    },
+    "answer": "b",
+    "paper_id": 10
+  },
+  {
+    "question_number": 93,
+    "question": "The animosity between Fatou and Sheku is shocking, considering the .......... they once shared.",
+    "options": {
+      "a": "company",
+      "b": "friendship",
+      "c": "peace",
+      "d": "understanding"
+    },
+    "answer": "b",
+    "paper_id": 10
+  },
+  {
+    "question_number": 94,
+    "question": "The reckless driver was admonished to be ...........",
+    "options": {
+      "a": "cautious",
+      "b": "responsible",
+      "c": "reliable",
+      "d": "considerate"
+    },
+    "answer": "a",
+    "paper_id": 10
+  },
+  {
+    "question_number": 95,
+    "question": "The old man rebuked the thug and his children .......... him for doing so.",
+    "options": {
+      "a": "commended",
+      "b": "embraced",
+      "c": "thanked",
+      "d": "supported"
+    },
+    "answer": "a",
+    "paper_id": 10
+  },
+  {
+    "question_number": 96,
+    "question": "All drivers were enjoined to obtain genuine and not .......... licences.",
+    "options": {
+      "a": "artificial",
+      "b": "fraudulent",
+      "c": "fake",
+      "d": "substandard"
+    },
+    "answer": "c",
+    "paper_id": 10
+  },
+  {
+    "question_number": 97,
+    "question": "There was an agitation for the .......... law on libel to be re-enacted.",
+    "options": {
+      "a": "enforced",
+      "b": "repealed",
+      "c": "rejected",
+      "d": "cancelled"
+    },
+    "answer": "b",
+    "paper_id": 10
+  },
+  {
+    "question_number": 98,
+    "question": "The two political parties live today in .......... after four years of hostility.",
+    "options": {
+      "a": "happiness",
+      "b": "amity",
+      "c": "agreement",
+      "d": "freedom"
+    },
+    "answer": "b",
+    "paper_id": 10
+  },
+  {
+    "question_number": 99,
+    "question": "The champions were elated after the tournament while their opponents looked ...........",
+    "options": {
+      "a": "baffled",
+      "b": "dejected",
+      "c": "pitiful",
+      "d": "frightened"
+    },
+    "answer": "b",
+    "paper_id": 10
+  },
+  {
+    "question_number": 100,
+    "question": "That engineer was said to have used inferior rather than .......... materials in the construction of the collapsed building.",
+    "options": {
+      "a": "excellent",
+      "b": "recommended",
+      "c": "quality",
+      "d": "exceptional"
+    },
+    "answer": "c",
+    "paper_id": 10
+  },
+  {
+    "question_number": 101,
+    "question": "Obi's family is known for their audacity, so one is surprised at his ...........",
+    "options": {
+      "a": "cowardice",
+      "b": "irritability",
+      "c": "moodiness",
+      "d": "insolence"
+    },
+    "answer": "a",
+    "paper_id": 11
+  },
+  {
+    "question_number": 102,
+    "question": "Bayo is careless in his ways while Tayo is ...........",
+    "options": {
+      "a": "lovable",
+      "b": "meticulous",
+      "c": "difficult",
+      "d": "reserved"
+    },
+    "answer": "b",
+    "paper_id": 11
+  },
+  {
+    "question_number": 103,
+    "question": "In this country, the law against armed robbery is stringent whereas that against smoking in public places is ...........",
+    "options": {
+      "a": "accurate",
+      "b": "complex",
+      "c": "lax",
+      "d": "easy"
+    },
+    "answer": "c",
+    "paper_id": 11
+  },
+  {
+    "question_number": 104,
+    "question": "The purpose of education is to facilitate progress, not to .......... it.",
+    "options": {
+      "a": "prevent",
+      "b": "impede",
+      "c": "stampede",
+      "d": "restrain"
+    },
+    "answer": "b",
+    "paper_id": 11
+  },
+  {
+    "question_number": 105,
+    "question": "These days, many people concentrate on temporal things to the detriment of the ...........",
+    "options": {
+      "a": "tangible",
+      "b": "durable",
+      "c": "unchanging",
+      "d": "spiritual"
+    },
+    "answer": "d",
+    "paper_id": 11
+  },
+  {
+    "question_number": 106,
+    "question": "While your parents are .........., mine are liberal in their views.",
+    "options": {
+      "a": "strict",
+      "b": "intimidating",
+      "c": "conservative",
+      "d": "discerning"
+    },
+    "answer": "c",
+    "paper_id": 11
+  },
+  {
+    "question_number": 107,
+    "question": "The judge expected direct answers but the accused was ...........",
+    "options": {
+      "a": "illusive",
+      "b": "secretive",
+      "c": "delusive",
+      "d": "evasive"
+    },
+    "answer": "d",
+    "paper_id": 11
+  },
+  {
+    "question_number": 108,
+    "question": "Kofi is generous, whereas his wife is ...........",
+    "options": {
+      "a": "sparing",
+      "b": "stingy",
+      "c": "unkind",
+      "d": "harsh"
+    },
+    "answer": "b",
+    "paper_id": 11
+  },
+  {
+    "question_number": 109,
+    "question": "His manners are uncouth, while his wife's are ...........",
+    "options": {
+      "a": "clever",
+      "b": "classic",
+      "c": "refined",
+      "d": "purified"
+    },
+    "answer": "c",
+    "paper_id": 11
+  },
+  {
+    "question_number": 110,
+    "question": "The peak of Mount Everest is about six miles from its ...........",
+    "options": {
+      "a": "base",
+      "b": "depth",
+      "c": "source",
+      "d": "root"
+    },
+    "answer": "a",
+    "paper_id": 11
+  },
+  {
+    "question_number": 111,
+    "question": "The posh cars were sandwiched between two .......... ones.",
+    "options": {
+      "a": "dented",
+      "b": "rugged",
+      "c": "rickety",
+      "d": "modest"
+    },
+    "answer": "d",
+    "paper_id": 12
+  },
+  {
+    "question_number": 112,
+    "question": "A trivial issue often becomes .......... when it is not properly handled.",
+    "options": {
+      "a": "valuable",
+      "b": "serious",
+      "c": "unbearable",
+      "d": "ordinary"
+    },
+    "answer": "b",
+    "paper_id": 12
+  },
+  {
+    "question_number": 113,
+    "question": "The rockstar's stellar performance contrasted sharply with the .......... showing of the amateur group.",
+    "options": {
+      "a": "routine",
+      "b": "woeful",
+      "c": "mundane",
+      "d": "awkward"
+    },
+    "answer": "b",
+    "paper_id": 12
+  },
+  {
+    "question_number": 114,
+    "question": "Tolu was sanctioned for late coming but his friend was ...........",
+    "options": {
+      "a": "pardoned",
+      "b": "ignored",
+      "c": "exempted",
+      "d": "released"
+    },
+    "answer": "a",
+    "paper_id": 12
+  },
+  {
+    "question_number": 115,
+    "question": "While other teachers' support for the action was .........., Victor's was dogged.",
+    "options": {
+      "a": "declining",
+      "b": "woeful",
+      "c": "disappointing",
+      "d": "wavering"
+    },
+    "answer": "d",
+    "paper_id": 12
+  },
+  {
+    "question_number": 116,
+    "question": "Some people are good at terminating other people's projects but are not capable of .......... theirs.",
+    "options": {
+      "a": "initiating",
+      "b": "organising",
+      "c": "executing",
+      "d": "designing"
+    },
+    "answer": "a",
+    "paper_id": 12
+  },
+  {
+    "question_number": 117,
+    "question": "The precarious terraces of the stadium have been transformed into a .......... walkway.",
+    "options": {
+      "a": "durable",
+      "b": "secure",
+      "c": "smooth",
+      "d": "narrow"
+    },
+    "answer": "b",
+    "paper_id": 12
+  },
+  {
+    "question_number": 118,
+    "question": "If one thing irritates you, it might .......... another.",
+    "options": {
+      "a": "delight",
+      "b": "concern",
+      "c": "invigorate",
+      "d": "bother"
+    },
+    "answer": "a",
+    "paper_id": 12
+  },
+  {
+    "question_number": 119,
+    "question": "Jane was loud as a teenager but .......... as an adult.",
+    "options": {
+      "a": "peaceful",
+      "b": "reserved",
+      "c": "humble",
+      "d": "respectful"
+    },
+    "answer": "b",
+    "paper_id": 12
+  },
+  {
+    "question_number": 120,
+    "question": "Do not always reprimand your children; it is good to .......... them at times.",
+    "options": {
+      "a": "advise",
+      "b": "forgive",
+      "c": "compliment",
+      "d": "pamper"
+    },
+    "answer": "c",
+    "paper_id": 12
+  },
+  {
+    "question_number": 121,
+    "question": "Abdul's contribution at the meeting was seen by many as invaluable but the chairman said it was",
+    "options": {
+      "a": "insincere",
+      "b": "useless",
+      "c": "impossible",
+      "d": "preposterous"
+    },
+    "answer": "b",
+    "paper_id": 13
+  },
+  {
+    "question_number": 122,
+    "question": "The boy may be culpable but his brother is surely ...........",
+    "options": {
+      "a": "innocent",
+      "b": "ignorant",
+      "c": "accountable",
+      "d": "honest"
+    },
+    "answer": "a",
+    "paper_id": 13
+  },
+  {
+    "question_number": 123,
+    "question": "Our class teacher used to be rigid in his opinions but he is now .......... of other people's views.",
+    "options": {
+      "a": "wary",
+      "b": "critical",
+      "c": "appraise",
+      "d": "tolerant"
+    },
+    "answer": "d",
+    "paper_id": 13
+  },
+  {
+    "question_number": 124,
+    "question": "Some workers were quite affable at the meeting but their leader was rather ...........",
+    "options": {
+      "a": "guarded",
+      "b": "cautious",
+      "c": "suspicious",
+      "d": "antagonistic"
+    },
+    "answer": "d",
+    "paper_id": 13
+  },
+  {
+    "question_number": 125,
+    "question": "The driver believed he would be castigated by all the passengers but he was ...........",
+    "options": {
+      "a": "encouraged",
+      "b": "exonerated",
+      "c": "commended",
+      "d": "released"
+    },
+    "answer": "c",
+    "paper_id": 13
+  },
+  {
+    "question_number": 126,
+    "question": "The manager was eulogized for his speech while his assistant was ...........",
+    "options": {
+      "a": "discouraged",
+      "b": "criticized",
+      "c": "appraised",
+      "d": "denounced"
+    },
+    "answer": "b",
+    "paper_id": 13
+  },
+  {
+    "question_number": 127,
+    "question": "Some people are generous towards strangers, while others are .......... towards them.",
+    "options": {
+      "a": "indifferent",
+      "b": "sympathetic",
+      "c": "nasty",
+      "d": "mean"
+    },
+    "answer": "d",
+    "paper_id": 13
+  },
+  {
+    "question_number": 128,
+    "question": "The baby who had all along been calm suddenly became ...........",
+    "options": {
+      "a": "restless",
+      "b": "hungry",
+      "c": "angry",
+      "d": "cheerful"
+    },
+    "answer": "a",
+    "paper_id": 13
+  },
+  {
+    "question_number": 129,
+    "question": "While Ade is .........., his wife is quite self-effacing.",
+    "options": {
+      "a": "aggressive",
+      "b": "lousy",
+      "c": "conceited",
+      "d": "unfriendly"
+    },
+    "answer": "c",
+    "paper_id": 13
+  },
+  {
+    "question_number": 130,
+    "question": "Bakary is a prudent husband while Musa is ...........",
+    "options": {
+      "a": "mean",
+      "b": "extravagant",
+      "c": "thoughtful",
+      "d": "mindless"
+    },
+    "answer": "b",
+    "paper_id": 13
+  },
+  {
+    "question_number": 131,
+    "question": "The soldiers had to take a split decision whether to advance or ...........",
+    "options": {
+      "a": "converge",
+      "b": "surrender",
+      "c": "retreat",
+      "d": "abort"
+    },
+    "answer": "c",
+    "paper_id": 14
+  },
+  {
+    "question_number": 132,
+    "question": "I prefer the bustle of city life to the .......... of the village.",
+    "options": {
+      "a": "tranquillity",
+      "b": "atmosphere",
+      "c": "surroundings",
+      "d": "hustle"
+    },
+    "answer": "a",
+    "paper_id": 14
+  },
+  {
+    "question_number": 133,
+    "question": "We need to teach children to be .........., not insolent.",
+    "options": {
+      "a": "courageous",
+      "b": "generous",
+      "c": "respectful",
+      "d": "hardworking"
+    },
+    "answer": "c",
+    "paper_id": 14
+  },
+  {
+    "question_number": 134,
+    "question": "We had expected the change of colour during the experiment to be .......... but it was imperceptible.",
+    "options": {
+      "a": "critical",
+      "b": "obvious",
+      "c": "baseless",
+      "d": "relevant"
+    },
+    "answer": "b",
+    "paper_id": 14
+  },
+  {
+    "question_number": 135,
+    "question": "Those who praised the king were rewarded while those who .......... him were punished.",
+    "options": {
+      "a": "mocked",
+      "b": "hindered",
+      "c": "named",
+      "d": "irritated"
+    },
+    "answer": "a",
+    "paper_id": 14
+  },
+  {
+    "question_number": 136,
+    "question": "School prefects are expected to be honourable in all their conduct, not ...........",
+    "options": {
+      "a": "devious",
+      "b": "stupid",
+      "c": "dirty",
+      "d": "wicked"
+    },
+    "answer": "a",
+    "paper_id": 14
+  },
+  {
+    "question_number": 137,
+    "question": "The doctor does not think the patient will recover; the signs are ominous rather than ...........",
+    "options": {
+      "a": "encouraging",
+      "b": "obvious",
+      "c": "feasible",
+      "d": "gloomy"
+    },
+    "answer": "a",
+    "paper_id": 14
+  },
+  {
+    "question_number": 138,
+    "question": "You should not say things that will enrage the children, rather than .......... them.",
+    "options": {
+      "a": "pacify",
+      "b": "celebrate",
+      "c": "silence",
+      "d": "honour"
+    },
+    "answer": "a",
+    "paper_id": 14
+  },
+  {
+    "question_number": 139,
+    "question": "The lies she told will merely exacerbate the situation rather than .......... it.",
+    "options": {
+      "a": "appease",
+      "b": "reduce",
+      "c": "aid",
+      "d": "improve"
+    },
+    "answer": "d",
+    "paper_id": 14
+  },
+  {
+    "question_number": 140,
+    "question": "The hope with which he assumed office contrasts with the .......... with which he is leaving.",
+    "options": {
+      "a": "despair",
+      "b": "distress",
+      "c": "distrust",
+      "d": "disgust"
+    },
+    "answer": "a",
+    "paper_id": 14
+  }
+]

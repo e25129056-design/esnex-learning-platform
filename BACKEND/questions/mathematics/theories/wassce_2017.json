@@ -1,0 +1,614 @@
+{
+  "exam": "WASSCE 2017 Mathematics 2 – Theory Questions and Answers",
+  "subject": "General Mathematics",
+  "year": 2017,
+  "type": "theory",
+  "total_questions": 13,
+  "questions": [
+    {
+      "number": 1,
+      "question": "(a) If (y − 1) log₁₀4 = y log₁₀16, without using Mathematics tables or calculator, find the value of y. (b) When I walk from my house at 4 km/h, I will get to the office 30 minutes later than when I walk at 5 km/h. Calculate the distance between my house and office.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "If (y − 1) log₁₀4 = y log₁₀16, without using Mathematics tables or calculator, find the value of y."
+        },
+        {
+          "label": "b",
+          "text": "When I walk from my house at 4 km/h, I will get to the office 30 minutes later than when I walk at 5 km/h. Calculate the distance between my house and office."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "y = −1",
+          "b": "10 km"
+        },
+        "working": {
+          "a": [
+            "(y − 1) log 4 = y log 4²",
+            "(y − 1) log 4 = 2y log 4",
+            "y − 1 = 2y",
+            "−1 = 2y − y",
+            "y = −1"
+          ],
+          "b": [
+            "Let the distance be x km",
+            "x/4 − x/5 = 1/2 (30 minutes = ½ hour)",
+            "LCM is 20: (5x − 4x)/20 = 1/2",
+            "2(5x − 4x) = 20",
+            "5x − 4x = 10",
+            "x = 10 km"
+          ]
+        }
+      }
+    },
+    {
+      "number": 2,
+      "question": "(a) Solve the equation: ⅔(3x − 5) − ⅗(2x − 3) = 3. (b) In the diagram, ∠STQ = m, ∠TUQ = 80°, ∠UPQ = r, ∠PQU = n and ∠RQT = 88°. Find the value of (m + n).",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Solve the equation: ⅔(3x − 5) − ⅗(2x − 3) = 3."
+        },
+        {
+          "label": "b",
+          "text": "In the diagram, ∠STQ = m, ∠TUQ = 80°, ∠UPQ = r, ∠PQU = n and ∠RQT = 88°. Find the value of (m + n)."
+        }
+      ],
+      "image": "/questions/mathematics/images/2017/theory_q2b.jpg",
+      "answer": {
+        "final": {
+          "a": "x = 5⅔ (17/3)",
+          "b": "m + n = 172°"
+        },
+        "working": {
+          "a": [
+            "LCM = 15",
+            "[5 × 2(3x − 5) − 3 × 3(2x − 3)]/15 = 3",
+            "10(3x − 5) − 9(2x − 3) = 3 × 15",
+            "(30x − 50) − (18x − 27) = 45",
+            "30x − 18x − 50 + 27 = 45",
+            "12x − 23 = 45",
+            "12x = 68",
+            "x = 68/12 = 17/3 = 5⅔"
+          ],
+          "b": [
+            "n + r = 80 ..... (i) (exterior angle)",
+            "180 − m + r = 88 ..... (ii) (exterior angle, as printed in the book)",
+            "From (i), r = 80 − n ..... (iii)",
+            "180 − m + 80 − n = 88",
+            "−m − n + 180 + 80 = 88",
+            "m + n = 180 + 80 − 88",
+            "m + n = 172°"
+          ]
+        }
+      },
+      "note": "The book's second line is printed as '180 − m + r = 88'; the working then substitutes r = 80 − n to reach 172°."
+    },
+    {
+      "number": 3,
+      "question": "(a) The angle of depression of a point P on the ground from the top T of a building is 23.6°. If the distance from P to the foot of the building is 50 m, calculate, correct to the nearest metre, the height of the building. (b) In the diagram, PT ∥ SU, QS ∥ TR, |SR| = 6 cm and |RU| = 10 cm. If the area of ΔTRU = 45 cm², calculate the area of trapezium QTUS.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "The angle of depression of a point P on the ground from the top T of a building is 23.6°. If the distance from P to the foot of the building is 50 m, calculate, correct to the nearest metre, the height of the building."
+        },
+        {
+          "label": "b",
+          "text": "In the diagram, PT ∥ SU, QS ∥ TR, |SR| = 6 cm and |RU| = 10 cm. If the area of ΔTRU = 45 cm², calculate the area of trapezium QTUS."
+        }
+      ],
+      "image": "/questions/mathematics/images/2017/theory_q3b.jpg",
+      "answer": {
+        "final": {
+          "a": "22 m",
+          "b": "99 cm²"
+        },
+        "working": {
+          "a": [
+            "∠T = 23.6° (alternate angles)",
+            "tan 23.6° = x/50",
+            "x = 50 × tan 23.6° = 50 × 0.4245",
+            "x = 21.5 ≈ 22 m"
+          ],
+          "b": [
+            "Area of ΔTRU = ½ × 10 × h = 45",
+            "10h = 90, so h = 9 cm",
+            "QT = SR = 6 cm and SU = 6 + 10 = 16 cm",
+            "Area of trapezium QTUS = ½(a + b)h = ½(6 + 16) × 9",
+            "= 11 × 9 = 99 cm²"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2017/theory_q3a_solution.jpg"
+    },
+    {
+      "number": 4,
+      "question": "If the sixth term of an Arithmetic Progression (A.P.) is 37 and the sum of the first six terms is 147, find the (a) first term; (b) sum of the first fifteen terms.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "first term;"
+        },
+        {
+          "label": "b",
+          "text": "sum of the first fifteen terms."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "a = 12",
+          "b": "S₁₅ = 705"
+        },
+        "working": {
+          "a": [
+            "T₆ = a + 5d = 37 ..... (i)",
+            "S₆ = (n/2)(2a + (n − 1)d) = 147",
+            "6(2a + 5d)/2 = 147",
+            "12a + 30d = 294, so 2a + 5d = 49 ..... (ii)",
+            "Subtract (ii) from (i): −a = −12, so a = 12"
+          ],
+          "b": [
+            "a + 5d = 37, 12 + 5d = 37, 5d = 25, d = 5",
+            "S₁₅ = (15/2)(2(12) + (15 − 1)5)",
+            "= (15/2)(24 + 70) = (15/2)(94)",
+            "= 1410/2 = 705"
+          ]
+        }
+      }
+    },
+    {
+      "number": 5,
+      "question": "Out of 120 customers in a shop, 45 bought both bags and shoes. If all the customers bought either bags or shoes and 11 more customers bought shoes than bags: (a) illustrate this information in a diagram; (b) find the number of customers who bought shoes; (c) calculate the probability that a customer selected at random bought bags.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "illustrate this information in a diagram;"
+        },
+        {
+          "label": "b",
+          "text": "find the number of customers who bought shoes;"
+        },
+        {
+          "label": "c",
+          "text": "calculate the probability that a customer selected at random bought bags."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "Venn diagram: n(U) = 120; bags only = x; both = 45; shoes only = x + 11 (see solution image)",
+          "b": "88 customers",
+          "c": "77/120 = 0.6417"
+        },
+        "working": {
+          "a": [
+            "Let B = bags, S = shoes and x = number who bought bags only"
+          ],
+          "b": [
+            "x + 45 + x + 11 = 120",
+            "2x + 56 = 120",
+            "2x = 64, x = 32",
+            "Shoes = 45 + 32 + 11 = 88"
+          ],
+          "c": [
+            "Bags = 32 + 45 = 77",
+            "P(bag) = required outcome / possible outcome = 77/120 = 0.6417"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2017/theory_q5a_solution.jpg"
+    },
+    {
+      "number": 6,
+      "question": "(a) A manufacturing company requires 3 hours of direct labour to process every ₦87.00 worth of raw materials. If the company uses ₦30,450.00 worth of raw materials, what amount should it budget for direct labour at ₦18.25 per hour? (b) An investor invested ₦x in bank M at the rate of 6% simple interest per annum and ₦y in bank N at the rate of 8% simple interest per annum. If a total of ₦8,000,000.00 was invested in the two banks and the investor received a total of ₦2,230,000.00 as interest from the two banks after 4 years, calculate the: (i) values of x and y; (ii) interest paid by the second bank.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "A manufacturing company requires 3 hours of direct labour to process every ₦87.00 worth of raw materials. If the company uses ₦30,450.00 worth of raw materials, what amount should it budget for direct labour at ₦18.25 per hour?"
+        },
+        {
+          "label": "b(i)",
+          "text": "values of x and y;"
+        },
+        {
+          "label": "b(ii)",
+          "text": "interest paid by the second bank."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "₦19,162.50",
+          "b(i)": "x = ₦3,000,000; y = ₦5,000,000",
+          "b(ii)": "₦1,600,000"
+        },
+        "working": {
+          "a": [
+            "Raw materials = ₦30,450.00; process materials = ₦87.00",
+            "30,450/87 = 350 units; time required = 3 hours per unit",
+            "Amount = 3 × 18.25 × 30,450/87",
+            "= ₦19,162.50"
+          ],
+          "b(i)": [
+            "x + y = ₦8,000,000 ..... (i)",
+            "(x × 4 × 6)/100 + (y × 4 × 8)/100 = ₦2,320,000.00",
+            "0.24x + 0.32y = ₦2,320,000 ..... (ii)",
+            "Multiply (i) by 0.24: 0.24x + 0.24y = ₦1,920,000",
+            "Subtract: 0.08y = ₦400,000",
+            "y = ₦5,000,000",
+            "x = ₦8,000,000 − ₦5,000,000 = ₦3,000,000"
+          ],
+          "b(ii)": [
+            "Interest paid by bank N = PRT/100 = (5,000,000 × 8 × 4)/100",
+            "= ₦1,600,000"
+          ]
+        }
+      },
+      "note": "The question prints a total interest of ₦2,230,000.00, but the book's working uses ₦2,320,000.00 (which gives the stated answers). The book also writes 'y = ₦500,000' where it should be ₦5,000,000 (0.08y = 400,000)."
+    },
+    {
+      "number": 7,
+      "question": "(a) Copy and complete the table of values for the equation y = 2x² − 7x − 9 for −3 ≤ x ≤ 6. (b) Using scales of 2 cm to 1 unit on the x-axis and 2 cm to 4 units on the y-axis, draw the graph of y = 2x² − 7x − 9 for −3 ≤ x ≤ 6. (c) Use the graph to estimate the: (i) roots of the equation 2x² − 7x = 26; (ii) coordinates of the minimum point of y; (iii) range of values for which 2x² − 7x < 9.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Copy and complete the table of values for the equation y = 2x² − 7x − 9 for −3 ≤ x ≤ 6."
+        },
+        {
+          "label": "b",
+          "text": "Using scales of 2 cm to 1 unit on the x-axis and 2 cm to 4 units on the y-axis, draw the graph of y = 2x² − 7x − 9 for −3 ≤ x ≤ 6."
+        },
+        {
+          "label": "c(i)",
+          "text": "roots of the equation 2x² − 7x = 26;"
+        },
+        {
+          "label": "c(ii)",
+          "text": "coordinates of the minimum point of y;"
+        },
+        {
+          "label": "c(iii)",
+          "text": "range of values for which 2x² − 7x < 9."
+        }
+      ],
+      "table": {
+        "x": [
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "y": [
+          "",
+          "13",
+          "",
+          "-9",
+          "-14",
+          "",
+          "-12",
+          "",
+          "6",
+          ""
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "y = 30, 13, 0, −9, −14, −15, −12, −5, 6, 21",
+          "b": "Graph of y = 2x² − 7x − 9 (see solution image)",
+          "c(i)": "x ≈ −2.3 or x ≈ 5.8 (computed; the book prints no answer for part c)",
+          "c(ii)": "(1.75, −15.1) (computed; not printed in the book)",
+          "c(iii)": "−1 < x < 4.5 (computed; not printed in the book)"
+        },
+        "working": {
+          "a": [
+            "x = −3: 2(9) + 21 − 9 = 30",
+            "x = −2: 13",
+            "x = −1: 0",
+            "x = 0: −9",
+            "x = 1: −14",
+            "x = 2: −15",
+            "x = 3: −12",
+            "x = 4: −5",
+            "x = 5: 6",
+            "x = 6: 21"
+          ],
+          "c(i)": [
+            "2x² − 7x = 26 → 2x² − 7x − 26 = 0, i.e. draw the line y = 17 on the same axes",
+            "Roots ≈ −2.26 and 5.76"
+          ],
+          "c(ii)": [
+            "Minimum at x = 7/4 = 1.75",
+            "y = 2(1.75)² − 7(1.75) − 9 = −15.125"
+          ],
+          "c(iii)": [
+            "2x² − 7x − 9 < 0, so the curve is below the x-axis",
+            "−1 < x < 4.5"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2017/theory_q7_solution.jpg",
+      "note": "The book's answer page shows the completed table and the graph but no printed answers for part (c); those values are computed here and marked as such."
+    },
+    {
+      "number": 8,
+      "question": "The table shows the distribution of marks scored by some students in a test. (a) If the mean mark is 3 6/23, find the value of m. (b) Find the: (i) interquartile range; (ii) probability of selecting a student who scored at least 4 marks in the test.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "If the mean mark is 3 6/23, find the value of m."
+        },
+        {
+          "label": "b(i)",
+          "text": "interquartile range;"
+        },
+        {
+          "label": "b(ii)",
+          "text": "probability of selecting a student who scored at least 4 marks in the test."
+        }
+      ],
+      "table": {
+        "Marks": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "Number of students": [
+          "m + 2",
+          "m − 1",
+          "2m − 3",
+          "m + 5",
+          "3m − 4"
+        ]
+      },
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "m = 3",
+          "b(i)": "2",
+          "b(ii)": "13/23 = 0.5652"
+        },
+        "working": {
+          "a": [
+            "Σfx = (m + 2) + 2(m − 1) + 3(2m − 3) + 4(m + 5) + 5(3m − 4) = 28m − 9",
+            "Σf = (m + 2) + (m − 1) + (2m − 3) + (m + 5) + (3m − 4) = 8m − 1",
+            "Mean = Σfx/Σf = (28m − 9)/(8m − 1)",
+            "75/23 = (28m − 9)/(8m − 1)",
+            "75(8m − 1) = 23(28m − 9)",
+            "600m − 75 = 644m − 207",
+            "44m = 132",
+            "m = 3"
+          ],
+          "b(i)": [
+            "Interquartile range = Q₃ − Q₁ = 4 − 2 = 2"
+          ],
+          "b(ii)": [
+            "With m = 3: frequencies are 5, 2, 3, 8, 5 (total 23)",
+            "P(at least 4 marks) = (8 + 5)/23 = 13/23 = 0.5652"
+          ]
+        }
+      }
+    },
+    {
+      "number": 9,
+      "question": "(a) PQ is a tangent to a circle RST at the point S. PRT is a straight line, ∠TPS = 34° and ∠TSQ = 65°. (i) illustrate the information in a diagram; (ii) find the value of: (a) ∠RTS; (b) ∠SRP. (b) In the diagram, |VZ| = |YZ|, ∠YXZ = 20° and ∠ZVY = 52°. Calculate the size of ∠WYZ.",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "illustrate the information in a diagram;"
+        },
+        {
+          "label": "a(ii)",
+          "text": "find the value of: (a) ∠RTS; (b) ∠SRP."
+        },
+        {
+          "label": "b",
+          "text": "In the diagram, |VZ| = |YZ|, ∠YXZ = 20° and ∠ZVY = 52°. Calculate the size of ∠WYZ."
+        }
+      ],
+      "image": "/questions/mathematics/images/2017/theory_q9b.jpg",
+      "answer": {
+        "final": {
+          "a(i)": "See solution diagram",
+          "a(ii)": "∠RTS = 31°; ∠SRP = 115°",
+          "b": "∠WYZ = 20°"
+        },
+        "working": {
+          "a(ii)": [
+            "∠RTS = 65° − 34° = 31° (exterior angle of triangle PST, alternate segment theorem)",
+            "∠SRP = 180° − 65° = 115° (angle in the alternate segment)"
+          ],
+          "b": [
+            "∠XVZ = 180° − 52° = 128° (angles on a straight line)",
+            "∠XZY = 128° + 20° = 148°",
+            "∠XZV = 180° − 148° = 32°",
+            "∠YVZ = ∠VYZ = 52° (isosceles triangle)",
+            "∠WYZ = 52° − 32° = 20°"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2017/theory_q9a_solution.jpg",
+      "note": "The book's working for 9(b) is partly garbled (it writes '∠XYZ = 128°'); the final value 20° is the book's answer."
+    },
+    {
+      "number": 10,
+      "question": "(a) Given that sin x = 5/13, 0° < x < 90°, find (cos x − 2 sin x)/(2 tan x). (b) A ladder, LA, leans against a vertical pole at a point L which is 9.6 metres above the ground. Another ladder, LB, 12 metres long, leans on the opposite side of the pole and at the same point L. If A and B are 10 metres apart and on the same straight line as the foot of the pole, calculate, correct to 2 significant figures, the: (i) length of ladder LA; (ii) angle which LA makes with the ground.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Given that sin x = 5/13, 0° < x < 90°, find (cos x − 2 sin x)/(2 tan x)."
+        },
+        {
+          "label": "b(i)",
+          "text": "length of ladder LA;"
+        },
+        {
+          "label": "b(ii)",
+          "text": "angle which LA makes with the ground."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "12/65",
+          "b(i)": "10 m",
+          "b(ii)": "74°"
+        },
+        "working": {
+          "a": [
+            "With sin x = 5/13: BC² = 13² − 5² = 144, so the adjacent side = 12",
+            "cos x = 12/13, 2 sin x = 10/13, 2 tan x = 2 × 5/12 = 5/6",
+            "Numerator: 12/13 − 10/13 = 2/13",
+            "(2/13)/(5/6) = 2/13 × 6/5 = 12/65"
+          ],
+          "b(i)": [
+            "BP² = BL² − LP² = 12² − 9.6² = 144 − 92.16, BP = 7.2 m",
+            "PA = 10 − 7.2 = 2.8 m",
+            "LA² = LP² + PA² = 9.6² + 2.8² = 92.16 + 7.84 = 100",
+            "LA = 10 m"
+          ],
+          "b(ii)": [
+            "tan θ = 9.6/2.8",
+            "θ = 74°"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2017/theory_q10b_solution.jpg"
+    },
+    {
+      "number": 11,
+      "question": "(a) It takes 8 students two-thirds of an hour to fill 12 tanks with water. How many tanks of water will 4 students fill in one-third of an hour at the same rate? (b) A chord, 20 cm long, is 12 cm from the centre of the circle. Calculate, correct to one decimal place, the: (i) angle subtended by the chord at the centre of the circle; (ii) perimeter of the minor segment cut off by the chord. [Take π = 3.142]",
+      "parts": [
+        {
+          "label": "a",
+          "text": "It takes 8 students two-thirds of an hour to fill 12 tanks with water. How many tanks of water will 4 students fill in one-third of an hour at the same rate?"
+        },
+        {
+          "label": "b(i)",
+          "text": "angle subtended by the chord at the centre of the circle;"
+        },
+        {
+          "label": "b(ii)",
+          "text": "perimeter of the minor segment cut off by the chord."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "3 tanks",
+          "b(i)": "79.6°",
+          "b(ii)": "41.7 cm"
+        },
+        "working": {
+          "a": [
+            "⅔ hour = 40 min; 4 students will take 8 × 40/4 = 80 min for 12 tanks",
+            "⅓ hour = 20 min",
+            "Tanks = 12 × 20/80 = 3 tanks"
+          ],
+          "b(i)": [
+            "tan(θ/2) = 10/12 = 0.8333",
+            "θ/2 = 39.8°, so θ = 79.6°"
+          ],
+          "b(ii)": [
+            "r² = 12² + 10² = 244, r = 15.62 cm",
+            "Arc length = (79.61/360) × 2 × 3.142 × 15.62 = 21.71 cm",
+            "Perimeter = 20 + 21.71 = 41.7 cm"
+          ]
+        }
+      },
+      "solution_image": "/questions/mathematics/images/2017/theory_q11b_solution.jpg"
+    },
+    {
+      "number": 12,
+      "question": "(a) Using completing the square method, solve, correct to 2 decimal places, the equation 3y² − 5y + 2 = 0. (b) Given that M = (1 2; 4 3), N = (m x; n y) and MN = (2 1; 3 4), find the matrix N.",
+      "parts": [
+        {
+          "label": "a",
+          "text": "Using completing the square method, solve, correct to 2 decimal places, the equation 3y² − 5y + 2 = 0."
+        },
+        {
+          "label": "b",
+          "text": "Given that M = (1 2; 4 3), N = (m x; n y) and MN = (2 1; 3 4), find the matrix N."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a": "y = 1.00 or y = 0.67",
+          "b": "N = (0 1; 1 0)"
+        },
+        "working": {
+          "a": [
+            "3y² − 5y = −2, so y² − (5/3)y = −2/3",
+            "Add (5/6)²: y² − (5/3)y + (5/6)² = −2/3 + 25/36",
+            "(y − 5/6)² = 1/36",
+            "y − 5/6 = ±1/6",
+            "y = 5/6 + 1/6 = 1 or y = 5/6 − 1/6 = 2/3 = 0.67"
+          ],
+          "b": [
+            "MN = (m + 2n, x + 2y; 4m + 3n, 4x + 3y) = (2 1; 3 4)",
+            "m + 2n = 2 and 4m + 3n = 3: m = 0, n = 1",
+            "x + 2y = 1 and 4x + 3y = 4: x = 1, y = 0",
+            "N = (m x; n y) = (0 1; 1 0)"
+          ]
+        }
+      },
+      "note": "The book writes the products as 4m + 2n and 4x + 2y, ends with 'y = 100 or 0.67' and writes N as (1 0; 0 1). Checking: M × (0 1; 1 0) = (2 1; 3 4), so N = (0 1; 1 0), and y = 1.00 or 0.67."
+    },
+    {
+      "number": 13,
+      "question": "(a) The operation (*) is defined on the set of real numbers, R, by x (*) y = (x + y)/2, x, y ∈ R. (i) Evaluate 3 (*) 2/5. (ii) If 8 (*) y = 8¼, find the value of y. (b) In ΔABC, AB = (−4, 6) and AC = (3, −8). If P is the midpoint of AB, express CP as a column vector.",
+      "parts": [
+        {
+          "label": "a(i)",
+          "text": "Evaluate 3 (*) 2/5."
+        },
+        {
+          "label": "a(ii)",
+          "text": "If 8 (*) y = 8¼, find the value of y."
+        },
+        {
+          "label": "b",
+          "text": "In ΔABC, AB = (−4, 6) and AC = (3, −8). If P is the midpoint of AB, express CP as a column vector."
+        }
+      ],
+      "image": null,
+      "answer": {
+        "final": {
+          "a(i)": "1.7",
+          "a(ii)": "y = 8½",
+          "b": "CP = (−5, 11)"
+        },
+        "working": {
+          "a(i)": [
+            "3 (*) 2/5 = (3 + 2/5)/2 = (17/5) × ½",
+            "= 17/10 = 1.7"
+          ],
+          "a(ii)": [
+            "(8 + y)/2 = 33/4",
+            "4(8 + y) = 33 × 2",
+            "32 + 4y = 66, 4y = 34",
+            "y = 17/2 = 8½"
+          ],
+          "b": [
+            "AP = ½AB = (−2, 3)",
+            "AP + PC = AC, so PC = AC − AP = (3, −8) − (−2, 3) = (5, −11)",
+            "CP = −PC = (−5, 11)"
+          ]
+        }
+      },
+      "note": "The question prints '(i) Evaluate 3 (*)' with the second number cut off; the working shows it is 3 (*) 2/5, which gives 1.7."
+    }
+  ]
+}

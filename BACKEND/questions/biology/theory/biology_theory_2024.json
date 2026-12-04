@@ -1,0 +1,575 @@
+{
+  "year": 2024,
+  "status": "complete",
+  "total_questions": 5,
+  "instruction": "Answer questions as directed (printed as Paper 2 Theory Questions, with marking solutions).",
+  "questions": [
+    {
+      "number": 1,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "State one function each of the following parts of the nephron:",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "glomerulus",
+              "answer": "It carries out ultrafiltration / filters the blood passing through it"
+            },
+            {
+              "label": "ii",
+              "question": "Bowman's capsule",
+              "answer": "Receives filtrate from the glomerulus"
+            },
+            {
+              "label": "iii",
+              "question": "proximal convoluted tubule",
+              "answer": "Carries out selective reabsorption / reabsorbs certain substances / amino acids, vitamins, etc."
+            },
+            {
+              "label": "iv",
+              "question": "distal convoluted tubule",
+              "answer": "It reabsorbs water and also causes secretion of molecules / ions"
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "Complete the table below.",
+          "table": {
+            "columns": [
+              "Organisms",
+              "Structure for excretion",
+              "Form in which waste is excreted by organism"
+            ],
+            "given_in_question": "Contractile vacuole (first row), Liquid (Human row) and Stomatal pore (last row) are pre-filled; the rest is blank.",
+            "answer_rows": [
+              [
+                "Amoeba/Paramecium",
+                "Contractile vacuole",
+                "Gaseous/Liquid"
+              ],
+              [
+                "Flatworm",
+                "Flame cell",
+                "Liquid"
+              ],
+              [
+                "Earthworm",
+                "Nephridium/Nephridia",
+                "Liquid"
+              ],
+              [
+                "Cockroach",
+                "Malpighian tubule",
+                "Solid"
+              ],
+              [
+                "Human",
+                "Skin/kidney/lung",
+                "Liquid/Gaseous"
+              ],
+              [
+                "(Green) plant",
+                "Stomatal pore",
+                "Gaseous/Gas"
+              ]
+            ]
+          }
+        },
+        {
+          "label": "(c)",
+          "question": "List five excretory products of plants.",
+          "answer": [
+            "Resin",
+            "Oxygen",
+            "Tannin(s)",
+            "Oils",
+            "Water",
+            "Cocaine",
+            "Oxalic acid",
+            "Latex",
+            "Carbon(IV) oxide",
+            "Alkaloids/quinine/morphine"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "stem": "An individual ate a hot and large meal of cassava with salty groundnut soup. The individual was sweating profusely and did not drink water after the meal.",
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "State one role each played by the following organs involved in the activity above: i. mouth; ii. skin; iii. tongue; iv. kidney; v. stomach; vi. small intestine; vii. large intestine; viii. liver.",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "mouth",
+              "answer": [
+                "Contains tongue used for rolling and manipulating food",
+                "Saliva moistens/softens the food",
+                "It contains teeth for mastication/grinding of the food"
+              ]
+            },
+            {
+              "label": "ii",
+              "question": "skin",
+              "answer": [
+                "It excretes sweat/controls body temperature",
+                "It excretes excess salt/eliminates excretory waste"
+              ]
+            },
+            {
+              "label": "iii",
+              "question": "tongue",
+              "answer": [
+                "It tastes the food",
+                "It rolls the food into bolus",
+                "It pushes the food down into the gullet"
+              ]
+            },
+            {
+              "label": "iv",
+              "question": "kidney",
+              "answer": [
+                "It carries out osmoregulation",
+                "It reabsorbs water",
+                "It excretes excess salt/excess water"
+              ]
+            },
+            {
+              "label": "v",
+              "question": "stomach",
+              "answer": [
+                "Serves as temporary storage of the food",
+                "It churns the food and turns it into chyme",
+                "It secretes dilute hydrochloric acid which kills bacteria and neutralises the action of ptyalin"
+              ]
+            },
+            {
+              "label": "vi",
+              "question": "small intestine",
+              "answer": [
+                "The site where digestion is completed",
+                "Maltose/converts maltose to glucose",
+                "Erepsin/converts polypeptides to amino acids"
+              ]
+            },
+            {
+              "label": "vii",
+              "question": "large intestine",
+              "answer": [
+                "It receives undigested food",
+                "It absorbs water from undigested food",
+                "It moves waste to the rectum as faeces for expulsion through the anus"
+              ]
+            },
+            {
+              "label": "viii",
+              "question": "liver",
+              "answer": [
+                "It deaminates excess amino acid",
+                "It detoxifies toxic substances",
+                "It produces bile for emulsification of fat"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "Name three of the organs listed in 2(a) that contain enzymes needed to breakdown the food.",
+          "answer": [
+            "Mouth",
+            "Stomach",
+            "Small intestine"
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": "Name three digestive enzymes that would be involved in the digestion of the meal.",
+          "answer": [
+            "Ptyalin/salivary amylase",
+            "Amylase/pancreatic amylase",
+            "Lipase",
+            "Protease"
+          ]
+        },
+        {
+          "label": "(d)",
+          "question": "Name two end products of the meal after digestion.",
+          "answer": [
+            "Glucose",
+            "Fatty acid/glycerol",
+            "Amino acid"
+          ]
+        },
+        {
+          "label": "(e)",
+          "question": "Effects of the meal",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "State one effect that the excess salt in the meal might have on the individual.",
+              "answer": [
+                "Headache",
+                "High blood pressure",
+                "Stomach cancer",
+                "Heart failure",
+                "Dehydration",
+                "Stroke"
+              ]
+            },
+            {
+              "label": "ii",
+              "question": "State three advantages that the individual would derive from the meal.",
+              "answer": [
+                "Maintenance of good health",
+                "It enhances energy and mood",
+                "It provides materials for growth/repair/replacement of worn-out tissues",
+                "It prevents cardiovascular diseases",
+                "Used to manage diabetes",
+                "Strengthens the immune system",
+                "It improves digestion"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "A piece of raw meat was left in an uncovered bowl for seven days. Use the information to answer questions 3(a) and 3(b).",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "State four likely changes that would be observed in the meat.",
+              "answer": [
+                "Change in texture/slimy texture",
+                "Offensive smell/bad odour",
+                "Change in colour/greenish colour/rot",
+                "Presence of microbial growth",
+                "Presence of water surrounding the meat",
+                "Presence of maggot"
+              ]
+            },
+            {
+              "label": "ii",
+              "question": "Name the biological process that led to the changes that are observed in the meat.",
+              "answer": "Decomposition/Decay/Putrefaction"
+            },
+            {
+              "label": "iii",
+              "question": "On the table below list four methods of preserving meat to prevent it from the changes stated in 3(a)(i) and mention the principle involved in the preservation methods.",
+              "table": {
+                "columns": [
+                  "Four methods of preserving the meat",
+                  "One principle involved in the preservation method"
+                ],
+                "answer_rows": [
+                  [
+                    "Freezing",
+                    "Reducing the growth of microorganisms"
+                  ],
+                  [
+                    "Drying",
+                    "Removal of moisture/water content to prevent growth/multiplication of microbes"
+                  ],
+                  [
+                    "Salting",
+                    "Salt kills the microorganisms by increasing the osmotic pressure in the meat"
+                  ],
+                  [
+                    "Frying",
+                    "Involves the immersion of foods in boiling oils/dehydrates the items and decreases microbial growth"
+                  ],
+                  [
+                    "Canning",
+                    "Involves heating to kill microorganisms in a vacuum under pressure"
+                  ],
+                  [
+                    "Smoking",
+                    "Reduces the water content of the meat; kills the microorganisms/prevents the entry of new ones"
+                  ]
+                ]
+              }
+            },
+            {
+              "label": "iv",
+              "question": "Name two environmental factors that may be responsible for the changes in 3(a)(i).",
+              "answer": [
+                "Moisture",
+                "Temperature",
+                "Oxygen",
+                "Humidity"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "Name one method of preserving the following food items:",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "dried maize grains",
+              "answer": [
+                "Pack in low-humid containers/silos/barns",
+                "Sun drying",
+                "Storage chemical treatment"
+              ]
+            },
+            {
+              "label": "ii",
+              "question": "fresh tomatoes",
+              "answer": [
+                "Canning",
+                "Freezing/refrigeration",
+                "Drying"
+              ]
+            },
+            {
+              "label": "iii",
+              "question": "vegetables",
+              "answer": [
+                "Curing",
+                "Freezing/refrigeration",
+                "Drying"
+              ]
+            },
+            {
+              "label": "iv",
+              "question": "beans",
+              "answer": [
+                "Pack in low-humid containers/silos",
+                "Sun drying",
+                "Storage chemical treatment"
+              ]
+            },
+            {
+              "label": "v",
+              "question": "milk",
+              "answer": [
+                "Pasteurization",
+                "Drying",
+                "Canning"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Cell division",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "Complete the table below by stating the type of cell division and the type of set of chromosomes for the listed cells.",
+              "table": {
+                "columns": [
+                  "Cell",
+                  "Type of cell division",
+                  "Set of chromosomes"
+                ],
+                "given_in_question": "Onion cell - mitosis and Cheek cell - diploid are pre-filled.",
+                "answer_rows": [
+                  [
+                    "Onion cell",
+                    "Mitosis",
+                    "Diploid"
+                  ],
+                  [
+                    "Sperm cell",
+                    "Meiosis",
+                    "Haploid"
+                  ],
+                  [
+                    "Pollen grain",
+                    "Meiosis",
+                    "Haploid"
+                  ],
+                  [
+                    "Ovum",
+                    "Meiosis",
+                    "Haploid"
+                  ],
+                  [
+                    "Guard cell",
+                    "Mitosis",
+                    "Diploid"
+                  ],
+                  [
+                    "Cheek cell",
+                    "Mitosis",
+                    "Diploid"
+                  ]
+                ]
+              }
+            },
+            {
+              "label": "ii",
+              "question": "What is mitosis?",
+              "answer": "A type of cell division in which a cell replicates its chromosomes and segregates them, thereby producing two identical daughter cells with the same number of chromosomes as the parent cell."
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "Explain briefly how parents with blood group A or B could have an off-spring with blood group O.",
+          "answer": "Parents with blood group A would have genotype AO while the parents with blood group B would have genotype BO. When an individual with blood group AO mates with an individual with blood group BO, the offspring could be AB, BO, AO and OO.",
+          "genetic_diagram": {
+            "parents": "AO x BO",
+            "gametes": "A, O x B, O",
+            "offspring": [
+              "AB",
+              "AO",
+              "BO",
+              "OO"
+            ]
+          },
+          "answer_note": "In the book this answer and diagram are printed under (b) and (c) of the solution."
+        },
+        {
+          "label": "(c)",
+          "question": "Explain briefly how genes are involved in the process of evolution.",
+          "answer": null,
+          "answer_note": "No matching answer is printed in the solutions (the (c) slot in the book shows the genetic cross for (b))."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "parts": [
+        {
+          "label": "(a)",
+          "question": "Competition",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "What is competition?",
+              "answer": "The struggle for limited resources by organisms living in the same habitat. It could be between organisms of the same species or of different species."
+            },
+            {
+              "label": "ii",
+              "question": "List two types of competition.",
+              "answer": [
+                "Intra-specific/intra-species competition",
+                "Inter-specific/inter-species competition"
+              ]
+            },
+            {
+              "label": "iii",
+              "question": "List four factors that organisms compete for in a habitat.",
+              "answer": [
+                "Food",
+                "Mate",
+                "Space/territory/shelter",
+                "Water",
+                "Minerals/inorganic substances",
+                "Light"
+              ]
+            },
+            {
+              "label": "iv",
+              "question": "Explain briefly the relationship between competition and succession.",
+              "answer": "Succession is the changes that occur in population of organisms in a habitat until a climax is reached. Competition for scarce resources leads to death or elimination or emigration of weak organisms. Changes are brought about by the replacement of the old species by the new ones. The new species adapt better than the old ones, giving rise to succession."
+            }
+          ]
+        },
+        {
+          "label": "(b)",
+          "question": "Structural adaptation",
+          "subparts": [
+            {
+              "label": "i",
+              "question": "What is structural adaptation?",
+              "answer": "The possession of special structure(s) which allows the organism to survive and reproduce successfully in its habitat."
+            },
+            {
+              "label": "ii",
+              "question": "State four types of structural adaptations in animals.",
+              "answer": [
+                "Adaptation for obtaining food",
+                "Adaptation for controlling body temperature",
+                "Adaptation for water conservation",
+                "Adaptation for securing mate",
+                "Adaptation for offence and defence"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "(c)",
+          "question": "List four features of variation in humans that are used in crime detection.",
+          "answer": [
+            "Facial expression",
+            "Hair colour",
+            "Blood group",
+            "Finger print",
+            "Eye colour",
+            "DNA",
+            "Skin colour",
+            "Gender/sex difference"
+          ]
+        },
+        {
+          "label": "(d)",
+          "question": "Complete the table below by listing three types of adaptive colouration in animals and give one example each of animals that show the colouration.",
+          "table": {
+            "columns": [
+              "Three types of adaptive colouration in animals",
+              "One example of animal that shows the type of colouration"
+            ],
+            "answer_rows": [
+              [
+                "Countershading/disruptive colouration",
+                "Fishes in water"
+              ],
+              [
+                "Warning colouration",
+                "Variegated grasshopper"
+              ],
+              [
+                "Protective/cryptic colouration/concealing colouration",
+                "Green snakes in green grasses, lizards, lady bird, beetle"
+              ],
+              [
+                "Camouflage",
+                "Chameleon"
+              ],
+              [
+                "Luring colouration",
+                "Carnivorous spider"
+              ],
+              [
+                "Mimicry",
+                "Moth, grasshopper"
+              ]
+            ]
+          }
+        },
+        {
+          "label": "(e)",
+          "question": "Give three examples of plants found in a tropical Rainforest.",
+          "answer": [
+            "Oil palm",
+            "Iroko",
+            "Umbrella tree",
+            "African walnut",
+            "Mahogany",
+            "Obeche",
+            "Opepe",
+            "Orchids"
+          ]
+        }
+      ]
+    }
+  ]
+}

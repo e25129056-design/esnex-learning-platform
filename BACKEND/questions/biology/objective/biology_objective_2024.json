@@ -1,0 +1,636 @@
+{
+  "year": 2024,
+  "status": "complete",
+  "total_questions": 50,
+  "notes": [
+    "Transcribed from photographs (images/source_2024_photo_01..07.jpg). Same structure as questions.json (2025).",
+    "Answers in paper1 come from the printed 2024 key. Where the printed key looks inconsistent with standard biology, an answer_note is added - please verify against the book.",
+    "The printed solution for Paper 2 Q4(b)/(c) appears mislabelled in the book: the text and genetic cross shown under (b)/(c) answers the blood-group question; no separate answer for 'genes in evolution' (Q4c) is printed."
+  ],
+  "source": "222-227 of the printed exam book",
+  "questions": [
+    {
+      "number": 1,
+      "stem": "Which of the following organisms contains chlorophyll in its cells?",
+      "options": {
+        "A": "Caterpillar",
+        "B": "Paramecium",
+        "C": "Euglena",
+        "D": "Grasshopper"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 2,
+      "stem": "Species are groups of organisms that",
+      "options": {
+        "A": "are of different origins and are always found together",
+        "B": "are of common origin but cannot interbreed freely",
+        "C": "have similar features and can interbreed freely",
+        "D": "resemble each other and occupy different niches"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 3,
+      "stem": "A plant with short, vertical underground stem is a",
+      "options": {
+        "A": "bulb",
+        "B": "corm",
+        "C": "rhizome",
+        "D": "tuber"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 4,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of a reproductive process in an organism. Study it and answer questions 4 and 5."
+      },
+      "image": "images/2024_q04_05_binary_fission.png",
+      "stem": "The type of reproduction illustrated is",
+      "options": {
+        "A": "budding",
+        "B": "binary fission",
+        "C": "grafting",
+        "D": "vegetative propagation"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 5,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of a reproductive process in an organism. Study it and answer questions 4 and 5."
+      },
+      "image": "images/2024_q04_05_binary_fission.png",
+      "stem": "The illustrated organism is capable of reproducing by",
+      "options": {
+        "A": "sexual means only",
+        "B": "asexual means only",
+        "C": "vegetative propagation only",
+        "D": "sexual and asexual means"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 6,
+      "stem": "Which of the following organisms consists of unicellular cells joined to form a filament?",
+      "options": {
+        "A": "Amoeba",
+        "B": "Spirogyra",
+        "C": "Euglena",
+        "D": "Clamydomonas"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 7,
+      "stem": "The structure in the cell that controls the movement of substances in and out of the cell is the",
+      "options": {
+        "A": "cytoplasmic membrane",
+        "B": "nuclear membrane",
+        "C": "protoplasm",
+        "D": "endoplasm"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 8,
+      "stem": "The bursting of a red blood cell placed in a hypotonic solution is called",
+      "options": {
+        "A": "crenation",
+        "B": "haemolysis",
+        "C": "plasmolysis",
+        "D": "cytolysis"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 9,
+      "stem": "The function of the root hair in plants is to",
+      "options": {
+        "A": "absorb soil water by the process of osmosis",
+        "B": "excrete water and mineral salts by simple diffusion",
+        "C": "purify the soil for the plant",
+        "D": "translocate manufactured food"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 10,
+      "stem": "If a germinating seed is attached horizontally to a revolving klinostat, what would be the effect on the seedling after three days? The",
+      "options": {
+        "A": "plumule will curve vertically upward while the radicle will not show any curvature",
+        "B": "radicle will curve towards the ground while the plumule will not show any curvature",
+        "C": "plumule and radicle will not show any curvature",
+        "D": "plumule will curve vertically upwards while the radicle will curve towards the ground"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 11,
+      "stem": "The lumber vertebra differs from the thoracic vertebra because it possesses a",
+      "options": {
+        "A": "longer neural spine",
+        "B": "wider neural canal",
+        "C": "thicker centrum",
+        "D": "shorter transverse process"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 12,
+      "stem": "Which of the following blood vessels carries oxygenated blood into the heart?",
+      "options": {
+        "A": "Pulmonary artery",
+        "B": "Anterior vena cava",
+        "C": "Pulmonary vein",
+        "D": "Posterior vena cava"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 13,
+      "stem": "Filtrates in the Bowmans's capsule contain vitamins because",
+      "options": {
+        "A": "they have low molecular weight",
+        "B": "most of them are fat soluble",
+        "C": "they cannot be reabsorbed into the blood",
+        "D": "little amount is required by the blood"
+      },
+      "answer": "B",
+      "answer_note": "Printed key reads B (fat soluble); the usual textbook reason is A (low molecular weight). Please verify against the book."
+    },
+    {
+      "number": 14,
+      "stem": "The structure that contain grey matter and white matter are found in the",
+      "options": {
+        "A": "reproductive system",
+        "B": "nervous system",
+        "C": "respiratory system",
+        "D": "digestive system"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 15,
+      "shared_stem": {
+        "text": "The diagram beside is an illustration of a sense organ in humans. Study it and answer questions 15 and 16."
+      },
+      "image": "images/2024_q15_16_eye.png",
+      "stem": "The part that protects the organ is labelled",
+      "options": {
+        "A": "I",
+        "B": "II",
+        "C": "III",
+        "D": "IV"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 16,
+      "shared_stem": {
+        "text": "The diagram beside is an illustration of a sense organ in humans. Study it and answer questions 15 and 16."
+      },
+      "image": "images/2024_q15_16_eye.png",
+      "stem": "The part labelled III is the",
+      "options": {
+        "A": "iris",
+        "B": "pupil",
+        "C": "sclera",
+        "D": "cornea"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 17,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of two plants P and Q. Arrows I, II and III illustrate the transfer of pollen grains among flowers of plants P and Q. Study it and answer questions 17 and 18."
+      },
+      "image": "images/2024_q17_18_pollination.png",
+      "stem": "The types of pollination illustrated as I, II and III, respectively are",
+      "options": {
+        "A": "cross, self and cross",
+        "B": "self, self and cross",
+        "C": "self, cross and self",
+        "D": "self, cross and cross"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 18,
+      "shared_stem": {
+        "text": "The diagram below is an illustration of two plants P and Q. Arrows I, II and III illustrate the transfer of pollen grains among flowers of plants P and Q. Study it and answer questions 17 and 18."
+      },
+      "image": "images/2024_q17_18_pollination.png",
+      "stem": "The condition necessary for reproduction to occur between plants P and Q after pollination is that plants P and Q should be",
+      "options": {
+        "A": "of the same species",
+        "B": "brightly coloured",
+        "C": "well scented",
+        "D": "of different species"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 19,
+      "shared_stem": {
+        "text": "The diagram beside illustrates a dry dehiscent fruit. Use it to answer questions 19 and 20."
+      },
+      "image": "images/2024_q19_20_dry_fruit.png",
+      "stem": "The agent of dispersal of the fruit is",
+      "options": {
+        "A": "animal",
+        "B": "explosive mechanism",
+        "C": "water",
+        "D": "wind"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 20,
+      "shared_stem": {
+        "text": "The diagram beside illustrates a dry dehiscent fruit. Use it to answer questions 19 and 20."
+      },
+      "image": "images/2024_q19_20_dry_fruit.png",
+      "stem": "The parachute-like tuft of hairs developed from the",
+      "options": {
+        "A": "pedicel",
+        "B": "petals",
+        "C": "receptacle",
+        "D": "sepals"
+      },
+      "answer": "C",
+      "answer_note": "Printed key reads C (receptacle); a parachute-like pappus normally develops from the sepals (D). Please verify against the book."
+    },
+    {
+      "number": 21,
+      "stem": "Which of the following events does not occur in the light reaction stage of photosynthesis?",
+      "options": {
+        "A": "Chlorophyll absorbs sunlight",
+        "B": "Carbon(IV) oxide combines with hydrogen",
+        "C": "Photolysis of water occurs",
+        "D": "Hydroxyl ions are produced"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 22,
+      "stem": "The rate of photosynthesis decreases in a wilted herbaceous plant because the",
+      "options": {
+        "A": "enzymes in the leaf were denatured",
+        "B": "chlorophyll in the leaves was not broken down",
+        "C": "amount of light reaching the plant was reduced",
+        "D": "amount of carbon dioxide entering the leaf decreased"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 23,
+      "stem": "The element required for chlorophyll formation in plants is",
+      "options": {
+        "A": "iron",
+        "B": "calcium",
+        "C": "phosphorus",
+        "D": "sulphur"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 24,
+      "stem": "The process of food digestion in mammals would",
+      "options": {
+        "A": "make energy immediately available to the body",
+        "B": "promote growth and repair of tissues",
+        "C": "provide sufficient food materials within the body",
+        "D": "render food substance soluble and absorbable"
+      },
+      "answer": "D",
+      "answer_note": "Wording of option C is slightly unclear in the photo."
+    },
+    {
+      "number": 25,
+      "stem": "Which of the following food substances within the body would give a negative reaction with Benedict's reagent?",
+      "options": {
+        "A": "Fructose",
+        "B": "Glucose",
+        "C": "Galactose",
+        "D": "Sucrose"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 26,
+      "stem": "Sunlight is the major source of",
+      "options": {
+        "A": "vitamin D",
+        "B": "vitamin C",
+        "C": "vitamin B",
+        "D": "vitamin A"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 27,
+      "stem": "Discouraging the use of poison to kill fish in a large water body is a way of",
+      "options": {
+        "A": "impoverishing the people",
+        "B": "conserving the fish species",
+        "C": "allowing the fittest organism to survive",
+        "D": "making the fish adapt to their environment"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 28,
+      "stem": "The pathway through which nutrients are replenished and circulated in an ecosystem is called a",
+      "options": {
+        "A": "cycle",
+        "B": "pyramid of energy",
+        "C": "pyramid of numbers",
+        "D": "food chain"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 29,
+      "shared_stem": {
+        "text": "The illustration below is a food chain. Study it and answer questions 29 and 30. Grasses -> Grasshopper -> Lizards -> Hawks"
+      },
+      "stem": "Which of the following statements is not correct about the food chain? The number of",
+      "options": {
+        "A": "grasses eaten by grasshoppers is greater than the number of grasshoppers",
+        "B": "grasses eaten by grasshoppers is fewer than the number of grasshoppers",
+        "C": "grasshoppers eaten by lizards is greater than the number of lizards",
+        "D": "lizards eaten by hawks is greater than the number of hawks"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 30,
+      "shared_stem": {
+        "text": "The illustration below is a food chain. Study it and answer questions 29 and 30. Grasses -> Grasshopper -> Lizards -> Hawks"
+      },
+      "stem": "If the individual species of organisms in the food chain are counted and arranged as a pyramid, the result would be a pyramid of",
+      "options": {
+        "A": "numbers",
+        "B": "energy",
+        "C": "biomass",
+        "D": "biomes"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 31,
+      "stem": "Which of the following gases is released during the decomposition of organic matter?",
+      "options": {
+        "A": "Carbon(II) oxide",
+        "B": "Sulphur(IV) oxide",
+        "C": "Hydrogen sulphide",
+        "D": "Nitrous oxide"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 32,
+      "shared_stem": {
+        "text": "The diagram beside are illustrations of organisms from different habitats. Study them and answer questions 32 and 33."
+      },
+      "image": "images/2024_q32_33_organisms.png",
+      "stem": "The structure labelled I are for",
+      "options": {
+        "A": "camouflage",
+        "B": "chemical offence",
+        "C": "physical defence",
+        "D": "mimicry"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 33,
+      "shared_stem": {
+        "text": "The diagram beside are illustrations of organisms from different habitats. Study them and answer questions 32 and 33."
+      },
+      "image": "images/2024_q32_33_organisms.png",
+      "stem": "Habitats of the organisms respectively, are",
+      "options": {
+        "A": "river and stream",
+        "B": "rainforest and stream",
+        "C": "pond and leaf litter",
+        "D": "garden and desert"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 34,
+      "stem": "An environment problem caused by Sulphur(IV) oxide is",
+      "options": {
+        "A": "acid rain",
+        "B": "deforestation",
+        "C": "global warming",
+        "D": "erosion"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 35,
+      "stem": "The phenomenon by which a farmland that is left to fallow for several years develops into a forest is called",
+      "options": {
+        "A": "succession",
+        "B": "afforestation",
+        "C": "population",
+        "D": "colonization"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 36,
+      "image": "images/2024_q36_seedlings.png",
+      "stem": "A farmer planted many seeds on a small piece of land. The plants that germinated are as shown below. Which of the following effects would not be observed among the population of the plants?",
+      "options": {
+        "A": "Rise in disease condition",
+        "B": "Death",
+        "C": "Mutualistic relationship",
+        "D": "Competition"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 37,
+      "shared_stem": {
+        "text": "The bar chart below shows the data of sources of energy used for cooking in a community. Study it and answer questions 37 and 38."
+      },
+      "image": "images/2024_q37_38_energy_bar_chart.png",
+      "stem": "The source of energy that is mostly used in the community is",
+      "options": {
+        "A": "solar",
+        "B": "kerosene",
+        "C": "coal",
+        "D": "wind"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 38,
+      "shared_stem": {
+        "text": "The bar chart below shows the data of sources of energy used for cooking in a community. Study it and answer questions 37 and 38."
+      },
+      "image": "images/2024_q37_38_energy_bar_chart.png",
+      "stem": "The two sources of energy that would mostly lead to pollution in the community are",
+      "options": {
+        "A": "solar and kerosene",
+        "B": "coal and wind",
+        "C": "kerosene and coal",
+        "D": "solar and wind"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 39,
+      "stem": "An individual found a strange bird that is tagged as an endangered specie. What should the individual do?",
+      "options": {
+        "A": "Kill it",
+        "B": "Take it to an aquatic environment",
+        "C": "Return it to its natural habitat",
+        "D": "Sell it at a very high price"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 40,
+      "stem": "Which of the following traits is not inheritable? Ability to",
+      "options": {
+        "A": "taste P.T.C.",
+        "B": "roll the tongue",
+        "C": "move the car",
+        "D": "roll the eyeball"
+      },
+      "answer": "D",
+      "answer_note": "Printed key reads D, but 'move the car' (C) is the trait that is not inheritable. Please verify against the book."
+    },
+    {
+      "number": 41,
+      "stem": "Which of the following statements is correct about the ABO blood group system?",
+      "options": {
+        "A": "Antigens are located on the surface of white blood cells",
+        "B": "Antibodies are located in the blood plasma",
+        "C": "Antibodies are located on the surface of red blood cells",
+        "D": "Antigens are located in the blood plasma"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 42,
+      "stem": "A woman with blood group A gives birth to a child with blood group O. Which of the following blood groups cannot belong to the father?",
+      "options": {
+        "A": "B",
+        "B": "A",
+        "C": "AB",
+        "D": "O"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 43,
+      "shared_stem": {
+        "text": "The diagram beside is an illustration of the genetic cross between two parents. The parental gametes I, II, III and IV gave rise to the offspring below. Study and answer questions 43 and 44."
+      },
+      "image": "images/2024_q43_44_genetic_cross.png",
+      "stem": "Gametes I, II, III and IV, respectively are",
+      "options": {
+        "A": "T, T, T and t",
+        "B": "T, t, t and t",
+        "C": "T, T, t and t",
+        "D": "T, t, T and t"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 44,
+      "shared_stem": {
+        "text": "The diagram beside is an illustration of the genetic cross between two parents. The parental gametes I, II, III and IV gave rise to the offspring below. Study and answer questions 43 and 44."
+      },
+      "image": "images/2024_q43_44_genetic_cross.png",
+      "stem": "Which of the following statements is correct about the cross?",
+      "options": {
+        "A": "Both parents are heterozygous",
+        "B": "The male is not heterozygous",
+        "C": "The female is homozygous",
+        "D": "Both parent are homozygous"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 45,
+      "stem": "The physical appearance of an organism is described as its",
+      "options": {
+        "A": "phenotype",
+        "B": "genotype",
+        "C": "allele",
+        "D": "chromosome"
+      },
+      "answer": "A"
+    },
+    {
+      "number": 46,
+      "stem": "Mutation leads to evolution because it",
+      "options": {
+        "A": "kills all organisms where it has occured",
+        "B": "gives rise to offspring having same characteristics as the parents",
+        "C": "does not confer adaptability to the offspring",
+        "D": "give rise to new individuals that differ from their parents"
+      },
+      "answer": "D"
+    },
+    {
+      "number": 47,
+      "stem": "The male and female gametes which bear genes for inheritance in plants are located in the",
+      "options": {
+        "A": "anthers and petals",
+        "B": "sepals and petals",
+        "C": "stamens and pistils",
+        "D": "stamens and petals"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 48,
+      "stem": "Which type of breeding is represented by industrial melanism in peppered moths?",
+      "options": {
+        "A": "Artificial selection",
+        "B": "Natural selection",
+        "C": "Inbreeding",
+        "D": "Outbreeding"
+      },
+      "answer": "B"
+    },
+    {
+      "number": 49,
+      "shared_stem": {
+        "text": "In a test, a student paired some scientist with their famous work as shown below. Use it to answer questions 49 and 50."
+      },
+      "stem": "The scientists that are not correctly paired with their famous work are",
+      "options": {
+        "A": "I and II only",
+        "B": "II and III only",
+        "C": "I, II and IV",
+        "D": "II, III and IV"
+      },
+      "answer": "C"
+    },
+    {
+      "number": 50,
+      "shared_stem": {
+        "text": "In a test, a student paired some scientist with their famous work as shown below. Use it to answer questions 49 and 50."
+      },
+      "stem": "Which of the scientists were involved in the study of evolution?",
+      "options": {
+        "A": "I and III",
+        "B": "II and III",
+        "C": "I, II and IV",
+        "D": "II, III and IV"
+      },
+      "answer": "A"
+    }
+  ]
+}
