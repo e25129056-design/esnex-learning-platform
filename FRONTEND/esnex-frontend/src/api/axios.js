@@ -1,16 +1,19 @@
 import axios from "axios";
 import { AUTH_UNAUTHORIZED_EVENT, getToken, logout } from "../utils/auth";
+import { resolveApiBase } from "./apiBase";
 
 const isDev = import.meta.env.DEV;
 const configuredApiBase = String(import.meta.env.VITE_API_URL || "").trim();
+const apiBase = resolveApiBase(configuredApiBase, import.meta.env.PROD);
 const API = axios.create({
-  // Local development uses Vite's /api proxy. Production can point directly to Render.
-  baseURL: configuredApiBase || "/api",
+  baseURL: apiBase,
   timeout: 30000,
 });
 
 if (import.meta.env.PROD && !configuredApiBase) {
-  console.warn("VITE_API_URL is not set; API requests will use the frontend origin at /api. Set it to the deployed backend API URL if frontend and backend are hosted separately.");
+  console.warn(
+    `VITE_API_URL is not set; using the configured production API host: ${apiBase}`,
+  );
 }
 
 API.interceptors.request.use((req) => {

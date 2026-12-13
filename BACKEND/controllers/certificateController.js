@@ -5,7 +5,14 @@ const getCourse = () => getModel("Course");
 const getEnrollment = () => getModel("Enrollment");
 const getCertificate = () => getModel("Certificate");
 
-const getFrontendUrl = () => process.env.FRONTEND_URL || "http://localhost:5173";
+const getFrontendUrl = () => {
+  const configuredUrl = String(process.env.FRONTEND_URL || "").trim();
+  if (configuredUrl) return configuredUrl.replace(/\/+$/, "");
+  if (process.env.NODE_ENV === "production") {
+    throw new Error("FRONTEND_URL is required in production");
+  }
+  return "http://localhost:3000";
+};
 
 const isValidIdentifier = (value) => {
   if (value === undefined || value === null) return false;

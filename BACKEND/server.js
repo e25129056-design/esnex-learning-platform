@@ -80,6 +80,7 @@ app.set("trust proxy", 1);
 
 const configuredOrigins = [
   process.env.FRONTEND_URL,
+  "https://esnexlearning.netlify.app",
   ...(process.env.CORS_ORIGINS || "").split(","),
 ]
   .map((origin) =>
@@ -92,6 +93,10 @@ const allowedOrigins = new Set(configuredOrigins);
 
 app.use(
   cors({
+    credentials: false,
+    methods: ["GET", "HEAD", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "Authorization"],
+    optionsSuccessStatus: 204,
     origin(origin, callback) {
       // Permit non-browser clients and explicitly configured frontend origins.
       if (!origin || allowedOrigins.has(origin.replace(/\/$/, "")))
@@ -160,9 +165,6 @@ app.use(
     index: false,
   }),
 );
-app.use(
-  express.static(path.join(__dirname, "../FRONTEND/esnex-frontend/dist")),
-);
 
 app.get("/health", (req, res) => {
   const db = require("./config/db");
@@ -188,14 +190,7 @@ app.get("/health", (req, res) => {
 });
 
 app.get("/", (req, res) => {
-  res.sendFile(
-    path.join(__dirname, "../FRONTEND/esnex-frontend/dist/index.html"),
-    (err) => {
-      if (err) {
-        res.send("Server is running ✅ (Frontend not built yet)");
-      }
-    },
-  );
+  res.json({ ok: true, service: "esnex-backend", message: "API is running" });
 });
 
 app.use("/api/ai-assistant", aiAssistantRoutes);
@@ -303,24 +298,8 @@ app.use((err, req, res, next) => {
   });
 });
 
-app.use((req, res, next) => {
-  if (
-    (req.method === "GET" || req.method === "HEAD") &&
-    !req.url.startsWith("/api") &&
-    !req.url.includes(".")
-  ) {
-    const indexPath = path.resolve(
-      __dirname,
-      "../FRONTEND/esnex-frontend/dist/index.html",
-    );
-    return res.sendFile(indexPath, (err) => {
-      if (err) {
-        console.error("SPA Error: Failed to send index.html", err);
-        res.status(500).send("Internal Server Error: Missing assets");
-      }
-    });
-  }
-  res.status(404).json({ message: "Route not found", path: req.url });
+app.use((req, res) => {
+  res.status(404).json({ message: "Route not found" });
 });
 
 const PORT = Number(process.env.PORT || process.env.API_PORT || 5001);

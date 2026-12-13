@@ -478,7 +478,13 @@ const completePayment = async (payment, options = {}) => {
 const PAYSTACK_SECRET_KEY = process.env.PAYSTACK_SECRET_KEY;
 const PAYSTACK_PUBLIC_KEY = process.env.PAYSTACK_PUBLIC_KEY;
 const PAYSTACK_API_URL = process.env.PAYSTACK_API_URL || "https://api.paystack.co";
-const PAYSTACK_CALLBACK_URL = process.env.PAYSTACK_CALLBACK_URL || "http://localhost:5173/payment/return";
+const PAYSTACK_CALLBACK_URL = process.env.PAYSTACK_CALLBACK_URL || (
+  process.env.NODE_ENV === "production"
+    ? process.env.FRONTEND_URL
+      ? `${String(process.env.FRONTEND_URL).trim().replace(/\/+$/, "")}/payment/return`
+      : ""
+    : "http://localhost:3000/payment/return"
+);
 
 const WAVE_API_KEY = process.env.WAVE_API_KEY;
 const WAVE_WEBHOOK_SECRET = process.env.WAVE_WEBHOOK_SECRET;
