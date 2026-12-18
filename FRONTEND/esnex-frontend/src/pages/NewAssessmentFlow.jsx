@@ -1,25 +1,24 @@
 import { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
-import { 
-  ChevronLeft, 
-  ArrowRight, 
-  CheckCircle2, 
-  Clock, 
-  BookOpen, 
-  Info, 
+import {
+  ChevronLeft,
+  ArrowRight,
+  CheckCircle2,
+  Clock,
+  BookOpen,
+  Info,
   AlertCircle,
   FileText,
-  MessageSquare,
-  Layout,
-  Layers
+  Layers,
 } from "lucide-react";
 import API from "../api/axios";
+import Navbar from "../components/Navbar";
 
 export default function NewAssessmentFlow() {
   const { subject } = useParams();
   const navigate = useNavigate();
 
-  const [step, setStep] = useState("loading"); // loading, part-selection, essay-type, essay-question, enrollment
+  const [step, setStep] = useState("loading");
   const [assessment, setAssessment] = useState(null);
   const [selectedPart, setSelectedPart] = useState(null);
   const [essayTypes, setEssayTypes] = useState([]);
@@ -27,7 +26,6 @@ export default function NewAssessmentFlow() {
   const [essayQuestions, setEssayQuestions] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
-  const [enrollmentRequired, setEnrollmentRequired] = useState(false);
 
   const loadAssessment = async () => {
     try {
@@ -38,10 +36,10 @@ export default function NewAssessmentFlow() {
       setError("");
     } catch (err) {
       if (err.response?.status === 402) {
-        setEnrollmentRequired(true);
         setStep("enrollment");
+        setError("Active WASSCE assessment access is required for this subject.");
       } else {
-        setError(err.response?.data?.message || "Failed to load assessment terminal.");
+        setError(err.response?.data?.message || "Failed to load assessment.");
         setStep("error");
       }
     } finally {
@@ -56,14 +54,14 @@ export default function NewAssessmentFlow() {
   const handlePartSelect = async (part) => {
     setSelectedPart(part);
     const partType = part.partType || part.type;
-    
+
     if (partType === "Theory" && subject.toLowerCase() === "english") {
       try {
         setLoading(true);
         const res = await API.get(`/assessments/global/subject/${subject}/essay-types`);
         setEssayTypes(res.data.types || res.data.essayTypes || []);
         setStep("essay-type");
-      } catch (err) {
+      } catch {
         setError("Failed to load essay categories.");
       } finally {
         setLoading(false);
@@ -77,11 +75,13 @@ export default function NewAssessmentFlow() {
     setSelectedEssayType(essayType);
     try {
       setLoading(true);
-      const res = await API.get(`/assessments/global/subject/${subject}/essay-types/${essayType}/questions`);
+      const res = await API.get(
+        `/assessments/global/subject/${subject}/essay-types/${essayType}/questions`
+      );
       setEssayQuestions(res.data.questions || []);
       setStep("essay-question");
-    } catch (err) {
-      setError("Failed to load specific essay topics.");
+    } catch {
+      setError("Failed to load essay topics.");
     } finally {
       setLoading(false);
     }
@@ -100,18 +100,20 @@ export default function NewAssessmentFlow() {
       const res = await API.post("/assessments/global/assessment/start-part", payload);
       const data = res.data;
 
-      // Store in session for AssessmentExam interface
-      sessionStorage.setItem("currentAssessment", JSON.stringify({
-        attemptId: data.attemptId,
-        questions: data.questions,
-        timeLimit: data.timeLimit,
-        partName: data.partName,
-        subject: subject
-      }));
+      sessionStorage.setItem(
+        "currentAssessment",
+        JSON.stringify({
+          attemptId: data.attemptId,
+          questions: data.questions,
+          timeLimit: data.timeLimit,
+          partName: data.partName,
+          subject,
+        })
+      );
 
       navigate(`/assessment-exam/${data.attemptId}`);
     } catch (err) {
-      setError(err.response?.data?.message || "Protocol initialization failed.");
+      setError(err.response?.data?.message || "Unable to start assessment.");
     } finally {
       setLoading(false);
     }
@@ -119,196 +121,224 @@ export default function NewAssessmentFlow() {
 
   if (loading && step === "loading") {
     return (
-      <div className="min-h-screen bg-slate-50 dark:bg-slate-950 flex items-center justify-center">
-        <div className="text-center space-y-6">
-          <div className="relative w-24 h-24 mx-auto">
-            <div className="absolute inset-0 border-4 border-indigo-200 dark:border-indigo-900 rounded-2xl rotate-45"></div>
-            <div className="absolute inset-0 border-4 border-indigo-600 rounded-2xl rotate-45 border-t-transparent animate-spin"></div>
-          </div>
-          <p className="text-slate-500 dark:text-slate-400 font-bold uppercase tracking-[0.3em] text-xs animate-pulse">Synchronizing Grid...</p>
+      <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex items-center justify-center">
+        <div className="text-center space-y-4">
+          <div className="w-12 h-12 border-4 border-[#08B7B0] border-t-transparent rounded-full animate-spin mx-auto" />
+          <p className="text-sm font-semibold text-slate-600 dark:text-slate-300">
+            Loading assessment parts...
+          </p>
         </div>
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-slate-950 pb-20">
-      {/* Header */}
-      <nav className="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 sticky top-0 z-50 px-6 h-20 flex items-center justify-between">
-        <button onClick={() => navigate('/assessments')} className="flex items-center gap-2 text-slate-500 hover:text-indigo-600 transition-colors group">
-          <ChevronLeft className="w-5 h-5 group-hover:-translate-x-1 transition-transform" />
-          <span className="font-bold uppercase tracking-widest text-[10px]">Return to Terminal</span>
-        </button>
-        <div className="flex items-center gap-3">
-          <div className="w-10 h-10 bg-indigo-600 rounded-xl flex items-center justify-center text-white font-black">E</div>
-          <span className="font-black text-slate-900 dark:text-white uppercase italic tracking-tight">ESNex <span className="text-indigo-600">Learning</span></span>
-        </div>
-        <div className="w-20 lg:block hidden"></div>
-      </nav>
+    <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex flex-col">
+      <Navbar />
 
-      <div className="max-w-6xl mx-auto px-6 mt-12">
-        
-        {/* Step Indicator */}
-        <div className="flex items-center gap-4 mb-12">
-          {["Part Selection", "Category", "Topic", "Initialization"].map((s, i) => {
+      <div className="max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-10">
+        <div className="flex items-center justify-between">
+          <button
+            onClick={() => navigate("/assessments")}
+            className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-[#082B59] dark:hover:text-white"
+          >
+            <ChevronLeft className="w-4 h-4" />
+            Return to Assessments
+          </button>
+          <span className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+            {subject}
+          </span>
+        </div>
+
+        {/* Stepper */}
+        <div className="flex items-center gap-3">
+          {["Part Selection", "Category", "Topic", "Start"].map((label, i) => {
             const steps = ["part-selection", "essay-type", "essay-question", "assessment"];
             const currentIdx = steps.indexOf(step);
             const isCompleted = i < currentIdx;
             const isCurrent = i === currentIdx;
-            
             return (
-              <div key={i} className="flex items-center gap-4 flex-1">
-                <div className={`flex items-center gap-2 ${isCurrent ? 'text-indigo-600' : isCompleted ? 'text-green-600' : 'text-slate-300'}`}>
-                  <div className={`w-8 h-8 rounded-lg border-2 flex items-center justify-center text-xs font-black transition-all ${isCurrent ? 'border-indigo-600 bg-indigo-50 shadow-lg shadow-indigo-600/20' : isCompleted ? 'border-green-600 bg-green-50' : 'border-slate-200'}`}>
+              <div key={i} className="flex items-center gap-3 flex-1">
+                <div
+                  className={`flex items-center gap-2 ${
+                    isCurrent
+                      ? "text-[#082B59] dark:text-white"
+                      : isCompleted
+                      ? "text-[#08B7B0]"
+                      : "text-slate-400"
+                  }`}
+                >
+                  <div
+                    className={`w-8 h-8 rounded-lg border-2 flex items-center justify-center text-xs font-bold ${
+                      isCurrent
+                        ? "border-[#082B59] bg-[#082B59] text-white"
+                        : isCompleted
+                        ? "border-[#08B7B0] bg-[#08B7B0]/15 text-[#08B7B0]"
+                        : "border-slate-300 dark:border-slate-700"
+                    }`}
+                  >
                     {isCompleted ? <CheckCircle2 className="w-4 h-4" /> : i + 1}
                   </div>
-                  <span className="text-[10px] font-black uppercase tracking-widest hidden md:block">{s}</span>
+                  <span className="text-xs font-semibold hidden md:block">{label}</span>
                 </div>
-                {i < 3 && <div className={`h-0.5 flex-1 rounded-full ${isCompleted ? 'bg-green-600' : 'bg-slate-200'}`}></div>}
+                {i < 3 && (
+                  <div
+                    className={`h-0.5 flex-1 ${
+                      isCompleted ? "bg-[#08B7B0]" : "bg-slate-200 dark:bg-slate-800"
+                    }`}
+                  />
+                )}
               </div>
             );
           })}
         </div>
 
-        {/* Dynamic Step Content */}
-        <div className="animate-in fade-in slide-in-from-bottom-6 duration-700">
-          
-          {step === "part-selection" && (
-            <div className="space-y-12">
-              <div className="text-center max-w-2xl mx-auto space-y-4">
-                <h1 className="text-5xl font-black text-slate-900 dark:text-white tracking-tight italic uppercase">{assessment?.name}</h1>
-                <p className="text-slate-500 dark:text-slate-400 font-medium leading-relaxed">{assessment?.description || "Select a module part to begin your examination protocol."}</p>
-              </div>
-
-              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {assessment?.parts?.map((part, idx) => (
-                  <button
-                    key={idx}
-                    onClick={() => handlePartSelect(part)}
-                    className="bg-white dark:bg-slate-900 rounded-[40px] p-10 text-left border-2 border-slate-100 dark:border-slate-800 hover:border-indigo-600 transition-all group relative overflow-hidden shadow-sm hover:shadow-2xl hover:-translate-y-2"
-                  >
-                    <div className="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                      <Layout className="w-32 h-32 text-indigo-600" />
-                    </div>
-                    
-                    <div className="flex justify-between items-start mb-10">
-                      <div className="w-16 h-16 bg-slate-50 dark:bg-slate-800 rounded-3xl flex items-center justify-center group-hover:bg-indigo-600 transition-colors">
-                        <Layers className="w-8 h-8 text-slate-400 group-hover:text-white transition-colors" />
-                      </div>
-                      <span className="bg-indigo-50 dark:bg-indigo-900/40 text-indigo-600 px-4 py-1.5 rounded-full text-[10px] font-black uppercase tracking-widest border border-indigo-100 dark:border-indigo-800">
-                        {part.partType}
-                      </span>
-                    </div>
-
-                    <h3 className="text-2xl font-black text-slate-900 dark:text-white uppercase italic mb-6 leading-tight">{part.partName}</h3>
-
-                    <div className="grid grid-cols-2 gap-y-6 gap-x-4 border-t border-slate-100 dark:border-slate-800 pt-8">
-                      <div className="space-y-1">
-                        <p className="text-[10px] font-black text-slate-400 uppercase tracking-widest">Duration</p>
-                        <div className="flex items-center gap-2">
-                          <Clock className="w-4 h-4 text-indigo-600" />
-                          <span className="text-lg font-bold text-slate-700 dark:text-slate-300">{part.duration}m</span>
-                        </div>
-                      </div>
-                      <div className="space-y-1">
-                        <p className="text-[10px] font-black text-slate-400 uppercase tracking-widest">Target Qty</p>
-                        <div className="flex items-center gap-2">
-                          <BookOpen className="w-4 h-4 text-indigo-600" />
-                          <span className="text-lg font-bold text-slate-700 dark:text-slate-300">{part.totalQuestions}</span>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="mt-10 flex items-center gap-2 text-indigo-600 font-black uppercase tracking-widest text-xs group-hover:gap-4 transition-all">
-                      Initialize Part <ArrowRight className="w-4 h-4" />
-                    </div>
-                  </button>
-                ))}
-              </div>
+        {step === "part-selection" && (
+          <div className="space-y-8">
+            <div className="text-center max-w-2xl mx-auto space-y-2">
+              <h1 className="text-3xl sm:text-4xl font-extrabold text-[#082B59] dark:text-white">
+                {assessment?.name}
+              </h1>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                {assessment?.description || "Select an examination part to begin."}
+              </p>
             </div>
-          )}
 
-          {step === "essay-type" && (
-            <div className="max-w-4xl mx-auto space-y-12">
-              <div className="text-center space-y-4">
-                <h2 className="text-4xl font-black text-slate-900 dark:text-white uppercase italic tracking-tight">Essay Categorization</h2>
-                <p className="text-slate-500 dark:text-slate-400">Select the literary domain for your writing evaluation.</p>
-              </div>
-
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-                {essayTypes.map((type, idx) => (
-                  <button
-                    key={idx}
-                    onClick={() => handleEssayTypeSelect(type)}
-                    className="bg-white dark:bg-slate-900 rounded-[32px] p-8 text-center border-2 border-slate-100 dark:border-slate-800 hover:border-indigo-600 transition-all shadow-sm hover:shadow-xl group"
-                  >
-                    <div className="w-16 h-16 bg-slate-50 dark:bg-slate-800 rounded-3xl mx-auto flex items-center justify-center mb-6 group-hover:bg-indigo-600 transition-colors">
-                      <FileText className="w-8 h-8 text-slate-400 group-hover:text-white transition-colors" />
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {assessment?.parts?.map((part, idx) => (
+                <button
+                  key={idx}
+                  onClick={() => handlePartSelect(part)}
+                  className="card p-6 text-left hover:border-[#08B7B0] transition-all group space-y-5"
+                >
+                  <div className="flex justify-between items-start">
+                    <div className="w-12 h-12 rounded-xl bg-[#082B59]/10 dark:bg-slate-800 text-[#082B59] dark:text-[#08B7B0] flex items-center justify-center group-hover:bg-[#082B59] group-hover:text-white transition-colors">
+                      <Layers className="w-6 h-6" />
                     </div>
-                    <h3 className="text-lg font-black text-slate-900 dark:text-white uppercase italic">{type}</h3>
-                    <p className="text-[10px] font-bold text-slate-400 uppercase tracking-widest mt-2">Writing Grid</p>
-                  </button>
-                ))}
-              </div>
+                    <span className="text-xs font-semibold text-[#08B7B0] bg-[#08B7B0]/10 px-2.5 py-1 rounded">
+                      {part.partType}
+                    </span>
+                  </div>
+
+                  <h3 className="text-lg font-bold text-[#082B59] dark:text-white">
+                    {part.partName}
+                  </h3>
+
+                  <div className="grid grid-cols-2 gap-4 border-t border-slate-100 dark:border-slate-800 pt-4 text-sm tabular-nums">
+                    <div>
+                      <p className="text-xs text-slate-400">Duration</p>
+                      <p className="font-bold text-[#082B59] dark:text-slate-200 flex items-center gap-1.5 mt-0.5">
+                        <Clock className="w-4 h-4 text-[#08B7B0]" />
+                        {part.duration} min
+                      </p>
+                    </div>
+                    <div>
+                      <p className="text-xs text-slate-400">Questions</p>
+                      <p className="font-bold text-[#082B59] dark:text-slate-200 flex items-center gap-1.5 mt-0.5">
+                        <BookOpen className="w-4 h-4 text-[#08B7B0]" />
+                        {part.totalQuestions}
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-center gap-2 text-xs font-bold text-[#08B7B0]">
+                    Start Part <ArrowRight className="w-4 h-4" />
+                  </div>
+                </button>
+              ))}
             </div>
-          )}
+          </div>
+        )}
 
-          {step === "essay-question" && (
-            <div className="max-w-3xl mx-auto space-y-12">
-              <div className="text-center space-y-4">
-                <h2 className="text-4xl font-black text-slate-900 dark:text-white uppercase italic tracking-tight">Select Essay Topic</h2>
-                <p className="text-slate-500 dark:text-slate-400 capitalize">Available prompts for {selectedEssayType} writing protocol.</p>
-              </div>
+        {step === "essay-type" && (
+          <div className="max-w-4xl mx-auto space-y-8">
+            <div className="text-center space-y-2">
+              <h2 className="text-3xl font-extrabold text-[#082B59] dark:text-white">
+                Select Essay Category
+              </h2>
+              <p className="text-sm text-slate-600 dark:text-slate-400">
+                Choose the writing style for your English Language Theory examination.
+              </p>
+            </div>
 
-              <div className="space-y-4">
-                {essayQuestions.map((q, idx) => (
-                  <button
-                    key={q.id}
-                    onClick={() => startAssessment(selectedPart, selectedEssayType, q.id)}
-                    className="w-full bg-white dark:bg-slate-900 rounded-3xl p-8 text-left border-2 border-slate-100 dark:border-slate-800 hover:border-indigo-600 transition-all shadow-sm hover:shadow-xl group"
-                  >
-                    <div className="flex items-start gap-6">
-                      <div className="w-12 h-12 bg-slate-50 dark:bg-slate-800 rounded-2xl flex-shrink-0 flex items-center justify-center text-xs font-black text-slate-400 group-hover:bg-indigo-600 group-hover:text-white transition-all">{idx + 1}</div>
-                      <div className="flex-1 space-y-4">
-                        <p className="text-xl font-bold text-slate-900 dark:text-white leading-relaxed">{q.text || q.question}</p>
-                        {q.guidance && (
-                          <div className="flex items-start gap-2 text-slate-500 dark:text-slate-400 italic bg-slate-50 dark:bg-slate-800/50 p-4 rounded-2xl border border-slate-100 dark:border-slate-800 text-sm">
-                            <Info className="w-4 h-4 mt-0.5 flex-shrink-0" />
-                            <span>{q.guidance}</span>
-                          </div>
-                        )}
-                      </div>
-                      <div className="self-center opacity-0 group-hover:opacity-100 transition-opacity">
-                        <div className="w-12 h-12 bg-indigo-600 rounded-full flex items-center justify-center text-white">
-                          <ArrowRight className="w-6 h-6" />
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
+              {essayTypes.map((type, idx) => (
+                <button
+                  key={idx}
+                  onClick={() => handleEssayTypeSelect(type)}
+                  className="card p-6 text-center hover:border-[#08B7B0] transition-all group space-y-3"
+                >
+                  <div className="w-12 h-12 rounded-xl bg-[#082B59]/10 dark:bg-slate-800 text-[#082B59] dark:text-[#08B7B0] mx-auto flex items-center justify-center group-hover:bg-[#082B59] group-hover:text-white transition-colors">
+                    <FileText className="w-6 h-6" />
+                  </div>
+                  <h3 className="text-base font-bold text-[#082B59] dark:text-white capitalize">
+                    {type}
+                  </h3>
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {step === "essay-question" && (
+          <div className="max-w-3xl mx-auto space-y-6">
+            <div className="text-center space-y-2">
+              <h2 className="text-3xl font-extrabold text-[#082B59] dark:text-white">
+                Select Essay Prompt
+              </h2>
+              <p className="text-sm text-slate-600 dark:text-slate-400 capitalize">
+                Choose a prompt for your {selectedEssayType} response.
+              </p>
+            </div>
+
+            <div className="space-y-4">
+              {essayQuestions.map((q, idx) => (
+                <button
+                  key={q.id}
+                  onClick={() => startAssessment(selectedPart, selectedEssayType, q.id)}
+                  className="card w-full p-6 text-left hover:border-[#08B7B0] transition-all group"
+                >
+                  <div className="flex items-start gap-4">
+                    <div className="w-10 h-10 rounded-xl bg-[#082B59]/10 dark:bg-slate-800 text-[#082B59] dark:text-[#08B7B0] flex-shrink-0 flex items-center justify-center text-sm font-bold group-hover:bg-[#082B59] group-hover:text-white">
+                      {idx + 1}
+                    </div>
+                    <div className="flex-1 space-y-2">
+                      <p className="text-base font-bold text-[#082B59] dark:text-white leading-relaxed">
+                        {q.text || q.question}
+                      </p>
+                      {q.guidance && (
+                        <div className="flex items-start gap-2 text-xs text-slate-600 dark:text-slate-400 bg-[#F4F7FB] dark:bg-slate-800/60 p-3 rounded-lg">
+                          <Info className="w-4 h-4 mt-0.5 flex-shrink-0 text-[#08B7B0]" />
+                          <span>{q.guidance}</span>
                         </div>
-                      </div>
+                      )}
                     </div>
-                  </button>
-                ))}
-              </div>
+                    <ArrowRight className="w-5 h-5 text-[#08B7B0] self-center shrink-0" />
+                  </div>
+                </button>
+              ))}
             </div>
-          )}
-
-        </div>
+          </div>
+        )}
       </div>
 
-      {/* Error & Overlays */}
       {error && (
-        <div className="fixed inset-0 z-[100] flex items-center justify-center p-6 bg-slate-950/80 backdrop-blur-sm">
-          <div className="bg-white dark:bg-slate-900 rounded-[40px] p-12 max-w-md w-full shadow-2xl text-center space-y-8">
-            <div className="w-20 h-20 bg-rose-50 dark:bg-rose-900/30 rounded-3xl flex items-center justify-center mx-auto">
-              <AlertCircle className="w-10 h-10 text-rose-600" />
+        <div className="fixed inset-0 z-[100] flex items-center justify-center p-6 bg-[#082B59]/75 backdrop-blur-sm">
+          <div className="card p-8 max-w-md w-full text-center space-y-5">
+            <div className="w-14 h-14 bg-red-50 dark:bg-red-900/20 text-red-600 rounded-2xl flex items-center justify-center mx-auto">
+              <AlertCircle className="w-7 h-7" />
             </div>
             <div className="space-y-2">
-              <h2 className="text-2xl font-black text-slate-900 dark:text-white uppercase italic">Protocol Error</h2>
-              <p className="text-slate-500 dark:text-slate-400 font-medium">{error}</p>
+              <h2 className="text-xl font-bold text-[#082B59] dark:text-white">
+                Assessment Unavailable
+              </h2>
+              <p className="text-sm text-slate-600 dark:text-slate-400">{error}</p>
             </div>
             <button
               onClick={() => navigate("/assessments")}
-              className="w-full py-4 bg-indigo-600 hover:bg-indigo-700 text-white font-black uppercase tracking-widest text-xs rounded-2xl shadow-xl shadow-indigo-600/20 transition-all"
+              className="btn-primary w-full py-3"
             >
-              Return to Safe Grid
+              Return to Assessments
             </button>
           </div>
         </div>

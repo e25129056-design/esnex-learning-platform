@@ -7,6 +7,8 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
   const [showReview, setShowReview] = useState(false);
+  const [retryingAi, setRetryingAi] = useState(false);
+  const [retryMessage, setRetryMessage] = useState('');
 
   useEffect(() => {
     const fetchResults = async () => {
@@ -73,7 +75,7 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
     const normalized = normalizeRubricKey(category);
     if (normalized === 'wordcount') return 'Word Count';
     if (normalized === 'content') return 'Content';
-    if (normalized === 'organization') return 'Organization';
+    if (normalized === 'organization' || normalized === 'organisation') return 'Organisation';
     if (normalized === 'expression') return 'Expression';
     if (normalized === 'grammar') return 'Grammar';
     if (normalized === 'mechanicalaccuracy') return 'Mechanical Accuracy';
@@ -126,16 +128,16 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
     if (rubricObj?.[getCategoryLabel(category)] !== undefined) return Number(rubricObj[getCategoryLabel(category)]);
 
     return normalized === 'content'
-      ? 20
-      : normalized === 'organization'
+      ? 15
+      : normalized === 'organization' || normalized === 'organisation'
       ? 10
       : normalized === 'expression'
+      ? 10
+      : normalized === 'mechanicalaccuracy'
       ? 10
       : normalized === 'wordcount'
       ? 5
       : normalized === 'grammar'
-      ? 5
-      : normalized === 'mechanicalaccuracy'
       ? 5
       : normalized === 'salutationformat'
       ? 5
@@ -210,19 +212,43 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
     return acc;
   }, {}) || {};
 
+  const isPendingAi =
+    attempt?.status === 'pending-review' ||
+    attempt?.markingStatus === 'unavailable' ||
+    attempt?.markingStatus === 'failed';
+
+  const handleRetryAiMarking = async () => {
+    try {
+      setRetryingAi(true);
+      setRetryMessage('');
+      const response = await API.post(`/assessments/${attemptId}/ai-mark`);
+      const updated = response.data?.attempt || response.data;
+      if (updated && typeof updated === 'object') setAttempt(updated);
+    } catch (err) {
+      if (err.response?.data?.attempt) setAttempt(err.response.data.attempt);
+      setRetryMessage(
+        err.response?.data?.message ||
+          'AI marking is temporarily unavailable. Please try again later.'
+      );
+    } finally {
+      setRetryingAi(false);
+    }
+  };
+
   const totalMarks = (sectionTotals.Essay?.obtained || 0) + (sectionTotals.Comprehension?.obtained || 0) + (sectionTotals.Summary?.obtained || 0);
-  const maxMarks = 100;
+  const maxMarks = attempt?.totalMarks || 100;
   const percentage = maxMarks ? (totalMarks / maxMarks) * 100 : 0;
-  const passed = percentage >= (assessment?.passingScore || 50);
+  const passed = !isPendingAi && (percentage >= (assessment?.passingScore || 50));
 
   const getGradeLetter = (pct) => {
+    if (pct >= 90) return 'A+';
     if (pct >= 80) return 'A';
-    if (pct >= 70) return 'B';
-    if (pct >= 60) return 'C';
-    if (pct >= 50) return 'D';
+    if (pct >= 70) return 'B+';
+    if (pct >= 60) return 'B';
+    if (pct >= 50) return 'C';
     return 'F';
   };
-  const grade = getGradeLetter(percentage);
+  const grade = isPendingAi ? 'Pending' : (attempt.grade || getGradeLetter(percentage));
 
   return (
     <div className="theory-result-page">
@@ -239,26 +265,49 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
           </div>
         </div>
 
-        <div className={`score-summary ${passed ? 'passed' : 'failed'}`}>
+        <div className={`score-summary ${isPendingAi ? '' : passed ? 'passed' : 'failed'}`}>
           <div className="score-display">
             <div className="total-score">
-              <span className="score-number">{totalMarks}</span>
+              <span className="score-number">{isPendingAi ? 'Pending' : totalMarks}</span>
               <span className="score-divider">/</span>
               <span className="max-score">{maxMarks}</span>
             </div>
-            <div className="percentage-display">{percentage.toFixed(1)}%</div>
+            <div className="percentage-display">{isPendingAi ? '—' : `${percentage.toFixed(1)}%`}</div>
           </div>
 
           <div className="status-badge">
-            <span className={`badge ${passed ? 'pass' : 'fail'}`}>
-              {passed ? '✓ PASS' : '✗ FAIL'}
+            <span className={`badge ${isPendingAi ? '' : passed ? 'pass' : 'fail'}`}>
+              {isPendingAi ? '⏳ AI MARKING PENDING' : passed ? '✓ PASS' : '✗ FAIL'}
             </span>
             <p className="status-message">
-              {passed ?
-                `Excellent! You have achieved a passing score.` :
-                `You did not achieve the required passing score of ${assessment?.passingScore || 50}%.`
-              }
+              {isPendingAi
+                ? (() => {
+                    const rawMsg = String(retryMessage || attempt.markingError || '').trim();
+                    const lower = rawMsg.toLowerCase();
+                    if (
+                      lower.includes('free tier is not available') ||
+                      lower.includes('aistudio.google.com/billing') ||
+                      (lower.includes('403') && lower.includes('gemini'))
+                    ) {
+                      return 'Gemini free tier is not available for the current Google project/key. Please add a free-tier GEMINI_API_KEY (or GROQ_API_KEY) in Settings > Secrets and click Retry AI Marking.';
+                    }
+                    return rawMsg || 'Your answers are saved safely. AI marking is temporarily pending — retry below shortly.';
+                  })()
+                : passed
+                ? `Excellent! You have achieved a passing score.`
+                : `You did not achieve the required passing score of ${assessment?.passingScore || 50}%.`}
             </p>
+            {isPendingAi && (
+              <button
+                type="button"
+                onClick={handleRetryAiMarking}
+                disabled={retryingAi}
+                className="btn-primary"
+                style={{ marginTop: '10px' }}
+              >
+                {retryingAi ? 'Retrying AI Marking...' : 'Retry AI Marking'}
+              </button>
+            )}
           </div>
         </div>
 
@@ -346,21 +395,34 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
 
                     {sectionType === 'Essay' && (
                       <div className="essay-review">
-                        <h4>Essay Marking Breakdown</h4>
+                        <h4>WAEC Essay Marking Breakdown</h4>
                         {requiredWordCount ? (
                           <div className="wordcount-requirement">
-                            <p><strong>Word Count:</strong> {categoryScores.WordCount ?? categoryScores.wordcount ?? 'N/A'} words</p>
-                            <p><strong>Required:</strong> {requiredWordCount} words</p>
+                            <p><strong>Word Count:</strong> {answer.aiReport?.wordCount ?? categoryScores.WordCount ?? categoryScores.wordcount ?? 'N/A'} words</p>
+                            <p><strong>Target Length:</strong> ~{requiredWordCount} words</p>
                           </div>
                         ) : null}
                         <div className="breakdown-grid">
-                          <div><strong>Word Count</strong><span>{categoryScores.WordCount ?? categoryScores.wordcount ?? 'N/A'} / {getCategoryTotalMarks('WordCount', answer.aiReport?.categoryTotalMarks, answer.aiReport?.rubric)}</span></div>
-                          <div><strong>Content</strong><span>{categoryScores.Content ?? categoryScores.content ?? 'N/A'} / {getCategoryTotalMarks('Content', answer.aiReport?.categoryTotalMarks, answer.aiReport?.rubric)}</span></div>
-                          <div><strong>Organization</strong><span>{categoryScores.Organization ?? categoryScores.organization ?? 'N/A'} / {getCategoryTotalMarks('Organization', answer.aiReport?.categoryTotalMarks, answer.aiReport?.rubric)}</span></div>
-                          <div><strong>Expression</strong><span>{categoryScores.Expression ?? categoryScores.expression ?? 'N/A'} / {getCategoryTotalMarks('Expression', answer.aiReport?.categoryTotalMarks, answer.aiReport?.rubric)}</span></div>
-                          <div><strong>Grammar</strong><span>{categoryScores.Grammar ?? categoryScores.grammar ?? 'N/A'} / {getCategoryTotalMarks('Grammar', answer.aiReport?.categoryTotalMarks, answer.aiReport?.rubric)}</span></div>
-                          <div><strong>Mechanical Accuracy</strong><span>{categoryScores.MechanicalAccuracy ?? categoryScores.mechanicalaccuracy ?? 'N/A'} / {getCategoryTotalMarks('MechanicalAccuracy', answer.aiReport?.categoryTotalMarks, answer.aiReport?.rubric)}</span></div>
-                          <div><strong>Salutation/Format</strong><span>{categoryScores.SalutationFormat ?? categoryScores.salutationformat ?? 'N/A'} / {getCategoryTotalMarks('SalutationFormat', answer.aiReport?.categoryTotalMarks, answer.aiReport?.rubric)}</span></div>
+                          {(() => {
+                            const rubricOrder = Object.keys(
+                              answer.aiReport?.categoryTotalMarks ||
+                              (Object.keys(categoryScores).length ? categoryScores : {
+                                Content: 15,
+                                Organization: 10,
+                                Expression: 10,
+                                MechanicalAccuracy: 10,
+                                WordCount: 5,
+                              })
+                            );
+                            return rubricOrder.map((catKey) => (
+                              <div key={catKey}>
+                                <strong>{getCategoryLabel(catKey)}</strong>
+                                <span>
+                                  {categoryScores[catKey] ?? 'N/A'} / {getCategoryTotalMarks(catKey, answer.aiReport?.categoryTotalMarks, answer.aiReport?.rubric)}
+                                </span>
+                              </div>
+                            ));
+                          })()}
                           <div className="essay-total"><strong>Essay Total</strong><span>{answerScore.toFixed(2)} / {answerMax}</span></div>
                         </div>
 
@@ -378,17 +440,30 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
                           </div>
                         )}
 
-                        {grammarCorrections && (
+                        {(Array.isArray(answer.aiReport?.corrections) && answer.aiReport.corrections.length > 0) ? (
+                          <div className="feedback-block">
+                            <h5>Spelling, Grammar &amp; Punctuation Corrections</h5>
+                            <ul>
+                              {answer.aiReport.corrections.map((c, ci) => (
+                                <li key={ci}>
+                                  {typeof c === 'string'
+                                    ? c
+                                    : `"${c.error}" -> "${c.correction}"${c.explanation ? ` (${c.explanation})` : ''}`}
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        ) : grammarCorrections ? (
                           <div className="feedback-block">
                             <h5>Grammar Corrections</h5>
                             <p>{grammarCorrections}</p>
                           </div>
-                        )}
+                        ) : null}
 
                         {suggestions && (
                           <div className="feedback-block">
                             <h5>Suggestions</h5>
-                            <p>{suggestions}</p>
+                            <p>{Array.isArray(suggestions) ? suggestions.join(' ') : suggestions}</p>
                           </div>
                         )}
                       </div>

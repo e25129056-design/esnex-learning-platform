@@ -12,11 +12,15 @@ export default function EssayRenderer({ questions = [], answers = {}, onAnswerCh
         const qid = q.questionId || q.id || `q_${idx}`;
         return (
           <div key={qid} className={`p-6 shadow rounded ${cardClass}`}>
-            <h3 className="font-bold mb-2">{idx + 1}. {q.text || q.question || q.prompt}</h3>
+            <h3 className="font-bold mb-2 whitespace-pre-line">{idx + 1}. {q.text || q.question || q.prompt}</h3>
             <textarea
               data-question-id={qid}
               className={textareaClass}
               value={answers[qid] || ''}
+              placeholder={
+                q.answerPlaceholder ||
+                'Write your complete response clearly here — include explanations, supporting points, calculations, and units where applicable...'
+              }
               onChange={(e) => onAnswerChange(qid, e.target.value)}
             />
           </div>

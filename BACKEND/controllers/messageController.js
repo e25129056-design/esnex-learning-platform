@@ -1,4 +1,11 @@
 const { getModel } = require("../config/adapter");
+const {
+  getSupportEmail,
+  getEmailConfigStatus,
+  sendContactNotificationEmail,
+  sendContactConfirmationEmail,
+  sendContactAdminReplyEmail,
+} = require("../services/emailService");
 
 const getUser = () => getModel("User");
 const getMessage = () => getModel("Message");
@@ -378,6 +385,193 @@ const getMessageStats = async (req, res) => {
   }
 };
 
+// Public: Submit Contact Us inquiry
+const submitContactInquiry = async (req, res) => {
+  try {
+    const name = String(req.body?.name || "").trim();
+    const email = String(req.body?.email || "").trim().toLowerCase();
+    const phone = String(req.body?.phone || "").trim();
+    const subject = String(req.body?.subject || "General Inquiry").trim();
+    const messageText = String(req.body?.message || "").trim();
+
+    if (name.length < 2) {
+      return res.status(400).json({ success: false, message: "Please enter your full name (at least 2 characters)." });
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      return res.status(400).json({ success: false, message: "Please provide a valid email address." });
+    }
+    if (messageText.length < 10) {
+      return res.status(400).json({ success: false, message: "Please enter a message of at least 10 characters." });
+    }
+
+    const ContactInquiry = getModel("ContactInquiry");
+    const inquiry = await ContactInquiry.create({
+      name: name.slice(0, 120),
+      email: email.slice(0, 160),
+      phone: phone.slice(0, 40),
+      subject: (subject || "General Inquiry").slice(0, 200),
+      message: messageText.slice(0, 5000),
+      ipAddress: String(req.ip || "").slice(0, 64),
+    });
+
+    const supportEmail = getSupportEmail();
+    let emailDelivered = false;
+    let emailReason = "";
+
+    try {
+      const notifyRes = await sendContactNotificationEmail({
+        name: inquiry.name,
+        email: inquiry.email,
+        phone: inquiry.phone,
+        subject: inquiry.subject,
+        message: inquiry.message,
+      });
+      emailDelivered = Boolean(notifyRes?.delivered);
+      if (!emailDelivered && notifyRes?.reason) {
+        emailReason = notifyRes.reason;
+      } else if (emailDelivered) {
+        // Best-effort confirmation receipt to the sender
+        await sendContactConfirmationEmail({
+          name: inquiry.name,
+          email: inquiry.email,
+          subject: inquiry.subject,
+        }).catch((err) => {
+          console.warn("Contact confirmation email failed:", err.message);
+        });
+      }
+    } catch (mailErr) {
+      emailReason = mailErr.message || "Email delivery failed";
+      console.warn("Contact inquiry email notification failed:", emailReason);
+    }
+
+    return res.status(201).json({
+      success: true,
+      message: emailDelivered
+        ? `Thank you for contacting ESNEX Learning. Your message has been sent to ${supportEmail} and our team will reply shortly.`
+        : `Thank you for contacting ESNEX Learning. Your message has been saved for ${supportEmail} and our helpdesk team will review it shortly.`,
+      emailDelivered,
+      supportEmail,
+      ...(emailReason ? { emailNotice: emailReason } : {}),
+      data: {
+        _id: inquiry._id,
+        name: inquiry.name,
+        email: inquiry.email,
+        subject: inquiry.subject,
+        createdAt: inquiry.createdAt,
+      },
+    });
+  } catch (error) {
+    console.error("Contact inquiry submission error:", error);
+    return res.status(500).json({
+      success: false,
+      message: "Unable to send your message right now. Please try again shortly.",
+    });
+  }
+};
+
+// Admin: List contact inquiries
+const getContactInquiries = async (req, res) => {
+  try {
+    const ContactInquiry = getModel("ContactInquiry");
+    const inquiries = await ContactInquiry.find().sort({ createdAt: -1 });
+    return res.status(200).json({
+      success: true,
+      data: Array.isArray(inquiries) ? inquiries : [],
+      emailStatus: getEmailConfigStatus(),
+    });
+  } catch (error) {
+    console.error("Error fetching contact inquiries:", error);
+    return res.status(500).json({
+      success: false,
+      message: "Unable to load contact inquiries",
+    });
+  }
+};
+
+// Admin: Reply to a contact inquiry via esnexhelpdesk@gmail.com
+const replyToContactInquiry = async (req, res) => {
+  try {
+    const { inquiryId } = req.params;
+    const replyMessage = String(req.body?.replyMessage || req.body?.message || "").trim();
+
+    if (replyMessage.length < 3) {
+      return res.status(400).json({
+        success: false,
+        message: "Please write a reply message before sending.",
+      });
+    }
+
+    const ContactInquiry = getModel("ContactInquiry");
+    const inquiry = await ContactInquiry.findById(inquiryId);
+    if (!inquiry) {
+      return res.status(404).json({
+        success: false,
+        message: "Contact inquiry not found.",
+      });
+    }
+
+    let sendResult;
+    try {
+      sendResult = await sendContactAdminReplyEmail({
+        toEmail: inquiry.email,
+        recipientName: inquiry.name,
+        originalSubject: inquiry.subject,
+        replyMessage,
+      });
+    } catch (mailErr) {
+      return res.status(502).json({
+        success: false,
+        emailDelivered: false,
+        message: `Failed to send email reply via ${getSupportEmail()}: ${mailErr.message}`,
+      });
+    }
+
+    if (!sendResult?.delivered) {
+      return res.status(503).json({
+        success: false,
+        emailDelivered: false,
+        message:
+          sendResult?.reason ||
+          `Email credentials for ${getSupportEmail()} are not configured on the backend.`,
+      });
+    }
+
+    const updatedPayload = {
+      status: "resolved",
+      adminReply: replyMessage.slice(0, 5000),
+      repliedAt: new Date(),
+      repliedBy: String(req.user?.email || getSupportEmail()),
+    };
+
+    const updatedInquiry =
+      typeof ContactInquiry.findByIdAndUpdate === "function"
+        ? await ContactInquiry.findByIdAndUpdate(inquiryId, updatedPayload, { new: true })
+        : Object.assign(inquiry, updatedPayload) && (await inquiry.save());
+
+    return res.status(200).json({
+      success: true,
+      emailDelivered: true,
+      supportEmail: getSupportEmail(),
+      message: `Reply emailed to ${inquiry.email} from ${getSupportEmail()}.`,
+      data: updatedInquiry,
+    });
+  } catch (error) {
+    console.error("Error replying to contact inquiry:", error);
+    return res.status(500).json({
+      success: false,
+      message: "Unable to send reply right now.",
+    });
+  }
+};
+
+// Admin: Get email configuration status
+const getEmailStatus = async (_req, res) => {
+  return res.status(200).json({
+    success: true,
+    data: getEmailConfigStatus(),
+  });
+};
+
 module.exports = {
   getUnreadMessages,
   getMessages,
@@ -388,4 +582,8 @@ module.exports = {
   deleteMessage,
   sendNotification,
   getMessageStats,
+  submitContactInquiry,
+  getContactInquiries,
+  replyToContactInquiry,
+  getEmailStatus,
 };

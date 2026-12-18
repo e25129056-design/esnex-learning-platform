@@ -1,5 +1,5 @@
 import { createContext, useContext, useState, useEffect } from "react";
-import { AUTH_UNAUTHORIZED_EVENT } from "../utils/auth";
+import { AUTH_UNAUTHORIZED_EVENT, getToken } from "../utils/auth";
 
 export const AuthContext = createContext();
 
@@ -9,7 +9,7 @@ export function AuthProvider({ children }) {
 
   const loadAuthFromStorage = () => {
     try {
-      const token = sessionStorage.getItem("token") || localStorage.getItem("token");
+      const token = getToken();
       const role = sessionStorage.getItem("role") || localStorage.getItem("role");
       const name = sessionStorage.getItem("name") || localStorage.getItem("name");
       const email = sessionStorage.getItem("email") || localStorage.getItem("email");

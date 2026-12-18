@@ -3,17 +3,19 @@ const router = express.Router();
 const standardAssessmentController = require("../controllers/standardAssessmentController");
 const { protect, adminOnly } = require("../middleware/authMiddleware");
 
-// DEBUG ROUTE - Remove before production
-router.get("/debug/test-mock", async (req, res) => {
-  try {
-    const { getModel } = require("../config/adapter");
-    const StandardAssessment = getModel("StandardAssessment");
-    const assessment = await StandardAssessment.findById("tz7hco9ae");
-    res.json({ success: true, assessment });
-  } catch (err) {
-    res.status(500).json({ error: err.message });
-  }
-});
+// DEBUG ROUTE - Non-production admin only
+if (process.env.NODE_ENV !== "production") {
+  router.get("/debug/test-mock", protect, adminOnly, async (req, res) => {
+    try {
+      const { getModel } = require("../config/adapter");
+      const StandardAssessment = getModel("StandardAssessment");
+      const assessment = await StandardAssessment.findById("tz7hco9ae");
+      res.json({ success: true, assessment });
+    } catch (err) {
+      res.status(500).json({ error: "Internal server error" });
+    }
+  });
+}
 
 // ===== ADMIN ROUTES =====
 
@@ -81,17 +83,17 @@ router.get(
   standardAssessmentController.getPublishedAssessments
 );
 
-// Get assessment details
-router.get(
-  "/assessments/standard/:id",
-  standardAssessmentController.getAssessmentDetails
-);
-
-// Get enrolled assessments
+// Get enrolled assessments (must be registered before /:id)
 router.get(
   "/assessments/standard/enrolled",
   protect,
   standardAssessmentController.getEnrolledAssessments
+);
+
+// Get assessment details
+router.get(
+  "/assessments/standard/:id",
+  standardAssessmentController.getAssessmentDetails
 );
 
 // Start assessment (note: enrollment checked directly in controller, no middleware needed for mock DB compatibility)

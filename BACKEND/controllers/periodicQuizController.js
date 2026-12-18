@@ -1,6 +1,57 @@
-const PeriodicQuiz = require("../models/PeriodicQuiz");
-const AssessmentAttempt = require("../models/AssessmentAttempt");
-const Enrollment = require("../models/Enrollment");
+const crypto = require("crypto");
+const mongoose = require("mongoose");
+const connectDB = require("../config/db");
+const { getModel } = require("../config/adapter");
+const { verifyPaidCourseEnrollmentForUser } = require("../middleware/accessMiddleware");
+
+const getPeriodicQuizModel = () => getModel("PeriodicQuiz");
+const getAssessmentAttemptModel = () => getModel("AssessmentAttempt");
+const getCourseModel = () => getModel("Course");
+
+const getNormalizedUserId = (reqUser) => String(reqUser?.id || reqUser?._id || "");
+const isAdminUser = (reqUser) => ["admin", "super-admin"].includes(String(reqUser?.roleString || reqUser?.role || "").toLowerCase());
+const isValidAttemptId = (id) => {
+  if (!id) return false;
+  const isMongo = connectDB.isMongoConnected?.() || (mongoose.connection && mongoose.connection.readyState > 0);
+  if (!isMongo) return true;
+  return mongoose.Types.ObjectId.isValid(id);
+};
+const getAttemptDeadline = (attempt) => {
+  if (!attempt) return null;
+  if (attempt.deadlineAt) {
+    const d = new Date(attempt.deadlineAt);
+    return Number.isNaN(d.getTime()) ? null : d;
+  }
+  const startedAt = new Date(attempt.startedAt || attempt.createdAt || 0);
+  const durationMs = Number(attempt.duration || 0) * 60 * 1000;
+  if (Number.isNaN(startedAt.getTime()) || durationMs <= 0) return null;
+  return new Date(startedAt.getTime() + durationMs);
+};
+const isAttemptExpired = (attempt, now = new Date()) => {
+  const deadline = getAttemptDeadline(attempt);
+  return Boolean(deadline && now.getTime() > deadline.getTime());
+};
+const safeServerError = (err) => (process.env.NODE_ENV === "production" ? "Internal server error" : err?.message || "Internal server error");
+
+const checkCourseEnrollmentOrAdmin = async ({ reqUser, courseId }) => {
+  if (isAdminUser(reqUser)) return { allowed: true };
+  const userId = getNormalizedUserId(reqUser);
+  if (!userId || !courseId) return { allowed: false, status: 401, error: "Unauthorized" };
+  const course = await getCourseModel().findById(courseId);
+  if (!course) return { allowed: false, status: 404, error: "Course not found" };
+  if (
+    String(reqUser?.roleString || reqUser?.role || "").toLowerCase() === "lecturer" &&
+    course.instructor?.userId &&
+    String(course.instructor.userId) === userId
+  ) {
+    return { allowed: true };
+  }
+  const access = await verifyPaidCourseEnrollmentForUser({ userId, courseId, course });
+  if (!access.allowed) {
+    return { allowed: false, status: access.status || 403, error: access.message || "You are not enrolled in this course" };
+  }
+  return { allowed: true };
+};
 
 // ===== ADMIN ENDPOINTS =====
 
@@ -19,6 +70,7 @@ exports.createPeriodicQuiz = async (req, res) => {
       });
     }
 
+    const PeriodicQuiz = getPeriodicQuizModel();
     const quiz = new PeriodicQuiz({
       title,
       quizType,
@@ -26,7 +78,7 @@ exports.createPeriodicQuiz = async (req, res) => {
       questions,
       schedule,
       totalMarks,
-      createdBy: req.user._id,
+      createdBy: getNormalizedUserId(req.user),
       ...rest,
     });
 
@@ -39,7 +91,7 @@ exports.createPeriodicQuiz = async (req, res) => {
     });
   } catch (error) {
     console.error("Error creating periodic quiz:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -48,6 +100,7 @@ exports.createPeriodicQuiz = async (req, res) => {
  */
 exports.getAllPeriodicQuizzes = async (req, res) => {
   try {
+    const PeriodicQuiz = getPeriodicQuizModel();
     const { courseId, quizType, page = 1, limit = 10 } = req.query;
     const filter = {};
 
@@ -76,7 +129,7 @@ exports.getAllPeriodicQuizzes = async (req, res) => {
     });
   } catch (error) {
     console.error("Error fetching periodic quizzes:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -85,6 +138,7 @@ exports.getAllPeriodicQuizzes = async (req, res) => {
  */
 exports.getPeriodicQuizById = async (req, res) => {
   try {
+    const PeriodicQuiz = getPeriodicQuizModel();
     const quiz = await PeriodicQuiz.findById(req.params.id)
       .populate("courseId", "name code")
       .populate("createdBy", "name email");
@@ -99,7 +153,7 @@ exports.getPeriodicQuizById = async (req, res) => {
     });
   } catch (error) {
     console.error("Error fetching quiz:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -108,11 +162,12 @@ exports.getPeriodicQuizById = async (req, res) => {
  */
 exports.updatePeriodicQuiz = async (req, res) => {
   try {
+    const PeriodicQuiz = getPeriodicQuizModel();
     const quiz = await PeriodicQuiz.findByIdAndUpdate(
       req.params.id,
       {
         ...req.body,
-        updatedBy: req.user._id,
+        updatedBy: getNormalizedUserId(req.user),
       },
       { new: true, runValidators: true }
     );
@@ -128,7 +183,7 @@ exports.updatePeriodicQuiz = async (req, res) => {
     });
   } catch (error) {
     console.error("Error updating quiz:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -137,13 +192,14 @@ exports.updatePeriodicQuiz = async (req, res) => {
  */
 exports.deletePeriodicQuiz = async (req, res) => {
   try {
+    const PeriodicQuiz = getPeriodicQuizModel();
+    const AssessmentAttempt = getAssessmentAttemptModel();
     const quiz = await PeriodicQuiz.findByIdAndDelete(req.params.id);
 
     if (!quiz) {
       return res.status(404).json({ error: "Quiz not found" });
     }
 
-    // Delete related attempts
     await AssessmentAttempt.deleteMany({
       assessmentId: req.params.id,
       assessmentType: "periodic",
@@ -155,7 +211,7 @@ exports.deletePeriodicQuiz = async (req, res) => {
     });
   } catch (error) {
     console.error("Error deleting quiz:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -164,6 +220,7 @@ exports.deletePeriodicQuiz = async (req, res) => {
  */
 exports.getCoursePeriodicQuizzes = async (req, res) => {
   try {
+    const PeriodicQuiz = getPeriodicQuizModel();
     const { courseId } = req.params;
     const { page = 1, limit = 10 } = req.query;
 
@@ -187,7 +244,7 @@ exports.getCoursePeriodicQuizzes = async (req, res) => {
     });
   } catch (error) {
     console.error("Error fetching course quizzes:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -198,18 +255,14 @@ exports.getCoursePeriodicQuizzes = async (req, res) => {
  */
 exports.getStudentCourseQuizzes = async (req, res) => {
   try {
+    const PeriodicQuiz = getPeriodicQuizModel();
+    const AssessmentAttempt = getAssessmentAttemptModel();
     const { courseId } = req.params;
+    const userId = getNormalizedUserId(req.user);
 
-    // Check if student is enrolled
-    const enrollment = await Enrollment.findOne({
-      courseId,
-      studentId: req.user._id,
-    });
-
-    if (!enrollment) {
-      return res.status(403).json({
-        error: "You are not enrolled in this course",
-      });
+    const access = await checkCourseEnrollmentOrAdmin({ reqUser: req.user, courseId });
+    if (!access.allowed) {
+      return res.status(access.status || 403).json({ error: access.error });
     }
 
     const now = new Date();
@@ -224,19 +277,17 @@ exports.getStudentCourseQuizzes = async (req, res) => {
       )
       .sort({ "schedule.startDate": -1 });
 
-    // Add status and attempt info
     const quizzesWithStatus = await Promise.all(
       quizzes.map(async (quiz) => {
-        const { startDate, endDate } = quiz.schedule;
+        const { startDate, endDate } = quiz.schedule || {};
 
         let status = "upcoming";
-        if (now >= startDate && now <= endDate) status = "active";
-        else if (now > endDate) status = "closed";
+        if (startDate && endDate && now >= new Date(startDate) && now <= new Date(endDate)) status = "active";
+        else if (endDate && now > new Date(endDate)) status = "closed";
 
-        // Get student attempts
         const attempts = await AssessmentAttempt.find({
           assessmentId: quiz._id,
-          studentId: req.user._id,
+          studentId: userId,
           assessmentType: "periodic",
         }).select("obtainedMarks totalMarks percentage passed submittedAt");
 
@@ -251,11 +302,11 @@ exports.getStudentCourseQuizzes = async (req, res) => {
           status,
           startDate,
           endDate,
-          attempts: attempts,
+          attempts,
           canAttempt:
             status === "active" &&
-            (quiz.settings.allowMultipleAttempts ||
-              attempts.length < quiz.settings.maxAttempts),
+            (quiz.settings?.allowMultipleAttempts ||
+              attempts.length < (quiz.settings?.maxAttempts || 1)),
         };
       })
     );
@@ -266,7 +317,7 @@ exports.getStudentCourseQuizzes = async (req, res) => {
     });
   } catch (error) {
     console.error("Error fetching student quizzes:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -275,35 +326,32 @@ exports.getStudentCourseQuizzes = async (req, res) => {
  */
 exports.getPeriodicQuizDetails = async (req, res) => {
   try {
+    const PeriodicQuiz = getPeriodicQuizModel();
+    const AssessmentAttempt = getAssessmentAttemptModel();
     const { courseId, quizId } = req.params;
+    const userId = getNormalizedUserId(req.user);
 
-    // Check enrollment
-    const enrollment = await Enrollment.findOne({
-      courseId,
-      studentId: req.user._id,
-    });
-
-    if (!enrollment) {
-      return res.status(403).json({ error: "Not enrolled in this course" });
+    const access = await checkCourseEnrollmentOrAdmin({ reqUser: req.user, courseId });
+    if (!access.allowed) {
+      return res.status(access.status || 403).json({ error: access.error });
     }
 
     const quiz = await PeriodicQuiz.findById(quizId);
 
-    if (!quiz || quiz.courseId.toString() !== courseId) {
+    if (!quiz || String(quiz.courseId) !== String(courseId)) {
       return res.status(404).json({ error: "Quiz not found" });
     }
 
     const now = new Date();
-    const { startDate, endDate } = quiz.schedule;
+    const { startDate, endDate } = quiz.schedule || {};
 
     let status = "upcoming";
-    if (now >= startDate && now <= endDate) status = "active";
-    else if (now > endDate) status = "closed";
+    if (startDate && endDate && now >= new Date(startDate) && now <= new Date(endDate)) status = "active";
+    else if (endDate && now > new Date(endDate)) status = "closed";
 
-    // Get attempts
     const attempts = await AssessmentAttempt.find({
       assessmentId: quizId,
-      studentId: req.user._id,
+      studentId: userId,
       assessmentType: "periodic",
     }).select("obtainedMarks totalMarks percentage passed submittedAt attemptNumber");
 
@@ -319,12 +367,12 @@ exports.getPeriodicQuizDetails = async (req, res) => {
       startDate,
       endDate,
       settings: quiz.settings,
-      questionCount: quiz.questions.length,
+      questionCount: quiz.questions?.length || 0,
       attempts,
       canAttempt:
         status === "active" &&
-        (quiz.settings.allowMultipleAttempts ||
-          attempts.length < quiz.settings.maxAttempts),
+        (quiz.settings?.allowMultipleAttempts ||
+          attempts.length < (quiz.settings?.maxAttempts || 1)),
     };
 
     res.json({
@@ -333,7 +381,7 @@ exports.getPeriodicQuizDetails = async (req, res) => {
     });
   } catch (error) {
     console.error("Error fetching quiz details:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -342,63 +390,61 @@ exports.getPeriodicQuizDetails = async (req, res) => {
  */
 exports.startPeriodicQuizAttempt = async (req, res) => {
   try {
+    const PeriodicQuiz = getPeriodicQuizModel();
+    const AssessmentAttempt = getAssessmentAttemptModel();
     const { courseId, quizId } = req.body;
-
-    // Check enrollment
-    const enrollment = await Enrollment.findOne({
-      courseId,
-      studentId: req.user._id,
-    });
-
-    if (!enrollment) {
-      return res
-        .status(403)
-        .json({ error: "You are not enrolled in this course" });
-    }
+    const userId = getNormalizedUserId(req.user);
 
     const quiz = await PeriodicQuiz.findById(quizId);
-    if (!quiz) {
+    if (!quiz || (courseId && String(quiz.courseId) !== String(courseId))) {
       return res.status(404).json({ error: "Quiz not found" });
     }
 
-    const now = new Date();
-    const { startDate, endDate } = quiz.schedule;
+    const targetCourseId = courseId || quiz.courseId;
+    const access = await checkCourseEnrollmentOrAdmin({ reqUser: req.user, courseId: targetCourseId });
+    if (!access.allowed) {
+      return res.status(access.status || 403).json({ error: access.error });
+    }
 
-    // Check if quiz is open
-    if (now < startDate || now > endDate) {
+    if (quiz.isActive === false) {
+      return res.status(403).json({ error: "Quiz is not active" });
+    }
+
+    const now = new Date();
+    const { startDate, endDate } = quiz.schedule || {};
+
+    if ((startDate && now < new Date(startDate)) || (endDate && now > new Date(endDate))) {
       return res.status(403).json({
         error: "Quiz is not available at this time",
       });
     }
 
-    // Check attempts
     const previousAttempts = await AssessmentAttempt.countDocuments({
       assessmentId: quizId,
-      studentId: req.user._id,
+      studentId: userId,
       assessmentType: "periodic",
       status: { $ne: "in-progress" },
     });
 
     if (
-      !quiz.settings.allowMultipleAttempts &&
-      previousAttempts >= quiz.settings.maxAttempts
+      !quiz.settings?.allowMultipleAttempts &&
+      previousAttempts >= (quiz.settings?.maxAttempts || 1)
     ) {
       return res.status(403).json({
-        error: `Maximum attempts (${quiz.settings.maxAttempts}) reached`,
+        error: `Maximum attempts (${quiz.settings?.maxAttempts || 1}) reached`,
       });
     }
 
-    // Create attempt
-    const questions = [...quiz.questions];
+    let questions = [...(quiz.questions || [])].map((q) =>
+      q && typeof q.toObject === "function" ? q.toObject() : { ...q },
+    );
 
     const { shuffleArray } = require("../utils/random");
-    // Shuffle if enabled
-    if (quiz.settings.randomizeQuestions) {
+    if (quiz.settings?.randomizeQuestions) {
       questions = shuffleArray(questions);
     }
 
-    // Shuffle options if enabled
-    if (quiz.settings.randomizeOptions) {
+    if (quiz.settings?.randomizeOptions) {
       questions.forEach((q) => {
         if (q.options && q.options.length > 0) {
           q.options = shuffleArray(q.options);
@@ -406,31 +452,39 @@ exports.startPeriodicQuizAttempt = async (req, res) => {
       });
     }
 
-    const attempt = new AssessmentAttempt({
+    const startedAt = new Date();
+    const durationMinutes = Number(quiz.duration) || 0;
+    const deadlineAt = durationMinutes > 0
+      ? new Date(startedAt.getTime() + durationMinutes * 60 * 1000)
+      : null;
+
+    const attemptPayload = {
       assessmentType: "periodic",
       assessmentId: quizId,
       assessmentTypeRef: "PeriodicQuiz",
-      studentId: req.user._id,
-      courseId,
+      studentId: userId,
+      courseId: targetCourseId,
       totalMarks: quiz.totalMarks,
       duration: quiz.duration,
+      startedAt,
+      deadlineAt,
       status: "in-progress",
       sessionToken: generateSessionToken(),
       ipAddress: req.ip,
       userAgent: req.headers["user-agent"],
       attemptNumber: previousAttempts + 1,
-      questions: questions.map((q) => {
-        const { correctAnswer, ...rest } = q.toObject ? q.toObject() : q;
-        return { ...rest, correctAnswer };
-      }),
-    });
+      questions,
+    };
 
-    await attempt.save();
+    const attempt = typeof AssessmentAttempt.create === "function"
+      ? await AssessmentAttempt.create(attemptPayload)
+      : await new AssessmentAttempt(attemptPayload).save();
 
-    // Return questions without answers
-    const questionsForStudent = attempt.questions.map((q) => {
-      const { correctAnswer, ...rest } = q;
-      return rest;
+    const questionsForStudent = (attempt.questions || questions).map((q) => {
+      const plain = q && typeof q.toObject === "function" ? q.toObject() : { ...q };
+      delete plain.correctAnswer;
+      delete plain.explanation;
+      return plain;
     });
 
     res.json({
@@ -440,13 +494,14 @@ exports.startPeriodicQuizAttempt = async (req, res) => {
         id: attempt._id,
         sessionToken: attempt.sessionToken,
         duration: quiz.duration,
+        deadlineAt: attempt.deadlineAt || deadlineAt,
         totalMarks: quiz.totalMarks,
         questions: questionsForStudent,
       },
     });
   } catch (error) {
     console.error("Error starting quiz:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -455,34 +510,48 @@ exports.startPeriodicQuizAttempt = async (req, res) => {
  */
 exports.submitPeriodicQuizAnswer = async (req, res) => {
   try {
-    const { attemptId, questionId, studentAnswer } = req.body;
+    const AssessmentAttempt = getAssessmentAttemptModel();
+    const userId = getNormalizedUserId(req.user);
+    const attemptId = req.body.attemptId || req.params.attemptId;
+    const { questionId, studentAnswer } = req.body;
 
-    const mongoose = require('mongoose');
-    if (!mongoose.Types.ObjectId.isValid(attemptId)) return res.status(400).json({ error: 'Invalid attemptId' });
+    if (!isValidAttemptId(attemptId)) return res.status(400).json({ error: "Invalid attemptId" });
     const attempt = await AssessmentAttempt.findById(attemptId);
     if (!attempt) {
       return res.status(404).json({ error: "Attempt not found" });
     }
 
-    // Find question
-    const question = attempt.questions.find(
-      (q) => q._id.toString() === questionId
+    if (String(attempt.studentId) !== userId) {
+      return res.status(403).json({ error: "Forbidden: this attempt does not belong to you" });
+    }
+
+    if (attempt.status !== "in-progress") {
+      return res.status(409).json({ error: "This quiz attempt is no longer in progress" });
+    }
+
+    if (isAttemptExpired(attempt)) {
+      attempt.timeLeft = 0;
+      await attempt.save();
+      return res.status(410).json({ error: "Quiz time has expired" });
+    }
+
+    const question = (attempt.questions || []).find(
+      (q) => String(q._id || q.questionId || q.id) === String(questionId)
     );
     if (!question) {
       return res.status(400).json({ error: "Question not found" });
     }
 
-    // Check answer
     const isCorrect =
       Array.isArray(question.correctAnswer)
-        ? question.correctAnswer.includes(studentAnswer)
-        : String(question.correctAnswer) === String(studentAnswer);
+        ? question.correctAnswer.map((x) => String(x).trim().toLowerCase()).includes(String(studentAnswer ?? "").trim().toLowerCase())
+        : String(question.correctAnswer ?? "").trim().toLowerCase() === String(studentAnswer ?? "").trim().toLowerCase();
 
-    const marks = isCorrect ? question.marks : 0;
+    const marks = isCorrect ? Number(question.marks) || 0 : 0;
 
-    // Add/update answer
+    attempt.answers = attempt.answers || [];
     const existingAnswer = attempt.answers.find(
-      (a) => a.questionId.toString() === questionId
+      (a) => String(a.questionId) === String(questionId)
     );
 
     if (existingAnswer) {
@@ -510,12 +579,10 @@ exports.submitPeriodicQuizAnswer = async (req, res) => {
     res.json({
       success: true,
       message: "Answer recorded",
-      isCorrect,
-      marksObtained: marks,
     });
   } catch (error) {
     console.error("Error submitting answer:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -524,30 +591,41 @@ exports.submitPeriodicQuizAnswer = async (req, res) => {
  */
 exports.submitPeriodicQuiz = async (req, res) => {
   try {
-    const { attemptId } = req.body;
+    const PeriodicQuiz = getPeriodicQuizModel();
+    const AssessmentAttempt = getAssessmentAttemptModel();
+    const userId = getNormalizedUserId(req.user);
+    const attemptId = req.body.attemptId || req.params.attemptId;
 
-    const mongoose = require('mongoose');
-    if (!mongoose.Types.ObjectId.isValid(attemptId)) return res.status(400).json({ error: 'Invalid attemptId' });
+    if (!isValidAttemptId(attemptId)) return res.status(400).json({ error: "Invalid attemptId" });
     const attempt = await AssessmentAttempt.findById(attemptId);
     if (!attempt) {
       return res.status(404).json({ error: "Attempt not found" });
     }
 
+    if (String(attempt.studentId) !== userId && !isAdminUser(req.user)) {
+      return res.status(403).json({ error: "Forbidden: this attempt does not belong to you" });
+    }
+
+    if (attempt.status !== "in-progress") {
+      return res.status(409).json({ error: "This quiz attempt has already been submitted" });
+    }
+
     const quiz = await PeriodicQuiz.findById(attempt.assessmentId);
 
-    // Mark as submitted
-    attempt.status = "submitted";
+    // Finalize using server-held latest saved answers (supports timeout auto-submit cleanly)
     attempt.submittedAt = new Date();
+    attempt.timeLeft = 0;
 
-    // Calculate marks
-    attempt.obtainedMarks = attempt.answers.reduce(
-      (sum, a) => sum + a.marks,
+    attempt.obtainedMarks = (attempt.answers || []).reduce(
+      (sum, a) => sum + (Number(a.marks) || 0),
       0
     );
-    attempt.percentage = (attempt.obtainedMarks / attempt.totalMarks) * 100;
-    attempt.passed = attempt.obtainedMarks >= quiz.passingMarks;
+    attempt.percentage = attempt.totalMarks > 0
+      ? Number(((attempt.obtainedMarks / attempt.totalMarks) * 100).toFixed(2))
+      : 0;
+    const passingMarks = quiz?.passingMarks ?? Math.ceil((attempt.totalMarks || 0) * 0.5);
+    attempt.passed = attempt.obtainedMarks >= passingMarks;
 
-    // Auto-mark
     attempt.status = "marked";
     attempt.markedAt = new Date();
 
@@ -559,14 +637,14 @@ exports.submitPeriodicQuiz = async (req, res) => {
       results: {
         obtainedMarks: attempt.obtainedMarks,
         totalMarks: attempt.totalMarks,
-        percentage: attempt.percentage.toFixed(2),
-        passingMarks: quiz.passingMarks,
+        percentage: Number(attempt.percentage || 0).toFixed(2),
+        passingMarks,
         passed: attempt.passed,
       },
     });
   } catch (error) {
     console.error("Error submitting quiz:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -575,22 +653,28 @@ exports.submitPeriodicQuiz = async (req, res) => {
  */
 exports.getPeriodicQuizResults = async (req, res) => {
   try {
+    const PeriodicQuiz = getPeriodicQuizModel();
+    const AssessmentAttempt = getAssessmentAttemptModel();
+    const userId = getNormalizedUserId(req.user);
     const { attemptId } = req.params;
 
-    const mongoose = require('mongoose');
-    if (!mongoose.Types.ObjectId.isValid(attemptId)) return res.status(400).json({ error: 'Invalid attemptId' });
+    if (!isValidAttemptId(attemptId)) return res.status(400).json({ error: "Invalid attemptId" });
     const attempt = await AssessmentAttempt.findById(attemptId);
     if (!attempt) {
       return res.status(404).json({ error: "Attempt not found" });
     }
 
-    if (attempt.studentId.toString() !== req.user._id.toString()) {
+    if (String(attempt.studentId) !== userId && !isAdminUser(req.user)) {
       return res.status(403).json({ error: "Unauthorized" });
+    }
+
+    if (attempt.status === "in-progress") {
+      return res.status(409).json({ error: "Results are not available until the quiz is submitted" });
     }
 
     const quiz = await PeriodicQuiz.findById(attempt.assessmentId);
 
-    const answers = attempt.answers.map((a) => ({
+    const answers = (attempt.answers || []).map((a) => ({
       questionText: a.questionText,
       studentAnswer: a.studentAnswer,
       correctAnswer: a.correctAnswer,
@@ -601,21 +685,21 @@ exports.getPeriodicQuizResults = async (req, res) => {
     res.json({
       success: true,
       results: {
-        quizTitle: quiz.title,
-        quizType: quiz.quizType,
+        quizTitle: quiz?.title || "Periodic Quiz",
+        quizType: quiz?.quizType || null,
         obtainedMarks: attempt.obtainedMarks,
         totalMarks: attempt.totalMarks,
-        percentage: attempt.percentage.toFixed(2),
-        passingMarks: quiz.passingMarks,
+        percentage: Number(attempt.percentage || 0).toFixed(2),
+        passingMarks: quiz?.passingMarks ?? 0,
         passed: attempt.passed,
         attemptNumber: attempt.attemptNumber,
         submittedAt: attempt.submittedAt,
-        answers: quiz.settings.showAnswers ? answers : [],
+        answers: quiz?.settings?.showAnswers ? answers : [],
       },
     });
   } catch (error) {
     console.error("Error fetching results:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -624,11 +708,13 @@ exports.getPeriodicQuizResults = async (req, res) => {
  */
 exports.getStudentPeriodicQuizAttempts = async (req, res) => {
   try {
+    const AssessmentAttempt = getAssessmentAttemptModel();
     const { courseId, quizId } = req.params;
+    const userId = getNormalizedUserId(req.user);
 
     const attempts = await AssessmentAttempt.find({
       assessmentId: quizId,
-      studentId: req.user._id,
+      studentId: userId,
       assessmentType: "periodic",
       courseId,
     })
@@ -643,14 +729,14 @@ exports.getStudentPeriodicQuizAttempts = async (req, res) => {
     });
   } catch (error) {
     console.error("Error fetching attempts:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
 // ===== HELPER FUNCTIONS =====
 
 function generateSessionToken() {
-  return Math.random().toString(36).substring(2, 15) + Date.now().toString(36);
+  return crypto.randomBytes(24).toString("hex");
 }
 
 module.exports = exports;

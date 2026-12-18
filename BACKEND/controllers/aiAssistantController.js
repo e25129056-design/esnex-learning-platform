@@ -1,5 +1,6 @@
-const { chat } = require("../services/aiProvider");
+const { chat, formatUserFriendlyAiError } = require("../services/aiProvider");
 const { getModel } = require("../config/adapter");
+const { verifyPaidCourseEnrollmentForUser } = require("../middleware/accessMiddleware");
 const mongoose = require("mongoose");
 
 const getCourseModel = () => getModel("Course");
@@ -29,55 +30,23 @@ const log = (msg) => {
 };
 
 exports.test = async (req, res) => {
-  const allEnv = {};
-  Object.keys(process.env).forEach((key) => {
-    if (
-      key.includes("GEMINI") ||
-      key.includes("GOOGLE") ||
-      key.includes("AI_")
-    ) {
-      const val = process.env[key];
-      allEnv[key] = {
-        exists: !!val,
-        prefix: val ? val.slice(0, 7) : null,
-        length: val ? val.length : 0,
-        isPlaceholder: val
-          ? val.toLowerCase().includes("your") ||
-            val.toLowerCase().includes("my_") ||
-            val.toLowerCase().includes("placeholder")
-          : false,
-      };
-    }
-  });
-
-  let apiTest = { status: "pending" };
-  try {
-    const result = await chat({
-      messages: [{ role: "user", content: "hi" }],
-      systemInstruction: "Respond with 'Test Success'",
-      maxTokens: 200,
-    });
-    apiTest = {
-      status: "success",
-      provider: result.provider,
-      content: result.content,
-    };
-  } catch (err) {
-    apiTest = { status: "error", message: err.message };
-  }
+  const aiProvider = require("../services/aiProvider");
+  const activeProvider = aiProvider.getActiveProvider();
 
   res.json({
     status: "ok",
     message: "AI Assistant operational status",
-    env: allEnv,
-    apiTest,
+    configured: Boolean(activeProvider),
+    activeProvider: activeProvider || null,
+    resolvedModel: aiProvider.getEffectiveModel(),
   });
 };
 
 exports.chat = async (req, res) => {
   try {
     const { messages: rawMessages, context = {} } = req.body;
-    const studentId = req.user?.id || req.user?._id || "unknown";
+    const studentId = String(req.user?.id || req.user?._id || "");
+    const userRole = String(req.user?.roleString || req.user?.role || "").toLowerCase();
 
     // Fetch full user for name and details
     const User = getModel("User");
@@ -154,7 +123,7 @@ Role: Student
           visibility: true,
         })
           .limit(5)
-          .select("text type options correctAnswer topic");
+          .select("text type options topic");
 
         if (samples.length > 0) {
           platformContext += `\nAPPROVED QUESTION BANK SAMPLES FOR ${detectedSubject.toUpperCase()}:
@@ -167,10 +136,13 @@ ${samples.map((q, i) => `${i + 1}. ${q.text} [Type: ${q.type}, Topic: ${q.topic}
       }
     }
 
-    // 1.5 Fetch recent performance summary for personalized learning
+    // 1.5 Fetch recent performance summary for personalized learning (submitted/marked only)
     try {
       const AssessmentAttempt = getAssessmentAttemptModel();
-      const recentAttempts = await AssessmentAttempt.find({ studentId })
+      const recentAttempts = await AssessmentAttempt.find({
+        studentId,
+        status: { $in: ["submitted", "marked", "completed"] },
+      })
         .sort({ createdAt: -1 })
         .limit(5)
         .select(
@@ -178,9 +150,9 @@ ${samples.map((q, i) => `${i + 1}. ${q.text} [Type: ${q.type}, Topic: ${q.topic}
         );
 
       if (recentAttempts.length > 0) {
-        platformContext += `\nRECENT PERFORMANCE SUMMARY (Last 5 attempts):
+        platformContext += `\nRECENT PERFORMANCE SUMMARY (Last 5 completed attempts):
 `;
-        recentAttempts.forEach((att, i) => {
+        recentAttempts.forEach((att) => {
           platformContext += `- ${att.assessmentType}: ${att.obtainedMarks}/${att.totalMarks} (${att.percentage}%) - ${att.passed ? "PASSED" : "FAILED"}\n`;
         });
       }
@@ -188,12 +160,24 @@ ${samples.map((q, i) => `${i + 1}. ${q.text} [Type: ${q.type}, Topic: ${q.topic}
       console.error("Context fetch error (Performance Summary):", err.message);
     }
 
-    // 2. Fetch specific context if provided
+    // 2. Fetch specific context if provided (authorized & paywall-enforced)
     if (context.courseId) {
       try {
         const Course = getCourseModel();
         const course = await Course.findById(context.courseId);
         if (course) {
+          const isAdminOrOwner =
+            ["admin", "super-admin"].includes(userRole) ||
+            (userRole === "lecturer" &&
+              String(course.instructor?.userId || "") === studentId);
+          const enrollmentCheck = isAdminOrOwner
+            ? { allowed: true }
+            : await verifyPaidCourseEnrollmentForUser({
+                userId: studentId,
+                courseId: context.courseId,
+                course,
+              });
+
           platformContext += `\nCURRENT COURSE CONTEXT:
 Title: ${course.title}
 Category: ${course.category}
@@ -205,19 +189,26 @@ Description: ${course.description}
             course.sections[context.sectionIndex]
           ) {
             const section = course.sections[context.sectionIndex];
-            platformContext += `Current Section: ${section.title}
-Section Objectives: ${section.objectives?.join(", ") || "N/A"}
-`;
-            if (
+            const lesson =
               context.lessonIndex !== undefined &&
               section.lessons &&
               section.lessons[context.lessonIndex]
-            ) {
-              const lesson = section.lessons[context.lessonIndex];
-              platformContext += `Current Slide: ${lesson.title}
+                ? section.lessons[context.lessonIndex]
+                : null;
+            const isFreePreview = Boolean(section.isFree || lesson?.isFreePreview);
+
+            if (enrollmentCheck.allowed || isFreePreview) {
+              platformContext += `Current Section: ${section.title}
+Section Objectives: ${section.objectives?.join(", ") || "N/A"}
+`;
+              if (lesson) {
+                platformContext += `Current Slide: ${lesson.title}
 Slide Description: ${lesson.description || "N/A"}
 Slide Notes: ${lesson.notes || "N/A"}
 `;
+              }
+            } else {
+              platformContext += `Current Section Access: Locked (Student has not completed paid enrollment for this course; do not disclose full paid lesson notes.)\n`;
             }
           }
         }
@@ -230,16 +221,26 @@ Slide Notes: ${lesson.notes || "N/A"}
       try {
         const AssessmentAttempt = getAssessmentAttemptModel();
         const Attempt = getAttemptModel();
-        const Quiz = getQuizModel();
 
-        // Try AssessmentAttempt first (New system)
-        let attempt = await AssessmentAttempt.findOne({
+        // Enforce strict attempt ownership
+        const attempt = await AssessmentAttempt.findOne({
           _id: context.attemptId,
           studentId: studentId,
         });
 
         if (attempt) {
-          platformContext += `\nASSESSMENT RESULT CONTEXT:
+          const isCompletedAttempt = ["submitted", "marked", "completed"].includes(
+            String(attempt.status || "").toLowerCase(),
+          );
+
+          if (!isCompletedAttempt) {
+            platformContext += `\nASSESSMENT CONTEXT:
+Assessment Type: ${attempt.assessmentType}
+Status: ${attempt.status || "in-progress"}
+SECURITY INSTRUCTION: This assessment is still IN PROGRESS. Do NOT reveal answers, solutions, correctness, or scores for this attempt. Only provide general study concepts or exam-taking tips.
+`;
+          } else {
+            platformContext += `\nASSESSMENT RESULT CONTEXT:
 Assessment Type: ${attempt.assessmentType}
 Score: ${attempt.obtainedMarks} / ${attempt.totalMarks}
 Percentage: ${attempt.percentage}%
@@ -248,61 +249,70 @@ Passed: ${attempt.passed ? "Yes" : "No"}
 Grade: ${attempt.grade || "N/A"}
 `;
 
-          if (attempt.questions && attempt.questions.length > 0) {
-            platformContext += `\nATTEMPT DETAILS (Summary):
+            if (attempt.questions && attempt.questions.length > 0) {
+              platformContext += `\nATTEMPT DETAILS (Summary):
 Total Questions: ${attempt.questions.length}
 Answered: ${attempt.answers?.length || 0}
 `;
-            const incorrectAnswers =
-              attempt.answers?.filter((a) => !a.isCorrect) || [];
-            if (incorrectAnswers.length > 0) {
-              platformContext += `Weak areas (Incorrect questions): ${incorrectAnswers.length}\n`;
-              // Include details for a few incorrect questions to allow explanation
-              platformContext += `\nSPECIFIC INCORRECT QUESTIONS:
+              const incorrectAnswers =
+                attempt.answers?.filter((a) => !a.isCorrect) || [];
+              if (incorrectAnswers.length > 0) {
+                platformContext += `Weak areas (Incorrect questions): ${incorrectAnswers.length}\n`;
+                platformContext += `\nSPECIFIC INCORRECT QUESTIONS:
 `;
-              incorrectAnswers.slice(0, 5).forEach((ans, i) => {
-                const q =
-                  attempt.questions.find(
-                    (q) => q.questionId === ans.questionId,
-                  ) || {};
-                platformContext += `Question ${ans.questionIndex + 1}: ${ans.questionText || q.text || q.question}
+                incorrectAnswers.slice(0, 5).forEach((ans) => {
+                  const q =
+                    attempt.questions.find(
+                      (q) => q.questionId === ans.questionId,
+                    ) || {};
+                  platformContext += `Question ${ans.questionIndex + 1}: ${ans.questionText || q.text || q.question}
 Student Answer: ${ans.studentAnswer}
 Correct Answer: ${ans.correctAnswer || q.correctAnswer || q.answer}
 Feedback: ${ans.explanation || q.explanation || "N/A"}
 `;
-              });
-            }
-            if (attempt.aiReport) {
-              platformContext += `\nNEURAL GRADING REPORT (AI FEEDBACK):
+                });
+              }
+              if (attempt.aiReport) {
+                platformContext += `\nNEURAL GRADING REPORT (AI FEEDBACK):
 Feedback: ${attempt.aiReport.feedback || "N/A"}
 Strengths: ${attempt.aiReport.strengths?.join(", ") || "N/A"}
 Weaknesses: ${attempt.aiReport.weaknesses?.join(", ") || "N/A"}
 Suggestions: ${attempt.aiReport.suggestions || "N/A"}
 Category Scores: ${JSON.stringify(attempt.aiReport.categoryScores || {})}
 `;
+              }
             }
           }
         } else {
-          // Try Attempt (Topic Quizzes)
+          // Topic Quiz Attempt: enforce student ownership and completion check
           const quizAttempt = await Attempt.findOne({
             _id: context.attemptId,
             student: studentId,
           }).populate("quiz");
 
           if (quizAttempt) {
-            platformContext += `\nQUIZ RESULT CONTEXT:
+            const isQuizCompleted = ["submitted", "marked", "completed"].includes(
+              String(quizAttempt.status || "").toLowerCase(),
+            );
+            if (!isQuizCompleted) {
+              platformContext += `\nQUIZ CONTEXT:
+Quiz Title: ${quizAttempt.quiz?.title || "Topic Quiz"}
+Status: ${quizAttempt.status || "in-progress"}
+SECURITY INSTRUCTION: This quiz attempt is IN PROGRESS. Do NOT reveal answers or scores.
+`;
+            } else {
+              platformContext += `\nQUIZ RESULT CONTEXT:
 Quiz Title: ${quizAttempt.quiz?.title || "Topic Quiz"}
 Score: ${quizAttempt.score} / ${quizAttempt.total}
-Percentage: ${Math.round((quizAttempt.score / quizAttempt.total) * 100)}%
+Percentage: ${quizAttempt.total ? Math.round((quizAttempt.score / quizAttempt.total) * 100) : 0}%
 Status: ${quizAttempt.status}
 Selected Part: ${quizAttempt.selectedPart}
 `;
-
-            if (quizAttempt.quiz && quizAttempt.quiz.questions) {
-              platformContext += `\nQUIZ DETAILS:
+              if (quizAttempt.quiz && quizAttempt.quiz.questions) {
+                platformContext += `\nQUIZ DETAILS:
 Total Questions in Bank: ${quizAttempt.quiz.questions.length}
 `;
-              // Add some basic info about mistakes if possible
+              }
             }
           }
         }
@@ -343,42 +353,53 @@ INSTRUCTIONS FOR YOUR RESPONSE:
     console.error("[AI-CONTROLLER-FATAL]", error);
 
     const errorStr = String(error.message || "").toLowerCase();
+    const errCode = String(error.code || "").toUpperCase();
+    const rawStatus = Number(error.status || error.response?.status || 0);
+
+    if (errCode === "GEMINI_FREE_TIER_UNAVAILABLE") {
+      return res.status(503).json({
+        message:
+          "Gemini free tier is not available for the current Google project/key. Please add a free-tier GEMINI_API_KEY (or GROQ_API_KEY) in Settings > Secrets.",
+        code: "GEMINI_FREE_TIER_UNAVAILABLE",
+      });
+    }
+
     if (
+      errCode === "AI_PROVIDER_NOT_CONFIGURED" ||
+      errorStr.includes("not configured") ||
       errorStr.includes("no ai provider available") ||
       errorStr.includes("no ai provider configured")
     ) {
       return res.status(503).json({
         message:
-          "AI Assistant is not configured. Add GEMINI_API_KEY or OPENAI_API_KEY to BACKEND/.env, then restart the backend.",
+          "No free AI provider API key is configured. Set GEMINI_API_KEY or GROQ_API_KEY in Settings > Secrets (or backend environment variables).",
         code: "AI_PROVIDER_NOT_CONFIGURED",
       });
     }
 
-    let errorMessage =
-      "The AI Assistant is currently unavailable. Please try again later.";
-    let errorCode = error.status || error.code || 500;
-
     if (
-      errorStr.includes("key") ||
-      errorStr.includes("auth") ||
-      errorStr.includes("invalid_argument") ||
-      errorStr.includes("400") ||
-      errorStr.includes("403")
+      rawStatus === 429 ||
+      errCode === "RATE_LIMIT" ||
+      errorStr.includes("429") ||
+      errorStr.includes("rate limit") ||
+      errorStr.includes("usage limit") ||
+      errorStr.includes("quota") ||
+      errorStr.includes("resource_exhausted")
     ) {
-      errorMessage = `AI configuration error (Key Issue). ${errorStr.includes("403") ? "Access Forbidden." : "Check API provider credentials."}`;
-    } else if (
-      errorStr.includes("503") ||
-      errorStr.includes("overloaded") ||
-      errorStr.includes("demand")
-    ) {
-      errorMessage =
-        "The AI model is currently overloaded. Please wait a moment and try again.";
+      return res.status(429).json({
+        message:
+          "The free AI assistant has reached its temporary usage limit. Please wait a moment and try again later.",
+        code: "RATE_LIMIT",
+        retryAfter: error.retryAfter || null,
+      });
     }
 
-    res.status(errorCode >= 400 && errorCode < 600 ? errorCode : 500).json({
+    const errorMessage = formatUserFriendlyAiError(error);
+    const httpStatus = rawStatus >= 400 && rawStatus < 600 ? rawStatus : 503;
+
+    res.status(httpStatus).json({
       message: errorMessage,
-      details: error.message,
-      code: errorCode,
+      code: errCode || httpStatus,
     });
   }
 };

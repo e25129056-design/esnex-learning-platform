@@ -1,27 +1,40 @@
 const express = require("express");
-const multer = require("multer");
-const path = require("path");
-const fs = require("fs");
+const { rateLimit } = require("express-rate-limit");
+const { createSecureUploadMiddleware } = require("../utils/uploadSecurity");
 const router = express.Router();
 
-const uploadDir = path.join(__dirname, "..", "uploads", "profiles");
-if (!fs.existsSync(uploadDir)) {
-  fs.mkdirSync(uploadDir, { recursive: true });
-}
+const upload = {
+  single: (fieldName) =>
+    createSecureUploadMiddleware({
+      subDir: "profiles",
+      categories: ["image"],
+      maxFileSize: 5 * 1024 * 1024,
+      maxFiles: 1,
+      mode: "single",
+      fieldName,
+      filenamePrefix: "profile",
+      errorMessage: "Only valid JPEG, PNG, GIF, or WebP profile images are allowed.",
+    }),
+};
 
-const storage = multer.diskStorage({
-  destination: (req, file, cb) => cb(null, uploadDir),
-  filename: (req, file, cb) => {
-    const fileExt = path.extname(file.originalname) || "";
-    cb(null, `profile-${req.user?.id || 'anon'}-${Date.now()}${fileExt}`);
-  },
+const authLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  max: process.env.NODE_ENV === "test" ? 200 : 40,
+  standardHeaders: true,
+  legacyHeaders: false,
+  message: { message: "Too many authentication attempts. Please try again in a few minutes." },
 });
 
-const upload = multer({ storage });
+const resetLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  max: process.env.NODE_ENV === "test" ? 100 : 12,
+  standardHeaders: true,
+  legacyHeaders: false,
+  message: { message: "Too many password reset requests. Please try again later." },
+});
 
 const {
   register,
-  adminRegister,
   createUser,
   login,
   forgotPassword,
@@ -31,20 +44,23 @@ const {
   getMe,
   updateProfile,
   googleLogin,
+  updateUserByAdmin,
+  deleteUser,
+  enrollUser,
 } = require("../controllers/authController");
 const { protect, adminOnly } = require("../middleware/authMiddleware");
 
 // REGISTER
-router.post("/register", register);
+router.post("/register", authLimiter, register);
 router.post("/create-user", protect, adminOnly, createUser);
 
 // LOGIN
-router.post("/login", login);
-router.post("/google", googleLogin);
+router.post("/login", authLimiter, login);
+router.post("/google", authLimiter, googleLogin);
 
 // PASSWORD RESET FLOW
-router.post("/forgot-password", forgotPassword);
-router.post("/reset-password", resetPassword);
+router.post("/forgot-password", resetLimiter, forgotPassword);
+router.post("/reset-password", resetLimiter, resetPassword);
 
 // AUTH PROFILE
 router.get("/me", protect, getMe);
@@ -53,23 +69,8 @@ router.put("/change-password", protect, changePassword);
 
 // ADMIN USERS
 router.get("/users", protect, adminOnly, getUsers);
+router.put("/users/:id", protect, adminOnly, updateUserByAdmin);
+router.delete("/users/:id", protect, adminOnly, deleteUser);
+router.post("/users/:id/enroll", protect, adminOnly, enrollUser);
 
-// ADMIN: Delete user
-router.delete("/users/:id", protect, adminOnly, async (req, res, next) => {
-	console.log('[ADMIN] delete user route called', req.params.id);
-	next();
-}, async (req, res) => {
-	// delegate to controller
-	const { deleteUser } = require("../controllers/authController");
-	return deleteUser(req, res);
-});
-
-// ADMIN: Enroll a user into a course or assessment
-router.post("/users/:id/enroll", protect, adminOnly, async (req, res, next) => {
-	console.log('[ADMIN] enroll user route called', req.params.id, req.body);
-	next();
-}, async (req, res) => {
-	const { enrollUser } = require("../controllers/authController");
-	return enrollUser(req, res);
-});
 module.exports = router;

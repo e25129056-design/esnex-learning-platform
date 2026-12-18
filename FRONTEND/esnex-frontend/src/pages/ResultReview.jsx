@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import API from "../api/axios";
+import Navbar from "../components/Navbar";
+import { ArrowLeft, CheckCircle2, XCircle, HelpCircle, ChevronDown } from "lucide-react";
 
 export default function ResultReview() {
   const { id } = useParams();
@@ -8,7 +10,6 @@ export default function ResultReview() {
   const [attempt, setAttempt] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
-  const [activeTab, setActiveTab] = useState("results"); // results, review
   const [expandedQuestion, setExpandedQuestion] = useState(null);
 
   useEffect(() => {
@@ -18,7 +19,7 @@ export default function ResultReview() {
         setAttempt(res.data);
       } catch (err) {
         console.error(err);
-        setError(err.response?.data?.message || "Protocol retrieval failure.");
+        setError(err.response?.data?.message || "Unable to retrieve quiz attempt.");
       } finally {
         setLoading(false);
       }
@@ -42,27 +43,31 @@ export default function ResultReview() {
     return userText !== "not answered" && userText === correctText;
   };
 
-  const getGrade = (percentage) => {
-    if (percentage >= 75) return { grade: "A1", label: "Excellent" };
-    if (percentage >= 50) return { grade: "C6", label: "Pass" };
-    return { grade: "F9", label: "Fail" };
-  };
-
   if (loading) {
     return (
-      <div className="min-h-screen bg-slate-950 flex items-center justify-center">
-        <div className="w-12 h-12 border-4 border-indigo-500 border-t-transparent rounded-full animate-spin"></div>
+      <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex items-center justify-center">
+        <div className="w-10 h-10 border-4 border-[#08B7B0] border-t-transparent rounded-full animate-spin" />
       </div>
     );
   }
 
   if (error || !attempt) {
     return (
-      <div className="min-h-screen bg-slate-950 flex items-center justify-center p-6 text-center">
-        <div className="bg-slate-900 border border-rose-500/20 rounded-[40px] p-12 max-w-md shadow-2xl">
-          <h2 className="text-3xl font-black text-rose-500 mb-4 uppercase italic">Access Denied</h2>
-          <p className="text-slate-400 mb-10 font-medium italic">{error || "Attempt not found."}</p>
-          <button onClick={() => navigate("/results")} className="bg-indigo-600 text-white px-8 py-4 rounded-2xl font-black uppercase tracking-widest text-xs">Back to Terminal</button>
+      <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex flex-col">
+        <Navbar />
+        <div className="flex-1 flex items-center justify-center p-6 text-center">
+          <div className="card p-10 max-w-md w-full space-y-4">
+            <h2 className="text-2xl font-bold text-red-600">Attempt Unavailable</h2>
+            <p className="text-sm text-slate-600 dark:text-slate-400">
+              {error || "Attempt not found."}
+            </p>
+            <button
+              onClick={() => navigate("/results")}
+              className="btn-primary w-full py-3"
+            >
+              Back to Results
+            </button>
+          </div>
         </div>
       </div>
     );
@@ -75,104 +80,170 @@ export default function ResultReview() {
   const correctCount = attempt.score ?? 0;
   const incorrectCount = Math.max(0, answeredCount - correctCount);
   const unansweredCount = Math.max(0, totalQuestions - answeredCount);
-  const percentage = attempt.percentage ?? (attempt.total ? Math.round((attempt.score / attempt.total) * 100) : 0);
+  const percentage =
+    attempt.percentage ??
+    (attempt.total ? Math.round((attempt.score / attempt.total) * 100) : 0);
   const isPassed = percentage >= 50;
 
   return (
-    <div className="min-h-screen bg-slate-950 p-6 md:p-12 text-slate-100">
-      <div className="max-w-6xl mx-auto">
-        {/* Header */}
-        <div className="mb-10 flex items-center justify-between">
+    <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950">
+      <Navbar />
+
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+        <div className="flex items-center justify-between">
           <button
             onClick={() => navigate("/results")}
-            className="flex items-center gap-2 text-slate-400 hover:text-indigo-400 transition-colors group"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-[#082B59] dark:hover:text-white"
           >
-            <span className="w-8 h-8 rounded-full bg-slate-900 flex items-center justify-center border border-white/5 group-hover:border-indigo-500/30 transition-all">←</span>
-            <span className="font-black uppercase tracking-widest text-[10px]">Return to History</span>
+            <ArrowLeft className="w-4 h-4" />
+            Return to Examination History
           </button>
-          <div className="flex items-center gap-3">
-            <div className="w-2 h-6 bg-indigo-500 rounded-full"></div>
-            <span className="text-sm font-black uppercase tracking-widest text-slate-400 italic">Quiz Analysis</span>
+          <span className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+            Quiz Review
+          </span>
+        </div>
+
+        {/* Summary Card */}
+        <div className="bg-[#082B59] text-white rounded-2xl p-8 flex flex-col md:flex-row md:items-center justify-between gap-8 shadow-lg">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-wider text-[#08B7B0] mb-1">
+              Topic Proficiency Check
+            </p>
+            <h1 className="text-2xl sm:text-3xl font-extrabold text-white">{quiz.title}</h1>
+          </div>
+
+          <div className="flex items-center gap-8 tabular-nums">
+            <div>
+              <p className="text-xs uppercase tracking-wider text-slate-300">Score</p>
+              <p className="text-3xl font-extrabold">
+                {attempt.score}{" "}
+                <span className="text-lg text-slate-300 font-semibold">
+                  / {attempt.total}
+                </span>
+              </p>
+            </div>
+            <div className="w-px h-12 bg-white/15" />
+            <div>
+              <p className="text-xs uppercase tracking-wider text-slate-300">
+                Percentage
+              </p>
+              <p
+                className={`text-3xl font-extrabold ${
+                  isPassed ? "text-[#08B7B0]" : "text-[#F5B82E]"
+                }`}
+              >
+                {percentage}%
+              </p>
+            </div>
           </div>
         </div>
 
-        {/* Professional Summary */}
-        <div className={`relative overflow-hidden rounded-[48px] border border-white/5 p-12 mb-10 shadow-2xl ${isPassed ? "bg-gradient-to-br from-emerald-600/10 to-teal-900/10 border-emerald-500/20" : "bg-gradient-to-br from-rose-600/10 to-red-950/10 border-rose-500/20"}`}>
-            <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-12">
-              <div>
-                <h1 className="text-4xl font-black text-white uppercase italic tracking-tightest leading-none mb-4">{quiz.title}</h1>
-                <p className="text-slate-400 font-medium italic uppercase tracking-widest text-xs">Topic Proficiency Check</p>
-              </div>
-
-              <div className="flex items-center gap-12">
-                <div className="text-center">
-                  <p className="text-[10px] font-black text-slate-500 uppercase tracking-widest mb-1">Score</p>
-                  <p className="text-5xl font-black text-white italic">{attempt.score} <span className="text-xl opacity-30">/ {attempt.total}</span></p>
-                </div>
-                <div className="text-center">
-                  <p className="text-[10px] font-black text-slate-500 uppercase tracking-widest mb-1">Percentage</p>
-                  <p className={`text-5xl font-black italic ${isPassed ? 'text-emerald-400' : 'text-rose-400'}`}>{percentage}%</p>
-                </div>
-              </div>
-            </div>
-        </div>
-
         {/* Stats */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
-            {[
-                { label: 'Attempted', val: answeredCount, color: 'text-indigo-400' },
-                { label: 'Correct', val: correctCount, color: 'text-emerald-400' },
-                { label: 'Incorrect', val: incorrectCount, color: 'text-rose-400' },
-                { label: 'Unanswered', val: unansweredCount, color: 'text-slate-500' }
-            ].map((s, i) => (
-                <div key={i} className="bg-slate-900/50 border border-white/5 rounded-3xl p-8">
-                    <p className="text-[10px] font-black text-slate-500 uppercase tracking-widest mb-2">{s.label}</p>
-                    <p className={`text-3xl font-black italic ${s.color}`}>{s.val}</p>
-                </div>
-            ))}
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 tabular-nums">
+          {[
+            { label: "Attempted", val: answeredCount, color: "text-[#082B59] dark:text-white" },
+            { label: "Correct", val: correctCount, color: "text-emerald-600 dark:text-emerald-400" },
+            { label: "Incorrect", val: incorrectCount, color: "text-red-600 dark:text-red-400" },
+            { label: "Unanswered", val: unansweredCount, color: "text-slate-500 dark:text-slate-400" },
+          ].map((s, i) => (
+            <div key={i} className="card p-5">
+              <p className="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-1">
+                {s.label}
+              </p>
+              <p className={`text-2xl font-extrabold ${s.color}`}>{s.val}</p>
+            </div>
+          ))}
         </div>
 
-        {/* Detailed Review */}
-        <div className="space-y-6">
-          <h2 className="text-sm font-black text-slate-500 uppercase tracking-[0.3em] mb-8 italic">Review Protocol</h2>
+        {/* Detailed Question Review */}
+        <div className="space-y-4">
+          <h2 className="text-lg font-bold text-[#082B59] dark:text-white">
+            Question Breakdown
+          </h2>
           {quiz.questions.map((q, i) => {
             const userAnswer = answers[i];
             const isCorrect = isCorrectAnswer(userAnswer, q);
             const isUnanswered = !userAnswer || String(userAnswer).trim() === "";
+            const isExpanded = expandedQuestion === i;
 
             return (
-              <div key={i} className={`border border-white/5 rounded-[32px] overflow-hidden transition-all duration-300 ${expandedQuestion === i ? 'bg-slate-900 border-indigo-500/30' : 'bg-slate-900/40 hover:bg-slate-900'}`}>
-                <div className="p-8 cursor-pointer flex justify-between items-start" onClick={() => setExpandedQuestion(expandedQuestion === i ? null : i)}>
-                  <div className="flex-1">
-                    <div className="flex items-center gap-4 mb-4">
-                      <span className="text-[10px] font-black text-slate-500 uppercase tracking-widest">UNIT {i + 1}</span>
-                      <span className={`text-[10px] px-3 py-1 rounded-lg font-black uppercase tracking-widest italic border ${isCorrect ? 'border-emerald-500/30 text-emerald-400' : 'border-rose-500/30 text-rose-400'}`}>
-                        {isCorrect ? "✓ Accurate" : isUnanswered ? "✕ Bypassed" : "✕ Deviation"}
+              <div key={i} className="card overflow-hidden">
+                <button
+                  type="button"
+                  onClick={() => setExpandedQuestion(isExpanded ? null : i)}
+                  className="w-full p-6 text-left flex justify-between items-start gap-4 hover:bg-slate-50 dark:hover:bg-slate-800/40 transition-colors"
+                >
+                  <div className="space-y-2 flex-1">
+                    <div className="flex flex-wrap items-center gap-3">
+                      <span className="text-xs font-bold text-slate-500 dark:text-slate-400">
+                        Question {i + 1}
+                      </span>
+                      <span
+                        className={`inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-0.5 rounded ${
+                          isCorrect
+                            ? "bg-emerald-50 text-emerald-700 dark:bg-emerald-900/20 dark:text-emerald-400"
+                            : isUnanswered
+                            ? "bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-400"
+                            : "bg-red-50 text-red-700 dark:bg-red-900/20 dark:text-red-400"
+                        }`}
+                      >
+                        {isCorrect ? (
+                          <CheckCircle2 className="w-3.5 h-3.5" />
+                        ) : isUnanswered ? (
+                          <HelpCircle className="w-3.5 h-3.5" />
+                        ) : (
+                          <XCircle className="w-3.5 h-3.5" />
+                        )}
+                        {isCorrect ? "Correct" : isUnanswered ? "Unanswered" : "Incorrect"}
                       </span>
                     </div>
-                    <p className="text-lg font-medium text-slate-100 italic leading-relaxed">{q.question || q.text}</p>
+                    <p className="text-base font-semibold text-[#082B59] dark:text-white">
+                      {q.question || q.text}
+                    </p>
                   </div>
-                  <span className={`w-10 h-10 rounded-full bg-slate-950 border border-white/5 flex items-center justify-center text-xl transition-all ${expandedQuestion === i ? 'rotate-45' : ''}`}>+</span>
-                </div>
+                  <ChevronDown
+                    className={`w-5 h-5 text-slate-400 shrink-0 transition-transform ${
+                      isExpanded ? "rotate-180" : ""
+                    }`}
+                  />
+                </button>
 
-                {expandedQuestion === i && (
-                  <div className="px-8 pb-8 pt-4 animate-in fade-in slide-in-from-top-4 duration-300">
-                    <div className="grid md:grid-cols-2 gap-6 mb-8">
-                       <div className="p-6 bg-slate-950 rounded-3xl border border-white/5">
-                         <p className="text-[10px] font-black text-slate-500 uppercase tracking-widest mb-3">Your Answer</p>
-                         <p className={`text-lg font-bold italic ${isCorrect ? "text-emerald-400" : "text-rose-400"}`}>{safeAnswer(userAnswer)}</p>
-                       </div>
-                       {!isCorrect && (
-                         <div className="p-6 bg-slate-950 rounded-3xl border border-white/5">
-                           <p className="text-[10px] font-black text-slate-500 uppercase tracking-widest mb-3">Correct Answer</p>
-                           <p className="text-lg font-bold text-emerald-400 italic">{getCorrectAnswerText(q)}</p>
-                         </div>
-                       )}
+                {isExpanded && (
+                  <div className="px-6 pb-6 pt-2 border-t border-slate-100 dark:border-slate-800 space-y-4">
+                    <div className="grid md:grid-cols-2 gap-4">
+                      <div className="p-4 rounded-xl bg-[#F4F7FB] dark:bg-slate-800/60">
+                        <p className="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-1">
+                          Your Answer
+                        </p>
+                        <p
+                          className={`text-sm font-bold ${
+                            isCorrect
+                              ? "text-emerald-600 dark:text-emerald-400"
+                              : "text-red-600 dark:text-red-400"
+                          }`}
+                        >
+                          {safeAnswer(userAnswer)}
+                        </p>
+                      </div>
+                      {!isCorrect && (
+                        <div className="p-4 rounded-xl bg-emerald-50/60 dark:bg-emerald-900/15">
+                          <p className="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-1">
+                            Correct Answer
+                          </p>
+                          <p className="text-sm font-bold text-emerald-700 dark:text-emerald-400">
+                            {getCorrectAnswerText(q)}
+                          </p>
+                        </div>
+                      )}
                     </div>
                     {q.explanation && (
-                      <div className="p-6 bg-indigo-500/5 border-l-4 border-indigo-500 rounded-2xl">
-                        <p className="text-[10px] font-black text-indigo-400 uppercase tracking-widest mb-2 italic">Neural Commentary</p>
-                        <p className="text-sm text-slate-300 italic leading-relaxed">{q.explanation}</p>
+                      <div className="p-4 rounded-xl bg-[#082B59]/5 dark:bg-[#08B7B0]/10">
+                        <p className="text-xs font-bold text-[#082B59] dark:text-[#08B7B0] mb-1">
+                          Explanation
+                        </p>
+                        <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                          {q.explanation}
+                        </p>
                       </div>
                     )}
                   </div>

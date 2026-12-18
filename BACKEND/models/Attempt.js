@@ -37,6 +37,7 @@ const attemptSchema = new mongoose.Schema(
     total: Number,
 
     startedAt: Date,
+    deadlineAt: Date,
     submittedAt: Date,
 
     status: {

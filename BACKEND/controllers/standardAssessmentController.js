@@ -1,4 +1,5 @@
 const connectDB = require("../config/db");
+const crypto = require("crypto");
 const mongoose = require("mongoose");
 const { getModel } = require("../config/adapter");
 const {
@@ -7,6 +8,7 @@ const {
 } = require("../utils/questionFileLoader");
 const { loadQuestionsFromFiles, getSectionFileCandidates } = require('../utils/examLoader');
 const aiMarkingService = require('../services/aiMarkingService');
+const { formatUserFriendlyAiError } = require('../services/aiProvider');
 const { buildGlobalAssessmentTemplate } = require('../utils/assessmentBuilder');
 
 const getAssessmentAttemptModel = () => getModel("AssessmentAttempt");
@@ -22,6 +24,23 @@ const isValidObjectId = (id) => {
 };
 
 const getNormalizedUserId = (reqUser) => String(reqUser?.id || reqUser?._id || "");
+const isAdminUser = (reqUser) => ["admin", "super-admin"].includes(String(reqUser?.roleString || reqUser?.role || "").toLowerCase());
+const getAttemptDeadline = (attempt) => {
+  if (!attempt) return null;
+  if (attempt.deadlineAt) {
+    const d = new Date(attempt.deadlineAt);
+    return Number.isNaN(d.getTime()) ? null : d;
+  }
+  const startedAt = new Date(attempt.startedAt || attempt.createdAt || 0);
+  const durationMs = Number(attempt.duration || 0) * 60 * 1000;
+  if (Number.isNaN(startedAt.getTime()) || durationMs <= 0) return null;
+  return new Date(startedAt.getTime() + durationMs);
+};
+const isAttemptExpired = (attempt, now = new Date()) => {
+  const deadline = getAttemptDeadline(attempt);
+  return Boolean(deadline && now.getTime() > deadline.getTime());
+};
+const safeServerError = (err) => (process.env.NODE_ENV === "production" ? "Internal server error" : err?.message || "Internal server error");
 
 const normalizeRubric = (rubricSource) => {
   if (!rubricSource) return null;
@@ -143,7 +162,18 @@ const buildAttemptAiReport = (attempt) => {
     questionType: ans.questionType,
     totalScore: Number(ans.aiReport?.totalScore ?? ans.aiReport?.score ?? ans.marks ?? 0),
     categoryScores: ans.aiReport?.categoryScores || null,
+    categoryTotalMarks: ans.aiReport?.categoryTotalMarks || null,
     feedback: ans.aiReport?.feedback || '',
+    examinerComment: ans.aiReport?.examinerComment || ans.aiReport?.feedback || '',
+    strengths: ans.aiReport?.strengths || [],
+    weaknesses: ans.aiReport?.weaknesses || [],
+    corrections: ans.aiReport?.corrections || [],
+    grammarCorrections: ans.aiReport?.grammarCorrections || '',
+    suggestions: ans.aiReport?.suggestions || '',
+    grade: ans.aiReport?.grade || null,
+    gradeBand: ans.aiReport?.gradeBand || null,
+    letterType: ans.aiReport?.letterType || null,
+    markingStatus: ans.markingStatus || ans.aiReport?.markingStatus || null,
   }));
   const categoryScores = answerReports.reduce((acc, report) => {
     if (report.categoryScores && typeof report.categoryScores === 'object') {
@@ -153,13 +183,36 @@ const buildAttemptAiReport = (attempt) => {
     }
     return acc;
   }, {});
+  const categoryTotalMarks = answerReports.reduce((acc, report) => {
+    if (report.categoryTotalMarks && typeof report.categoryTotalMarks === 'object') {
+      Object.entries(report.categoryTotalMarks).forEach(([key, value]) => {
+        acc[key] = (acc[key] || 0) + Number(value || 0);
+      });
+    }
+    return acc;
+  }, {});
+
+  const primaryReport = answers.find((a) => a.aiReport)?.aiReport || null;
+  const allStrengths = answerReports.flatMap((r) => r.strengths || []).filter(Boolean);
+  const allWeaknesses = answerReports.flatMap((r) => r.weaknesses || []).filter(Boolean);
 
   return {
     totalScore: Number(attempt.obtainedMarks || 0),
     totalMarks: Number(attempt.totalMarks || 0),
     percentage: Number(Number(attempt.percentage || 0).toFixed(2)),
-    feedback: answerReports.map((r) => r.feedback).filter(Boolean).join('\n\n') || null,
+    grade: attempt.grade || primaryReport?.grade || null,
+    gradeBand: primaryReport?.gradeBand || null,
+    letterType: primaryReport?.letterType || null,
+    markingStatus: attempt.markingStatus || primaryReport?.markingStatus || null,
+    feedback: answerReports.map((r) => r.examinerComment || r.feedback).filter(Boolean).join('\n\n') || null,
+    examinerComment: answerReports.map((r) => r.examinerComment || r.feedback).filter(Boolean).join('\n\n') || null,
+    strengths: allStrengths.length ? allStrengths : undefined,
+    weaknesses: allWeaknesses.length ? allWeaknesses : undefined,
+    corrections: primaryReport?.corrections || undefined,
+    grammarCorrections: primaryReport?.grammarCorrections || undefined,
+    suggestions: primaryReport?.suggestions || undefined,
     categoryScores: Object.keys(categoryScores).length ? categoryScores : undefined,
+    categoryTotalMarks: Object.keys(categoryTotalMarks).length ? categoryTotalMarks : undefined,
     answers: answerReports,
   };
 };
@@ -200,7 +253,7 @@ exports.createAssessment = async (req, res) => {
       parts,
       totalMarks,
       passmark,
-      createdBy: req.user._id,
+      createdBy: getNormalizedUserId(req.user),
       ...rest,
     });
 
@@ -213,7 +266,7 @@ exports.createAssessment = async (req, res) => {
     });
   } catch (error) {
     console.error("Error creating assessment:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -322,7 +375,7 @@ exports.updateAssessment = async (req, res) => {
       {
         ...rest,
         ...(parts && { parts }),
-        updatedBy: req.user._id,
+        updatedBy: getNormalizedUserId(req.user),
       },
       { new: true, runValidators: true }
     );
@@ -338,7 +391,7 @@ exports.updateAssessment = async (req, res) => {
     });
   } catch (error) {
     console.error("Error updating assessment:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -359,7 +412,7 @@ exports.deleteAssessment = async (req, res) => {
     });
   } catch (error) {
     console.error("Error deleting assessment:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -373,7 +426,7 @@ exports.publishAssessment = async (req, res) => {
       {
         status: "published",
         visibility: true,
-        updatedBy: req.user._id,
+        updatedBy: getNormalizedUserId(req.user),
       },
       { new: true }
     );
@@ -389,7 +442,7 @@ exports.publishAssessment = async (req, res) => {
     });
   } catch (error) {
     console.error("Error publishing assessment:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -403,7 +456,7 @@ exports.archiveAssessment = async (req, res) => {
       {
         status: "archived",
         visibility: false,
-        updatedBy: req.user._id,
+        updatedBy: getNormalizedUserId(req.user),
       },
       { new: true }
     );
@@ -419,7 +472,7 @@ exports.archiveAssessment = async (req, res) => {
     });
   } catch (error) {
     console.error("Error archiving assessment:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -434,7 +487,7 @@ exports.getAssessmentStats = async (req, res) => {
       return res.status(404).json({ error: "Assessment not found" });
     }
 
-    const enrollments = await StandardAssessmentEnrollment.find({
+    const enrollments = await getAssessmentEnrollmentModel().find({
       assessmentId: req.params.id,
     });
 
@@ -735,6 +788,12 @@ exports.startAssessment = async (req, res) => {
     }
 
     // Create attempt using the adapter so mock mode can persist via JSON files
+    const startedAt = new Date();
+    const durationMinutes = Number(part.duration) || 0;
+    const deadlineAt = durationMinutes > 0
+      ? new Date(startedAt.getTime() + durationMinutes * 60 * 1000)
+      : null;
+
     const AttemptModel = getModel("AssessmentAttempt");
     const attemptPayload = {
       assessmentType: "standard",
@@ -743,6 +802,8 @@ exports.startAssessment = async (req, res) => {
       studentId: String(userId),
       totalMarks: part.totalMarks,
       duration: part.duration,
+      startedAt,
+      deadlineAt,
       selectedPart,
       status: "in-progress",
       sessionToken: generateSessionToken(),
@@ -808,7 +869,7 @@ exports.startAssessment = async (req, res) => {
 
     // Return attempt with questions (excluding correct answers)
     const questionsForStudent = questionsList.map((q) => {
-      const { correctAnswer, ...rest } = q;
+      const { correctAnswer, sampleAnswer, modelAnswer, markingCriteria, ...rest } = q;
       return rest;
     });
 
@@ -820,13 +881,14 @@ exports.startAssessment = async (req, res) => {
         sessionToken: attempt.sessionToken,
         selectedPart,
         duration: part.duration,
+        deadlineAt: attempt.deadlineAt || deadlineAt,
         totalMarks: part.totalMarks,
         questions: questionsForStudent,
       },
     });
   } catch (error) {
     console.error("Error starting assessment:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -835,6 +897,7 @@ exports.startAssessment = async (req, res) => {
  */
 exports.submitAnswer = async (req, res) => {
   try {
+    const userId = getNormalizedUserId(req.user);
     const { attemptId, questionId, studentAnswer } = req.body;
 
     if (!isValidObjectId(attemptId)) return res.status(400).json({ error: 'Invalid attemptId' });
@@ -843,16 +906,51 @@ exports.submitAnswer = async (req, res) => {
       return res.status(404).json({ error: "Attempt not found" });
     }
 
+    if (String(attempt.studentId) !== userId) {
+      return res.status(403).json({ error: "Forbidden: this attempt does not belong to you" });
+    }
+
+    if (attempt.status !== "in-progress") {
+      return res.status(409).json({ error: "This assessment attempt is no longer active" });
+    }
+
+    if (isAttemptExpired(attempt)) {
+      attempt.timeLeft = 0;
+      await attempt.save();
+      return res.status(410).json({ error: "Assessment time has expired" });
+    }
+
     // Find the question in attempt
     const question = attempt.questions.find((q) => q.questionId === questionId);
     if (!question) {
       return res.status(400).json({ error: "Question not found" });
     }
 
-    // Check answer
-    const isCorrect =
-      String(question.correctAnswer) === String(studentAnswer);
-    const marks = isCorrect ? question.marks : 0;
+    const qType = String(question.type || question.questionType || "").toLowerCase();
+    const isWritten =
+      ["theory", "practical", "essay", "comprehension", "summary", "short-answer", "text"].some((t) =>
+        qType.includes(t),
+      ) || !question.correctAnswer;
+
+    const trimmedStudent = String(studentAnswer ?? "").trim();
+    const trimmedCorrect = String(question.correctAnswer ?? "").trim();
+
+    let isCorrect = false;
+    let marks = 0;
+    if (!isWritten && trimmedStudent !== "" && trimmedCorrect !== "") {
+      if (trimmedStudent.toLowerCase() === trimmedCorrect.toLowerCase()) {
+        isCorrect = true;
+      } else if (Array.isArray(question.options)) {
+        const matchedIdx = question.options.findIndex(
+          (opt) => String(opt).trim().toLowerCase() === trimmedCorrect.toLowerCase(),
+        );
+        if (matchedIdx >= 0) {
+          const letter = String.fromCharCode(65 + matchedIdx).toLowerCase();
+          if (trimmedStudent.toLowerCase() === letter) isCorrect = true;
+        }
+      }
+      marks = isCorrect ? Number(question.marks) || 0 : 0;
+    }
 
     // Add/update answer in answers array
     const existingAnswer = attempt.answers.find(
@@ -872,7 +970,7 @@ exports.submitAnswer = async (req, res) => {
         partName: attempt.selectedPart,
         sectionName: question.sectionName,
         studentAnswer,
-        correctAnswer: question.correctAnswer,
+        correctAnswer: isWritten ? question.sampleAnswer || "" : question.correctAnswer,
         totalMarks: question.marks,
         isCorrect,
         marks,
@@ -887,12 +985,10 @@ exports.submitAnswer = async (req, res) => {
     res.json({
       success: true,
       message: "Answer recorded",
-      isCorrect,
-      marks: isCorrect ? question.marks : 0,
     });
   } catch (error) {
     console.error("Error submitting answer:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -901,6 +997,7 @@ exports.submitAnswer = async (req, res) => {
  */
 exports.submitPart = async (req, res) => {
   try {
+    const userId = getNormalizedUserId(req.user);
     const { attemptId } = req.body;
 
     if (!isValidObjectId(attemptId)) return res.status(400).json({ error: 'Invalid attemptId' });
@@ -909,9 +1006,19 @@ exports.submitPart = async (req, res) => {
       return res.status(404).json({ error: "Attempt not found" });
     }
 
-    // Run AI marking for theory/text answers in this part if not already marked
+    if (String(attempt.studentId) !== userId && !isAdminUser(req.user)) {
+      return res.status(403).json({ error: "Forbidden: this attempt does not belong to you" });
+    }
+
+    if (attempt.status !== "in-progress") {
+      return res.status(409).json({ error: "This assessment attempt has already been submitted" });
+    }
+
+    const assessment = await getStandardAssessmentModel().findById(attempt.assessmentId);
+
+    let aiMarkingErrorMessage = null;
     try {
-      const answersToMark = attempt.answers.filter(a => a.partName === attempt.selectedPart && !a.aiMarked && (!a.correctAnswer || a.questionType === 'essay' || a.questionType === 'comprehension' || a.questionType === 'summary'));
+      const answersToMark = attempt.answers.filter(a => a.partName === attempt.selectedPart && !a.aiMarked && (!a.correctAnswer || ['essay', 'comprehension', 'summary', 'theory', 'practical', 'short-answer'].includes(String(a.questionType || '').toLowerCase())));
       console.log(`submitPart: found ${answersToMark.length} answersToMark for attempt ${attempt._id}`);
       if (answersToMark.length > 0) {
         for (const ans of answersToMark) {
@@ -919,7 +1026,16 @@ exports.submitPart = async (req, res) => {
           const qMeta = attempt.questions && attempt.questions.find(q => q.questionId === ans.questionId);
           const questionText = ans.questionText || (qMeta && (qMeta.questionText || qMeta.prompt || qMeta.text || (typeof qMeta.question === 'string' ? qMeta.question : '') || qMeta.question?.prompt || qMeta.question?.text)) || '';
           const rubric = deriveAnswerRubric(ans, qMeta);
-          const markingCriteria = qMeta && (qMeta.markingCriteria || qMeta.marking_criteria || qMeta.question?.markingCriteria || qMeta.question?.marking_criteria) || null;
+          const markingCriteria =
+            qMeta &&
+            (qMeta.markingCriteria ||
+              qMeta.marking_criteria ||
+              qMeta.markingScheme ||
+              qMeta.markingGuide ||
+              qMeta.marking_guide ||
+              qMeta.question?.markingCriteria ||
+              qMeta.question?.marking_criteria) ||
+            null;
           const minimumWordCount = qMeta && (qMeta.minimumWords || qMeta.minimum_words || qMeta.question?.minimumWords || qMeta.question?.minimum_words) || null;
           const computedTotalMarks = Number(
             ans.totalMarks ??
@@ -933,38 +1049,59 @@ exports.submitPart = async (req, res) => {
           const expectedPoints = Number(
             qMeta?.totalMarks ?? qMeta?.total_marks ?? ans.totalMarks ?? totalMarks
           ) || totalMarks;
-          const modelAnswer = (qMeta && (qMeta.modelAnswer || qMeta.model_answer || qMeta.question?.modelAnswer || qMeta.question?.model_answer)) || null;
+          const modelAnswer =
+            (qMeta &&
+              (qMeta.modelAnswer ||
+                qMeta.model_answer ||
+                qMeta.sampleAnswer ||
+                qMeta.sample_answer ||
+                qMeta.expectedAnswer ||
+                qMeta.expected_answer ||
+                qMeta.answer ||
+                qMeta.solution ||
+                qMeta.question?.modelAnswer ||
+                qMeta.question?.model_answer ||
+                qMeta.question?.sampleAnswer ||
+                qMeta.question?.expectedAnswer)) ||
+            ans.correctAnswer ||
+            null;
           if (!ans.totalMarks || ans.totalMarks !== totalMarks) ans.totalMarks = totalMarks;
 
           try {
             let report = null;
-            if (isEssayQuestion(qMeta)) {
-              const essayType = qMeta.question?.essay_type || qMeta.essayType || qMeta.type || qMeta.questionType || 'essay';
+            if (isEssayQuestion(qMeta) || String(ans.questionType || '').toLowerCase().includes('essay')) {
+              const essayType = qMeta?.question?.essay_type || qMeta?.essayType || qMeta?.type || qMeta?.questionType || 'essay';
+              const letterType = qMeta?.letter_type || qMeta?.form || qMeta?.letterType || qMeta?.question?.letter_type || qMeta?.question?.form || null;
+              const category = qMeta?.category || qMeta?.question?.category || null;
+              const isLetter = aiMarkingService.isLetterWritingTask({
+                essayType,
+                essayText: questionText,
+                letterType,
+                category,
+              });
+              const resolvedRubric = isLetter
+                ? aiMarkingService.normalizeWaecLetterRubric(rubric)
+                : rubric || { ...aiMarkingService.WAEC_LETTER_RUBRIC };
               const evaluation = await aiMarkingService.evaluateEnglishEssay({
                 essayType,
                 essayText: questionText,
                 studentAnswer: ans.studentAnswer || '',
                 modelAnswer,
-                rubric: rubric || {
-                  WordCount: 5,
-                  Content: 10,
-                  Organization: 10,
-                  Expression: 10,
-                  MechanicalAccuracy: 15,
-                },
+                rubric: resolvedRubric,
                 minimumWordCount: minimumWordCount || 450,
+                letterType,
+                category,
               });
               report = evaluation.report;
-              // attach raw provider response when available
               if (evaluation.rawResponse) report.rawResponse = evaluation.rawResponse;
-            } else if (isComprehensionQuestion(qMeta) || isSummaryQuestion(qMeta)) {
+            } else if (isComprehensionQuestion(qMeta) || isSummaryQuestion(qMeta) || ['comprehension', 'summary'].includes(String(ans.questionType || '').toLowerCase())) {
               const evaluation = await aiMarkingService.evaluateComprehensionOrSummary({
-                passageText: qMeta.passage || qMeta.passageText || qMeta.question?.passage || qMeta.question?.passageText || '',
+                passageText: qMeta?.passage || qMeta?.passageText || qMeta?.question?.passage || qMeta?.question?.passageText || '',
                 questionText,
                 studentAnswer: ans.studentAnswer || '',
                 modelAnswer,
-                questionType: isSummaryQuestion(qMeta) ? 'summary' : 'comprehension',
-                acceptedAnswers: qMeta.acceptedAnswers || qMeta.accepted_answers || qMeta.question?.acceptedAnswers || qMeta.question?.accepted_answers || [],
+                questionType: isSummaryQuestion(qMeta) || String(ans.questionType || '').toLowerCase() === 'summary' ? 'summary' : 'comprehension',
+                acceptedAnswers: qMeta?.acceptedAnswers || qMeta?.accepted_answers || qMeta?.question?.acceptedAnswers || qMeta?.question?.accepted_answers || [],
               });
               report = evaluation.report;
               if (evaluation.rawResponse) report.rawResponse = evaluation.rawResponse;
@@ -978,52 +1115,60 @@ exports.submitPart = async (req, res) => {
                 modelAnswer,
                 studentAnswer: ans.studentAnswer || '',
                 totalMarks,
+                questionType: String(ans.questionType || qMeta?.type || qMeta?.questionType || 'theory').toLowerCase(),
+                apparatus: qMeta?.apparatus || qMeta?.question?.apparatus || null,
+                procedure: qMeta?.procedure || qMeta?.question?.procedure || null,
               });
               report = evaluation.report;
               if (evaluation.rawResponse) report.rawResponse = evaluation.rawResponse;
             }
 
-            // Persist AI report and apply score
             ans.aiReport = report;
-            ans.aiFeedback = report.feedback || '';
+            ans.aiFeedback = report?.examinerComment || report?.feedback || '';
             ans.aiMarked = true;
-            // Ensure numeric marks and clamp to totalMarks
-            let numericScore = typeof report.score === 'number' ? report.score : Number(report.score);
+            ans.markingStatus = 'marked';
+            ans.markingError = null;
+            let numericScore = typeof report?.score === 'number' ? report.score : Number(report?.score ?? report?.totalScore);
             if (!Number.isFinite(numericScore)) numericScore = 0;
-            // If report appears to be fractional proportion (0-1), scale to totalMarks
-            if (numericScore > 0 && numericScore <= 1 && ans.totalMarks) {
-              numericScore = Math.round(numericScore * Number(ans.totalMarks));
-            }
-            // Clamp
             if (ans.totalMarks) numericScore = Math.max(0, Math.min(Number(ans.totalMarks), numericScore));
             ans.marks = numericScore;
-            console.log(`AI marking provider for ${ans.questionId}: ${report.provider || 'unknown'} score=${ans.marks} fallback=${report.provider === 'local'}`);
+            console.log(`AI marking provider for ${ans.questionId}: ${report?.provider || 'unknown'} score=${ans.marks}`);
           } catch (err) {
             console.error('AI marking failed for answer', ans.questionId, err.message || err);
-            // Leave answer unchanged; mark for review
             ans.aiMarked = false;
-            ans.aiFeedback = `AI marking failed: ${err.message}`;
+            ans.markingStatus = err.code === 'INVALID_AI_SCORES' || err.code === 'INVALID_AI_RESPONSE' ? 'failed' : 'unavailable';
+            ans.markingError = formatUserFriendlyAiError(err);
+            ans.aiReport = null;
+            ans.marks = 0;
+            ans.aiFeedback =
+              err.code === 'RATE_LIMIT'
+                ? 'The free AI marker has reached its usage limit. Please try again later.'
+                : 'AI marking is temporarily unavailable. Your answer is saved safely for retry.';
+            if (!aiMarkingErrorMessage) aiMarkingErrorMessage = ans.markingError;
           }
         }
 
-        // Save attempt after AI updates so pre-save recalculates totals
         await attempt.save();
         console.log(`submitPart: saved attempt ${attempt._id} after AI marking. obtainedMarks=${attempt.obtainedMarks}`);
-        // Log per-answer debug summary
-        attempt.answers.forEach(a => {
-          console.log(`Answer ${a.questionId}: marks=${a.marks} totalMarks=${a.totalMarks} aiMarked=${a.aiMarked} provider=${a.aiReport?.provider}`);
-        });
       }
     } catch (aiErr) {
       console.error('Error during AI marking:', aiErr);
+      if (!aiMarkingErrorMessage) aiMarkingErrorMessage = aiErr.message || 'AI marking failed';
     }
+
+    const hasPendingWritten = attempt.answers.some((a) => {
+      const qTypeKey = String(a.questionType || '').toLowerCase();
+      const isWritten = ['essay', 'comprehension', 'summary', 'theory', 'practical', 'short-answer'].includes(qTypeKey);
+      return isWritten && !a.isCorrect && !a.aiMarked && String(a.studentAnswer || '').trim() !== '';
+    });
+
     // Save part attempt
     const partAttempt = {
       partName: attempt.selectedPart,
       totalMarks: attempt.totalMarks,
       obtainedMarks: attempt.obtainedMarks,
       percentage: attempt.percentage,
-      status: "submitted",
+      status: hasPendingWritten || aiMarkingErrorMessage ? 'submitted' : 'marked',
       submittedAt: new Date(),
     };
 
@@ -1040,18 +1185,27 @@ exports.submitPart = async (req, res) => {
       attempt.partAttempts.push(partAttempt);
     }
 
-    attempt.status = "submitted";
     attempt.submittedAt = new Date();
-    
-    // Calculate grade and pass status
-    if (typeof attempt.calculateGrade === "function") attempt.calculateGrade();
-    if (typeof attempt.checkPassed === "function") attempt.checkPassed(assessment.passmark);
-    
-    attempt.aiReport = buildAttemptAiReport(attempt);
+    if (hasPendingWritten || aiMarkingErrorMessage) {
+      attempt.status = 'pending-review';
+      attempt.markingStatus = 'unavailable';
+      attempt.markingError = aiMarkingErrorMessage || 'AI marking is temporarily unavailable. Please retry later.';
+      attempt.passed = false;
+      attempt.grade = null;
+    } else {
+      attempt.status = 'marked';
+      attempt.markingStatus = 'marked';
+      attempt.markingError = null;
+      attempt.markedAt = new Date();
+      if (typeof attempt.calculateGrade === 'function') attempt.calculateGrade();
+      else attempt.grade = getAssessmentAttemptModel().calculateGradeFromPercentage?.(attempt.percentage) || null;
+      if (typeof attempt.checkPassed === 'function') attempt.checkPassed(assessment.passmark);
+      attempt.aiReport = buildAttemptAiReport(attempt);
+    }
     await attempt.save();
 
-    // Handle Eligibility logic
-    if (attempt.passed && assessment.isEligibilityExam) {
+    // Handle Eligibility logic only after confirmed marking
+    if (!hasPendingWritten && !aiMarkingErrorMessage && attempt.passed && assessment?.isEligibilityExam) {
       const UserModel = getModel("User");
       const studentId = attempt.studentId || attempt.student;
       const user = await UserModel.findById(studentId);
@@ -1059,7 +1213,6 @@ exports.submitPart = async (req, res) => {
         if (!user.eligibleSubjects) user.eligibleSubjects = [];
         if (!user.eligibleSubjects.includes(assessment.subject)) {
           user.eligibleSubjects.push(assessment.subject);
-          // If mock model, we might need a different update path but usually .save() is enough in these custom mocks
           if (typeof user.save === "function") await user.save();
           else await UserModel.findByIdAndUpdate(studentId, { eligibleSubjects: user.eligibleSubjects });
           console.log(`User ${studentId} is now eligible for ${assessment.subject}`);
@@ -1067,20 +1220,36 @@ exports.submitPart = async (req, res) => {
       }
     }
 
+    const isPending = attempt.status === 'pending-review' || attempt.markingStatus === 'unavailable';
+    const safeAttemptObj = typeof attempt.toObject === 'function' ? attempt.toObject() : { ...attempt };
+    if (Array.isArray(safeAttemptObj.questions)) {
+      safeAttemptObj.questions = safeAttemptObj.questions.map((q) => {
+        const { correctAnswer, sampleAnswer, modelAnswer, ...rest } = q || {};
+        return rest;
+      });
+    }
     const responsePayload = {
       success: true,
-      message: "Part submitted successfully",
-      marks: attempt.obtainedMarks,
-      percentage: attempt.percentage.toFixed(2),
+      message: isPending
+        ? 'Part submitted. AI marking is temporarily pending — you can retry marking shortly.'
+        : 'Part submitted successfully',
+      marks: isPending ? null : attempt.obtainedMarks,
+      percentage: isPending ? null : Number(attempt.percentage || 0).toFixed(2),
+      grade: isPending ? null : attempt.grade || null,
+      markingStatus: attempt.markingStatus || (isPending ? 'unavailable' : 'marked'),
+      markingPending: isPending,
+      retryAvailable: isPending,
+      markingError: attempt.markingError || null,
+      attempt: safeAttemptObj,
     };
 
-    // Include debug answer details when not in production to help diagnose marking
     if (process.env.NODE_ENV !== 'production') {
       responsePayload.debugAnswers = attempt.answers.map(a => ({
         questionId: a.questionId,
         marks: a.marks,
         totalMarks: a.totalMarks,
         aiMarked: a.aiMarked,
+        markingStatus: a.markingStatus || null,
         aiProvider: a.aiReport && a.aiReport.provider ? a.aiReport.provider : null,
         aiScoreRaw: a.aiReport && (a.aiReport.score || a.aiReport.totalScore) ? (a.aiReport.score || a.aiReport.totalScore) : null,
       }));
@@ -1089,7 +1258,7 @@ exports.submitPart = async (req, res) => {
     res.json(responsePayload);
   } catch (error) {
     console.error("Error submitting part:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -1098,14 +1267,19 @@ exports.submitPart = async (req, res) => {
  */
 exports.getAttemptResults = async (req, res) => {
   try {
+    const userId = getNormalizedUserId(req.user);
     const attempt = await getAssessmentAttemptModel().findById(req.params.attemptId);
 
     if (!attempt) {
       return res.status(404).json({ error: "Attempt not found" });
     }
 
-    if (attempt.studentId.toString() !== req.user._id.toString()) {
+    if (String(attempt.studentId) !== userId && !isAdminUser(req.user)) {
       return res.status(403).json({ error: "Unauthorized" });
+    }
+
+    if (attempt.status === "in-progress") {
+      return res.status(409).json({ error: "Results are not available until the attempt is submitted" });
     }
 
     const assessment = await getStandardAssessmentModel().findById(attempt.assessmentId);
@@ -1116,16 +1290,18 @@ exports.getAttemptResults = async (req, res) => {
         attemptId: attempt._id,
         totalMarks: attempt.totalMarks,
         obtainedMarks: attempt.obtainedMarks,
-        percentage: attempt.percentage.toFixed(2),
+        percentage: Number(attempt.percentage || 0).toFixed(2),
         grade: attempt.grade,
         passed: attempt.passed,
-        passmark: assessment.passmark,
+        passmark: assessment?.passmark ?? 50,
         duration: attempt.duration,
-        timeTaken: Math.round(attempt.timeTaken / 60), // in minutes
+        timeTaken: Math.round((attempt.timeTaken || 0) / 60), // in minutes
         startedAt: attempt.startedAt,
         submittedAt: attempt.submittedAt,
+        markingStatus: attempt.markingStatus || null,
+        markingError: attempt.markingError ? formatUserFriendlyAiError(attempt.markingError) : null,
         aiReport: attempt.aiReport || null,
-        answers: attempt.answers.map((a) => ({
+        answers: (attempt.answers || []).map((a) => ({
           questionText: a.questionText,
           studentAnswer: a.studentAnswer,
           correctAnswer: a.correctAnswer,
@@ -1139,7 +1315,7 @@ exports.getAttemptResults = async (req, res) => {
     });
   } catch (error) {
     console.error("Error fetching results:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
@@ -1148,6 +1324,7 @@ exports.getAttemptResults = async (req, res) => {
  */
 exports.getStudentAttempts = async (req, res) => {
   try {
+    const userId = getNormalizedUserId(req.user);
     const { assessmentId } = req.params;
     const { page = 1, limit = 10 } = req.query;
 
@@ -1155,7 +1332,7 @@ exports.getStudentAttempts = async (req, res) => {
 
     const attempts = await getAssessmentAttemptModel().find({
       assessmentId,
-      studentId: req.user._id,
+      studentId: userId,
       assessmentType: "standard",
     })
       .skip(skip)
@@ -1167,7 +1344,7 @@ exports.getStudentAttempts = async (req, res) => {
 
     const total = await getAssessmentAttemptModel().countDocuments({
       assessmentId,
-      studentId: req.user._id,
+      studentId: userId,
       assessmentType: "standard",
     });
 
@@ -1182,14 +1359,14 @@ exports.getStudentAttempts = async (req, res) => {
     });
   } catch (error) {
     console.error("Error fetching attempts:", error);
-    res.status(500).json({ error: error.message });
+    res.status(500).json({ error: safeServerError(error) });
   }
 };
 
 // ===== HELPER FUNCTIONS =====
 
 function generateSessionToken() {
-  return Math.random().toString(36).substring(2, 15) + Date.now().toString(36);
+  return crypto.randomBytes(24).toString("hex");
 }
 
 // Local copy of normalizeQuestionItems used by loaders

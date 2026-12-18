@@ -1,197 +1,343 @@
 import { useEffect, useMemo, useState } from "react";
-import { useOutletContext } from "react-router-dom";
+import { useNavigate, useOutletContext } from "react-router-dom";
+import { Edit2, GraduationCap, Trash2, UserPlus, X } from "lucide-react";
+import toast from "react-hot-toast";
 import API from "../../api/axios";
 
 export default function AdminStudents() {
+  const navigate = useNavigate();
   const [students, setStudents] = useState([]);
   const [loading, setLoading] = useState(true);
   const [selectedStudent, setSelectedStudent] = useState(null);
-  const [formState, setFormState] = useState({ name: "", email: "", phone: "", status: "active" });
+  const [deleteTarget, setDeleteTarget] = useState(null);
+  const [deleting, setDeleting] = useState(false);
+  const [saving, setSaving] = useState(false);
+  const [formState, setFormState] = useState({
+    name: "",
+    email: "",
+    phone: "",
+    status: "active",
+  });
   const { searchTerm = "" } = useOutletContext() || {};
 
-  useEffect(() => {
-    const loadStudents = async () => {
-      setLoading(true);
-      try {
-        const res = await API.get("/auth/users", { params: { role: "student" } });
-        if (res.data?.users) {
-          // Filter on frontend just in case backend doesn't support the param
-          const onlyStudents = res.data.users.filter(u => 
-            (u.roleString || u.role || "").toLowerCase() === "student"
-          );
-          setStudents(onlyStudents);
-        }
-      } catch (err) {
-        console.warn("Auth users API failure", err);
-      } finally {
-        setLoading(false);
+  const loadStudents = async () => {
+    setLoading(true);
+    try {
+      const res = await API.get("/auth/users", { params: { role: "student" } });
+      if (res.data?.users) {
+        const onlyStudents = res.data.users.filter(
+          (u) => (u.roleString || u.role || "student").toLowerCase() === "student"
+        );
+        setStudents(onlyStudents);
       }
-    };
+    } catch (err) {
+      console.warn("Failed to load students:", err);
+      toast.error("Unable to load students");
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  useEffect(() => {
     loadStudents();
   }, []);
 
   const filteredStudents = useMemo(() => {
     const q = searchTerm.trim().toLowerCase();
     if (!q) return students;
-    return students.filter((student) =>
-      student.name?.toLowerCase().includes(q) ||
-      student.email?.toLowerCase().includes(q) ||
-      student.phone?.includes(q)
+    return students.filter(
+      (student) =>
+        student.name?.toLowerCase().includes(q) ||
+        student.email?.toLowerCase().includes(q) ||
+        student.phone?.includes(q)
     );
   }, [students, searchTerm]);
 
   const selectStudent = (student) => {
     setSelectedStudent(student);
-    setFormState({ name: student.name, email: student.email, phone: student.phone || "", status: student.status || "active" });
+    setFormState({
+      name: student.name || "",
+      email: student.email || "",
+      phone: student.phone || "",
+      status: student.status || "active",
+    });
   };
 
   const saveStudent = async (event) => {
     event.preventDefault();
+    if (!selectedStudent?._id) return;
+    setSaving(true);
     try {
-      if (selectedStudent?._id) {
-        await API.put(`/auth/users/${selectedStudent._id}`, formState);
-        setStudents((current) => current.map((item) => (item._id === selectedStudent._id ? { ...item, ...formState } : item)));
-      } else {
-        const res = await API.post(`/auth/register`, { ...formState, password: "StudentPassword123!" });
-        if (res.data?.userId) {
-           const newStudent = { _id: res.data.userId, ...formState, enrolledCourses: 0, completedAssessments: 0, progress: "0%" };
-           setStudents((current) => [newStudent, ...current]);
-        }
-      }
+      await API.put(`/auth/users/${selectedStudent._id}`, formState);
+      setStudents((current) =>
+        current.map((item) =>
+          item._id === selectedStudent._id ? { ...item, ...formState } : item
+        )
+      );
+      toast.success("Student record updated");
       setSelectedStudent(null);
       setFormState({ name: "", email: "", phone: "", status: "active" });
     } catch (err) {
       console.error(err);
-      alert(err.response?.data?.message || "Failed to save student node.");
+      toast.error(err.response?.data?.message || "Failed to save student record");
+    } finally {
+      setSaving(false);
     }
   };
 
-  const deleteStudent = async (id) => {
-    if (confirm("Purge student record from the grid?")) {
-       try {
-         await API.delete(`/auth/users/${id}`);
-         setStudents((current) => current.filter((student) => student._id !== id));
-       } catch (err) {
-         console.error(err);
-         alert("Failed to purge student node.");
-       }
+  const confirmDelete = async () => {
+    if (!deleteTarget?._id) return;
+    setDeleting(true);
+    try {
+      await API.delete(`/auth/users/${deleteTarget._id}`);
+      setStudents((current) =>
+        current.filter((student) => student._id !== deleteTarget._id)
+      );
+      toast.success("Student removed");
+      setDeleteTarget(null);
+    } catch (err) {
+      console.error(err);
+      toast.error(err.response?.data?.message || "Failed to delete student");
+    } finally {
+      setDeleting(false);
     }
   };
 
   return (
-    <div className="space-y-8 pb-20">
-      {/* Page Header */}
-      <div className="card p-8 bg-foundation/40 border-primary/20">
-         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
-            <div>
-               <h2 className="text-2xl font-black italic uppercase text-text-primary tracking-tightest">Student Registry</h2>
-               <p className="text-[10px] font-black text-text-muted uppercase tracking-[0.2em] mt-2">Managing Institutional Intellectual Capital</p>
-            </div>
-            <div className="flex items-center gap-3">
-               <div className="px-4 py-2 bg-surface border border-border rounded-lg">
-                  <span className="text-[10px] font-black uppercase tracking-widest text-text-muted mr-3">Active Terminal:</span>
-                  <span className="text-[10px] font-black uppercase tracking-widest text-primary italic">Lungi Central</span>
-               </div>
-            </div>
-         </div>
+    <div className="space-y-6 pb-16">
+      {/* Summary Header */}
+      <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div className="flex items-center gap-3">
+          <div className="w-11 h-11 rounded-xl bg-[#082B59]/10 text-[#082B59] dark:bg-[#08B7B0]/20 dark:text-[#08B7B0] flex items-center justify-center">
+            <GraduationCap className="w-5 h-5" />
+          </div>
+          <div>
+            <h2 className="text-lg font-bold text-[#082B59] dark:text-white">Student Directory</h2>
+            <p className="text-xs text-slate-500 dark:text-slate-400">
+              {filteredStudents.length} enrolled learner account(s)
+            </p>
+          </div>
+        </div>
+        <button
+          type="button"
+          onClick={() => navigate("/admin/users")}
+          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#082B59] hover:bg-[#0E3D7A] text-white text-sm font-semibold transition-colors"
+        >
+          <UserPlus className="w-4 h-4" />
+          Add Student
+        </button>
       </div>
 
+      {/* Inline Edit Panel */}
       {selectedStudent && (
-        <div className="card p-10 space-y-8 animate-in fade-in slide-in-from-top-4">
-           <div className="flex items-center justify-between border-b border-border pb-6">
-              <h3 className="text-sm font-black italic uppercase text-text-primary tracking-widest">Override Student Record</h3>
-              <button onClick={() => setSelectedStudent(null)} className="text-[10px] font-black uppercase tracking-widest text-text-muted hover:text-text-primary">Cancel Node Update</button>
-           </div>
-           
-           <form onSubmit={saveStudent} className="grid md:grid-cols-2 gap-8">
-              <div className="space-y-2">
-                 <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Identity Name</label>
-                 <input value={formState.name} onChange={(e) => setFormState({ ...formState, name: e.target.value })} className="w-full px-6 py-4 bg-foundation border border-border rounded-xl focus:border-primary outline-none transition-all font-black text-xs uppercase tracking-widest" required />
-              </div>
-              <div className="space-y-2">
-                 <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Communication Grid (Email)</label>
-                 <input value={formState.email} onChange={(e) => setFormState({ ...formState, email: e.target.value })} className="w-full px-6 py-4 bg-foundation border border-border rounded-xl focus:border-primary outline-none transition-all font-bold text-xs" required />
-              </div>
-              <div className="space-y-2">
-                 <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Terminal Link (Phone)</label>
-                 <input value={formState.phone} onChange={(e) => setFormState({ ...formState, phone: e.target.value })} className="w-full px-6 py-4 bg-foundation border border-border rounded-xl focus:border-primary outline-none transition-all font-bold text-xs" />
-              </div>
-              <div className="space-y-2">
-                 <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Access Protocol (Status)</label>
-                 <select value={formState.status} onChange={(e) => setFormState({ ...formState, status: e.target.value })} className="w-full px-6 py-4 bg-foundation border border-border rounded-xl focus:border-primary outline-none transition-all font-black text-[10px] uppercase tracking-widest">
-                    <option value="active">Active System Node</option>
-                    <option value="suspended">Locked Grid</option>
-                    <option value="deleted">Purge Scheduled</option>
-                 </select>
-              </div>
-              <div className="md:col-span-2 flex justify-end gap-4 pt-4">
-                 <button type="submit" className="btn-primary py-4 px-10 text-[10px] font-black uppercase tracking-widest shadow-xl shadow-primary/20">Commit Node Update</button>
-              </div>
-           </form>
+        <div className="bg-white dark:bg-slate-900 border border-[#08B7B0]/40 rounded-2xl p-6 shadow-sm space-y-5">
+          <div className="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-4">
+            <h3 className="text-base font-bold text-[#082B59] dark:text-white">
+              Edit Student: {selectedStudent.name}
+            </h3>
+            <button
+              type="button"
+              onClick={() => setSelectedStudent(null)}
+              className="p-1.5 rounded-lg text-slate-400 hover:text-slate-600"
+            >
+              <X className="w-5 h-5" />
+            </button>
+          </div>
+
+          <form onSubmit={saveStudent} className="grid md:grid-cols-2 gap-4">
+            <div className="space-y-1.5">
+              <label className="text-xs font-semibold text-slate-600 dark:text-slate-300">
+                Full Name
+              </label>
+              <input
+                value={formState.name}
+                onChange={(e) => setFormState({ ...formState, name: e.target.value })}
+                className="w-full px-4 py-2.5 bg-[#F4F7FB] dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-sm focus:outline-none focus:border-[#08B7B0]"
+                required
+              />
+            </div>
+            <div className="space-y-1.5">
+              <label className="text-xs font-semibold text-slate-600 dark:text-slate-300">
+                Email Address
+              </label>
+              <input
+                type="email"
+                value={formState.email}
+                onChange={(e) => setFormState({ ...formState, email: e.target.value })}
+                className="w-full px-4 py-2.5 bg-[#F4F7FB] dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-sm focus:outline-none focus:border-[#08B7B0]"
+                required
+              />
+            </div>
+            <div className="space-y-1.5">
+              <label className="text-xs font-semibold text-slate-600 dark:text-slate-300">
+                Phone Number
+              </label>
+              <input
+                value={formState.phone}
+                onChange={(e) => setFormState({ ...formState, phone: e.target.value })}
+                className="w-full px-4 py-2.5 bg-[#F4F7FB] dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-sm focus:outline-none focus:border-[#08B7B0]"
+              />
+            </div>
+            <div className="space-y-1.5">
+              <label className="text-xs font-semibold text-slate-600 dark:text-slate-300">
+                Account Status
+              </label>
+              <select
+                value={formState.status}
+                onChange={(e) => setFormState({ ...formState, status: e.target.value })}
+                className="w-full px-4 py-2.5 bg-[#F4F7FB] dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-sm focus:outline-none focus:border-[#08B7B0]"
+              >
+                <option value="active">Active</option>
+                <option value="suspended">Suspended</option>
+              </select>
+            </div>
+            <div className="md:col-span-2 flex justify-end gap-3 pt-2">
+              <button
+                type="button"
+                onClick={() => setSelectedStudent(null)}
+                className="px-5 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-sm font-semibold text-slate-700 dark:text-slate-200"
+              >
+                Cancel
+              </button>
+              <button
+                type="submit"
+                disabled={saving}
+                className="px-6 py-2.5 rounded-xl bg-[#082B59] hover:bg-[#0E3D7A] text-white text-sm font-semibold disabled:opacity-60"
+              >
+                {saving ? "Saving..." : "Save Student"}
+              </button>
+            </div>
+          </form>
         </div>
       )}
 
-      {/* Grid List */}
-      <div className="card overflow-hidden">
-         <div className="overflow-x-auto">
-            <table className="w-full border-collapse">
-               <thead>
-                  <tr className="bg-surface border-b border-border">
-                     <th className="px-8 py-6 text-left text-[9px] font-black uppercase tracking-[0.2em] text-text-muted italic">Student Identity</th>
-                     <th className="px-8 py-6 text-left text-[9px] font-black uppercase tracking-[0.2em] text-text-muted italic">Operational Status</th>
-                     <th className="px-8 py-6 text-left text-[9px] font-black uppercase tracking-[0.2em] text-text-muted italic">System Progress</th>
-                     <th className="px-8 py-6 text-right text-[9px] font-black uppercase tracking-[0.2em] text-text-muted italic">Terminal Actions</th>
+      {/* Table */}
+      <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-sm overflow-hidden">
+        <div className="overflow-x-auto">
+          <table className="w-full text-left border-collapse">
+            <thead>
+              <tr className="bg-[#F4F7FB] dark:bg-slate-800/60 border-b border-slate-200 dark:border-slate-800 text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                <th className="px-6 py-4">Student</th>
+                <th className="px-6 py-4">Status</th>
+                <th className="px-6 py-4">Progress</th>
+                <th className="px-6 py-4 text-right">Actions</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100 dark:divide-slate-800 text-sm">
+              {loading ? (
+                <tr>
+                  <td colSpan={4} className="px-6 py-12 text-center text-slate-500">
+                    Loading students...
+                  </td>
+                </tr>
+              ) : filteredStudents.length === 0 ? (
+                <tr>
+                  <td colSpan={4} className="px-6 py-12 text-center text-slate-500">
+                    No student accounts found.
+                  </td>
+                </tr>
+              ) : (
+                filteredStudents.map((student) => (
+                  <tr
+                    key={student._id}
+                    className="hover:bg-[#F4F7FB]/60 dark:hover:bg-slate-800/40 transition-colors"
+                  >
+                    <td className="px-6 py-4">
+                      <div className="flex items-center gap-3">
+                        <div className="w-9 h-9 rounded-xl bg-[#082B59]/10 text-[#082B59] dark:bg-[#08B7B0]/20 dark:text-[#08B7B0] font-bold flex items-center justify-center shrink-0">
+                          {student.name?.charAt(0)?.toUpperCase() || "S"}
+                        </div>
+                        <div>
+                          <p className="font-semibold text-slate-900 dark:text-white">
+                            {student.name}
+                          </p>
+                          <p className="text-xs text-slate-500 dark:text-slate-400">
+                            {student.email}
+                          </p>
+                        </div>
+                      </div>
+                    </td>
+                    <td className="px-6 py-4">
+                      <span
+                        className={`inline-flex px-2.5 py-1 rounded-lg text-xs font-semibold capitalize border ${
+                          (student.status || "active") === "active"
+                            ? "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/40 dark:text-emerald-300 dark:border-emerald-800"
+                            : "bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/40 dark:text-rose-300 dark:border-rose-800"
+                        }`}
+                      >
+                        {student.status || "active"}
+                      </span>
+                    </td>
+                    <td className="px-6 py-4">
+                      <div className="flex items-center gap-3 max-w-[180px]">
+                        <div className="flex-1 h-2 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
+                          <div
+                            className="h-full bg-[#08B7B0] rounded-full"
+                            style={{ width: student.progress || "0%" }}
+                          />
+                        </div>
+                        <span className="text-xs font-bold text-slate-700 dark:text-slate-300 tabular-nums">
+                          {student.progress || "0%"}
+                        </span>
+                      </div>
+                    </td>
+                    <td className="px-6 py-4">
+                      <div className="flex items-center justify-end gap-2">
+                        <button
+                          type="button"
+                          onClick={() => selectStudent(student)}
+                          className="p-2 rounded-lg bg-[#F4F7FB] dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-[#08B7B0] hover:text-[#08B7B0] transition-colors"
+                          title="Edit student"
+                        >
+                          <Edit2 className="w-4 h-4" />
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => setDeleteTarget(student)}
+                          className="p-2 rounded-lg bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800 text-rose-600 dark:text-rose-400 hover:bg-rose-600 hover:text-white transition-colors"
+                          title="Delete student"
+                        >
+                          <Trash2 className="w-4 h-4" />
+                        </button>
+                      </div>
+                    </td>
                   </tr>
-               </thead>
-               <tbody className="divide-y divide-border/40">
-                  {loading ? (
-                    <tr><td colSpan={4} className="px-8 py-12 text-center text-[10px] font-black uppercase tracking-widest text-text-muted animate-pulse italic">Accessing Grid Databases...</td></tr>
-                  ) : filteredStudents.length === 0 ? (
-                    <tr><td colSpan={4} className="px-8 py-12 text-center text-[10px] font-black uppercase tracking-widest text-text-muted italic">No System Nodes Found matching query</td></tr>
-                  ) : (
-                    filteredStudents.map((student) => (
-                      <tr key={student._id} className="group hover:bg-foundation/40 transition-all">
-                        <td className="px-8 py-6">
-                           <div className="flex items-center gap-4">
-                              <div className="w-10 h-10 rounded-full bg-primary/10 border border-primary/20 flex items-center justify-center text-primary font-black text-xs italic">
-                                 {student.name.charAt(0)}
-                              </div>
-                              <div>
-                                 <div className="text-xs font-black italic uppercase tracking-tightest text-text-primary group-hover:text-primary transition-colors">{student.name}</div>
-                                 <div className="text-[9px] font-medium text-text-muted mt-1">{student.email}</div>
-                              </div>
-                           </div>
-                        </td>
-                        <td className="px-8 py-6">
-                           <span className={`px-4 py-1 rounded-full text-[8px] font-black uppercase tracking-widest border ${student.status === 'active' ? 'bg-success/5 border-success/20 text-success' : 'bg-error/5 border-error/20 text-error'}`}>
-                              {student.status}
-                           </span>
-                        </td>
-                        <td className="px-8 py-6">
-                           <div className="flex items-center gap-4">
-                              <div className="flex-1 h-1 bg-border/20 rounded-full overflow-hidden min-w-[80px]">
-                                 <div className="h-full bg-primary" style={{ width: student.progress }}></div>
-                              </div>
-                              <span className="text-[10px] font-black italic text-text-primary">{student.progress}</span>
-                           </div>
-                        </td>
-                        <td className="px-8 py-6">
-                           <div className="flex items-center justify-end gap-3 opacity-0 group-hover:opacity-100 transition-opacity">
-                              <button onClick={() => selectStudent(student)} className="p-2 bg-surface border border-border rounded-lg text-text-primary hover:border-primary hover:text-primary transition-all">
-                                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M11 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-5M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z" /></svg>
-                              </button>
-                              <button onClick={() => deleteStudent(student._id)} className="p-2 bg-surface border border-border rounded-lg text-text-muted hover:border-error hover:text-error transition-all">
-                                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" /></svg>
-                              </button>
-                           </div>
-                        </td>
-                      </tr>
-                    ))
-                  )}
-               </tbody>
-            </table>
-         </div>
+                ))
+              )}
+            </tbody>
+          </table>
+        </div>
       </div>
+
+      {/* Delete Confirmation Modal */}
+      {deleteTarget && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm">
+          <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-xl w-full max-w-md p-6 space-y-4">
+            <h3 className="text-lg font-bold text-slate-900 dark:text-white">Delete Student?</h3>
+            <p className="text-sm text-slate-600 dark:text-slate-300">
+              Remove <span className="font-bold">{deleteTarget.name}</span> ({deleteTarget.email})? This permanently deletes their account.
+            </p>
+            <div className="flex gap-3 pt-2">
+              <button
+                type="button"
+                onClick={() => setDeleteTarget(null)}
+                disabled={deleting}
+                className="flex-1 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-sm font-semibold text-slate-700 dark:text-slate-200"
+              >
+                Cancel
+              </button>
+              <button
+                type="button"
+                onClick={confirmDelete}
+                disabled={deleting}
+                className="flex-1 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-sm font-semibold disabled:opacity-60"
+              >
+                {deleting ? "Deleting..." : "Delete"}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

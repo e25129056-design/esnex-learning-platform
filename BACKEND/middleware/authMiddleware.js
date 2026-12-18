@@ -1,33 +1,76 @@
 const jwt = require("jsonwebtoken");
-const JWT_SECRET = process.env.JWT_SECRET;
-if (!JWT_SECRET) {
-  throw new Error("JWT_SECRET environment variable is required");
-}
+const crypto = require("crypto");
+const { getModel } = require("../config/adapter");
+
+const getJwtSecret = () => {
+  if (process.env.JWT_SECRET) return process.env.JWT_SECRET;
+  if (process.env.NODE_ENV === "production") {
+    throw new Error("FATAL: JWT_SECRET environment variable must be set in production.");
+  }
+  process.env.JWT_SECRET = crypto.randomBytes(32).toString("hex");
+  return process.env.JWT_SECRET;
+};
+
 /* =========================
    PROTECT (LOGIN REQUIRED)
 ========================= */
-exports.protect = (req, res, next) => {
+exports.protect = async (req, res, next) => {
   let token = req.headers.authorization;
 
-  // No token
   if (!token) {
-    console.log("❌ No token found");
     return res.status(401).json({ message: "No token, access denied" });
   }
 
   try {
-    // Remove "Bearer "
     const parts = token.split(" ");
     token = parts.length > 1 ? parts[1] : parts[0];
 
-    const decoded = jwt.verify(token, JWT_SECRET);
+    const decoded = jwt.verify(token, getJwtSecret());
 
-    req.user = decoded; // attach user info
+    // Live DB check: reject deleted users, blocked users, and revoked tokenVersions
+    const User = getModel("User");
+    let userQuery = User.findById(decoded.id);
+    if (userQuery && typeof userQuery.select === "function") {
+      userQuery = userQuery.select("_id roleString role isBlocked tokenVersion name email");
+    }
+    const user = await userQuery;
 
-    next(); // go to next function
+    if (!user) {
+      return res.status(401).json({ message: "Invalid token: account not found" });
+    }
+
+    if (user.isBlocked) {
+      return res.status(403).json({ message: "Your account has been blocked. Contact support." });
+    }
+
+    const dbTokenVersion = Number(user.tokenVersion ?? 0);
+    const tokenVersion = Number(decoded.tokenVersion ?? 0);
+    if (tokenVersion !== dbTokenVersion) {
+      return res.status(401).json({
+        message: "Session has been revoked or expired. Please log in again.",
+        revoked: true,
+      });
+    }
+
+    const effectiveRole = String(user.roleString || decoded.role || "student");
+    req.user = {
+      ...decoded,
+      id: String(user._id || decoded.id),
+      _id: user._id || decoded.id,
+      role: effectiveRole,
+      roleString: effectiveRole,
+      tokenVersion: dbTokenVersion,
+    };
+
+    next();
   } catch (error) {
-    console.log("❌ Token verification failed:", error.message);
-    res.status(401).json({ message: "Invalid token" });
+    if (error?.name !== "TokenExpiredError") {
+      console.warn("Token verification failed:", error?.message || "Invalid token");
+    }
+    res.status(401).json({
+      message: "Invalid token",
+      expired: error?.name === "TokenExpiredError",
+    });
   }
 };
 
@@ -35,8 +78,8 @@ exports.protect = (req, res, next) => {
    ADMIN ONLY
 ========================= */
 exports.adminOnly = (req, res, next) => {
-  const role = String(req.user.role || "").toLowerCase();
-  
+  const role = String(req.user?.roleString || req.user?.role || "").toLowerCase();
+
   if (role !== "admin" && role !== "super-admin") {
     return res.status(403).json({ message: "Admin access only" });
   }
@@ -45,18 +88,50 @@ exports.adminOnly = (req, res, next) => {
 };
 
 /* =========================
+   SUPER ADMIN ONLY
+========================= */
+exports.superAdminOnly = (req, res, next) => {
+  const role = String(req.user?.roleString || req.user?.role || "").toLowerCase();
+
+  if (role !== "super-admin") {
+    return res.status(403).json({ message: "Super Admin access only" });
+  }
+
+  next();
+};
+
+/* =========================
    OPTIONAL USER POPULATION
 ========================= */
-exports.tryPopulateUser = (req, res, next) => {
+exports.tryPopulateUser = async (req, res, next) => {
   let token = req.headers.authorization;
   if (!token) return next();
   try {
-    // Remove "Bearer "
     const parts = token.split(" ");
     const jwtToken = parts.length > 1 ? parts[1] : parts[0];
 
-    const decoded = jwt.verify(jwtToken, JWT_SECRET);
-    req.user = decoded;
+    const decoded = jwt.verify(jwtToken, getJwtSecret());
+    const User = getModel("User");
+    let userQuery = User.findById(decoded.id);
+    if (userQuery && typeof userQuery.select === "function") {
+      userQuery = userQuery.select("_id roleString role isBlocked tokenVersion");
+    }
+    const user = await userQuery;
+    if (
+      user &&
+      !user.isBlocked &&
+      Number(decoded.tokenVersion ?? 0) === Number(user.tokenVersion ?? 0)
+    ) {
+      const effectiveRole = String(user.roleString || decoded.role || "student");
+      req.user = {
+        ...decoded,
+        id: String(user._id || decoded.id),
+        _id: user._id || decoded.id,
+        role: effectiveRole,
+        roleString: effectiveRole,
+        tokenVersion: Number(user.tokenVersion ?? 0),
+      };
+    }
   } catch (error) {
     // Ignore invalid tokens for optional population
   }

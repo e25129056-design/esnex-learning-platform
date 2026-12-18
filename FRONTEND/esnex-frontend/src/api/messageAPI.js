@@ -2,7 +2,7 @@ import API from "./axios";
 
 const messageAPI = {
   // Get unread message count
-  getUnreadCount: () => API.get("/messages/unread-count"),
+  getUnreadCount: (config = {}) => API.get("/messages/unread-count", config),
 
   // Get all messages (inbox)
   getMessages: (page = 1, limit = 20, filters = {}) => {

@@ -17,8 +17,12 @@ const normalizeOralMode = (mode) => {
     .trim()
     .toLowerCase()
     .replace(/[\s_-]+/g, " ");
-  if (["school", "oral school"].includes(normalized)) return "school";
-  if (["private", "oral private"].includes(normalized)) return "private";
+  if (["school", "oral school", "wassce", "oral wassce"].includes(normalized)) {
+    return "school";
+  }
+  if (["private", "oral private", "wassce private"].includes(normalized)) {
+    return "private";
+  }
   return "";
 };
 

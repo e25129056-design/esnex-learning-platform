@@ -1,9 +1,16 @@
 import { useEffect, useState } from "react";
 import { useOutletContext } from "react-router-dom";
+import {
+  CheckCircle2,
+  Clock,
+  CreditCard,
+  Eye,
+  RotateCcw,
+  Wallet,
+  X,
+} from "lucide-react";
 import API from "../../api/axios";
 import {
-  LineChart,
-  Line,
   BarChart,
   Bar,
   XAxis,
@@ -13,35 +20,30 @@ import {
   Pie,
   Cell,
   ResponsiveContainer,
-  Legend,
   CartesianGrid,
+  LineChart,
+  Line,
 } from "recharts";
 
 const STATUS_LABELS = {
-  paid: "Success",
+  paid: "Completed",
+  completed: "Completed",
   pending: "Pending",
   failed: "Failed",
   refunded: "Refunded",
 };
 
-const STATUS_COLORS = {
-  paid: "#22c55e",
-  pending: "#f59e0b",
-  failed: "#ef4444",
-  refunded: "#3b82f6",
-};
-
-const PAYMENT_METHODS = ["Wave", "Card", "Bank Transfer", "Manual", "Wallet", "Other"];
+const PAYMENT_METHODS = ["Wave", "Modem Pay", "Card", "Bank Transfer", "Manual", "Wallet", "Other"];
 
 const formatCurrency = (value) => {
-  return typeof value === "number" ? `D${value.toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 0 })}` : "D0";
+  const num = Number(value || 0);
+  return `D${num.toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: 0 })}`;
 };
 
 export default function AdminPayments() {
   const { searchTerm = "" } = useOutletContext() || {};
   const [summary, setSummary] = useState(null);
   const [chartData, setChartData] = useState([]);
-  const [reconciliation, setReconciliation] = useState(null);
   const [payments, setPayments] = useState([]);
   const [loading, setLoading] = useState(true);
   const [details, setDetails] = useState(null);
@@ -50,20 +52,14 @@ export default function AdminPayments() {
     search: searchTerm || "",
     status: "",
     method: "",
-    course: "",
-    from: "",
-    to: "",
   });
   const [page, setPage] = useState(1);
   const [total, setTotal] = useState(0);
-  const [courses, setCourses] = useState([]);
 
   const loadSummary = async () => {
     try {
       const res = await API.get("/payments/admin/summary");
-      setSummary(res.data.data);
-      const availableCourses = Array.from(new Set((res.data.data.mostPurchasedCourses || []).map((item) => item.name)));
-      setCourses(availableCourses);
+      setSummary(res.data?.data || null);
     } catch (err) {
       console.error("Failed to load payment summary", err);
     }
@@ -77,15 +73,12 @@ export default function AdminPayments() {
           search: filters.search,
           status: filters.status,
           method: filters.method,
-          course: filters.course,
-          from: filters.from,
-          to: filters.to,
           page,
           limit: 25,
         },
       });
-      setPayments(res.data.data.payments || []);
-      setTotal(res.data.data.total || 0);
+      setPayments(res.data?.data?.payments || []);
+      setTotal(res.data?.data?.total || 0);
     } catch (err) {
       console.error("Failed to load admin payments", err);
     } finally {
@@ -98,24 +91,14 @@ export default function AdminPayments() {
       const res = await API.get("/payments/admin/revenue-chart", {
         params: { period: chartPeriod },
       });
-      setChartData(res.data.data || []);
+      setChartData(res.data?.data || []);
     } catch (err) {
       console.error("Failed to load revenue chart data", err);
     }
   };
 
-  const loadReconciliation = async () => {
-    try {
-      const res = await API.get("/payments/admin/reconciliation");
-      setReconciliation(res.data.data || {});
-    } catch (err) {
-      console.error("Failed to load reconciliation data", err);
-    }
-  };
-
   useEffect(() => {
     loadSummary();
-    loadReconciliation();
   }, []);
 
   useEffect(() => {
@@ -141,283 +124,407 @@ export default function AdminPayments() {
   const openDetails = async (paymentId) => {
     try {
       const res = await API.get(`/payments/admin/${paymentId}/details`);
-      setDetails(res.data.data);
+      setDetails(res.data?.data || null);
     } catch (err) {
       console.error("Failed to load payment detail", err);
     }
   };
 
-  const closeDetails = () => setDetails(null);
-
-  const chartColors = ["#6366f1", "#10b981", "#f59e0b", "#ef4444", "#3b82f6"];
+  const chartColors = ["#082B59", "#08B7B0", "#F5B82E", "#10B981", "#2563EB"];
 
   return (
-    <div className="space-y-8 pb-20">
-      {/* Page Header */}
-      <div className="card p-8 bg-foundation/40 border-primary/20">
-         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
+    <div className="space-y-6 pb-16">
+      {/* KPI Cards */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        {[
+          {
+            label: "Total Revenue",
+            value: formatCurrency(summary?.totalRevenue),
+            icon: Wallet,
+            iconBg: "bg-[#082B59]/10 text-[#082B59] dark:bg-blue-950/60 dark:text-blue-300",
+          },
+          {
+            label: "Verified Payments",
+            value: (summary?.successfulPayments || 0).toLocaleString("en-US"),
+            icon: CheckCircle2,
+            iconBg: "bg-emerald-500/15 text-emerald-600 dark:text-emerald-400",
+          },
+          {
+            label: "Pending Payments",
+            value: (summary?.pendingPayments || 0).toLocaleString("en-US"),
+            icon: Clock,
+            iconBg: "bg-[#F5B82E]/20 text-amber-700 dark:text-[#F5B82E]",
+          },
+          {
+            label: "Refunded",
+            value: (summary?.refundedPayments || 0).toLocaleString("en-US"),
+            icon: RotateCcw,
+            iconBg: "bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300",
+          },
+        ].map((stat) => {
+          const Icon = stat.icon;
+          return (
+            <div
+              key={stat.label}
+              className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-sm"
+            >
+              <div className={`w-10 h-10 rounded-xl flex items-center justify-center mb-4 ${stat.iconBg}`}>
+                <Icon className="w-5 h-5" />
+              </div>
+              <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+                {stat.label}
+              </p>
+              <p className="text-2xl font-extrabold text-[#082B59] dark:text-white mt-1 tabular-nums">
+                {stat.value}
+              </p>
+            </div>
+          );
+        })}
+      </div>
+
+      {/* Revenue & Breakdown Charts */}
+      <div className="grid lg:grid-cols-2 gap-6">
+        <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-sm space-y-5">
+          <div className="flex items-center justify-between">
             <div>
-               <h2 className="text-2xl font-black italic uppercase text-text-primary tracking-tightest">Revenue Terminal</h2>
-               <p className="text-[10px] font-black text-text-muted uppercase tracking-[0.2em] mt-2">Monitoring Institutional Financial Flow</p>
+              <h3 className="text-base font-bold text-[#082B59] dark:text-white">Revenue Trend</h3>
+              <p className="text-xs text-slate-500 dark:text-slate-400">Completed payment totals (GMD)</p>
             </div>
-            <div className="flex items-center gap-4">
-               <div className="px-4 py-2 bg-surface border border-border rounded-lg">
-                  <span className="text-[10px] font-black uppercase tracking-widest text-text-muted mr-3">Live Feed:</span>
-                  <span className="text-[10px] font-black uppercase tracking-widest text-success italic animate-pulse">Syncing...</span>
-               </div>
+            <div className="flex bg-[#F4F7FB] dark:bg-slate-800 rounded-xl p-1 border border-slate-200 dark:border-slate-700">
+              {["day", "week", "month"].map((p) => (
+                <button
+                  key={p}
+                  type="button"
+                  onClick={() => setChartPeriod(p)}
+                  className={`px-3 py-1 rounded-lg text-xs font-semibold capitalize transition-colors ${
+                    chartPeriod === p
+                      ? "bg-[#082B59] text-white"
+                      : "text-slate-500 hover:text-slate-800 dark:hover:text-white"
+                  }`}
+                >
+                  {p}
+                </button>
+              ))}
             </div>
-         </div>
-      </div>
+          </div>
+          <div className="h-[260px] w-full">
+            <ResponsiveContainer width="100%" height="100%">
+              <LineChart data={chartData}>
+                <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#E2E8F0" />
+                <XAxis dataKey="date" stroke="#64748B" fontSize={11} />
+                <YAxis stroke="#64748B" fontSize={11} />
+                <Tooltip />
+                <Line
+                  type="monotone"
+                  dataKey="revenue"
+                  name="Revenue (D)"
+                  stroke="#08B7B0"
+                  strokeWidth={3}
+                  dot={{ fill: "#082B59", strokeWidth: 2, r: 4 }}
+                />
+              </LineChart>
+            </ResponsiveContainer>
+          </div>
+        </div>
 
-      {/* Summary Grid */}
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-         {[
-           { label: 'Total Revenue', value: formatCurrency(summary?.totalRevenue), icon: '💰' },
-           { label: 'Verified Nodes', value: summary?.successfulPayments, icon: '✅' },
-           { label: 'Pending Grid', value: summary?.pendingPayments, icon: '⏳' },
-           { label: 'System Refunds', value: summary?.refundedPayments, icon: '↩️' }
-         ].map((stat) => (
-           <div key={stat.label} className="card p-6 space-y-4 bg-surface/50 border-border/50">
-              <div className="flex items-center justify-between">
-                 <span className="text-xl">{stat.icon}</span>
-                 <span className="w-1.5 h-1.5 rounded-full bg-primary/40 animate-pulse"></span>
-              </div>
-              <div>
-                 <div className="text-[9px] font-black uppercase tracking-widest text-text-muted italic">{stat.label}</div>
-                 <div className="text-xl font-black text-text-primary mt-1 tracking-tightest italic">{stat.value || '0'}</div>
-              </div>
-           </div>
-         ))}
-      </div>
-
-      {/* Analytics Grid */}
-      <div className="grid lg:grid-cols-2 gap-8">
-         {/* Revenue Chart */}
-         <div className="card p-8 space-y-8">
-            <div className="flex items-center justify-between">
-               <h3 className="text-[10px] font-black uppercase tracking-[0.3em] text-text-muted italic">Projection Grid (Revenue)</h3>
-               <div className="flex bg-foundation rounded-lg p-1">
-                  {['day', 'week', 'month'].map((p) => (
-                    <button key={p} onClick={() => setChartPeriod(p)} className={`px-4 py-1.5 rounded-md text-[8px] font-black uppercase tracking-widest transition-all ${chartPeriod === p ? 'bg-primary text-white shadow-lg' : 'text-text-muted hover:text-text-primary'}`}>
-                       {p}
-                    </button>
-                  ))}
-               </div>
-            </div>
-            <div className="h-[300px] w-full">
-               <ResponsiveContainer width="100%" height="100%">
-                  <LineChart data={chartData}>
-                     <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-                     <XAxis dataKey="date" stroke="#64748b" fontSize={8} fontWeight={900} />
-                     <YAxis stroke="#64748b" fontSize={8} fontWeight={900} />
-                     <Tooltip contentStyle={{ backgroundColor: '#0f172a', borderColor: '#1e293b', borderRadius: '12px', fontSize: '10px' }} />
-                     <Line type="monotone" dataKey="revenue" stroke="#6366f1" strokeWidth={4} dot={{ fill: '#6366f1', strokeWidth: 2, r: 4 }} />
-                  </LineChart>
-               </ResponsiveContainer>
-            </div>
-         </div>
-
-         {/* Pie Charts Grid */}
-         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div className="card p-6 space-y-4">
-               <h3 className="text-[9px] font-black uppercase tracking-[0.2em] text-text-muted italic">Enrollment Vectors</h3>
-               <div className="h-[200px]">
-                  <ResponsiveContainer width="100%" height="100%">
-                     <PieChart>
-                        <Pie data={summary?.mostPurchasedCourses || []} dataKey="count" nameKey="name" innerRadius={40} outerRadius={60} paddingAngle={5}>
-                           {(summary?.mostPurchasedCourses || []).map((_, i) => <Cell key={i} fill={chartColors[i % chartColors.length]} />)}
-                        </Pie>
-                        <Tooltip />
-                     </PieChart>
-                  </ResponsiveContainer>
-               </div>
-            </div>
-            <div className="card p-6 space-y-4">
-               <h3 className="text-[9px] font-black uppercase tracking-[0.2em] text-text-muted italic">Status Distribution</h3>
-               <div className="h-[200px]">
-                  <ResponsiveContainer width="100%" height="100%">
-                     <BarChart data={summary?.statusTrend || []}>
-                        <Bar dataKey="count" fill="#6366f1" radius={[4, 4, 0, 0]} />
-                        <XAxis dataKey="status" fontSize={8} hide />
-                        <Tooltip />
-                     </BarChart>
-                  </ResponsiveContainer>
-               </div>
-            </div>
-         </div>
-      </div>
-
-      {/* Transaction Terminal */}
-      <div className="card overflow-hidden">
-         <div className="p-8 border-b border-border bg-surface/30">
-            <div className="grid md:grid-cols-4 gap-4">
-               <input value={filters.search} onChange={(e) => handleFilterChange('search', e.target.value)} placeholder="Identity Search..." className="px-5 py-3 bg-foundation border border-border rounded-xl text-[10px] font-black uppercase tracking-widest focus:border-primary outline-none" />
-               <select value={filters.status} onChange={(e) => handleFilterChange('status', e.target.value)} className="px-5 py-3 bg-foundation border border-border rounded-xl text-[10px] font-black uppercase tracking-widest outline-none">
-                  <option value="">All Statuses</option>
-                  <option value="paid">Verified</option>
-                  <option value="pending">Pending</option>
-                  <option value="failed">Failed</option>
-               </select>
-               <select value={filters.method} onChange={(e) => handleFilterChange('method', e.target.value)} className="px-5 py-3 bg-foundation border border-border rounded-xl text-[10px] font-black uppercase tracking-widest outline-none">
-                  <option value="">All Methods</option>
-                  {PAYMENT_METHODS.map(m => <option key={m} value={m}>{m}</option>)}
-               </select>
-               <div className="flex gap-2">
-                  <button onClick={() => setPage(Math.max(1, page - 1))} className="flex-1 py-3 bg-surface border border-border rounded-xl text-[10px] font-black hover:border-primary transition-all disabled:opacity-30" disabled={page === 1}>PREV</button>
-                  <button onClick={() => setPage(page + 1)} className="flex-1 py-3 bg-surface border border-border rounded-xl text-[10px] font-black hover:border-primary transition-all disabled:opacity-30" disabled={page * 25 >= total}>NEXT</button>
-               </div>
-            </div>
-         </div>
-
-         <div className="overflow-x-auto">
-            <table className="w-full border-collapse">
-               <thead>
-                  <tr className="bg-surface/50 border-b border-border">
-                     <th className="px-8 py-6 text-left text-[9px] font-black uppercase tracking-[0.2em] text-text-muted italic">Identity / Course</th>
-                     <th className="px-8 py-6 text-left text-[9px] font-black uppercase tracking-[0.2em] text-text-muted italic">Amount</th>
-                     <th className="px-8 py-6 text-left text-[9px] font-black uppercase tracking-[0.2em] text-text-muted italic">Protocol / Provider</th>
-                     <th className="px-8 py-6 text-left text-[9px] font-black uppercase tracking-[0.2em] text-text-muted italic">Status / Access</th>
-                     <th className="px-8 py-6 text-right text-[9px] font-black uppercase tracking-[0.2em] text-text-muted italic">Actions</th>
-                  </tr>
-               </thead>
-               <tbody className="divide-y divide-border/40">
-                  {loading ? (
-                    <tr><td colSpan={5} className="px-8 py-12 text-center text-[10px] font-black uppercase tracking-widest text-text-muted animate-pulse italic">Scanning Financial Grids...</td></tr>
-                  ) : payments.length === 0 ? (
-                    <tr><td colSpan={5} className="px-8 py-12 text-center text-[10px] font-black uppercase tracking-widest text-text-muted italic">No Transaction Log Data Identified</td></tr>
-                  ) : (
-                    payments.map((p) => (
-                      <tr key={p.paymentId} className="group hover:bg-foundation/40 transition-all">
-                        <td className="px-8 py-6">
-                           <div>
-                              <div className="text-xs font-black italic uppercase tracking-tightest text-text-primary group-hover:text-primary transition-colors">{p.studentName}</div>
-                              <div className="text-[9px] font-black text-text-muted uppercase tracking-widest mt-1 italic">{p.courseTitle}</div>
-                           </div>
-                        </td>
-                        <td className="px-8 py-6">
-                           <div className="text-xs font-black text-text-primary italic tracking-widest">{formatCurrency(p.amountPaid)}</div>
-                        </td>
-                        <td className="px-8 py-6">
-                           <div className="text-[9px] font-black uppercase tracking-widest text-text-muted">{p.paymentMethod}</div>
-                           <div className="text-[8px] font-black text-primary/80 mt-0.5 uppercase tracking-tighter">{p.paymentSource || 'Modem Pay'}</div>
-                           <div className="text-[8px] font-medium text-text-muted mt-0.5">{p.transactionId || '---'}</div>
-                        </td>
-                        <td className="px-8 py-6">
-                           <div className="flex flex-col gap-1.5">
-                              <span className={`px-4 py-1 rounded-full text-[8px] font-black uppercase tracking-widest border ${p.paymentStatus === 'paid' ? 'bg-success/5 border-success/20 text-success' : p.paymentStatus === 'pending' ? 'bg-warning/5 border-warning/20 text-warning' : 'bg-error/5 border-error/20 text-error'}`}>
-                                 {STATUS_LABELS[p.paymentStatus] || p.paymentStatus}
-                              </span>
-                              {p.accessExpiresAt && (
-                                <span className={`text-[8px] font-black uppercase tracking-tighter italic ${new Date(p.accessExpiresAt) < new Date() ? 'text-error' : 'text-success/80'}`}>
-                                  {new Date(p.accessExpiresAt) < new Date() ? 'Expired' : 'Active'} Until {new Date(p.accessExpiresAt).toLocaleDateString()}
-                                </span>
-                              )}
-                           </div>
-                        </td>
-                        <td className="px-8 py-6">
-                           <div className="flex items-center justify-end">
-                              <button onClick={() => openDetails(p.paymentId)} className="p-2 bg-surface border border-border rounded-lg text-text-primary hover:border-primary hover:text-primary transition-all opacity-0 group-hover:opacity-100">
-                                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg>
-                              </button>
-                           </div>
-                        </td>
-                      </tr>
-                    ))
-                  )}
-               </tbody>
-            </table>
-         </div>
-      </div>
-
-      {/* Modal Detail Terminal */}
-      {details && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-6 bg-foundation/80 backdrop-blur-xl animate-in fade-in">
-           <div className="card w-full max-w-4xl max-h-[90vh] overflow-y-auto p-12 space-y-10 relative">
-              <button onClick={closeDetails} className="absolute top-8 right-8 p-2 text-text-muted hover:text-error transition-colors">
-                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" /></svg>
-              </button>
-
-              <div className="border-b border-border pb-8">
-                 <h2 className="text-2xl font-black italic uppercase text-text-primary tracking-tightest">Transaction Brief</h2>
-                 <p className="text-[10px] font-black text-text-muted uppercase tracking-[0.2em] mt-2 italic">{details.paymentReference || details.transactionId}</p>
-              </div>
-
-              <div className="grid md:grid-cols-3 gap-8">
-                 <div className="space-y-2">
-                    <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Identity Terminal</label>
-                    <div className="p-5 bg-foundation border border-border rounded-2xl">
-                       <div className="text-xs font-black uppercase text-text-primary italic">{details.studentName}</div>
-                       <div className="text-[9px] font-medium text-text-muted mt-1">{details.studentEmail}</div>
-                    </div>
-                 </div>
-                 <div className="space-y-2">
-                    <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Subject Vector</label>
-                    <div className="p-5 bg-foundation border border-border rounded-2xl">
-                       <div className="text-xs font-black uppercase text-text-primary italic">{details.courseTitle}</div>
-                       <div className="text-[9px] font-black text-primary/80 mt-1 uppercase tracking-widest">{details.productType}</div>
-                    </div>
-                 </div>
-                 <div className="space-y-2">
-                    <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Value Transferred</label>
-                    <div className="p-5 bg-foundation border border-border rounded-2xl">
-                       <div className="text-xl font-black uppercase text-primary italic tracking-tightest">{formatCurrency(details.amountPaid)}</div>
-                       <div className="text-[9px] font-black text-text-muted mt-1 uppercase tracking-widest">{details.paymentMethod} ({details.paymentSource || 'Modem Pay'})</div>
-                    </div>
-                 </div>
-              </div>
-
-              <div className="grid md:grid-cols-2 gap-8">
-                 <div className="space-y-2">
-                    <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Access Protocol</label>
-                    <div className="p-5 bg-foundation border border-border rounded-2xl">
-                       <div className="flex justify-between items-center mb-2">
-                          <span className="text-[9px] font-black uppercase text-text-muted italic">Status</span>
-                          <span className={`text-[10px] font-black uppercase tracking-widest ${details.accessStatus === 'active' && (!details.accessExpiresAt || new Date(details.accessExpiresAt) > new Date()) ? 'text-success' : 'text-error'}`}>
-                             {details.accessStatus === 'active' && (!details.accessExpiresAt || new Date(details.accessExpiresAt) > new Date()) ? 'ACTIVE' : 'EXPIRED / INACTIVE'}
-                          </span>
-                       </div>
-                       <div className="grid grid-cols-2 gap-4">
-                          <div>
-                             <div className="text-[8px] font-black uppercase text-text-muted italic">Start Date</div>
-                             <div className="text-[10px] font-black text-text-primary mt-1">{details.accessStartDate ? new Date(details.accessStartDate).toLocaleString() : '---'}</div>
-                          </div>
-                          <div>
-                             <div className="text-[8px] font-black uppercase text-text-muted italic">Expiration</div>
-                             <div className="text-[10px] font-black text-text-primary mt-1">{details.accessExpiresAt ? new Date(details.accessExpiresAt).toLocaleString() : '---'}</div>
-                          </div>
-                       </div>
-                    </div>
-                 </div>
-                 <div className="space-y-2">
-                    <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Verification Details</label>
-                    <div className="p-5 bg-foundation border border-border rounded-2xl h-full">
-                       <div className="flex justify-between items-center mb-2">
-                          <span className="text-[9px] font-black uppercase text-text-muted italic">Reference</span>
-                          <span className="text-[9px] font-black uppercase text-text-primary tracking-widest">{details.paymentId}</span>
-                       </div>
-                       <div>
-                          <div className="text-[8px] font-black uppercase text-text-muted italic">Verified At</div>
-                          <div className="text-[10px] font-black text-text-primary mt-1">{details.verifiedAt ? new Date(details.verifiedAt).toLocaleString() : (details.paymentStatus === 'paid' ? 'Verified (Date Unknown)' : 'Pending Verification')}</div>
-                       </div>
-                    </div>
-                 </div>
-              </div>
-
-              <div className="space-y-6">
-                 <h4 className="text-[10px] font-black uppercase tracking-[0.3em] text-text-muted italic border-b border-border pb-4 ml-1">System Audit Logs</h4>
-                 <div className="space-y-3">
-                    {details.auditLogs?.map((log, i) => (
-                      <div key={i} className="p-5 bg-foundation border border-border rounded-2xl flex items-start justify-between gap-6">
-                         <div>
-                            <div className="text-[10px] font-black uppercase tracking-widest text-text-primary">{log.event.replace(/_/g, ' ')}</div>
-                            <div className="text-[9px] font-medium text-text-muted mt-1 italic">{log.details}</div>
-                         </div>
-                         <div className="text-[8px] font-black text-text-muted uppercase whitespace-nowrap">{new Date(log.createdAt).toLocaleString()}</div>
-                      </div>
+        <div className="grid sm:grid-cols-2 gap-6">
+          <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-sm space-y-4">
+            <h3 className="text-sm font-bold text-[#082B59] dark:text-white">
+              Top Purchased Items
+            </h3>
+            <div className="h-[220px]">
+              <ResponsiveContainer width="100%" height="100%">
+                <PieChart>
+                  <Pie
+                    data={summary?.mostPurchasedCourses || []}
+                    dataKey="count"
+                    nameKey="name"
+                    innerRadius={45}
+                    outerRadius={72}
+                    paddingAngle={4}
+                  >
+                    {(summary?.mostPurchasedCourses || []).map((_, i) => (
+                      <Cell key={i} fill={chartColors[i % chartColors.length]} />
                     ))}
-                 </div>
+                  </Pie>
+                  <Tooltip />
+                </PieChart>
+              </ResponsiveContainer>
+            </div>
+          </div>
+
+          <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-sm space-y-4">
+            <h3 className="text-sm font-bold text-[#082B59] dark:text-white">
+              Status Distribution
+            </h3>
+            <div className="h-[220px]">
+              <ResponsiveContainer width="100%" height="100%">
+                <BarChart data={summary?.statusTrend || []}>
+                  <XAxis dataKey="status" fontSize={11} />
+                  <YAxis allowDecimals={false} fontSize={11} />
+                  <Tooltip />
+                  <Bar dataKey="count" name="Payments" fill="#082B59" radius={[6, 6, 0, 0]} />
+                </BarChart>
+              </ResponsiveContainer>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Transactions Table */}
+      <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-sm overflow-hidden">
+        <div className="p-5 border-b border-slate-100 dark:border-slate-800 grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <input
+            value={filters.search}
+            onChange={(e) => handleFilterChange("search", e.target.value)}
+            placeholder="Search student or course..."
+            className="px-4 py-2.5 bg-[#F4F7FB] dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-sm focus:outline-none focus:border-[#08B7B0]"
+          />
+          <select
+            value={filters.status}
+            onChange={(e) => handleFilterChange("status", e.target.value)}
+            className="px-4 py-2.5 bg-[#F4F7FB] dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-sm focus:outline-none focus:border-[#08B7B0]"
+          >
+            <option value="">All Statuses</option>
+            <option value="paid">Completed</option>
+            <option value="pending">Pending</option>
+            <option value="failed">Failed</option>
+            <option value="refunded">Refunded</option>
+          </select>
+          <select
+            value={filters.method}
+            onChange={(e) => handleFilterChange("method", e.target.value)}
+            className="px-4 py-2.5 bg-[#F4F7FB] dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-sm focus:outline-none focus:border-[#08B7B0]"
+          >
+            <option value="">All Payment Methods</option>
+            {PAYMENT_METHODS.map((m) => (
+              <option key={m} value={m}>
+                {m}
+              </option>
+            ))}
+          </select>
+          <div className="flex gap-2">
+            <button
+              type="button"
+              onClick={() => setPage(Math.max(1, page - 1))}
+              disabled={page === 1}
+              className="flex-1 py-2 rounded-xl bg-[#F4F7FB] dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold disabled:opacity-40"
+            >
+              Previous
+            </button>
+            <button
+              type="button"
+              onClick={() => setPage(page + 1)}
+              disabled={page * 25 >= total}
+              className="flex-1 py-2 rounded-xl bg-[#F4F7FB] dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold disabled:opacity-40"
+            >
+              Next
+            </button>
+          </div>
+        </div>
+
+        <div className="overflow-x-auto">
+          <table className="w-full text-left border-collapse">
+            <thead>
+              <tr className="bg-[#F4F7FB] dark:bg-slate-800/60 border-b border-slate-200 dark:border-slate-800 text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                <th className="px-6 py-4">Student & Item</th>
+                <th className="px-6 py-4">Amount</th>
+                <th className="px-6 py-4">Method & Reference</th>
+                <th className="px-6 py-4">Status & Access</th>
+                <th className="px-6 py-4 text-right">Details</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100 dark:divide-slate-800 text-sm">
+              {loading ? (
+                <tr>
+                  <td colSpan={5} className="px-6 py-12 text-center text-slate-500">
+                    Loading transactions...
+                  </td>
+                </tr>
+              ) : payments.length === 0 ? (
+                <tr>
+                  <td colSpan={5} className="px-6 py-12 text-center text-slate-500">
+                    <CreditCard className="w-8 h-8 text-slate-300 mx-auto mb-2" />
+                    No transactions match your filters.
+                  </td>
+                </tr>
+              ) : (
+                payments.map((p) => (
+                  <tr
+                    key={p.paymentId}
+                    className="hover:bg-[#F4F7FB]/60 dark:hover:bg-slate-800/40 transition-colors"
+                  >
+                    <td className="px-6 py-4">
+                      <p className="font-semibold text-slate-900 dark:text-white">
+                        {p.studentName}
+                      </p>
+                      <p className="text-xs text-slate-500 dark:text-slate-400">
+                        {p.courseTitle}
+                      </p>
+                    </td>
+                    <td className="px-6 py-4 font-bold text-[#082B59] dark:text-white tabular-nums">
+                      {formatCurrency(p.amountPaid)}
+                    </td>
+                    <td className="px-6 py-4 text-xs">
+                      <p className="font-semibold text-slate-800 dark:text-slate-200">
+                        {p.paymentMethod} • {p.paymentSource || "Modem Pay"}
+                      </p>
+                      <p className="text-slate-500 tabular-nums">{p.transactionId || "—"}</p>
+                    </td>
+                    <td className="px-6 py-4">
+                      <span
+                        className={`inline-flex px-2.5 py-1 rounded-lg text-xs font-semibold border ${
+                          p.paymentStatus === "paid" || p.paymentStatus === "completed"
+                            ? "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/40 dark:text-emerald-300 dark:border-emerald-800"
+                            : p.paymentStatus === "pending"
+                            ? "bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/40 dark:text-amber-300 dark:border-amber-800"
+                            : "bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/40 dark:text-rose-300 dark:border-rose-800"
+                        }`}
+                      >
+                        {STATUS_LABELS[p.paymentStatus] || p.paymentStatus}
+                      </span>
+                      {p.accessExpiresAt && (
+                        <p className="text-[11px] text-slate-500 mt-1 tabular-nums">
+                          {new Date(p.accessExpiresAt) < new Date() ? "Expired" : "Expires"}{" "}
+                          {new Date(p.accessExpiresAt).toLocaleDateString()}
+                        </p>
+                      )}
+                    </td>
+                    <td className="px-6 py-4 text-right">
+                      <button
+                        type="button"
+                        onClick={() => openDetails(p.paymentId)}
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#F4F7FB] dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-semibold text-[#082B59] dark:text-[#08B7B0] hover:border-[#08B7B0]"
+                      >
+                        <Eye className="w-3.5 h-3.5" />
+                        View
+                      </button>
+                    </td>
+                  </tr>
+                ))
+              )}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      {/* Transaction Detail Modal */}
+      {details && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm">
+          <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl w-full max-w-3xl max-h-[90vh] overflow-y-auto p-6 sm:p-8 space-y-6 relative shadow-2xl">
+            <div className="flex items-start justify-between border-b border-slate-100 dark:border-slate-800 pb-4">
+              <div>
+                <h2 className="text-xl font-bold text-[#082B59] dark:text-white">
+                  Transaction Details
+                </h2>
+                <p className="text-xs text-slate-500 tabular-nums mt-1">
+                  Ref: {details.paymentReference || details.transactionId}
+                </p>
               </div>
-           </div>
+              <button
+                type="button"
+                onClick={() => setDetails(null)}
+                className="p-2 rounded-lg text-slate-400 hover:text-slate-600"
+              >
+                <X className="w-5 h-5" />
+              </button>
+            </div>
+
+            <div className="grid md:grid-cols-3 gap-4">
+              <div className="p-4 rounded-xl bg-[#F4F7FB] dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700">
+                <p className="text-xs font-semibold text-slate-500">Student</p>
+                <p className="text-sm font-bold text-slate-900 dark:text-white mt-1">
+                  {details.studentName}
+                </p>
+                <p className="text-xs text-slate-500">{details.studentEmail}</p>
+              </div>
+              <div className="p-4 rounded-xl bg-[#F4F7FB] dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700">
+                <p className="text-xs font-semibold text-slate-500">Product</p>
+                <p className="text-sm font-bold text-slate-900 dark:text-white mt-1">
+                  {details.courseTitle}
+                </p>
+                <p className="text-xs text-[#08B7B0] capitalize">{details.productType}</p>
+              </div>
+              <div className="p-4 rounded-xl bg-[#F4F7FB] dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700">
+                <p className="text-xs font-semibold text-slate-500">Amount Paid</p>
+                <p className="text-xl font-extrabold text-[#082B59] dark:text-[#08B7B0] mt-1 tabular-nums">
+                  {formatCurrency(details.amountPaid)}
+                </p>
+                <p className="text-xs text-slate-500">
+                  {details.paymentMethod} ({details.paymentSource || "Modem Pay"})
+                </p>
+              </div>
+            </div>
+
+            <div className="grid md:grid-cols-2 gap-4">
+              <div className="p-4 rounded-xl bg-[#F4F7FB] dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 space-y-2 text-xs">
+                <div className="flex justify-between">
+                  <span className="text-slate-500 font-semibold">Access Status</span>
+                  <span className="font-bold text-emerald-600">
+                    {details.accessStatus === "active" &&
+                    (!details.accessExpiresAt || new Date(details.accessExpiresAt) > new Date())
+                      ? "Active"
+                      : "Inactive / Expired"}
+                  </span>
+                </div>
+                <div className="flex justify-between tabular-nums">
+                  <span className="text-slate-500">Start Date</span>
+                  <span className="font-medium">
+                    {details.accessStartDate ? new Date(details.accessStartDate).toLocaleString() : "—"}
+                  </span>
+                </div>
+                <div className="flex justify-between tabular-nums">
+                  <span className="text-slate-500">Expiration</span>
+                  <span className="font-medium">
+                    {details.accessExpiresAt ? new Date(details.accessExpiresAt).toLocaleString() : "—"}
+                  </span>
+                </div>
+              </div>
+
+              <div className="p-4 rounded-xl bg-[#F4F7FB] dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 space-y-2 text-xs">
+                <div className="flex justify-between">
+                  <span className="text-slate-500 font-semibold">Payment ID</span>
+                  <span className="font-mono text-slate-700 dark:text-slate-200">
+                    {details.paymentId}
+                  </span>
+                </div>
+                <div className="flex justify-between tabular-nums">
+                  <span className="text-slate-500">Verified At</span>
+                  <span className="font-medium">
+                    {details.verifiedAt
+                      ? new Date(details.verifiedAt).toLocaleString()
+                      : details.paymentStatus === "paid"
+                      ? "Verified"
+                      : "Pending"}
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            {Array.isArray(details.auditLogs) && details.auditLogs.length > 0 && (
+              <div className="space-y-3">
+                <h4 className="text-sm font-bold text-[#082B59] dark:text-white">Audit Trail</h4>
+                <div className="space-y-2">
+                  {details.auditLogs.map((log, i) => (
+                    <div
+                      key={i}
+                      className="p-3 rounded-xl bg-[#F4F7FB] dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 flex items-start justify-between gap-4 text-xs"
+                    >
+                      <div>
+                        <p className="font-bold text-slate-800 dark:text-slate-200 capitalize">
+                          {String(log.event || "").replace(/_/g, " ")}
+                        </p>
+                        <p className="text-slate-500 mt-0.5">{log.details}</p>
+                      </div>
+                      <span className="text-slate-400 whitespace-nowrap tabular-nums">
+                        {new Date(log.createdAt).toLocaleString()}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
         </div>
       )}
     </div>

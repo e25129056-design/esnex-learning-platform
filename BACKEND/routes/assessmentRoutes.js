@@ -1,4 +1,5 @@
 const express = require("express");
+const { rateLimit, ipKeyGenerator } = require("express-rate-limit");
 const router = express.Router();
 const {
   createAssessment,
@@ -50,6 +51,15 @@ const {
   checkAssessmentAccess,
 } = require("../middleware/accessMiddleware");
 
+const aiMarkLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  max: process.env.NODE_ENV === "test" ? 100 : 15,
+  keyGenerator: (req) => String(req.user?.id || req.user?._id || ipKeyGenerator(req.ip)),
+  standardHeaders: true,
+  legacyHeaders: false,
+  message: { message: "Too many AI marking requests. Please wait a few minutes and try again." },
+});
+
 // Admin routes: Create, update, delete assessments
 router.post("/", protect, adminOnly, createAssessment);
 router.post("/template", protect, adminOnly, getAssessmentTemplate);
@@ -62,6 +72,7 @@ router.delete("/:id", protect, adminOnly, deleteAssessment);
 router.get(
   "/global/subject/:subject/essay/:type/questions",
   protect,
+  checkAssessmentAccess,
   getEssayQuestions,
 );
 // NEW ASSESSMENT FLOW ROUTES
@@ -73,6 +84,7 @@ router.get(
 router.get(
   "/global/subject/:subject/essay-types/:essayType/questions",
   protect,
+  checkAssessmentAccess,
   getEssayTypeQuestions,
 );
 router.get(
@@ -100,17 +112,20 @@ if (process.env.NODE_ENV !== "production") {
     ),
   );
 }
-// Debug: preview loader order without creating attempt
-router.get("/debug/preview-start", (req, res) =>
-  require("../controllers/assessmentController").previewStartBySubject(
-    req,
-    res,
-  ),
-);
-// Dynamic question loader by path: subject, part, section, subsection
-router.get("/questions/load", protect, getQuestionsByPath);
+// Debug: preview loader order without creating attempt (non-production admin only)
+if (process.env.NODE_ENV !== "production") {
+  router.get("/debug/preview-start", protect, adminOnly, (req, res) =>
+    require("../controllers/assessmentController").previewStartBySubject(
+      req,
+      res,
+    ),
+  );
+}
+// Dynamic question loader by path: admin-only question bank inspection
+router.get("/questions/load", protect, adminOnly, getQuestionsByPath);
 // Old routes for backward compatibility
 router.get("/global/subject/:subject", tryPopulateUser, getAssessmentBySubject);
+router.get("/public", tryPopulateUser, getPublicGlobalAssessments);
 router.get("/global", tryPopulateUser, getPublicGlobalAssessments);
 
 // Specific GET routes MUST be before generic /:id route
@@ -167,14 +182,13 @@ router.post("/:attemptId/submit", protect, submitAssessment);
 router.post("/submit/:attemptId", protect, submitAssessment);
 router.post("/:attemptId/tab-switch", protect, recordTabSwitch);
 router.get("/attempt/:attemptId", protect, getAttempt);
-// AI Marking endpoint (run AI marking on an attempt)
-router.post("/:attemptId/ai-mark", protect, aiMarkAttempt);
+// AI Marking endpoint (run AI marking on an attempt, per-user rate limited)
+router.post("/:attemptId/ai-mark", protect, aiMarkLimiter, aiMarkAttempt);
 
 // Enrollment routes: Enroll in global assessments
 router.post("/:assessmentId/enroll", protect, enrollInAssessment);
 
-// Generic ID handler after specific endpoints
-router.get("/:id", protect, getAssessmentById);
+// Generic route moved below /student/progress and /questions
 
 // Student dashboard progress must be registered before the generic /:id route
 router.get("/student/progress", protect, async (req, res) => {
@@ -365,14 +379,14 @@ router.get("/student/progress", protect, async (req, res) => {
   }
 });
 
-// Generic GET route (MUST come after specific routes like /global/subject/:subject)
-router.get("/:id", protect, getAssessmentById);
-
-// Question management routes (Admin only)
+// Question management routes (Admin only) - registered before generic /:id
 router.post("/questions", protect, adminOnly, createQuestion);
 router.get("/questions", protect, adminOnly, getQuestions);
 router.put("/questions/:id", protect, adminOnly, updateQuestion);
 router.delete("/questions/:id", protect, adminOnly, deleteQuestion);
 router.post("/questions/import", protect, adminOnly, importQuestionsFromBank);
+
+// Generic GET route (MUST come after specific routes like /global/subject/:subject, /student/progress, and /questions)
+router.get("/:id", protect, getAssessmentById);
 
 module.exports = router;

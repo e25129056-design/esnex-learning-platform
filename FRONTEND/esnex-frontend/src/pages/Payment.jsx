@@ -1,12 +1,11 @@
 import { useEffect, useState } from "react";
-import { useLocation, useNavigate, useParams, Link } from "react-router-dom";
-import API from "../api/axios";
+import { useLocation, useNavigate, useParams } from "react-router-dom";
 import toast from "react-hot-toast";
-import "../styles/payment-page.css";
-import {
-  getAssessmentPrice,
-  isGlobalAssessment,
-} from "../utils/assessmentPricing";
+import { ArrowLeft, ShieldCheck, CheckCircle2, ArrowRight, CreditCard, ExternalLink } from "lucide-react";
+import API from "../api/axios";
+import { getToken } from "../utils/auth";
+import { getAssessmentPrice, isGlobalAssessment } from "../utils/assessmentPricing";
+import { formatDalasi } from "../utils/subjectAssets";
 
 export default function Payment() {
   const navigate = useNavigate();
@@ -17,12 +16,11 @@ export default function Payment() {
   const [accessType, setAccessType] = useState("assessment");
   const [loadingProduct, setLoadingProduct] = useState(false);
   const [loading, setLoading] = useState(false);
-  const [paymentProcessed, setPaymentProcessed] = useState(false);
   const [checkoutUrl, setCheckoutUrl] = useState("");
   const [activePaymentId, setActivePaymentId] = useState("");
-  const [activeTxId, setActiveTxId] = useState("");
+  const [paymentError, setPaymentError] = useState("");
+  const [confirmedPayment, setConfirmedPayment] = useState(false);
 
-  // Pre-fill user data from sessionStorage/localStorage if available
   const storedName = sessionStorage.getItem("name") || localStorage.getItem("name") || "";
   const storedEmail = sessionStorage.getItem("email") || localStorage.getItem("email") || "";
   const [formData, setFormData] = useState({
@@ -38,16 +36,15 @@ export default function Payment() {
     const isAssessmentRoute = location.pathname.startsWith("/assessment-payment");
     const routeAccessType = isAssessmentRoute ? "assessment" : "course";
 
-    if (name && !formData.fullName) {
-      setFormData((prev) => ({ ...prev, fullName: name }));
-    }
-    if (email && !formData.email) {
-      setFormData((prev) => ({ ...prev, email }));
-    }
+    if (name && !formData.fullName) setFormData((prev) => ({ ...prev, fullName: name }));
+    if (email && !formData.email) setFormData((prev) => ({ ...prev, email }));
 
     if (courseData) {
       setCourse(courseData);
-      const isExplicitCourse = access === "full" || access === "course" || Boolean(courseData.lessons || courseData.modules || courseData.curriculum);
+      const isExplicitCourse =
+        access === "full" ||
+        access === "course" ||
+        Boolean(courseData.lessons || courseData.modules || courseData.curriculum);
       setAccessType(access || (isExplicitCourse ? "course" : routeAccessType));
       return;
     }
@@ -76,8 +73,8 @@ export default function Payment() {
             foundProduct = product;
             inferredAccess = "assessment";
           }
-        } catch (err) {
-          // Fallback to course if not found as assessment
+        } catch {
+          // ignored
         }
       } else {
         try {
@@ -87,10 +84,9 @@ export default function Payment() {
             foundProduct = product;
             inferredAccess = "course";
           }
-        } catch (err) {
-          // Fallback to assessment if not found as course
+        } catch {
+          // fallback to assessment
         }
-
         if (!foundProduct) {
           try {
             const res = await API.get(`/assessments/${productId}`);
@@ -123,49 +119,48 @@ export default function Payment() {
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
-  const validatePayment = () => {
-    if (!formData.fullName.trim()) {
-      toast.error("Full name is required");
-      return false;
-    }
-    if (!formData.email.trim()) {
-      toast.error("Email is required");
-      return false;
-    }
-    return true;
-  };
-
   const isCourse = accessType === "course" || accessType === "full";
   const productType = isCourse ? "course" : "assessment";
   const itemTypeLabel = isCourse ? "Course" : "Assessment";
-  const accessDurationLabel = isCourse ? "7 Months (Full Access)" : "30 Days Access";
+  const accessDurationLabel = isCourse ? "7 Months Full Access" : "30 Days Access";
 
   const isGlobalWassceAssessment = !isCourse && isGlobalAssessment(course);
   const basePrice = isGlobalWassceAssessment
     ? getAssessmentPrice(course)
     : Number(course?.price ?? 0);
-  const transactionFee = basePrice > 0 && !isGlobalWassceAssessment
-    ? Math.max(1, Math.ceil(basePrice * 0.01))
-    : 0;
+  const transactionFee =
+    basePrice > 0 && !isGlobalWassceAssessment ? Math.max(1, Math.ceil(basePrice * 0.01)) : 0;
   const totalAmount = basePrice + transactionFee;
-  const productName = course?.title || course?.name || course?.displayName || course?.subject || (isCourse ? "Course" : "Assessment");
+  const productName =
+    course?.title ||
+    course?.name ||
+    course?.displayName ||
+    course?.subject ||
+    (isCourse ? "Course" : "Assessment");
   const resolvedProductId = course?._id || course?.id || productId;
 
   const rawCurrency = course?.currency || "GMD";
-  const normalizedCurrency = (rawCurrency === "D" || rawCurrency === "DALASI" || !rawCurrency) ? "GMD" : rawCurrency;
+  const normalizedCurrency =
+    rawCurrency === "D" || rawCurrency === "DALASI" || !rawCurrency ? "GMD" : rawCurrency;
 
   const handlePayment = async (e) => {
     e.preventDefault();
-
-    const token = sessionStorage.getItem("token") || localStorage.getItem("token");
+    const token = getToken();
     if (!token) {
       toast.error("Please log in to complete payment");
       navigate("/login", { state: { from: location.pathname } });
       return;
     }
+    if (!formData.fullName.trim() || !formData.email.trim()) {
+      toast.error("Full name and email are required");
+      return;
+    }
+    if (!confirmedPayment) {
+      toast.error(`Please confirm the payment amount (${formatDalasi(totalAmount)} ${normalizedCurrency}) before continuing.`);
+      return;
+    }
 
-    if (!validatePayment()) return;
-
+    setPaymentError("");
     setLoading(true);
     try {
       const payload = {
@@ -180,19 +175,18 @@ export default function Payment() {
         paymentMethod: "Modem Pay",
       };
 
-      console.debug("[Payment] initiating payment", { productType, productId: resolvedProductId, currency: normalizedCurrency });
       const response = await API.post("/payments/initiate", payload);
       const data = response.data?.data || response.data;
       const paymentUrl = data?.paymentUrl || data?.checkoutUrl || data?.url;
-
       if (!paymentUrl) {
-        throw new Error(response.data?.message || data?.message || "Failed to generate payment link");
+        throw new Error(
+          response.data?.message || data?.message || "Failed to generate payment link"
+        );
       }
 
       const pId = data?.paymentId || data?.id || response.data?.paymentId;
       const txId = data?.transactionId || data?.paymentId || response.data?.paymentId;
       setActivePaymentId(pId);
-      setActiveTxId(txId);
       setCheckoutUrl(paymentUrl);
 
       window.localStorage.setItem(
@@ -208,16 +202,28 @@ export default function Payment() {
         })
       );
 
-      toast.success("Payment link generated successfully!");
-      // Redirect to Modem Pay checkout
-      try {
-        window.location.href = paymentUrl;
-      } catch (redirErr) {
-        console.warn("Direct redirect caught:", redirErr);
+      const isEmbedded = (() => {
+        try {
+          return window.self !== window.top;
+        } catch {
+          return true;
+        }
+      })();
+
+      if (isEmbedded) {
+        toast.success("Payment link ready. Open Modem Pay checkout to continue.");
+      } else {
+        toast.success("Redirecting to secure checkout...");
+        try {
+          window.location.assign(paymentUrl);
+        } catch {
+          // fallback anchor rendered below
+        }
       }
     } catch (err) {
-      console.error("Payment initiation error:", err);
-      toast.error(err.response?.data?.message || err.message || "Failed to initiate payment");
+      const msg = err.response?.data?.message || err.message || "Failed to initiate payment";
+      setPaymentError(msg);
+      toast.error(msg);
     } finally {
       setLoading(false);
     }
@@ -225,238 +231,207 @@ export default function Payment() {
 
   if (loadingProduct) {
     return (
-      <div className="min-h-screen bg-slate-50 dark:bg-slate-950 flex items-center justify-center p-4">
+      <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex items-center justify-center p-4">
         <div className="flex flex-col items-center gap-3">
-          <div className="payment-processing-spinner"></div>
-          <p className="text-sm font-medium text-slate-600 dark:text-slate-400">Loading order details...</p>
-        </div>
-      </div>
-    );
-  }
-
-  // If already processed or confirmed on this page
-  if (paymentProcessed) {
-    return (
-      <div className="min-h-screen bg-slate-50 dark:bg-slate-950 flex items-center justify-center p-4">
-        <div className="w-full max-w-md rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-8 shadow-sm text-center">
-          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-emerald-100 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 mb-5">
-            <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" />
-            </svg>
-          </div>
-          <h2 className="text-2xl font-bold text-slate-900 dark:text-white">Payment Successful</h2>
-          <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
-            {isCourse
-              ? "Your course enrollment is now active. You have full access to all course modules."
-              : "Your assessment access is now active for 30 days."}
+          <div className="w-9 h-9 border-4 border-[#082B59] border-t-transparent rounded-full animate-spin" />
+          <p className="text-sm font-medium text-slate-600 dark:text-slate-400">
+            Loading checkout details...
           </p>
-          <div className="mt-8">
-            <button
-              type="button"
-              onClick={() => navigate(isCourse ? `/course/${resolvedProductId}` : `/assessment/${resolvedProductId}`)}
-              className="w-full inline-flex items-center justify-center rounded-xl bg-indigo-600 hover:bg-indigo-700 px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-colors"
-            >
-              {isCourse ? "Start Course" : "Start Assessment"}
-            </button>
-          </div>
         </div>
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-slate-950 py-8 sm:py-14 px-4 sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-lg">
-        {/* Back Link */}
-        <div className="mb-6">
-          <button
-            type="button"
-            onClick={() => navigate(-1)}
-            disabled={loading}
-            className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-slate-500 hover:text-indigo-600 dark:text-slate-400 dark:hover:text-indigo-400 transition-colors disabled:opacity-50"
-          >
-            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-            </svg>
-            Back
-          </button>
-        </div>
+    <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 py-10 px-4 sm:px-6 lg:px-8">
+      <div className="max-w-xl mx-auto space-y-5">
+        <button
+          type="button"
+          onClick={() => navigate(-1)}
+          disabled={loading}
+          className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#082B59] dark:text-[#08B7B0] hover:underline disabled:opacity-50"
+        >
+          <ArrowLeft className="w-4 h-4" />
+          Back
+        </button>
 
-        {/* Payment Card */}
-        <div className="rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-sm">
-          {/* Card Header */}
-          <div className="border-b border-slate-100 dark:border-slate-800 pb-5">
-            <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
-              Payment Details
-            </h1>
-            <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-              Review your order to proceed with Modem Pay
-            </p>
+        <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
+          <div className="bg-[#082B59] text-white p-6 flex items-center justify-between gap-4">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-wider text-[#F5B82E]">
+                ESNEX Secure Checkout
+              </p>
+              <h1 className="text-2xl font-extrabold mt-0.5">Order Summary</h1>
+            </div>
+            <CreditCard className="w-8 h-8 text-[#08B7B0] shrink-0" />
           </div>
 
-          {loading ? (
-            /* Clear Payment Processing State */
-            <div className="py-12 flex flex-col items-center text-center space-y-4">
-              <div className="payment-processing-spinner"></div>
-              <div className="space-y-1">
-                <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-                  Generating payment link...
-                </h3>
-                <p className="text-sm text-slate-600 dark:text-slate-400 max-w-xs mx-auto">
-                  Connecting to secure Modem Pay gateway... Please do not close or refresh this window.
-                </p>
-              </div>
-            </div>
-          ) : checkoutUrl ? (
-            <div className="mt-6 space-y-6">
-              <div className="rounded-xl border border-emerald-200 bg-emerald-50 dark:border-emerald-800/60 dark:bg-emerald-950/40 p-4 text-center">
-                <div className="mx-auto mb-2 flex h-10 w-10 items-center justify-center rounded-full bg-emerald-100 text-emerald-600 dark:bg-emerald-900 dark:text-emerald-300">
-                  <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" />
-                  </svg>
+          <div className="p-6 sm:p-8">
+            {loading ? (
+              <div className="py-12 flex flex-col items-center text-center gap-4">
+                <div className="w-10 h-10 border-4 border-[#08B7B0] border-t-transparent rounded-full animate-spin" />
+                <div>
+                  <h2 className="text-lg font-bold text-[#082B59] dark:text-white">
+                    Generating Checkout Link...
+                  </h2>
+                  <p className="text-sm text-slate-500 mt-1">
+                    Connecting to Modem Pay. Please wait a moment.
+                  </p>
                 </div>
-                <h3 className="text-base font-semibold text-emerald-900 dark:text-emerald-200">
-                  Payment Link Ready
-                </h3>
-                <p className="mt-1 text-xs text-emerald-700 dark:text-emerald-400">
-                  Transaction {activePaymentId} generated for D{totalAmount.toLocaleString()}.
-                </p>
               </div>
+            ) : checkoutUrl ? (
+              <div className="space-y-5">
+                <div className="rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-800 p-4 flex items-center gap-3">
+                  <CheckCircle2 className="w-6 h-6 text-emerald-600 shrink-0" />
+                  <div>
+                    <p className="text-sm font-bold text-emerald-900 dark:text-emerald-200">
+                      Payment Link Ready
+                    </p>
+                    <p className="text-xs text-emerald-700 dark:text-emerald-300 tabular-nums">
+                      Reference {activePaymentId} · Total {formatDalasi(totalAmount)}
+                    </p>
+                  </div>
+                </div>
 
-              <div className="divide-y divide-slate-100 dark:divide-slate-800/80 rounded-xl bg-slate-50/70 dark:bg-slate-950/50 border border-slate-200/70 dark:border-slate-800/80 px-4 py-1 text-sm">
-                <div className="flex items-center justify-between py-3">
-                  <span className="font-medium text-slate-500 dark:text-slate-400">{itemTypeLabel}</span>
-                  <span className="font-semibold text-slate-900 dark:text-white text-right max-w-[200px] truncate">
-                    {productName}
-                  </span>
-                </div>
-                <div className="flex items-center justify-between py-3">
-                  <span className="font-medium text-slate-500 dark:text-slate-400">Total Amount</span>
-                  <span className="text-base font-bold text-slate-900 dark:text-white">
-                    D{totalAmount.toLocaleString()}
-                  </span>
-                </div>
-              </div>
-
-              <div className="space-y-4">
-                <p className="text-center text-xs text-slate-500 dark:text-slate-400">
-                  Please proceed to Modem Pay to review your order, select your payment method (Wave, QMoney, APS Wallet, AfriMoney), and confirm payment.
+                <p className="text-xs text-slate-600 dark:text-slate-400">
+                  Complete your payment via Modem Pay using Wave, QMoney, AfriMoney, APS Wallet, or Card.
                 </p>
 
                 <a
                   href={checkoutUrl}
-                  target="_top"
+                  target="_blank"
                   rel="noopener noreferrer"
-                  onClick={(e) => {
-                    try {
-                      if (window.top && window.top !== window) {
-                        window.top.location.href = checkoutUrl;
-                      } else {
-                        window.location.href = checkoutUrl;
-                      }
-                    } catch (err) {
-                      // Handled by standard anchor href
-                    }
-                  }}
-                  className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 px-6 py-3.5 text-base font-semibold text-white shadow-sm transition-colors text-center cursor-pointer"
+                  className="btn-teal w-full py-3.5 text-sm"
                 >
-                  <span>Proceed to Modem Pay Checkout</span>
-                  <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                  </svg>
+                  Open Modem Pay Checkout
+                  <ExternalLink className="w-4 h-4" />
                 </a>
+
+                {activePaymentId && (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      navigate(`/payment/return?paymentId=${encodeURIComponent(activePaymentId)}`)
+                    }
+                    className="btn-outline w-full py-3 text-sm"
+                  >
+                    I&apos;ve Completed Payment — Verify Access
+                  </button>
+                )}
               </div>
-
-              <p className="text-center text-xs text-slate-400 dark:text-slate-500">
-                🔒 Transactions are encrypted and secured with Modem Pay
-              </p>
-            </div>
-          ) : (
-            <form onSubmit={handlePayment} className="mt-6 space-y-6">
-              {/* Order Information Breakdown */}
-              <div className="divide-y divide-slate-100 dark:divide-slate-800/80 rounded-xl bg-slate-50/70 dark:bg-slate-950/50 border border-slate-200/70 dark:border-slate-800/80 px-4 py-1 text-sm">
-                <div className="flex items-center justify-between py-3.5">
-                  <span className="font-medium text-slate-500 dark:text-slate-400">{itemTypeLabel}</span>
-                  <span className="font-semibold text-slate-900 dark:text-white text-right max-w-[200px] sm:max-w-[250px] truncate">
-                    {productName}
-                  </span>
+            ) : (
+              <form onSubmit={handlePayment} className="space-y-6">
+                <div className="rounded-xl bg-[#F4F7FB] dark:bg-slate-800 border border-slate-200 dark:border-slate-700 divide-y divide-slate-200 dark:divide-slate-700 px-4 text-sm">
+                  <div className="py-3 flex justify-between gap-4">
+                    <span className="text-slate-500">{itemTypeLabel}</span>
+                    <span className="font-bold text-[#082B59] dark:text-white text-right">
+                      {productName}
+                    </span>
+                  </div>
+                  <div className="py-3 flex justify-between gap-4">
+                    <span className="text-slate-500">Access Period</span>
+                    <span className="font-semibold text-[#082B59] dark:text-white">
+                      {accessDurationLabel}
+                    </span>
+                  </div>
+                  <div className="py-3 flex justify-between gap-4">
+                    <span className="text-slate-500">Currency</span>
+                    <span className="font-semibold text-[#082B59] dark:text-white">
+                      {normalizedCurrency} (Gambian Dalasi)
+                    </span>
+                  </div>
+                  {transactionFee > 0 && (
+                    <div className="py-3 flex justify-between gap-4">
+                      <span className="text-slate-500">Processing Fee</span>
+                      <span className="font-medium tabular-nums">{formatDalasi(transactionFee)} {normalizedCurrency}</span>
+                    </div>
+                  )}
+                  <div className="py-3.5 flex justify-between gap-4">
+                    <span className="font-bold text-[#082B59] dark:text-white">Total Amount</span>
+                    <span className="text-lg font-extrabold text-[#082B59] dark:text-[#08B7B0] tabular-nums">
+                      {formatDalasi(totalAmount)} {normalizedCurrency}
+                    </span>
+                  </div>
                 </div>
 
-                <div className="flex items-center justify-between py-3.5">
-                  <span className="font-medium text-slate-500 dark:text-slate-400">Amount</span>
-                  <span className="text-base font-bold text-slate-900 dark:text-white">
-                    D{totalAmount.toLocaleString()}
-                  </span>
+                <div className="space-y-4">
+                  <div>
+                    <label htmlFor="pay-name" className="block text-sm font-semibold mb-1.5">
+                      Full Name
+                    </label>
+                    <input
+                      id="pay-name"
+                      name="fullName"
+                      type="text"
+                      required
+                      value={formData.fullName}
+                      onChange={handleInputChange}
+                      placeholder="Enter your full name"
+                      className="input-field"
+                    />
+                  </div>
+                  <div>
+                    <label htmlFor="pay-email" className="block text-sm font-semibold mb-1.5">
+                      Receipt Email Address
+                    </label>
+                    <input
+                      id="pay-email"
+                      name="email"
+                      type="email"
+                      required
+                      value={formData.email}
+                      onChange={handleInputChange}
+                      placeholder="name@example.com"
+                      className="input-field"
+                    />
+                  </div>
                 </div>
 
-                <div className="flex items-center justify-between py-3.5">
-                  <span className="font-medium text-slate-500 dark:text-slate-400">Access Period</span>
-                  <span className="font-semibold text-slate-900 dark:text-white">
-                    {accessDurationLabel}
-                  </span>
-                </div>
-
-                <div className="flex items-center justify-between py-3.5">
-                  <span className="font-medium text-slate-500 dark:text-slate-400">Payment Method</span>
-                  <span className="inline-flex items-center gap-1.5 font-semibold text-indigo-600 dark:text-indigo-400">
-                    <span className="h-2 w-2 rounded-full bg-indigo-600 dark:bg-indigo-400"></span>
-                    Modem Pay
-                  </span>
-                </div>
-              </div>
-
-              {/* Payer Information Fields */}
-              <div className="space-y-4 pt-1">
-                <div>
-                  <label htmlFor="fullName" className="block text-xs font-semibold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1.5">
-                    Full Name
+                <div className="rounded-xl bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 p-3.5 space-y-2.5 text-xs text-amber-900 dark:text-amber-200">
+                  <p className="font-semibold">
+                    Real Payment Confirmation ({formatDalasi(totalAmount)} {normalizedCurrency})
+                  </p>
+                  <p className="text-amber-800 dark:text-amber-300">
+                    Clicking continue creates a Modem Pay checkout for a real payment in Gambian Dalasi ({normalizedCurrency}). Access activates only after Modem Pay confirms the completed transaction.
+                  </p>
+                  <label className="flex items-start gap-2.5 cursor-pointer select-none pt-0.5">
+                    <input
+                      type="checkbox"
+                      checked={confirmedPayment}
+                      onChange={(e) => setConfirmedPayment(e.target.checked)}
+                      className="mt-0.5 h-4 w-4 rounded border-amber-400 text-[#082B59] focus:ring-[#08B7B0]"
+                    />
+                    <span className="font-medium text-[#082B59] dark:text-white">
+                      I confirm the amount of {formatDalasi(totalAmount)} {normalizedCurrency} and authorize opening Modem Pay checkout.
+                    </span>
                   </label>
-                  <input
-                    id="fullName"
-                    name="fullName"
-                    type="text"
-                    required
-                    value={formData.fullName}
-                    onChange={handleInputChange}
-                    placeholder="Enter your full name"
-                    className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 px-3.5 py-2.5 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:border-indigo-500 focus:outline-none focus:ring-1 focus:ring-indigo-500"
-                  />
                 </div>
 
-                <div>
-                  <label htmlFor="email" className="block text-xs font-semibold uppercase tracking-wider text-slate-700 dark:text-slate-300 mb-1.5">
-                    Email Address
-                  </label>
-                  <input
-                    id="email"
-                    name="email"
-                    type="email"
-                    required
-                    value={formData.email}
-                    onChange={handleInputChange}
-                    placeholder="your.email@example.com"
-                    className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 px-3.5 py-2.5 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:border-indigo-500 focus:outline-none focus:ring-1 focus:ring-indigo-500"
-                  />
-                </div>
-              </div>
+                {paymentError && (
+                  <div
+                    role="alert"
+                    className="rounded-xl bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 px-4 py-3 text-sm text-red-700 dark:text-red-300"
+                  >
+                    {paymentError}
+                  </div>
+                )}
 
-              {/* Primary Action Button */}
-              <div className="pt-2">
                 <button
                   type="submit"
-                  disabled={loading}
-                  className="w-full inline-flex items-center justify-center rounded-xl bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 px-6 py-3.5 text-base font-semibold text-white shadow-sm transition-colors disabled:opacity-50"
+                  disabled={loading || !confirmedPayment}
+                  className="btn-teal w-full py-3.5 text-sm disabled:opacity-50 disabled:cursor-not-allowed"
                 >
-                  Continue to Payment
+                  Continue to Payment ({formatDalasi(totalAmount)} {normalizedCurrency})
+                  <ArrowRight className="w-4 h-4" />
                 </button>
-              </div>
 
-              {/* Security Note */}
-              <p className="text-center text-xs text-slate-400 dark:text-slate-500">
-                🔒 Transactions are encrypted and secured with Modem Pay
-              </p>
-            </form>
-          )}
+                <div className="flex items-center justify-center gap-2 text-xs text-slate-500">
+                  <ShieldCheck className="w-4 h-4 text-[#08B7B0]" />
+                  <span>Verified Wave, QMoney, AfriMoney &amp; Modem Pay Checkout</span>
+                </div>
+              </form>
+            )}
+          </div>
         </div>
       </div>
     </div>

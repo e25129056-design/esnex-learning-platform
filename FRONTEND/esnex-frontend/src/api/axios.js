@@ -50,13 +50,27 @@ API.interceptors.response.use(
     return response;
   },
   (error) => {
+    const status = error.response?.status;
     if (isDev) {
-      console.error("[API ERROR]", {
+      const isTransientNetworkError =
+        !status &&
+        (error.code === "ERR_NETWORK" ||
+          error.code === "ERR_CANCELED" ||
+          error.message === "Network Error" ||
+          axios.isCancel(error));
+      const logPayload = {
         method: error.config?.method,
         url: error.config?.url,
-        status: error.response?.status,
+        status,
         data: error.response?.data,
-      });
+      };
+      if (error.config?.suppressNetworkLog && isTransientNetworkError) {
+        console.debug("[API BACKGROUND POLL]", logPayload);
+      } else if (!status || status >= 500) {
+        console.error("[API ERROR]", logPayload);
+      } else {
+        console.debug("[API RESPONSE]", logPayload);
+      }
     }
     const url = error.config?.url || "";
     if (error?.response?.status === 401 && !url.includes("/auth/login")) {

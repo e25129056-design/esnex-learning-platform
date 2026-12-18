@@ -1,8 +1,83 @@
 const { getModel } = require("../config/adapter");
+const { verifyPaidCourseEnrollmentForUser, isCourseFree } = require("../middleware/accessMiddleware");
 
 const getQuiz = () => getModel("Quiz");
 const getAttempt = () => getModel("Attempt");
 const getEnrollment = () => getModel("Enrollment");
+const getCourse = () => getModel("Course");
+
+const getNormalizedUserId = (reqUser) => String(reqUser?.id || reqUser?._id || "");
+const getUserRole = (reqUser) => String(reqUser?.roleString || reqUser?.role || "").toLowerCase();
+const isQuizAdmin = (reqUser) => ["admin", "super-admin"].includes(getUserRole(reqUser));
+
+const sanitizeQuestionForStudent = (q) => {
+  const plain = q && typeof q.toObject === "function" ? q.toObject() : { ...(q || {}) };
+  delete plain.correctAnswer;
+  delete plain.sampleAnswer;
+  delete plain.correctFormat;
+  delete plain.markingFormat;
+  delete plain.modelAnswer;
+  delete plain.expectedAnswer;
+  delete plain.answer;
+  delete plain.explanation;
+  if (plain.question && typeof plain.question === "object") {
+    const nested = { ...plain.question };
+    delete nested.correctAnswer;
+    delete nested.sampleAnswer;
+    delete nested.correctFormat;
+    delete nested.markingFormat;
+    delete nested.modelAnswer;
+    delete nested.expectedAnswer;
+    delete nested.answer;
+    delete nested.explanation;
+    plain.question = nested;
+  }
+  return plain;
+};
+
+const sanitizeQuizForStudent = (quizDoc) => {
+  if (!quizDoc) return quizDoc;
+  const plain = quizDoc && typeof quizDoc.toObject === "function" ? quizDoc.toObject() : { ...quizDoc };
+  if (Array.isArray(plain.questions)) {
+    plain.questions = plain.questions.map(sanitizeQuestionForStudent);
+  }
+  return plain;
+};
+
+const verifyQuizAccess = async ({ reqUser, quiz }) => {
+  if (isQuizAdmin(reqUser)) {
+    return { allowed: true };
+  }
+  const userId = getNormalizedUserId(reqUser);
+  if (!userId) {
+    return { allowed: false, status: 401, message: "Unauthorized" };
+  }
+  if (quiz.status && quiz.status !== "published") {
+    return { allowed: false, status: 404, message: "Quiz not found" };
+  }
+  if (quiz.visibility === false) {
+    return { allowed: false, status: 404, message: "Quiz not found" };
+  }
+
+  const courseId = quiz.courseId?._id || quiz.courseId || quiz.course?._id || quiz.course;
+  if (courseId) {
+    const Course = getCourse();
+    const course = await Course.findById(courseId);
+    if (!course) {
+      return { allowed: false, status: 404, message: "Associated course not found" };
+    }
+    if (
+      getUserRole(reqUser) === "lecturer" &&
+      course.instructor?.userId &&
+      String(course.instructor.userId) === userId
+    ) {
+      return { allowed: true, course };
+    }
+    return verifyPaidCourseEnrollmentForUser({ userId, courseId, course });
+  }
+
+  return { allowed: false, status: 403, message: "Access denied for this quiz" };
+};
 
 /* =========================
    CREATE QUIZ (ADMIN)
@@ -82,28 +157,66 @@ exports.getAllQuizzes = async (req, res) => {
   try {
     const Quiz = getQuiz();
     const Enrollment = getEnrollment();
+    const Course = getCourse();
+    const userId = getNormalizedUserId(req.user);
 
-    // Get user's enrolled courses
-    const enrollments = await Enrollment.find({
-      student: req.user.id,
-      status: "active"
-    }).select('course');
-
-    const enrolledCourseIds = enrollments.map(enrollment => enrollment.course);
-
-    // Get quizzes only for enrolled courses
-    const quizzes = await Quiz.find({
-      courseId: { $in: enrolledCourseIds },
+    const quizzesQuery = {
       status: "published",
-      visibility: true
-    }).populate('courseId', 'title');
+      visibility: true,
+    };
+
+    const allQuizzes = await Quiz.find(quizzesQuery).populate("courseId", "title price isFree instructor");
+    const visibleQuizzes = [];
+
+    if (isQuizAdmin(req.user)) {
+      visibleQuizzes.push(...allQuizzes);
+    } else {
+      const enrollments = await Enrollment.find({ student: userId });
+      const activeCourseIds = new Set(
+        enrollments
+          .filter((e) => {
+            if (e.accessStatus === "revoked" || e.paymentStatus === "refunded") return false;
+            const exp = e.accessExpiresAt || e.validUntil;
+            if (exp && new Date() > new Date(exp)) return false;
+            return e.paymentStatus === "paid" || e.accessStatus === "active";
+          })
+          .map((e) => String(e.course || e.localCourseId || "")),
+      );
+
+      for (const quiz of allQuizzes) {
+        const courseObj = quiz.courseId && typeof quiz.courseId === "object" ? quiz.courseId : null;
+        const cId = String(courseObj?._id || quiz.courseId || quiz.course || "");
+        if (!cId) continue;
+
+        let course = courseObj && (courseObj.price !== undefined || courseObj.isFree !== undefined)
+          ? courseObj
+          : await Course.findById(cId);
+
+        if (isCourseFree(course)) {
+          visibleQuizzes.push(quiz);
+          continue;
+        }
+        if (
+          getUserRole(req.user) === "lecturer" &&
+          course?.instructor?.userId &&
+          String(course.instructor.userId) === userId
+        ) {
+          visibleQuizzes.push(quiz);
+          continue;
+        }
+        if (activeCourseIds.has(cId)) {
+          const access = await verifyPaidCourseEnrollmentForUser({ userId, courseId: cId, course });
+          if (access.allowed) visibleQuizzes.push(quiz);
+        }
+      }
+    }
 
     res.status(200).json({
       message: "Quizzes retrieved successfully",
-      quizzes: quizzes.map((quiz) => ({
+      quizzes: visibleQuizzes.map((quiz) => ({
         _id: quiz._id,
         title: quiz.title,
-        courseTitle: quiz.courseId?.title || '',
+        courseTitle: quiz.courseId?.title || "",
         duration: quiz.duration,
         totalMarks: quiz.totalMarks,
         description: quiz.description || "",
@@ -129,9 +242,19 @@ exports.getQuizById = async (req, res) => {
       return res.status(404).json({ message: "Quiz not found" });
     }
 
+    const access = await verifyQuizAccess({ reqUser: req.user, quiz });
+    if (!access.allowed) {
+      return res.status(access.status || 403).json({
+        message: access.message || "Access denied",
+        ...(access.requiresPayment ? { requiresPayment: true } : {}),
+      });
+    }
+
+    const safeQuiz = isQuizAdmin(req.user) ? quiz : sanitizeQuizForStudent(quiz);
+
     res.status(200).json({
       message: "Quiz retrieved successfully",
-      quiz,
+      quiz: safeQuiz,
     });
   } catch (err) {
     console.error("Get quiz error:", err);
@@ -146,27 +269,18 @@ exports.startQuiz = async (req, res) => {
   try {
     const Quiz = getQuiz();
     const Attempt = getAttempt();
-    const Enrollment = getEnrollment();
+    const userId = getNormalizedUserId(req.user);
 
     const quiz = await Quiz.findById(req.params.quizId);
-
     if (!quiz) {
       return res.status(404).json({ message: "Quiz not found" });
     }
 
-    const courseId = quiz.course?._id || quiz.course;
-    const enrollment = await Enrollment.findOne({
-      student: req.user.id,
-      course: courseId,
-    });
-
-    const now = new Date();
-    const hasFullAccess = enrollment?.accessType === "full";
-    const hasAssessmentAccess = enrollment?.accessType === "assessment" && enrollment.validUntil && new Date(enrollment.validUntil) > now;
-
-    if (!hasFullAccess && !hasAssessmentAccess) {
-      return res.status(403).json({
-        message: "You must enroll in the full course or have active D10 monthly assessment access to start this quiz",
+    const access = await verifyQuizAccess({ reqUser: req.user, quiz });
+    if (!access.allowed) {
+      return res.status(access.status || 403).json({
+        message: access.message || "Access denied",
+        ...(access.requiresPayment ? { requiresPayment: true } : {}),
       });
     }
 
@@ -174,18 +288,26 @@ exports.startQuiz = async (req, res) => {
     const allowedParts = quiz.allowedParts?.map((part) => part.toString().toUpperCase()) || ["A", "B"];
     const validatedPart = allowedParts.includes(selectedPart) ? selectedPart : "A";
 
+    const startedAt = new Date();
+    const durationMinutes = Number(quiz.duration) || 0;
+    const deadlineAt = durationMinutes > 0
+      ? new Date(startedAt.getTime() + durationMinutes * 60 * 1000)
+      : null;
+
     const attempt = await Attempt.create({
-      student: req.user.id,
+      student: userId,
       quiz: quiz._id,
       selectedPart: validatedPart,
-      startedAt: new Date(),
+      startedAt,
+      deadlineAt,
       status: "in-progress",
     });
 
     res.json({
       message: "Quiz started",
       attemptId: attempt._id,
-      quiz,
+      deadlineAt,
+      quiz: sanitizeQuizForStudent(quiz),
     });
   } catch (err) {
     console.error("Start quiz error:", err);
@@ -200,6 +322,7 @@ exports.submitQuiz = async (req, res) => {
   try {
     const Attempt = getAttempt();
     const Quiz = getQuiz();
+    const userId = getNormalizedUserId(req.user);
     const { answers = [] } = req.body;
 
     if (!Array.isArray(answers)) {
@@ -212,7 +335,7 @@ exports.submitQuiz = async (req, res) => {
       return res.status(404).json({ message: "Attempt not found" });
     }
 
-    if (attempt.student.toString() !== req.user.id) {
+    if (String(attempt.student) !== userId) {
       return res.status(403).json({ message: "Forbidden: this attempt does not belong to you" });
     }
 
@@ -220,10 +343,24 @@ exports.submitQuiz = async (req, res) => {
       return res.status(400).json({ message: "Attempt already submitted or timed out" });
     }
 
-    const quiz = typeof attempt.quiz === "object" ? attempt.quiz : await Quiz.findById(attempt.quiz);
+    const quiz = typeof attempt.quiz === "object" && attempt.quiz?.questions
+      ? attempt.quiz
+      : await Quiz.findById(attempt.quiz);
 
     if (!quiz || !quiz.questions?.length) {
       return res.status(400).json({ message: "Invalid quiz data" });
+    }
+
+    // Server-side timer enforcement (5s network grace window)
+    const durationMs = Number(quiz.duration || 0) * 60 * 1000;
+    const deadline = attempt.deadlineAt
+      ? new Date(attempt.deadlineAt)
+      : attempt.startedAt && durationMs > 0
+        ? new Date(new Date(attempt.startedAt).getTime() + durationMs)
+        : null;
+    if (deadline && Date.now() > deadline.getTime() + 5000) {
+      await Attempt.findByIdAndUpdate(req.params.attemptId, { status: "timeout" });
+      return res.status(410).json({ message: "Quiz time has expired" });
     }
 
     const selectedPart = attempt.selectedPart ? attempt.selectedPart.toString().toUpperCase() : null;
@@ -242,12 +379,14 @@ exports.submitQuiz = async (req, res) => {
 
       if (!q) return;
 
-      if (q.type === "mcq") {
-        if (ans && ans === q.correctAnswer) {
+      if (q.type === "mcq" || q.type === "objective") {
+        if (ans && String(ans).trim().toLowerCase() === String(q.correctAnswer || "").trim().toLowerCase()) {
           score++;
         }
-      } else if (q.type === "theory") {
+      } else if (q.type === "theory" || q.type === "practical") {
         const userAns = (ans || "").toString().trim();
+
+        if (!userAns) return;
 
         if (q.useAI) {
           const format = (q.markingFormat || "").toLowerCase();
@@ -259,13 +398,13 @@ exports.submitQuiz = async (req, res) => {
           const matches = requiredWords.filter((word) => answerText.includes(word));
           const scoreThreshold = Math.max(1, Math.ceil(requiredWords.length * 0.35));
 
-          if (userAns.length >= 20 && matches.length >= scoreThreshold) {
+          if (requiredWords.length > 0 && userAns.length >= 20 && matches.length >= scoreThreshold) {
             score++;
           }
         } else {
-          const correct = (q.sampleAnswer || "").toLowerCase();
+          const correct = (q.sampleAnswer || "").trim().toLowerCase();
 
-          if (correct && userAns.includes(correct)) {
+          if (correct && userAns.toLowerCase().includes(correct)) {
             score++;
           }
         }
@@ -285,6 +424,7 @@ exports.submitQuiz = async (req, res) => {
       answers,
       score,
       total,
+      percentage: Number(percentage.toFixed(2)),
       submittedAt: new Date(),
       status: "submitted",
     };
@@ -292,6 +432,7 @@ exports.submitQuiz = async (req, res) => {
     if (selectedPart === "A") submissionUpdate.objectiveCompleted = true;
     if (selectedPart === "B") submissionUpdate.theoryCompleted = true;
     if (selectedPart === "C") submissionUpdate.oralCompleted = true;
+    if (selectedPart === "D") submissionUpdate.practicalCompleted = true;
 
     await Attempt.findByIdAndUpdate(req.params.attemptId, submissionUpdate);
 
@@ -315,20 +456,24 @@ exports.getMyResults = async (req, res) => {
   try {
     const Attempt = getAttempt();
     const Quiz = getQuiz();
+    const userId = getNormalizedUserId(req.user);
 
-    let results = await Attempt.find({ student: req.user.id });
+    let results = await Attempt.find({ student: userId });
     if (!Array.isArray(results)) {
       results = [results];
     }
 
     results = await Promise.all(
       results.map(async (result) => {
-        const item = result.toObject ? result.toObject() : result;
+        const item = result.toObject ? result.toObject() : { ...result };
         if (item.quiz && typeof item.quiz === "string") {
           item.quiz = await Quiz.findById(item.quiz);
         }
-        item.answeredCount = Array.isArray(item.answers) 
-          ? item.answers.filter(a => a !== undefined && a !== null && a !== "").length 
+        if (item.quiz && item.status === "in-progress" && !isQuizAdmin(req.user)) {
+          item.quiz = sanitizeQuizForStudent(item.quiz);
+        }
+        item.answeredCount = Array.isArray(item.answers)
+          ? item.answers.filter((a) => a !== undefined && a !== null && a !== "").length
           : 0;
         return item;
       })
@@ -350,6 +495,7 @@ exports.getAttemptDetails = async (req, res) => {
   try {
     const Attempt = getAttempt();
     const Quiz = getQuiz();
+    const userId = getNormalizedUserId(req.user);
 
     const attempt = await Attempt.findById(req.params.id);
 
@@ -357,13 +503,16 @@ exports.getAttemptDetails = async (req, res) => {
       return res.status(404).json({ message: "Attempt not found" });
     }
 
-    const safeAttempt = attempt.toObject ? attempt.toObject() : attempt;
-    if (req.user.role !== "admin" && safeAttempt.student?.toString() !== req.user.id) {
+    const safeAttempt = attempt.toObject ? attempt.toObject() : { ...attempt };
+    if (!isQuizAdmin(req.user) && String(safeAttempt.student) !== userId) {
       return res.status(403).json({ message: "Forbidden: you may only view your own attempt" });
     }
 
     if (safeAttempt.quiz && typeof safeAttempt.quiz === "string") {
       safeAttempt.quiz = await Quiz.findById(safeAttempt.quiz);
+    }
+    if (safeAttempt.quiz && safeAttempt.status === "in-progress" && !isQuizAdmin(req.user)) {
+      safeAttempt.quiz = sanitizeQuizForStudent(safeAttempt.quiz);
     }
 
     res.json(safeAttempt);
@@ -428,7 +577,6 @@ exports.createCourseSectionQuiz = async (req, res) => {
     const Quiz = getQuiz();
     const { courseId, sectionId, ...quizData } = req.body;
 
-    // Validate required fields
     if (!courseId || !sectionId) {
       return res.status(400).json({ message: "Course ID and Section ID are required" });
     }
@@ -436,9 +584,9 @@ exports.createCourseSectionQuiz = async (req, res) => {
     const quiz = await Quiz.create({
       ...quizData,
       courseId,
-      courseSectionId: sectionId, // Store section ID as string
+      courseSectionId: sectionId,
       quizType: "section",
-      createdBy: req.user.id,
+      createdBy: getNormalizedUserId(req.user),
     });
 
     res.status(201).json({
@@ -459,16 +607,26 @@ exports.getCourseSectionQuizzes = async (req, res) => {
     const Quiz = getQuiz();
     const { courseId, sectionId } = req.params;
 
-    let query = { courseId, quizType: "section" };
+    const query = { courseId, quizType: "section" };
     if (sectionId) {
       query.courseSectionId = sectionId;
     }
 
-    const quizzes = await Quiz.find(query).populate('courseId', 'title');
+    const quizzes = await Quiz.find(query).populate("courseId", "title instructor");
+    const privileged = isQuizAdmin(req.user) || (
+      getUserRole(req.user) === "lecturer" &&
+      quizzes.some((q) => String(q.courseId?.instructor?.userId || "") === getNormalizedUserId(req.user))
+    );
+
+    const visibleQuizzes = privileged
+      ? quizzes
+      : quizzes
+          .filter((q) => (!q.status || q.status === "published") && q.visibility !== false)
+          .map(sanitizeQuizForStudent);
 
     res.status(200).json({
       message: "Section quizzes retrieved successfully",
-      quizzes,
+      quizzes: visibleQuizzes,
     });
   } catch (err) {
     console.error("Get section quizzes error:", err);
@@ -483,54 +641,45 @@ exports.startCourseSectionQuiz = async (req, res) => {
   try {
     const Quiz = getQuiz();
     const Attempt = getAttempt();
-    const Enrollment = getEnrollment();
+    const userId = getNormalizedUserId(req.user);
 
     const quiz = await Quiz.findById(req.params.quizId);
-
     if (!quiz) {
       return res.status(404).json({ message: "Quiz not found" });
     }
 
-    // Check if user is enrolled in the course
-    const enrollment = await Enrollment.findOne({
-      student: req.user.id,
-      course: quiz.courseId,
-      status: "active"
-    });
-
-    if (!enrollment) {
-      return res.status(403).json({ message: "You must be enrolled in this course to take the quiz" });
-    }
-
-    const now = new Date();
-    const hasFullAccess = enrollment.accessType === "full";
-    const hasAssessmentAccess = enrollment.accessType === "assessment" && enrollment.validUntil && new Date(enrollment.validUntil) > now;
-
-    if (!hasFullAccess && !hasAssessmentAccess) {
-      return res.status(403).json({
-        message: "You need full course access or active assessment access to take this quiz",
+    const access = await verifyQuizAccess({ reqUser: req.user, quiz });
+    if (!access.allowed) {
+      return res.status(access.status || 403).json({
+        message: access.message || "You must enroll in this course to take the quiz",
+        ...(access.requiresPayment ? { requiresPayment: true } : {}),
       });
     }
-
-    // Check if section lessons are completed (this would need to be implemented based on progress tracking)
-    // For now, we'll allow the quiz to start if enrolled
 
     const selectedPart = (req.body.selectedPart || "A").toString().toUpperCase();
     const allowedParts = quiz.allowedParts?.map((part) => part.toString().toUpperCase()) || ["A", "B"];
     const validatedPart = allowedParts.includes(selectedPart) ? selectedPart : "A";
 
+    const startedAt = new Date();
+    const durationMinutes = Number(quiz.duration) || 0;
+    const deadlineAt = durationMinutes > 0
+      ? new Date(startedAt.getTime() + durationMinutes * 60 * 1000)
+      : null;
+
     const attempt = await Attempt.create({
-      student: req.user.id,
+      student: userId,
       quiz: quiz._id,
       selectedPart: validatedPart,
-      startedAt: new Date(),
+      startedAt,
+      deadlineAt,
       status: "in-progress",
     });
 
     res.json({
       message: "Section quiz started",
       attemptId: attempt._id,
-      quiz,
+      deadlineAt,
+      quiz: sanitizeQuizForStudent(quiz),
     });
   } catch (err) {
     console.error("Start section quiz error:", err);
@@ -555,7 +704,6 @@ exports.importQuizQuestions = async (req, res) => {
       return res.status(404).json({ message: "Quiz not found" });
     }
 
-    // Update quiz with imported questions
     quiz.questions = questions;
     await quiz.save();
 

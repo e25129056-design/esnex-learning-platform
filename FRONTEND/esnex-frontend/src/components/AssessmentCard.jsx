@@ -5,47 +5,8 @@ import {
   isFreeAssessment,
   isGlobalAssessment,
 } from "../utils/assessmentPricing";
-
-const subjectIcons = {
-  maths: "📐",
-  mathematics: "📐",
-  english: "📖",
-  ict: "💻",
-  "information & communication technology": "💻",
-  science: "🧪",
-  history: "📚",
-  geography: "🗺️",
-  physics: "⚛️",
-  chemistry: "🧬",
-  biology: "🔬",
-  programming: "🐍",
-  "web development": "🌐",
-  javascript: "🟨",
-  react: "⚛️",
-  python: "🐍",
-  java: "☕",
-  sql: "🗄️",
-  "c#": "C#",
-  typescript: "📘",
-  angular: "🔴",
-  html: "🔧",
-  css: "🎨",
-  git: "🔀",
-  default: "📝",
-};
-
-const getSubjectGradient = (subject) => {
-  const subjectLower = subject?.toLowerCase() || "";
-  if (subjectLower.includes("maths") || subjectLower.includes("math")) return "from-purple-600 to-blue-600";
-  if (subjectLower.includes("english")) return "from-blue-600 to-cyan-600";
-  if (subjectLower.includes("ict") || subjectLower.includes("technology")) return "from-indigo-600 to-blue-600";
-  if (subjectLower.includes("python")) return "from-yellow-600 to-blue-600";
-  if (subjectLower.includes("javascript")) return "from-yellow-500 to-orange-600";
-  if (subjectLower.includes("react")) return "from-cyan-500 to-blue-600";
-  if (subjectLower.includes("sql")) return "from-orange-600 to-red-600";
-  if (subjectLower.includes("java")) return "from-red-600 to-orange-600";
-  return "from-blue-600 to-purple-600";
-};
+import { getSubjectMeta, formatDalasi } from "../utils/subjectAssets";
+import { Clock, Layers, HelpCircle, ArrowRight, CheckCircle2 } from "lucide-react";
 
 const countQuestions = (assessment) => {
   if (!assessment?.parts || !Array.isArray(assessment.parts) || assessment.parts.length === 0) {
@@ -56,36 +17,46 @@ const countQuestions = (assessment) => {
     if (!part?.sections || !Array.isArray(part.sections)) {
       return partTotal;
     }
-    return partTotal + part.sections.reduce((sectionTotal, section) => sectionTotal + (Number(section.questionCount) || 0), 0);
+    return (
+      partTotal +
+      part.sections.reduce(
+        (sectionTotal, section) => sectionTotal + (Number(section.questionCount) || 0),
+        0
+      )
+    );
   }, 0);
 };
 
-export default function AssessmentCard({ assessment, onStatusChange, viewType = "grid", assessmentType = "quiz" }) {
+export default function AssessmentCard({
+  assessment,
+  viewType = "grid",
+  assessmentType = "quiz",
+}) {
   const navigate = useNavigate();
-  const [loading, setLoading] = useState(false);
-  const [completed, setCompleted] = useState(assessment.completed || false);
+  const [completed] = useState(assessment.completed || false);
 
   const isGlobal = assessmentType === "global" || isGlobalAssessment(assessment);
-  const pricedAssessment = isGlobal
-    ? { ...assessment, type: "global" }
-    : assessment;
+  const pricedAssessment = isGlobal ? { ...assessment, type: "global" } : assessment;
   const isFree = isFreeAssessment(pricedAssessment);
   const accessPrice = getAssessmentPrice(pricedAssessment);
   const enrolled = assessment.enrolled || assessment.isEnrolledAssessment || isFree;
   const isCompleted = completed;
-  const icon = subjectIcons[assessment.subject?.toLowerCase()] || subjectIcons.default;
-  const gradient = getSubjectGradient(assessment.subject);
-  const durationLabel = assessment.duration ? `${assessment.duration} mins` : "Duration unset";
+
+  const subjectMeta = getSubjectMeta(assessment.subject || assessment.title || assessment.name);
+  const SubjectIcon = subjectMeta.icon;
+  const durationLabel = assessment.duration ? `${assessment.duration} mins` : "Timed";
   const totalQuestions = useMemo(() => countQuestions(assessment), [assessment]);
-  const partsLabel = assessment.parts?.length ? `${assessment.parts.length} parts` : assessment.allowedParts?.length ? `${assessment.allowedParts.length} parts` : "Multiple parts";
-  const assessmentName = assessment.name || assessment.title || `${assessment.subject || "Subject"} Assessment`;
-  const description = assessment.description || `Get monthly access to ${assessment.subject || "selected"} assessments.`;
-  const levelClass = assessment.difficulty === "Advanced"
-    ? "assessment-difficulty-advanced"
-    : assessment.difficulty === "Intermediate"
-    ? "assessment-difficulty-intermediate"
-    : "assessment-difficulty-beginner";
-  const typeLabel = assessmentType === "global" || assessment.type === "global" ? "Global assessment" : assessment.type === "course" ? "Course assessment" : null;
+  const partsLabel = assessment.parts?.length
+    ? `${assessment.parts.length} parts`
+    : assessment.allowedParts?.length
+    ? `${assessment.allowedParts.length} parts`
+    : "Multiple parts";
+
+  const assessmentName =
+    assessment.name || assessment.title || `${assessment.subject || "Subject"} Assessment`;
+  const description =
+    assessment.description ||
+    `Practice ${assessment.subject || "subject"} questions with instant automated feedback.`;
 
   const actionLabel = isCompleted
     ? "Completed"
@@ -95,8 +66,13 @@ export default function AssessmentCard({ assessment, onStatusChange, viewType = 
     ? "Start Assessment"
     : "Enroll to Assessment";
 
-  const statusLabel = isCompleted ? `Completed — ${assessment.score ?? 0}%` : isFree ? "Free Access" : enrolled ? "Enrolled" : "";
-  const statusClass = isCompleted ? "completed" : enrolled ? "enrolled" : "";
+  const statusLabel = isCompleted
+    ? `Completed (${assessment.score ?? 0}%)`
+    : isFree
+    ? "Free Access"
+    : enrolled
+    ? "Enrolled"
+    : "";
 
   const handleStartAssessment = () => {
     if (assessment._id) {
@@ -105,7 +81,11 @@ export default function AssessmentCard({ assessment, onStatusChange, viewType = 
     }
     if (assessmentType === "global" || assessment.type === "global") {
       if (assessment?.subject) {
-        const slug = assessment.subject.toString().toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '');
+        const slug = assessment.subject
+          .toString()
+          .toLowerCase()
+          .replace(/\s+/g, "-")
+          .replace(/[^a-z0-9-]/g, "");
         navigate(`/assessment/subject/${slug}`);
       } else {
         navigate(`/assessment/${assessment._id}?type=global`);
@@ -130,38 +110,61 @@ export default function AssessmentCard({ assessment, onStatusChange, viewType = 
 
   if (viewType === "list") {
     return (
-      <div className="assessment-list-item">
-        <div className="assessment-list-main">
-          <div className="assessment-list-icon">{icon}</div>
-          <div className="assessment-list-content">
-            <div className="assessment-list-header">
-              <div>
-                <h3 className="assessment-list-title">{assessmentName}</h3>
-                <p className="assessment-list-description">{description}</p>
-                {typeLabel && <span className="assessment-card-tag assessment-list-tag">{typeLabel}</span>}
-              </div>
-              <span className={`assessment-badge ${levelClass}`}>{assessment.difficulty || "Beginner"}</span>
+      <div className="card p-5 flex flex-col md:flex-row md:items-center justify-between gap-4 hover:border-[#08B7B0]/50 transition-colors">
+        <div className="flex items-start gap-4">
+          <div
+            className="w-12 h-12 rounded-xl flex items-center justify-center text-white shrink-0"
+            style={{ background: subjectMeta.gradient }}
+          >
+            <SubjectIcon className="w-6 h-6" />
+          </div>
+          <div className="space-y-1">
+            <div className="flex flex-wrap items-center gap-2">
+              <h3 className="text-base font-bold text-[#082B59] dark:text-white">
+                {assessmentName}
+              </h3>
+              {statusLabel && (
+                <span className="text-xs font-semibold text-[#08B7B0]">{statusLabel}</span>
+              )}
             </div>
-            <div className="assessment-list-meta">
-              <span>{durationLabel}</span>
-              <span>{partsLabel}</span>
-              <span>{totalQuestions} questions</span>
+            <p className="text-xs text-slate-600 dark:text-slate-400 line-clamp-2">
+              {description}
+            </p>
+            <div className="flex flex-wrap items-center gap-4 text-xs text-slate-500 dark:text-slate-400 pt-1 tabular-nums">
+              <span className="inline-flex items-center gap-1">
+                <Clock className="w-3.5 h-3.5 text-[#08B7B0]" /> {durationLabel}
+              </span>
+              <span className="inline-flex items-center gap-1">
+                <Layers className="w-3.5 h-3.5 text-[#08B7B0]" /> {partsLabel}
+              </span>
+              <span className="inline-flex items-center gap-1">
+                <HelpCircle className="w-3.5 h-3.5 text-[#08B7B0]" /> {totalQuestions} questions
+              </span>
             </div>
           </div>
         </div>
 
-        <div className="assessment-list-actions">
-          {statusLabel && (
-            <div className={`assessment-status-pill ${statusClass}`}>
-              {statusLabel}
-            </div>
-          )}
+        <div className="flex items-center gap-4 shrink-0">
+          <div className="text-right tabular-nums">
+            <p className="text-[11px] text-slate-500 dark:text-slate-400">
+              {isGlobal ? "30-day access" : "Access fee"}
+            </p>
+            <p className="text-base font-extrabold text-[#082B59] dark:text-white">
+              {isFree ? "Free" : formatDalasi(accessPrice)}
+            </p>
+          </div>
           <button
             onClick={isCompleted ? undefined : enrolled ? handleStartAssessment : handleEnroll}
-            disabled={loading || isCompleted}
-            className={`assessment-card-button ${isCompleted ? "completed" : enrolled ? "start" : "enroll"} ${loading ? "loading" : ""}`}
+            disabled={isCompleted}
+            className={`${
+              isCompleted
+                ? "btn-outline opacity-60 cursor-not-allowed"
+                : enrolled
+                ? "btn-teal"
+                : "btn-primary"
+            } text-xs px-4 py-2.5`}
           >
-            {loading ? "Processing..." : actionLabel}
+            {actionLabel}
           </button>
         </div>
       </div>
@@ -169,60 +172,85 @@ export default function AssessmentCard({ assessment, onStatusChange, viewType = 
   }
 
   return (
-    <div className="assessment-card assessment-card-dark">
-      <div className="assessment-card-heading">
-        <div className="assessment-card-heading-left">
-          <div className={`assessment-card-icon bg-gradient-to-br ${gradient}`}>{icon}</div>
-          <div className="assessment-card-info">
-            <h3>{assessmentName}</h3>
-            <p>{description}</p>
+    <div className="card overflow-hidden flex flex-col h-full hover:shadow-md transition-all">
+      <div
+        className="h-24 p-5 flex items-center justify-between text-white"
+        style={{ background: subjectMeta.gradient }}
+      >
+        <div className="flex items-center gap-3">
+          <div className="w-11 h-11 rounded-xl bg-white/15 backdrop-blur-sm flex items-center justify-center">
+            <SubjectIcon className="w-6 h-6" />
+          </div>
+          <div>
+            <p className="text-[11px] font-semibold uppercase tracking-wider text-white/80">
+              {assessment.subject || assessment.category || "Assessment"}
+            </p>
+            <p className="text-xs font-medium text-white/90">
+              {assessment.difficulty || "Standard"}
+            </p>
           </div>
         </div>
-        <div className="assessment-card-heading-right">
-          {typeLabel && <span className="assessment-card-tag">{typeLabel}</span>}
-          <span className={`assessment-badge ${levelClass}`}>{assessment.difficulty || "Beginner"}</span>
-        </div>
-      </div>
-
-      <div className="assessment-card-details">
-        <div className="assessment-detail-row">
-          <span>Duration</span>
-          <strong>{durationLabel}</strong>
-        </div>
-        <div className="assessment-detail-row">
-          <span>Parts</span>
-          <strong>{partsLabel}</strong>
-        </div>
-        <div className="assessment-detail-row">
-          <span>Total Questions</span>
-          <strong>{totalQuestions}</strong>
-        </div>
-      </div>
-
-      <div className="assessment-card-price-row">
-        <span className="assessment-price-label">
-          {isGlobal ? "30-day access" : "Assessment access"}
-        </span>
-        <strong className="assessment-price">
-          {isFree ? "Free" : `D${accessPrice}`}
-        </strong>
-      </div>
-
-      {statusLabel && (
-        <div className="assessment-card-status">
-          <span className={`assessment-status ${statusClass}`}>
+        {statusLabel && (
+          <span className="inline-flex items-center gap-1 text-xs font-semibold bg-white/15 px-2.5 py-1 rounded">
+            <CheckCircle2 className="w-3.5 h-3.5" />
             {statusLabel}
           </span>
-        </div>
-      )}
+        )}
+      </div>
 
-      <button
-        onClick={isCompleted ? undefined : enrolled ? handleStartAssessment : handleEnroll}
-        disabled={loading || isCompleted}
-        className={`assessment-card-button ${isCompleted ? "completed" : enrolled ? "start" : "enroll"} ${loading ? "loading" : ""}`}
-      >
-        {loading ? "Processing..." : actionLabel}
-      </button>
+      <div className="p-5 flex-1 flex flex-col justify-between space-y-5">
+        <div className="space-y-2">
+          <h3 className="text-lg font-bold text-[#082B59] dark:text-white line-clamp-2">
+            {assessmentName}
+          </h3>
+          <p className="text-xs text-slate-600 dark:text-slate-400 line-clamp-2 leading-relaxed">
+            {description}
+          </p>
+        </div>
+
+        <div className="space-y-4">
+          <div className="grid grid-cols-3 gap-2 pt-3 border-t border-slate-100 dark:border-slate-800 text-xs tabular-nums">
+            <div>
+              <p className="text-slate-400 text-[11px]">Duration</p>
+              <p className="font-bold text-[#082B59] dark:text-slate-200">{durationLabel}</p>
+            </div>
+            <div>
+              <p className="text-slate-400 text-[11px]">Parts</p>
+              <p className="font-bold text-[#082B59] dark:text-slate-200">{partsLabel}</p>
+            </div>
+            <div>
+              <p className="text-slate-400 text-[11px]">Questions</p>
+              <p className="font-bold text-[#082B59] dark:text-slate-200">{totalQuestions}</p>
+            </div>
+          </div>
+
+          <div className="flex items-center justify-between pt-2 border-t border-slate-100 dark:border-slate-800">
+            <div className="tabular-nums">
+              <p className="text-[11px] text-slate-500 dark:text-slate-400">
+                {isGlobal ? "30-day access" : "Assessment access"}
+              </p>
+              <p className="text-lg font-extrabold text-[#082B59] dark:text-white">
+                {isFree ? "Free" : formatDalasi(accessPrice)}
+              </p>
+            </div>
+
+            <button
+              onClick={isCompleted ? undefined : enrolled ? handleStartAssessment : handleEnroll}
+              disabled={isCompleted}
+              className={`${
+                isCompleted
+                  ? "btn-outline opacity-60 cursor-not-allowed"
+                  : enrolled
+                  ? "btn-teal"
+                  : "btn-primary"
+              } text-xs px-4 py-2.5`}
+            >
+              {actionLabel}
+              {!isCompleted && <ArrowRight className="w-3.5 h-3.5" />}
+            </button>
+          </div>
+        </div>
+      </div>
     </div>
   );
 }

@@ -34,9 +34,25 @@ export default function ObjectiveRenderer({
         const options = getQuestionOptions(q);
         return (
           <div key={qid} className={`p-4 shadow rounded ${cardClass}`}>
-            <h3 className="font-bold mb-2">
-              {idx + 1}. {q.text || q.question || q.prompt}
+            {q.title && q.title !== (q.text || q.question || q.prompt) && (
+              <div className="text-xs font-bold text-[#08B7B0] mb-1">{q.title}</div>
+            )}
+            <h3 className="font-bold mb-2 whitespace-pre-line">
+              {idx + 1}. {q.text || q.question || q.prompt || "No question text available"}
             </h3>
+            {q.apparatus && (
+              <div className="p-3 mb-2 rounded bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800 text-xs">
+                <strong>Apparatus:</strong> {q.apparatus}
+              </div>
+            )}
+            {Array.isArray(q.procedure) && q.procedure.length > 0 && (
+              <div className="p-3 mb-2 rounded bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs space-y-1">
+                <strong>Procedure:</strong>
+                {q.procedure.map((step, sIdx) => (
+                  <div key={sIdx}>{step}</div>
+                ))}
+              </div>
+            )}
             <QuestionImages
               image={q.image}
               questionNumber={q.number || idx + 1}
@@ -55,8 +71,15 @@ export default function ObjectiveRenderer({
               ))}
               {options.length === 0 && (
                 <textarea
+                  rows={5}
                   className={textareaClass}
                   value={answers[qid] || ""}
+                  placeholder={
+                    q.answerPlaceholder ||
+                    (String(q.type || q.questionType || "").toLowerCase().includes("practical")
+                      ? "Record your observations, readings/table, calculations, graph slope, and precautions..."
+                      : "Write your theory answer clearly — include definitions, formulas, workings, and units...")
+                  }
                   onChange={(e) => onAnswerChange(qid, e.target.value)}
                 />
               )}

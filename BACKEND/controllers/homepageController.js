@@ -185,6 +185,9 @@ const getHomepage = async (req, res) => {
           badge: "ABOUT ESNex Learning",
           title: "Empowering Students. Transforming Education.",
           subtitle: "ESNex Learning is a modern online learning and assessment platform built to help students prepare for WAEC/WASSCE and other examinations.",
+          founderName: "Ebrima Sowe",
+          founderRole: "Founder & Director — ESNEX Learning",
+          founderImageUrl: "https://res.cloudinary.com/dl2uffxyl/image/upload/v1778113664/eboy_bkjhmd.png",
           primaryCtaText: "Explore Courses",
           primaryCtaLink: "/courses",
           secondaryCtaText: "Start Assessment",
@@ -216,14 +219,14 @@ const getHomepage = async (req, res) => {
         contact: {
           heroTitle: "We Would Love To Hear From You",
           heroSubtitle: "Have questions or need help? Reach out to us anytime, and our team will respond with fast, friendly support.",
-          email: "support@esnex.com",
+          email: "esnexhelpdesk@gmail.com",
           phone: "+220 123 4567",
           whatsapp: "+220 123 4567",
           location: "Brikama, West Coast Region\nThe Gambia",
           supportHours: "Monday – Saturday\n8:00 AM – 8:00 PM",
           mapQuery: "Brikama, The Gambia",
           cards: [
-            { title: "Email Us", detail: "support@esnex.com\ninfo@esnex.com", icon: "✉️", action: "mailto:support@esnex.com" },
+            { title: "Email Us", detail: "esnexhelpdesk@gmail.com", icon: "✉️", action: "mailto:esnexhelpdesk@gmail.com" },
             { title: "Call Us", detail: "+220 123 4567\n+220 987 6543", icon: "📞", action: "tel:+2201234567" },
             { title: "WhatsApp", detail: "+220 123 4567", icon: "💬", action: "https://wa.me/2201234567" },
             { title: "Our Location", detail: "Brikama, West Coast Region\nThe Gambia", icon: "📍" },
@@ -241,7 +244,7 @@ const getHomepage = async (req, res) => {
         },
         footer: {
           contactInfo: "Support Center",
-          email: "support@esnex.com",
+          email: "esnexhelpdesk@gmail.com",
           phone: "+232 76 123 456",
           address: "Freetown, Sierra Leone",
           social: { facebook: "", twitter: "", linkedin: "" },
@@ -258,6 +261,9 @@ const getHomepage = async (req, res) => {
         badge: "ABOUT ESNex Learning",
         title: "Empowering Students. Transforming Education.",
         subtitle: "ESNex Learning is a modern online learning and assessment platform built to help students prepare for WAEC/WASSCE and other examinations.",
+        founderName: "Ebrima Sowe",
+        founderRole: "Founder & Director — ESNEX Learning",
+        founderImageUrl: "https://res.cloudinary.com/dl2uffxyl/image/upload/v1778113664/eboy_bkjhmd.png",
         primaryCtaText: "Explore Courses",
         primaryCtaLink: "/courses",
         secondaryCtaText: "Start Assessment",
@@ -292,14 +298,14 @@ const getHomepage = async (req, res) => {
       homepage.contact = {
         heroTitle: "We Would Love To Hear From You",
         heroSubtitle: "Have questions or need help? Reach out to us anytime, and our team will respond with fast, friendly support.",
-        email: "support@esnex.com",
+        email: "esnexhelpdesk@gmail.com",
         phone: "+220 123 4567",
         whatsapp: "+220 123 4567",
         location: "Brikama, West Coast Region\nThe Gambia",
         supportHours: "Monday – Saturday\n8:00 AM – 8:00 PM",
         mapQuery: "Brikama, The Gambia",
         cards: [
-          { title: "Email Us", detail: "support@esnex.com\ninfo@esnex.com", icon: "✉️", action: "mailto:support@esnex.com" },
+          { title: "Email Us", detail: "esnexhelpdesk@gmail.com", icon: "✉️", action: "mailto:esnexhelpdesk@gmail.com" },
           { title: "Call Us", detail: "+220 123 4567\n+220 987 6543", icon: "📞", action: "tel:+2201234567" },
           { title: "WhatsApp", detail: "+220 123 4567", icon: "💬", action: "https://wa.me/2201234567" },
           { title: "Our Location", detail: "Brikama, West Coast Region\nThe Gambia", icon: "📍" },
@@ -318,6 +324,47 @@ const getHomepage = async (req, res) => {
     }
 
     let homepageData = typeof homepage.toObject === "function" ? homepage.toObject() : homepage;
+
+    const FOUNDER_DEFAULT_URL = "https://res.cloudinary.com/dl2uffxyl/image/upload/v1778113664/eboy_bkjhmd.png";
+    const LEGACY_EMAIL_RE = /\b(?:support|info|no-reply|noreply)@esnex(?:learning)?\.com\b/gi;
+    const upgradeLegacyEmailText = (val) => {
+      if (typeof val !== "string" || !LEGACY_EMAIL_RE.test(val)) return val;
+      const replaced = val.replace(LEGACY_EMAIL_RE, "esnexhelpdesk@gmail.com");
+      if (replaced.includes("\n")) {
+        return Array.from(new Set(replaced.split("\n").map((line) => line.trim()).filter(Boolean))).join("\n");
+      }
+      return replaced;
+    };
+
+    if (homepageData.footer && typeof homepageData.footer === "object") {
+      homepageData.footer = {
+        ...homepageData.footer,
+        email: upgradeLegacyEmailText(homepageData.footer.email || "esnexhelpdesk@gmail.com"),
+      };
+    }
+
+    if (homepageData.contact && typeof homepageData.contact === "object") {
+      homepageData.contact = {
+        ...homepageData.contact,
+        email: upgradeLegacyEmailText(homepageData.contact.email || "esnexhelpdesk@gmail.com"),
+        cards: Array.isArray(homepageData.contact.cards)
+          ? homepageData.contact.cards.map((card) => ({
+              ...card,
+              detail: upgradeLegacyEmailText(card?.detail),
+              action: upgradeLegacyEmailText(card?.action),
+            }))
+          : homepageData.contact.cards,
+      };
+    }
+
+    if (homepageData.about && typeof homepageData.about === "object") {
+      if (!homepageData.about.founderImageUrl) {
+        homepageData.about = {
+          ...homepageData.about,
+          founderImageUrl: FOUNDER_DEFAULT_URL,
+        };
+      }
+    }
 
     // Ensure hero and heroSlides[0] stay synchronized
     if (homepageData.hero && Array.isArray(homepageData.heroSlides) && homepageData.heroSlides.length > 0) {
@@ -408,22 +455,63 @@ const updateHomepage = async (req, res) => {
       imageMap[file.fieldname] = `/uploads/homepage/${file.filename}`;
     });
 
+    const uploadedHeroImage = imageMap.heroImage || "";
+    const uploadedSlide0Image = imageMap["heroSlideImage-0"] || "";
+    const incomingSlide0HasImage =
+      Array.isArray(homepagePayload?.heroSlides) &&
+      homepagePayload.heroSlides[0] &&
+      Object.prototype.hasOwnProperty.call(homepagePayload.heroSlides[0], "imageUrl");
+    const incomingHeroHasImage =
+      homepagePayload?.hero &&
+      Object.prototype.hasOwnProperty.call(homepagePayload.hero, "imageUrl");
+
     const mergedData = mergeHomepageData(existingData, homepagePayload || {});
     mergedData.hero = {
       ...(mergedData.hero || {}),
-      ...(imageMap.heroImage ? { imageUrl: imageMap.heroImage } : {}),
+      ...(uploadedHeroImage ? { imageUrl: uploadedHeroImage } : {}),
     };
+    if (imageMap.founderImage) {
+      mergedData.about = {
+        ...(mergedData.about || {}),
+        founderImageUrl: imageMap.founderImage,
+      };
+    }
 
     if (Array.isArray(mergedData.heroSlides)) {
       mergedData.heroSlides = mergedData.heroSlides.map((slide, index) => ({
         ...slide,
-        imageUrl: imageMap[`heroSlideImage-${index}`] || slide.imageUrl || "",
+        imageUrl: imageMap[`heroSlideImage-${index}`] ?? slide.imageUrl ?? "",
         videoUrl: slide.videoUrl || slide.video || "",
       }));
     }
 
-    // Keep hero and heroSlides[0] synchronized
+    // Determine canonical Slide 1 hero image (upload > newly edited Slide 1 imageUrl > newly edited hero.imageUrl)
+    let canonicalHeroImage = "";
+    if (uploadedSlide0Image || uploadedHeroImage) {
+      canonicalHeroImage = uploadedSlide0Image || uploadedHeroImage;
+    } else if (incomingSlide0HasImage) {
+      const incomingSlide0Url = String(homepagePayload.heroSlides[0].imageUrl || "").trim();
+      const existingSlide0Url = String(existingData.heroSlides?.[0]?.imageUrl || "").trim();
+      const incomingHeroUrl = incomingHeroHasImage
+        ? String(homepagePayload.hero.imageUrl || "").trim()
+        : "";
+      const existingHeroUrl = String(existingData.hero?.imageUrl || "").trim();
+
+      if (incomingSlide0Url !== existingSlide0Url || !incomingHeroHasImage || incomingHeroUrl === existingHeroUrl) {
+        canonicalHeroImage = incomingSlide0Url;
+      } else {
+        canonicalHeroImage = incomingHeroUrl;
+      }
+    } else if (incomingHeroHasImage) {
+      canonicalHeroImage = String(homepagePayload.hero.imageUrl || "").trim();
+    } else {
+      canonicalHeroImage =
+        mergedData.heroSlides?.[0]?.imageUrl || mergedData.hero?.imageUrl || "";
+    }
+
+    // Keep hero and heroSlides[0] symmetrically synchronized
     if (mergedData.hero) {
+      mergedData.hero.imageUrl = canonicalHeroImage;
       if (!Array.isArray(mergedData.heroSlides) || mergedData.heroSlides.length === 0) {
         mergedData.heroSlides = [{
           tagline: mergedData.hero.badge || "Professional exam preparation",
@@ -432,7 +520,7 @@ const updateHomepage = async (req, res) => {
           titleEnd: "",
           description: mergedData.hero.subtitle || "",
           buttonText: mergedData.hero.primaryCtaText || "Get Started Free",
-          imageUrl: mergedData.hero.imageUrl || "",
+          imageUrl: canonicalHeroImage,
           videoUrl: mergedData.hero.backgroundType === "video" ? mergedData.hero.backgroundUrl || "" : "",
           durationSeconds: 7,
         }];
@@ -440,7 +528,7 @@ const updateHomepage = async (req, res) => {
         if (mergedData.hero.title) mergedData.heroSlides[0].title = mergedData.hero.title;
         if (mergedData.hero.badge) mergedData.heroSlides[0].tagline = mergedData.hero.badge;
         if (mergedData.hero.subtitle) mergedData.heroSlides[0].description = mergedData.hero.subtitle;
-        if (mergedData.hero.imageUrl) mergedData.heroSlides[0].imageUrl = mergedData.hero.imageUrl;
+        mergedData.heroSlides[0].imageUrl = canonicalHeroImage;
       }
     }
 

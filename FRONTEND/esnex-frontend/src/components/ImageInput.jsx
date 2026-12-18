@@ -1,32 +1,47 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Upload, Link as LinkIcon, X } from "lucide-react";
+import { resolveMediaUrl } from "../utils/subjectAssets";
 
 export default function ImageInput({ label, value, onChange, onFileChange, placeholder = "Image URL" }) {
-  const [mode, setMode] = useState(value && value.startsWith("http") ? "url" : "upload");
-  const [preview, setPreview] = useState(value || "");
+  const [mode, setMode] = useState(value && String(value).startsWith("http") ? "url" : "upload");
+  const [preview, setPreview] = useState(value ? resolveMediaUrl(value, "") : "");
+  const [hasLocalFile, setHasLocalFile] = useState(false);
+
+  useEffect(() => {
+    if (!hasLocalFile) {
+      setPreview(value ? resolveMediaUrl(value, "") : "");
+    }
+    if (value && /^https?:\/\//i.test(String(value))) {
+      setMode("url");
+    }
+  }, [value, hasLocalFile]);
 
   const handleUrlChange = (e) => {
     const url = e.target.value;
-    setPreview(url);
+    setHasLocalFile(false);
+    setPreview(url ? resolveMediaUrl(url, "") : "");
     onChange(url);
+    if (onFileChange) onFileChange(null);
   };
 
   const handleLocalFileChange = (e) => {
     const file = e.target.files[0];
     if (file) {
+      setHasLocalFile(true);
       const reader = new FileReader();
       reader.onloadend = () => {
         setPreview(reader.result);
       };
       reader.readAsDataURL(file);
-      onFileChange(file);
+      if (onFileChange) onFileChange(file);
     }
   };
 
   const clear = () => {
+    setHasLocalFile(false);
     setPreview("");
     onChange("");
-    onFileChange(null);
+    if (onFileChange) onFileChange(null);
   };
 
   return (

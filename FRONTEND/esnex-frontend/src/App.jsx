@@ -31,6 +31,8 @@ const AdminPayments = lazy(() => import("./pages/admin/AdminPayments"));
 const AdminCertificates = lazy(() => import("./pages/admin/AdminCertificates"));
 const AdminRoles = lazy(() => import("./pages/admin/AdminRoles"));
 const AdminSectionQuizzes = lazy(() => import("./pages/admin/AdminSectionQuizzes"));
+const AdminAnalytics = lazy(() => import("./pages/AdminAnalytics"));
+const AdminAttempts = lazy(() => import("./pages/admin/AdminAttempts"));
 const UnifiedAssessment = lazy(() => import("./pages/UnifiedAssessment"));
 const OralSelection = lazy(() => import("./pages/OralSelection"));
 const OralWassce = lazy(() => import("./pages/OralWassce"));
@@ -96,9 +98,9 @@ function AppContent() {
       )}
       {showNavbar && <Navbar onUserClick={allowSidebar ? toggleSidebar : undefined} sidebarOpen={sidebarOpen} />}
       
-      <div className={`flex transition-all duration-300 ${allowSidebar ? 'student-portal-layout h-screen overflow-hidden' : 'min-h-screen'}`}>
+      <div className={`flex transition-all duration-300 print:block print:h-auto print:overflow-visible ${allowSidebar ? 'student-portal-layout h-screen overflow-hidden' : 'min-h-screen'}`}>
         {allowSidebar && <PremiumSidebar isOpen={sidebarOpen} onClose={() => setSidebarOpen(false)} />}
-        <main id="main-content" tabIndex={-1} className={`flex-1 transition-all duration-300 ${sidebarOpen ? "with-sidebar" : ""} ${allowSidebar ? 'h-screen overflow-y-auto' : ''}`}>
+        <main id="main-content" tabIndex={-1} className={`flex-1 transition-all duration-300 print:h-auto print:overflow-visible ${sidebarOpen ? "with-sidebar" : ""} ${allowSidebar ? 'h-screen overflow-y-auto' : ''}`}>
           <Suspense fallback={<div className="flex justify-center items-center min-h-screen"><div className="animate-spin rounded-full h-32 w-32 border-b-2 border-blue-600"></div></div>}>
             <Routes>
               {/* Routes here */}
@@ -109,6 +111,7 @@ function AppContent() {
           <Route path="/reset-password" element={<ResetPassword />} />
           <Route path="/courses" element={<Courses />} />
           <Route path="/course/:id" element={<CourseDetail />} />
+          <Route path="/courses/:id" element={<CourseDetail />} />
           <Route
             path="/payment/:productId"
             element={
@@ -304,6 +307,7 @@ function AppContent() {
             }
           >
             <Route index element={<AdminOverview />} />
+            <Route path="analytics" element={<AdminAnalytics />} />
             <Route path="homepage" element={<AdminHomepage />} />
             <Route path="users" element={<AdminUsers />} />
             <Route path="enroll" element={<AdminEnrollUser />} />
@@ -313,6 +317,7 @@ function AppContent() {
             <Route path="assessments" element={<AdminAssessments />} />
             <Route path="assessments/create" element={<AdminAssessmentBuilder />} />
             <Route path="assessments/edit/:id" element={<AdminAssessmentBuilder />} />
+            <Route path="attempts" element={<AdminAttempts />} />
             <Route path="notifications" element={<AdminNotifications />} />
             <Route path="payments" element={<AdminPayments />} />
             <Route path="certificates" element={<AdminCertificates />} />
@@ -324,8 +329,10 @@ function AppContent() {
         </Suspense>
       </main>
       </div>
-      <BackToTop />
-      <AiAssistant />
+      <div className="print:hidden">
+        <BackToTop />
+        <AiAssistant />
+      </div>
     </>
   );
 }

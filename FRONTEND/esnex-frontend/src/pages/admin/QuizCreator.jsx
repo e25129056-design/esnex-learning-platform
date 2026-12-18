@@ -1,4 +1,5 @@
 import { useState } from "react";
+import toast from "react-hot-toast";
 import API from "../../api/axios";
 
 export default function QuizCreator({ courseId, sectionId, quiz, onSave, onCancel }) {
@@ -21,7 +22,7 @@ export default function QuizCreator({ courseId, sectionId, quiz, onSave, onCance
     ...quiz,
   });
 
-  const [activeTab, setActiveTab] = useState("settings"); // settings, questions
+  const [activeTab, setActiveTab] = useState("settings");
   const [isSaving, setIsSaving] = useState(false);
 
   const updateField = (field, value) => {
@@ -65,8 +66,11 @@ export default function QuizCreator({ courseId, sectionId, quiz, onSave, onCance
   };
 
   const handleSave = async () => {
-    if (!formData.title) return alert("Quiz title is required");
-    
+    if (!formData.title.trim()) {
+      toast.error("Quiz title is required");
+      return;
+    }
+
     setIsSaving(true);
     try {
       let res;
@@ -79,29 +83,30 @@ export default function QuizCreator({ courseId, sectionId, quiz, onSave, onCance
           sectionId,
         });
       }
+      toast.success("Quiz saved");
       onSave(res.data.quiz);
     } catch (err) {
       console.error("Quiz save error:", err);
-      alert("Failed to save quiz");
+      toast.error(err.response?.data?.message || "Failed to save quiz");
     } finally {
       setIsSaving(false);
     }
   };
 
   return (
-    <div className="fixed inset-0 z-[200] flex items-center justify-center bg-foundation/95 backdrop-blur-3xl p-4 md:p-8">
-      <div className="w-full max-w-5xl h-full max-h-[85vh] bg-surface border border-border rounded-[40px] shadow-2xl flex flex-col overflow-hidden">
+    <div className="fixed inset-0 z-[200] flex items-center justify-center bg-slate-950/70 backdrop-blur-sm p-4 md:p-8">
+      <div className="w-full max-w-5xl h-full max-h-[85vh] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl shadow-2xl flex flex-col overflow-hidden">
         {/* Header */}
-        <div className="p-8 border-b border-border flex items-center justify-between bg-foundation/30">
+        <div className="p-6 sm:p-8 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between bg-[#F4F7FB] dark:bg-slate-800/50">
           <div>
-            <h3 className="text-xl font-black italic uppercase text-text-primary tracking-tightest">Quiz Engine Configuration</h3>
-            <p className="text-[10px] text-text-muted uppercase tracking-widest mt-1 italic">Building assessment node for section {sectionId}</p>
+            <h3 className="text-xl font-extrabold text-[#082B59] dark:text-white">Quiz Builder</h3>
+            <p className="text-xs text-slate-500 mt-1">Section ID: {sectionId}</p>
           </div>
-          <div className="flex items-center gap-4">
-             <button onClick={() => setActiveTab("settings")} className={`px-6 py-2 rounded-xl text-[10px] font-black uppercase tracking-widest transition-all ${activeTab === 'settings' ? 'bg-primary text-white' : 'text-text-muted hover:bg-foundation'}`}>Settings</button>
-             <button onClick={() => setActiveTab("questions")} className={`px-6 py-2 rounded-xl text-[10px] font-black uppercase tracking-widest transition-all ${activeTab === 'questions' ? 'bg-primary text-white' : 'text-text-muted hover:bg-foundation'}`}>Questions ({formData.questions.length})</button>
-             <div className="w-px h-6 bg-border mx-2"></div>
-             <button onClick={onCancel} className="w-10 h-10 rounded-xl bg-surface border border-border flex items-center justify-center text-text-muted hover:text-error transition-all">✕</button>
+          <div className="flex items-center gap-3">
+             <button type="button" onClick={() => setActiveTab("settings")} className={`px-4 py-2 rounded-xl text-xs font-bold transition-all ${activeTab === 'settings' ? 'bg-[#082B59] text-white' : 'text-slate-500 hover:bg-slate-200/60 dark:hover:bg-slate-700'}`}>Settings</button>
+             <button type="button" onClick={() => setActiveTab("questions")} className={`px-4 py-2 rounded-xl text-xs font-bold transition-all ${activeTab === 'questions' ? 'bg-[#082B59] text-white' : 'text-slate-500 hover:bg-slate-200/60 dark:hover:bg-slate-700'}`}>Questions ({formData.questions.length})</button>
+             <div className="w-px h-6 bg-slate-200 dark:bg-slate-700 mx-1"></div>
+             <button type="button" onClick={onCancel} className="w-9 h-9 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex items-center justify-center text-slate-500 hover:text-rose-600 transition-all">✕</button>
           </div>
         </div>
 

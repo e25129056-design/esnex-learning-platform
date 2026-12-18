@@ -27,10 +27,11 @@ const theoryMarkingConfigSchema = new mongoose.Schema({
       enabled: { type: Boolean, default: false },
       totalMarks: { type: Number, default: 50 },
       categories: {
-        Content: { type: Number, default: 20 },
+        Content: { type: Number, default: 15 },
         Organization: { type: Number, default: 10 },
         Expression: { type: Number, default: 10 },
         MechanicalAccuracy: { type: Number, default: 10 },
+        WordCount: { type: Number, default: 5 },
       },
       essayTypes: [{ type: String }], // letter, article, debate, story
       questionConfig: [questionMarkingConfigSchema],
@@ -103,6 +104,8 @@ const assessmentSchema = new mongoose.Schema(
     status: { type: String, enum: ["draft", "published", "archived"], default: "published" },
     duration: { type: Number, required: true },
     totalMarks: { type: Number, required: true },
+    passingScore: { type: Number, default: 50 },
+    isEligibilityExam: { type: Boolean, default: false },
     totalQuestions: { type: Number, default: 0 },
     parts: [partSchema],
     allowedParts: [{ type: String }],

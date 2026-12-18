@@ -249,8 +249,12 @@ exports.getRolePermissions = async (req, res) => {
  */
 exports.checkPermission = async (userId, permission) => {
   try {
-    const User = require("../models/user");
-    const user = await User.findById(userId).populate("role");
+    const User = getModel("User");
+    const userQuery = User.findById(userId);
+    const user =
+      userQuery && typeof userQuery.populate === "function"
+        ? await userQuery.populate("role")
+        : await userQuery;
 
     if (!user) return false;
 

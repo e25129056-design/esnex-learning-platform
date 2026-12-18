@@ -2,6 +2,16 @@ import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import API from "../api/axios";
 import { QRCodeSVG } from "qrcode.react";
+import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
+import {
+  CheckCircle2,
+  AlertTriangle,
+  BookOpen,
+  Calendar,
+  Award,
+  ArrowRight,
+} from "lucide-react";
 
 export default function VerifyCertificate() {
   const { certificateId } = useParams();
@@ -29,10 +39,15 @@ export default function VerifyCertificate() {
 
   if (loading) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-foundation text-text-primary">
-        <div className="flex flex-col items-center gap-4">
-          <div className="w-12 h-12 border-4 border-primary border-t-transparent rounded-full animate-spin"></div>
-          <p className="font-black uppercase tracking-widest text-xs italic">Verifying Authenticity...</p>
+      <div className="min-h-screen flex flex-col bg-[#F4F7FB] dark:bg-slate-950">
+        <Navbar />
+        <div className="flex-1 flex items-center justify-center">
+          <div className="flex flex-col items-center gap-3">
+            <div className="w-10 h-10 border-4 border-[#08B7B0] border-t-transparent rounded-full animate-spin" />
+            <p className="text-sm font-semibold text-slate-600 dark:text-slate-300">
+              Verifying credential authenticity...
+            </p>
+          </div>
         </div>
       </div>
     );
@@ -40,111 +55,202 @@ export default function VerifyCertificate() {
 
   if (error || !certificate) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-foundation px-4">
-        <div className="max-w-md w-full card p-10 text-center space-y-6 border-error/20">
-          <div className="w-20 h-20 bg-error/10 text-error rounded-full flex items-center justify-center text-4xl mx-auto">✕</div>
-          <h1 className="text-3xl font-black italic uppercase tracking-tightest">Invalid Node</h1>
-          <p className="text-text-secondary leading-relaxed font-medium">{error || "This certificate could not be verified in our global database."}</p>
-          <Link to="/" className="btn-primary w-full py-4 text-xs font-black uppercase tracking-widest">Back to Hub</Link>
+      <div className="min-h-screen flex flex-col bg-[#F4F7FB] dark:bg-slate-950">
+        <Navbar />
+        <div className="flex-1 flex items-center justify-center px-4 py-16">
+          <div className="max-w-md w-full card p-8 text-center space-y-5">
+            <div className="w-16 h-16 bg-red-50 dark:bg-red-900/20 text-red-600 rounded-full flex items-center justify-center mx-auto">
+              <AlertTriangle className="w-8 h-8" />
+            </div>
+            <h1 className="text-2xl font-bold text-[#082B59] dark:text-white">
+              Credential Not Found
+            </h1>
+            <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+              {error || "This certificate could not be verified in our official academic registry."}
+            </p>
+            <Link to="/" className="btn-primary w-full py-3">
+              Return Home
+            </Link>
+          </div>
         </div>
+        <Footer />
       </div>
     );
   }
 
   const isRevoked = certificate.status === "Revoked";
+  const issuedFormatted = new Date(certificate.issuedDate).toLocaleDateString(
+    "en-US",
+    { month: "long", day: "numeric", year: "numeric" }
+  );
 
   return (
-    <div className="min-h-screen bg-foundation py-20 px-4">
-      <div className="max-w-4xl mx-auto space-y-12">
-        {/* Verification Status Banner */}
-        <div className={`card p-8 flex flex-col md:flex-row items-center justify-between gap-6 border-l-8 ${isRevoked ? 'border-error bg-error/5' : 'border-success bg-success/5'}`}>
-          <div className="flex items-center gap-6 text-center md:text-left">
-            <div className={`w-16 h-16 rounded-2xl flex items-center justify-center text-3xl shadow-xl ${isRevoked ? 'bg-error text-white shadow-error/20' : 'bg-success text-white shadow-success/20'}`}>
-              {isRevoked ? '⚠' : '✓'}
+    <div className="min-h-screen flex flex-col bg-[#F4F7FB] dark:bg-slate-950">
+      <Navbar />
+
+      <main className="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
+        {/* Status Banner */}
+        <div
+          className={`card p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 border ${
+            isRevoked
+              ? "border-red-200 dark:border-red-900/40 bg-red-50/70 dark:bg-red-950/20"
+              : "border-emerald-200 dark:border-emerald-900/40 bg-emerald-50/70 dark:bg-emerald-950/20"
+          }`}
+        >
+          <div className="flex items-center gap-4 text-center sm:text-left">
+            <div
+              className={`w-14 h-14 rounded-2xl flex items-center justify-center text-white shrink-0 ${
+                isRevoked ? "bg-red-600" : "bg-emerald-600"
+              }`}
+            >
+              {isRevoked ? (
+                <AlertTriangle className="w-7 h-7" />
+              ) : (
+                <CheckCircle2 className="w-7 h-7" />
+              )}
             </div>
             <div>
-              <h2 className={`text-2xl font-black italic uppercase tracking-tightest ${isRevoked ? 'text-error' : 'text-success'}`}>
-                {isRevoked ? 'Certificate Revoked' : 'Authenticity Verified'}
-              </h2>
-              <p className="text-[10px] font-black text-text-muted uppercase tracking-widest mt-1 italic">
-                ESNex Node Integrity: {certificate.certificateId}
+              <h1
+                className={`text-xl sm:text-2xl font-bold ${
+                  isRevoked
+                    ? "text-red-700 dark:text-red-400"
+                    : "text-emerald-800 dark:text-emerald-400"
+                }`}
+              >
+                {isRevoked ? "Certificate Revoked" : "Authenticity Verified"}
+              </h1>
+              <p className="text-xs font-mono text-slate-600 dark:text-slate-300 mt-1 tabular-nums">
+                Credential ID: {certificate.certificateId}
               </p>
             </div>
           </div>
-          <div className="text-center md:text-right">
-            <p className="text-[10px] font-black text-text-muted uppercase tracking-widest mb-1 italic">Verified On</p>
-            <p className="font-black text-sm uppercase">{new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}</p>
+
+          <div className="text-center sm:text-right">
+            <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
+              Verified On
+            </p>
+            <p className="text-sm font-bold text-[#082B59] dark:text-white">
+              {new Date().toLocaleDateString("en-US", {
+                month: "long",
+                day: "numeric",
+                year: "numeric",
+              })}
+            </p>
           </div>
         </div>
 
-        {/* Certificate Details */}
-        <div className="grid md:grid-cols-[1fr,300px] gap-12">
-          <div className="space-y-8">
-            <div className="card p-10 space-y-10">
-              <div className="border-b border-border pb-8 flex items-center justify-between">
-                <div className="flex items-center gap-4">
-                   <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-white font-black italic">E</div>
-                   <h1 className="text-xl font-black italic uppercase text-primary tracking-tightest">ESNex Learning</h1>
+        {/* Details Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-[1fr_300px] gap-8">
+          <div className="card p-8 space-y-8">
+            <div className="border-b border-slate-200 dark:border-slate-800 pb-6 flex items-center justify-between gap-4">
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-xl bg-[#082B59] flex items-center justify-center text-[#F5B82E] font-bold">
+                  <Award className="w-5 h-5" />
                 </div>
-                <span className="px-4 py-2 bg-foundation border border-border rounded-lg text-[9px] font-black uppercase tracking-widest text-text-muted">Official Credential</span>
-              </div>
-
-              <div className="grid grid-cols-2 gap-10">
-                <div className="space-y-2">
-                  <p className="text-[10px] font-black text-text-muted uppercase tracking-widest italic">Credential Recipient</p>
-                  <p className="text-2xl font-black italic uppercase tracking-tightest text-text-primary">{certificate.studentName}</p>
-                </div>
-                <div className="space-y-2">
-                  <p className="text-[10px] font-black text-text-muted uppercase tracking-widest italic">Issue Date</p>
-                  <p className="text-xl font-bold text-text-primary">{new Date(certificate.issuedDate).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}</p>
+                <div>
+                  <h2 className="text-lg font-bold text-[#082B59] dark:text-white">
+                    ESNEX Learning
+                  </h2>
+                  <p className="text-xs text-slate-500 dark:text-slate-400">
+                    Official Academic Credential
+                  </p>
                 </div>
               </div>
-
-              <div className="space-y-4 pt-4 border-t border-border">
-                <p className="text-[10px] font-black text-text-muted uppercase tracking-widest italic">Subject / Course</p>
-                <div className="p-8 rounded-3xl bg-foundation border border-border flex items-center gap-8 group">
-                   <div className="w-16 h-16 rounded-2xl bg-surface border border-border flex items-center justify-center text-3xl group-hover:scale-110 transition-transform">📚</div>
-                   <div>
-                      <p className="text-2xl font-black italic uppercase tracking-tightest text-text-primary">{certificate.courseName}</p>
-                      <p className="text-[10px] font-black text-text-muted uppercase tracking-widest mt-1">Verified Completion Record</p>
-                   </div>
-                </div>
-              </div>
-
-              <div className="pt-6 flex flex-wrap gap-4 items-center justify-between">
-                 <div>
-                    <p className="text-[10px] font-black text-text-muted uppercase tracking-widest mb-1 italic">Issued By</p>
-                    <p className="font-black text-sm uppercase italic">{certificate.issuedByName || "ESNex Administration"}</p>
-                 </div>
-                 <div className="flex gap-2">
-                    <div className="w-12 h-1 px-1 bg-primary/20 rounded-full"></div>
-                    <div className="w-8 h-1 px-1 bg-secondary/20 rounded-full"></div>
-                    <div className="w-4 h-1 px-1 bg-warning/20 rounded-full"></div>
-                 </div>
-              </div>
+              <span className="text-xs font-semibold px-3 py-1.5 rounded-lg bg-[#F4F7FB] dark:bg-slate-800 text-[#082B59] dark:text-slate-200 border border-slate-200 dark:border-slate-700">
+                {certificate.status || "Valid"}
+              </span>
             </div>
-          </div>
 
-          <div className="space-y-8">
-            <div className="card p-8 text-center space-y-6">
-              <div className="p-4 bg-foundation border border-border rounded-2xl inline-block mx-auto shadow-inner">
-                <QRCodeSVG value={`${window.location.origin}/verify-certificate/${certificate.certificateId}`} size={160} />
+            <div className="grid sm:grid-cols-2 gap-6">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">
+                  Recipient
+                </p>
+                <p className="text-xl font-bold text-[#082B59] dark:text-white">
+                  {certificate.studentName}
+                </p>
               </div>
               <div>
-                <p className="text-[10px] font-black text-text-muted uppercase tracking-widest mb-2 italic">Node Signature</p>
-                <p className="font-mono text-xs font-bold break-all bg-surface p-3 rounded-lg border border-border">{certificate.certificateId}</p>
+                <p className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">
+                  Issue Date
+                </p>
+                <p className="text-base font-semibold text-[#082B59] dark:text-slate-100 flex items-center gap-2">
+                  <Calendar className="w-4 h-4 text-[#08B7B0]" />
+                  {issuedFormatted}
+                </p>
               </div>
-              <p className="text-[10px] font-black text-text-muted uppercase leading-relaxed">Scan with any standard protocol to trigger decentralized verification flow.</p>
             </div>
 
-            <div className="card p-8 bg-primary text-white text-center space-y-4 shadow-xl shadow-primary/20">
-               <h3 className="font-black italic uppercase tracking-widest text-xs">Want your own?</h3>
-               <p className="text-[10px] font-bold opacity-80 leading-relaxed uppercase">Join ESNex Learning today and start earning globally recognized certifications.</p>
-               <Link to="/register" className="btn bg-white text-primary w-full py-4 text-[10px] font-black uppercase tracking-widest hover:scale-105 transition-transform">Start Learning</Link>
+            <div className="pt-4 border-t border-slate-200 dark:border-slate-800">
+              <p className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">
+                Subject / Course Completed
+              </p>
+              <div className="p-5 rounded-xl bg-[#F4F7FB] dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 flex items-center gap-4">
+                <div className="w-12 h-12 rounded-xl bg-[#082B59] text-white flex items-center justify-center shrink-0">
+                  <BookOpen className="w-6 h-6" />
+                </div>
+                <div>
+                  <p className="text-lg font-bold text-[#082B59] dark:text-white">
+                    {certificate.courseName}
+                  </p>
+                  <p className="text-xs text-slate-500 dark:text-slate-400">
+                    Verified Completion Record
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="pt-2 flex items-center justify-between text-sm">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                  Issued By
+                </p>
+                <p className="font-bold text-[#082B59] dark:text-white mt-0.5">
+                  {certificate.issuedByName || "ESNEX Academic Administration"}
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="space-y-6">
+            <div className="card p-6 text-center space-y-4">
+              <div className="p-3 bg-white border border-slate-200 rounded-xl inline-block mx-auto">
+                <QRCodeSVG
+                  value={`${window.location.origin}/verify-certificate/${certificate.certificateId}`}
+                  size={152}
+                  fgColor="#082B59"
+                />
+              </div>
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">
+                  Certificate ID
+                </p>
+                <p className="font-mono text-xs font-bold break-all bg-[#F4F7FB] dark:bg-slate-800 p-2.5 rounded-lg border border-slate-200 dark:border-slate-700 text-[#082B59] dark:text-white tabular-nums">
+                  {certificate.certificateId}
+                </p>
+              </div>
+              <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+                Scan this QR code with any camera or reader to verify this credential online.
+              </p>
+            </div>
+
+            <div className="card p-6 bg-[#082B59] text-white text-center space-y-4 border-0">
+              <h3 className="font-bold text-base">Start Learning With ESNEX</h3>
+              <p className="text-xs text-slate-200 leading-relaxed">
+                Explore WASSCE preparation courses and earn verified certificates.
+              </p>
+              <Link
+                to="/courses"
+                className="btn-teal w-full py-2.5 text-xs justify-center"
+              >
+                Explore Courses <ArrowRight className="w-4 h-4" />
+              </Link>
             </div>
           </div>
         </div>
-      </div>
+      </main>
+
+      <Footer />
     </div>
   );
 }

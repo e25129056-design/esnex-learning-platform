@@ -107,8 +107,11 @@ const access = async (studentId, assessmentId) => {
 
 (async () => {
   let res;
-  assert.equal(getAssessmentPrice({ type: "global", price: 0, isFree: true }), 10);
-  assert.equal(isFreeAssessment({ type: "global", price: 0, isFree: true }), false);
+  assert.equal(getAssessmentPrice({ type: "global" }), 10);
+  assert.equal(getAssessmentPrice({ type: "global", price: 25, isFree: false }), 25);
+  assert.equal(getAssessmentPrice({ type: "global", price: 0, isFree: true }), 0);
+  assert.equal(isFreeAssessment({ type: "global", price: 0, isFree: true }), true);
+  assert.equal(isFreeAssessment({ type: "global", price: 25, isFree: false }), false);
   assert.equal(isFreeAssessment({ type: "course", price: 0, isFree: true }), true);
 
   // The verifier must sign the exact raw body, not a re-serialized object.
@@ -125,7 +128,8 @@ const access = async (studentId, assessmentId) => {
   }, res);
   assert.equal(res.statusCode, 400);
 
-  await model("assessments").create({ _id: "assessment-1", type: "global", status: "published", visibility: true, price: 0, isFree: true });
+  await model("assessments").create({ _id: "assessment-1", type: "global", status: "published", visibility: true, price: 10, isFree: false });
+  await model("assessments").create({ _id: "assessment-free", type: "global", status: "published", visibility: true, price: 0, isFree: true });
   await model("assessments").create({ _id: "course-1", type: "course", price: 100, currency: "GMD", isFree: false });
 
   const initiate = async (productType, productId, amount) => {
@@ -248,11 +252,13 @@ const access = async (studentId, assessmentId) => {
   accessResult = await access("no-access-student", "assessment-1");
   assert.equal(accessResult.allowed, false); assert.equal(accessResult.res.statusCode, 402);
 
-  // Legacy free enrollments cannot bypass the fixed global assessment fee.
+  // Unverified paid enrollments cannot bypass paid assessment checkout, whereas free global assessments allow access.
   await model("enrollments").create({ assessmentId: "assessment-1", studentId: "legacy-free-student", accessGranted: true, subscriptionStatus: "active", paymentStatus: "paid" });
   accessResult = await access("legacy-free-student", "assessment-1");
   assert.equal(accessResult.allowed, false);
   assert.equal(accessResult.res.statusCode, 403);
+  const freeAccessResult = await access("legacy-free-student", "assessment-free");
+  assert.equal(freeAccessResult.allowed, true);
 
   // 9. An enrollment cannot be used by a different student.
   accessResult = await access("other-student", "assessment-1");

@@ -1,39 +1,90 @@
+const mongoose = require("mongoose");
 const { getModel } = require("../config/adapter");
 const connectDB = require("../config/db");
 require("../models/Quiz");
 
 const getCourse = () => getModel("Course");
+const sanitizeOptionalObjectId = (val) => {
+  if (!val) return undefined;
+  const str = String(val).trim();
+  if (!str) return undefined;
+  if (mongoose.connection.readyState > 0 && !mongoose.Types.ObjectId.isValid(str)) {
+    return undefined;
+  }
+  return str;
+};
 
 const toNumber = (value, fallback = 0) => {
   const number = Number(value);
   return Number.isNaN(number) ? fallback : number;
 };
 
+const sanitizeExternalUrl = (value) => {
+  const raw = String(value || "").trim();
+  if (!raw) return "";
+  if (/^(https?:\/\/|\/uploads\/)/i.test(raw)) return raw;
+  return "";
+};
+
+const normalizeLessonAttachments = (attachments) =>
+  Array.isArray(attachments)
+    ? attachments
+        .map((attachment) => ({
+          title: String(attachment?.title || "").trim(),
+          url: sanitizeExternalUrl(attachment?.url || attachment?.fileUrl || ""),
+        }))
+        .filter((item) => item.url || item.title)
+    : [];
+
 const normalizeLesson = (lesson) => {
   if (!lesson) return null;
-  
+
   // Safely interpret mediaType if missing
   let mediaType = lesson.mediaType;
   if (!mediaType) {
     const url = lesson.videoUrl || lesson.url || lesson.src || "";
     const isImg = /\.(jpg|jpeg|png|webp|gif|svg)$/i.test(url);
-    mediaType = isImg ? "image" : "video";
+    const hasNotesOnly =
+      !url &&
+      !lesson.imageUrl &&
+      Boolean(
+        String(lesson.notes || "").trim() ||
+          String(lesson.lectureNotesUrl || "").trim() ||
+          (Array.isArray(lesson.attachments) && lesson.attachments.length > 0),
+      );
+    mediaType = hasNotesOnly ? "notes" : isImg ? "image" : "video";
   }
+
+  const attachments = normalizeLessonAttachments(lesson.attachments);
+  const lectureNotesUrl = sanitizeExternalUrl(lesson.lectureNotesUrl || "");
+  const notes = String(lesson.notes || "");
+  const hasLectureNotes = Boolean(
+    notes.trim() || lectureNotesUrl || attachments.some((a) => Boolean(a.url)),
+  );
 
   return {
     _id: lesson._id,
     title: lesson.title || "Untitled Lesson",
     videoUrl: lesson.videoUrl || lesson.url || lesson.src || "",
-    imageUrl: lesson.imageUrl || (mediaType === "image" ? (lesson.videoUrl || lesson.url || lesson.src) : "") || "",
-    mediaType: mediaType,
-    sourceType: lesson.sourceType || "External",
+    imageUrl:
+      lesson.imageUrl ||
+      (mediaType === "image" ? lesson.videoUrl || lesson.url || lesson.src : "") ||
+      "",
+    mediaType,
+    sourceType:
+      mediaType === "notes"
+        ? "None"
+        : lesson.sourceType || "External",
     thumbnail: lesson.thumbnail || "",
     description: lesson.description || "",
-    notes: lesson.notes || "",
-    attachments: Array.isArray(lesson.attachments)
-      ? lesson.attachments.map((attachment) => ({ title: attachment.title || "", url: attachment.url || "" }))
-      : [],
-    duration: lesson.duration || "00:00",
+    notes,
+    lectureNotesUrl,
+    lectureNotesTitle: String(lesson.lectureNotesTitle || "").trim(),
+    attachments,
+    hasLectureNotes,
+    duration: lesson.duration || (mediaType === "notes" ? "Reading" : "00:00"),
+    freePreview: Boolean(lesson.freePreview),
+    isPublished: lesson.isPublished !== false,
     order: lesson.order || 0,
   };
 };
@@ -156,21 +207,28 @@ const normalizeCourse = (course) => {
   };
 };
 
-const normalizeLessonInput = (lesson, index = 0) => ({
-  title: lesson?.title || `Lesson ${index + 1}`,
-  videoUrl: lesson?.videoUrl || lesson?.url || lesson?.src || "",
-  imageUrl: lesson?.imageUrl || "",
-  mediaType: lesson?.mediaType || "video",
-  sourceType: lesson?.sourceType || "External",
-  thumbnail: lesson?.thumbnail || "",
-  description: lesson?.description || "",
-  notes: lesson?.notes || "",
-  attachments: Array.isArray(lesson?.attachments)
-    ? lesson.attachments.map((attachment) => ({ title: attachment.title || "", url: attachment.url || "" }))
-    : [],
-  duration: lesson?.duration || "00:00",
-  order: lesson?.order ?? index + 1,
-});
+const normalizeLessonInput = (lesson, index = 0) => {
+  const rawType = String(lesson?.mediaType || "video").toLowerCase();
+  const mediaType = ["image", "video", "notes"].includes(rawType) ? rawType : "video";
+
+  return {
+    title: lesson?.title || `Lesson ${index + 1}`,
+    videoUrl: mediaType === "notes" ? "" : lesson?.videoUrl || lesson?.url || lesson?.src || "",
+    imageUrl: mediaType === "notes" ? "" : lesson?.imageUrl || "",
+    mediaType,
+    sourceType: mediaType === "notes" ? "None" : lesson?.sourceType || "External",
+    thumbnail: lesson?.thumbnail || "",
+    description: lesson?.description || "",
+    notes: String(lesson?.notes || ""),
+    lectureNotesUrl: sanitizeExternalUrl(lesson?.lectureNotesUrl || ""),
+    lectureNotesTitle: String(lesson?.lectureNotesTitle || "").trim(),
+    attachments: normalizeLessonAttachments(lesson?.attachments),
+    duration: lesson?.duration || (mediaType === "notes" ? "Reading" : "00:00"),
+    freePreview: Boolean(lesson?.freePreview),
+    isPublished: lesson?.isPublished !== false,
+    order: lesson?.order ?? index + 1,
+  };
+};
 
 const normalizeSectionInput = (section, index = 0) => ({
   title: section?.title || `Section ${index + 1}`,
@@ -191,7 +249,15 @@ const normalizeSectionInput = (section, index = 0) => ({
   announcements: Array.isArray(section?.announcements)
     ? section.announcements.map((item) => ({ title: item.title || "", message: item.message || "", date: item.date || new Date() }))
     : [],
-  quizzes: Array.isArray(section?.quizzes) ? section.quizzes : [],
+  quizzes: Array.isArray(section?.quizzes)
+    ? section.quizzes.map((q) => {
+        const cleanQuizId = sanitizeOptionalObjectId(q?.quizId?._id || q?.quizId);
+        const item = { ...q };
+        if (cleanQuizId) item.quizId = cleanQuizId;
+        else delete item.quizId;
+        return item;
+      })
+    : [],
 });
 
 // Sanitize and validate objectives: trim, cast to string, limit count and length
@@ -239,7 +305,9 @@ const normalizeCourseInput = (courseData = {}) => ({
     name: courseData.instructor?.name || courseData.instructorName || "Instructor",
     avatar: courseData.instructor?.avatar || courseData.instructorAvatar || courseData.instructor?.photo || "",
     bio: courseData.instructor?.bio || courseData.instructorBio || "",
-    userId: courseData.instructor?.userId,
+    ...(sanitizeOptionalObjectId(courseData.instructor?.userId)
+      ? { userId: sanitizeOptionalObjectId(courseData.instructor?.userId) }
+      : {}),
   },
   sections: Array.isArray(courseData.sections)
     ? courseData.sections.map((section, index) => normalizeSectionInput(section, index))
@@ -360,7 +428,23 @@ exports.deleteSection = async (req, res) => {
 exports.addLesson = async (req, res) => {
   try {
     const { sectionId } = req.params;
-    const { title, videoUrl, sourceType, thumbnail, description, notes, attachments, duration, order } = req.body;
+    const {
+      title,
+      videoUrl,
+      imageUrl,
+      mediaType,
+      sourceType,
+      thumbnail,
+      description,
+      notes,
+      lectureNotesUrl,
+      lectureNotesTitle,
+      attachments,
+      duration,
+      freePreview,
+      isPublished,
+      order,
+    } = req.body;
 
     const result = await findCourseBySectionId(sectionId);
     if (!result) {
@@ -368,7 +452,26 @@ exports.addLesson = async (req, res) => {
     }
 
     const { course, section } = result;
-    const lesson = normalizeLessonInput({ title, videoUrl, sourceType, thumbnail, description, notes, attachments, duration, order }, section.lessons.length);
+    const lesson = normalizeLessonInput(
+      {
+        title,
+        videoUrl,
+        imageUrl,
+        mediaType,
+        sourceType,
+        thumbnail,
+        description,
+        notes,
+        lectureNotesUrl,
+        lectureNotesTitle,
+        attachments,
+        duration,
+        freePreview,
+        isPublished,
+        order,
+      },
+      section.lessons.length,
+    );
     section.lessons.push(lesson);
     await course.save();
 
@@ -389,12 +492,18 @@ exports.updateLesson = async (req, res) => {
     const { course, lesson } = result;
     if (req.body.title !== undefined) lesson.title = req.body.title;
     if (req.body.videoUrl !== undefined) lesson.videoUrl = req.body.videoUrl;
+    if (req.body.imageUrl !== undefined) lesson.imageUrl = req.body.imageUrl;
+    if (req.body.mediaType !== undefined) lesson.mediaType = req.body.mediaType;
     if (req.body.sourceType !== undefined) lesson.sourceType = req.body.sourceType;
     if (req.body.thumbnail !== undefined) lesson.thumbnail = req.body.thumbnail;
     if (req.body.description !== undefined) lesson.description = req.body.description;
-    if (req.body.notes !== undefined) lesson.notes = req.body.notes;
-    if (Array.isArray(req.body.attachments)) lesson.attachments = req.body.attachments.map((attachment) => ({ title: attachment.title || "", url: attachment.url || "" }));
+    if (req.body.notes !== undefined) lesson.notes = String(req.body.notes || "");
+    if (req.body.lectureNotesUrl !== undefined) lesson.lectureNotesUrl = sanitizeExternalUrl(req.body.lectureNotesUrl);
+    if (req.body.lectureNotesTitle !== undefined) lesson.lectureNotesTitle = String(req.body.lectureNotesTitle || "").trim();
+    if (Array.isArray(req.body.attachments)) lesson.attachments = normalizeLessonAttachments(req.body.attachments);
     if (req.body.duration !== undefined) lesson.duration = req.body.duration;
+    if (req.body.freePreview !== undefined) lesson.freePreview = Boolean(req.body.freePreview);
+    if (req.body.isPublished !== undefined) lesson.isPublished = Boolean(req.body.isPublished);
     if (req.body.order !== undefined) lesson.order = req.body.order;
 
     await course.save();
@@ -506,6 +615,84 @@ exports.createCourse = async (req, res) => {
   }
 };
 
+const isPrivilegedCourseUser = (course, reqUser) => {
+  if (!reqUser) return false;
+  const userId = String(reqUser.id || reqUser._id || "");
+  const userRole = String(reqUser.roleString || reqUser.role || "").toLowerCase();
+  if (userRole === "admin" || userRole === "super-admin") return true;
+  if (
+    userRole === "lecturer" &&
+    userId &&
+    course?.instructor?.userId &&
+    String(course.instructor.userId) === userId
+  ) {
+    return true;
+  }
+  return false;
+};
+
+const redactCourseForPublic = (course, reqUser) => {
+  const publicCourse = normalizeCourse(course);
+  const isFreeCourse =
+    publicCourse.isFree === true ||
+    !publicCourse.price ||
+    Number(publicCourse.price) <= 0;
+
+  if (isFreeCourse || isPrivilegedCourseUser(course, reqUser)) {
+    return publicCourse;
+  }
+
+  publicCourse.sections = (course.sections || []).map((origSection, sIdx) => {
+    const normSection = normalizeSection(origSection);
+    const isSectionPreview = sIdx === 0;
+    let hasPreviewLesson = isSectionPreview;
+
+    normSection.lessons = (normSection.lessons || []).map((lesson, lIdx) => {
+      const origLesson =
+        origSection.lessons?.[lIdx] ||
+        (Array.isArray(origSection.videos) ? origSection.videos[lIdx] : null);
+      const isPreview = isSectionPreview || origLesson?.freePreview === true;
+      if (isPreview) hasPreviewLesson = true;
+
+      if (!isPreview) {
+        const lessonHasNotes = Boolean(
+          lesson.hasLectureNotes ||
+            String(lesson.notes || "").trim() ||
+            String(lesson.lectureNotesUrl || "").trim() ||
+            (Array.isArray(lesson.attachments) && lesson.attachments.length > 0),
+        );
+        return {
+          ...lesson,
+          videoUrl: "",
+          imageUrl: "",
+          url: "",
+          src: "",
+          notes: "",
+          lectureNotesUrl: "",
+          lectureNotesTitle: "",
+          attachments: [],
+          hasLectureNotes: lessonHasNotes,
+          notesLocked: lessonHasNotes,
+        };
+      }
+
+      return {
+        ...lesson,
+        notesLocked: false,
+        url: lesson.videoUrl || lesson.url || "",
+      };
+    });
+
+    if (!hasPreviewLesson) {
+      normSection.resources = [];
+    }
+    normSection.videos = normSection.lessons;
+    return normSection;
+  });
+
+  return publicCourse;
+};
+
 /* =========================
    GET ALL COURSES
 ========================= */
@@ -518,7 +705,7 @@ exports.getAllCourses = async (req, res) => {
 
     res.json({
       message: "Courses fetched successfully",
-      courses: courses.map(normalizeCourse),
+      courses: courses.map((course) => redactCourseForPublic(course, req.user)),
     });
   } catch (err) {
     console.error(err);
@@ -540,49 +727,7 @@ exports.getCourseById = async (req, res) => {
       return res.status(404).json({ message: "Course not found" });
     }
 
-    // Public view: do not expose full lesson lists to unauthenticated users,
-    // but include preview lessons (all lessons of first section and any explicitly marked freePreview)
-    const publicCourse = normalizeCourse(course);
-    
-    // If course is explicitly free, or user is admin/lecturer, don't censor anything
-    const userRole = req.user?.roleString || req.user?.role || "";
-    const isAdmin = userRole === "admin" || userRole === "super-admin" || userRole === "lecturer";
-    
-    if (publicCourse.isFree || isAdmin) {
-      return res.json(publicCourse);
-    }
-
-    // Build preview sections: allow viewing all content in the first section
-    publicCourse.sections = (course.sections || []).map((origSection, sIdx) => {
-      const normSection = normalizeSection(origSection);
-      const isSectionPreview = sIdx === 0;
-
-      normSection.lessons = (normSection.lessons || []).map((lesson, lIdx) => {
-        // Find original lesson to check for freePreview flag
-        const origLesson = origSection.lessons?.[lIdx] || (Array.isArray(origSection.videos) ? origSection.videos[lIdx] : null);
-        const isPreview = isSectionPreview || origLesson?.freePreview === true;
-
-        if (!isPreview) {
-          return {
-            ...lesson,
-            videoUrl: "",
-            imageUrl: "",
-            url: "", // extra safety
-            src: ""  // extra safety
-          };
-        }
-        // Ensure both videoUrl and url are set for frontend compatibility
-        return {
-          ...lesson,
-          url: lesson.videoUrl || lesson.url || "",
-        };
-      });
-      
-      normSection.videos = normSection.lessons; // ensure compatibility
-      return normSection;
-    });
-
-    res.json(publicCourse);
+    res.json(redactCourseForPublic(course, req.user));
   } catch (err) {
     console.error(err);
     res.status(500).json({ message: "Server error" });

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { HERO_DEFAULT_IMAGE } from '../utils/subjectAssets';
 
 const DEFAULT_SLIDES = [
     {
@@ -8,7 +9,7 @@ const DEFAULT_SLIDES = [
       titleEnd: "at a time.",
       description: "Stay consistent, stay focused, and achieve your goals.",
       buttonText: "Explore Courses",
-      image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&h=400&fit=crop",
+      image: HERO_DEFAULT_IMAGE,
       stats: [
         { icon: "📚", value: "12", label: "Courses Enrolled", change: "+ 2 this week" },
         { icon: "📋", value: "8", label: "Assessments Taken", change: "+ 3 this week" },
@@ -29,7 +30,7 @@ const DEFAULT_SLIDES = [
       titleEnd: "and progress.",
       description: "Access comprehensive courses with expert instructors anytime.",
       buttonText: "Browse Courses",
-      image: "https://images.unsplash.com/photo-1516534775068-bb6a25b26c5d?w=600&h=400&fit=crop",
+      image: HERO_DEFAULT_IMAGE,
       stats: [
         { icon: "👥", value: "5K+", label: "Active Learners", change: "+ Growing daily" },
         { icon: "⭐", value: "4.8", label: "Avg Rating", change: "From 2K reviews" },
@@ -50,7 +51,7 @@ const DEFAULT_SLIDES = [
       titleEnd: "today.",
       description: "Get certified and advance your career with ESNex Learning.",
       buttonText: "Start Learning",
-      image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop",
+      image: HERO_DEFAULT_IMAGE,
       stats: [
         { icon: "🎓", value: "500+", label: "Certificates Issued", change: "+ 50 this month" },
         { icon: "💼", value: "10K", label: "Job Placements", change: "Partner companies" },
@@ -71,7 +72,7 @@ const DEFAULT_SLIDES = [
       titleEnd: "worldwide.",
       description: "Share knowledge, network, and grow together with peers.",
       buttonText: "Join Community",
-      image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop",
+      image: HERO_DEFAULT_IMAGE,
       stats: [
         { icon: "👥", value: "50K+", label: "Community Members", change: "+ 1K monthly" },
         { icon: "💬", value: "100K", label: "Forum Posts", change: "Active discussions" },

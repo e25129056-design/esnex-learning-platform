@@ -28,6 +28,7 @@ const CERTIFICATES_FILE = path.join(DATA_DIR, "certificates.json");
 const ROLES_FILE = path.join(DATA_DIR, "roles.json");
 const MESSAGES_FILE = path.join(DATA_DIR, "messages.json");
 const LECTURERS_FILE = path.join(DATA_DIR, "lecturers.json");
+const CONTACT_INQUIRIES_FILE = path.join(DATA_DIR, "contact-inquiries.json");
 
 // Initialize files if they don't exist
 const initializeFiles = () => {
@@ -70,6 +71,20 @@ const initializeFiles = () => {
   if (!fs.existsSync(LECTURERS_FILE)) {
     fs.writeFileSync(LECTURERS_FILE, JSON.stringify([], null, 2));
   }
+  if (!fs.existsSync(CONTACT_INQUIRIES_FILE)) {
+    fs.writeFileSync(CONTACT_INQUIRIES_FILE, JSON.stringify([], null, 2));
+  }
+  if (!fs.existsSync(STANDARD_ASSESSMENTS_FILE)) {
+    fs.writeFileSync(STANDARD_ASSESSMENTS_FILE, JSON.stringify([], null, 2));
+  }
+  const paymentsDir = path.join(__dirname, "../data");
+  if (!fs.existsSync(paymentsDir)) {
+    fs.mkdirSync(paymentsDir, { recursive: true });
+  }
+  const paymentsFileInit = path.join(paymentsDir, "payments.json");
+  if (!fs.existsSync(paymentsFileInit)) {
+    fs.writeFileSync(paymentsFileInit, JSON.stringify([], null, 2));
+  }
 };
 
 initializeFiles();
@@ -101,6 +116,12 @@ const createMockQuery = (result) => {
           }
           return 0;
         });
+      }
+      return this;
+    },
+    skip(count) {
+      if (Array.isArray(this._result) && Number.isFinite(Number(count)) && Number(count) > 0) {
+        this._result = this._result.slice(Number(count));
       }
       return this;
     },
@@ -217,6 +238,15 @@ const UserMock = {
     users[index] = { ...users[index], ...update, updatedAt: new Date().toISOString() };
     writeJSON(USERS_FILE, users);
     return wrapDoc(users[index], USERS_FILE);
+  },
+
+  async findByIdAndDelete(id) {
+    const users = readJSON(USERS_FILE);
+    const index = users.findIndex((u) => String(u._id) === String(id));
+    if (index === -1) return null;
+    const deleted = users.splice(index, 1)[0];
+    writeJSON(USERS_FILE, users);
+    return deleted;
   },
 };
 
@@ -732,7 +762,9 @@ const matchQuery = (item, query) => {
       continue;
     }
 
-    const targetValue = item[key];
+    const targetValue = key.includes(".")
+      ? key.split(".").reduce((acc, part) => (acc && typeof acc === "object" ? acc[part] : undefined), item)
+      : item[key];
 
     // Handle MongoDB-style operators
     if (value && typeof value === "object" && !Array.isArray(value)) {
@@ -755,6 +787,16 @@ const matchQuery = (item, query) => {
         if (!stringIn.includes(String(targetValue))) {
           return false;
         }
+        continue;
+      }
+
+      if (value.$gt !== undefined || value.$gte !== undefined || value.$lt !== undefined || value.$lte !== undefined) {
+        const num = Number(targetValue);
+        if (!Number.isFinite(num)) return false;
+        if (value.$gt !== undefined && !(num > Number(value.$gt))) return false;
+        if (value.$gte !== undefined && !(num >= Number(value.$gte))) return false;
+        if (value.$lt !== undefined && !(num < Number(value.$lt))) return false;
+        if (value.$lte !== undefined && !(num <= Number(value.$lte))) return false;
         continue;
       }
     }
@@ -860,20 +902,9 @@ const AssessmentMock = {
 const AssessmentAttemptMock = {
   find(query = {}) {
     let attempts = readJSON(ATTEMPTS_FILE);
-
-    if (query.assessmentId) {
-      attempts = attempts.filter((a) => a.assessmentId === query.assessmentId);
+    if (query && typeof query === "object" && !Array.isArray(query)) {
+      attempts = attempts.filter((a) => matchQuery(a, query));
     }
-    if (query.studentId) {
-      attempts = attempts.filter((a) => a.studentId === query.studentId);
-    }
-    if (query.courseId) {
-      attempts = attempts.filter((a) => a.courseId === query.courseId);
-    }
-    if (query.status) {
-      attempts = attempts.filter((a) => a.status === query.status);
-    }
-
     return createMockQuery(attempts);
   },
 
@@ -990,15 +1021,39 @@ const AssessmentEnrollmentMock = {
     return wrapDoc(newEnrollment, ASSESSMENT_ENROLLMENTS_FILE);
   },
 
-  async findByIdAndUpdate(id, update, options = {}) {
+  async findByIdAndUpdate(id, update = {}, options = {}) {
     const enrollments = readJSON(ASSESSMENT_ENROLLMENTS_FILE);
     const index = enrollments.findIndex((e) => e._id === id);
     if (index === -1) return null;
-    enrollments[index] = {
-      ...enrollments[index],
-      ...update,
-      updatedAt: new Date().toISOString(),
-    };
+
+    const current = { ...enrollments[index] };
+    const plainSet = {};
+    Object.entries(update || {}).forEach(([k, v]) => {
+      if (!k.startsWith("$")) plainSet[k] = v;
+    });
+    if (update.$set && typeof update.$set === "object") {
+      Object.assign(plainSet, update.$set);
+    }
+    Object.assign(current, plainSet);
+
+    if (update.$inc && typeof update.$inc === "object") {
+      Object.entries(update.$inc).forEach(([k, delta]) => {
+        current[k] = (Number(current[k]) || 0) + (Number(delta) || 0);
+      });
+    }
+
+    if (update.$max && typeof update.$max === "object") {
+      Object.entries(update.$max).forEach(([k, val]) => {
+        const numVal = Number(val);
+        const curVal = Number(current[k]);
+        if (Number.isFinite(numVal)) {
+          current[k] = Number.isFinite(curVal) ? Math.max(curVal, numVal) : numVal;
+        }
+      });
+    }
+
+    current.updatedAt = new Date().toISOString();
+    enrollments[index] = current;
     writeJSON(ASSESSMENT_ENROLLMENTS_FILE, enrollments);
     return wrapDoc(enrollments[index], ASSESSMENT_ENROLLMENTS_FILE);
   },
@@ -1166,6 +1221,32 @@ const PaymentMock = {
     payments[index] = { ...payments[index], ...update, updatedAt: new Date().toISOString() };
     writeJSON(PAYMENTS_FILE, payments);
     return wrapDoc(payments[index], PAYMENTS_FILE);
+  },
+
+  async findOneAndUpdate(query = {}, update = {}, options = {}) {
+    const payments = readJSON(PAYMENTS_FILE);
+    const index = payments.findIndex((p) => matchQuery(p, query));
+    if (index === -1) return null;
+    const setPayload = update && update.$set ? update.$set : update || {};
+    const target = { ...payments[index], metadata: { ...(payments[index].metadata || {}) } };
+    for (const [k, v] of Object.entries(setPayload)) {
+      if (k === "$set" || k === "_id") continue;
+      if (k.includes(".")) {
+        const parts = k.split(".");
+        let cursor = target;
+        for (let i = 0; i < parts.length - 1; i++) {
+          cursor[parts[i]] = cursor[parts[i]] && typeof cursor[parts[i]] === "object" ? { ...cursor[parts[i]] } : {};
+          cursor = cursor[parts[i]];
+        }
+        cursor[parts[parts.length - 1]] = v;
+      } else {
+        target[k] = v;
+      }
+    }
+    target.updatedAt = new Date().toISOString();
+    payments[index] = target;
+    writeJSON(PAYMENTS_FILE, payments);
+    return wrapDoc(target, PAYMENTS_FILE);
   },
 
   async countDocuments(query = {}) {
@@ -1337,6 +1418,41 @@ const LecturerMock = {
   },
 };
 
+const ContactInquiryMock = {
+  find(query = {}) {
+    let items = readJSON(CONTACT_INQUIRIES_FILE);
+    if (query && typeof query === "object" && !Array.isArray(query)) {
+      items = items.filter((item) => matchQuery(item, query));
+    }
+    return createMockQuery(items);
+  },
+  findById(id) {
+    const items = readJSON(CONTACT_INQUIRIES_FILE);
+    return createMockQuery(wrapDoc(items.find((i) => String(i._id) === String(id)) || null, CONTACT_INQUIRIES_FILE));
+  },
+  async create(data) {
+    const items = readJSON(CONTACT_INQUIRIES_FILE);
+    const created = {
+      _id: generateId(),
+      status: "new",
+      ...data,
+      createdAt: new Date().toISOString(),
+      updatedAt: new Date().toISOString(),
+    };
+    items.push(created);
+    writeJSON(CONTACT_INQUIRIES_FILE, items);
+    return wrapDoc(created, CONTACT_INQUIRIES_FILE);
+  },
+  async findByIdAndUpdate(id, update) {
+    const items = readJSON(CONTACT_INQUIRIES_FILE);
+    const idx = items.findIndex((i) => String(i._id) === String(id));
+    if (idx === -1) return null;
+    items[idx] = { ...items[idx], ...update, updatedAt: new Date().toISOString() };
+    writeJSON(CONTACT_INQUIRIES_FILE, items);
+    return wrapDoc(items[idx], CONTACT_INQUIRIES_FILE);
+  },
+};
+
 module.exports = {
   UserMock,
   CourseMock,
@@ -1354,5 +1470,6 @@ module.exports = {
   RoleMock,
   MessageMock,
   LecturerMock,
+  ContactInquiryMock,
   isConnected: false,
 };

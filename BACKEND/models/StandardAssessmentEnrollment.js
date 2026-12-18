@@ -216,10 +216,13 @@ standardAssessmentEnrollmentSchema.methods.recordAttempt = function (
 };
 
 // Index for frequently queried fields
-standardAssessmentEnrollmentSchema.index({
-  assessmentId: 1,
-  studentId: 1,
-});
+standardAssessmentEnrollmentSchema.index(
+  {
+    assessmentId: 1,
+    studentId: 1,
+  },
+  { unique: true },
+);
 standardAssessmentEnrollmentSchema.index({
   studentId: 1,
   status: 1,

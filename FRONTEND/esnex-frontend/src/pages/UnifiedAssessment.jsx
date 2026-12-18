@@ -14,6 +14,7 @@ import {
   ShieldAlert,
   ArrowRight,
   Layers,
+  GraduationCap,
 } from "lucide-react";
 import toast from "react-hot-toast";
 import API from "../api/axios";
@@ -23,6 +24,7 @@ import {
   getAssessmentPrice,
   isFreeAssessment,
 } from "../utils/assessmentPricing";
+import { formatDalasi } from "../utils/subjectAssets";
 
 /* =========================
    HELPERS
@@ -57,33 +59,65 @@ const mapPartStringToCode = (partString) => {
   return normalized.toUpperCase().slice(0, 1);
 };
 
-const getPartCounts = (assessmentData) => {
-  const parts = Array.isArray(assessmentData?.parts)
-    ? assessmentData.parts
-    : [];
-  return parts.reduce(
-    (counts, part) => {
-      const partType = (part.partType || part.type || "")
-        .toString()
-        .toLowerCase();
-      const sectionQuestionCount = Array.isArray(part.sections)
-        ? part.sections.reduce(
-            (sum, section) => sum + (Number(section.questionCount) || 0),
-            0,
-          )
-        : 0;
-      const count =
-        sectionQuestionCount ||
-        Number(part.totalQuestions || part.questionCount || 0) ||
-        0;
-      if (partType === "objective") counts.objectiveCount += count;
-      if (partType === "theory") counts.theoryCount += count;
-      if (partType === "oral") counts.oralCount += count;
-      if (partType === "practical") counts.practicalCount += count;
-      return counts;
-    },
-    { objectiveCount: 0, theoryCount: 0, oralCount: 0, practicalCount: 0 },
-  );
+const getPartCategory = (part, fallbackCode = "") => {
+  const raw = String(
+    part?.partType ||
+      part?.type ||
+      part?.partName ||
+      part?.title ||
+      fallbackCode ||
+      "",
+  )
+    .trim()
+    .toLowerCase();
+  if (raw === "a" || raw.startsWith("part a") || raw.includes("objective")) {
+    return "objective";
+  }
+  if (raw === "b" || raw.startsWith("part b") || raw.includes("theory")) {
+    return "theory";
+  }
+  if (raw === "c" || raw.startsWith("part c") || raw.includes("oral")) {
+    return "oral";
+  }
+  if (raw === "d" || raw.startsWith("part d") || raw.includes("practical")) {
+    return "practical";
+  }
+  return "objective";
+};
+
+const CATEGORY_TO_CODE = {
+  objective: "A",
+  theory: "B",
+  oral: "C",
+  practical: "D",
+};
+
+const CATEGORY_LABELS = {
+  objective: "Objective",
+  theory: "Theory",
+  oral: "Oral",
+  practical: "Practical",
+};
+
+const DEFAULT_ESSAY_TYPES = ["letter", "story", "article", "debate"];
+
+const ESSAY_TYPE_META = {
+  letter: {
+    label: "Letter Writing",
+    hint: "Formal or informal letter",
+  },
+  story: {
+    label: "Story Writing",
+    hint: "Narrative composition",
+  },
+  article: {
+    label: "Article Writing",
+    hint: "Publication / editorial piece",
+  },
+  debate: {
+    label: "Debate",
+    hint: "Argumentative speech (for/against)",
+  },
 };
 
 export default function UnifiedAssessment() {
@@ -100,14 +134,13 @@ export default function UnifiedAssessment() {
   const [assessmentMeta, setAssessmentMeta] = useState(null);
   const [loading, setLoading] = useState(true);
   const [started, setStarted] = useState(false);
-  const [assessment, setAssessment] = useState([]); // Questions
+  const [assessment, setAssessment] = useState([]);
   const [answers, setAnswers] = useState([]);
   const [timeLeft, setTimeLeft] = useState(0);
   const [attemptId, setAttemptId] = useState(null);
   const [statusMessage, setStatusMessage] = useState("");
   const [acceptedRules, setAcceptedRules] = useState(false);
   const [showAccessModal, setShowAccessModal] = useState(false);
-  const [isExpired, setIsExpired] = useState(false);
   const [submissionResult, setSubmissionResult] = useState(null);
   const [showSubmitConfirm, setShowSubmitConfirm] = useState(false);
   const [tabSwitchCount, setTabSwitchCount] = useState(0);
@@ -124,30 +157,141 @@ export default function UnifiedAssessment() {
   const [oralAudioError, setOralAudioError] = useState("");
   const [oralAudioCurrentTime, setOralAudioCurrentTime] = useState(0);
   const [oralAudioDuration, setOralAudioDuration] = useState(0);
-  const [showEssayModal, setShowEssayModal] = useState(false);
 
   const autoSaveTimerRef = useRef(null);
   const tabVisibilityRef = useRef(true);
   const oralAudioRef = useRef(null);
   const oralAudioActivationRef = useRef(false);
   const submissionGuardRef = useRef(false);
+  const answersRef = useRef([]);
+  const timeLeftRef = useRef(0);
+
+  useEffect(() => {
+    answersRef.current = answers;
+  }, [answers]);
+
+  useEffect(() => {
+    timeLeftRef.current = timeLeft;
+  }, [timeLeft]);
 
   const normalizedSubjectSlug = subjectSlug || assessmentMeta?.subject || "";
-  const isEnglishSubject = ["english", "english language"].includes(
-    String(normalizedSubjectSlug).trim().toLowerCase().replace(/-/g, " "),
-  );
+  const normalizedSubjectLower = String(normalizedSubjectSlug)
+    .trim()
+    .toLowerCase()
+    .replace(/-/g, " ");
+  const isEnglishSubject =
+    ["english", "english language", "oral english"].includes(normalizedSubjectLower) ||
+    normalizedSubjectLower.includes("english");
   const isSubjectMode = Boolean(subjectSlug);
   const isFree = isFreeAssessment(assessmentMeta);
   const assessmentPaid =
-    assessmentMeta?.enrolled ||
-    assessmentMeta?.accessGranted ||
-    isFree ||
-    false;
+    assessmentMeta?.enrolled || assessmentMeta?.accessGranted || isFree || false;
+
+  const availableParts = useMemo(() => {
+    const rawParts = Array.isArray(assessmentMeta?.parts)
+      ? assessmentMeta.parts
+      : [];
+    const seenCodes = new Set();
+    const mapped = [];
+
+    if (rawParts.length > 0) {
+      rawParts.forEach((part, idx) => {
+        const category = getPartCategory(part);
+        const code =
+          CATEGORY_TO_CODE[category] ||
+          mapPartStringToCode(part.partName || part.partType) ||
+          String.fromCharCode(65 + idx);
+        if (seenCodes.has(code)) return;
+        seenCodes.add(code);
+
+        const qCount =
+          part.totalQuestions ||
+          (part.sections || []).reduce(
+            (sum, s) => sum + (Number(s.questionCount) || 0),
+            0,
+          );
+        const duration = part.duration || assessmentMeta?.duration || 0;
+        const isEssayCapable =
+          category === "theory" &&
+          (isEnglishSubject ||
+            (part.sections || []).some((s) =>
+              String(s.name || s.key || "")
+                .toLowerCase()
+                .includes("essay"),
+            ));
+
+        let subtitle =
+          category === "objective"
+            ? "Multiple-choice objective questions"
+            : category === "practical"
+            ? "Practical & written questions"
+            : category === "oral"
+            ? "Choose Oral WASSCE (with audio) or Oral Private (without audio)"
+            : isEssayCapable
+            ? "Choose 1 Essay (Letter, Story, Article, Debate) + Comprehension + Summary"
+            : "Written theory questions";
+
+        mapped.push({
+          code,
+          category,
+          label: CATEGORY_LABELS[category] || part.partName || `Part ${code}`,
+          partName: part.partName || CATEGORY_LABELS[category] || `Part ${code}`,
+          subtitle,
+          questionCount: qCount,
+          duration,
+          rawPart: part,
+          isEssayCapable,
+        });
+      });
+    } else if (Array.isArray(assessmentMeta?.allowedParts)) {
+      assessmentMeta.allowedParts.forEach((rawCode) => {
+        const code = mapPartStringToCode(rawCode) || String(rawCode).toUpperCase();
+        if (seenCodes.has(code)) return;
+        seenCodes.add(code);
+        const category = getPartCategory(null, code);
+        mapped.push({
+          code,
+          category,
+          label: CATEGORY_LABELS[category] || `Part ${code}`,
+          partName: CATEGORY_LABELS[category] || `Part ${code}`,
+          subtitle:
+            category === "oral"
+              ? "Choose Oral WASSCE (with audio) or Oral Private (without audio)"
+              : category === "theory" && isEnglishSubject
+              ? "Choose 1 Essay + Comprehension + Summary"
+              : `${CATEGORY_LABELS[category] || "Assessment"} component`,
+          questionCount: assessmentMeta?.totalQuestions || 0,
+          duration: assessmentMeta?.duration || 0,
+          rawPart: null,
+          isEssayCapable: category === "theory" && isEnglishSubject,
+        });
+      });
+    }
+
+    return mapped;
+  }, [assessmentMeta, isEnglishSubject]);
+
+  const selectedPartObj = useMemo(
+    () =>
+      availableParts.find((p) => p.code === selectedPart) ||
+      availableParts[0] ||
+      null,
+    [availableParts, selectedPart],
+  );
+  const selectedPartCategory =
+    selectedPartObj?.category || getPartCategory(null, selectedPart);
+  const isTheorySelected =
+    selectedPartCategory === "theory" || selectedPart === "B";
+  const isOralSelected =
+    selectedPartCategory === "oral" || selectedPart === "C";
+  const isEssayTheorySelected =
+    isTheorySelected &&
+    Boolean(selectedPartObj?.isEssayCapable || isEnglishSubject);
 
   const fetchEssayTypes = useCallback(async (subject) => {
     try {
       const res = await API.get(
-        `/assessments/global/subject/${subject}/essay-types`,
+        `/assessments/global/subject/${subject}/essay-types`
       );
       setEssayTypes(res.data.types || res.data.essayTypes || []);
       setUnavailableEssayTypes(res.data.unavailableEssayTypes || []);
@@ -163,13 +307,6 @@ export default function UnifiedAssessment() {
     return `${m.toString().padStart(2, "0")}:${s.toString().padStart(2, "0")}`;
   };
 
-  const handleAnswerAt = (questionIndex, val) => {
-    const newAnswers = [...answers];
-    newAnswers[questionIndex] = val;
-    setAnswers(newAnswers);
-    triggerAutoSave(newAnswers);
-  };
-
   const triggerAutoSave = useCallback(
     (currentAnswers) => {
       if (!attemptId) return;
@@ -180,24 +317,34 @@ export default function UnifiedAssessment() {
         try {
           await API.patch(`/assessments/${attemptId}/timeleft`, {
             answers: currentAnswers,
-            timeLeft: timeLeft,
+            timeLeft: timeLeftRef.current,
           });
           setLastSavedTime(new Date());
         } catch (err) {
           console.error("Auto-save failed", err);
         }
-      }, 2000); // Save every 2 seconds after last change
+      }, 2000);
     },
-    [attemptId, timeLeft],
+    [attemptId]
   );
+
+  const handleAnswerAt = (questionIndex, val) => {
+    setAnswers((prev) => {
+      const newAnswers = [...prev];
+      newAnswers[questionIndex] = val;
+      answersRef.current = newAnswers;
+      triggerAutoSave(newAnswers);
+      return newAnswers;
+    });
+  };
 
   const enterFullScreen = useCallback(() => {
     try {
       if (document.documentElement.requestFullscreen) {
         document.documentElement.requestFullscreen();
       }
-    } catch (e) {
-      // Fullscreen request failed or not supported
+    } catch {
+      // Fullscreen unavailable
     }
   }, []);
 
@@ -206,7 +353,7 @@ export default function UnifiedAssessment() {
       if (document.fullscreenElement) {
         document.exitFullscreen();
       }
-    } catch (e) {
+    } catch {
       // Exit fullscreen failed
     }
   }, []);
@@ -218,14 +365,13 @@ export default function UnifiedAssessment() {
     setStatusMessage("");
 
     try {
-      // Validate that we have an attemptId and questions
       if (!attemptId) {
         throw new Error("No active assessment session found. Please restart.");
       }
 
       const res = await API.post(`/assessments/${attemptId}/submit`, {
-        answers,
-        timeLeft,
+        answers: answersRef.current,
+        timeLeft: timeLeftRef.current,
       });
 
       if (res.data.success || res.data.attempt) {
@@ -248,7 +394,7 @@ export default function UnifiedAssessment() {
       setLoading(false);
       setShowSubmitConfirm(false);
     }
-  }, [loading, attemptId, answers, timeLeft, exitFullScreen]);
+  }, [loading, attemptId, exitFullScreen]);
 
   const autoSubmit = useCallback(() => {
     submitAssessment();
@@ -260,7 +406,9 @@ export default function UnifiedAssessment() {
     try {
       const response = await API.post(`/assessments/${attemptId}/audio/start`);
       setOralAudioActivated(true);
-      setTimeLeft(Number(response.data.timeLeft) || 0);
+      const t = Number(response.data.timeLeft) || 0;
+      setTimeLeft(t);
+      timeLeftRef.current = t;
       setOralAudioError("");
     } catch (error) {
       oralAudioActivationRef.current = false;
@@ -275,7 +423,7 @@ export default function UnifiedAssessment() {
 
   const startAttempt = async () => {
     if (!acceptedRules) {
-      toast.error("Please accept the exam protocols first.");
+      toast.error("Please accept the exam guidelines first.");
       return;
     }
 
@@ -283,44 +431,46 @@ export default function UnifiedAssessment() {
     setStatusMessage("");
 
     try {
-      const useEnglishSubjectStart =
-        isEnglishSubject && assessmentMeta?.type === "global";
-      const endpoint =
-        isSubjectMode || useEnglishSubjectStart
-          ? `/assessments/global/subject/${subjectSlug || "english"}/start`
-          : `/assessments/${assessmentId}/start`;
+      const endpoint = isSubjectMode
+        ? `/assessments/global/subject/${subjectSlug || "english"}/start`
+        : `/assessments/${assessmentId || assessmentMeta?._id}/start`;
 
       const res = await API.post(endpoint, {
-        selectedPart,
-        essayType: selectedEssayType,
-        oralMode: selectedOralMode,
+        selectedPart: selectedPartObj?.code || selectedPart,
+        partName: selectedPartObj?.rawPart?.partName || selectedPartObj?.partName,
+        essayType: isEssayTheorySelected ? selectedEssayType : undefined,
+        oralMode: isOralSelected ? selectedOralMode : undefined,
         assessmentId: assessmentId || assessmentMeta?._id,
       });
 
       const data = res.data.attempt || res.data;
       setAttemptId(data._id);
-      setAssessment(data.questions || []);
-      setAnswers(new Array((data.questions || []).length).fill(""));
+      const qList = data.questions || [];
+      setAssessment(qList);
+      const blankAnswers = new Array(qList.length).fill("");
+      setAnswers(blankAnswers);
+      answersRef.current = blankAnswers;
       setOralAudioUrl(data.fullAudio || res.data.fullAudio || "");
       setOralAudioActivated(
-        selectedPart !== "C" || selectedOralMode !== "school",
+        !isOralSelected || selectedOralMode !== "school"
       );
       oralAudioActivationRef.current = false;
       setOralAudioError("");
-      setTimeLeft(
+      const initialTime =
         Number(data.timeLeft) ||
-          Number(data.audioDurationSeconds) ||
-          (data.duration || assessmentMeta?.duration || 0) * 60,
-      );
+        Number(data.audioDurationSeconds) ||
+        (data.duration || assessmentMeta?.duration || 0) * 60;
+      setTimeLeft(initialTime);
+      timeLeftRef.current = initialTime;
       setStarted(true);
       enterFullScreen();
       toast.success("Assessment started. Good luck!");
     } catch (err) {
       console.error("Failed to start assessment", err);
       setStatusMessage(
-        err.response?.data?.message || "Unable to initialize assessment cycle.",
+        err.response?.data?.message || "Unable to start assessment session."
       );
-      toast.error("Initialization failed.");
+      toast.error("Unable to start assessment.");
     } finally {
       setLoading(false);
     }
@@ -334,18 +484,14 @@ export default function UnifiedAssessment() {
           const newCount = tabSwitchCount + 1;
           setTabSwitchCount(newCount);
 
-          // Record switch on backend
           API.post(`/assessments/${attemptId}/tab-switch`, {
             count: newCount,
             timestamp: new Date().toISOString(),
           }).catch(console.error);
 
           toast.error(
-            "SECURITY ALERT: Tab switching detected. This incident has been logged.",
-            {
-              duration: 5000,
-              icon: "⚠️",
-            },
+            "Focus Alert: Tab switching detected and recorded.",
+            { duration: 5000 }
           );
         } else {
           tabVisibilityRef.current = true;
@@ -374,7 +520,7 @@ export default function UnifiedAssessment() {
     audio.load();
     audio.play().catch(() => {
       setOralAudioError(
-        "Audio playback was blocked. Use Start Audio to begin the Oral School test.",
+        "Audio playback was blocked. Use Start Audio to begin the Oral School test."
       );
     });
   }, [
@@ -395,7 +541,7 @@ export default function UnifiedAssessment() {
         let res;
         if (isSubjectMode) {
           res = await API.get(
-            `/assessments/global/subject/${subjectSlug}/with-parts`,
+            `/assessments/global/subject/${subjectSlug}/with-parts`
           );
         } else {
           res = await API.get(`/assessments/${assessmentId}`);
@@ -404,30 +550,38 @@ export default function UnifiedAssessment() {
         const data = res.data.assessment || res.data;
         setAssessmentMeta(data);
 
-        // Auto-select part from URL or default
+        const rawParts = Array.isArray(data?.parts) ? data.parts : [];
+        const derivedCodes = rawParts.length
+          ? rawParts.map(
+              (p, idx) =>
+                CATEGORY_TO_CODE[getPartCategory(p)] ||
+                mapPartStringToCode(p.partName || p.partType) ||
+                String.fromCharCode(65 + idx),
+            )
+          : data?.allowedParts || ["A"];
+        const requestedCode = mapPartStringToCode(partCode);
         const initialPart =
-          mapPartStringToCode(partCode) || data?.allowedParts?.[0] || "A";
+          requestedCode && derivedCodes.includes(requestedCode)
+            ? requestedCode
+            : derivedCodes[0] || "A";
         setSelectedPart(initialPart);
       } catch (err) {
         console.error("Failed to fetch assessment", err);
         setStatusMessage(
-          err.response?.data?.message || "Unable to load assessment details.",
+          err.response?.data?.message || "Unable to load assessment details."
         );
       } finally {
         setLoading(false);
       }
     };
     fetchAssessment();
-  }, [assessmentId, subjectSlug, partCode, isSubjectMode, fetchEssayTypes]);
+  }, [assessmentId, subjectSlug, partCode, isSubjectMode]);
 
   useEffect(() => {
-    if (
-      selectedPart === "B" &&
-      String(normalizedSubjectSlug).toLowerCase().includes("english")
-    ) {
-      fetchEssayTypes(subjectSlug || normalizedSubjectSlug);
+    if (isEssayTheorySelected) {
+      fetchEssayTypes(subjectSlug || normalizedSubjectSlug || "english");
     }
-  }, [selectedPart, normalizedSubjectSlug, subjectSlug, fetchEssayTypes]);
+  }, [isEssayTheorySelected, normalizedSubjectSlug, subjectSlug, fetchEssayTypes]);
 
   /* =========================
      TIMER LOGIC
@@ -435,7 +589,7 @@ export default function UnifiedAssessment() {
   useEffect(() => {
     let timer;
     const schoolAudioWaiting =
-      selectedPart === "C" &&
+      isOralSelected &&
       selectedOralMode === "school" &&
       !oralAudioActivated;
     if (started && timeLeft > 0 && !submissionResult && !schoolAudioWaiting) {
@@ -456,7 +610,7 @@ export default function UnifiedAssessment() {
     timeLeft,
     submissionResult,
     autoSubmit,
-    selectedPart,
+    isOralSelected,
     selectedOralMode,
     oralAudioActivated,
   ]);
@@ -464,8 +618,13 @@ export default function UnifiedAssessment() {
   /* =========================
      RENDER HELPERS
   ========================= */
+  const hasEnglishTheorySections = assessment.some((q) =>
+    ["Essay Writing", "Comprehension", "Summary Writing"].includes(
+      q?.sectionName,
+    ),
+  );
   const isEnglishTheorySession =
-    started && selectedPart === "B" && isEnglishSubject;
+    started && isTheorySelected && (isEssayTheorySelected || hasEnglishTheorySections);
   const englishTheoryGroups = {
     essay: assessment
       .map((question, index) => ({ question, index }))
@@ -494,16 +653,12 @@ export default function UnifiedAssessment() {
   /* =========================
      SUB-COMPONENTS
   ========================= */
-
   if (loading && !started) {
     return (
-      <div className="flex flex-col items-center justify-center min-h-screen bg-foundation">
-        <div className="relative w-20 h-20">
-          <div className="absolute inset-0 border-4 border-primary/10 rounded-full"></div>
-          <div className="absolute inset-0 border-4 border-primary rounded-full border-t-transparent animate-spin"></div>
-        </div>
-        <p className="mt-6 text-text-secondary font-medium animate-pulse uppercase tracking-[0.2em] text-[10px]">
-          Synchronizing Exam Protocol...
+      <div className="flex flex-col items-center justify-center min-h-screen bg-[#F4F7FB] dark:bg-slate-950">
+        <div className="w-12 h-12 border-4 border-[#08B7B0] border-t-transparent rounded-full animate-spin" />
+        <p className="mt-4 text-sm font-semibold text-slate-600 dark:text-slate-300">
+          Loading assessment...
         </p>
       </div>
     );
@@ -515,23 +670,24 @@ export default function UnifiedAssessment() {
     !started
   ) {
     return (
-      <div className="min-h-screen bg-foundation flex flex-col items-center justify-center p-6 text-center">
-        <div className="w-20 h-20 bg-error/10 rounded-[32px] flex items-center justify-center mb-8">
-          <AlertCircle className="w-10 h-10 text-error" />
+      <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex flex-col items-center justify-center p-6 text-center">
+        <div className="card p-10 max-w-md w-full space-y-5">
+          <div className="w-16 h-16 bg-red-50 dark:bg-red-900/20 rounded-2xl flex items-center justify-center mx-auto">
+            <AlertCircle className="w-8 h-8 text-red-600" />
+          </div>
+          <h2 className="text-2xl font-bold text-[#082B59] dark:text-white">
+            Assessment Not Found
+          </h2>
+          <p className="text-sm text-slate-600 dark:text-slate-400">
+            The requested examination module could not be located or is currently unavailable.
+          </p>
+          <button
+            onClick={() => navigate("/assessments")}
+            className="btn-primary w-full py-3 justify-center"
+          >
+            Return to Assessments
+          </button>
         </div>
-        <h2 className="text-2xl font-black text-text-primary uppercase italic tracking-tightest">
-          Assessment Not Found
-        </h2>
-        <p className="text-text-muted mt-2 mb-10 max-w-sm italic">
-          The requested examination module could not be located in the neural
-          grid. It may have been archived or decommissioned.
-        </p>
-        <button
-          onClick={() => navigate("/assessments")}
-          className="btn-primary py-4 px-10"
-        >
-          Return to Terminal
-        </button>
       </div>
     );
   }
@@ -539,131 +695,95 @@ export default function UnifiedAssessment() {
   // PRE-START VIEW
   if (!started) {
     return (
-      <div className="min-h-screen bg-foundation pb-20 text-text-primary">
-        {/* Simple Navbar */}
-        <div className="bg-surface border-b border-border sticky top-0 z-50 shadow-sm">
+      <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 pb-20">
+        {/* Top Bar */}
+        <header className="bg-[#082B59] text-white sticky top-0 z-50 shadow-sm">
           <div className="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
             <button
               onClick={() => navigate(-1)}
-              className="flex items-center gap-2 text-text-secondary hover:text-primary transition-colors"
+              className="flex items-center gap-2 text-slate-200 hover:text-white transition-colors text-xs font-semibold"
             >
-              <ChevronLeft className="w-5 h-5" />
-              <span className="font-bold text-[10px] uppercase tracking-widest">
-                Back
-              </span>
+              <ChevronLeft className="w-4 h-4" />
+              Back
             </button>
-            <div className="flex items-center gap-2">
-              <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-white font-black">
-                E
+            <div className="flex items-center gap-2.5">
+              <div className="w-8 h-8 bg-white/10 rounded-lg flex items-center justify-center text-[#F5B82E]">
+                <GraduationCap className="w-4 h-4" />
               </div>
-              <span className="font-black text-text-primary tracking-tightest italic uppercase">
-                ESNex <span className="text-primary">Learning</span>
+              <span className="font-extrabold tracking-tight text-sm">
+                ESNEX <span className="text-[#08B7B0]">Learning</span>
               </span>
             </div>
-            <div className="w-10"></div>
+            <div className="w-12" />
           </div>
-        </div>
+        </header>
 
-        <div className="max-w-4xl mx-auto px-4 mt-8">
-          <div className="bg-surface rounded-[40px] border border-border shadow-2xl overflow-hidden raised-rim">
-            {/* Hero Section */}
-            <div className="p-10 border-b border-border bg-gradient-to-br from-primary/5 to-transparent">
-              <div className="flex flex-col md:flex-row md:items-center justify-between gap-8">
-                <div>
-                  <h1 className="text-4xl font-black text-text-primary tracking-tightest italic uppercase">
-                    {assessmentMeta?.name}
-                  </h1>
-                  <div className="flex flex-wrap items-center gap-4 mt-4">
-                    <span className="px-4 py-1 bg-primary/10 text-primary text-[10px] font-black uppercase tracking-widest rounded-lg border border-primary/20 italic">
-                      {assessmentMeta?.subject}
+        <div className="max-w-5xl mx-auto px-4 mt-8">
+          <div className="card overflow-hidden">
+            {/* Hero Strip */}
+            <div className="p-8 bg-[#082B59] text-white flex flex-col md:flex-row md:items-center justify-between gap-6">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-wider text-[#08B7B0] mb-1">
+                  {assessmentMeta?.subject || "WASSCE Assessment"}
+                </p>
+                <h1 className="text-2xl sm:text-3xl font-extrabold text-white">
+                  {assessmentMeta?.name}
+                </h1>
+                <div className="flex flex-wrap items-center gap-4 mt-3 text-xs text-slate-200 tabular-nums">
+                  <span className="inline-flex items-center gap-1.5">
+                    <Clock className="w-4 h-4 text-[#08B7B0]" />
+                    {assessmentMeta?.duration || 45} Minutes
+                  </span>
+                  {assessmentMeta?.totalQuestions && (
+                    <span className="inline-flex items-center gap-1.5">
+                      <Layers className="w-4 h-4 text-[#08B7B0]" />
+                      {assessmentMeta.totalQuestions} Questions
                     </span>
-                    <div className="flex items-center gap-2 text-text-secondary text-[10px] font-black uppercase tracking-widest italic">
-                      <Clock className="w-4 h-4 text-primary" />
-                      {assessmentMeta?.duration} Minutes
-                    </div>
-                  </div>
+                  )}
                 </div>
-                <div className="flex items-center gap-6">
-                  <div className="text-right hidden sm:block">
-                    <p className="text-[10px] text-text-muted uppercase tracking-[0.2em] font-black italic">
-                      Domain Data
-                    </p>
-                    <p className="text-2xl font-black text-text-primary italic tracking-tightest">
-                      {assessmentMeta?.totalQuestions || "--"} UNITS
-                    </p>
-                  </div>
-                  <div className="w-px h-12 bg-border hidden sm:block"></div>
-                  <div className="text-right">
-                    <p className="text-[10px] text-text-muted uppercase tracking-[0.2em] font-black italic">
-                      Access State
-                    </p>
-                    <div className="flex items-center gap-2 justify-end mt-1">
-                      <div
-                        className={`w-2 h-2 rounded-full ${assessmentPaid ? "bg-success animate-pulse" : "bg-warning"}`}
-                      ></div>
-                      <p className="text-[10px] font-black text-text-primary uppercase tracking-widest italic">
-                        {assessmentPaid
-                          ? "Authenticated"
-                          : "Enrollment Required"}
-                      </p>
-                    </div>
-                  </div>
+              </div>
+
+              <div className="flex items-center gap-4 bg-white/10 px-4 py-3 rounded-xl">
+                <div>
+                  <p className="text-[11px] uppercase tracking-wider text-slate-300">
+                    Access Status
+                  </p>
+                  <p className="text-sm font-bold text-white">
+                    {assessmentPaid ? "Access Active" : "Enrollment Required"}
+                  </p>
                 </div>
               </div>
             </div>
 
-            <div className="p-10 grid md:grid-cols-2 gap-16">
-              {/* Instructions */}
-              <div className="space-y-8">
-                <div className="flex items-center gap-3 text-text-primary font-black uppercase tracking-[0.2em] text-[10px] italic">
-                  <BookOpen className="w-4 h-4 text-primary" />
-                  Execution Protocols
+            <div className="p-8 grid md:grid-cols-2 gap-10">
+              {/* Guidelines */}
+              <div className="space-y-6">
+                <div className="flex items-center gap-2 text-[#082B59] dark:text-white font-bold text-base">
+                  <BookOpen className="w-5 h-5 text-[#08B7B0]" />
+                  Examination Guidelines
                 </div>
-                <div className="space-y-6 text-text-secondary text-sm leading-relaxed italic font-medium">
-                  <div className="flex gap-3">
-                    <div className="flex-shrink-0 w-6 h-6 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center font-bold text-indigo-600 text-xs">
-                      1
+                <div className="space-y-4 text-slate-600 dark:text-slate-300 text-sm leading-relaxed">
+                  {[
+                    "Ensure you have a stable internet connection before starting the assessment.",
+                    "The countdown timer starts immediately once you select Start Assessment.",
+                    "Switching tabs or leaving full-screen mode is logged during the examination.",
+                    "Your responses are automatically saved so you can resume if interrupted.",
+                  ].map((rule, idx) => (
+                    <div key={idx} className="flex gap-3">
+                      <div className="flex-shrink-0 w-6 h-6 rounded-full bg-[#082B59]/10 dark:bg-[#08B7B0]/20 flex items-center justify-center font-bold text-[#082B59] dark:text-[#08B7B0] text-xs tabular-nums">
+                        {idx + 1}
+                      </div>
+                      <p>{rule}</p>
                     </div>
-                    <p>
-                      Ensure you have a stable internet connection before
-                      starting the assessment.
-                    </p>
-                  </div>
-                  <div className="flex gap-3">
-                    <div className="flex-shrink-0 w-6 h-6 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center font-bold text-indigo-600 text-xs">
-                      2
-                    </div>
-                    <p>
-                      The timer starts immediately after you click the "Start
-                      Assessment" button.
-                    </p>
-                  </div>
-                  <div className="flex gap-3">
-                    <div className="flex-shrink-0 w-6 h-6 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center font-bold text-indigo-600 text-xs">
-                      3
-                    </div>
-                    <p>
-                      Tab switching or exiting full-screen mode may result in
-                      automatic submission or warnings.
-                    </p>
-                  </div>
-                  <div className="flex gap-3">
-                    <div className="flex-shrink-0 w-6 h-6 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center font-bold text-indigo-600 text-xs">
-                      4
-                    </div>
-                    <p>
-                      Your answers are auto-saved. If disconnected, you can
-                      resume by re-entering the assessment.
-                    </p>
-                  </div>
+                  ))}
                 </div>
 
                 {assessmentMeta?.instructions && (
-                  <div className="mt-8 p-4 bg-slate-50 dark:bg-slate-950/50 rounded-2xl border border-slate-100 dark:border-slate-800">
-                    <p className="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-widest mb-2">
-                      Subject Specifics
+                  <div className="p-4 bg-[#F4F7FB] dark:bg-slate-800/60 rounded-xl border border-slate-200 dark:border-slate-700">
+                    <p className="text-xs font-bold text-[#082B59] dark:text-[#08B7B0] uppercase tracking-wider mb-1">
+                      Subject Instructions
                     </p>
-                    <p className="text-slate-700 dark:text-slate-300 text-sm italic">
+                    <p className="text-slate-600 dark:text-slate-300 text-sm">
                       {assessmentMeta.instructions}
                     </p>
                   </div>
@@ -671,99 +791,80 @@ export default function UnifiedAssessment() {
               </div>
 
               {/* Start Configuration */}
-              <div className="space-y-8">
+              <div className="space-y-6">
                 {assessmentPaid ? (
-                  <div className="space-y-8">
-                    <div className="space-y-4">
+                  <div className="space-y-6">
+                    <div className="space-y-3">
                       <div className="flex items-center justify-between">
-                        <h3 className="text-xl font-black text-slate-900 dark:text-white uppercase italic tracking-tight">
+                        <h3 className="text-lg font-bold text-[#082B59] dark:text-white">
                           Select Assessment Part
                         </h3>
                         {isFree && (
-                          <span className="px-3 py-1 bg-green-50 dark:bg-green-900/30 text-[10px] font-black uppercase tracking-widest text-green-600 rounded-lg border border-green-100 dark:border-green-800 animate-pulse">
+                          <span className="px-2.5 py-1 bg-emerald-50 dark:bg-emerald-900/20 text-xs font-semibold text-emerald-700 dark:text-emerald-400 rounded">
                             Free Access
                           </span>
                         )}
                       </div>
-                      <p className="text-sm text-slate-500 dark:text-slate-400">
-                        Choose the specific component you wish to attempt. Each
-                        part is timed separately.
+                      <p className="text-xs text-slate-500 dark:text-slate-400">
+                        Choose the component you wish to attempt. Each part is timed independently.
                       </p>
 
-                      <div className="grid grid-cols-1 gap-4 mt-6">
-                        {["A", "B", "C", "D"].map((code) => {
-                          const assessmentPart = (
-                            assessmentMeta?.parts || []
-                          ).find(
-                            (p) => mapPartStringToCode(p.partName) === code,
-                          );
-                          const isAvailable =
-                            (assessmentMeta?.allowedParts || []).includes(
-                              code,
-                            ) || !!assessmentPart;
-                          if (!isAvailable) return null;
-
-                          const label =
-                            code === "A"
-                              ? "Objective"
-                              : code === "B"
-                                ? "Theory"
-                                : code === "C"
-                                  ? "Oral"
-                                  : "Practical";
-                          const partData = assessmentPart || {};
-                          const qCount =
-                            partData.totalQuestions ||
-                            (partData.sections || []).reduce(
-                              (sum, s) => sum + (s.questionCount || 0),
-                              0,
-                            );
-                          const duration =
-                            partData.duration || assessmentMeta?.duration || 0;
-
+                      <div className="grid grid-cols-1 gap-3">
+                        {availableParts.map((partItem) => {
+                          const isSelected = selectedPart === partItem.code;
                           return (
                             <button
-                              key={code}
-                              onClick={() => setSelectedPart(code)}
-                              className={`group relative p-6 rounded-[32px] border-2 transition-all text-left flex items-center justify-between overflow-hidden ${selectedPart === code ? "border-indigo-600 bg-indigo-50/30 dark:bg-indigo-950/20 shadow-lg shadow-indigo-600/10" : "border-slate-100 dark:border-slate-800 hover:border-slate-200 dark:hover:border-slate-700 bg-white dark:bg-slate-900"}`}
+                              key={partItem.code}
+                              type="button"
+                              onClick={() => {
+                                setSelectedPart(partItem.code);
+                                setStatusMessage("");
+                              }}
+                              className={`p-4 rounded-xl border-2 transition-all text-left flex items-center justify-between ${
+                                isSelected
+                                  ? "border-[#08B7B0] bg-[#08B7B0]/5 dark:bg-[#08B7B0]/10"
+                                  : "border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700 bg-white dark:bg-slate-900"
+                              }`}
                             >
-                              {selectedPart === code && (
-                                <div className="absolute top-0 right-0 w-32 h-32 bg-indigo-600/5 rounded-full -mr-16 -mt-16 blur-2xl"></div>
-                              )}
-
-                              <div className="flex items-center gap-6 relative z-10">
+                              <div className="flex items-center gap-4 min-w-0">
                                 <div
-                                  className={`w-14 h-14 rounded-2xl flex items-center justify-center font-black text-xl transition-all ${selectedPart === code ? "bg-indigo-600 text-white shadow-lg shadow-indigo-600/30 rotate-3" : "bg-slate-100 dark:bg-slate-800 text-slate-400 group-hover:bg-slate-200"}`}
+                                  className={`w-11 h-11 rounded-xl flex items-center justify-center font-extrabold text-base shrink-0 ${
+                                    isSelected
+                                      ? "bg-[#082B59] text-white"
+                                      : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300"
+                                  }`}
                                 >
-                                  {code}
+                                  {partItem.code}
                                 </div>
-                                <div>
-                                  <h4
-                                    className={`text-lg font-black uppercase italic tracking-tight ${selectedPart === code ? "text-indigo-600" : "text-slate-900 dark:text-white"}`}
-                                  >
-                                    {label}
+                                <div className="min-w-0">
+                                  <h4 className="text-base font-bold text-[#082B59] dark:text-white">
+                                    Part {partItem.code} — {partItem.label}
                                   </h4>
-                                  <div className="flex items-center gap-4 mt-1">
-                                    <div className="flex items-center gap-1.5 text-[10px] font-bold text-slate-400 uppercase tracking-widest">
-                                      <Layers className="w-3 h-3" />
-                                      {qCount} Questions
-                                    </div>
-                                    <div className="w-1 h-1 rounded-full bg-slate-200 dark:bg-slate-700"></div>
-                                    <div className="flex items-center gap-1.5 text-[10px] font-bold text-slate-400 uppercase tracking-widest">
-                                      <Clock className="w-3 h-3" />
-                                      {duration}m
-                                    </div>
+                                  <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+                                    {partItem.subtitle}
+                                  </p>
+                                  <div className="flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400 mt-1 tabular-nums">
+                                    {partItem.questionCount > 0 && (
+                                      <>
+                                        <span>{partItem.questionCount} Questions</span>
+                                        <span>•</span>
+                                      </>
+                                    )}
+                                    <span>{partItem.duration} mins</span>
                                   </div>
                                 </div>
                               </div>
-
                               <div
-                                className={`w-8 h-8 rounded-full flex items-center justify-center transition-all ${selectedPart === code ? "bg-indigo-600 text-white scale-100" : "bg-slate-50 dark:bg-slate-800 text-slate-300 scale-75 group-hover:scale-90"}`}
+                                className={`w-7 h-7 rounded-full flex items-center justify-center shrink-0 ml-2 ${
+                                  isSelected
+                                    ? "bg-[#08B7B0] text-white"
+                                    : "bg-slate-100 dark:bg-slate-800 text-slate-400"
+                                }`}
                               >
-                                {selectedPart === code ? (
-                                  <CheckCircle className="w-5 h-5" />
+                                {isSelected ? (
+                                  <CheckCircle className="w-4 h-4" />
                                 ) : (
-                                  <ChevronRight className="w-5 h-5" />
+                                  <ChevronRight className="w-4 h-4" />
                                 )}
                               </div>
                             </button>
@@ -772,105 +873,148 @@ export default function UnifiedAssessment() {
                       </div>
                     </div>
 
-                    {/* Essay Type Selection for English Theory */}
-                    {selectedPart === "B" &&
-                      isEnglishSubject &&
-                      essayTypes.length > 0 && (
-                        <div className="space-y-3 animate-in fade-in slide-in-from-top-2">
-                          <label className="text-sm font-bold text-slate-900 dark:text-white uppercase tracking-wider block">
-                            Essay Selection
-                          </label>
-                          <select
-                            value={selectedEssayType || ""}
-                            onChange={(e) =>
-                              setSelectedEssayType(e.target.value)
-                            }
-                            className="w-full px-4 py-3 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl text-slate-900 dark:text-white outline-none focus:ring-2 focus:ring-indigo-600 transition-all font-medium"
-                          >
-                            <option value="">
-                              -- Select Essay Category --
-                            </option>
-                            {essayTypes.map((t) => (
-                              <option key={t} value={t}>
-                                {{
-                                  letter: "Letter Writing",
-                                  article: "Article Writing",
-                                  story: "Story Writing",
-                                  debate: "Debate",
-                                }[t] || t}
-                              </option>
-                            ))}
-                          </select>
-                          {selectedEssayType &&
-                            unavailableEssayTypes.includes(
-                              selectedEssayType,
-                            ) && (
-                              <p className="text-sm text-amber-700 dark:text-amber-400">
-                                This category has no question bank yet. Starting
-                                it will return an availability error.
-                              </p>
-                            )}
+                    {/* Essay Type Selection for Theory (English / Essay-enabled) */}
+                    {isEssayTheorySelected && (
+                      <div className="space-y-3 p-4 rounded-xl bg-[#F4F7FB] dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
+                        <div>
+                          <span className="text-xs font-bold text-[#082B59] dark:text-white uppercase tracking-wider block">
+                            Choose 1 Essay Type for Theory
+                          </span>
+                          <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+                            Select one essay question type below. Comprehension and Summary Writing are automatically included with your Theory test.
+                          </p>
                         </div>
-                      )}
 
-                    {selectedPart === "C" && isEnglishSubject && (
-                      <div className="space-y-3">
-                        <span className="text-sm font-bold text-slate-900 dark:text-white uppercase tracking-wider block">
-                          Oral Mode
-                        </span>
                         <div
-                          className="grid grid-cols-2 gap-2"
+                          className="grid grid-cols-1 sm:grid-cols-2 gap-2.5"
+                          role="group"
+                          aria-label="Essay category"
+                        >
+                          {(essayTypes.length > 0 ? essayTypes : DEFAULT_ESSAY_TYPES).map(
+                            (t) => {
+                              const meta = ESSAY_TYPE_META[t] || {
+                                label: t,
+                                hint: "Essay question",
+                              };
+                              const active = selectedEssayType === t;
+                              return (
+                                <button
+                                  key={t}
+                                  type="button"
+                                  aria-pressed={active}
+                                  onClick={() => setSelectedEssayType(t)}
+                                  className={`p-3 rounded-xl border-2 text-left transition-all ${
+                                    active
+                                      ? "border-[#08B7B0] bg-white dark:bg-slate-900 shadow-sm"
+                                      : "border-slate-200 dark:border-slate-700 bg-white/70 dark:bg-slate-900/60 hover:border-slate-300"
+                                  }`}
+                                >
+                                  <div className="flex items-center justify-between gap-2">
+                                    <span className="text-sm font-bold text-[#082B59] dark:text-white">
+                                      {meta.label}
+                                    </span>
+                                    {active && (
+                                      <CheckCircle className="w-4 h-4 text-[#08B7B0] shrink-0" />
+                                    )}
+                                  </div>
+                                  <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
+                                    {meta.hint}
+                                  </p>
+                                </button>
+                              );
+                            },
+                          )}
+                        </div>
+
+                        <div className="text-xs font-medium text-[#082B59] dark:text-[#08B7B0] bg-white dark:bg-slate-900 px-3 py-2 rounded-lg border border-slate-200 dark:border-slate-700">
+                          Theory Structure: 1 Selected Essay + Comprehension + Summary Writing
+                        </div>
+
+                        {selectedEssayType &&
+                          unavailableEssayTypes.includes(selectedEssayType) && (
+                            <p className="text-xs text-amber-700 dark:text-amber-400">
+                              This category currently has no question bank available.
+                            </p>
+                          )}
+                      </div>
+                    )}
+
+                    {/* Oral Candidate Mode Selection */}
+                    {isOralSelected && (
+                      <div className="space-y-3 p-4 rounded-xl bg-[#F4F7FB] dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
+                        <div>
+                          <span className="text-xs font-bold text-[#082B59] dark:text-white uppercase tracking-wider block">
+                            Select Oral Mode
+                          </span>
+                          <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+                            Choose whether to take Oral WASSCE (with audio) or Oral Private (without audio).
+                          </p>
+                        </div>
+
+                        <div
+                          className="grid grid-cols-1 sm:grid-cols-2 gap-2.5"
                           role="group"
                           aria-label="Oral mode"
                         >
                           {[
-                            { value: "school", label: "Oral School" },
-                            { value: "private", label: "Oral Private" },
-                          ].map((mode) => (
-                            <button
-                              key={mode.value}
-                              type="button"
-                              aria-pressed={selectedOralMode === mode.value}
-                              onClick={() => setSelectedOralMode(mode.value)}
-                              className={`px-4 py-3 rounded-xl border font-bold transition-colors ${selectedOralMode === mode.value ? "border-indigo-600 bg-indigo-50 text-indigo-700 dark:bg-indigo-950/30 dark:text-indigo-300" : "border-slate-200 bg-white text-slate-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400"}`}
-                            >
-                              {mode.label}
-                            </button>
-                          ))}
+                            {
+                              value: "school",
+                              label: "Oral WASSCE (With Audio)",
+                              desc: "Includes audio recording; audio controls exam pacing.",
+                            },
+                            {
+                              value: "private",
+                              label: "Oral Private (Without Audio)",
+                              desc: "Text-based oral questions using the countdown timer.",
+                            },
+                          ].map((mode) => {
+                            const active = selectedOralMode === mode.value;
+                            return (
+                              <button
+                                key={mode.value}
+                                type="button"
+                                aria-pressed={active}
+                                onClick={() => setSelectedOralMode(mode.value)}
+                                className={`p-3 rounded-xl border-2 text-left transition-all ${
+                                  active
+                                    ? "border-[#08B7B0] bg-white dark:bg-slate-900 shadow-sm"
+                                    : "border-slate-200 dark:border-slate-700 bg-white/70 dark:bg-slate-900/60 hover:border-slate-300"
+                                }`}
+                              >
+                                <div className="flex items-center justify-between gap-2">
+                                  <span className="text-sm font-bold text-[#082B59] dark:text-white">
+                                    {mode.label}
+                                  </span>
+                                  {active && (
+                                    <CheckCircle className="w-4 h-4 text-[#08B7B0] shrink-0" />
+                                  )}
+                                </div>
+                                <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
+                                  {mode.desc}
+                                </p>
+                              </button>
+                            );
+                          })}
                         </div>
-                        <p className="text-xs text-slate-500 dark:text-slate-400">
-                          {selectedOralMode === "school"
-                            ? "The recording controls the assessment duration."
-                            : "A countdown uses the duration configured for this assessment."}
-                        </p>
                       </div>
                     )}
 
-                    <div className="pt-4 space-y-6">
-                      <label className="flex items-center gap-3 group cursor-pointer">
-                        <div className="relative">
-                          <input
-                            type="checkbox"
-                            checked={acceptedRules}
-                            onChange={(e) => setAcceptedRules(e.target.checked)}
-                            className="sr-only"
-                          />
-                          <div
-                            className={`w-6 h-6 rounded-lg border-2 transition-all flex items-center justify-center ${acceptedRules ? "border-indigo-600 bg-indigo-600" : "border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 group-hover:border-indigo-300"}`}
-                          >
-                            {acceptedRules && (
-                              <CheckCircle className="w-4 h-4 text-white" />
-                            )}
-                          </div>
-                        </div>
+                    <div className="pt-2 space-y-4">
+                      <label className="flex items-center gap-3 cursor-pointer">
+                        <input
+                          type="checkbox"
+                          checked={acceptedRules}
+                          onChange={(e) => setAcceptedRules(e.target.checked)}
+                          className="w-4 h-4 accent-[#08B7B0] rounded"
+                        />
                         <span className="text-sm font-medium text-slate-700 dark:text-slate-300">
-                          I have read and agree to all exam protocols
+                          I have read and agree to all examination guidelines
                         </span>
                       </label>
 
                       {statusMessage && (
-                        <div className="p-3 bg-rose-50 dark:bg-rose-950/30 border border-rose-100 dark:border-rose-900/50 rounded-xl flex items-center gap-2 text-rose-600 dark:text-rose-400 text-sm">
-                          <AlertCircle className="w-4 h-4" />
+                        <div className="p-3 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-xl flex items-center gap-2 text-red-700 dark:text-red-300 text-xs">
+                          <AlertCircle className="w-4 h-4 shrink-0" />
                           {statusMessage}
                         </div>
                       )}
@@ -880,46 +1024,39 @@ export default function UnifiedAssessment() {
                         disabled={
                           loading ||
                           !acceptedRules ||
-                          (selectedPart === "B" &&
-                            isEnglishSubject &&
-                            !selectedEssayType)
+                          (isEssayTheorySelected && !selectedEssayType)
                         }
-                        className="w-full py-4 bg-indigo-600 hover:bg-indigo-700 disabled:opacity-50 disabled:cursor-not-allowed text-white font-bold rounded-2xl shadow-xl shadow-indigo-600/20 transition-all flex items-center justify-center gap-2 group"
+                        className="btn-teal w-full py-3.5 justify-center disabled:opacity-50 disabled:cursor-not-allowed"
                       >
-                        {loading ? "Initializing..." : "Start Assessment"}
-                        {!loading && (
-                          <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-                        )}
+                        {loading ? "Starting Assessment..." : "Start Assessment"}
+                        {!loading && <ArrowRight className="w-4 h-4" />}
                       </button>
                     </div>
                   </div>
                 ) : (
-                  <div className="p-8 rounded-3xl bg-slate-50 dark:bg-slate-950/50 border border-slate-100 dark:border-slate-800 flex flex-col items-center text-center">
-                    <div className="w-16 h-16 bg-white dark:bg-slate-900 rounded-2xl flex items-center justify-center shadow-sm mb-4">
-                      <ShieldAlert className="w-8 h-8 text-amber-500" />
+                  <div className="p-6 rounded-2xl bg-[#F4F7FB] dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 flex flex-col items-center text-center space-y-4">
+                    <div className="w-14 h-14 bg-white dark:bg-slate-900 rounded-2xl flex items-center justify-center shadow-sm">
+                      <ShieldAlert className="w-7 h-7 text-[#F5B82E]" />
                     </div>
-                    <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-                      Authorization Required
-                    </h3>
-                    <p className="text-sm text-slate-500 dark:text-slate-400 mt-2 mb-6">
-                      You must be enrolled and have an active subscription to
-                      attempt this assessment.
-                    </p>
-                    <div className="w-full p-4 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 flex items-center justify-between mb-8">
-                      <span className="text-xs font-bold uppercase tracking-widest text-slate-400">
-                        Access Fee
-                      </span>
-                      <span className="text-xl font-black text-indigo-600">
-                        D{getAssessmentPrice(assessmentMeta).toLocaleString()}
+                    <div>
+                      <h3 className="text-lg font-bold text-[#082B59] dark:text-white">
+                        Enrollment Required
+                      </h3>
+                      <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
+                        Activate your 30-day assessment pass to unlock all WASSCE subjects and grading.
+                      </p>
+                    </div>
+                    <div className="w-full p-3.5 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-700 flex items-center justify-between tabular-nums">
+                      <span className="text-xs font-semibold text-slate-500">Access Fee</span>
+                      <span className="text-xl font-extrabold text-[#082B59] dark:text-white">
+                        {formatDalasi(getAssessmentPrice(assessmentMeta))}
                       </span>
                     </div>
                     <button
-                      onClick={() =>
-                        navigate(`/payment/${assessmentMeta?._id}`)
-                      }
-                      className="w-full py-4 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-2xl shadow-xl shadow-indigo-600/20 transition-all flex items-center justify-center gap-2"
+                      onClick={() => navigate(`/payment/${assessmentMeta?._id}`)}
+                      className="btn-primary w-full py-3 justify-center"
                     >
-                      Process Payment
+                      Proceed to Payment
                       <ExternalLink className="w-4 h-4" />
                     </button>
                   </div>
@@ -940,53 +1077,50 @@ export default function UnifiedAssessment() {
     );
   }
 
-  // EXAM STARTED VIEW
+  // SUBMISSION COMPLETED VIEW
   if (submissionResult) {
     return (
-      <div className="min-h-screen bg-white dark:bg-slate-950 flex flex-col">
-        <div className="flex-1 flex flex-col items-center justify-center p-8 text-center max-w-2xl mx-auto">
-          <div className="w-24 h-24 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center mb-8">
-            <CheckCircle className="w-12 h-12 text-green-600" />
+      <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex flex-col items-center justify-center p-6">
+        <div className="card p-10 max-w-lg w-full text-center space-y-6">
+          <div className="w-20 h-20 bg-emerald-50 dark:bg-emerald-900/20 rounded-full flex items-center justify-center mx-auto">
+            <CheckCircle className="w-10 h-10 text-emerald-600" />
           </div>
-          <h1 className="text-4xl font-black text-slate-900 dark:text-white tracking-tight">
-            Examination Completed
-          </h1>
-          <p className="text-slate-500 dark:text-slate-400 mt-4 text-lg">
-            Your response has been securely recorded and submitted for grading.
-          </p>
+          <div className="space-y-2">
+            <h1 className="text-3xl font-extrabold text-[#082B59] dark:text-white">
+              Assessment Submitted
+            </h1>
+            <p className="text-sm text-slate-600 dark:text-slate-400">
+              Your responses have been recorded and submitted for grading.
+            </p>
+          </div>
 
-          <div className="grid grid-cols-2 gap-4 w-full mt-12">
-            <div className="p-6 bg-slate-50 dark:bg-slate-900 rounded-3xl border border-slate-100 dark:border-slate-800">
-              <p className="text-xs font-bold text-slate-400 uppercase tracking-widest">
-                Submission ID
-              </p>
-              <p className="text-sm font-bold text-slate-900 dark:text-white mt-1 break-all">
+          <div className="grid grid-cols-2 gap-4 text-left">
+            <div className="p-4 bg-[#F4F7FB] dark:bg-slate-800 rounded-xl">
+              <p className="text-xs text-slate-500 dark:text-slate-400">Attempt ID</p>
+              <p className="text-sm font-bold text-[#082B59] dark:text-white font-mono mt-1">
                 {attemptId?.slice(-8).toUpperCase()}
               </p>
             </div>
-            <div className="p-6 bg-slate-50 dark:bg-slate-900 rounded-3xl border border-slate-100 dark:border-slate-800">
-              <p className="text-xs font-bold text-slate-400 uppercase tracking-widest">
-                Status
-              </p>
-              <p className="text-sm font-bold text-green-600 mt-1 uppercase tracking-wider">
-                Success
+            <div className="p-4 bg-[#F4F7FB] dark:bg-slate-800 rounded-xl">
+              <p className="text-xs text-slate-500 dark:text-slate-400">Status</p>
+              <p className="text-sm font-bold text-emerald-600 dark:text-emerald-400 mt-1">
+                Submitted
               </p>
             </div>
           </div>
 
-          <div className="mt-12 flex flex-col sm:flex-row gap-4 w-full">
+          <div className="flex flex-col sm:flex-row gap-3 pt-2">
             <button
               onClick={() => navigate(`/assessment/results/${attemptId}`)}
-              className="flex-1 py-4 bg-indigo-600 text-white font-bold rounded-2xl shadow-xl shadow-indigo-600/20 hover:bg-indigo-700 transition-all flex items-center justify-center gap-2"
+              className="btn-teal flex-1 py-3 justify-center"
             >
-              View Full Results
-              <ArrowRight className="w-4 h-4" />
+              View Detailed Results <ArrowRight className="w-4 h-4" />
             </button>
             <button
               onClick={() => navigate("/results")}
-              className="flex-1 py-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white font-bold rounded-2xl hover:bg-slate-50 dark:hover:bg-slate-800 transition-all"
+              className="btn-outline flex-1 py-3 justify-center"
             >
-              History Terminal
+              Examination History
             </button>
           </div>
         </div>
@@ -995,347 +1129,326 @@ export default function UnifiedAssessment() {
   }
 
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-slate-950 flex flex-col text-slate-900 dark:text-slate-100 selection:bg-indigo-100 dark:selection:bg-indigo-900/50">
-      {/* PROFESSIONAL CBT HEADER */}
-      <header className="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 h-20 flex-shrink-0 sticky top-0 z-[60] shadow-sm px-4 lg:px-8">
-        <div className="h-full max-w-full mx-auto flex items-center justify-between gap-4">
-          {/* Header Left: Branding & Subject */}
-          <div className="flex items-center gap-6 overflow-hidden">
-            <div className="hidden sm:flex items-center gap-2.5">
-              <div className="w-10 h-10 bg-indigo-600 rounded-xl flex items-center justify-center text-white font-black text-xl shadow-lg shadow-indigo-600/20">
-                E
-              </div>
-              <div className="leading-none">
-                <p className="text-xs font-black uppercase tracking-widest text-indigo-600">
-                  ESNex Learning
-                </p>
-                <p className="text-[10px] font-bold text-slate-400 uppercase">
-                  Technologies
-                </p>
-              </div>
+    <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex flex-col">
+      {/* Exam Header */}
+      <header className="bg-[#082B59] text-white sticky top-0 z-[60] shadow-md px-4 lg:px-8 py-3">
+        <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
+          <div className="flex items-center gap-4 min-w-0">
+            <div className="hidden sm:flex w-10 h-10 bg-white/10 rounded-xl items-center justify-center text-[#F5B82E]">
+              <GraduationCap className="w-5 h-5" />
             </div>
-            <div className="w-px h-10 bg-slate-200 dark:bg-slate-800 hidden sm:block"></div>
             <div className="min-w-0">
-              <h2 className="text-lg font-black tracking-tight truncate leading-tight uppercase italic">
+              <h2 className="text-base sm:text-lg font-bold truncate leading-tight">
                 {assessmentMeta?.name}
               </h2>
-              <p className="text-[10px] font-bold text-slate-500 uppercase tracking-widest mt-0.5 truncate">
-                {assessmentMeta?.subject} —{" "}
-                <span className="text-indigo-600">PART {selectedPart}</span>
+              <p className="text-xs text-slate-300 truncate">
+                {assessmentMeta?.subject} •{" "}
+                <span className="text-[#08B7B0] font-semibold">Part {selectedPart}</span>
               </p>
             </div>
           </div>
 
-          {/* Header Right: Stats & Timer */}
-          <div className="flex items-center gap-3 lg:gap-8 flex-shrink-0">
-            {/* Progress Stats */}
+          <div className="flex items-center gap-4 flex-shrink-0">
             <div className="hidden md:flex flex-col items-end gap-1">
-              <div className="flex items-center gap-3 text-[10px] font-black uppercase tracking-widest text-slate-500">
-                <span>Progress</span>
-                <span className="text-slate-900 dark:text-white">
-                  {answeredCount} / {assessment.length}
+              <div className="text-xs text-slate-200 tabular-nums">
+                Progress: <strong>{answeredCount} / {assessment.length}</strong>
+              </div>
+              <div className="w-32 h-1.5 bg-white/15 rounded-full overflow-hidden">
+                <div
+                  className="h-full bg-[#08B7B0] transition-all duration-300"
+                  style={{ width: `${progressPercent}%` }}
+                />
+              </div>
+            </div>
+
+            {started && lastSavedTime && (
+              <div className="hidden sm:flex items-center gap-1.5 text-xs text-emerald-300 bg-emerald-500/15 px-3 py-1 rounded-lg">
+                <Save className="w-3.5 h-3.5" />
+                <span>
+                  Saved{" "}
+                  {lastSavedTime.toLocaleTimeString([], {
+                    hour: "2-digit",
+                    minute: "2-digit",
+                    second: "2-digit",
+                  })}
                 </span>
               </div>
-              <div className="w-32 h-1.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
-                <div
-                  className="h-full bg-indigo-600 transition-all duration-500 ease-out"
-                  style={{ width: `${progressPercent}%` }}
-                ></div>
+            )}
+
+            <div
+              className={`flex items-center gap-2.5 px-4 py-2 rounded-xl border ${
+                timeLeft < 300
+                  ? "bg-red-600/25 border-red-400 text-red-100"
+                  : "bg-white/10 border-white/15 text-white"
+              }`}
+            >
+              <Clock className="w-4 h-4 text-[#08B7B0]" />
+              <div>
+                <p className="text-lg font-extrabold font-mono tabular-nums leading-none">
+                  {formatTime(timeLeft)}
+                </p>
+                <p className="text-[10px] text-slate-300 leading-none mt-0.5">Remaining</p>
               </div>
             </div>
-
-            {/* Global Timer */}
-            <div className="flex items-center gap-4">
-              {started && lastSavedTime && (
-                <div className="hidden sm:flex items-center gap-1.5 text-[9px] font-bold text-success uppercase tracking-widest bg-success/5 px-3 py-1 rounded-full border border-success/10">
-                  <Save className="w-3 h-3" />
-                  <span>
-                    Saved{" "}
-                    {lastSavedTime.toLocaleTimeString([], {
-                      hour: "2-digit",
-                      minute: "2-digit",
-                      second: "2-digit",
-                    })}
-                  </span>
-                </div>
-              )}
-
-              <div
-                className={`flex items-center gap-3 px-5 py-3 rounded-2xl border transition-all ${timeLeft < 300 ? "bg-rose-50 border-rose-200 dark:bg-rose-950/20 dark:border-rose-900/50 animate-pulse" : "bg-slate-50 dark:bg-slate-800/50 border-slate-100 dark:border-slate-800"}`}
-              >
-                <Clock
-                  className={`w-5 h-5 ${timeLeft < 300 ? "text-rose-600" : "text-indigo-600"}`}
-                />
-                <div className="leading-none">
-                  <p
-                    className={`text-xl font-black tabular-nums tracking-tighter ${timeLeft < 300 ? "text-rose-600" : "text-slate-900 dark:text-white"}`}
-                  >
-                    {formatTime(timeLeft)}
-                  </p>
-                  <p className="text-[9px] font-bold text-slate-400 uppercase tracking-widest mt-0.5">
-                    Remaining
-                  </p>
-                </div>
-              </div>
-            </div>
-
           </div>
         </div>
       </header>
 
-      <div className="flex-1 relative">
-        {/* MAIN QUESTION AREA */}
-        <main className="p-4 lg:p-10 scroll-smooth bg-white dark:bg-slate-950 transition-all">
-          <div className="max-w-6xl mx-auto space-y-12">
-            {selectedPart === "C" &&
-              isEnglishSubject &&
-              selectedOralMode === "school" && (
-                <section className="max-w-3xl mx-auto w-full p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900">
-                  <div className="flex items-center justify-between gap-4 mb-3">
-                    <h2 className="font-bold text-slate-900 dark:text-white">
-                      Oral School Audio
-                    </h2>
-                    <span className="text-sm tabular-nums text-slate-500 dark:text-slate-400">
-                      {formatTime(oralAudioCurrentTime)} /{" "}
-                      {formatTime(oralAudioDuration)}
-                    </span>
-                  </div>
-                  <progress
-                    aria-label="Audio playback progress"
-                    max={oralAudioDuration || 1}
-                    value={Math.min(
-                      oralAudioCurrentTime,
-                      oralAudioDuration || 0,
-                    )}
-                    className="w-full h-2 accent-indigo-600"
-                  />
-                  <audio
-                    ref={oralAudioRef}
-                    src={oralAudioUrl || undefined}
-                    preload="auto"
-                    onLoadedMetadata={(event) =>
-                      setOralAudioDuration(event.currentTarget.duration || 0)
-                    }
-                    onTimeUpdate={(event) =>
-                      setOralAudioCurrentTime(
-                        event.currentTarget.currentTime || 0,
-                      )
-                    }
-                    onPlay={activateOralSchoolAudio}
-                    onEnded={autoSubmit}
-                    onError={() =>
-                      setOralAudioError(
-                        "The Oral School recording could not be loaded.",
-                      )
-                    }
-                  />
-                  {!oralAudioActivated && oralAudioUrl && (
-                    <button
-                      type="button"
-                      onClick={() =>
-                        oralAudioRef.current
-                          ?.play()
-                          .catch(() =>
-                            setOralAudioError(
-                              "Unable to play the Oral School recording.",
-                            ),
-                          )
-                      }
-                      className="mt-3 px-4 py-2 rounded-lg bg-indigo-600 text-white font-bold"
-                    >
-                      Start Audio
-                    </button>
-                  )}
-                  {oralAudioError && (
-                    <p role="alert" className="mt-3 text-sm text-rose-600">
-                      {oralAudioError}
-                    </p>
-                  )}
-                </section>
-              )}
-
-            {selectedPart === "C" &&
-              isEnglishSubject &&
-              selectedOralMode === "private" && (
-                <p className="max-w-3xl mx-auto w-full text-sm text-slate-500 dark:text-slate-400">
-                  Oral Private has no audio. The assessment uses its configured
-                  countdown.
+      {/* Main Content */}
+      <main className="flex-1 p-4 lg:p-8">
+        <div className="max-w-5xl mx-auto space-y-8">
+          {/* Quick Question Palette for non-theory multi-question views */}
+          {!isEnglishTheorySession && assessment.length > 1 && (
+            <div className="card p-4">
+              <div className="flex items-center justify-between mb-2">
+                <p className="text-xs font-bold text-[#082B59] dark:text-white">
+                  Question Navigator
                 </p>
-              )}
-
-            {isEnglishTheorySession ? (
-              <div className="max-w-4xl mx-auto space-y-12 pb-12">
-                <section className="space-y-6">
-                  <h2 className="text-lg font-black uppercase text-indigo-600">
-                    Part A · Essay Writing
-                  </h2>
-                  {englishTheoryGroups.essay.map(({ question, index }) => (
-                    <article
-                      key={question.questionId || index}
-                      className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900 lg:p-8"
-                    >
-                      <QuestionContent
-                        question={question}
-                        index={index}
-                        total={assessment.length}
-                        answer={answers[index]}
-                        onAnswerChange={(value) =>
-                          handleAnswerAt(index, value)
-                        }
-                      />
-                    </article>
-                  ))}
-                </section>
-
-                <section className="space-y-6 border-t border-slate-200 dark:border-slate-800 pt-10">
-                  <h2 className="text-lg font-black uppercase text-indigo-600">
-                    Part B · Comprehension
-                  </h2>
-                  {englishTheoryGroups.comprehension[0]?.question.passage && (
-                    <div className="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 whitespace-pre-wrap font-serif leading-relaxed">
-                      {englishTheoryGroups.comprehension[0].question.passage}
-                    </div>
-                  )}
-                  {englishTheoryGroups.comprehension.map(
-                    ({ question, index }) => (
-                      <article
-                        key={question.questionId}
-                        className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900 lg:p-8"
-                      >
-                        <QuestionContent
-                          question={question}
-                          index={index}
-                          total={assessment.length}
-                          answer={answers[index]}
-                          onAnswerChange={(value) =>
-                            handleAnswerAt(index, value)
-                          }
-                        />
-                      </article>
-                    ),
-                  )}
-                </section>
-
-                <section className="space-y-6 border-t border-slate-200 dark:border-slate-800 pt-10">
-                  <h2 className="text-lg font-black uppercase text-indigo-600">
-                    Part C · Summary Writing
-                  </h2>
-                  {englishTheoryGroups.summary[0]?.question.passage && (
-                    <div className="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 whitespace-pre-wrap font-serif leading-relaxed">
-                      {englishTheoryGroups.summary[0].question.passage}
-                    </div>
-                  )}
-                  {englishTheoryGroups.summary.map(({ question, index }) => (
-                    <article
-                      key={question.questionId}
-                      className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900 lg:p-8"
-                    >
-                      <QuestionContent
-                        question={question}
-                        index={index}
-                        total={assessment.length}
-                        answer={answers[index]}
-                        onAnswerChange={(value) =>
-                          handleAnswerAt(index, value)
-                        }
-                      />
-                    </article>
-                  ))}
-                </section>
+                <p className="text-xs text-slate-500 dark:text-slate-400 tabular-nums">
+                  {answeredCount} of {assessment.length} answered
+                </p>
               </div>
-            ) : (
-              <div className="max-w-4xl mx-auto space-y-8 pb-12">
-                {assessment.map((question, index) => {
-                  const showPassage =
-                    question.passage &&
-                    question.passage !== assessment[index - 1]?.passage;
-
+              <div className="flex flex-wrap gap-1.5 tabular-nums">
+                {assessment.map((_, idx) => {
+                  const answered = !isBlankAnswer(answers[idx]);
                   return (
-                    <article
-                      id={`assessment-question-${index + 1}`}
-                      key={question.questionId || question.id || index}
-                      className="scroll-mt-24 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900 lg:p-8"
+                    <button
+                      key={idx}
+                      type="button"
+                      onClick={() => {
+                        const el = document.getElementById(`assessment-question-${idx + 1}`);
+                        if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+                      }}
+                      className={`w-8 h-8 rounded-lg text-xs font-bold transition-colors ${
+                        answered
+                          ? "bg-[#08B7B0] text-white"
+                          : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700"
+                      }`}
                     >
-                      {showPassage && (
-                        <div className="mb-8 rounded-2xl bg-slate-50 p-6 dark:bg-slate-950/50">
-                          <div className="mb-4 flex items-center gap-2">
-                            <BookOpen className="h-5 w-5 text-indigo-600" />
-                            <h3 className="text-sm font-black uppercase tracking-[0.2em] text-indigo-600">
-                              Reading Passage
-                            </h3>
-                          </div>
-                          <div className="whitespace-pre-wrap font-serif text-lg leading-relaxed text-slate-600 dark:text-slate-400">
-                            {question.passage}
-                          </div>
-                        </div>
-                      )}
-                      <QuestionContent
-                        question={question}
-                        index={index}
-                        total={assessment.length}
-                        answer={answers[index]}
-                        onAnswerChange={(value) =>
-                          handleAnswerAt(index, value)
-                        }
-                      />
-                    </article>
+                      {idx + 1}
+                    </button>
                   );
                 })}
               </div>
+            </div>
+          )}
+
+          {isOralSelected &&
+            selectedOralMode === "school" && (
+              <section className="card p-6 space-y-3">
+                <div className="flex items-center justify-between gap-4">
+                  <h2 className="font-bold text-[#082B59] dark:text-white">
+                    Oral WASSCE Audio
+                  </h2>
+                  <span className="text-sm font-mono tabular-nums text-slate-600 dark:text-slate-300">
+                    {formatTime(oralAudioCurrentTime)} / {formatTime(oralAudioDuration)}
+                  </span>
+                </div>
+                <progress
+                  aria-label="Audio playback progress"
+                  max={oralAudioDuration || 1}
+                  value={Math.min(oralAudioCurrentTime, oralAudioDuration || 0)}
+                  className="w-full h-2 accent-[#08B7B0]"
+                />
+                <audio
+                  ref={oralAudioRef}
+                  src={oralAudioUrl || undefined}
+                  preload="auto"
+                  onLoadedMetadata={(event) =>
+                    setOralAudioDuration(event.currentTarget.duration || 0)
+                  }
+                  onTimeUpdate={(event) =>
+                    setOralAudioCurrentTime(event.currentTarget.currentTime || 0)
+                  }
+                  onPlay={activateOralSchoolAudio}
+                  onEnded={autoSubmit}
+                  onError={() =>
+                    setOralAudioError("The Oral WASSCE audio recording could not be loaded.")
+                  }
+                />
+                {!oralAudioActivated && oralAudioUrl && (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      oralAudioRef.current
+                        ?.play()
+                        .catch(() =>
+                          setOralAudioError("Unable to play the Oral WASSCE audio recording.")
+                        )
+                    }
+                    className="btn-primary px-5 py-2 text-xs"
+                  >
+                    Start Audio
+                  </button>
+                )}
+                {oralAudioError && (
+                  <p role="alert" className="text-sm text-red-600">
+                    {oralAudioError}
+                  </p>
+                )}
+              </section>
             )}
 
-            <div className="mx-auto flex max-w-4xl justify-end border-t border-slate-100 pb-12 pt-8 dark:border-slate-800">
-              <button
-                onClick={() => setShowSubmitConfirm(true)}
-                className="flex items-center gap-2 rounded-2xl bg-green-600 px-10 py-4 font-bold text-white shadow-xl shadow-green-600/20 transition-all hover:bg-green-700"
-              >
-                Submit Assessment
-                <Send className="h-5 w-5" />
-              </button>
+          {isOralSelected &&
+            selectedOralMode === "private" && (
+              <div className="card p-4 text-sm text-slate-600 dark:text-slate-300">
+                Oral Private mode (without audio) — answer the questions directly using the countdown timer.
+              </div>
+            )}
+
+          {isEnglishTheorySession ? (
+            <div className="space-y-10 pb-8">
+              <section className="space-y-5">
+                <h2 className="text-lg font-bold text-[#082B59] dark:text-[#08B7B0]">
+                  Part A · Essay Writing
+                </h2>
+                {englishTheoryGroups.essay.map(({ question, index }) => (
+                  <article key={question.questionId || index} className="card p-6 lg:p-8">
+                    <QuestionContent
+                      question={question}
+                      index={index}
+                      total={assessment.length}
+                      answer={answers[index]}
+                      onAnswerChange={(value) => handleAnswerAt(index, value)}
+                    />
+                  </article>
+                ))}
+              </section>
+
+              <section className="space-y-5 border-t border-slate-200 dark:border-slate-800 pt-8">
+                <h2 className="text-lg font-bold text-[#082B59] dark:text-[#08B7B0]">
+                  Part B · Comprehension
+                </h2>
+                {englishTheoryGroups.comprehension[0]?.question.passage && (
+                  <div className="card p-6 whitespace-pre-wrap font-serif leading-relaxed text-slate-700 dark:text-slate-300 bg-white dark:bg-slate-900">
+                    {englishTheoryGroups.comprehension[0].question.passage}
+                  </div>
+                )}
+                {englishTheoryGroups.comprehension.map(({ question, index }) => (
+                  <article key={question.questionId} className="card p-6 lg:p-8">
+                    <QuestionContent
+                      question={question}
+                      index={index}
+                      total={assessment.length}
+                      answer={answers[index]}
+                      onAnswerChange={(value) => handleAnswerAt(index, value)}
+                    />
+                  </article>
+                ))}
+              </section>
+
+              <section className="space-y-5 border-t border-slate-200 dark:border-slate-800 pt-8">
+                <h2 className="text-lg font-bold text-[#082B59] dark:text-[#08B7B0]">
+                  Part C · Summary Writing
+                </h2>
+                {englishTheoryGroups.summary[0]?.question.passage && (
+                  <div className="card p-6 whitespace-pre-wrap font-serif leading-relaxed text-slate-700 dark:text-slate-300 bg-white dark:bg-slate-900">
+                    {englishTheoryGroups.summary[0].question.passage}
+                  </div>
+                )}
+                {englishTheoryGroups.summary.map(({ question, index }) => (
+                  <article key={question.questionId} className="card p-6 lg:p-8">
+                    <QuestionContent
+                      question={question}
+                      index={index}
+                      total={assessment.length}
+                      answer={answers[index]}
+                      onAnswerChange={(value) => handleAnswerAt(index, value)}
+                    />
+                  </article>
+                ))}
+              </section>
             </div>
+          ) : (
+            <div className="space-y-6 pb-8">
+              {assessment.map((question, index) => {
+                const showPassage =
+                  question.passage &&
+                  question.passage !== assessment[index - 1]?.passage;
+
+                return (
+                  <article
+                    id={`assessment-question-${index + 1}`}
+                    key={question.questionId || question.id || index}
+                    className="scroll-mt-24 card p-6 lg:p-8"
+                  >
+                    {showPassage && (
+                      <div className="mb-6 rounded-xl bg-[#F4F7FB] dark:bg-slate-800/60 p-5 border border-slate-200 dark:border-slate-700">
+                        <div className="mb-3 flex items-center gap-2">
+                          <BookOpen className="h-4 w-4 text-[#08B7B0]" />
+                          <h3 className="text-xs font-bold uppercase tracking-wider text-[#082B59] dark:text-[#08B7B0]">
+                            Reading Passage
+                          </h3>
+                        </div>
+                        <div className="whitespace-pre-wrap font-serif text-base leading-relaxed text-slate-700 dark:text-slate-300">
+                          {question.passage}
+                        </div>
+                      </div>
+                    )}
+                    <QuestionContent
+                      question={question}
+                      index={index}
+                      total={assessment.length}
+                      answer={answers[index]}
+                      onAnswerChange={(value) => handleAnswerAt(index, value)}
+                    />
+                  </article>
+                );
+              })}
+            </div>
+          )}
+
+          <div className="flex justify-end border-t border-slate-200 dark:border-slate-800 pt-6 pb-12">
+            <button
+              onClick={() => setShowSubmitConfirm(true)}
+              className="btn-teal px-8 py-3.5 text-sm"
+            >
+              Submit Assessment
+              <Send className="h-4 w-4" />
+            </button>
           </div>
-        </main>
-      </div>
+        </div>
+      </main>
 
-      {/* CONFIRM SUBMIT MODAL */}
+      {/* Confirm Modal */}
       {showSubmitConfirm && (
-        <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 lg:p-8">
+        <div className="fixed inset-0 z-[100] flex items-center justify-center p-4">
           <div
-            className="absolute inset-0 bg-slate-950/80 backdrop-blur-sm"
+            className="absolute inset-0 bg-[#082B59]/75 backdrop-blur-sm"
             onClick={() => setShowSubmitConfirm(false)}
-          ></div>
-          <div className="bg-white dark:bg-slate-900 w-full max-w-xl rounded-[40px] p-10 lg:p-12 relative shadow-2xl animate-in zoom-in-95 duration-200">
-            <div className="w-20 h-20 bg-indigo-50 dark:bg-indigo-900/30 rounded-full flex items-center justify-center mb-10 mx-auto">
-              <Send className="w-10 h-10 text-indigo-600" />
+          />
+          <div className="card w-full max-w-md p-8 relative text-center space-y-6">
+            <div className="w-16 h-16 bg-[#08B7B0]/15 rounded-full flex items-center justify-center mx-auto">
+              <Send className="w-7 h-7 text-[#08B7B0]" />
             </div>
-            <h3 className="text-3xl font-black text-slate-900 dark:text-white tracking-tight text-center">
-              Ready to Submit?
-            </h3>
-            <p className="text-slate-500 dark:text-slate-400 mt-4 text-center leading-relaxed">
-              You have answered{" "}
-              <span className="font-bold text-indigo-600">{answeredCount}</span>{" "}
-              of{" "}
-              <span className="font-bold text-indigo-600">
-                {assessment.length}
-              </span>{" "}
-              questions.
-              {assessment.length - answeredCount > 0 &&
-                ` There are still ${assessment.length - answeredCount} unanswered questions.`}
-            </p>
+            <div>
+              <h3 className="text-2xl font-bold text-[#082B59] dark:text-white">
+                Ready to Submit?
+              </h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400 mt-2">
+                You have answered{" "}
+                <strong className="text-[#082B59] dark:text-white tabular-nums">
+                  {answeredCount} of {assessment.length}
+                </strong>{" "}
+                questions.
+                {assessment.length - answeredCount > 0 &&
+                  ` ${assessment.length - answeredCount} questions remain unanswered.`}
+              </p>
+            </div>
 
-            <div className="mt-12 flex flex-col gap-3">
+            <div className="flex flex-col gap-2.5">
               <button
                 onClick={submitAssessment}
                 disabled={loading}
-                className="w-full py-5 bg-green-600 text-white font-black uppercase tracking-[0.2em] text-sm rounded-[24px] shadow-2xl shadow-green-600/30 hover:bg-green-700 transition-all"
+                className="btn-teal w-full py-3 justify-center"
               >
                 {loading ? "Submitting..." : "Yes, Submit Assessment"}
               </button>
               <button
                 onClick={() => setShowSubmitConfirm(false)}
-                className="w-full py-5 text-slate-400 hover:text-slate-900 dark:hover:text-white font-black uppercase tracking-[0.2em] text-sm transition-colors"
+                className="btn-outline w-full py-2.5 justify-center text-xs"
               >
-                Wait, Go Back
+                Continue Reviewing
               </button>
             </div>
           </div>
@@ -1349,28 +1462,55 @@ export default function UnifiedAssessment() {
    SUB-COMPONENT: QUESTION CONTENT
 ========================= */
 function QuestionContent({ question, index, total, answer, onAnswerChange }) {
-  const isTheory =
-    question?.type === "theory" ||
-    question?.questionType === "theory" ||
-    question?.type === "essay";
-  const isSummary = question?.type === "summary";
+  const qType = String(
+    question?.type || question?.questionType || "",
+  )
+    .trim()
+    .toLowerCase();
+  const partType = String(question?.partType || "")
+    .trim()
+    .toLowerCase();
   const options = useMemo(() => {
     if (!question?.options) return [];
     if (Array.isArray(question.options)) return question.options;
     return Object.values(question.options);
   }, [question]);
 
+  const isSummary = qType === "summary";
+  const isComprehension = qType === "comprehension";
+  const isWrittenQuestion =
+    !isSummary &&
+    !isComprehension &&
+    (["theory", "essay", "practical", "text", "short-answer", "written", "structured"].includes(qType) ||
+      (options.length === 0 &&
+        (partType === "theory" || partType === "practical" || qType !== "oral")));
+
   return (
-    <div className="space-y-10">
-      <div className="flex flex-col gap-2">
-        <div className="flex items-center gap-4 text-[11px] font-black uppercase tracking-[0.3em] text-indigo-600">
-          <span className="px-3 py-1 bg-indigo-50 dark:bg-indigo-900/40 rounded-lg">
-            {question?.sectionName || `Question ${index + 1}`} · {index + 1} of{" "}
-            {total}
+    <div className="space-y-6">
+      <div className="space-y-3">
+        <div className="flex items-center gap-3 text-xs font-bold text-[#08B7B0] tabular-nums">
+          <span className="px-2.5 py-1 bg-[#082B59]/10 dark:bg-[#08B7B0]/15 text-[#082B59] dark:text-[#08B7B0] rounded">
+            {question?.sectionName || `Question ${index + 1}`} · {index + 1} of {total}
           </span>
-          {question?.points && <span>{question.points} Points</span>}
+          {(question?.points || question?.totalMarks || question?.marks) && (
+            <span className="text-slate-500 dark:text-slate-400">
+              {question?.points || question?.totalMarks || question?.marks} Marks
+            </span>
+          )}
+          {(qType === "practical" || partType === "practical") && (
+            <span className="px-2 py-0.5 bg-teal-50 dark:bg-teal-900/30 text-teal-700 dark:text-teal-300 border border-teal-200 dark:border-teal-800 rounded text-[11px] font-bold">
+              Practical
+            </span>
+          )}
         </div>
-        <h2 className="text-2xl lg:text-3xl font-bold text-slate-900 dark:text-white leading-tight mt-4">
+        {(question?.title || question?.topic) &&
+          question?.title !== question?.text &&
+          question?.topic !== question?.text && (
+            <div className="text-sm font-bold text-[#08B7B0]">
+              {question.title || question.topic}
+            </div>
+          )}
+        <h2 className="text-lg sm:text-xl font-bold text-[#082B59] dark:text-white leading-snug whitespace-pre-line">
           {question?.text ||
             question?.question ||
             question?.prompt ||
@@ -1380,50 +1520,73 @@ function QuestionContent({ question, index, total, answer, onAnswerChange }) {
           image={question?.image}
           questionNumber={question?.number || index + 1}
         />
+        {question?.apparatus && (
+          <div className="p-4 rounded-xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800 space-y-1">
+            <div className="text-xs font-extrabold uppercase tracking-wider text-amber-800 dark:text-amber-300">
+              Apparatus &amp; Materials
+            </div>
+            <p className="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+              {question.apparatus}
+            </p>
+          </div>
+        )}
+        {Array.isArray(question?.procedure) && question.procedure.length > 0 && (
+          <div className="p-4 rounded-xl bg-[#F4F7FB] dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-2">
+            <div className="text-xs font-extrabold uppercase tracking-wider text-[#082B59] dark:text-[#08B7B0]">
+              Procedure
+            </div>
+            <ol className="space-y-1.5 text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+              {question.procedure.map((step, stepIdx) => (
+                <li key={stepIdx}>{step}</li>
+              ))}
+            </ol>
+          </div>
+        )}
         {question?.instruction && (
-          <div className="mt-4 flex items-start gap-2 text-slate-500 dark:text-slate-400 italic bg-slate-50 dark:bg-slate-900/50 p-4 rounded-2xl border border-slate-100 dark:border-slate-800">
-            <Info className="w-4 h-4 flex-shrink-0 mt-0.5" />
-            <p className="text-sm">{question.instruction}</p>
+          <div className="flex items-start gap-2 text-slate-600 dark:text-slate-300 bg-[#F4F7FB] dark:bg-slate-800/60 p-3.5 rounded-xl border border-slate-200 dark:border-slate-700">
+            <Info className="w-4 h-4 flex-shrink-0 mt-0.5 text-[#08B7B0]" />
+            <p className="text-xs sm:text-sm">{question.instruction}</p>
           </div>
         )}
       </div>
 
       {/* Choice Questions */}
-      {!isTheory && !isSummary && options.length > 0 && (
-        <div className="grid gap-4">
+      {!isWrittenQuestion && !isSummary && !isComprehension && options.length > 0 && (
+        <div className="grid gap-3">
           {options.map((opt, i) => {
             const letter = String.fromCharCode(65 + i);
             const isSelected = answer === letter || answer === opt;
             return (
               <button
                 key={i}
+                type="button"
                 onClick={() => onAnswerChange(letter)}
-                className={`
-                  group flex items-center gap-6 p-6 rounded-3xl border-2 transition-all text-left relative overflow-hidden
-                  ${
-                    isSelected
-                      ? "border-indigo-600 bg-indigo-50/50 dark:bg-indigo-950/30"
-                      : "border-slate-100 dark:border-slate-800 hover:border-slate-200 dark:hover:border-slate-700 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md"
-                  }
-                `}
+                className={`flex items-center gap-4 p-4 rounded-xl border-2 transition-all text-left ${
+                  isSelected
+                    ? "border-[#08B7B0] bg-[#08B7B0]/10 dark:bg-[#08B7B0]/15"
+                    : "border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700 bg-white dark:bg-slate-900"
+                }`}
               >
                 <div
-                  className={`
-                  flex-shrink-0 w-12 h-12 rounded-2xl border-2 flex items-center justify-center text-lg font-black transition-all
-                  ${isSelected ? "bg-indigo-600 border-indigo-600 text-white scale-110 shadow-lg shadow-indigo-600/20" : "bg-slate-50 dark:bg-slate-800 border-slate-100 dark:border-slate-700 text-slate-400 group-hover:border-indigo-300 group-hover:text-indigo-600"}
-                `}
+                  className={`flex-shrink-0 w-9 h-9 rounded-lg flex items-center justify-center text-sm font-extrabold ${
+                    isSelected
+                      ? "bg-[#082B59] text-white"
+                      : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300"
+                  }`}
                 >
                   {letter}
                 </div>
                 <div
-                  className={`text-lg font-medium transition-all ${isSelected ? "text-slate-900 dark:text-white" : "text-slate-600 dark:text-slate-400"}`}
+                  className={`text-sm sm:text-base font-medium flex-1 ${
+                    isSelected
+                      ? "text-[#082B59] dark:text-white font-semibold"
+                      : "text-slate-700 dark:text-slate-300"
+                  }`}
                 >
                   {opt}
                 </div>
                 {isSelected && (
-                  <div className="absolute right-6 opacity-20 scale-150">
-                    <CheckCircle className="w-12 h-12 text-indigo-600" />
-                  </div>
+                  <CheckCircle className="w-5 h-5 text-[#08B7B0] shrink-0" />
                 )}
               </button>
             );
@@ -1431,59 +1594,54 @@ function QuestionContent({ question, index, total, answer, onAnswerChange }) {
         </div>
       )}
 
-      {!isTheory &&
+      {!isWrittenQuestion &&
         !isSummary &&
-        question?.type === "oral" &&
+        !isComprehension &&
+        qType === "oral" &&
         options.length === 0 && (
           <textarea
             value={answer || ""}
             onChange={(e) => onAnswerChange(e.target.value)}
             rows={3}
-            placeholder="Enter your response..."
-            className="w-full p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 focus:border-indigo-600 outline-none"
+            placeholder={question?.answerPlaceholder || "Enter your response..."}
+            className="input-field"
           />
         )}
 
-      {/* Theory / Essay Questions */}
-      {isTheory && (
-        <div className="space-y-6">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-4">
-              <span className="text-[10px] font-black uppercase tracking-widest text-slate-400">
-                Response Area
-              </span>
-              <div className="flex items-center gap-1.5 px-3 py-1 bg-green-50 dark:bg-green-950/30 rounded-full text-green-600 text-[10px] font-black tracking-widest border border-green-100 dark:border-green-900/50">
-                <Save className="w-3 h-3" />
-                AUTO-SAVING
-              </div>
-            </div>
-            <div className="text-[10px] font-black text-slate-400 uppercase tracking-widest">
+      {/* Theory / Essay / Practical Written Questions */}
+      {isWrittenQuestion && (
+        <div className="space-y-3">
+          <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+            <span className="font-semibold">
+              {qType === "practical" || partType === "practical"
+                ? "Practical Observations & Calculations"
+                : "Written Theory Response"}
+            </span>
+            <span className="tabular-nums">
               Word Count:{" "}
-              <span
-                className={
-                  answer?.split(/\s+/).filter(Boolean).length >
-                  (question.minWords || 450)
-                    ? "text-green-600"
-                    : "text-indigo-600"
-                }
-              >
+              <strong className="text-[#082B59] dark:text-white">
                 {answer?.split(/\s+/).filter(Boolean).length || 0}
-              </span>
+              </strong>
               {question.minWords && ` / ${question.minWords}`}
-            </div>
+            </span>
           </div>
           <textarea
             value={answer || ""}
             onChange={(e) => onAnswerChange(e.target.value)}
-            placeholder="Structure your answer clearly. Begin writing here..."
-            className="w-full min-h-[400px] p-8 lg:p-12 rounded-[40px] bg-slate-50 dark:bg-slate-900 border-2 border-slate-100 dark:border-slate-800 focus:border-indigo-600 focus:bg-white dark:focus:bg-slate-900 outline-none transition-all text-lg lg:text-xl font-serif leading-relaxed placeholder:italic placeholder:opacity-40"
-          ></textarea>
+            placeholder={
+              question?.answerPlaceholder ||
+              (qType === "practical" || partType === "practical"
+                ? "Record your observations, readings/table, calculations, graph slope, and precautions here..."
+                : "Write your answer clearly — include definitions, formulas, step-by-step workings, and units where applicable...")
+            }
+            className="w-full min-h-[260px] p-5 rounded-xl bg-[#F4F7FB] dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:border-[#08B7B0] focus:bg-white dark:focus:bg-slate-900 outline-none transition-all text-base font-serif leading-relaxed"
+          />
         </div>
       )}
 
-      {question?.type === "comprehension" && (
-        <div className="space-y-3">
-          <label className="text-[10px] font-black uppercase tracking-widest text-slate-400">
+      {isComprehension && (
+        <div className="space-y-2">
+          <label className="text-xs font-semibold text-slate-500 dark:text-slate-400">
             Your response
           </label>
           <textarea
@@ -1491,15 +1649,14 @@ function QuestionContent({ question, index, total, answer, onAnswerChange }) {
             onChange={(e) => onAnswerChange(e.target.value)}
             rows={4}
             placeholder="Write your answer clearly..."
-            className="w-full min-h-32 p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 focus:border-indigo-600 outline-none transition-colors font-serif leading-relaxed"
+            className="w-full p-4 rounded-xl bg-[#F4F7FB] dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:border-[#08B7B0] outline-none font-serif leading-relaxed"
           />
         </div>
       )}
 
-      {/* Summary Questions (multiple points) */}
       {isSummary && (
-        <div className="space-y-8">
-          <label className="text-[10px] font-black uppercase tracking-widest text-slate-400">
+        <div className="space-y-2">
+          <label className="text-xs font-semibold text-slate-500 dark:text-slate-400">
             Summary response
           </label>
           <textarea
@@ -1507,7 +1664,7 @@ function QuestionContent({ question, index, total, answer, onAnswerChange }) {
             onChange={(e) => onAnswerChange(e.target.value)}
             rows={8}
             placeholder="Write your summary response..."
-            className="w-full min-h-64 p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 focus:border-indigo-600 outline-none transition-colors font-serif leading-relaxed"
+            className="w-full p-5 rounded-xl bg-[#F4F7FB] dark:bg-slate-900 border border-slate-200 dark:border-slate-700 focus:border-[#08B7B0] outline-none font-serif leading-relaxed"
           />
         </div>
       )}

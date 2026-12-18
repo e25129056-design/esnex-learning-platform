@@ -1,7 +1,10 @@
 const path = require("path");
 const fs = require("fs");
+const crypto = require("crypto");
 const mongoose = require("mongoose");
 const connectDB = require("../config/db");
+
+const generateSessionToken = () => crypto.randomBytes(24).toString("hex");
 
 const appendStartAssessmentDebug = (message) => {
   try {
@@ -57,6 +60,7 @@ const {
   checkQuestionFilesExist,
   getSectionFileCandidates,
   findQuestionDirectory,
+  flattenQuestionCollection: flattenQuestionCollectionFromLoader,
 } = require("../utils/examLoader");
 const { buildGlobalAssessmentTemplate } = require("../utils/assessmentBuilder");
 const {
@@ -68,9 +72,11 @@ const {
 const {
   escapeRegExp,
   removeQuestionAnswers,
+  normalizeQuestionItems: normalizeQuestionItemsShared,
 } = require("../services/questionGenerator.service");
 const { selectAssessmentForStudent } = require("../utils/assessmentSelection");
 const aiMarkingService = require("../services/aiMarkingService");
+const { formatUserFriendlyAiError } = require("../services/aiProvider");
 const {
   loadEnglishTheoryQuestions,
 } = require("../services/englishAssessment.service");
@@ -117,6 +123,58 @@ const isValidObjectId = (id) => {
   const isMongo = connectDB.isMongoConnected?.();
   if (!isMongo) return true;
   return mongoose.Types.ObjectId.isValid(id);
+};
+
+const normalizePartCategory = (value) => {
+  const s = String(value || "").trim().toLowerCase();
+  if (!s) return "";
+  if (s === "a" || s.startsWith("part a") || s.includes("objective")) {
+    return "objective";
+  }
+  if (s === "b" || s.startsWith("part b") || s.includes("theory")) {
+    return "theory";
+  }
+  if (s === "c" || s.startsWith("part c") || s.includes("oral")) {
+    return "oral";
+  }
+  if (s === "d" || s.startsWith("part d") || s.includes("practical")) {
+    return "practical";
+  }
+  return s;
+};
+
+const resolveAssessmentPart = (parts = [], requestedPart = "") => {
+  if (!Array.isArray(parts) || parts.length === 0) return null;
+  const raw = String(requestedPart || "").trim();
+  if (!raw) return parts[0];
+
+  const normalizedRequested = raw.toLowerCase();
+  const exactMatch = parts.find((part) => {
+    const candidates = [part.partName, part.title, part.partType, part.type]
+      .filter(Boolean)
+      .map((v) => String(v).trim().toLowerCase());
+    return candidates.includes(normalizedRequested);
+  });
+  if (exactMatch) return exactMatch;
+
+  const targetCategory = normalizePartCategory(raw);
+  if (targetCategory) {
+    const categoryMatch = parts.find((part) => {
+      const partCat = normalizePartCategory(
+        part.partType || part.type || part.partName || part.title,
+      );
+      const nameCat = normalizePartCategory(part.partName || part.title);
+      return partCat === targetCategory || nameCat === targetCategory;
+    });
+    if (categoryMatch) return categoryMatch;
+  }
+
+  const upper = raw.toUpperCase();
+  if (/^[A-Z]$/.test(upper)) {
+    const idx = upper.charCodeAt(0) - 65;
+    if (parts[idx]) return parts[idx];
+  }
+  return parts[0];
 };
 
 const isAuthorizedAttemptUser = (req, attempt) => {
@@ -321,13 +379,19 @@ const normalizeQuestionTypeForStorage = (qt) => {
   )
     return "multiple-choice";
   if (key.includes("true") && key.includes("false")) return "true-false";
+  if (key.includes("practical")) return "practical";
+  if (key.includes("comprehension")) return "comprehension";
+  if (key.includes("summary")) return "summary";
   if (
     key.includes("essay") ||
     key.includes("article") ||
     key.includes("debate") ||
-    key.includes("story")
+    key.includes("story") ||
+    key.includes("letter")
   )
     return "essay";
+  if (key.includes("theory")) return "theory";
+  if (key.includes("oral")) return "oral";
   if (key.includes("objective")) return "objective";
   return "short-answer";
 };
@@ -441,7 +505,18 @@ const buildAttemptAiReport = (attempt) => {
       ans.aiReport?.totalScore ?? ans.aiReport?.score ?? ans.marks ?? 0,
     ),
     categoryScores: ans.aiReport?.categoryScores || null,
+    categoryTotalMarks: ans.aiReport?.categoryTotalMarks || null,
     feedback: ans.aiReport?.feedback || "",
+    examinerComment: ans.aiReport?.examinerComment || ans.aiReport?.feedback || "",
+    strengths: ans.aiReport?.strengths || [],
+    weaknesses: ans.aiReport?.weaknesses || [],
+    corrections: ans.aiReport?.corrections || [],
+    grammarCorrections: ans.aiReport?.grammarCorrections || "",
+    suggestions: ans.aiReport?.suggestions || "",
+    grade: ans.aiReport?.grade || null,
+    gradeBand: ans.aiReport?.gradeBand || null,
+    letterType: ans.aiReport?.letterType || null,
+    markingStatus: ans.markingStatus || ans.aiReport?.markingStatus || null,
   }));
   const categoryScores = answerReports.reduce((acc, report) => {
     if (report.categoryScores && typeof report.categoryScores === "object") {
@@ -451,18 +526,50 @@ const buildAttemptAiReport = (attempt) => {
     }
     return acc;
   }, {});
+  const categoryTotalMarks = answerReports.reduce((acc, report) => {
+    if (
+      report.categoryTotalMarks &&
+      typeof report.categoryTotalMarks === "object"
+    ) {
+      Object.entries(report.categoryTotalMarks).forEach(([key, value]) => {
+        acc[key] = (acc[key] || 0) + Number(value || 0);
+      });
+    }
+    return acc;
+  }, {});
+
+  const primaryReport = answers.find((a) => a.aiReport)?.aiReport || null;
+  const allStrengths = answerReports.flatMap((r) => r.strengths || []).filter(Boolean);
+  const allWeaknesses = answerReports.flatMap((r) => r.weaknesses || []).filter(Boolean);
 
   return {
     totalScore: Number(attempt.obtainedMarks || 0),
     totalMarks: Number(attempt.totalMarks || 0),
     percentage: Number(Number(attempt.percentage || 0).toFixed(2)),
+    grade: attempt.grade || primaryReport?.grade || null,
+    gradeBand: primaryReport?.gradeBand || null,
+    letterType: primaryReport?.letterType || null,
+    markingStatus: attempt.markingStatus || primaryReport?.markingStatus || null,
     feedback:
       answerReports
-        .map((r) => r.feedback)
+        .map((r) => r.examinerComment || r.feedback)
         .filter(Boolean)
         .join("\n\n") || null,
+    examinerComment:
+      answerReports
+        .map((r) => r.examinerComment || r.feedback)
+        .filter(Boolean)
+        .join("\n\n") || null,
+    strengths: allStrengths.length ? allStrengths : undefined,
+    weaknesses: allWeaknesses.length ? allWeaknesses : undefined,
+    corrections: primaryReport?.corrections || undefined,
+    grammarCorrections: primaryReport?.grammarCorrections || undefined,
+    suggestions: primaryReport?.suggestions || undefined,
     categoryScores: Object.keys(categoryScores).length
       ? categoryScores
+      : undefined,
+    categoryTotalMarks: Object.keys(categoryTotalMarks).length
+      ? categoryTotalMarks
       : undefined,
     answers: answerReports,
   };
@@ -517,6 +624,50 @@ const getObjectiveAnswerCandidates = (question = {}) => {
   return [...candidates].filter(Boolean);
 };
 
+const isObjectiveQuestionItem = (question = {}, savedAnswer = null) => {
+  const qType = String(
+    question?.questionType ||
+      question?.type ||
+      savedAnswer?.questionType ||
+      "",
+  )
+    .trim()
+    .toLowerCase();
+
+  const writtenTypes = [
+    "theory",
+    "practical",
+    "essay",
+    "comprehension",
+    "summary",
+    "short-answer",
+    "text",
+  ];
+  if (writtenTypes.some((t) => qType.includes(t))) {
+    return false;
+  }
+
+  const hasOptions =
+    (Array.isArray(question?.options) && question.options.length > 0) ||
+    (question?.options &&
+      typeof question.options === "object" &&
+      Object.keys(question.options).length > 0);
+  if (hasOptions) return true;
+
+  if (
+    qType.includes("objective") ||
+    qType.includes("mcq") ||
+    qType.includes("multiple") ||
+    qType.includes("true-false") ||
+    qType.includes("oral")
+  ) {
+    return true;
+  }
+
+  const ca = question?.correctAnswer ?? question?.answer ?? question?.expectedAnswer;
+  return ca !== undefined && ca !== null && String(ca).trim() !== "";
+};
+
 const evaluateObjectiveAnswer = (question = {}, userAnswer) => {
   const normalizedUserAnswer = normalizeAnswerValue(userAnswer)
     .trim()
@@ -555,11 +706,15 @@ const normalizeEnglishEssayRubric = (rubric) => {
   const mapping = {
     content: "Content",
     organization: "Organization",
+    organisation: "Organization",
     expression: "Expression",
     spelling_and_grammar: "MechanicalAccuracy",
     spelling: "MechanicalAccuracy",
     grammar: "MechanicalAccuracy",
     mechanical_accuracy: "MechanicalAccuracy",
+    mechanicalaccuracy: "MechanicalAccuracy",
+    word_count: "WordCount",
+    wordcount: "WordCount",
     format_and_salutation: "SalutationFormat",
     salutation_format: "SalutationFormat",
     format: "SalutationFormat",
@@ -1047,7 +1202,9 @@ const buildGlobalAssessmentParts = (subjectConfig) => {
 };
 
 const flattenQuestionCollection = (data, bankPath = "") => {
-  if (Array.isArray(data)) return data;
+  if (Array.isArray(data)) {
+    return flattenQuestionCollectionFromLoader(data, bankPath);
+  }
   if (!data || typeof data !== "object") return [];
 
   const pathKey = String(bankPath || "").toLowerCase();
@@ -1111,110 +1268,18 @@ const flattenQuestionCollection = (data, bankPath = "") => {
     if (sections.length > 0) return sections;
   }
 
-  if (
-    data.question &&
-    typeof data.question === "object" &&
-    !Array.isArray(data.question)
-  ) {
-    const candidateQuestion = data.question;
-    const hasQuestionFields =
-      candidateQuestion.id ||
-      candidateQuestion.question ||
-      candidateQuestion.prompt ||
-      candidateQuestion.text ||
-      candidateQuestion.title ||
-      candidateQuestion.correctAnswer ||
-      typeof candidateQuestion.answer !== "undefined";
-    if (hasQuestionFields) {
-      return [candidateQuestion];
-    }
-    return flattenQuestionCollection(candidateQuestion, bankPath);
-  }
-
-  if (
-    Array.isArray(data.options) ||
-    typeof data.question === "string" ||
-    typeof data.text === "string" ||
-    typeof data.correctAnswer !== "undefined" ||
-    typeof data.answer !== "undefined"
-  ) {
-    return [data];
-  }
-
-  return Object.values(data).flatMap(flattenQuestionCollection);
+  return flattenQuestionCollectionFromLoader(data, bankPath);
 };
 
 const normalizeQuestionItems = (questions = [], bankPath = "") => {
-  const seen = new Set();
-
-  const normalizeOptionsAndAnswer = (question) => {
-    let options = question.options;
-    let correctAnswer = question.correctAnswer ?? question.answer;
-
-    if (options && !Array.isArray(options) && typeof options === "object") {
-      const optionList = Object.values(options);
-      if (typeof correctAnswer === "string") {
-        const answerKey = correctAnswer.trim().toUpperCase();
-        if (options[answerKey] !== undefined) {
-          correctAnswer = options[answerKey];
-        }
-      }
-      options = optionList;
-    }
-
-    if (
-      Array.isArray(options) &&
-      typeof correctAnswer === "string" &&
-      /^[A-Z]$/.test(correctAnswer.trim().toUpperCase())
-    ) {
-      const idx = correctAnswer.trim().toUpperCase().charCodeAt(0) - 65;
-      if (options[idx] !== undefined) {
-        correctAnswer = options[idx];
-      }
-    }
-
+  const normalized = normalizeQuestionItemsShared(questions, bankPath);
+  return normalized.map((q) => {
+    const id = q.questionId || q.id || (q._id ? q._id.toString() : undefined);
     return {
-      ...question,
-      options,
-      correctAnswer,
-      answer: correctAnswer,
+      ...q,
+      ...(id ? { questionId: String(id).trim() } : {}),
     };
-  };
-
-  return questions
-    .map((question, index) => {
-      const id = String(
-        question.questionId ||
-          question.id ||
-          question._id?.toString() ||
-          `${bankPath || "bank"}_${index}`,
-      ).trim();
-      // Normalize essay questions: map 'prompt' to 'text' if text is missing
-      const normalized = {
-        ...question,
-        questionId: id,
-        text:
-          question.text ||
-          question.prompt ||
-          question.question ||
-          question.topic ||
-          "",
-        sampleAnswer:
-          question.sampleAnswer ||
-          question.sample_answer ||
-          question.sample_answer_summary ||
-          question.answer ||
-          "",
-      };
-      return normalizeOptionsAndAnswer(normalized);
-    })
-    .filter((question) => {
-      const dedupeKey =
-        question.questionId || question.text || question.question;
-      if (seen.has(dedupeKey)) return false;
-      seen.add(dedupeKey);
-      return true;
-    });
+  });
 };
 
 // New function to build question path from subject and type
@@ -1361,9 +1426,8 @@ const getEssayQuestions = async (req, res) => {
       );
     }
 
-    const questions = normalizeQuestionItems(
-      rawQuestions,
-      `${normalized}/theory`,
+    const questions = removeQuestionAnswers(
+      normalizeQuestionItems(rawQuestions, `${normalized}/theory`),
     );
     return res.json({ message: "Essay questions fetched", questions });
   } catch (error) {
@@ -1520,8 +1584,11 @@ const loadQuestionsFromDatabase = async (
     if (partName) query.partName = partName;
     if (sectionName) query.sectionName = sectionName;
 
-    let questions = await QuestionModel.find(query);
-    questions = normalizeQuestionItems(questions);
+    const rawDocs = await QuestionModel.find(query);
+    const plainDocs = (Array.isArray(rawDocs) ? rawDocs : []).map((doc) =>
+      doc && typeof doc.toObject === "function" ? doc.toObject() : doc,
+    );
+    let questions = normalizeQuestionItems(plainDocs);
 
     if (questionCount && questionCount < questions.length) {
       questions = shuffleArray(questions).slice(0, questionCount);
@@ -1719,13 +1786,7 @@ const validateAssessmentStructure = (parts) => {
 
 const createAssessment = async (req, res) => {
   const AssessmentModel = getAssessmentModel();
-  const logPath = path.join(__dirname, "../assessment_debug.log");
   try {
-    console.log(
-      "CreateAssessment called with body:",
-      JSON.stringify(req.body, null, 2),
-    );
-
     const {
       name,
       description,
@@ -1735,38 +1796,82 @@ const createAssessment = async (req, res) => {
       duration,
       totalMarks,
       passingScore,
+      passmark,
       parts,
       antiCheat,
       markingScheme,
       retakeRules,
       visibility,
+      status,
+      price,
+      isFree,
+      subscription,
+      isEligibilityExam,
     } = req.body;
 
-    if (!name || !type || !subject || !duration || !parts) {
+    const trimmedName = String(name || "").trim();
+    const normalizedType = String(type || "").trim().toLowerCase();
+    const trimmedSubject = String(subject || "").trim();
+
+    if (!trimmedName || !normalizedType || !trimmedSubject || !duration || !parts) {
       return res.status(400).json({
         message:
           "Missing required fields: name, type, subject, duration, and parts are required",
       });
     }
 
+    if (!["global", "course"].includes(normalizedType)) {
+      return res.status(400).json({
+        message: "Assessment type must be either 'global' or 'course'",
+      });
+    }
+
+    const isMongo = mongoose.connection.readyState > 0;
+    const rawCourseId =
+      typeof courseId === "object" && courseId !== null
+        ? courseId._id || courseId.id || ""
+        : String(courseId || "").trim();
+    const sanitizedCourseId =
+      normalizedType === "course" && rawCourseId ? rawCourseId : undefined;
+
+    if (
+      isMongo &&
+      sanitizedCourseId &&
+      !mongoose.Types.ObjectId.isValid(sanitizedCourseId)
+    ) {
+      return res.status(400).json({ message: "Invalid course ID format" });
+    }
+
     // Ensure required numeric fields have valid values
     const validDuration = Number(duration);
-    const validTotalMarks = Number(totalMarks) || 100;
-    const validPassingScore = Number(passingScore) || 50;
+    const validTotalMarks =
+      totalMarks !== undefined && totalMarks !== "" ? Number(totalMarks) : 100;
+    const rawPassingScore =
+      passingScore !== undefined && passingScore !== ""
+        ? passingScore
+        : passmark;
+    const validPassingScore =
+      rawPassingScore !== undefined && rawPassingScore !== ""
+        ? Number(rawPassingScore)
+        : 50;
 
-    if (!validDuration || validDuration <= 0) {
+    if (!Number.isFinite(validDuration) || validDuration <= 0) {
       return res
         .status(400)
         .json({ message: "Duration must be a positive number" });
     }
 
-    if (validTotalMarks <= 0) {
+    if (!Number.isFinite(validTotalMarks) || validTotalMarks <= 0) {
       return res
         .status(400)
         .json({ message: "Total marks must be a positive number" });
     }
 
-    if (validPassingScore < 0 || validPassingScore > validTotalMarks) {
+    if (
+      !Number.isFinite(validPassingScore) ||
+      validPassingScore < 0 ||
+      validPassingScore > validTotalMarks
+    ) {
       return res
         .status(400)
         .json({ message: "Passing score must be between 0 and total marks" });
@@ -1777,40 +1882,94 @@ const createAssessment = async (req, res) => {
       return res.status(400).json({ message: structureValidation.message });
     }
 
-    console.log("All validations passed, creating assessment...");
-    console.log("AssessmentModel:", typeof AssessmentModel);
-    console.log("AssessmentModel.create:", typeof AssessmentModel.create);
+    const normalizedStatus = ["draft", "published", "archived"].includes(
+      String(status || "").toLowerCase(),
+    )
+      ? String(status).toLowerCase()
+      : "published";
 
-    const assessment = await AssessmentModel.create({
-      name,
-      description,
-      type,
-      courseId,
-      subject,
+    const parsedPrice =
+      price !== undefined && price !== "" ? Number(price) : undefined;
+    if (parsedPrice !== undefined && (!Number.isFinite(parsedPrice) || parsedPrice < 0)) {
+      return res
+        .status(400)
+        .json({ message: "Price must be a valid non-negative number" });
+    }
+
+    const normalizedIsFree = Boolean(
+      isFree === true ||
+        isFree === "true" ||
+        (parsedPrice !== undefined && parsedPrice === 0),
+    );
+    const normalizedPrice = normalizedIsFree
+      ? 0
+      : parsedPrice !== undefined && parsedPrice > 0
+        ? parsedPrice
+        : normalizedType === "global"
+          ? 10
+          : 0;
+
+    if (!normalizedIsFree && normalizedPrice > 0 && normalizedPrice < 10) {
+      return res.status(400).json({
+        message:
+          "Paid assessments must be priced at least D10 (Modem Pay minimum), or select Free Access.",
+      });
+    }
+
+    const rawCreatorId = req.user?.id || req.user?._id;
+    const sanitizedCreatedBy =
+      rawCreatorId &&
+      (!isMongo || mongoose.Types.ObjectId.isValid(String(rawCreatorId)))
+        ? rawCreatorId
+        : undefined;
+
+    const totalQuestions = parts.reduce(
+      (sum, part) => sum + (Number(part.totalQuestions) || 0),
+      0,
+    );
+
+    const createPayload = {
+      name: trimmedName,
+      description: description || "",
+      type: normalizedType,
+      subject: trimmedSubject,
+      status: normalizedStatus,
+      price: normalizedPrice,
+      isFree: normalizedIsFree,
+      subscription: subscription || "monthly",
+      isEligibilityExam: Boolean(isEligibilityExam),
       duration: validDuration,
       totalMarks: validTotalMarks,
       passingScore: validPassingScore,
+      totalQuestions,
       parts,
-      allowedParts: parts.map((_, index) => String.fromCharCode(65 + index)), // A, B, C, etc.
+      allowedParts: parts.map(
+        (part, index) => part.partName || String.fromCharCode(65 + index),
+      ),
       antiCheat,
       markingScheme,
       retakeRules,
-      visibility: visibility !== undefined ? visibility : true,
-      createdBy: req.user?.id || req.user?._id,
-    });
+      visibility: visibility !== undefined ? Boolean(visibility) : true,
+    };
 
-    console.log("Assessment created successfully:", assessment._id);
-    fs.appendFileSync(logPath, `\nSuccess! Assessment ID: ${assessment._id}\n`);
+    if (sanitizedCourseId) {
+      createPayload.courseId = sanitizedCourseId;
+    }
+    if (sanitizedCreatedBy) {
+      createPayload.createdBy = sanitizedCreatedBy;
+    }
+
+    const assessment = await AssessmentModel.create(createPayload);
+
     res.status(201).json({ assessment });
   } catch (error) {
-    const errorLog = `\n\nERROR: ${error.message}\nName: ${error.name}\nStack: ${error.stack}\n`;
-    fs.appendFileSync(logPath, errorLog);
-
     console.error("Assessment creation error:", error);
-    console.error("Error message:", error.message);
-    console.error("Error name:", error.name);
-    res.status(500).json({
-      message: "Unable to create assessment",
+    const statusCode =
+      error?.name === "ValidationError" || error?.name === "CastError"
+        ? 400
+        : 500;
+    res.status(statusCode).json({
+      message: error?.message || "Unable to create assessment",
       error: error.message,
       errorName: error.name,
     });
@@ -1858,24 +2017,124 @@ const getAssessmentTemplate = async (req, res) => {
 const updateAssessment = async (req, res) => {
   const AssessmentModel = getAssessmentModel();
   const { id } = req.params;
-  console.error(`[UPDATE_ASSESSMENT] Starting update for id: ${id}`);
 
   try {
-    const payload = req.body;
-
-    if (payload.parts) {
-      const structureValidation = validateAssessmentStructure(payload.parts);
-      if (!structureValidation.valid) {
-        console.error(
-          `[UPDATE_ASSESSMENT] Validation failed: ${structureValidation.message}`,
-        );
-        return res.status(400).json({ message: structureValidation.message });
-      }
-    }
+    const payload = { ...req.body };
+    delete payload._id;
 
     const isMongo = mongoose.connection.readyState > 0;
     if (isMongo && !mongoose.Types.ObjectId.isValid(id)) {
       return res.status(400).json({ message: "Invalid assessment ID format" });
+    }
+
+    if (payload.type !== undefined) {
+      payload.type = String(payload.type || "").trim().toLowerCase();
+      if (!["global", "course"].includes(payload.type)) {
+        return res.status(400).json({
+          message: "Assessment type must be either 'global' or 'course'",
+        });
+      }
+    }
+
+    if (payload.type === "global" || payload.courseId === "" || payload.courseId === null) {
+      delete payload.courseId;
+    } else if (payload.courseId !== undefined) {
+      const rawCourseId =
+        typeof payload.courseId === "object" && payload.courseId !== null
+          ? payload.courseId._id || payload.courseId.id || ""
+          : String(payload.courseId || "").trim();
+      if (!rawCourseId) {
+        delete payload.courseId;
+      } else if (isMongo && !mongoose.Types.ObjectId.isValid(rawCourseId)) {
+        return res.status(400).json({ message: "Invalid course ID format" });
+      } else {
+        payload.courseId = rawCourseId;
+      }
+    }
+
+    if (payload.createdBy !== undefined) {
+      const creatorStr = String(payload.createdBy || "").trim();
+      if (!creatorStr || (isMongo && !mongoose.Types.ObjectId.isValid(creatorStr))) {
+        delete payload.createdBy;
+      }
+    }
+
+    if (payload.passmark !== undefined && payload.passingScore === undefined) {
+      payload.passingScore = Number(payload.passmark);
+    }
+    delete payload.passmark;
+
+    if (payload.duration !== undefined) {
+      payload.duration = Number(payload.duration);
+      if (!Number.isFinite(payload.duration) || payload.duration <= 0) {
+        return res.status(400).json({ message: "Duration must be a positive number" });
+      }
+    }
+
+    if (payload.totalMarks !== undefined) {
+      payload.totalMarks = Number(payload.totalMarks);
+      if (!Number.isFinite(payload.totalMarks) || payload.totalMarks <= 0) {
+        return res.status(400).json({ message: "Total marks must be a positive number" });
+      }
+    }
+
+    if (payload.passingScore !== undefined) {
+      payload.passingScore = Number(payload.passingScore);
+      if (!Number.isFinite(payload.passingScore) || payload.passingScore < 0) {
+        return res.status(400).json({ message: "Passing score must be non-negative" });
+      }
+    }
+
+    if (payload.isFree !== undefined) {
+      payload.isFree = payload.isFree === true || payload.isFree === "true";
+    }
+
+    if (payload.price !== undefined && payload.price !== "") {
+      const numericPrice = Number(payload.price);
+      if (!Number.isFinite(numericPrice) || numericPrice < 0) {
+        return res
+          .status(400)
+          .json({ message: "Price must be a valid non-negative number" });
+      }
+      payload.price = numericPrice;
+    } else if (payload.price === "") {
+      delete payload.price;
+    }
+
+    if (payload.isFree === true) {
+      payload.price = 0;
+    } else if (payload.price !== undefined) {
+      if (payload.price === 0 && payload.isFree === undefined) {
+        payload.isFree = true;
+      } else if (payload.price > 0 && payload.price < 10) {
+        return res.status(400).json({
+          message:
+            "Paid assessments must be priced at least D10 (Modem Pay minimum), or select Free Access.",
+        });
+      } else if (payload.price >= 10 && payload.isFree === undefined) {
+        payload.isFree = false;
+      }
+    }
+
+    if (payload.isFree === false && payload.price !== undefined && payload.price < 10) {
+      return res.status(400).json({
+        message:
+          "Paid assessments must be priced at least D10 (Modem Pay minimum), or select Free Access.",
+      });
+    }
+
+    if (payload.parts) {
+      const structureValidation = validateAssessmentStructure(payload.parts);
+      if (!structureValidation.valid) {
+        return res.status(400).json({ message: structureValidation.message });
+      }
+      payload.allowedParts = payload.parts.map(
+        (part, index) => part.partName || String.fromCharCode(65 + index),
+      );
+      payload.totalQuestions = payload.parts.reduce(
+        (sum, part) => sum + (Number(part.totalQuestions) || 0),
+        0,
+      );
     }
 
     const assessment = await AssessmentModel.findByIdAndUpdate(id, payload, {
@@ -1883,17 +2142,19 @@ const updateAssessment = async (req, res) => {
       runValidators: true,
     });
     if (!assessment) {
-      console.error(`[UPDATE_ASSESSMENT] Assessment not found: ${id}`);
       return res.status(404).json({ message: "Assessment not found" });
     }
 
-    console.error(`[UPDATE_ASSESSMENT] Success for id: ${id}`);
     res.json({ assessment });
   } catch (error) {
     console.error(`[UPDATE_ASSESSMENT] Error for id: ${id}`, error);
+    const statusCode =
+      error?.name === "ValidationError" || error?.name === "CastError"
+        ? 400
+        : 500;
     res
-      .status(500)
-      .json({ message: "Unable to update assessment", error: error.message });
+      .status(statusCode)
+      .json({ message: error?.message || "Unable to update assessment", error: error.message });
   }
 };
 
@@ -1904,7 +2165,16 @@ const getAssessments = async (req, res) => {
     const filter = {};
     if (type) filter.type = type;
     if (subject) filter.subject = subject;
-    if (courseId) filter.courseId = courseId;
+    if (courseId && String(courseId).trim()) {
+      const trimmedCourseId = String(courseId).trim();
+      if (
+        mongoose.connection.readyState > 0 &&
+        !mongoose.Types.ObjectId.isValid(trimmedCourseId)
+      ) {
+        return res.json({ assessments: [] });
+      }
+      filter.courseId = trimmedCourseId;
+    }
     if (visibility !== undefined) filter.visibility = visibility === "true";
 
     const assessments = await AssessmentModel.find(filter);
@@ -1918,7 +2188,7 @@ const getAssessments = async (req, res) => {
 const getPublicGlobalAssessments = async (req, res) => {
   const AssessmentModel = getAssessmentModel();
   try {
-    console.error(
+    console.debug(
       "[DEBUG] getPublicGlobalAssessments called; isMongoConnected=",
       connectDB.isMongoConnected?.(),
       "mongooseState=",
@@ -2062,7 +2332,12 @@ const groupGlobalAssessmentsBySubject = (assessments = []) => {
         0,
       ),
     );
-    existing.price = existing.price || assessment.price;
+    if (existing.price === undefined || existing.price === null) {
+      existing.price = assessment.price;
+    }
+    if (existing.isFree === undefined) {
+      existing.isFree = assessment.isFree;
+    }
     existing.visibility = existing.visibility || assessment.visibility;
     existing.status = existing.status || assessment.status;
     existing.name = existing.name || assessment.name;
@@ -2088,7 +2363,7 @@ const groupGlobalAssessmentsBySubject = (assessments = []) => {
     ...assessment,
     type: "global",
     price: getAssessmentPrice({ ...assessment, type: "global" }),
-    isFree: false,
+    isFree: isFreeAssessment({ ...assessment, type: "global" }),
     totalQuestions:
       assessment.parts?.reduce(
         (sum, part) => sum + (Number(part.totalQuestions) || 0),
@@ -2306,31 +2581,56 @@ const startAssessment = async (req, res) => {
         }
       }
     } else if (assessment.type === "course") {
-      // Check course enrollment
-      const Enrollment = getModel("Enrollment");
-      const courseEnrollment = await Enrollment.findOne({
+      const CourseModel = getModel("Course");
+      const linkedCourse = await CourseModel.findById(assessment.courseId);
+      if (!linkedCourse) {
+        return res.status(404).json({ message: "Associated course not found" });
+      }
+      const { verifyPaidCourseEnrollmentForUser } = require("../middleware/accessMiddleware");
+      const courseAccess = await verifyPaidCourseEnrollmentForUser({
+        userId: studentId,
         courseId: assessment.courseId,
-        student: studentId,
+        course: linkedCourse,
       });
-
-      if (!courseEnrollment) {
-        const CourseModel = getModel("Course");
-        const course = await CourseModel.findById(assessment.courseId);
-        const isFreeCourse =
-          course?.isFree || !course?.price || Number(course.price) === 0;
-
-        if (!isFreeCourse) {
-          return res
-            .status(403)
-            .json({ message: "Not enrolled in this course" });
-        }
+      if (!courseAccess.allowed) {
+        return res.status(courseAccess.status || 403).json({
+          message: courseAccess.message || "Paid enrollment in this course is required",
+          requiresPayment: true,
+        });
       }
     }
 
-    const sessionToken = `session_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`;
-    const ipAddress = req.ip || req.connection.remoteAddress;
+    const sessionToken = generateSessionToken();
+    const ipAddress = req.ip || req.connection?.remoteAddress || req.socket?.remoteAddress || "";
 
     const assessmentData = JSON.parse(JSON.stringify(assessment));
+    const requestedSelectedPart =
+      req.body?.selectedPart || req.body?.part || req.body?.partName || null;
+    const resolvedSelectedPartObj = requestedSelectedPart
+      ? resolveAssessmentPart(assessmentData.parts || [], requestedSelectedPart)
+      : null;
+    const partsToLoad = resolvedSelectedPartObj
+      ? [resolvedSelectedPartObj]
+      : assessmentData.parts || [];
+
+    const normalizedSubjectKey = normalizeSubjectKey(assessmentData.subject);
+    const resolvedPartCategory = normalizePartCategory(
+      resolvedSelectedPartObj?.partType ||
+        resolvedSelectedPartObj?.type ||
+        resolvedSelectedPartObj?.partName ||
+        requestedSelectedPart,
+    );
+
+    if (
+      resolvedSelectedPartObj &&
+      normalizedSubjectKey === "english" &&
+      ["objective", "theory", "oral"].includes(resolvedPartCategory)
+    ) {
+      req.params.subject = assessmentData.subject || "english";
+      req.body = { ...(req.body || {}), assessmentId };
+      return startAssessmentBySubject(req, res);
+    }
+
     const questionsData = {
       parts: [],
     };
@@ -2341,9 +2641,61 @@ const startAssessment = async (req, res) => {
       studentId,
     }).catch(() => 0);
 
-    for (const part of assessmentData.parts) {
+    let specializedOralMeta = null;
+
+    for (const part of partsToLoad) {
+      const partCategory = normalizePartCategory(
+        part.partType || part.type || part.partName,
+      );
       const partData = { ...part, sections: [] };
       const sections = Array.isArray(part.sections) ? part.sections : [];
+
+      if (
+        partCategory === "theory" &&
+        (req.body?.essayType ||
+          sections.some((sec) =>
+            String(sec.name || sec.key || "").toLowerCase().includes("essay"),
+          ))
+      ) {
+        if (!req.body?.essayType) {
+          return res.status(400).json({
+            message:
+              "Select one essay category (Letter Writing, Story Writing, Article Writing, or Debate) before starting Theory.",
+          });
+        }
+        const theoryQuestions = await loadEnglishTheoryQuestions(
+          req.body.essayType,
+          sections,
+        );
+        partData.sections.push({
+          name: "Theory Paper",
+          questionCount: theoryQuestions.length,
+          questions: theoryQuestions,
+        });
+        questionsData.parts.push(partData);
+        continue;
+      }
+
+      if (partCategory === "oral") {
+        const oralAssessment = await loadEnglishOralQuestions(
+          req.body?.oralMode || req.body?.oralType,
+          part.duration || assessmentData.duration,
+        );
+        specializedOralMeta = {
+          full_audio: oralAssessment.audioUrl,
+          oralMode: oralAssessment.mode,
+          audioDurationSeconds: oralAssessment.audioDurationSeconds,
+          pendingAudioStart: oralAssessment.mode === "school",
+          durationSeconds: oralAssessment.durationSeconds,
+        };
+        partData.sections.push({
+          name: "Oral Examination",
+          questionCount: oralAssessment.questions.length,
+          questions: oralAssessment.questions,
+        });
+        questionsData.parts.push(partData);
+        continue;
+      }
 
       for (const section of sections) {
         const requestedQuestionCount = Number(section.questionCount);
@@ -2467,6 +2819,7 @@ const startAssessment = async (req, res) => {
           section.questions.map((question) => ({
             ...question,
             partName: part.partName || part.name || `Part ${partIndex + 1}`,
+            partType: part.partType || part.type || question.partType || "",
             sectionName:
               section.name ||
               section.sectionName ||
@@ -2537,8 +2890,16 @@ const startAssessment = async (req, res) => {
       console.error("Final per-section shuffle failed", e && e.message);
     }
 
+    const attemptDurationMinutes =
+      (specializedOralMeta?.durationSeconds
+        ? specializedOralMeta.durationSeconds / 60
+        : Number(resolvedSelectedPartObj?.duration) ||
+          Number(assessment.duration)) || 0;
+    const attemptDurationSeconds = specializedOralMeta?.audioDurationSeconds
+      ? Math.ceil(Number(specializedOralMeta.audioDurationSeconds))
+      : Math.ceil(attemptDurationMinutes * 60);
     const attemptTotalMarks =
-      Number(assessment.totalMarks) ||
+      Number(resolvedSelectedPartObj?.totalMarks || assessment.totalMarks) ||
       normalizedQuestions.reduce((sum, question) => {
         const questionMarks = Number(question.totalMarks || question.marks);
         return (
@@ -2549,6 +2910,14 @@ const startAssessment = async (req, res) => {
         );
       }, 0);
 
+    const effectiveOralMeta = specializedOralMeta || oralMeta || {};
+    const attemptStartedAt = effectiveOralMeta.pendingAudioStart
+      ? null
+      : new Date();
+    const attemptDeadlineAt =
+      !effectiveOralMeta.pendingAudioStart && attemptDurationSeconds > 0
+        ? new Date(attemptStartedAt.getTime() + attemptDurationSeconds * 1000)
+        : null;
     const attemptPayload = {
       assessmentType: "standard",
       assessmentTypeRef: "Assessment",
@@ -2558,15 +2927,19 @@ const startAssessment = async (req, res) => {
       status: "in-progress",
       sessionToken,
       ipAddress,
-      startedAt: new Date(),
-      duration: Number(assessment.duration) || 0,
-      timeLeft: (Number(assessment.duration) || 0) * 60,
+      startedAt: attemptStartedAt,
+      deadlineAt: attemptDeadlineAt,
+      duration: attemptDurationMinutes,
+      timeLeft: attemptDurationSeconds,
+      audioDurationSeconds: effectiveOralMeta.audioDurationSeconds || null,
       totalMarks: attemptTotalMarks,
+      selectedPart: requestedSelectedPart || resolvedSelectedPartObj?.partName || null,
       questions: normalizedQuestions,
       total: normalizedQuestions.length,
-      fullAudio: oralMeta.full_audio || null,
-      oralType: oralMeta.oralType || null,
-      oralYear: oralMeta.oralYear || null,
+      fullAudio: effectiveOralMeta.full_audio || null,
+      oralType: effectiveOralMeta.oralType || null,
+      oralYear: effectiveOralMeta.oralYear || null,
+      oralMode: effectiveOralMeta.oralMode || null,
     };
     console.error(
       "[DEBUG startAssessment] attemptPayload keys=",
@@ -3313,14 +3686,10 @@ const startAssessmentBySubject = async (req, res) => {
         });
       }
     }
-    const selectedPart = (req.body.selectedPart || "A")
+    const selectedPart = (req.body.selectedPart || req.body.part || "A")
       .toString()
-      .toUpperCase();
-    const partIndex = Math.max(
-      0,
-      Math.min(25, selectedPart.charCodeAt(0) - 65),
-    );
-    const part = assessment.parts?.[partIndex] || assessment.parts?.[0];
+      .trim();
+    const part = resolveAssessmentPart(assessment.parts || [], selectedPart);
 
     let selectedQuestions = [];
     let timeLimit = assessment.duration;
@@ -3846,7 +4215,7 @@ const startAssessmentBySubject = async (req, res) => {
       assessmentTypeRef: "Assessment",
       studentId,
       status: "in-progress",
-      sessionToken: `session_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`,
+      sessionToken: generateSessionToken(),
       startedAt: oralMeta.pendingAudioStart ? null : attemptStartedAt,
       duration: timeLimit,
       timeLeft: attemptDurationSeconds,
@@ -3866,16 +4235,23 @@ const startAssessmentBySubject = async (req, res) => {
       total: selectedQuestions.length,
     };
 
-    // If caller wants to inspect the payload before persistence, return it directly
-    if (req && req.query && String(req.query.echoPayload) === "1") {
-      appendStartAssessmentDebug &&
-        appendStartAssessmentDebug(
-          `startAssessmentBySubject echoAttemptPayload ${JSON.stringify((attemptPayloadOrder || []).slice(0, 50))}`,
-        );
+    // Debug payload inspection only in non-production for admins, with answers stripped
+    if (
+      process.env.NODE_ENV !== "production" &&
+      ["admin", "super-admin"].includes(
+        String(req.user?.roleString || req.user?.role || "").toLowerCase(),
+      ) &&
+      req &&
+      req.query &&
+      String(req.query.echoPayload) === "1"
+    ) {
       return res.json({
         message: "Attempt payload (not persisted)",
         attemptPayloadOrder,
-        attemptPayload,
+        attemptPayload: {
+          ...attemptPayload,
+          questions: removeQuestionAnswers(attemptPayload.questions || []),
+        },
       });
     }
 
@@ -4074,22 +4450,38 @@ const startCourseSectionByCourseSection = async (req, res) => {
   try {
     const courseId = req.params.courseId;
     const sectionId = req.params.sectionId;
+    const studentId = String(req.user?.id || req.user?._id || "");
+    const userRole = String(
+      req.user?.roleString || req.user?.role || "",
+    ).toLowerCase();
     const Course = getModel("Course");
-    const Enrollment = getModel("Enrollment");
 
     const course = await Course.findById(courseId);
     if (!course) {
       return res.status(404).json({ message: "Course not found" });
     }
 
-    const courseEnrollment = await Enrollment.findOne({
-      student: req.user.id,
-      course: courseId,
-    });
-    if (!courseEnrollment) {
-      return res.status(403).json({
-        message: "You must be enrolled in this course to take the quiz.",
+    const isPrivilegedOwner =
+      ["admin", "super-admin"].includes(userRole) ||
+      (userRole === "lecturer" &&
+        course.instructor?.userId &&
+        String(course.instructor.userId) === studentId);
+
+    if (!isPrivilegedOwner) {
+      const { verifyPaidCourseEnrollmentForUser } = require("../middleware/accessMiddleware");
+      const access = await verifyPaidCourseEnrollmentForUser({
+        userId: studentId,
+        courseId,
+        course,
       });
+      if (!access.allowed) {
+        return res.status(access.status || 403).json({
+          message:
+            access.message ||
+            "You must complete paid enrollment in this course to take the quiz.",
+          ...(access.requiresPayment ? { requiresPayment: true } : {}),
+        });
+      }
     }
 
     const subjectMap = {
@@ -4134,14 +4526,21 @@ const startCourseSectionByCourseSection = async (req, res) => {
         question.questionId || question._id?.toString() || `q_${index}`,
     }));
 
-    const attempt = await AssessmentAttemptModel.create({
+    const startedAt = new Date();
+    const deadlineAt = new Date(startedAt.getTime() + exam.timeLimit * 60 * 1000);
+    const attempt = await getAssessmentAttemptModel().create({
+      assessmentType: "section",
+      assessmentTypeRef: "Assessment",
       assessmentId: courseId,
-      studentId: req.user.id,
+      studentId,
       courseId,
       status: "in-progress",
-      sessionToken: `session_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`,
-      startedAt: new Date(),
+      sessionToken: generateSessionToken(),
+      startedAt,
+      deadlineAt,
+      duration: exam.timeLimit,
       timeLeft: exam.timeLimit * 60,
+      totalMarks: normalizedQuestions.length,
       questions: normalizedQuestions,
       answers: [],
       total: normalizedQuestions.length,
@@ -4150,7 +4549,8 @@ const startCourseSectionByCourseSection = async (req, res) => {
     res.json({
       message: "Assessment started",
       attemptId: attempt._id,
-      questions: normalizedQuestions,
+      deadlineAt,
+      questions: removeQuestionAnswers(normalizedQuestions),
       timeLimit: attempt.timeLeft / 60,
     });
   } catch (error) {
@@ -4176,7 +4576,6 @@ const autoSaveAnswer = async (req, res) => {
       currentQuestionIndex,
       audioCurrentTime,
       timeLeft,
-      startTime,
     } = req.body;
 
     const AssessmentAttemptModel = getAssessmentAttemptModel();
@@ -4234,8 +4633,11 @@ const autoSaveAnswer = async (req, res) => {
     const defaultTotalMarks = question
       ? getExpectedTotalMarksForQuestion(question, attempt.questions)
       : 1;
+    // Strict whitelist — never spread untrusted answerPayload or accept marks/isCorrect/aiMarked/totalMarks
+    const resolvedTotalMarks =
+      Number(question?.totalMarks ?? question?.total_marks ?? defaultTotalMarks) ||
+      defaultTotalMarks;
     const savedRecord = {
-      ...answerPayload,
       questionId:
         questionId ||
         answerPayload.questionId ||
@@ -4243,28 +4645,21 @@ const autoSaveAnswer = async (req, res) => {
       questionIndex: questionIndex != null ? Number(questionIndex) : null,
       partName,
       sectionName,
-      questionText: answerPayload.questionText || defaultQuestionText,
+      questionText: defaultQuestionText || answerPayload.questionText || "",
       questionType:
-        answerPayload.questionType ||
         question?.questionType ||
         question?.type ||
+        answerPayload.questionType ||
         "short-answer",
-      totalMarks:
-        Number(
-          answerPayload.totalMarks ??
-            question?.totalMarks ??
-            question?.total_marks ??
-            defaultTotalMarks,
-        ) || defaultTotalMarks,
+      totalMarks: resolvedTotalMarks,
       studentAnswer:
         answerPayload.studentAnswer ??
         answerPayload.answer ??
         answerPayload.value ??
         answerValue,
-      timestamp: new Date(),
+      answeredAt: new Date(),
     };
 
-    // Defensive fixes: ensure required fields exist to satisfy schema validation
     if (!savedRecord.questionId) {
       savedRecord.questionId = question
         ? question.questionId ||
@@ -4284,12 +4679,6 @@ const autoSaveAnswer = async (req, res) => {
           ? String(fallbackText).trim()
           : `Question ${questionIndex != null ? Number(questionIndex) + 1 : ""}`;
     }
-    if (
-      !savedRecord.totalMarks ||
-      Number.isNaN(Number(savedRecord.totalMarks))
-    ) {
-      savedRecord.totalMarks = defaultTotalMarks || 1;
-    }
 
     attempt.answers = attempt.answers || [];
     const existingIndex = attempt.answers.findIndex((a) => {
@@ -4299,9 +4688,22 @@ const autoSaveAnswer = async (req, res) => {
     });
 
     if (existingIndex >= 0) {
+      const existingObj =
+        attempt.answers[existingIndex] &&
+        typeof attempt.answers[existingIndex].toObject === "function"
+          ? attempt.answers[existingIndex].toObject()
+          : { ...attempt.answers[existingIndex] };
       attempt.answers[existingIndex] = {
-        ...attempt.answers[existingIndex],
-        ...savedRecord,
+        ...existingObj,
+        questionId: savedRecord.questionId,
+        questionIndex: savedRecord.questionIndex,
+        partName: savedRecord.partName ?? existingObj.partName,
+        sectionName: savedRecord.sectionName ?? existingObj.sectionName,
+        questionText: savedRecord.questionText,
+        questionType: savedRecord.questionType,
+        totalMarks: savedRecord.totalMarks,
+        studentAnswer: savedRecord.studentAnswer,
+        answeredAt: savedRecord.answeredAt,
       };
     } else {
       attempt.answers.push(savedRecord);
@@ -4311,43 +4713,26 @@ const autoSaveAnswer = async (req, res) => {
       currentQuestionIndex != null
         ? Number(currentQuestionIndex)
         : attempt.currentQuestionIndex;
-    // Persist audio/time sync fields when provided
     if (typeof audioCurrentTime !== "undefined" && audioCurrentTime !== null) {
       const t = Number(audioCurrentTime) || 0;
       attempt.audioCurrentTime = t;
       attempt.lastAudioSync = new Date();
     }
-    if (typeof timeLeft !== "undefined" && timeLeft !== null) {
-      attempt.timeLeft = Number(timeLeft);
-    }
-    if (startTime) {
-      const st = new Date(startTime);
-      if (!isNaN(st.getTime())) attempt.startedAt = st;
+    const serverDeadline = getAttemptDeadline(attempt);
+    if (serverDeadline) {
+      attempt.timeLeft = Math.max(
+        0,
+        Math.ceil((serverDeadline.getTime() - Date.now()) / 1000),
+      );
+    } else if (typeof timeLeft !== "undefined" && timeLeft !== null) {
+      attempt.timeLeft = Math.max(0, Number(timeLeft));
     }
 
     attempt.lastAutoSave = new Date();
-    // Normalize any invalid questionType values to allowed enums before saving
-    const normalizeQuestionTypeForStorage = (qt) => {
-      if (!qt) return "short-answer";
-      const key = String(qt).trim().toLowerCase();
-      if (key.includes("multiple") || key.includes("choice"))
-        return "multiple-choice";
-      if (key.includes("true") && key.includes("false")) return "true-false";
-      if (
-        key.includes("essay") ||
-        key.includes("article") ||
-        key.includes("debate") ||
-        key.includes("story")
-      )
-        return "essay";
-      if (key.includes("objective")) return "objective";
-      // treat oral or unknown types as short-answer for storage
-      return "short-answer";
-    };
     attempt.answers = (attempt.answers || []).map((a) => ({
-      ...a,
+      ...(a && typeof a.toObject === "function" ? a.toObject() : a),
       questionType: normalizeQuestionTypeForStorage(
-        a.questionType || a.type || a.questionType,
+        a.questionType || a.type,
       ),
     }));
 
@@ -4650,7 +5035,9 @@ const submitAssessment = async (req, res) => {
         ).trim();
       }
 
+      const isObjectiveQ = isObjectiveQuestionItem(question);
       const hasCorrectAnswer =
+        isObjectiveQ &&
         question.correctAnswer !== undefined &&
         question.correctAnswer !== null &&
         String(question.correctAnswer).trim() !== "";
@@ -4660,10 +5047,10 @@ const submitAssessment = async (req, res) => {
         question,
         questions,
       );
+      // Never trust client-supplied totalMarks or rubric payloads
       const answerTotalMarks =
         Number(
-          submitted?.totalMarks ??
-            question.totalMarks ??
+          question.totalMarks ??
             question.total_marks ??
             defaultTotalMarks,
         ) || defaultTotalMarks;
@@ -4685,7 +5072,7 @@ const submitAssessment = async (req, res) => {
         );
       } else {
         console.log(
-          `[SUBMIT] Q${index} (ESSAY): saved ${userAnswer.length} chars for AI marking`,
+          `[SUBMIT] Q${index} (WRITTEN): saved ${userAnswer.length} chars for grading`,
         );
       }
 
@@ -4694,65 +5081,95 @@ const submitAssessment = async (req, res) => {
         questionId,
         questionText,
         studentAnswer: userAnswer,
-        correctAnswer: question.correctAnswer || question.answer || "",
+        correctAnswer: isObjectiveQ
+          ? question.correctAnswer || question.answer || ""
+          : question.sampleAnswer || question.modelAnswer || "",
         totalMarks: answerTotalMarks,
         questionType: normalizeQuestionTypeForStorage(
           question.questionType ||
             question.type ||
-            (hasCorrectAnswer ? "objective" : "short-answer"),
+            (isObjectiveQ ? "objective" : "theory"),
         ),
         isCorrect,
         marks,
         aiMarked: false,
+        markingStatus: isObjectiveQ ? "marked" : "pending",
         aiReport: null,
       };
-      if (submitted && submitted.rubric) savedAnswer.rubric = submitted.rubric;
       return savedAnswer;
     });
     console.log(
       `[SUBMIT] Created ${savedAnswers.length} saved answers (correct: ${savedAnswers.filter((a) => a.isCorrect).length})`,
     );
 
-    // Provisional local grading: give non-empty essay/comprehension/summary answers a partial/local grade
-    try {
-      for (let i = 0; i < savedAnswers.length; i++) {
-        const a = savedAnswers[i];
-        if (a.isCorrect) continue; // objective correct already handled
-        const text = String(a.studentAnswer || "").trim();
-        if (!text) continue; // blank answer
-        try {
-          const q = (questions || [])[a.questionIndex] || {};
-          const questionText = a.questionText || q.prompt || q.text || "";
-          const totalMarksForQ =
-            Number(a.totalMarks || q.totalMarks || q.marks || 5) || 5;
-          const rubric = a.rubric || deriveAnswerRubric(a, q);
-          const fallback = await aiMarkingService.simpleLocalGrader({
-            questionText,
-            rubric,
-            modelAnswer: q.modelAnswer || null,
-            studentAnswer: text,
-            totalMarks: totalMarksForQ,
-          });
-          if (fallback && fallback.report) {
-            a.aiReport = a.aiReport || fallback.report;
-            a.aiFeedback = a.aiFeedback || fallback.report.feedback || "";
-            // mark as provisional (still needs AI verification if provider enabled)
-            a.provisional = true;
-            // Only set marks if not already set (objective correct may have set marks)
-            a.marks = Number.isFinite(Number(fallback.report.score))
-              ? Number(fallback.report.score)
-              : a.marks || 0;
-          }
-        } catch (inner) {
-          console.error(
-            "[SUBMIT] provisional local grading failed for answer",
-            a.questionIndex,
-            inner,
-          );
-        }
+    // Apply assessment/part marks weights before provisional grading so totalMarks per question is exact
+    const objectiveOnly =
+      flattenedQuestions.length > 0 &&
+      flattenedQuestions.every((q) => isObjectiveQuestionItem(q));
+
+    const explicitQuestionMarksSum = savedAnswers.reduce(
+      (sum, a) => sum + (Number(a.totalMarks) || 0),
+      0,
+    );
+    const hasCustomQuestionMarks = flattenedQuestions.some((q) => {
+      if (
+        isEnglishEssayQuestion(q) ||
+        isComprehensionQuestion(q) ||
+        isSummaryQuestion(q)
+      ) {
+        return true;
       }
-    } catch (pgErr) {
-      console.error("[SUBMIT] Error running provisional local grading:", pgErr);
+      const explicit = Number(q?.totalMarks ?? q?.total_marks ?? q?.marks);
+      return Number.isFinite(explicit) && explicit > 1;
+    });
+
+    const selectedPartObj =
+      attempt.selectedPart && Array.isArray(assessment?.parts)
+        ? assessment.parts.find(
+            (p) =>
+              String(p?.partName || p?.title || "").trim().toLowerCase() ===
+              String(attempt.selectedPart || "").trim().toLowerCase(),
+          )
+        : null;
+
+    const authoritativeAssessmentMarks =
+      selectedPartObj && Number(selectedPartObj.totalMarks) > 0
+        ? Number(selectedPartObj.totalMarks)
+        : assessment && Number.isFinite(Number(assessment.totalMarks)) && Number(assessment.totalMarks) > 0
+          ? Number(assessment.totalMarks)
+          : attempt.totalMarks && Number(attempt.totalMarks) > 0
+            ? Number(attempt.totalMarks)
+            : null;
+
+    if (
+      authoritativeAssessmentMarks &&
+      savedAnswers.length > 0 &&
+      !hasCustomQuestionMarks
+    ) {
+      const perQuestionWeight = authoritativeAssessmentMarks / savedAnswers.length;
+      savedAnswers.forEach((a) => {
+        a.totalMarks = Number(perQuestionWeight.toFixed(4));
+        if (a.isCorrect) {
+          a.marks = a.totalMarks;
+        }
+      });
+    }
+
+    // All non-objective written questions (Theory, Practical, Essay, Comprehension, Summary, Short-Answer)
+    // are graded via AI against expected answers & conceptual similarity (blank answers deterministically get 0).
+    let hasNonBlankWritten = false;
+    for (let i = 0; i < savedAnswers.length; i++) {
+      const a = savedAnswers[i];
+      const q = flattenedQuestions[a.questionIndex] || {};
+      if (isObjectiveQuestionItem(q, a)) continue;
+      if (a.isCorrect) continue;
+      if (!String(a.studentAnswer || "").trim()) {
+        a.marks = 0;
+        a.markingStatus = "marked";
+      } else {
+        a.markingStatus = "pending";
+        hasNonBlankWritten = true;
+      }
     }
 
     if (savedAnswers.length > 0) {
@@ -4764,76 +5181,35 @@ const submitAssessment = async (req, res) => {
       console.log(`[SUBMIT] ⚠️ savedAnswers is empty! No answers to save.`);
     }
 
-    // Normalize total marks: prefer assessment.totalMarks as authoritative when available
-    const marksPerQuestionFromAssessment =
-      assessment &&
-      Number.isFinite(Number(assessment.totalMarks)) &&
-      totalQuestions
-        ? Number(assessment.totalMarks) / totalQuestions
-        : null;
-
-    // If assessment totalMarks is provided, ensure each saved answer has that per-question weight
-    if (marksPerQuestionFromAssessment) {
-      savedAnswers.forEach((a) => {
-        a.totalMarks = Number(marksPerQuestionFromAssessment);
-      });
-    }
-
-    // If all questions are objective (have explicit correctAnswer), prefer integer scoring
-    const objectiveOnly =
-      flattenedQuestions.length > 0 &&
-      flattenedQuestions.every((q) => {
-        const ca = q?.correctAnswer ?? q?.answer ?? q?.expectedAnswer;
-        return (
-          typeof ca !== "undefined" && ca !== null && String(ca).trim() !== ""
-        );
-      });
-    if (objectiveOnly) {
-      // normalize to 1 mark per question for display of score/total
-      savedAnswers.forEach((a) => {
-        a.totalMarks = 1;
-        a.marks = a.isCorrect ? 1 : 0;
-      });
-    }
-
     const totalPossibleMarks =
-      (assessment && Number.isFinite(Number(assessment.totalMarks))
-        ? Number(assessment.totalMarks)
-        : savedAnswers.reduce(
-            (sum, answer) => sum + (Number(answer.totalMarks) || 0),
-            0,
-          )) ||
-      attempt.totalMarks ||
-      0;
-    const marksPerQuestion =
-      marksPerQuestionFromAssessment ||
-      (savedAnswers.length
-        ? savedAnswers.reduce((s, a) => s + (Number(a.totalMarks) || 0), 0) /
-          savedAnswers.length
-        : 1);
+      savedAnswers.reduce(
+        (sum, answer) => sum + (Number(answer.totalMarks) || 0),
+        0,
+      ) ||
+      authoritativeAssessmentMarks ||
+      (explicitQuestionMarksSum > 0 ? explicitQuestionMarksSum : 0);
 
-    if (objectiveOnly) {
-      attempt.objectiveMarks = Number(correctCount || 0);
-      attempt.obtainedMarks = Number(correctCount || 0);
-      attempt.totalMarks =
-        savedAnswers.length || Number(totalPossibleMarks || 0);
-      attempt.percentage =
-        attempt.totalMarks > 0
-          ? (attempt.obtainedMarks / attempt.totalMarks) * 100
-          : 0;
-    } else {
-      attempt.objectiveMarks = Math.round(
-        (correctCount || 0) * marksPerQuestion,
-      );
-      attempt.obtainedMarks = Number.isFinite(Number(attempt.objectiveMarks))
-        ? Number(attempt.objectiveMarks)
+    const totalObtainedMarks = savedAnswers.reduce(
+      (sum, answer) => sum + (Number(answer.marks) || 0),
+      0,
+    );
+
+    attempt.objectiveMarks = savedAnswers.reduce((sum, a) => {
+      const q = flattenedQuestions[a.questionIndex] || {};
+      return isObjectiveQuestionItem(q, a) ? sum + (Number(a.marks) || 0) : sum;
+    }, 0);
+    attempt.obtainedMarks = Math.max(0, Number(totalObtainedMarks.toFixed(2)));
+    attempt.totalMarks = Number(Number(totalPossibleMarks || 0).toFixed(2));
+    attempt.percentage =
+      attempt.totalMarks > 0
+        ? Math.max(
+            0,
+            Math.min(
+              100,
+              Number(((attempt.obtainedMarks / attempt.totalMarks) * 100).toFixed(2)),
+            ),
+          )
         : 0;
-      attempt.totalMarks = Number(totalPossibleMarks || 0);
-      attempt.percentage =
-        attempt.totalMarks > 0
-          ? (attempt.obtainedMarks / attempt.totalMarks) * 100
-          : 0;
-    }
     attempt.passed = attempt.percentage >= (assessment?.passingScore || 50);
     attempt.correct = correctCount;
 
@@ -4841,8 +5217,8 @@ const submitAssessment = async (req, res) => {
       `[SUBMIT] Graded: correct=${correctCount}/${totalQuestions}, marks=${attempt.totalMarks}, percentage=${attempt.percentage.toFixed(2)}%, passed=${attempt.passed}`,
     );
 
-    // Queue theory for AI marking if enabled
-    if (assessment?.markingScheme?.aiTheoryMarking) {
+    // Queue written answers (Theory, Practical, Essay, Comprehension, Summary) for AI marking
+    if (hasNonBlankWritten || assessment?.markingScheme?.aiTheoryMarking) {
       attempt.status = "pending-review";
     } else {
       attempt.status = "marked";
@@ -4895,10 +5271,9 @@ const submitAssessment = async (req, res) => {
       savedAttempt.answers ? savedAttempt.answers.length : 0,
     );
 
-    // If there are essay/comprehension/summary answers that need AI marking, run marking now
-    // ONLY if AI theory marking is enabled for this assessment
+    // Mark ALL essay/comprehension/summary/theory/practical written answers using AI
+    let markingFailureMessage = null;
     try {
-      const aiEnabled = assessment?.markingScheme?.aiTheoryMarking === true;
       const needsAiMarking = (savedAttempt.answers || []).some((a) => {
         const isTheory = [
           "essay",
@@ -4906,16 +5281,17 @@ const submitAssessment = async (req, res) => {
           "summary",
           "short-answer",
           "theory",
+          "practical",
         ].includes(String(a.questionType || "").toLowerCase());
         return isTheory && !a.isCorrect && !a.aiMarked;
       });
 
-      if (aiEnabled && needsAiMarking) {
+      if (needsAiMarking) {
         console.log(
           `[SUBMIT] Detected answers needing AI marking for attempt ${savedAttempt._id}. Running AI marking.`,
         );
 
-        const markingPromises = savedAttempt.answers.map(async (ans, i) => {
+        const markingPromises = savedAttempt.answers.map(async (ans) => {
           if (ans.aiMarked) return;
 
           const qTypeKey = String(ans.questionType || "").toLowerCase();
@@ -4925,6 +5301,7 @@ const submitAssessment = async (req, res) => {
             "summary",
             "short-answer",
             "theory",
+            "practical",
           ].includes(qTypeKey);
           if (!isTheory) return;
 
@@ -4962,19 +5339,67 @@ const submitAssessment = async (req, res) => {
             q,
             questions,
           );
-          const totalMarks = expectedTotalMarks || computedTotalMarks;
+          const totalMarks =
+            Number(ans.totalMarks) > 1
+              ? Number(ans.totalMarks)
+              : expectedTotalMarks || computedTotalMarks;
 
           if (!ans.totalMarks || ans.totalMarks !== totalMarks)
             ans.totalMarks = totalMarks;
 
+          const modelAnswerValue =
+            q.modelAnswer ||
+            q.model_answer ||
+            q.sampleAnswer ||
+            q.sample_answer ||
+            q.expectedAnswer ||
+            q.expected_answer ||
+            q.answer ||
+            q.solution ||
+            ans.correctAnswer ||
+            q.question?.modelAnswer ||
+            q.question?.model_answer ||
+            q.question?.sampleAnswer ||
+            q.question?.expectedAnswer ||
+            null;
+
+          const isEssayQuestion =
+            isEnglishEssayQuestion(q) ||
+            !!englishEssayRubric ||
+            qTypeKey.includes("essay");
+          const isComprehensionQ = qTypeKey.includes("comprehension");
+          const isSummaryQ = qTypeKey.includes("summary");
+
+          if (!String(ans.studentAnswer || "").trim()) {
+            if (isEssayQuestion) {
+              const zeroEval = await aiMarkingService.evaluateEnglishEssay({
+                essayType:
+                  q.question?.essay_type ||
+                  q.essayType ||
+                  q.type ||
+                  q.questionType ||
+                  "essay",
+                essayText: questionText,
+                studentAnswer: "",
+                rubric: englishEssayRubric || {
+                  ...aiMarkingService.WAEC_LETTER_RUBRIC,
+                },
+                minimumWordCount: minimumWordCount || 450,
+                letterType: q.letter_type || q.form || q.letterType || null,
+                category: q.category || null,
+              });
+              ans.aiReport = zeroEval.report;
+            }
+            ans.aiMarked = true;
+            ans.markingStatus = "marked";
+            ans.markingError = null;
+            ans.marks = 0;
+            ans.aiFeedback = "No answer provided. Zero marks awarded.";
+            return;
+          }
+
           try {
             let report = null;
-            const isEssayQuestion =
-              isEnglishEssayQuestion(q) ||
-              !!englishEssayRubric ||
-              qTypeKey.includes("essay");
-            const isComprehensionQuestion = qTypeKey.includes("comprehension");
-            const isSummaryQuestion = qTypeKey.includes("summary");
 
             if (isEssayQuestion) {
               const essayType =
@@ -4983,29 +5408,37 @@ const submitAssessment = async (req, res) => {
                 q.type ||
                 q.questionType ||
                 "essay";
+              const isLetter = aiMarkingService.isLetterWritingTask({
+                essayType,
+                essayText: questionText,
+                letterType: q.letter_type || q.form || q.letterType || null,
+                category: q.category || q.question?.category || null,
+              });
+              const resolvedRubric = isLetter
+                ? aiMarkingService.normalizeWaecLetterRubric(englishEssayRubric)
+                : englishEssayRubric || {
+                    ...aiMarkingService.WAEC_LETTER_RUBRIC,
+                  };
               const evaluation = await aiMarkingService.evaluateEnglishEssay({
                 essayType,
                 essayText: questionText,
                 studentAnswer: ans.studentAnswer || "",
-                modelAnswer:
-                  q.modelAnswer ||
-                  q.model_answer ||
-                  q.question?.modelAnswer ||
-                  q.question?.model_answer ||
-                  null,
-                rubric: englishEssayRubric || {
-                  WordCount: 5,
-                  Content: 10,
-                  Organization: 10,
-                  Expression: 10,
-                  MechanicalAccuracy: 15,
-                },
+                modelAnswer: modelAnswerValue,
+                rubric: resolvedRubric,
                 minimumWordCount: minimumWordCount || 450,
+                letterType:
+                  q.letter_type ||
+                  q.form ||
+                  q.letterType ||
+                  q.question?.letter_type ||
+                  q.question?.form ||
+                  null,
+                category: q.category || q.question?.category || null,
               });
               report = evaluation.report;
               if (evaluation.rawResponse)
                 report.rawResponse = evaluation.rawResponse;
-            } else if (isComprehensionQuestion || isSummaryQuestion) {
+            } else if (isComprehensionQ || isSummaryQ) {
               const evaluation =
                 await aiMarkingService.evaluateComprehensionOrSummary({
                   passageText:
@@ -5016,13 +5449,8 @@ const submitAssessment = async (req, res) => {
                     "",
                   questionText,
                   studentAnswer: ans.studentAnswer || "",
-                  modelAnswer:
-                    q.modelAnswer ||
-                    q.model_answer ||
-                    q.question?.modelAnswer ||
-                    q.question?.model_answer ||
-                    null,
-                  questionType: isSummaryQuestion ? "summary" : "comprehension",
+                  modelAnswer: modelAnswerValue,
+                  questionType: isSummaryQ ? "summary" : "comprehension",
                   acceptedAnswers:
                     q.acceptedAnswers ||
                     q.accepted_answers ||
@@ -5040,6 +5468,9 @@ const submitAssessment = async (req, res) => {
                 markingCriteria:
                   q.markingCriteria ||
                   q.marking_criteria ||
+                  q.markingScheme ||
+                  q.markingGuide ||
+                  q.marking_guide ||
                   q.question?.markingCriteria ||
                   q.question?.marking_criteria ||
                   null,
@@ -5051,14 +5482,12 @@ const submitAssessment = async (req, res) => {
                       totalMarks,
                   ) || totalMarks,
                 minimumWordCount,
-                modelAnswer:
-                  q.modelAnswer ||
-                  q.model_answer ||
-                  q.question?.modelAnswer ||
-                  q.question?.model_answer ||
-                  null,
+                modelAnswer: modelAnswerValue,
                 studentAnswer: ans.studentAnswer || "",
                 totalMarks,
+                questionType: qTypeKey || "theory",
+                apparatus: q.apparatus || q.question?.apparatus || null,
+                procedure: q.procedure || q.question?.procedure || null,
               });
               report = evaluation.report;
             }
@@ -5072,40 +5501,54 @@ const submitAssessment = async (req, res) => {
               );
 
             ans.aiReport = report;
-            ans.aiFeedback = report?.feedback || "";
+            ans.aiFeedback = report?.examinerComment || report?.feedback || "";
             ans.aiMarked = true;
+            ans.markingStatus = "marked";
+            ans.markingError = null;
             ans.marks = Number.isFinite(Number(report?.score))
-              ? Number(report.score)
+              ? Math.max(0, Math.min(totalMarks, Number(report.score)))
               : 0;
           } catch (err) {
             console.error(
               "[SUBMIT] AI inline mark error for answer",
               ans.questionId,
-              err,
+              err.message || err,
             );
-            try {
-              const fallback = await aiMarkingService.simpleLocalGrader({
-                questionText,
-                rubric,
-                modelAnswer: q.modelAnswer || null,
-                studentAnswer: ans.studentAnswer || "",
-                totalMarks,
-              });
-              ans.aiReport = fallback.report;
-              ans.aiFeedback = fallback.report.feedback || "";
-              ans.aiMarked = true;
-              ans.marks = Number.isFinite(Number(fallback.report.score))
-                ? Number(fallback.report.score)
-                : 0;
-            } catch (fbErr) {
-              console.error("[SUBMIT] Local fallback failed", fbErr);
+            // Honest AI failure reporting across ALL written Theory, Practical, Essay, Comprehension, and Summary questions
+            ans.aiMarked = false;
+            ans.markingStatus = err.code === "INVALID_AI_SCORES" || err.code === "INVALID_AI_RESPONSE" ? "failed" : "unavailable";
+            ans.markingError = formatUserFriendlyAiError(err);
+            ans.aiReport = null;
+            ans.marks = 0;
+            ans.aiFeedback =
+              err.code === "RATE_LIMIT"
+                ? "The free AI marker has reached its usage limit. Please wait a moment and retry marking."
+                : "AI marking is temporarily unavailable. Your submission is saved safely—please retry marking later.";
+            if (!markingFailureMessage) {
+              markingFailureMessage = ans.markingError;
             }
           }
         });
 
         await Promise.all(markingPromises);
 
-        // Recompute totals after AI marking
+        const hasUnmarkedNonEmpty = savedAttempt.answers.some((a) => {
+          const isWritten = [
+            "essay",
+            "comprehension",
+            "summary",
+            "short-answer",
+            "theory",
+            "practical",
+          ].includes(String(a.questionType || "").toLowerCase());
+          return (
+            isWritten &&
+            !a.isCorrect &&
+            !a.aiMarked &&
+            String(a.studentAnswer || "").trim() !== ""
+          );
+        });
+
         savedAttempt.totalMarks =
           savedAttempt.answers.reduce(
             (s, a) => s + (Number(a.totalMarks) || 0),
@@ -5120,17 +5563,44 @@ const submitAssessment = async (req, res) => {
         );
         savedAttempt.percentage =
           savedAttempt.totalMarks > 0
-            ? (savedAttempt.obtainedMarks / savedAttempt.totalMarks) * 100
+            ? Math.max(
+                0,
+                Math.min(
+                  100,
+                  Number(
+                    ((savedAttempt.obtainedMarks / savedAttempt.totalMarks) * 100).toFixed(2),
+                  ),
+                ),
+              )
             : 0;
-        savedAttempt.passed =
-          savedAttempt.percentage >= (assessment?.passingScore || 50);
-        savedAttempt.status = "marked";
-        savedAttempt.markedAt = new Date();
-        savedAttempt.aiReport = buildAttemptAiReport(savedAttempt);
+
+        if (hasUnmarkedNonEmpty || markingFailureMessage) {
+          savedAttempt.status = "pending-review";
+          savedAttempt.markingStatus = "unavailable";
+          savedAttempt.markingError =
+            markingFailureMessage ||
+            "AI marking could not be completed right now. Please retry later.";
+          savedAttempt.passed = false;
+          savedAttempt.grade = null;
+        } else {
+          savedAttempt.passed =
+            savedAttempt.percentage >= (assessment?.passingScore || 50);
+          savedAttempt.status = "marked";
+          savedAttempt.markingStatus = "marked";
+          savedAttempt.markingError = null;
+          savedAttempt.markedAt = new Date();
+          savedAttempt.grade = calculateAttemptGrade(savedAttempt);
+          savedAttempt.aiReport = buildAttemptAiReport(savedAttempt);
+        }
+
         await savedAttempt.save();
         console.log(
           "[SUBMIT] AI inline marking complete for attempt",
           savedAttempt._id,
+          "status=",
+          savedAttempt.status,
+          "markingStatus=",
+          savedAttempt.markingStatus,
           "obtainedMarks=",
           savedAttempt.obtainedMarks,
         );
@@ -5139,18 +5609,32 @@ const submitAssessment = async (req, res) => {
       console.error("[SUBMIT] Error running inline AI marking:", aiInlineErr);
     }
 
-    // Update enrollment attempt count if global
+    const finalAttempt = savedAttempt || attempt;
+    const isPendingAi =
+      finalAttempt.status === "pending-review" ||
+      finalAttempt.markingStatus === "unavailable" ||
+      finalAttempt.markingStatus === "failed";
+    const finalObtainedMarks = Number(
+      Number(finalAttempt.obtainedMarks ?? 0).toFixed(2),
+    );
+    const finalTotalMarks = Number(Number(finalAttempt.totalMarks ?? 0).toFixed(2));
+    const finalPercentage = Number(Number(finalAttempt.percentage ?? 0).toFixed(2));
+
+    // Update enrollment attempt count if global (do not overwrite bestScore while pending AI review)
     if (assessment?.type === "global") {
       try {
+        const updateDoc = isPendingAi
+          ? { $inc: { attempts: 1 } }
+          : {
+              $inc: { attempts: 1 },
+              $max: {
+                bestScore: finalObtainedMarks,
+                bestPercentage: finalPercentage,
+              },
+            };
         await getAssessmentEnrollmentModel().findOneAndUpdate(
           { assessmentId: attempt.assessmentId, studentId: attempt.studentId },
-          {
-            $inc: { attempts: 1 },
-            $max: {
-              bestScore: attempt.totalMarks,
-              bestPercentage: attempt.percentage,
-            },
-          },
+          updateDoc,
         );
       } catch (enrollError) {
         console.error(`[SUBMIT] Enrollment update failed:`, enrollError);
@@ -5166,23 +5650,36 @@ const submitAssessment = async (req, res) => {
     );
 
     res.json({
-      attempt: savedAttempt,
+      attempt: finalAttempt,
       score: Number(correctCount),
-      obtainedMarks: Number.isFinite(Number(attempt.obtainedMarks))
-        ? Math.round(Number(attempt.obtainedMarks))
-        : Number(correctCount),
+      obtainedMarks: isPendingAi ? null : finalObtainedMarks,
       correct: Number(correctCount),
       total: Number(totalQuestions),
-      totalMarks: attempt.totalMarks,
-      percentage: Number(attempt.percentage.toFixed(2)),
-      status: attempt.passed ? "PASS" : "FAIL",
+      totalMarks: finalTotalMarks,
+      percentage: isPendingAi ? null : finalPercentage,
+      grade: isPendingAi ? null : finalAttempt.grade || null,
+      markingStatus: finalAttempt.markingStatus || (isPendingAi ? "unavailable" : "marked"),
+      markingPending: isPendingAi,
+      retryAvailable: isPendingAi,
+      markingError: finalAttempt.markingError || markingFailureMessage || null,
+      status: isPendingAi
+        ? "PENDING_REVIEW"
+        : finalAttempt.passed
+          ? "PASS"
+          : "FAIL",
       result: {
-        totalMarks: attempt.totalMarks,
-        percentage: attempt.percentage,
-        passed: attempt.passed,
+        obtainedMarks: isPendingAi ? null : finalObtainedMarks,
+        totalMarks: finalTotalMarks,
+        percentage: isPendingAi ? null : finalPercentage,
+        grade: isPendingAi ? null : finalAttempt.grade || null,
+        passed: isPendingAi ? null : Boolean(finalAttempt.passed),
+        markingStatus: finalAttempt.markingStatus || (isPendingAi ? "unavailable" : "marked"),
+        markingPending: isPendingAi,
+        retryAvailable: isPendingAi,
+        markingError: finalAttempt.markingError || markingFailureMessage || null,
         correct: Number(correctCount),
         questions: resultQuestions,
-        answers: savedAnswers,
+        answers: finalAttempt.answers || savedAnswers,
       },
     });
   } catch (error) {
@@ -5330,14 +5827,16 @@ const startOralAssessment = async (req, res) => {
       return sum + (Number.isFinite(marks) && marks > 0 ? marks : 1);
     }, 0);
 
+    const oralStartedAt = new Date();
     const attemptPayload = {
       assessmentType: "standard",
       assessmentTypeRef: "Assessment",
       assessmentId,
       studentId,
       status: "in-progress",
-      sessionToken: `session_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`,
-      startedAt: new Date(),
+      sessionToken: generateSessionToken(),
+      startedAt: oralStartedAt,
+      deadlineAt: new Date(oralStartedAt.getTime() + timeLeft * 1000),
       timeLeft,
       duration: durationMinutes,
       totalMarks,
@@ -5435,6 +5934,12 @@ const updateAttemptTimeLeft = async (req, res) => {
       return res
         .status(403)
         .json({ message: "Not authorized to update this attempt" });
+    }
+
+    if (attempt.status !== "in-progress") {
+      return res
+        .status(409)
+        .json({ message: "This assessment attempt is no longer active" });
     }
 
     if (attempt.oralMode === "school" && !attempt.audioStartedAt) {
@@ -5540,9 +6045,25 @@ const getAttemptResume = async (req, res) => {
         .json({ message: "Not authorized to view this attempt" });
     }
 
+    const sanitizedAttempt =
+      attempt && typeof attempt.toObject === "function"
+        ? attempt.toObject()
+        : { ...(attempt || {}) };
+    if (sanitizedAttempt.status === "in-progress") {
+      sanitizedAttempt.questions = removeQuestionAnswers(
+        sanitizedAttempt.questions || [],
+      );
+      if (Array.isArray(sanitizedAttempt.answers)) {
+        sanitizedAttempt.answers = sanitizedAttempt.answers.map((a) => {
+          const { correctAnswer, isCorrect, marks, ...rest } = a || {};
+          return rest;
+        });
+      }
+    }
+
     res.json({
       message: "Attempt retrieved",
-      attempt,
+      attempt: sanitizedAttempt,
     });
   } catch (error) {
     console.error("Get attempt resume error", error);
@@ -5911,7 +6432,26 @@ const getAttempt = async (req, res) => {
         .json({ message: "Not authorized to view this attempt" });
     }
 
-    res.json({ attempt });
+    const sanitizedAttempt =
+      attempt && typeof attempt.toObject === "function"
+        ? attempt.toObject()
+        : { ...(attempt || {}) };
+    if (sanitizedAttempt.status === "in-progress") {
+      sanitizedAttempt.questions = removeQuestionAnswers(
+        sanitizedAttempt.questions || [],
+      );
+      if (Array.isArray(sanitizedAttempt.answers)) {
+        sanitizedAttempt.answers = sanitizedAttempt.answers.map((a) => {
+          const { correctAnswer, isCorrect, marks, ...rest } = a || {};
+          return rest;
+        });
+      }
+    }
+    if (sanitizedAttempt.markingError) {
+      sanitizedAttempt.markingError = formatUserFriendlyAiError(sanitizedAttempt.markingError);
+    }
+
+    res.json({ attempt: sanitizedAttempt });
   } catch (error) {
     console.error("Get attempt error", error);
     res.status(500).json({ message: "Unable to fetch attempt" });
@@ -5935,17 +6475,28 @@ const getAttempts = async (req, res) => {
       .sort({ createdAt: -1 })
       .exec();
 
+    const AssessmentModel = getAssessmentModel();
+
     const enriched = await Promise.all(
       (Array.isArray(attempts) ? attempts : []).map(async (a) => {
         const doc = a && a._doc ? a._doc : a || {};
         let studentObj = doc.student || null;
         let quizObj = doc.quiz || null;
+        let assessmentObj = doc.assessment || null;
 
         if (!studentObj && doc.studentId) {
           try {
             const u = await UserModel.findById(doc.studentId);
-            studentObj = u && u._doc ? u._doc : u;
-          } catch (e) {
+            const rawStudent = u && u._doc ? u._doc : u;
+            if (rawStudent) {
+              studentObj = {
+                _id: rawStudent._id,
+                name: rawStudent.name,
+                email: rawStudent.email,
+                roleString: rawStudent.roleString,
+              };
+            }
+          } catch {
             studentObj = null;
           }
         }
@@ -5954,8 +6505,25 @@ const getAttempts = async (req, res) => {
           try {
             const q = await QuizModel.findById(doc.quizId);
             quizObj = q && q._doc ? q._doc : q;
-          } catch (e) {
+          } catch {
             quizObj = null;
+          }
+        }
+
+        if (!assessmentObj && doc.assessmentId && AssessmentModel) {
+          try {
+            const ass = await AssessmentModel.findById(doc.assessmentId);
+            const rawAss = ass && ass._doc ? ass._doc : ass;
+            if (rawAss) {
+              assessmentObj = {
+                _id: rawAss._id,
+                name: rawAss.name || rawAss.title,
+                subject: rawAss.subject,
+                type: rawAss.type,
+              };
+            }
+          } catch {
+            assessmentObj = null;
           }
         }
 
@@ -5963,6 +6531,7 @@ const getAttempts = async (req, res) => {
           ...doc,
           student: studentObj,
           quiz: quizObj,
+          assessment: assessmentObj,
         };
       }),
     );
@@ -5977,26 +6546,57 @@ const getAttempts = async (req, res) => {
 // New functions for question management
 const createQuestion = async (req, res) => {
   try {
-    const { assessmentId, partName, sectionName, questionData } = req.body;
+    const { assessmentId, partName, sectionName } = req.body;
+    const rawData =
+      req.body.questionData && typeof req.body.questionData === "object"
+        ? req.body.questionData
+        : req.body;
 
-    if (!assessmentId || !partName || !sectionName || !questionData) {
+    if (!assessmentId || !rawData) {
       return res.status(400).json({ message: "Missing required fields" });
     }
 
-    const question = await Question.create({
-      ...questionData,
+    const AssessmentModel = getAssessmentModel();
+    const assessmentDoc = await AssessmentModel.findById(assessmentId).catch(() => null);
+    const resolvedText =
+      rawData.text || rawData.question || rawData.prompt || "";
+    if (!String(resolvedText).trim()) {
+      return res.status(400).json({ message: "Question text is required" });
+    }
+
+    const resolvedMarks = Number(rawData.totalMarks ?? rawData.marks ?? 1) || 1;
+    const resolvedType = String(rawData.type || rawData.questionType || "mcq")
+      .trim()
+      .toLowerCase();
+
+    const QuestionModel = getQuestionModel();
+    const question = await QuestionModel.create({
+      ...rawData,
+      text: resolvedText,
+      prompt: rawData.prompt || resolvedText,
+      type: resolvedType,
+      questionType: resolvedType,
+      marks: resolvedMarks,
+      totalMarks: resolvedMarks,
+      sampleAnswer: rawData.sampleAnswer ?? rawData.modelAnswer ?? rawData.expectedAnswer ?? "",
+      modelAnswer: rawData.modelAnswer ?? rawData.sampleAnswer ?? rawData.expectedAnswer ?? "",
+      subject: rawData.subject || assessmentDoc?.subject || "General",
+      topic: rawData.topic || "General",
       assessmentId,
-      partName,
-      sectionName,
+      partName: partName || rawData.partName || "Part A",
+      sectionName: sectionName || rawData.sectionName || "Section 1",
+      createdBy: req.user?.id || req.user?._id,
       questionId:
-        questionData.questionId ||
-        `${assessmentId}_${partName}_${sectionName}_${Date.now()}_${Math.random()}`,
+        rawData.questionId ||
+        `${assessmentId}_${partName || "part"}_${sectionName || "sec"}_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
     });
 
     res.status(201).json({ question });
   } catch (error) {
     console.error("Question creation error", error);
-    res.status(500).json({ message: "Unable to create question" });
+    res
+      .status(500)
+      .json({ message: "Unable to create question", error: error.message });
   }
 };
 
@@ -6009,7 +6609,8 @@ const getQuestions = async (req, res) => {
     if (partName) filter.partName = partName;
     if (sectionName) filter.sectionName = sectionName;
 
-    const questions = await Question.find(filter);
+    const QuestionModel = getQuestionModel();
+    const questions = await QuestionModel.find(filter);
     res.json({ questions });
   } catch (error) {
     console.error("Questions fetch error", error);
@@ -6020,9 +6621,29 @@ const getQuestions = async (req, res) => {
 const updateQuestion = async (req, res) => {
   try {
     const { id } = req.params;
-    const updateData = req.body;
+    const rawData =
+      req.body.questionData && typeof req.body.questionData === "object"
+        ? req.body.questionData
+        : req.body;
+    const updateData = { ...rawData };
+    if (updateData.text || updateData.question || updateData.prompt) {
+      const resolvedText = updateData.text || updateData.question || updateData.prompt;
+      updateData.text = resolvedText;
+      updateData.prompt = updateData.prompt || resolvedText;
+    }
+    if (updateData.totalMarks !== undefined || updateData.marks !== undefined) {
+      const m = Number(updateData.totalMarks ?? updateData.marks ?? 1) || 1;
+      updateData.marks = m;
+      updateData.totalMarks = m;
+    }
+    if (updateData.sampleAnswer !== undefined || updateData.modelAnswer !== undefined) {
+      const sa = updateData.sampleAnswer ?? updateData.modelAnswer;
+      updateData.sampleAnswer = sa;
+      updateData.modelAnswer = updateData.modelAnswer ?? sa;
+    }
 
-    const question = await Question.findByIdAndUpdate(id, updateData, {
+    const QuestionModel = getQuestionModel();
+    const question = await QuestionModel.findByIdAndUpdate(id, updateData, {
       new: true,
     });
     if (!question) {
@@ -6039,7 +6660,8 @@ const updateQuestion = async (req, res) => {
 const deleteQuestion = async (req, res) => {
   try {
     const { id } = req.params;
-    await Question.findByIdAndDelete(id);
+    const QuestionModel = getQuestionModel();
+    await QuestionModel.findByIdAndDelete(id);
     res.json({ message: "Question deleted" });
   } catch (error) {
     console.error("Question deletion error", error);
@@ -6234,13 +6856,25 @@ const getAssessmentWithParts = async (req, res) => {
       totalMarks: assessment.totalMarks,
       price: getAssessmentPrice(assessment),
       isFree: isFreeAssessment(assessment),
+      allowedParts:
+        assessment.allowedParts?.length
+          ? assessment.allowedParts
+          : (assessment.parts || []).map((_, index) =>
+              String.fromCharCode(65 + index),
+            ),
       parts: (assessment.parts || []).map((part) => ({
         partName: part.partName,
-        partType: part.partType,
+        partType: part.partType || part.type,
+        type: part.type || part.partType,
         duration: part.duration,
         totalQuestions: part.totalQuestions,
         totalMarks: part.totalMarks,
         instructions: part.instructions,
+        sections: (part.sections || []).map((sec) => ({
+          name: sec.name,
+          key: sec.key,
+          questionCount: sec.questionCount,
+        })),
       })),
     };
 
@@ -6499,32 +7133,39 @@ const startAssessmentPart = async (req, res) => {
         selectedQuestions = normalizedQs;
       }
     } else {
-      // For objective and other parts, load normally. For oral parts, use the specialized loader.
+      // For objective, theory, practical, and oral parts: check custom DB questions first, then question banks.
       let oralMeta = null;
       for (const section of part.sections || []) {
-        let sectionQuestions = [];
-        if (
-          String(partType || "")
-            .trim()
-            .toLowerCase() === "oral"
-        ) {
-          sectionQuestions = await loadOralSectionQuestions(
-            normalized,
-            section,
-            Number(section.questionCount) || 0,
-            req.body.oralType,
-            req.body.oralYear,
-          );
-          // capture oral metadata if provided by loader
-          if (!oralMeta && sectionQuestions && sectionQuestions._oralMeta) {
-            oralMeta = sectionQuestions._oralMeta;
+        let sectionQuestions = await loadQuestionsFromDatabase(
+          assessment._id,
+          part.partName,
+          section.name,
+          Number(section.questionCount) || 0,
+        );
+        if (!sectionQuestions.length) {
+          if (
+            String(partType || "")
+              .trim()
+              .toLowerCase() === "oral"
+          ) {
+            sectionQuestions = await loadOralSectionQuestions(
+              normalized,
+              section,
+              Number(section.questionCount) || 0,
+              req.body.oralType,
+              req.body.oralYear,
+            );
+            // capture oral metadata if provided by loader
+            if (!oralMeta && sectionQuestions && sectionQuestions._oralMeta) {
+              oralMeta = sectionQuestions._oralMeta;
+            }
+          } else {
+            sectionQuestions = await loadSectionQuestions(
+              normalized,
+              partType,
+              section,
+            );
           }
-        } else {
-          sectionQuestions = await loadSectionQuestions(
-            normalized,
-            partType,
-            section,
-          );
         }
 
         if (sectionQuestions && sectionQuestions.length) {
@@ -6554,14 +7195,20 @@ const startAssessmentPart = async (req, res) => {
         0,
     );
 
+    const partStartedAt = new Date();
+    const partDeadlineAt =
+      partDuration > 0
+        ? new Date(partStartedAt.getTime() + partDuration * 60 * 1000)
+        : null;
     const attemptPayload = {
       assessmentType: "standard",
       assessmentId: assessment._id,
       assessmentTypeRef: "Assessment",
       studentId,
       status: "in-progress",
-      sessionToken: `session_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`,
-      startedAt: new Date(),
+      sessionToken: generateSessionToken(),
+      startedAt: partStartedAt,
+      deadlineAt: partDeadlineAt,
       duration: partDuration,
       timeLeft: partDuration * 60,
       totalMarks: partTotalMarks,
@@ -6704,14 +7351,20 @@ const startAssessmentPart = async (req, res) => {
     }
 
     // Create attempt (include required fields from AssessmentAttempt schema)
+    const dbPartStartedAt = new Date();
+    const dbPartDeadlineAt =
+      partDuration > 0
+        ? new Date(dbPartStartedAt.getTime() + partDuration * 60 * 1000)
+        : null;
     const attemptPayloadDb = {
       assessmentType: "standard",
       assessmentId: assessment._id,
       assessmentTypeRef: "Assessment",
       studentId,
       status: "in-progress",
-      sessionToken: `session_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`,
-      startedAt: new Date(),
+      sessionToken: generateSessionToken(),
+      startedAt: dbPartStartedAt,
+      deadlineAt: dbPartDeadlineAt,
       duration: partDuration,
       timeLeft: partDuration * 60,
       totalMarks: partTotalMarks,
@@ -6783,17 +7436,27 @@ const startAssessmentPart = async (req, res) => {
 };
 
 const aiMarkAttempt = async (req, res) => {
+  let attempt = null;
   try {
     const { attemptId } = req.params;
-    const mongoose = require("mongoose");
-    if (!mongoose.Types.ObjectId.isValid(attemptId)) {
+    const isMongo =
+      connectDB.isMongoConnected?.() ||
+      (mongoose.connection && mongoose.connection.readyState > 0);
+    if (!attemptId || (isMongo && !mongoose.Types.ObjectId.isValid(attemptId))) {
       return res.status(400).json({ message: "Invalid attemptId" });
     }
     console.log("aiMarkAttempt called for", attemptId);
     const AssessmentAttemptModel = getAssessmentAttemptModel();
-    let attempt = null;
     attempt = await AssessmentAttemptModel.findById(attemptId);
     if (!attempt) return res.status(404).json({ message: "Attempt not found" });
+
+    if (!isAuthorizedAttemptUser(req, attempt)) {
+      return res.status(403).json({ message: "Unauthorized access to attempt" });
+    }
+
+    if (String(attempt.status || "").toLowerCase() === "in-progress") {
+      return res.status(409).json({ message: "Assessment must be submitted before running AI marking" });
+    }
 
     const assessment = await getAssessmentModel().findById(
       attempt.assessmentId,
@@ -6804,16 +7467,21 @@ const aiMarkAttempt = async (req, res) => {
     const questions = attempt.questions || [];
     attempt.answers = attempt.answers || [];
 
+    let aiRequestsSent = 0;
+    let firstFailure = null;
+
     for (let i = 0; i < attempt.answers.length; i++) {
       const ans = attempt.answers[i];
       console.log(
         `Processing answer ${i} questionIndex=${ans.questionIndex} aiMarked=${ans.aiMarked}`,
       );
       const q = questions[ans.questionIndex] || {};
-      // Mark any answer that hasn't been AI marked yet. Avoid skipping due to varying question metadata.
-      const needsAi = !ans.aiMarked;
-      if (!needsAi) continue;
+      if (isObjectiveQuestionItem(q, ans)) {
+        continue;
+      }
+      if (ans.aiMarked) continue;
 
+      const hasStudentAnswer = String(ans.studentAnswer || "").trim() !== "";
       const questionText =
         ans.questionText ||
         q.prompt ||
@@ -6824,12 +7492,6 @@ const aiMarkAttempt = async (req, res) => {
         "";
       const rubric = deriveAnswerRubric(ans, q);
       const englishEssayRubric = normalizeEnglishEssayRubric(rubric);
-      const markingCriteria =
-        q.markingCriteria ||
-        q.marking_criteria ||
-        q.question?.markingCriteria ||
-        q.question?.marking_criteria ||
-        null;
       const minimumWordCount =
         q.minimumWords ||
         q.minimum_words ||
@@ -6849,14 +7511,83 @@ const aiMarkAttempt = async (req, res) => {
                 )
               : 5),
         ) || 5;
+      const qTypeKey = String(
+        q.questionType ||
+          q.type ||
+          q.subType ||
+          q.sectionName ||
+          q.section_title ||
+          ans.questionType ||
+          "",
+      )
+        .trim()
+        .toLowerCase();
+      const isEssayQuestion =
+        isEnglishEssayQuestion(q) ||
+        !!englishEssayRubric ||
+        qTypeKey.includes("essay");
+      const isComprehensionQ = qTypeKey.includes("comprehension");
+      const isSummaryQ = qTypeKey.includes("summary");
+
+      if (!hasStudentAnswer) {
+        if (isEssayQuestion) {
+          const zeroEval = await aiMarkingService.evaluateEnglishEssay({
+            essayType:
+              q.question?.essay_type ||
+              q.essayType ||
+              q.type ||
+              q.questionType ||
+              "essay",
+            essayText: questionText,
+            studentAnswer: "",
+            rubric: englishEssayRubric || {
+              ...aiMarkingService.WAEC_LETTER_RUBRIC,
+            },
+            minimumWordCount: minimumWordCount || 450,
+            letterType: q.letter_type || q.form || q.letterType || null,
+            category: q.category || null,
+          });
+          ans.aiReport = zeroEval.report;
+        }
+        ans.marks = 0;
+        ans.aiMarked = true;
+        ans.markingStatus = "marked";
+        ans.markingError = null;
+        ans.aiFeedback = "No answer provided. Zero marks awarded.";
+        continue;
+      }
+
+      if (aiRequestsSent > 0) {
+        await new Promise((resolve) => setTimeout(resolve, 250));
+      }
+      aiRequestsSent += 1;
+
       const expectedPoints =
         Number(q.totalMarks ?? q.total_marks ?? ans.totalMarks ?? totalMarks) ||
         totalMarks;
       const modelAnswer =
         q.modelAnswer ||
         q.model_answer ||
+        q.sampleAnswer ||
+        q.sample_answer ||
+        q.expectedAnswer ||
+        q.expected_answer ||
+        q.answer ||
+        q.solution ||
+        ans.correctAnswer ||
         q.question?.modelAnswer ||
         q.question?.model_answer ||
+        q.question?.sampleAnswer ||
+        q.question?.expectedAnswer ||
+        null;
+      const markingCriteria =
+        q.markingCriteria ||
+        q.marking_criteria ||
+        q.markingScheme ||
+        q.markingGuide ||
+        q.marking_guide ||
+        q.question?.markingCriteria ||
+        q.question?.marking_criteria ||
         null;
       const markingType = String(
         q.markingType ||
@@ -6879,101 +7610,48 @@ const aiMarkAttempt = async (req, res) => {
         null;
       if (!ans.totalMarks) ans.totalMarks = totalMarks;
 
-      const qTypeKey = String(
-        q.questionType ||
-          q.type ||
-          q.subType ||
-          q.sectionName ||
-          q.section_title ||
-          "",
-      )
-        .trim()
-        .toLowerCase();
-      const isEssayQuestion =
-        isEnglishEssayQuestion(q) ||
-        !!englishEssayRubric ||
-        qTypeKey.includes("essay");
-      const isComprehensionQuestion = qTypeKey.includes("comprehension");
-      const isSummaryQuestion = qTypeKey.includes("summary");
       const isAnswerKeyBased = markingType === "answer_key";
       const isInstructionBased = markingType === "instruction";
 
       try {
         let report = null;
 
-        if (isInstructionBased) {
+        if (isEssayQuestion || (isInstructionBased && !markingGuide)) {
           const essayType =
             q.question?.essay_type ||
             q.essayType ||
             q.type ||
             q.questionType ||
             "essay";
-          if (isEssayQuestion || !markingGuide) {
-            const evaluation = await aiMarkingService.evaluateEnglishEssay({
-              essayType,
-              essayText: questionText,
-              studentAnswer: ans.studentAnswer || "",
-              modelAnswer,
-              rubric: markingGuide ||
-                englishEssayRubric || {
-                  WordCount: 5,
-                  Content: 10,
-                  Organization: 10,
-                  Expression: 10,
-                  MechanicalAccuracy: 15,
-                },
-              minimumWordCount: minimumWordCount || 450,
-            });
-            report = evaluation.report;
-          } else {
-            const evaluation = await aiMarkingService.evaluateAnswer({
-              questionText,
-              rubric: markingGuide,
-              markingCriteria,
-              expectedPoints,
-              minimumWordCount,
-              modelAnswer,
-              studentAnswer: ans.studentAnswer || "",
-              totalMarks,
-            });
-            report = evaluation.report;
-          }
-        } else if (isAnswerKeyBased) {
-          const evaluation = await aiMarkingService.evaluateAnswer({
-            questionText,
-            rubric,
-            markingCriteria,
-            expectedPoints,
-            minimumWordCount,
-            modelAnswer,
-            studentAnswer: ans.studentAnswer || "",
-            totalMarks,
+          const isLetter = aiMarkingService.isLetterWritingTask({
+            essayType,
+            essayText: questionText,
+            letterType: q.letter_type || q.form || q.letterType || null,
+            category: q.category || q.question?.category || null,
           });
-          report = evaluation.report;
-        } else if (isEssayQuestion) {
-          const essayType =
-            q.question?.essay_type ||
-            q.essayType ||
-            q.type ||
-            q.questionType ||
-            "essay";
+          const resolvedRubric = isLetter
+            ? aiMarkingService.normalizeWaecLetterRubric(englishEssayRubric)
+            : englishEssayRubric || {
+                ...aiMarkingService.WAEC_LETTER_RUBRIC,
+              };
           const evaluation = await aiMarkingService.evaluateEnglishEssay({
             essayType,
             essayText: questionText,
             studentAnswer: ans.studentAnswer || "",
             modelAnswer,
-            rubric: englishEssayRubric ||
-              markingGuide || {
-                WordCount: 5,
-                Content: 10,
-                Organization: 10,
-                Expression: 10,
-                MechanicalAccuracy: 15,
-              },
+            rubric: resolvedRubric,
             minimumWordCount: minimumWordCount || 450,
+            letterType:
+              q.letter_type ||
+              q.form ||
+              q.letterType ||
+              q.question?.letter_type ||
+              q.question?.form ||
+              null,
+            category: q.category || q.question?.category || null,
           });
           report = evaluation.report;
-        } else if (isComprehensionQuestion || isSummaryQuestion) {
+        } else if (isComprehensionQ || isSummaryQ) {
           const evaluation =
             await aiMarkingService.evaluateComprehensionOrSummary({
               passageText:
@@ -6985,8 +7663,23 @@ const aiMarkAttempt = async (req, res) => {
               questionText,
               studentAnswer: ans.studentAnswer || "",
               modelAnswer,
-              questionType: isSummaryQuestion ? "summary" : "comprehension",
+              questionType: isSummaryQ ? "summary" : "comprehension",
             });
+          report = evaluation.report;
+        } else if (isInstructionBased || isAnswerKeyBased) {
+          const evaluation = await aiMarkingService.evaluateAnswer({
+            questionText,
+            rubric: isInstructionBased ? markingGuide : rubric,
+            markingCriteria,
+            expectedPoints,
+            minimumWordCount,
+            modelAnswer,
+            studentAnswer: ans.studentAnswer || "",
+            totalMarks,
+            questionType: qTypeKey || "theory",
+            apparatus: q.apparatus || q.question?.apparatus || null,
+            procedure: q.procedure || q.question?.procedure || null,
+          });
           report = evaluation.report;
         } else {
           const evaluation = await aiMarkingService.evaluateAnswer({
@@ -6998,6 +7691,9 @@ const aiMarkAttempt = async (req, res) => {
             modelAnswer,
             studentAnswer: ans.studentAnswer || "",
             totalMarks,
+            questionType: qTypeKey || "theory",
+            apparatus: q.apparatus || q.question?.apparatus || null,
+            procedure: q.procedure || q.question?.procedure || null,
           });
           report = evaluation.report;
         }
@@ -7013,35 +7709,36 @@ const aiMarkAttempt = async (req, res) => {
         }
 
         ans.aiReport = report;
-        ans.aiFeedback = report?.feedback || "";
+        ans.aiFeedback = report?.examinerComment || report?.feedback || "";
         ans.aiMarked = true;
+        ans.markingStatus = "marked";
+        ans.markingError = null;
         ans.marks = Number.isFinite(Number(report?.score))
-          ? Number(report.score)
+          ? Math.max(0, Math.min(totalMarks, Number(report.score)))
           : 0;
       } catch (err) {
-        console.error("AI mark error", err);
-        // Fallback: run local heuristic grader so attempt stores an aiReport
-        try {
-          const fallback = await aiMarkingService.simpleLocalGrader({
-            questionText,
-            rubric,
-            modelAnswer,
-            studentAnswer: ans.studentAnswer || "",
-            totalMarks,
-          });
-          ans.aiReport = fallback.report;
-          ans.aiFeedback = fallback.report.feedback || "";
-          ans.aiMarked = true;
-          ans.marks = Number.isFinite(Number(fallback.report.score))
-            ? Number(fallback.report.score)
-            : 0;
-        } catch (fallbackErr) {
-          console.error("Local grading fallback failed", fallbackErr);
-          ans.aiMarked = false;
-          ans.aiFeedback = `AI marking error: ${err.message || err}`;
-        }
+        console.error("AI mark error", err.message || err);
+        ans.aiMarked = false;
+        ans.markingStatus =
+          err.code === "INVALID_AI_SCORES" || err.code === "INVALID_AI_RESPONSE"
+            ? "failed"
+            : "unavailable";
+        ans.markingError = formatUserFriendlyAiError(err);
+        ans.marks = 0;
+        ans.aiReport = null;
+        ans.aiFeedback =
+          err.code === "RATE_LIMIT"
+            ? "The free AI marker has reached its usage limit. Please try again later."
+            : "AI marking could not be completed right now. Please retry later.";
+        if (!firstFailure) firstFailure = err;
       }
     }
+
+    const stillPending = attempt.answers.some((a) => {
+      const q = questions[a.questionIndex] || {};
+      if (isObjectiveQuestionItem(q, a)) return false;
+      return !a.aiMarked && String(a.studentAnswer || "").trim() !== "";
+    });
 
     attempt.totalMarks =
       attempt.answers.reduce(
@@ -7057,20 +7754,73 @@ const aiMarkAttempt = async (req, res) => {
     );
     attempt.percentage =
       attempt.totalMarks > 0
-        ? (attempt.obtainedMarks / attempt.totalMarks) * 100
+        ? Math.max(
+            0,
+            Math.min(
+              100,
+              Number(((attempt.obtainedMarks / attempt.totalMarks) * 100).toFixed(2)),
+            ),
+          )
         : 0;
+
+    if (stillPending || firstFailure) {
+      attempt.status = "pending-review";
+      attempt.markingStatus = "unavailable";
+      attempt.markingError = formatUserFriendlyAiError(
+        firstFailure || "AI marking is temporarily unavailable. Please try again later.",
+      );
+      attempt.passed = false;
+      attempt.grade = null;
+      await attempt.save();
+
+      const errStatus = Number(firstFailure?.status) === 429 ? 429 : 503;
+      return res.status(errStatus).json({
+        success: false,
+        retryAvailable: true,
+        markingStatus: "unavailable",
+        message:
+          errStatus === 429
+            ? "The free AI marker has reached its temporary usage limit. Please wait a moment and try again later."
+            : attempt.markingError,
+        error: attempt.markingError,
+        attempt,
+      });
+    }
+
     attempt.passed = attempt.percentage >= (assessment?.passingScore || 50);
     attempt.status = "marked";
+    attempt.markingStatus = "marked";
+    attempt.markingError = null;
     attempt.markedAt = new Date();
+    attempt.grade = calculateAttemptGrade(attempt);
     attempt.aiReport = buildAttemptAiReport(attempt);
     await attempt.save();
 
-    res.json({ success: true, attempt });
+    if (assessment?.type === "global") {
+      try {
+        await getAssessmentEnrollmentModel().findOneAndUpdate(
+          { assessmentId: attempt.assessmentId, studentId: attempt.studentId },
+          {
+            $max: {
+              bestScore: Number(Number(attempt.obtainedMarks ?? 0).toFixed(2)),
+              bestPercentage: Number(Number(attempt.percentage ?? 0).toFixed(2)),
+            },
+          },
+        );
+      } catch (enrollErr) {
+        console.error("Enrollment update after retry failed:", enrollErr);
+      }
+    }
+
+    res.json({ success: true, markingStatus: "marked", attempt });
   } catch (error) {
     console.error("aiMarkAttempt error", error);
-    if (typeof attempt !== "undefined" && attempt) {
+    const cleanErrorMsg = formatUserFriendlyAiError(error);
+    if (attempt) {
       try {
         attempt.status = "pending-review";
+        attempt.markingStatus = "unavailable";
+        attempt.markingError = cleanErrorMsg;
         await attempt.save();
       } catch (saveErr) {
         console.error(
@@ -7079,12 +7829,17 @@ const aiMarkAttempt = async (req, res) => {
         );
       }
     }
-    res.status(200).json({
+    const errStatus = Number(error?.status) === 429 ? 429 : 503;
+    res.status(errStatus).json({
       success: false,
+      retryAvailable: true,
+      markingStatus: "unavailable",
       message:
-        "AI marking could not be completed right now. Your attempt has been saved for later review.",
-      error: error.message || "AI marking failed",
-      attempt: typeof attempt !== "undefined" ? attempt : null,
+        errStatus === 429
+          ? "The free AI marker has reached its temporary usage limit. Please try again later."
+          : cleanErrorMsg,
+      error: cleanErrorMsg,
+      attempt: attempt || null,
     });
   }
 };

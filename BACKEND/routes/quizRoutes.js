@@ -37,9 +37,9 @@ router.post("/submit/:attemptId", protect, submitQuiz);
 
 /* ================= COURSE SECTION QUIZZES ================= */
 router.post("/course-section", protect, adminOnly, createCourseSectionQuiz);
-router.get("/course-section/:courseId", protect, getCourseSectionQuizzes);
-router.get("/course-section/:courseId/:sectionId", protect, getCourseSectionQuizzes);
-router.post("/course-section/start/:quizId", protect, checkCourseAccess, startCourseSectionQuiz);
+router.get("/course-section/:courseId", protect, checkCourseAccess, getCourseSectionQuizzes);
+router.get("/course-section/:courseId/:sectionId", protect, checkCourseAccess, getCourseSectionQuizzes);
+router.post("/course-section/start/:quizId", protect, startCourseSectionQuiz);
 router.post("/import-questions", protect, adminOnly, importQuizQuestions);
 
 module.exports = router;

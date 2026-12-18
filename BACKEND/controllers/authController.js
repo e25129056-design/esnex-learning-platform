@@ -3,57 +3,31 @@ const { isMongoConnected } = require("../config/db");
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
 const mongoose = require("mongoose");
-const nodemailer = require("nodemailer");
 const { OAuth2Client } = require("google-auth-library");
+const { sendResetPINEmail: sendResetPinViaService } = require("../services/emailService");
 const {
   generateResetPin,
   hashResetPin,
   resetPinsMatch,
 } = require("../utils/resetPin");
 
-const JWT_SECRET = process.env.JWT_SECRET;
-if (!JWT_SECRET) {
-  throw new Error("JWT_SECRET environment variable is required");
-}
-
-const EMAIL_HOST = process.env.EMAIL_HOST;
-const EMAIL_PORT = Number(process.env.EMAIL_PORT || 587);
-const EMAIL_USER = process.env.EMAIL_USER;
-const EMAIL_PASS = process.env.EMAIL_PASS;
-const EMAIL_FROM = process.env.EMAIL_FROM || "no-reply@esnex.com";
-
-const canSendEmail = EMAIL_HOST && EMAIL_USER && EMAIL_PASS;
-
-const createTransporter = () => {
-  if (!canSendEmail) return null;
-  return nodemailer.createTransport({
-    host: EMAIL_HOST,
-    port: EMAIL_PORT,
-    secure: EMAIL_PORT === 465,
-    auth: {
-      user: EMAIL_USER,
-      pass: EMAIL_PASS,
-    },
-  });
+const crypto = require("crypto");
+const getJwtSecret = () => {
+  if (process.env.JWT_SECRET) return process.env.JWT_SECRET;
+  if (process.env.NODE_ENV === "production") {
+    throw new Error("FATAL: JWT_SECRET environment variable must be set in production.");
+  }
+  process.env.JWT_SECRET = crypto.randomBytes(32).toString("hex");
+  return process.env.JWT_SECRET;
 };
 
 const sendResetPINEmail = async (email, pin) => {
-  const transporter = createTransporter();
-  if (!transporter) {
+  const result = await sendResetPinViaService(email, pin);
+  if (!result?.delivered) {
     console.warn("Email credentials are not configured. Skipping email send.");
     return false;
   }
-
-  const mailOptions = {
-    from: EMAIL_FROM,
-    to: email,
-    subject: "ESNex Learning Password Reset PIN",
-    text: `Your ESNex Learning password reset PIN is ${pin}. It expires in 15 minutes. If you did not request this, please ignore this email.`,
-    html: `<p>Your ESNex Learning password reset PIN is <strong>${pin}</strong>.</p><p>It expires in 15 minutes.</p><p>If you did not request this, please ignore this email.</p>`,
-  };
-
-  const info = await transporter.sendMail(mailOptions);
-  return info;
+  return result;
 };
 
 const findByIdFallback = async (Model, id) => {
@@ -96,8 +70,30 @@ const isValidEmail = (email) => {
 // Helper: Validate password strength
 const isStrongPassword = (password) => {
   // At least 8 chars, 1 uppercase, 1 lowercase, 1 number
-  const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[a-zA-Z\d@$!%*?&]{8,}$/;
+  if (typeof password !== "string") return false;
+  const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,128}$/;
   return passwordRegex.test(password);
+};
+
+const isSafeProfileImageUrl = (url) => {
+  if (url === "") return true;
+  if (typeof url !== "string") return false;
+  const trimmed = url.trim();
+  if (trimmed === "") return true;
+  if (trimmed.startsWith("/uploads/")) return !trimmed.includes("..");
+  return /^https?:\/\/[^\s"'<>]+$/i.test(trimmed);
+};
+
+const sanitizeUserRecord = (userObj) => {
+  if (!userObj || typeof userObj !== "object") return userObj;
+  const copy = { ...userObj };
+  delete copy.password;
+  delete copy.resetPasswordPin;
+  delete copy.resetPasswordPinHash;
+  delete copy.resetPasswordPinExpiry;
+  delete copy.resetPasswordAttempts;
+  delete copy.resetPasswordRequestedAt;
+  return copy;
 };
 
 /* =========================
@@ -339,11 +335,13 @@ exports.login = async (req, res) => {
     }
 
     const isBcrypt =
-      user.password &&
-      (user.password.startsWith("$2b$") || user.password.startsWith("$2a$"));
+      typeof user.password === "string" &&
+      (user.password.startsWith("$2b$") ||
+        user.password.startsWith("$2a$") ||
+        user.password.startsWith("$2y$"));
     const match = isBcrypt
       ? await bcrypt.compare(password, user.password)
-      : user.password === password;
+      : false;
     if (!match) {
       return res.status(401).json({ message: "Invalid email or password" });
     }
@@ -353,20 +351,24 @@ exports.login = async (req, res) => {
 
     // Roles are determined from trusted database fields, never from an email allowlist.
     if (!roleString) {
-      // If roleString is not set, try to look up the role
       try {
         const roleDoc = await getRole().findById(user.role);
         roleString = roleDoc ? roleDoc.key : "student";
-        console.log("LOGIN LOOKED UP ROLE", roleString);
       } catch (err) {
         console.error("Error looking up role:", err);
         roleString = "student";
       }
     }
 
-    const token = jwt.sign({ id: user._id, role: roleString }, JWT_SECRET, {
-      expiresIn: "30m",
-    });
+    const token = jwt.sign(
+      {
+        id: user._id,
+        role: roleString,
+        tokenVersion: Number(user.tokenVersion ?? 0),
+      },
+      getJwtSecret(),
+      { expiresIn: "30m" },
+    );
 
     res.status(200).json({
       message: "Login successful",
@@ -434,13 +436,19 @@ exports.googleLogin = async (req, res) => {
     }
 
     const payload = ticket.getPayload();
-    const { sub: googleId, email, name, picture } = payload;
-    console.log("[GOOGLE-AUTH] Payload received", { email, name });
+    const { sub: googleId, email, email_verified: emailVerified, name, picture } = payload || {};
+    console.log("[GOOGLE-AUTH] Payload received", { email, emailVerified });
 
     if (!email) {
       return res
         .status(400)
         .json({ message: "Google account must have an email address" });
+    }
+
+    if (emailVerified !== true) {
+      return res
+        .status(403)
+        .json({ message: "Google account email must be verified" });
     }
 
     const User = getUser();
@@ -498,9 +506,15 @@ exports.googleLogin = async (req, res) => {
     }
 
     // 6. Generate application JWT
-    const token = jwt.sign({ id: user._id, role: roleString }, JWT_SECRET, {
-      expiresIn: "30m",
-    });
+    const token = jwt.sign(
+      {
+        id: user._id,
+        role: roleString,
+        tokenVersion: Number(user.tokenVersion ?? 0),
+      },
+      getJwtSecret(),
+      { expiresIn: "30m" },
+    );
 
     res.status(200).json({
       message: "Google login successful",
@@ -611,10 +625,11 @@ exports.resetPassword = async (req, res) => {
         .json({ message: "Please provide a valid email address" });
     }
 
-    if (newPassword.length < 8) {
-      return res
-        .status(400)
-        .json({ message: "Password must be at least 8 characters" });
+    if (!isStrongPassword(newPassword)) {
+      return res.status(400).json({
+        message:
+          "Password must be at least 8 characters with uppercase, lowercase, and numbers",
+      });
     }
 
     const User = getUser();
@@ -653,6 +668,7 @@ exports.resetPassword = async (req, res) => {
     }
 
     user.password = await bcrypt.hash(newPassword, 10);
+    user.tokenVersion = Number(user.tokenVersion || 0) + 1;
     user.resetPasswordPin = "";
     user.resetPasswordPinHash = "";
     user.resetPasswordPinExpiry = null;
@@ -681,10 +697,11 @@ exports.changePassword = async (req, res) => {
         .json({ message: "Current password and new password are required" });
     }
 
-    if (newPassword.length < 8) {
-      return res
-        .status(400)
-        .json({ message: "New password must be at least 8 characters" });
+    if (!isStrongPassword(newPassword)) {
+      return res.status(400).json({
+        message:
+          "New password must be at least 8 characters with uppercase, lowercase, and numbers",
+      });
     }
 
     const User = getUser();
@@ -693,7 +710,12 @@ exports.changePassword = async (req, res) => {
       return res.status(404).json({ message: "User not found" });
     }
 
-    const isMatch = await bcrypt.compare(currentPassword, user.password);
+    const isMatch =
+      typeof user.password === "string" &&
+      (user.password.startsWith("$2b$") ||
+        user.password.startsWith("$2a$") ||
+        user.password.startsWith("$2y$")) &&
+      (await bcrypt.compare(currentPassword, user.password));
     if (!isMatch) {
       return res.status(401).json({ message: "Current password is incorrect" });
     }
@@ -707,6 +729,7 @@ exports.changePassword = async (req, res) => {
     }
 
     user.password = await bcrypt.hash(newPassword, 10);
+    user.tokenVersion = Number(user.tokenVersion || 0) + 1;
     await user.save();
 
     res.status(200).json({ message: "Password changed successfully" });
@@ -775,6 +798,11 @@ exports.updateProfile = async (req, res) => {
 
     const updateData = {};
     if (email) {
+      if (!isValidEmail(email)) {
+        return res
+          .status(400)
+          .json({ message: "Please provide a valid email address" });
+      }
       if (email.toLowerCase() !== safeExisting.email) {
         const existingEmailUser = await User.findOne({
           email: email.toLowerCase(),
@@ -793,16 +821,23 @@ exports.updateProfile = async (req, res) => {
       const baseUrl = `${req.protocol}://${req.get("host")}`;
       updateData.profileImage = `${baseUrl}/uploads/profiles/${req.file.filename}`;
     } else if (profileImageUrl !== undefined) {
-      updateData.profileImage = profileImageUrl;
+      if (!isSafeProfileImageUrl(profileImageUrl)) {
+        return res
+          .status(400)
+          .json({ message: "Profile image URL must be an HTTP/HTTPS URL or uploaded image path" });
+      }
+      updateData.profileImage = String(profileImageUrl).trim();
     }
 
     if (password) {
-      if (password.length < 8) {
-        return res
-          .status(400)
-          .json({ message: "Password must be at least 8 characters" });
+      if (!isStrongPassword(password)) {
+        return res.status(400).json({
+          message:
+            "Password must be at least 8 characters with uppercase, lowercase, and numbers",
+        });
       }
       updateData.password = await bcrypt.hash(password, 10);
+      updateData.tokenVersion = Number(safeExisting.tokenVersion || 0) + 1;
     }
 
     const updatedUser = await User.findByIdAndUpdate(req.user.id, updateData, {
@@ -835,21 +870,44 @@ exports.getUsers = async (req, res) => {
     const Course = getModel("Course");
     const AssessmentAttempt = getModel("AssessmentAttempt");
 
-    const usersRaw = await User.find();
+    let usersQuery = User.find();
+    if (usersQuery && typeof usersQuery.select === "function") {
+      usersQuery = usersQuery.select(
+        "-password -resetPasswordPin -resetPasswordPinHash -resetPasswordPinExpiry -resetPasswordAttempts -resetPasswordRequestedAt",
+      );
+    }
+    const usersRaw = await usersQuery;
     const users = Array.isArray(usersRaw)
       ? usersRaw.map((user) => {
-          const safeUser = user.toObject ? user.toObject() : user;
+          const safeUser = sanitizeUserRecord(
+            user.toObject ? user.toObject() : user,
+          );
           const roleString = safeUser.roleString || "student";
           return { ...safeUser, roleString };
         })
       : [];
 
     if (!isMongoConnected()) {
-      const usersWithStats = users.map((user) => ({
-        ...user,
-        enrolledCourses: 0,
-        completedAssessments: 0,
-      }));
+      const Enrollment = getModel("Enrollment");
+      const allEnrollments = await Enrollment.find().catch(() => []);
+      const allAttempts = await AssessmentAttempt.find().catch(() => []);
+      const enrArr = Array.isArray(allEnrollments) ? allEnrollments : [];
+      const attArr = Array.isArray(allAttempts) ? allAttempts : [];
+
+      const usersWithStats = users.map((user) => {
+        const uid = String(user._id);
+        const enrolledCount = enrArr.filter((e) => String(e.student) === uid).length;
+        const completedCount = attArr.filter(
+          (a) =>
+            String(a.studentId) === uid &&
+            ["submitted", "marked", "completed"].includes(String(a.status || ""))
+        ).length;
+        return {
+          ...user,
+          enrolledCourses: enrolledCount,
+          completedAssessments: completedCount,
+        };
+      });
       return res.status(200).json({ users: usersWithStats });
     }
 
@@ -891,6 +949,84 @@ exports.getUsers = async (req, res) => {
   } catch (err) {
     console.error("Get users error:", err);
     res.status(500).json({ message: "Server error fetching users" });
+  }
+};
+
+/* =========================
+   UPDATE USER BY ADMIN
+   PUT /api/auth/users/:id
+========================= */
+exports.updateUserByAdmin = async (req, res) => {
+  try {
+    const userId = req.params.id;
+    if (!userId) {
+      return res.status(400).json({ message: "User id is required" });
+    }
+
+    const User = getUser();
+    const target = await User.findById(userId);
+    if (!target) {
+      return res.status(404).json({ message: "User not found" });
+    }
+
+    const isProtected =
+      String(target.roleString || "").toLowerCase() === "super-admin" ||
+      (process.env.ADMIN_EMAIL &&
+        String(target.email || "").toLowerCase() ===
+          process.env.ADMIN_EMAIL.trim().toLowerCase());
+
+    const updates = {};
+    if (typeof req.body?.name === "string") {
+      const cleanName = req.body.name.trim();
+      if (cleanName.length < 2) {
+        return res.status(400).json({ message: "Name must be at least 2 characters" });
+      }
+      updates.name = cleanName;
+    }
+
+    if (typeof req.body?.email === "string") {
+      const cleanEmail = req.body.email.trim().toLowerCase();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cleanEmail)) {
+        return res.status(400).json({ message: "Valid email is required" });
+      }
+      if (cleanEmail !== String(target.email || "").toLowerCase()) {
+        if (isProtected) {
+          return res.status(403).json({ message: "Cannot change email of protected administrator" });
+        }
+        const conflict = await User.findOne({ email: cleanEmail });
+        if (conflict && String(conflict._id) !== String(userId)) {
+          return res.status(409).json({ message: "Email address is already in use" });
+        }
+        updates.email = cleanEmail;
+      }
+    }
+
+    if (typeof req.body?.phone === "string") {
+      updates.phone = req.body.phone.trim();
+    }
+
+    if (typeof req.body?.isBlocked === "boolean") {
+      if (req.body.isBlocked && (isProtected || String(target._id) === String(req.user?.id))) {
+        return res.status(403).json({ message: "Cannot block protected or current administrator account" });
+      }
+      updates.isBlocked = req.body.isBlocked;
+      updates.tokenVersion = Number(target.tokenVersion || 0) + 1;
+    }
+
+    if (Object.keys(updates).length === 0) {
+      return res.status(400).json({ message: "No valid editable fields supplied" });
+    }
+
+    const updated = await User.findByIdAndUpdate(userId, updates, { new: true });
+    const safe = sanitizeUserRecord(updated?.toObject ? updated.toObject() : updated);
+
+    return res.status(200).json({
+      message: "User updated successfully",
+      user: safe,
+    });
+  } catch (err) {
+    console.error("Update user by admin error:", err);
+    return res.status(500).json({ message: "Server error updating user" });
   }
 };
 

@@ -3,6 +3,10 @@ const { getModel } = require("../config/adapter");
 const {
   findCourseEnrollmentByContentId,
 } = require("../utils/courseEnrollment");
+const {
+  verifyPaidCourseEnrollmentForUser,
+  isCourseFree,
+} = require("../middleware/accessMiddleware");
 
 const getEnrollment = () => getModel("Enrollment");
 const getCourse = () => getModel("Course");
@@ -71,16 +75,10 @@ const buildProgressResponse = async (enrollment, courseId) => {
 
 exports.enrollCourse = async (req, res) => {
   try {
+    const userId = String(req.user?.id || req.user?._id || "");
     const {
       courseId,
-      accessType = "full",
-      paymentStatus = "pending",
-      paymentMethod = "Manual",
-      paymentAmount,
-      paymentCurrency = "GMD",
-      paymentReference,
-      transactionId,
-      paymentDate,
+      accessType: requestedAccessType = "full",
       paymentId,
     } = req.body;
 
@@ -95,39 +93,68 @@ exports.enrollCourse = async (req, res) => {
 
     let enrollment = await findCourseEnrollmentByContentId({
       courseId,
-      studentId: req.user.id,
+      studentId: userId,
     });
+    const freeCourse = isCourseFree(course);
+    let accessType = requestedAccessType === "assessment" ? "assessment" : "full";
     const validUntil = accessType === "assessment"
       ? new Date(Date.now() + 30 * 24 * 60 * 60 * 1000)
       : null;
 
-    const resolvedPaymentAmount = typeof paymentAmount !== "undefined" ? paymentAmount : course.price || 0;
-    const resolvedPaymentReference = paymentReference || (paymentStatus === "paid" ? `ESNEX_${req.user.id}_${courseId}_${Date.now()}` : "");
-    const resolvedTransactionId = transactionId || resolvedPaymentReference;
-    const resolvedPaymentDate = paymentDate ? new Date(paymentDate) : (paymentStatus === "paid" ? new Date() : undefined);
-
     const Payment = getPayment();
     let verifiedPayment = null;
-    if (paymentStatus === "paid" && course.price > 0) {
+    let paymentStatus = "pending";
+    let paymentMethod = "Manual";
+    let paymentAmount = course.price || 0;
+    let paymentCurrency = "GMD";
+    let resolvedPaymentReference = "";
+    let resolvedTransactionId = "";
+    let resolvedPaymentDate;
+
+    if (!freeCourse) {
       if (!paymentId) {
-        return res.status(400).json({ message: "Paid enrollments must be backed by a verified payment record. Use the canonical payment flow." });
+        return res.status(402).json({
+          message: "Verified payment is required to enroll in this course. Use the canonical payment flow.",
+          requiresPayment: true,
+        });
       }
       if (!mongoose.Types.ObjectId.isValid(paymentId)) {
         return res.status(400).json({ message: "Invalid paymentId" });
       }
       verifiedPayment = await Payment.findById(paymentId);
-      if (!verifiedPayment || String(verifiedPayment.studentId) !== String(req.user.id) || verifiedPayment.productType !== "course" || String(verifiedPayment.metadata?.localProductId || verifiedPayment.productId) !== String(courseId) || verifiedPayment.paymentSource !== "Modem Pay" || verifiedPayment.status !== "completed" || verifiedPayment.verificationStatus !== "verified") {
-        return res.status(403).json({ message: "Payment record is not verified or does not match this enrollment." });
+      if (
+        !verifiedPayment ||
+        String(verifiedPayment.studentId) !== userId ||
+        verifiedPayment.productType !== "course" ||
+        String(verifiedPayment.metadata?.localProductId || verifiedPayment.productId) !== String(courseId) ||
+        verifiedPayment.paymentSource !== "Modem Pay" ||
+        verifiedPayment.status !== "completed" ||
+        verifiedPayment.verificationStatus !== "verified"
+      ) {
+        return res.status(403).json({
+          message: "Payment record is not verified or does not match this enrollment.",
+          requiresPayment: true,
+        });
       }
-    } else if (course.price === 0 || course.isFree) {
-      // For free courses, force status to paid/active if not already specified
+      paymentStatus = "paid";
+      paymentMethod = verifiedPayment.paymentMethod || "Modem Pay";
+      paymentAmount = Number(verifiedPayment.amount) || Number(course.price) || 0;
+      paymentCurrency = verifiedPayment.currency || "GMD";
+      resolvedPaymentReference = verifiedPayment.paymentId || "";
+      resolvedTransactionId = verifiedPayment.transactionId || resolvedPaymentReference;
+      resolvedPaymentDate = verifiedPayment.verifiedAt || verifiedPayment.paidAt || new Date();
+    } else {
       paymentStatus = "paid";
       paymentMethod = "Free";
+      paymentAmount = 0;
       accessType = "full";
+      resolvedPaymentReference = `FREE_${userId}_${courseId}`;
+      resolvedTransactionId = resolvedPaymentReference;
+      resolvedPaymentDate = new Date();
     }
 
     const User = getUser();
-    const user = await User.findById(req.user.id);
+    const user = await User.findById(userId);
 
     if (enrollment) {
       if (enrollment.paymentStatus === "paid" && accessType === "full") {
@@ -137,9 +164,9 @@ exports.enrollCourse = async (req, res) => {
       enrollment.localCourseId = String(courseId);
       enrollment.paymentStatus = paymentStatus;
       enrollment.paymentId = verifiedPayment?._id || enrollment.paymentId || null;
-      enrollment.paymentMethod = paymentMethod || enrollment.paymentMethod || "Manual";
-      enrollment.paymentAmount = typeof resolvedPaymentAmount !== "undefined" ? resolvedPaymentAmount : enrollment.paymentAmount;
-      enrollment.paymentCurrency = paymentCurrency || enrollment.paymentCurrency || "GMD";
+      enrollment.paymentMethod = paymentMethod;
+      enrollment.paymentAmount = paymentAmount;
+      enrollment.paymentCurrency = paymentCurrency;
       if (paymentStatus === "paid") {
         enrollment.paymentReference = enrollment.paymentReference || resolvedPaymentReference;
         enrollment.transactionId = enrollment.transactionId || resolvedTransactionId;
@@ -164,18 +191,19 @@ exports.enrollCourse = async (req, res) => {
       }
     } else {
       enrollment = await getEnrollment().create({
-        student: req.user.id,
+        student: userId,
         course: verifiedPayment?.productId || courseId,
         localCourseId: String(courseId),
         accessType,
         paymentStatus,
+        accessStatus: "active",
         paymentId: verifiedPayment?._id || null,
         paymentMethod,
-        paymentAmount: resolvedPaymentAmount,
+        paymentAmount,
         paymentCurrency,
-        paymentReference: paymentStatus === "paid" ? resolvedPaymentReference : "",
-        transactionId: paymentStatus === "paid" ? resolvedTransactionId : "",
-        paymentDate: paymentStatus === "paid" ? resolvedPaymentDate : undefined,
+        paymentReference: resolvedPaymentReference,
+        transactionId: resolvedTransactionId,
+        paymentDate: resolvedPaymentDate,
         validUntil,
         progress: { completedLessons: [], percentage: 0 },
       });
@@ -226,7 +254,7 @@ exports.handlePayment = async (req, res) => {
 
     const Payment = getPayment();
     let verifiedPayment = null;
-    if (course.price > 0) {
+    if (!isCourseFree(course)) {
       if (!paymentId) {
         return res.status(402).json({
           message: "Payment is required to complete enrollment. Use the verified payment flow.",
@@ -393,6 +421,7 @@ exports.getMyCourses = async (req, res) => {
 
 exports.getCourseProgress = async (req, res) => {
   try {
+    const userId = String(req.user?.id || req.user?._id || "");
     const course = await getCourse().findById(req.params.courseId);
     if (!course) {
       return res.status(404).json({ message: "Course not found" });
@@ -400,11 +429,11 @@ exports.getCourseProgress = async (req, res) => {
 
     let enrollment = await findCourseEnrollmentByContentId({
       courseId: req.params.courseId,
-      studentId: req.user.id,
+      studentId: userId,
     });
     
-    // For free courses, if no enrollment exists, we treat them as "enrolled" for access purposes.
-    if (!enrollment && course.isFree) {
+    // For free courses, if no enrollment exists, treat them as enrolled for access purposes.
+    if (!enrollment && isCourseFree(course)) {
       const totalLessons = getLessonCount(course);
       return res.json({
         enrolled: true,
@@ -421,6 +450,27 @@ exports.getCourseProgress = async (req, res) => {
     if (!enrollment) {
       return res.json({ enrolled: false, progress: { completedLessons: [], percentage: 0 }, totalLessons: 0, completedCount: 0, completed: false });
     }
+
+    if (!isCourseFree(course)) {
+      const accessCheck = await verifyPaidCourseEnrollmentForUser({
+        userId,
+        courseId: req.params.courseId,
+        course,
+      });
+      if (!accessCheck.allowed) {
+        return res.json({
+          enrolled: false,
+          requiresPayment: true,
+          expired: Boolean(accessCheck.expired),
+          paymentStatus: enrollment.paymentStatus || "pending",
+          progress: { completedLessons: [], percentage: 0 },
+          totalLessons: 0,
+          completedCount: 0,
+          completed: false,
+        });
+      }
+    }
+
     const response = await buildProgressResponse(enrollment, req.params.courseId);
     res.json(response);
   } catch (err) {
@@ -431,16 +481,31 @@ exports.getCourseProgress = async (req, res) => {
 
 exports.getUserAccessFlags = async (req, res) => {
   try {
+    const userId = String(req.user?.id || req.user?._id || "");
     const Enrollment = getEnrollment();
     const AssessmentEnrollment = getModel("AssessmentEnrollment");
 
-    const courseEnrollments = await Enrollment.find({ student: req.user.id }).select("course");
-    const assessmentEnrollments = await AssessmentEnrollment.find({ studentId: req.user.id, accessGranted: true }).select("assessmentId");
+    const allCourseEnrollments = await Enrollment.find({ student: userId });
+    const now = new Date();
+    const paidCourseEnrollments = (Array.isArray(allCourseEnrollments) ? allCourseEnrollments : []).filter((item) => {
+      if (item.paymentStatus !== "paid") return false;
+      if (item.accessStatus === "revoked" || item.accessStatus === "expired") return false;
+      const expiry = item.accessExpiresAt || item.validUntil;
+      if (expiry && now > new Date(expiry)) return false;
+      return true;
+    });
 
-    const enrolledCourseIds = courseEnrollments.flatMap((item) =>
+    const allAssessmentEnrollments = await AssessmentEnrollment.find({ studentId: userId, accessGranted: true });
+    const activeAssessmentEnrollments = (Array.isArray(allAssessmentEnrollments) ? allAssessmentEnrollments : []).filter((item) => {
+      const expiry = item.accessExpiresAt || item.expiryDate;
+      if (expiry && now > new Date(expiry)) return false;
+      return item.accessStatus !== "revoked" && item.status !== "expired";
+    });
+
+    const enrolledCourseIds = paidCourseEnrollments.flatMap((item) =>
       [item.localCourseId, item.course].filter(Boolean).map(String),
     );
-    const enrolledAssessmentIds = assessmentEnrollments.map((item) => String(item.assessmentId));
+    const enrolledAssessmentIds = activeAssessmentEnrollments.map((item) => String(item.assessmentId));
 
     res.json({
       isEnrolledCourse: enrolledCourseIds.length > 0,
@@ -456,6 +521,7 @@ exports.getUserAccessFlags = async (req, res) => {
 
 exports.updateLessonProgress = async (req, res) => {
   try {
+    const userId = String(req.user?.id || req.user?._id || "");
     const { sectionIndex, lessonIndex, lessonId, completed } = req.body;
     const course = await getCourse().findById(req.params.courseId);
     if (!course) {
@@ -475,37 +541,52 @@ exports.updateLessonProgress = async (req, res) => {
 
     let enrollment = await findCourseEnrollmentByContentId({
       courseId: req.params.courseId,
-      studentId: req.user.id,
+      studentId: userId,
     });
     
+    const freeCourse = isCourseFree(course);
     // Auto-enroll for free courses if tracking progress and not already enrolled
-    if (!enrollment && course.isFree) {
+    if (!enrollment && freeCourse) {
       const Enrollment = getEnrollment();
       enrollment = await Enrollment.create({
-        student: req.user.id,
+        student: userId,
         course: req.params.courseId,
         accessType: "full",
         paymentStatus: "paid",
+        accessStatus: "active",
         paymentMethod: "Free",
         paymentAmount: 0,
         progress: { completedLessons: [], percentage: 0 },
       });
 
-      // Update course and user references
-      if (!course.students?.map(String).includes(String(req.user.id))) {
-        course.students = [...(course.students || []), req.user.id];
+      if (!course.students?.map(String).includes(userId)) {
+        course.students = [...(course.students || []), userId];
         await getCourse().findByIdAndUpdate(course._id, { students: course.students });
       }
       const User = getUser();
-      const user = await User.findById(req.user.id);
+      const user = await User.findById(userId);
       if (user && !user.enrolledCourses?.map(String).includes(String(course._id))) {
         const updatedCourses = [...(user.enrolledCourses || []), course._id];
-        await User.findByIdAndUpdate(req.user.id, { enrolledCourses: updatedCourses });
+        await User.findByIdAndUpdate(userId, { enrolledCourses: updatedCourses });
       }
     }
 
     if (!enrollment) {
-      return res.status(404).json({ message: "Enrollment required before tracking progress" });
+      return res.status(403).json({ message: "Verified enrollment required before tracking progress", requiresPayment: true });
+    }
+
+    if (!freeCourse) {
+      const accessCheck = await verifyPaidCourseEnrollmentForUser({
+        userId,
+        courseId: req.params.courseId,
+        course,
+      });
+      if (!accessCheck.allowed) {
+        return res.status(accessCheck.status || 403).json({
+          message: accessCheck.message || "Verified paid enrollment is required to track progress.",
+          requiresPayment: true,
+        });
+      }
     }
 
     const existingLessons = Array.isArray(enrollment.progress?.completedLessons)
@@ -539,7 +620,7 @@ exports.updateLessonProgress = async (req, res) => {
       percentage,
     };
 
-    if (percentage === 100 && !enrollment.certificateIssuedAt) {
+    if (percentage === 100 && !enrollment.certificateIssuedAt && (freeCourse || enrollment.paymentStatus === "paid")) {
       enrollment.certificateIssuedAt = new Date();
     }
 

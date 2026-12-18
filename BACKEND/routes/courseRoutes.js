@@ -1,7 +1,4 @@
 const express = require("express");
-const multer = require("multer");
-const path = require("path");
-const fs = require("fs");
 const router = express.Router();
 const {
   createCourse,
@@ -13,20 +10,19 @@ const {
 } = require("../controllers/courseController");
 const { protect, adminOnly, tryPopulateUser } = require("../middleware/authMiddleware");
 const { checkCourseAccess } = require("../middleware/accessMiddleware");
+const { createSecureUploadMiddleware } = require("../utils/uploadSecurity");
 
-const uploadDir = path.join(__dirname, "..", "uploads", "resources");
-fs.mkdirSync(uploadDir, { recursive: true });
-
-const storage = multer.diskStorage({
-  destination: (req, file, cb) => cb(null, uploadDir),
-  filename: (req, file, cb) => {
-    const fileExt = path.extname(file.originalname) || "";
-    const sanitizedName = file.fieldname.replace(/[^a-zA-Z0-9_-]/g, "_");
-    cb(null, `${sanitizedName}-${Date.now()}${fileExt}`);
-  },
-});
-
-const upload = multer({ storage });
+const upload = {
+  any: () =>
+    createSecureUploadMiddleware({
+      subDir: "resources",
+      categories: ["image", "video", "audio", "document"],
+      maxFileSize: 50 * 1024 * 1024,
+      maxFiles: 30,
+      mode: "any",
+      errorMessage: "Unsupported or invalid course resource file type.",
+    }),
+};
 
 // Admin only routes (must come before public routes to avoid conflicts)
 router.post("/", protect, adminOnly, upload.any(), createCourse);
@@ -45,7 +41,7 @@ router.get("/:id/students", protect, adminOnly, (req, res) => {
 });
 
 // Public routes (must come last)
-router.get("/", getAllCourses);
+router.get("/", tryPopulateUser, getAllCourses);
 
 // Protected full course content (lessons/resources) - only for enrolled/paid users
 // Must come before /:id route to avoid being shadowed by the generic route

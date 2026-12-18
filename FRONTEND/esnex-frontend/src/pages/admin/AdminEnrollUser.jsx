@@ -1,5 +1,7 @@
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
+import { UserPlus } from "lucide-react";
+import toast from "react-hot-toast";
 import API from "../../api/axios";
 
 export default function AdminEnrollUser() {
@@ -7,15 +9,40 @@ export default function AdminEnrollUser() {
   const queryParams = new URLSearchParams(location.search);
   const initialUserId = queryParams.get("userId") || "";
 
-  const [form, setForm] = useState({ userId: initialUserId, productType: "assessment", productId: "" });
+  const [form, setForm] = useState({
+    userId: initialUserId,
+    productType: "assessment",
+    productId: "",
+  });
+  const [users, setUsers] = useState([]);
+  const [courses, setCourses] = useState([]);
+  const [assessments, setAssessments] = useState([]);
   const [message, setMessage] = useState(null);
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
     if (initialUserId) {
-      setForm(prev => ({ ...prev, userId: initialUserId }));
+      setForm((prev) => ({ ...prev, userId: initialUserId }));
     }
   }, [initialUserId]);
+
+  useEffect(() => {
+    const loadOptions = async () => {
+      try {
+        const [usersRes, coursesRes, assessRes] = await Promise.all([
+          API.get("/auth/users").catch(() => ({ data: { users: [] } })),
+          API.get("/courses").catch(() => ({ data: { courses: [] } })),
+          API.get("/assessments/global").catch(() => ({ data: { assessments: [] } })),
+        ]);
+        setUsers(usersRes.data?.users || []);
+        setCourses(coursesRes.data?.courses || []);
+        setAssessments(assessRes.data?.assessments || []);
+      } catch {
+        // non-blocking helper dropdowns
+      }
+    };
+    loadOptions();
+  }, []);
 
   const handleSubmit = async (event) => {
     event.preventDefault();
@@ -27,82 +54,142 @@ export default function AdminEnrollUser() {
         productType: form.productType,
         productId: form.productId,
       });
-      setMessage({ type: "success", text: response.data.message || "Enrollment successful. Node activated." });
+      const okMsg = response.data?.message || "User enrolled successfully.";
+      setMessage({ type: "success", text: okMsg });
+      toast.success(okMsg);
     } catch (error) {
-      setMessage({ type: "error", text: error.response?.data?.message || "Enrollment protocol failed." });
+      const errMsg = error.response?.data?.message || "Failed to enroll user.";
+      setMessage({ type: "error", text: errMsg });
+      toast.error(errMsg);
     } finally {
       setLoading(false);
     }
   };
 
+  const productOptions = form.productType === "course" ? courses : assessments;
+
   return (
-    <div className="space-y-8 pb-20">
-      {/* Page Header */}
-      <div className="card p-8 bg-foundation/40 border-primary/20">
-         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
-            <div>
-               <h2 className="text-2xl font-black italic uppercase text-text-primary tracking-tightest">Enrollment Override</h2>
-               <p className="text-[10px] font-black text-text-muted uppercase tracking-[0.2em] mt-2">Manual Granting of Institutional Access Nodes</p>
-            </div>
-            <div className="flex items-center gap-3">
-               <div className="px-4 py-2 bg-surface border border-border rounded-lg">
-                  <span className="text-[10px] font-black uppercase tracking-widest text-text-muted mr-3">Access Level:</span>
-                  <span className="text-[10px] font-black uppercase tracking-widest text-primary italic font-black">Authorized</span>
-               </div>
-            </div>
-         </div>
-      </div>
-
-      {message && (
-        <div className={`p-6 rounded-2xl border animate-in slide-in-from-top-2 ${message.type === 'success' ? 'bg-success/5 border-success/20 text-success' : 'bg-error/5 border-error/20 text-error'}`}>
-           <p className="text-[10px] font-black uppercase tracking-widest flex items-center gap-3 italic">
-              <span>{message.type === 'success' ? '✅' : '⚠️'}</span>
-              {message.text}
-           </p>
-        </div>
-      )}
-
-      {/* Editor Terminal */}
-      <div className="card p-12 space-y-10 max-w-2xl mx-auto">
-         <div className="flex items-center justify-between border-b border-border pb-6">
-            <h3 className="text-sm font-black italic uppercase text-text-primary tracking-widest">Enrollment Injection</h3>
-            <span className="text-[9px] font-black text-text-muted uppercase tracking-[0.3em] italic">Manual Protocol</span>
-         </div>
-
-         <form onSubmit={handleSubmit} className="space-y-8">
-            <div className="space-y-2">
-               <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1 italic">Target User Identity (UID)</label>
-               <input value={form.userId} onChange={(e) => setForm({ ...form, userId: e.target.value })} placeholder="6a14599e48d9114de54e63b0..." className="w-full px-8 py-5 bg-foundation border border-border rounded-2xl focus:border-primary outline-none transition-all font-black text-[11px] uppercase tracking-[0.2em] italic" required />
-            </div>
-
-            <div className="space-y-2">
-               <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1 italic">Product Sector</label>
-               <select value={form.productType} onChange={(e) => setForm({ ...form, productType: e.target.value })} className="w-full px-8 py-5 bg-foundation border border-border rounded-2xl focus:border-primary outline-none transition-all font-black text-[11px] uppercase tracking-widest italic">
-                  <option value="assessment">Institutional Assessment</option>
-                  <option value="course">System Course</option>
-               </select>
-            </div>
-
-            <div className="space-y-2">
-               <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1 italic">Sector Identity (Product ID)</label>
-               <input value={form.productId} onChange={(e) => setForm({ ...form, productId: e.target.value })} placeholder="vwwo5yfu1..." className="w-full px-8 py-5 bg-foundation border border-border rounded-2xl focus:border-primary outline-none transition-all font-black text-[11px] uppercase tracking-[0.2em] italic" required />
-            </div>
-
-            <div className="pt-6">
-               <button type="submit" disabled={loading} className="btn-primary w-full py-6 text-[12px] font-black uppercase tracking-[0.3em] shadow-2xl shadow-primary/30 italic disabled:opacity-30">
-                  {loading ? 'Executing Protocol...' : 'Authorize Manual Enrollment'}
-               </button>
-            </div>
-         </form>
-      </div>
-
-      <div className="max-w-2xl mx-auto pt-10">
-         <div className="p-8 rounded-3xl bg-surface/30 border border-border/50 border-dashed">
-            <h4 className="text-[10px] font-black uppercase tracking-[0.3em] text-text-muted italic mb-4">Operational Warning</h4>
-            <p className="text-[9px] font-medium text-text-muted leading-relaxed uppercase tracking-widest italic">
-               Manual enrollment bypasses the standard financial verification layer. Ensure the user's eligibility is pre-authenticated before executing this protocol. All manual injections are logged in the institutional audit grid.
+    <div className="space-y-6 pb-16 max-w-2xl mx-auto">
+      <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-8 shadow-sm space-y-6">
+        <div className="flex items-center gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+          <div className="w-10 h-10 rounded-xl bg-[#082B59]/10 text-[#082B59] dark:bg-[#08B7B0]/20 dark:text-[#08B7B0] flex items-center justify-center">
+            <UserPlus className="w-5 h-5" />
+          </div>
+          <div>
+            <h2 className="text-lg font-bold text-[#082B59] dark:text-white">Manual Enrollment</h2>
+            <p className="text-xs text-slate-500 dark:text-slate-400">
+              Grant a user direct access to a course or global assessment
             </p>
-         </div>
+          </div>
+        </div>
+
+        {message && (
+          <div
+            className={`p-3.5 rounded-xl border text-xs font-medium ${
+              message.type === "success"
+                ? "bg-emerald-50 border-emerald-200 text-emerald-700 dark:bg-emerald-950/40 dark:border-emerald-800 dark:text-emerald-300"
+                : "bg-rose-50 border-rose-200 text-rose-700 dark:bg-rose-950/40 dark:border-rose-800 dark:text-rose-300"
+            }`}
+          >
+            {message.text}
+          </div>
+        )}
+
+        <form onSubmit={handleSubmit} className="space-y-4">
+          {users.length > 0 && (
+            <div className="space-y-1.5">
+              <label className="text-xs font-semibold text-slate-600 dark:text-slate-300">
+                Select User
+              </label>
+              <select
+                value={form.userId}
+                onChange={(e) => setForm({ ...form, userId: e.target.value })}
+                className="w-full px-4 py-2.5 bg-[#F4F7FB] dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-sm focus:outline-none focus:border-[#08B7B0]"
+              >
+                <option value="">Choose a user or enter ID below...</option>
+                {users.map((u) => (
+                  <option key={u._id} value={u._id}>
+                    {u.name} ({u.email})
+                  </option>
+                ))}
+              </select>
+            </div>
+          )}
+
+          <div className="space-y-1.5">
+            <label className="text-xs font-semibold text-slate-600 dark:text-slate-300">
+              User ID
+            </label>
+            <input
+              value={form.userId}
+              onChange={(e) => setForm({ ...form, userId: e.target.value })}
+              placeholder="Enter User ID..."
+              className="w-full px-4 py-2.5 bg-[#F4F7FB] dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-sm font-mono focus:outline-none focus:border-[#08B7B0]"
+              required
+            />
+          </div>
+
+          <div className="space-y-1.5">
+            <label className="text-xs font-semibold text-slate-600 dark:text-slate-300">
+              Enrollment Type
+            </label>
+            <select
+              value={form.productType}
+              onChange={(e) =>
+                setForm({ ...form, productType: e.target.value, productId: "" })
+              }
+              className="w-full px-4 py-2.5 bg-[#F4F7FB] dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-sm focus:outline-none focus:border-[#08B7B0]"
+            >
+              <option value="assessment">WASSCE / Global Assessment</option>
+              <option value="course">Course</option>
+            </select>
+          </div>
+
+          {productOptions.length > 0 && (
+            <div className="space-y-1.5">
+              <label className="text-xs font-semibold text-slate-600 dark:text-slate-300">
+                Select {form.productType === "course" ? "Course" : "Assessment"}
+              </label>
+              <select
+                value={form.productId}
+                onChange={(e) => setForm({ ...form, productId: e.target.value })}
+                className="w-full px-4 py-2.5 bg-[#F4F7FB] dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-sm focus:outline-none focus:border-[#08B7B0]"
+              >
+                <option value="">Choose an item or enter ID below...</option>
+                {productOptions.map((item) => (
+                  <option key={item._id} value={item._id}>
+                    {item.title || item.name} {item.subject ? `(${item.subject})` : ""}
+                  </option>
+                ))}
+              </select>
+            </div>
+          )}
+
+          <div className="space-y-1.5">
+            <label className="text-xs font-semibold text-slate-600 dark:text-slate-300">
+              {form.productType === "course" ? "Course ID" : "Assessment ID"}
+            </label>
+            <input
+              value={form.productId}
+              onChange={(e) => setForm({ ...form, productId: e.target.value })}
+              placeholder="Enter ID..."
+              className="w-full px-4 py-2.5 bg-[#F4F7FB] dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-sm font-mono focus:outline-none focus:border-[#08B7B0]"
+              required
+            />
+          </div>
+
+          <button
+            type="submit"
+            disabled={loading}
+            className="w-full py-3 rounded-xl bg-[#082B59] hover:bg-[#0E3D7A] text-white text-sm font-bold transition-colors disabled:opacity-60"
+          >
+            {loading ? "Processing Enrollment..." : "Grant Access"}
+          </button>
+        </form>
+      </div>
+
+      <div className="p-5 rounded-2xl bg-amber-50 dark:bg-amber-950/20 border border-amber-200 dark:border-amber-900/50 text-xs text-amber-800 dark:text-amber-200 leading-relaxed">
+        <strong>Note:</strong> Manual enrollment grants immediate access without requiring a payment transaction. Verify student details before submitting.
       </div>
     </div>
   );

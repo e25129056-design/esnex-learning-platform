@@ -1,48 +1,101 @@
 import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
+import {
+  Award,
+  Lightbulb,
+  Globe2,
+  ShieldCheck,
+  Target,
+  Eye,
+  BookOpen,
+  ClipboardCheck,
+  BarChart3,
+  Clock,
+  GraduationCap,
+  Headphones,
+  ArrowRight,
+  Layers,
+  CheckCircle2,
+} from "lucide-react";
 import API from "../api/axios";
+import Footer from "../components/Footer";
+import { FOUNDER_DEFAULT_IMAGE, resolveMediaUrl } from "../utils/subjectAssets";
 
-const heroBadges = [
-  { title: "WAEC Standard CBT Platform", icon: "🛡️" },
-  { title: "Quality Learning Resources", icon: "📘" },
-  { title: "Track. Improve. Succeed.", icon: "📈" },
-];
-
-const missionVision = [
+const CORE_VALUES = [
   {
-    title: "Our Mission",
-    text: "To make quality education accessible and effective for every student through technology-driven learning and assessment solutions.",
-    icon: "🎯",
+    title: "Excellence",
+    description: "We strive for the highest academic and technical standards in every course and assessment.",
+    icon: Award,
+    color: "text-[#082B59] bg-[#082B59]/10 dark:text-[#08B7B0] dark:bg-[#08B7B0]/15",
   },
   {
-    title: "Our Vision",
-    text: "To become Africa’s leading digital education platform, setting the standard for online learning and examination preparation.",
-    icon: "👁️",
+    title: "Innovation",
+    description: "We apply modern digital testing, oral audio simulations, and responsive learning tools.",
+    icon: Lightbulb,
+    color: "text-[#08B7B0] bg-[#08B7B0]/10",
+  },
+  {
+    title: "Accessibility",
+    description: "Designed for students across The Gambia and West Africa on desktop, tablet, and mobile.",
+    icon: Globe2,
+    color: "text-[#D97706] bg-[#F5B82E]/15",
+  },
+  {
+    title: "Integrity",
+    description: "Fair, secure assessments with verified grading and authentic certificates.",
+    icon: ShieldCheck,
+    color: "text-[#082B59] bg-[#082B59]/10 dark:text-[#08B7B0] dark:bg-[#08B7B0]/15",
   },
 ];
 
-const features = [
-  { title: "CBT Assessments", detail: "WAEC/WASSCE style assessments with real exam simulation.", icon: "📝" },
-  { title: "Online Courses", detail: "Well-structured video lessons and resources for each subject.", icon: "🎓" },
-  { title: "Mock Exams", detail: "Full-length mock exams that prepare you for the real thing.", icon: "⏱️" },
-  { title: "Sectional Quizzes", detail: "Topic-based quizzes inside each course section.", icon: "📚" },
-  { title: "Performance Analytics", detail: "Detailed reports and analytics to track your performance.", icon: "📊" },
-  { title: "Certificates", detail: "Earn digital certificates for completed courses and achievements.", icon: "🏅" },
-  { title: "Student Dashboard", detail: "Personalized dashboard to manage learning and assessments.", icon: "💠" },
-  { title: "Instructor Support", detail: "Get support and guidance from subject specialists.", icon: "📞" },
-];
-
-const stats = [
-  { value: "2,350+", label: "Students" },
-  { value: "125+", label: "Courses" },
-  { value: "5,800+", label: "Assessments" },
-  { value: "1,200+", label: "Certificates Issued" },
+const PLATFORM_OFFERINGS = [
+  {
+    title: "WASSCE CBT Assessments",
+    detail: "Authentic WASSCE-style objective, essay, practical, and oral simulations.",
+    icon: ClipboardCheck,
+  },
+  {
+    title: "Structured Online Courses",
+    detail: "Organized subject modules with video lessons, reading guides, and section quizzes.",
+    icon: BookOpen,
+  },
+  {
+    title: "Timed Exam Mode",
+    detail: "Real countdown timing and automatic submission to prepare for exam conditions.",
+    icon: Clock,
+  },
+  {
+    title: "Sectional Mastery Quizzes",
+    detail: "Topic checkpoints inside course modules to reinforce retention before moving ahead.",
+    icon: Layers,
+  },
+  {
+    title: "Performance Analytics",
+    detail: "Detailed result reviews and subject breakdowns so learners focus on weak areas.",
+    icon: BarChart3,
+  },
+  {
+    title: "Verified Certificates",
+    detail: "Shareable certificates and academic transcripts with QR code verification.",
+    icon: Award,
+  },
+  {
+    title: "Personal Student Portal",
+    detail: "Track enrolled courses, completed lessons, active assessments, and messages in one hub.",
+    icon: GraduationCap,
+  },
+  {
+    title: "Dedicated Support",
+    detail: "Reach ESNEX instructors and support staff directly through messaging or email.",
+    icon: Headphones,
+  },
 ];
 
 const DEFAULT_ABOUT = {
-  badge: "ABOUT ESNex Learning",
-  title: "Empowering Students. Transforming Education.",
-  subtitle: "ESNex Learning is a modern online learning and assessment platform built to help students prepare for WAEC/WASSCE and other examinations.",
+  badge: "About ESNEX Learning",
+  title: "Empowering Learners, Building a Better Future",
+  subtitle:
+    "ESNEX Learning is a modern online education platform built to deliver structured courses, WASSCE-standard assessments, and verified certification to students across The Gambia and beyond.",
   primaryCtaText: "Explore Courses",
   primaryCtaLink: "/courses",
   secondaryCtaText: "Start Assessment",
@@ -50,153 +103,261 @@ const DEFAULT_ABOUT = {
 };
 
 export default function About() {
-  const [aboutData, setAboutData] = useState(null);
+  const [homepage, setHomepage] = useState(null);
+  const [liveCounts, setLiveCounts] = useState({ courses: null, assessments: null });
 
   useEffect(() => {
-    const loadHomepage = async () => {
+    let active = true;
+    const loadData = async () => {
       try {
-        const res = await API.get("/homepage", {
-          params: { _t: Date.now() },
-          headers: { "Cache-Control": "no-cache" },
+        const [hpRes, coursesRes, assessRes] = await Promise.allSettled([
+          API.get("/homepage", { params: { _t: Date.now() }, headers: { "Cache-Control": "no-cache" } }),
+          API.get("/courses"),
+          API.get("/assessments/public"),
+        ]);
+        if (!active) return;
+        if (hpRes.status === "fulfilled") {
+          setHomepage(hpRes.value.data?.homepage || null);
+        }
+        const courseList =
+          coursesRes.status === "fulfilled"
+            ? coursesRes.value.data?.courses || coursesRes.value.data || []
+            : [];
+        const assessList =
+          assessRes.status === "fulfilled"
+            ? assessRes.value.data?.assessments || assessRes.value.data || []
+            : [];
+        setLiveCounts({
+          courses: Array.isArray(courseList) ? courseList.length : null,
+          assessments: Array.isArray(assessList) ? assessList.length : null,
         });
-        setAboutData(res.data.homepage?.about || null);
       } catch (err) {
         console.error("Failed to load about content", err);
       }
     };
-
-    loadHomepage();
+    loadData();
+    return () => {
+      active = false;
+    };
   }, []);
 
-  const content = aboutData || DEFAULT_ABOUT;
-  const badges = content.badges || heroBadges;
-  const missionSections = content.missionVision || missionVision;
-  const featureItems = content.features || features;
-  const statItems = content.stats || stats;
+  const about = homepage?.about || DEFAULT_ABOUT;
+  const missionVision = about.missionVision || [
+    {
+      title: "Our Mission",
+      text: "To make quality education accessible and effective for every student through technology-driven learning and assessment solutions.",
+    },
+    {
+      title: "Our Vision",
+      text: "To become West Africa's trusted digital learning institution, setting a high standard for online education and exam readiness.",
+    },
+  ];
+  const founderPhoto = resolveMediaUrl(about.founderImageUrl, FOUNDER_DEFAULT_IMAGE);
 
   return (
-    <main className="about-page bg-foundation transition-colors duration-500">
-      <section className="page-hero pt-32 pb-16">
-        <div className="max-w-7xl mx-auto px-8 grid lg:grid-cols-2 gap-16 items-center">
-          <div className="hero-copy">
-            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-black uppercase tracking-widest mb-6">
-              {content.badge}
+    <div className="min-h-screen flex flex-col bg-white dark:bg-slate-950">
+      {/* Top Navy / Light Split Hero */}
+      <section className="bg-gradient-to-br from-[#082B59] to-[#0D3C7A] text-white py-14 lg:py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-center">
+          <div className="lg:col-span-7 space-y-6">
+            <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#F5B82E]">
+              {about.badge || DEFAULT_ABOUT.badge}
             </span>
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-text-primary leading-tightest tracking-tightest mb-8">
-              {content.title}
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-white">
+              {about.title || DEFAULT_ABOUT.title}
             </h1>
-            <p className="text-lg text-text-secondary leading-relaxed mb-12 max-w-xl">
-              {content.subtitle}
+            <p className="text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl">
+              {about.subtitle || DEFAULT_ABOUT.subtitle}
             </p>
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              {badges.map((badge) => (
-                <div key={badge.title} className="flex items-center gap-4 p-4 rounded-2xl bg-surface border border-border hover:border-primary/30 transition-all group">
-                  <span className="text-2xl group-hover:scale-110 transition-transform">{badge.icon}</span>
-                  <p className="text-xs font-bold text-text-primary uppercase tracking-wide leading-tight">{badge.title}</p>
-                </div>
-              ))}
+            <div className="flex flex-wrap gap-3 pt-2">
+              <Link to={about.primaryCtaLink || "/courses"} className="btn-teal px-6 py-3">
+                {about.primaryCtaText || "Explore Courses"}
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+              <Link
+                to={about.secondaryCtaLink || "/assessments"}
+                className="inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold border border-white/30 text-white hover:bg-white/10 transition-colors"
+              >
+                {about.secondaryCtaText || "Start Assessment"}
+              </Link>
             </div>
           </div>
 
-          <div className="hero-profile-card p-8 rounded-[2.5rem] bg-surface border border-border shadow-2xl shadow-primary/5 relative overflow-hidden group">
-            <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
-            <div className="profile-ring w-64 h-64 rounded-full border-2 border-primary/20 p-4 mx-auto mb-8 relative z-10">
-              <div className="w-full h-full rounded-full overflow-hidden border-4 border-surface shadow-xl">
-                <img
-                  src="https://res.cloudinary.com/dl2uffxyl/image/upload/v1778113664/eboy_bkjhmd.png"
-                  alt="Ebrima Sowe"
-                  className="w-full h-full object-cover"
-                />
+          <div className="lg:col-span-5">
+            <div className="rounded-2xl overflow-hidden border border-white/15 bg-white/5 shadow-2xl">
+              <img
+                src={founderPhoto}
+                alt="ESNEX Learning Academic Community"
+                className="w-full h-64 sm:h-72 object-cover"
+              />
+              <div className="p-5 bg-[#061F42]/90 flex items-center justify-between gap-4">
+                <div>
+                  <p className="text-xs font-semibold uppercase tracking-wider text-[#F5B82E]">
+                    Leadership
+                  </p>
+                  <p className="text-base font-bold text-white mt-0.5">
+                    {about.founderName || "Ebrima Sowe"}
+                  </p>
+                  <p className="text-xs text-slate-300">
+                    {about.founderRole || "Founder & Director — ESNEX Learning"}
+                  </p>
+                </div>
+                <CheckCircle2 className="w-6 h-6 text-[#08B7B0] shrink-0" />
               </div>
             </div>
-            <div className="profile-copy text-center relative z-10">
-              <span className="text-xs font-black uppercase tracking-widest text-primary mb-2 block">Founder & CEO — ESNex Learning</span>
-              <h2 className="text-3xl font-black text-text-primary mb-4 italic">Ebrima Sowe</h2>
-              <p className="text-text-secondary leading-relaxed">
-                Ebrima Sowe is the founder of ESNex Learning, passionate about building innovative digital
-                learning solutions that empower students across Africa to achieve academic excellence.
+          </div>
+        </div>
+      </section>
+
+      {/* Our Core Values (4-Card Row matching Reference Concept) */}
+      <section className="py-14 lg:py-18 bg-[#F4F7FB] dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mb-10">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#082B59] dark:text-white">
+              Our Core Values
+            </h2>
+            <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
+              The principles guiding how we design courses, assessments, and student support.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {CORE_VALUES.map((val) => {
+              const Icon = val.icon;
+              return (
+                <article
+                  key={val.title}
+                  className="bg-white dark:bg-slate-950 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm hover:shadow-md transition-shadow"
+                >
+                  <div className={`w-11 h-11 rounded-xl flex items-center justify-center mb-4 ${val.color}`}>
+                    <Icon className="w-5 h-5" />
+                  </div>
+                  <h3 className="text-lg font-bold text-[#082B59] dark:text-white mb-2">
+                    {val.title}
+                  </h3>
+                  <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                    {val.description}
+                  </p>
+                </article>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* Mission & Vision */}
+      <section id="mission" className="py-14 lg:py-18 bg-white dark:bg-slate-950">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-2xl mb-10">
+            <p className="text-xs font-bold uppercase tracking-widest text-[#08B7B0] mb-2">
+              Purpose &amp; Direction
+            </p>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#082B59] dark:text-white">
+              Delivering accessible, high-impact education for every learner
+            </h2>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            {missionVision.map((item, idx) => {
+              const Icon = idx === 0 ? Target : Eye;
+              return (
+                <article
+                  key={item.title}
+                  className="rounded-xl bg-[#F4F7FB] dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-7"
+                >
+                  <div className="w-11 h-11 rounded-xl bg-[#082B59] text-white flex items-center justify-center mb-5">
+                    <Icon className="w-5 h-5" />
+                  </div>
+                  <h3 className="text-xl font-bold text-[#082B59] dark:text-white mb-2.5">
+                    {item.title}
+                  </h3>
+                  <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+                    {item.text}
+                  </p>
+                </article>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* Platform Offerings */}
+      <section className="py-14 lg:py-18 bg-[#F4F7FB] dark:bg-slate-900 border-y border-slate-200 dark:border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-widest text-[#08B7B0] mb-2">
+                What ESNEX Learning Offers
               </p>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#082B59] dark:text-white">
+                Complete learning and assessment capabilities
+              </h2>
             </div>
+            {(liveCounts.courses !== null || liveCounts.assessments !== null) && (
+              <div className="flex items-center gap-4 text-xs font-semibold text-slate-600 dark:text-slate-300 tabular-nums">
+                {liveCounts.courses !== null && <span>{liveCounts.courses} Active Courses</span>}
+                {liveCounts.courses !== null && liveCounts.assessments !== null && (
+                  <span className="text-slate-300 dark:text-slate-700">|</span>
+                )}
+                {liveCounts.assessments !== null && (
+                  <span>{liveCounts.assessments} Published Assessments</span>
+                )}
+              </div>
+            )}
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {PLATFORM_OFFERINGS.map((feature) => {
+              const Icon = feature.icon;
+              return (
+                <article
+                  key={feature.title}
+                  className="bg-white dark:bg-slate-950 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm"
+                >
+                  <div className="w-10 h-10 rounded-lg bg-[#08B7B0]/10 text-[#08B7B0] flex items-center justify-center mb-4">
+                    <Icon className="w-5 h-5" />
+                  </div>
+                  <h3 className="text-base font-bold text-[#082B59] dark:text-white mb-1.5">
+                    {feature.title}
+                  </h3>
+                  <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                    {feature.detail}
+                  </p>
+                </article>
+              );
+            })}
           </div>
         </div>
       </section>
 
-      <section className="py-24">
-        <div className="max-w-7xl mx-auto px-8">
-          <div className="mb-16">
-            <p className="text-primary font-black uppercase tracking-widest text-xs mb-4">Our Mission & Vision</p>
-            <h2 className="text-3xl md:text-5xl font-black text-text-primary tracking-tightest leading-tight max-w-3xl">Delivering accessible, high-impact education for every learner.</h2>
-          </div>
-          <div className="grid md:grid-cols-2 gap-8">
-            {missionSections.map((item) => (
-              <article key={item.title} className="p-10 rounded-[2.5rem] bg-surface border border-border hover:border-primary/30 transition-all group">
-                <div className="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center text-3xl mb-8 group-hover:scale-110 transition-transform">{item.icon}</div>
-                <h3 className="text-2xl font-black text-text-primary mb-4 italic tracking-tightest">{item.title}</h3>
-                <p className="text-text-secondary leading-relaxed text-lg">{item.text}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-24 bg-surface/50 border-y border-border">
-        <div className="max-w-7xl mx-auto px-8">
-          <div className="mb-16">
-            <p className="text-primary font-black uppercase tracking-widest text-xs mb-4">What ESNex Learning Offers</p>
-            <h2 className="text-3xl md:text-5xl font-black text-text-primary tracking-tightest leading-tight">Smart learning tools for exam success.</h2>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {featureItems.map((feature) => (
-              <article key={feature.title} className="p-8 rounded-3xl bg-surface border border-border hover:border-primary/30 hover:shadow-xl hover:shadow-primary/5 transition-all group">
-                <div className="w-12 h-12 rounded-xl bg-primary/5 flex items-center justify-center text-2xl mb-6 group-hover:bg-primary group-hover:text-white transition-all">{feature.icon}</div>
-                <h3 className="text-lg font-black text-text-primary mb-3 italic tracking-tightest">{feature.title}</h3>
-                <p className="text-text-secondary text-sm leading-relaxed">{feature.detail}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-24">
-        <div className="max-w-7xl mx-auto px-8">
-          <div className="mb-16 text-center">
-            <p className="text-primary font-black uppercase tracking-widest text-xs mb-4">Our Impact In Numbers</p>
-            <h2 className="text-3xl md:text-5xl font-black text-text-primary tracking-tightest leading-tight">Trusted by learners, teachers and schools.</h2>
-          </div>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
-            {statItems.map((stat) => (
-              <article key={stat.label} className="p-10 rounded-[2.5rem] bg-surface border border-border text-center hover:border-primary/30 transition-all">
-                <strong className="block text-4xl md:text-5xl font-black text-primary mb-4 tracking-tightest italic">{stat.value}</strong>
-                <p className="text-xs font-black uppercase tracking-widest text-text-secondary">{stat.label}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-24">
-        <div className="max-w-7xl mx-auto px-8">
-          <div className="p-12 md:p-20 rounded-[3rem] bg-primary relative overflow-hidden flex flex-col lg:flex-row items-center justify-between gap-12">
-            <div className="absolute inset-0 opacity-10 pointer-events-none">
-              <div className="absolute top-0 left-0 w-96 h-96 bg-white rounded-full blur-[120px] -translate-x-1/2 -translate-y-1/2"></div>
-              <div className="absolute bottom-0 right-0 w-96 h-96 bg-white rounded-full blur-[120px] translate-x-1/2 translate-y-1/2"></div>
+      {/* Call to Action */}
+      <section className="py-14 lg:py-18 bg-white dark:bg-slate-950">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="rounded-2xl bg-[#082B59] text-white p-8 sm:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+            <div className="max-w-2xl space-y-2">
+              <p className="text-xs font-bold uppercase tracking-widest text-[#F5B82E]">
+                Start Your Learning Journey
+              </p>
+              <h2 className="text-2xl sm:text-3xl font-extrabold leading-tight text-white">
+                Ready to prepare for your WASSCE exams or master a new subject?
+              </h2>
             </div>
-            
-            <div className="relative z-10 max-w-2xl">
-              <p className="text-white/80 font-black uppercase tracking-widest text-xs mb-4">Start Your Learning Journey Today</p>
-              <h2 className="text-3xl md:text-5xl font-black text-white tracking-tightest leading-tight">Join thousands of students preparing and excelling with ESNex Learning.</h2>
-            </div>
-            <div className="relative z-10 flex flex-col sm:flex-row gap-4 shrink-0">
-              <Link to={content.primaryCtaLink || "/courses"} className="px-10 py-5 bg-white text-primary rounded-2xl font-black uppercase tracking-widest text-sm hover:bg-foundation transition-all shadow-2xl shadow-black/20">
-                {content.primaryCtaText || "Explore Courses"}
+            <div className="flex flex-wrap gap-3 shrink-0">
+              <Link to="/courses" className="btn-teal px-6 py-3 text-white">
+                Browse Courses
+                <ArrowRight className="w-4 h-4" />
               </Link>
-              <Link to={content.secondaryCtaLink || "/assessments"} className="px-10 py-5 bg-primary-hover border-2 border-white/20 text-white rounded-2xl font-black uppercase tracking-widest text-sm hover:bg-white/10 transition-all">
-                {content.secondaryCtaText || "Start Assessment"}
+              <Link
+                to="/contact"
+                className="inline-flex items-center justify-center rounded-lg px-6 py-3 text-sm font-semibold bg-white text-[#082B59] hover:bg-slate-100 transition-colors"
+              >
+                Contact Our Team
               </Link>
             </div>
           </div>
         </div>
       </section>
-    </main>
+
+      <Footer homepage={homepage} />
+    </div>
   );
 }

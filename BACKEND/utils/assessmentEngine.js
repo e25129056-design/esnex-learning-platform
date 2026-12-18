@@ -424,16 +424,35 @@ const loadEnglishObjectiveQuestions = async () => {
       for (const question of Array.isArray(rawQuestions)
         ? rawQuestions
         : []) {
-        if (
-          !question ||
-          typeof question !== "object" ||
-          typeof question.passage !== "string"
-        ) {
+        if (!question || typeof question !== "object") continue;
+
+        if (typeof question.text === "string" && Array.isArray(question.questions)) {
+          const passageText = question.text.trim();
+          if (!passageText) continue;
+          const group = passageGroups.get(passageText) || [];
+          group.push(
+            ...question.questions.map((subQ) => ({
+              ...subQ,
+              passage: passageText,
+            })),
+          );
+          passageGroups.set(passageText, group);
           continue;
         }
-        const group = passageGroups.get(question.passage) || [];
+
+        const passageText =
+          typeof question.passage === "string" && question.passage.trim()
+            ? question.passage
+            : typeof question.context === "string" && question.context.trim()
+              ? question.context
+              : null;
+
+        if (!passageText) {
+          continue;
+        }
+        const group = passageGroups.get(passageText) || [];
         group.push(question);
-        passageGroups.set(question.passage, group);
+        passageGroups.set(passageText, group);
       }
 
       const completePassages = Array.from(passageGroups.entries()).filter(

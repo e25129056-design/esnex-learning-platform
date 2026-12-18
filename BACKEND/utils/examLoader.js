@@ -626,8 +626,151 @@ const listAvailableSubjects = async () => {
   }));
 };
 
+const formatStructuredAnswerValue = (ans) => {
+  if (ans === undefined || ans === null) return "";
+  if (typeof ans === "string") return ans.trim();
+  if (typeof ans === "number" || typeof ans === "boolean") return String(ans).trim();
+  if (Array.isArray(ans)) {
+    return ans.map(formatStructuredAnswerValue).filter(Boolean).join("; ");
+  }
+  if (typeof ans === "object") {
+    if (Array.isArray(ans.columns) && Array.isArray(ans.rows)) {
+      const header = ans.columns.join(" | ");
+      const rows = ans.rows
+        .map((row) =>
+          Array.isArray(row)
+            ? row.join(" | ")
+            : Object.values(row || {}).join(" | "),
+        )
+        .join("\n");
+      return [header, rows].filter(Boolean).join("\n");
+    }
+    return Object.entries(ans)
+      .map(([key, val]) => `${key}: ${formatStructuredAnswerValue(val)}`)
+      .filter(Boolean)
+      .join("\n");
+  }
+  return String(ans).trim();
+};
+
+const normalizeStructuredPartsItem = (item, contextHint = "") => {
+  if (!item || typeof item !== "object" || !Array.isArray(item.parts)) {
+    return item;
+  }
+
+  const hintLower = String(contextHint || "").trim().toLowerCase();
+  const paperLower = String(item.paper || item.part || "").trim().toLowerCase();
+  const isPractical =
+    hintLower === "practical" ||
+    Boolean(item.apparatus) ||
+    (Array.isArray(item.procedure) && item.procedure.length > 0) ||
+    Boolean(item.specimen_images) ||
+    paperLower.includes("practical");
+
+  const resolvedType = isPractical
+    ? "practical"
+    : String(item.questionType || item.type || contextHint || "theory")
+        .trim()
+        .toLowerCase();
+
+  const questionLines = [];
+  const answerLines = [];
+  const normalizedParts = item.parts.map((part) => {
+    const label = String(part?.label || "").trim();
+    const partQuestion =
+      typeof part?.question === "string" ? part.question.trim() : "";
+    const partAnswerText = formatStructuredAnswerValue(part?.answer);
+
+    if (partQuestion) {
+      questionLines.push(label ? `${label} ${partQuestion}` : partQuestion);
+    }
+    if (partAnswerText) {
+      answerLines.push(label ? `${label} ${partAnswerText}` : partAnswerText);
+    }
+
+    const subSource = Array.isArray(part?.sub)
+      ? part.sub
+      : Array.isArray(part?.sub_questions)
+        ? part.sub_questions
+        : null;
+
+    let normalizedSub;
+    if (subSource) {
+      normalizedSub = subSource.map((subItem) => {
+        const subLabel = String(subItem?.label || "").trim();
+        const subQ =
+          typeof subItem?.question === "string" ? subItem.question.trim() : "";
+        const subAns = formatStructuredAnswerValue(subItem?.answer);
+        const prefix = [label, subLabel].filter(Boolean).join(" ");
+        if (subQ) {
+          questionLines.push(prefix ? `${prefix} ${subQ}` : subQ);
+        }
+        if (subAns) {
+          answerLines.push(prefix ? `${prefix} ${subAns}` : subAns);
+        }
+        return {
+          ...subItem,
+          answerText: subAns,
+        };
+      });
+    }
+
+    return {
+      ...part,
+      ...(normalizedSub ? { sub: normalizedSub } : {}),
+      answerText: partAnswerText,
+    };
+  });
+
+  const headerParts = [item.title, item.topic, item.intro]
+    .map((v) => (typeof v === "string" ? v.trim() : ""))
+    .filter(Boolean);
+
+  const combinedText =
+    [item.text, item.prompt, item.question]
+      .find((v) => typeof v === "string" && v.trim() !== "") ||
+    [...new Set([...headerParts, ...questionLines])].filter(Boolean).join("\n\n");
+
+  const combinedAnswer =
+    [item.sampleAnswer, item.sample_answer, item.modelAnswer, item.model_answer]
+      .find((v) => typeof v === "string" && v.trim() !== "") ||
+    answerLines.join("\n");
+
+  const images =
+    item.image ||
+    item.question_images ||
+    item.specimen_images ||
+    undefined;
+
+  return {
+    ...item,
+    type: resolvedType,
+    questionType: resolvedType,
+    text: combinedText,
+    prompt: item.prompt || combinedText,
+    parts: normalizedParts,
+    ...(combinedAnswer
+      ? {
+          sampleAnswer: combinedAnswer,
+          modelAnswer: item.modelAnswer || combinedAnswer,
+        }
+      : {}),
+    ...(images ? { image: images } : {}),
+    ...(isPractical && !item.answerPlaceholder
+      ? {
+          answerPlaceholder:
+            "Record your observations, readings/table, calculations, slope/graph interpretation, and precautions here...",
+        }
+      : {}),
+  };
+};
+
 const isQuestionObject = (data) => {
   if (!data || typeof data !== "object" || Array.isArray(data)) return false;
+
+  if (Array.isArray(data.parts) && data.parts.length > 0) {
+    return true;
+  }
 
   const hasQuestionText =
     typeof data.question === "string" ||
@@ -659,25 +802,49 @@ const isQuestionObject = (data) => {
 
 const enrichQuestionFromGroup = (question, group, defaultType = "theory") => {
   if (!question || typeof question !== "object") return question;
-  const passage =
-    group.summary?.passage ||
+  const enrichedSource = Array.isArray(question.parts)
+    ? normalizeStructuredPartsItem(question, defaultType)
+    : question;
+
+  const isClozePassageGroup = Boolean(
+    typeof group.text === "string" &&
+      group.text.trim() !== "" &&
+      Array.isArray(group.questions) &&
+      group.questions.some(
+        (q) => q && typeof q === "object" && (q.gap_number != null || q.options),
+      ),
+  );
+
+  const isPassageGroup = Boolean(
     group.passage ||
-    (Array.isArray(group.questions) && typeof group.text === "string"
-      ? group.text
-      : "") ||
-    question.passage ||
-    question.summary?.passage;
+      group.summary?.passage ||
+      isClozePassageGroup ||
+      String(group.part || "").toLowerCase().includes("comprehension") ||
+      String(group.type || "").toLowerCase().includes("comprehension") ||
+      defaultType === "comprehension" ||
+      defaultType === "summary",
+  );
+
+  const passage = isPassageGroup
+    ? group.summary?.passage ||
+      group.passage ||
+      (Array.isArray(group.questions) && typeof group.text === "string"
+        ? group.text
+        : "") ||
+      enrichedSource.passage ||
+      enrichedSource.summary?.passage
+    : enrichedSource.passage;
   const instruction =
-    question.instruction ||
+    enrichedSource.instruction ||
     (defaultType === "summary"
       ? group.summary?.instruction
       : group.instruction) ||
     group.section_instruction ||
     "";
   const sectionTitle =
-    question.section_title ||
-    question.section ||
-    question.sectionName ||
+    enrichedSource.section_title ||
+    enrichedSource.section ||
+    enrichedSource.sectionName ||
     (defaultType === "summary"
       ? group.summary?.section_title ||
         group.summary?.section ||
@@ -689,16 +856,16 @@ const enrichQuestionFromGroup = (question, group, defaultType = "theory") => {
     group.sectionName ||
     "";
   const questionType =
-    question.questionType ||
-    question.type ||
+    enrichedSource.questionType ||
+    enrichedSource.type ||
     group.summary?.questionType ||
     group.summary?.type ||
     group.questionType ||
     group.type ||
     defaultType;
   const type =
-    question.type ||
-    question.questionType ||
+    enrichedSource.type ||
+    enrichedSource.questionType ||
     group.summary?.type ||
     group.summary?.questionType ||
     group.type ||
@@ -706,8 +873,8 @@ const enrichQuestionFromGroup = (question, group, defaultType = "theory") => {
     defaultType;
 
   return {
-    ...question,
-    passage,
+    ...enrichedSource,
+    ...(passage !== undefined ? { passage } : {}),
     instruction,
     section_title: sectionTitle,
     sectionName: sectionTitle,
@@ -716,21 +883,55 @@ const enrichQuestionFromGroup = (question, group, defaultType = "theory") => {
   };
 };
 
-const flattenQuestionCollection = (data) => {
+const inferContextHint = (data, currentHint = "") => {
+  if (!data || typeof data !== "object") return currentHint;
+  const descriptor = [data.type, data.questionType, data.part, data.title, data.exam_type]
+    .filter((v) => typeof v === "string")
+    .join(" ")
+    .toLowerCase();
+  if (descriptor.includes("practical")) return "practical";
+  if (descriptor.includes("comprehension")) return "comprehension";
+  if (descriptor.includes("summary")) return "summary";
+  if (descriptor.includes("theory")) return "theory";
+  if (descriptor.includes("objective") || descriptor.includes("mcq")) return "mcq";
+  return currentHint;
+};
+
+const flattenQuestionCollection = (data, contextHint = "") => {
   if (Array.isArray(data)) {
-    return data.flatMap((value) => flattenQuestionCollection(value));
+    return data.flatMap((value) => flattenQuestionCollection(value, contextHint));
   }
 
   if (data && typeof data === "object") {
+    const nextHint = inferContextHint(data, contextHint);
+    const isClozePassageGroup = Boolean(
+      typeof data.text === "string" &&
+        data.text.trim() !== "" &&
+        Array.isArray(data.questions) &&
+        data.questions.some(
+          (q) => q && typeof q === "object" && (q.gap_number != null || q.options),
+        ),
+    );
+    const hasPassageGroup = Boolean(
+      data.passage ||
+        (data.summary && data.summary.passage) ||
+        String(data.part || "").toLowerCase().includes("comprehension") ||
+        String(data.type || "").toLowerCase().includes("comprehension"),
+    );
     const hasQuestions = Array.isArray(data.questions);
     const hasSummaryQuestions =
       data.summary && Array.isArray(data.summary.questions);
     if (hasQuestions || hasSummaryQuestions) {
       const questions = [];
       if (hasQuestions) {
+        const defaultGroupType = hasPassageGroup
+          ? "comprehension"
+          : isClozePassageGroup
+            ? "mcq"
+            : nextHint || "theory";
         questions.push(
           ...data.questions.map((question) =>
-            enrichQuestionFromGroup(question, data, "comprehension"),
+            enrichQuestionFromGroup(question, data, defaultGroupType),
           ),
         );
       }
@@ -747,12 +948,17 @@ const flattenQuestionCollection = (data) => {
     }
 
     if (isQuestionObject(data)) {
-      return [data];
+      return [normalizeStructuredPartsItem(data, nextHint)];
     }
 
-    return Object.values(data).flatMap((value) =>
-      flattenQuestionCollection(value),
-    );
+    return Object.entries(data).flatMap(([key, value]) => {
+      const keyLower = String(key || "").toLowerCase();
+      const childHint =
+        keyLower.includes("practical") || keyLower.startsWith("alternative_")
+          ? "practical"
+          : nextHint;
+      return flattenQuestionCollection(value, childHint);
+    });
   }
 
   return [];
@@ -1065,7 +1271,8 @@ const buildTheorySections = async (subject, theoryConfig) => {
       section.count || allQuestions.length,
     );
     const questions = selected.map((question, index) => ({
-      questionId: question.id || `${subject}-theory-${section.key}-${index}`,
+      ...question,
+      questionId: question.questionId || question.id || `${subject}-theory-${section.key}-${index}`,
       text: question.text || question.question || "",
       prompt: question.prompt || question.text || question.question || "",
       type: "theory",
@@ -1136,7 +1343,8 @@ const buildPracticalSections = async (subject, practicalConfig) => {
       section.count || allQuestions.length,
     );
     const questions = selected.map((question, index) => ({
-      questionId: question.id || `${subject}-practical-${section.key}-${index}`,
+      ...question,
+      questionId: question.questionId || question.id || `${subject}-practical-${section.key}-${index}`,
       text: question.text || question.prompt || "",
       prompt: question.prompt || question.text || "",
       sampleAnswer: question.sampleAnswer || question.answer || "",
@@ -1220,4 +1428,6 @@ module.exports = {
   normalizeFileList,
   getSectionFileCandidates,
   resolveSectionFiles,
+  flattenQuestionCollection,
+  normalizeStructuredPartsItem,
 };

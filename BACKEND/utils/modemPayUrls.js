@@ -61,10 +61,14 @@ function buildModemPayUrls({
   configuredWebhook,
   sandbox = false,
 }) {
+  let requestBase = String(requestOrigin || "").trim();
+  if (!requestBase && requestReferer) {
+    try { requestBase = new URL(String(requestReferer)).origin; } catch {}
+  }
+
   let base = String(frontendBase || "").trim();
-  if (!base && requestOrigin) base = String(requestOrigin).trim();
-  if (!base && requestReferer) {
-    try { base = new URL(String(requestReferer)).origin; } catch {}
+  if (!base || (isSandboxLocalUrl(base, true) && isPublicHttpsUrl(requestBase))) {
+    base = requestBase || base;
   }
   if (!base) base = `${requestProtocol}://${requestHost}`;
 

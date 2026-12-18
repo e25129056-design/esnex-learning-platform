@@ -4,21 +4,93 @@ console.log(
 );
 const cors = require("cors");
 const compression = require("compression");
+const helmet = require("helmet");
 const dotenv = require("dotenv");
 const path = require("path");
+const fs = require("fs");
+const crypto = require("crypto");
+const { uploadsStaticSecurityMiddleware } = require("./utils/uploadSecurity");
 
 dotenv.config({ path: path.join(__dirname, ".env"), override: true });
 dotenv.config({ path: path.join(__dirname, "..", ".env"), override: false });
 
+const ENV_KEYS_TO_NORMALIZE = [
+  "MONGO_URI",
+  "MONGODB_URI",
+  "USE_MOCK_DB",
+  "REQUIRE_PERSISTENT_DB",
+  "FORCE_MOCK_DB",
+  "ADMIN_EMAIL",
+  "ADMIN_NAME",
+  "ADMIN_PASSWORD",
+  "MODEM_PAY_API_KEY",
+  "MODEM_PAY_WEBHOOK_SECRET",
+  "MODEM_PAY_API_URL",
+  "MODEM_PAY_RETURN_URL",
+  "MODEM_PAY_CANCEL_URL",
+  "MODEM_PAY_WEBHOOK_URL",
+  "MODEM_PAY_SANDBOX",
+  "AI_PROVIDER",
+  "GROQ_API_KEY",
+  "GROQ_MODEL",
+  "GEMINI_API_KEY",
+  "GEMINI_MODEL",
+  "GOOGLE_API_KEY",
+  "GOOGLE_CLIENT_ID",
+  "OPENAI_API_KEY",
+  "OPENAI_MODEL",
+  "OPENAI_EMBEDDING_MODEL",
+  "JWT_SECRET",
+  "FRONTEND_URL",
+  "PAYSTACK_SECRET_KEY",
+  "PAYSTACK_PUBLIC_KEY",
+  "WAVE_API_KEY",
+  "WAVE_WEBHOOK_SECRET",
+];
+for (const key of ENV_KEYS_TO_NORMALIZE) {
+  if (typeof process.env[key] !== "string") continue;
+  let val = process.env[key].trim();
+  if (val.startsWith(`${key}=`)) {
+    val = val.slice(key.length + 1).trim();
+  }
+  if (
+    (val.startsWith('"') && val.endsWith('"')) ||
+    (val.startsWith("'") && val.endsWith("'"))
+  ) {
+    val = val.slice(1, -1).trim();
+  }
+  process.env[key] = val;
+}
+
+if (!process.env.JWT_SECRET) {
+  if (process.env.NODE_ENV === "production") {
+    throw new Error("FATAL: JWT_SECRET environment variable must be set in production.");
+  }
+  process.env.JWT_SECRET = crypto.randomBytes(32).toString("hex");
+  console.warn("[AUTH] JWT_SECRET not set; using ephemeral runtime secret.");
+}
+
+if (
+  !(process.env.MONGO_URI || process.env.MONGODB_URI) &&
+  process.env.NODE_ENV !== "production" &&
+  process.env.REQUIRE_PERSISTENT_DB !== "true" &&
+  !process.env.USE_MOCK_DB
+) {
+  process.env.USE_MOCK_DB = "true";
+}
+
 // AI and payment credentials must be supplied through environment variables.
 // Never load private credentials from project files or hidden bundled keys.
+const requestedGeminiModel = String(process.env.GEMINI_MODEL || "").trim().toLowerCase();
 if (
-  !process.env.GEMINI_MODEL ||
-  process.env.GEMINI_MODEL.includes("2.5") ||
-  process.env.GEMINI_MODEL.includes("1.5") ||
-  process.env.GEMINI_MODEL.includes("2.0")
+  !requestedGeminiModel ||
+  requestedGeminiModel.includes("2.5") ||
+  requestedGeminiModel.includes("1.5") ||
+  requestedGeminiModel.includes("2.0") ||
+  requestedGeminiModel === "gemini-3.8-flash" ||
+  requestedGeminiModel === "gemini-3.1-flash-lite"
 ) {
-  process.env.GEMINI_MODEL = "gemini-3.8-flash";
+  process.env.GEMINI_MODEL = "gemini-4-hydrogen";
 }
 
 const bcrypt = require("bcryptjs");
@@ -77,6 +149,12 @@ const {
 
 const app = express();
 app.set("trust proxy", 1);
+app.use(
+  helmet({
+    crossOriginResourcePolicy: { policy: "cross-origin" },
+    contentSecurityPolicy: false,
+  }),
+);
 
 const configuredOrigins = [
   process.env.FRONTEND_URL,
@@ -92,23 +170,39 @@ const configuredOrigins = [
 const allowedOrigins = new Set(configuredOrigins);
 
 app.use(
-  cors({
-    credentials: false,
-    methods: ["GET", "HEAD", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-    allowedHeaders: ["Content-Type", "Authorization"],
-    optionsSuccessStatus: 204,
-    origin(origin, callback) {
-      // Permit non-browser clients and explicitly configured frontend origins.
-      if (!origin || allowedOrigins.has(origin.replace(/\/$/, "")))
-        return callback(null, true);
-      const isLocalDevOrigin =
-        process.env.NODE_ENV !== "production" &&
-        /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin);
-      if (isLocalDevOrigin) return callback(null, true);
-      return callback(
-        new Error("Origin is not allowed by the ESNEX CORS policy"),
+  cors((req, callback) => {
+    const origin = req.headers.origin;
+    const hostHeader = String(
+      req.headers["x-forwarded-host"] || req.headers.host || "",
+    )
+      .split(",")[0]
+      .trim();
+    const isSameOrigin = Boolean(
+      origin &&
+      hostHeader &&
+      (origin === `https://${hostHeader}` || origin === `http://${hostHeader}`),
+    );
+    const isLocalDevOrigin =
+      process.env.NODE_ENV !== "production" &&
+      Boolean(
+        origin && /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin),
       );
-    },
+    const isAllowed =
+      !origin ||
+      isSameOrigin ||
+      isLocalDevOrigin ||
+      allowedOrigins.has(origin.replace(/\/$/, ""));
+
+    callback(
+      isAllowed ? null : new Error("Origin is not allowed by the ESNEX CORS policy"),
+      {
+        origin: isAllowed,
+        credentials: false,
+        methods: ["GET", "HEAD", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+        allowedHeaders: ["Content-Type", "Authorization"],
+        optionsSuccessStatus: 204,
+      },
+    );
   }),
 );
 app.use(compression());
@@ -133,7 +227,14 @@ app.use((req, res, next) => {
   next();
 });
 
-app.use("/uploads", express.static(path.join(__dirname, "uploads")));
+app.use(
+  "/uploads",
+  uploadsStaticSecurityMiddleware,
+  express.static(path.join(__dirname, "uploads"), {
+    index: false,
+    dotfiles: "deny",
+  }),
+);
 app.use(
   "/audio",
   express.static(path.join(__dirname, "public", "audio"), {
@@ -165,6 +266,14 @@ app.use(
     index: false,
   }),
 );
+app.use(
+  "/questions/physics/images",
+  express.static(path.join(__dirname, "questions", "physics", "images"), {
+    maxAge: "1d",
+    etag: true,
+    index: false,
+  }),
+);
 
 app.get("/health", (req, res) => {
   const db = require("./config/db");
@@ -189,8 +298,19 @@ app.get("/health", (req, res) => {
   });
 });
 
-app.get("/", (req, res) => {
-  res.json({ ok: true, service: "esnex-backend", message: "API is running" });
+const frontendDistDir = path.join(
+  __dirname,
+  "..",
+  "FRONTEND",
+  "esnex-frontend",
+  "dist",
+);
+const frontendIndexHtml = path.join(frontendDistDir, "index.html");
+const hasFrontendBuild = () => fs.existsSync(frontendIndexHtml);
+
+app.get("/", (req, res, next) => {
+  if (hasFrontendBuild()) return next();
+  return res.json({ ok: true, service: "esnex-backend", message: "API is running" });
 });
 
 app.use("/api/ai-assistant", aiAssistantRoutes);
@@ -279,6 +399,18 @@ app.get("/api/user/courses", protect, getMyCourses);
 app.post("/api/progress", protect, updateLessonProgress);
 app.get("/api/progress/:courseId", protect, getCourseProgress);
 
+app.use(express.static(frontendDistDir));
+
+app.get(
+  /^(?!\/api(?:\/|$)|\/uploads(?:\/|$)|\/audio(?:\/|$)|\/questions(?:\/|$)|\/health$).*/,
+  (req, res, next) => {
+    if (hasFrontendBuild()) {
+      return res.sendFile(frontendIndexHtml);
+    }
+    return next();
+  },
+);
+
 // Global Error Handler: detailed errors remain server-side only.
 app.use((err, req, res, next) => {
   console.error(
@@ -286,6 +418,22 @@ app.use((err, req, res, next) => {
     err && err.message ? err.message : "Unknown error",
   );
   if (res.headersSent) return next(err);
+  if (
+    err &&
+    (err.name === "MongooseError" ||
+      err.name === "MongoNetworkError" ||
+      (err.message && err.message.includes("buffering timed out")))
+  ) {
+    console.warn("[AI Studio] Database offline — returning mock empty response");
+    if (req.method === "GET") {
+      return res.json(
+        req.path.endsWith("s") || req.path.endsWith("s/") ? [] : {},
+      );
+    }
+    return res
+      .status(503)
+      .json({ error: "Service temporarily unavailable (database offline)" });
+  }
   const status =
     err && err.message === "Origin is not allowed by the ESNEX CORS policy"
       ? 403
@@ -302,7 +450,13 @@ app.use((req, res) => {
   res.status(404).json({ message: "Route not found" });
 });
 
-const PORT = Number(process.env.PORT || process.env.API_PORT || 5001);
+const rawEnvPort =
+  process.env.NGINX_PORT && process.env.PORT === process.env.NGINX_PORT
+    ? ""
+    : process.env.PORT;
+const PORT = Number(
+  rawEnvPort || process.env.API_PORT || process.env.DEFAULT_APP_PORT || 3000,
+);
 
 async function createConfiguredAdmin() {
   const email = String(process.env.ADMIN_EMAIL || "")

@@ -1,6 +1,8 @@
 const mongoose = require("mongoose");
 const mockDb = require("./mockDb");
 
+mongoose.set("bufferCommands", false);
+
 let isMongoConnected = false;
 let selectedDbMode = null; // Pin the process to one data source for its lifetime.
 let reconnectTimer = null;
@@ -8,10 +10,19 @@ let reconnectTimer = null;
 const isProductionOrPersistent = () =>
   process.env.NODE_ENV === "production" || process.env.REQUIRE_PERSISTENT_DB === "true";
 
-const getMongoUri = () =>
-  process.env.MONGODB_URI ||
-  process.env.MONGO_URI ||
-  (process.env.NODE_ENV === "production" ? "" : "mongodb://127.0.0.1:27017/esnex_learning");
+const isPlaceholderMongoUri = (val) =>
+  !val || /^(your_|replace_|change_me|placeholder)/i.test(String(val).trim());
+
+const hasConfiguredMongoUri = () => {
+  const raw = String(process.env.MONGODB_URI || process.env.MONGO_URI || "").trim();
+  return Boolean(raw) && !isPlaceholderMongoUri(raw);
+};
+
+const getMongoUri = () => {
+  const raw = String(process.env.MONGODB_URI || process.env.MONGO_URI || "").trim();
+  if (raw && !isPlaceholderMongoUri(raw)) return raw;
+  return process.env.NODE_ENV === "production" ? "" : "mongodb://127.0.0.1:27017/esnex_learning";
+};
 
 const scheduleReconnect = () => {
   // Never switch from a selected MongoDB data source to local JSON files.
@@ -57,11 +68,12 @@ mongoose.connection.on("error", (err) => {
 });
 
 const connectDB = async () => {
-  // Local file mode is explicit and stable. It prevents data from silently
-  // switching between BACKEND/collections and MongoDB mid-session.
+  // Local file mode is used only when explicitly forced OR when no persistent
+  // MONGO_URI / MONGODB_URI is configured in non-production environments.
   if (
     process.env.USE_MOCK_DB === "true" &&
-    !isProductionOrPersistent()
+    !isProductionOrPersistent() &&
+    (process.env.FORCE_MOCK_DB === "true" || !hasConfiguredMongoUri())
   ) {
     selectedDbMode = "mock";
     isMongoConnected = false;
@@ -88,8 +100,8 @@ const connectDB = async () => {
   try {
     mongoose.set("bufferCommands", false);
     await mongoose.connect(mongoUri, {
-      serverSelectionTimeoutMS: 5000,
-      connectTimeoutMS: 5000,
+      serverSelectionTimeoutMS: 6000,
+      connectTimeoutMS: 6000,
       socketTimeoutMS: 45000,
     });
     selectedDbMode = "mongo";
@@ -98,7 +110,11 @@ const connectDB = async () => {
     return { mode: selectedDbMode };
   } catch (err) {
     isMongoConnected = false;
-    if (isProductionOrPersistent() || process.env.USE_MOCK_DB === "false") {
+    if (
+      isProductionOrPersistent() ||
+      process.env.USE_MOCK_DB === "false" ||
+      (hasConfiguredMongoUri() && process.env.FORCE_MOCK_DB !== "true")
+    ) {
       selectedDbMode = null;
       console.error("Persistent MongoDB connection is required but unavailable:", err.message);
       throw err;

@@ -1,5 +1,21 @@
+const mongoose = require("mongoose");
 const { getModel } = require("../config/adapter");
 const getLecturerModel = () => getModel("Lecturer");
+
+const sanitizeLecturerUserId = (data) => {
+  if (!data || typeof data !== "object") return data;
+  const cleaned = { ...data };
+  const rawUserId = cleaned.userId ? String(cleaned.userId).trim() : "";
+  if (
+    !rawUserId ||
+    (mongoose.connection.readyState > 0 && !mongoose.Types.ObjectId.isValid(rawUserId))
+  ) {
+    delete cleaned.userId;
+  } else {
+    cleaned.userId = rawUserId;
+  }
+  return cleaned;
+};
 
 // @desc    Create a new lecturer
 // @route   POST /api/lecturers
@@ -20,8 +36,9 @@ const createLecturer = async (req, res) => {
       finalPhotoUrl = `${baseUrl}/uploads/${req.file.filename}`;
     }
 
+    const cleanedData = sanitizeLecturerUserId(lecturerData);
     const lecturer = await getLecturerModel().create({
-      ...lecturerData,
+      ...cleanedData,
       photoUrl: finalPhotoUrl,
     });
 
@@ -100,7 +117,8 @@ const updateLecturer = async (req, res) => {
       lecturerData.photoUrl = `${baseUrl}/uploads/${req.file.filename}`;
     }
 
-    const lecturer = await getLecturerModel().findByIdAndUpdate(req.params.id, lecturerData, {
+    const cleanedData = sanitizeLecturerUserId(lecturerData);
+    const lecturer = await getLecturerModel().findByIdAndUpdate(req.params.id, cleanedData, {
       new: true,
       runValidators: true,
     });

@@ -77,108 +77,129 @@ const isPaymentVerified = async (paymentId, expectedOrder) => {
   }
 };
 
+const isCourseFree = (course) =>
+  Boolean(course && (course.isFree === true || !course.price || Number(course.price) <= 0));
+
+const verifyPaidCourseEnrollmentForUser = async ({ userId, courseId, course }) => {
+  if (!userId || !courseId) {
+    return { allowed: false, status: 401, message: "Missing or unauthenticated user" };
+  }
+  if (isCourseFree(course)) {
+    return { allowed: true, isFree: true, enrollment: null };
+  }
+
+  const Enrollment = getEnrollment();
+  const enrollment = await findCourseEnrollmentByContentId({
+    EnrollmentModel: Enrollment,
+    courseId,
+    studentId: userId,
+  });
+  if (!enrollment) {
+    return { allowed: false, status: 403, message: "Not enrolled in this course", requiresPayment: true };
+  }
+
+  const expiryDate = enrollment.accessExpiresAt || enrollment.validUntil;
+  if (expiryDate && new Date() > new Date(expiryDate)) {
+    await Enrollment.findByIdAndUpdate(enrollment._id, {
+      accessStatus: "expired",
+      paymentStatus: "expired",
+    }).catch((err) => console.error("Course expiry update failed:", err));
+
+    return {
+      allowed: false,
+      status: 403,
+      message: "Your course access has expired (7 months period). Please renew to continue.",
+      requiresPayment: true,
+      expired: true,
+      expiryDate,
+    };
+  }
+
+  if (enrollment.accessStatus === "revoked" || enrollment.paymentStatus === "refunded") {
+    return { allowed: false, status: 403, message: "Course access has been revoked", requiresPayment: true };
+  }
+
+  if (enrollment.paymentId) {
+    const ok = await isPaymentVerified(enrollment.paymentId, {
+      studentId: userId,
+      productType: "course",
+      productId: courseId,
+    });
+    if (!ok) {
+      return { allowed: false, status: 403, message: "Payment not verified for this enrollment", requiresPayment: true };
+    }
+    return { allowed: true, enrollment };
+  }
+
+  if (enrollment.paymentReference) {
+    const Payment = getPayment();
+    try {
+      const q = Payment.findOne ? Payment.findOne({ paymentId: enrollment.paymentReference }) : null;
+      const p = q ? (typeof q.lean === "function" ? await q.lean() : await q) : null;
+      if (
+        paymentMatchesOrder(p, {
+          studentId: userId,
+          productType: "course",
+          productId: courseId,
+        })
+      ) {
+        return { allowed: true, enrollment };
+      }
+    } catch (e) {
+      console.error("Payment lookup error in access check fallback:", e && e.message ? e.message : e);
+    }
+  }
+
+  return { allowed: false, status: 403, message: "Payment verification required for course access", requiresPayment: true };
+};
+
 // Middleware: check course access for routes that require a paid/full course
 const checkCourseAccess = async (req, res, next) => {
-  console.log('[checkCourseAccess MIDDLEWARE START]');
   try {
     const courseId = req.params.courseId || req.params.id || req.body.courseId || req.query.courseId;
     const userId = req.user?.id || req.user?._id;
-    const role = String(req.user?.role || "").toLowerCase();
-
-    console.log('[checkCourseAccess] courseId:', courseId, 'userId:', userId, 'role:', role);
+    const role = String(req.user?.roleString || req.user?.role || "").toLowerCase();
 
     if (!courseId || !userId) {
-      console.log('[checkCourseAccess] Missing courseId or userId');
       return res.status(401).json({ message: "Missing or unauthenticated user" });
     }
 
-    // Admins bypass access check
+    // Admins and super-admins bypass access check
     if (role === "admin" || role === "super-admin") {
-      console.log('[checkCourseAccess] Admin bypass allowed');
       return next();
     }
 
     const Course = getCourse();
-    console.log('[checkCourseAccess] Getting course with findById:', courseId);
     let query = Course.findById(courseId);
-    // Safe query handling: avoid calling .lean() on mock models
-    if (typeof query.lean === 'function') {
+    if (query && typeof query.lean === "function") {
       query = query.lean();
     }
     const course = await query;
-    console.log('[checkCourseAccess] course found:', !!course, course ? { _id: course._id, price: course.price } : null);
     if (!course) return res.status(404).json({ message: "Course not found" });
 
-    // Free course -> allow
-    if (!course.price || Number(course.price) === 0 || course.isFree) {
-      console.log('[checkCourseAccess] Course is free, allowing access');
+    // Assigned lecturer owns their own course; other lecturers are checked like students
+    if (
+      role === "lecturer" &&
+      course.instructor?.userId &&
+      String(course.instructor.userId) === String(userId)
+    ) {
       return next();
     }
 
-    const Enrollment = getEnrollment();
-    console.log('[checkCourseAccess] Getting enrollment for student:', userId, 'course:', courseId);
-    const enrollment = await findCourseEnrollmentByContentId({
-      EnrollmentModel: Enrollment,
-      courseId,
-      studentId: userId,
-    });
-    console.log('[checkCourseAccess] enrollment:', !!enrollment, enrollment ? { _id: enrollment._id, paymentId: enrollment.paymentId, paymentReference: enrollment.paymentReference, paymentStatus: enrollment.paymentStatus } : null);
-    if (!enrollment) return res.status(403).json({ message: "Not enrolled in this course", requiresPayment: true });
-
-    // Expiration Check
-    const expiryDate = enrollment.accessExpiresAt || enrollment.validUntil;
-    if (expiryDate && new Date() > new Date(expiryDate)) {
-      console.log('[checkCourseAccess] Access expired:', expiryDate);
-      await Enrollment.findByIdAndUpdate(enrollment._id, {
-        accessStatus: "expired",
-        paymentStatus: "expired"
-      }).catch(err => console.error("Course expiry update failed:", err));
-
-      return res.status(403).json({
-        message: "Your course access has expired (7 months period). Please renew to continue.",
-        requiresPayment: true,
-        expired: true,
-        expiryDate
+    const result = await verifyPaidCourseEnrollmentForUser({ userId, courseId, course });
+    if (!result.allowed) {
+      return res.status(result.status || 403).json({
+        message: result.message,
+        ...(result.requiresPayment ? { requiresPayment: true } : {}),
+        ...(result.expired ? { expired: true, expiryDate: result.expiryDate } : {}),
       });
     }
 
-    // If enrollment has a linked paymentId, ensure it's verified
-    if (enrollment.paymentId) {
-      console.log('[checkCourseAccess] Checking payment verification for paymentId:', enrollment.paymentId);
-      const ok = await isPaymentVerified(enrollment.paymentId, {
-        studentId: userId,
-        productType: "course",
-        productId: courseId,
-      });
-      console.log('[checkCourseAccess] Payment verified:', ok);
-      if (!ok) return res.status(403).json({ message: "Payment not verified for this enrollment" });
-      return next();
-    }
-
-    // Fall back: if enrollment.paymentStatus indicates paid, still require a verification check via paymentReference
-    if (enrollment.paymentReference) {
-      console.log('[checkCourseAccess] Checking payment by reference:', enrollment.paymentReference);
-      const Payment = getPayment();
-      try {
-        const q = Payment.findOne ? Payment.findOne({ paymentId: enrollment.paymentReference }) : null;
-        const p = q ? (typeof q.lean === 'function' ? await q.lean() : await q) : null;
-        if (paymentMatchesOrder(p, {
-          studentId: userId,
-          productType: "course",
-          productId: courseId,
-        })) {
-          console.log('[checkCourseAccess] Payment verified via reference, allowing access');
-          return next();
-        }
-      } catch (e) {
-        console.error('Payment lookup error in access check fallback:', e && e.message ? e.message : e);
-      }
-    }
-
-    return res.status(403).json({ message: "Payment verification required for course access" });
+    req.courseEnrollment = result.enrollment;
+    return next();
   } catch (err) {
     console.error("checkCourseAccess error:", err);
-    return res.status(500).json({ message: "Access check failed", error: err.message, stack: err.stack ? err.stack.split('\n').slice(0,5) : undefined });
+    return res.status(500).json({ message: "Access check failed" });
   }
 };
 
@@ -199,7 +220,7 @@ const resolveAssessmentForAccess = async (req) => {
     if (subject) {
       const normalizedSubject = String(subject || "").trim();
       if (normalizedSubject) {
-        const esc = (s) => String(s).replace(/[.*+?^${}()|[\\]\\]/g, "\\\\$&");
+        const esc = (s) => String(s).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
         const queryObj = {
           type: "global",
           visibility: true,
@@ -344,11 +365,7 @@ const checkAssessmentAccess = async (req, res, next) => {
 
     // Free assessments do not have a Payment record. Paid assessments must
     // have reached this middleware through a verified payment completion.
-    if (
-      assessment &&
-      isFreeAssessment(assessment) &&
-      !isGlobalAssessment(assessment)
-    ) return next();
+    if (assessment && isFreeAssessment(assessment)) return next();
 
     // Additionally ensure the assessment itself is published/active
     try {
@@ -372,4 +389,6 @@ const checkAssessmentAccess = async (req, res, next) => {
 module.exports = {
   checkCourseAccess,
   checkAssessmentAccess,
+  verifyPaidCourseEnrollmentForUser,
+  isCourseFree,
 };

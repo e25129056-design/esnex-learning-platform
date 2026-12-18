@@ -12,6 +12,11 @@ const answerSchema = new mongoose.Schema({
       "short-answer",
       "essay",
       "objective",
+      "theory",
+      "practical",
+      "oral",
+      "comprehension",
+      "summary",
     ],
   },
 
@@ -29,9 +34,15 @@ const answerSchema = new mongoose.Schema({
   totalMarks: { type: Number, required: true },
   isCorrect: { type: Boolean, default: false },
 
-  // Feedback
+  // Feedback & marking tracking
   explanation: String,
   aiMarked: { type: Boolean, default: false },
+  markingStatus: {
+    type: String,
+    enum: ["pending", "marked", "failed", "unavailable", null],
+    default: null,
+  },
+  markingError: String,
   aiFeedback: String,
   aiReport: mongoose.Schema.Types.Mixed,
   adminReview: String,
@@ -129,7 +140,13 @@ const assessmentAttemptSchema = new mongoose.Schema(
     lastAutoSave: { type: Date },
     autoSaveCount: { type: Number, default: 0 },
 
-    // AI Marking Summary
+    // AI Marking Summary & Status
+    markingStatus: {
+      type: String,
+      enum: ["pending", "marked", "failed", "unavailable", null],
+      default: null,
+    },
+    markingError: String,
     aiReport: mongoose.Schema.Types.Mixed,
     topicAnalysis: [
       {
@@ -195,13 +212,16 @@ assessmentAttemptSchema.pre("save", function () {
     if (this.answers && this.answers.length > 0) {
       // Calculate obtained marks
       this.obtainedMarks = this.answers.reduce(
-        (sum, answer) => sum + (answer.marks || 0),
+        (sum, answer) => sum + (Number(answer.marks) || 0),
         0,
       );
 
-      // Calculate percentage
+      // Calculate percentage safely clamped to [0, 100]
       if (this.totalMarks > 0) {
-        this.percentage = (this.obtainedMarks / this.totalMarks) * 100;
+        const rawPct = (this.obtainedMarks / this.totalMarks) * 100;
+        this.percentage = Math.max(0, Math.min(100, Number(rawPct.toFixed(2))));
+      } else {
+        this.percentage = 0;
       }
 
       // Calculate time taken if submitted
@@ -215,15 +235,32 @@ assessmentAttemptSchema.pre("save", function () {
   return;
 });
 
+function calculateGradeFromPercentage(pct) {
+  const numericPct = Number(pct) || 0;
+  if (numericPct >= 90) return "A+";
+  if (numericPct >= 80) return "A";
+  if (numericPct >= 70) return "B+";
+  if (numericPct >= 60) return "B";
+  if (numericPct >= 50) return "C";
+  return "F";
+}
+
+function getGradeBandDescription(pct) {
+  const grade = calculateGradeFromPercentage(pct);
+  const bands = {
+    "A+": "Distinction (A+)",
+    A: "Excellent (A)",
+    "B+": "Very Good (B+)",
+    B: "Good (B)",
+    C: "Credit / Pass (C)",
+    F: "Fail (F)",
+  };
+  return { grade, band: bands[grade] || grade };
+}
+
 // Method to calculate grade based on percentage
 assessmentAttemptSchema.methods.calculateGrade = function () {
-  if (this.percentage >= 90) this.grade = "A+";
-  else if (this.percentage >= 80) this.grade = "A";
-  else if (this.percentage >= 70) this.grade = "B+";
-  else if (this.percentage >= 60) this.grade = "B";
-  else if (this.percentage >= 50) this.grade = "C";
-  else this.grade = "F";
-
+  this.grade = calculateGradeFromPercentage(this.percentage);
   return this.grade;
 };
 
@@ -244,6 +281,9 @@ const AssessmentAttempt = mongoose.model(
   "AssessmentAttempt",
   assessmentAttemptSchema,
 );
+
+AssessmentAttempt.calculateGradeFromPercentage = calculateGradeFromPercentage;
+AssessmentAttempt.getGradeBandDescription = getGradeBandDescription;
 
 module.exports = AssessmentAttempt;
 

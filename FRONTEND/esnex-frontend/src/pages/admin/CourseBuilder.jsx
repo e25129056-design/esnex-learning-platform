@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import toast from "react-hot-toast";
 import API from "../../api/axios";
 import QuizCreator from "./QuizCreator";
 import ImageInput from "../../components/ImageInput";
@@ -161,17 +162,23 @@ export default function CourseBuilder({ course, onSave, onCancel }) {
     updateField("sections", formData.sections.filter((_, i) => i !== sectionIndex));
   };
 
-  const addLesson = (sectionIndex) => {
+  const addLesson = (sectionIndex, initialMediaType = "video") => {
     const sections = [...formData.sections];
     const lessons = [...(sections[sectionIndex].lessons || [])];
+    const isNotes = initialMediaType === "notes";
     lessons.push({
       _id: `temp-lesson-${Date.now()}`,
-      title: "New Slide",
+      title: isNotes ? "New Lecture Notes" : "New Slide",
       videoUrl: "",
       imageUrl: "",
-      mediaType: "video",
-      sourceType: "YouTube",
-      duration: "00:00",
+      mediaType: initialMediaType,
+      sourceType: isNotes ? "None" : "YouTube",
+      description: "",
+      notes: "",
+      lectureNotesUrl: "",
+      lectureNotesTitle: "",
+      attachments: [],
+      duration: isNotes ? "Reading" : "00:00",
       freePreview: false,
       isPublished: true,
       order: lessons.length + 1,
@@ -184,6 +191,41 @@ export default function CourseBuilder({ course, onSave, onCancel }) {
     const sections = [...formData.sections];
     const lessons = [...sections[sectionIndex].lessons];
     lessons[lessonIndex] = { ...lessons[lessonIndex], [field]: value };
+    sections[sectionIndex].lessons = lessons;
+    updateField("sections", sections);
+  };
+
+  const addLessonAttachment = (sectionIndex, lessonIndex) => {
+    const sections = [...formData.sections];
+    const lessons = [...sections[sectionIndex].lessons];
+    const existing = Array.isArray(lessons[lessonIndex].attachments)
+      ? lessons[lessonIndex].attachments
+      : [];
+    lessons[lessonIndex] = {
+      ...lessons[lessonIndex],
+      attachments: [...existing, { title: "", url: "" }],
+    };
+    sections[sectionIndex].lessons = lessons;
+    updateField("sections", sections);
+  };
+
+  const updateLessonAttachment = (sectionIndex, lessonIndex, attIndex, field, value) => {
+    const sections = [...formData.sections];
+    const lessons = [...sections[sectionIndex].lessons];
+    const attachments = [...(lessons[lessonIndex].attachments || [])];
+    attachments[attIndex] = { ...attachments[attIndex], [field]: value };
+    lessons[lessonIndex] = { ...lessons[lessonIndex], attachments };
+    sections[sectionIndex].lessons = lessons;
+    updateField("sections", sections);
+  };
+
+  const removeLessonAttachment = (sectionIndex, lessonIndex, attIndex) => {
+    const sections = [...formData.sections];
+    const lessons = [...sections[sectionIndex].lessons];
+    lessons[lessonIndex] = {
+      ...lessons[lessonIndex],
+      attachments: (lessons[lessonIndex].attachments || []).filter((_, i) => i !== attIndex),
+    };
     sections[sectionIndex].lessons = lessons;
     updateField("sections", sections);
   };
@@ -302,7 +344,7 @@ export default function CourseBuilder({ course, onSave, onCancel }) {
       await onSave(finalData, payload);
     } catch (err) {
       console.error("Save error:", err);
-      alert("Failed to save course. Check console for details.");
+      toast.error(err.response?.data?.message || "Failed to save course.");
     } finally {
       setIsSaving(false);
     }
@@ -438,13 +480,17 @@ export default function CourseBuilder({ course, onSave, onCancel }) {
               </div>
             </div>
             {formData.instructor?.name && (
-              <div className="p-8 bg-foundation border border-border rounded-3xl flex items-center gap-8">
-                <div className="w-24 h-24 rounded-2xl border-4 border-surface overflow-hidden shadow-xl">
-                  <img src={formData.instructor.avatar || "https://ui-avatars.com/api/?name=" + formData.instructor.name} className="w-full h-full object-cover" alt="" />
+              <div className="p-6 bg-[#F4F7FB] dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-2xl flex items-center gap-6">
+                <div className="w-20 h-20 rounded-2xl border-2 border-white dark:border-slate-700 overflow-hidden shadow-sm bg-[#082B59] text-white flex items-center justify-center font-extrabold text-2xl shrink-0">
+                  {formData.instructor.avatar ? (
+                    <img src={formData.instructor.avatar} className="w-full h-full object-cover" alt={formData.instructor.name} />
+                  ) : (
+                    formData.instructor.name.charAt(0).toUpperCase()
+                  )}
                 </div>
                 <div className="flex-1">
-                  <h4 className="text-lg font-black italic uppercase text-text-primary tracking-tightest">{formData.instructor.name}</h4>
-                  <p className="text-xs text-text-muted mt-2 leading-relaxed italic">{formData.instructor.bio || "No bio available for this instructor."}</p>
+                  <h4 className="text-lg font-bold text-[#082B59] dark:text-white">{formData.instructor.name}</h4>
+                  <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">{formData.instructor.bio || "No bio available for this instructor."}</p>
                 </div>
               </div>
             )}
@@ -472,56 +518,85 @@ export default function CourseBuilder({ course, onSave, onCancel }) {
                       <div className="w-10 h-10 rounded-xl bg-primary text-white flex items-center justify-center font-black text-sm italic shadow-lg shadow-primary/20">{sIdx + 1}</div>
                       <input value={section.title} onChange={(e) => updateSection(sIdx, "title", e.target.value)} placeholder="Section Title" className="bg-transparent border-none focus:ring-0 font-black italic uppercase tracking-tightest text-xl text-text-primary p-0 w-full" />
                     </div>
-                    <div className="flex items-center gap-2 opacity-0 group-section:hover:opacity-100 transition-all">
-                      <button onClick={() => moveSection(sIdx, "up")} disabled={sIdx === 0} className="w-8 h-8 rounded-lg bg-surface border border-border flex items-center justify-center text-text-muted hover:text-primary disabled:opacity-30">↑</button>
-                      <button onClick={() => moveSection(sIdx, "down")} disabled={sIdx === formData.sections.length - 1} className="w-8 h-8 rounded-lg bg-surface border border-border flex items-center justify-center text-text-muted hover:text-primary disabled:opacity-30">↓</button>
-                      <button onClick={() => removeSection(sIdx)} className="w-8 h-8 rounded-lg bg-error/5 text-error flex items-center justify-center hover:bg-error hover:text-white transition-all">✕</button>
+                    <div className="flex items-center gap-2 opacity-80 group-hover/section:opacity-100 transition-all">
+                      <button type="button" onClick={() => moveSection(sIdx, "up")} disabled={sIdx === 0} className="w-8 h-8 rounded-lg bg-surface border border-border flex items-center justify-center text-text-muted hover:text-primary disabled:opacity-30">↑</button>
+                      <button type="button" onClick={() => moveSection(sIdx, "down")} disabled={sIdx === formData.sections.length - 1} className="w-8 h-8 rounded-lg bg-surface border border-border flex items-center justify-center text-text-muted hover:text-primary disabled:opacity-30">↓</button>
+                      <button type="button" onClick={() => removeSection(sIdx)} className="w-8 h-8 rounded-lg bg-error/5 text-error flex items-center justify-center hover:bg-error hover:text-white transition-all">✕</button>
                     </div>
                   </div>
                   
                   <div className="space-y-2">
-                    <label className="text-[10px] font-black text-text-muted uppercase tracking-widest ml-1">Section Intent / Description</label>
+                    <label className="text-[10px] font-black text-text-muted uppercase tracking-widest ml-1">Section Description</label>
                     <textarea value={section.description} onChange={(e) => updateSection(sIdx, "description", e.target.value)} rows={2} className="w-full px-6 py-4 bg-surface border border-border rounded-xl focus:border-primary outline-none transition-all font-bold text-xs" />
                   </div>
 
                   <div className="space-y-6">
-                    <div className="flex items-center justify-between border-l-2 border-secondary pl-4">
-                      <h4 className="text-[10px] font-black uppercase tracking-widest text-secondary italic">Visual Slides / Units</h4>
-                      <button onClick={() => addLesson(sIdx)} className="text-[9px] font-black uppercase tracking-widest px-4 py-2 bg-secondary/10 text-secondary border border-secondary/20 rounded-lg hover:bg-secondary hover:text-white transition-all">+ Add Slide</button>
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 dark:border-slate-700 pb-3">
+                      <h4 className="text-xs font-bold uppercase tracking-wider text-[#08B7B0]">Lessons &amp; Lecture Notes</h4>
+                      <div className="flex flex-wrap items-center gap-2">
+                        <button type="button" onClick={() => addLesson(sIdx, "notes")} className="text-xs font-bold px-4 py-2 bg-[#082B59]/10 text-[#082B59] dark:text-white border border-[#082B59]/20 rounded-lg hover:bg-[#082B59] hover:text-white transition-all">+ Add Reading Notes</button>
+                        <button type="button" onClick={() => addLesson(sIdx, "video")} className="text-xs font-bold px-4 py-2 bg-[#08B7B0]/10 text-[#067D78] dark:text-[#08B7B0] border border-[#08B7B0]/20 rounded-lg hover:bg-[#08B7B0] hover:text-white transition-all">+ Add Lesson</button>
+                      </div>
                     </div>
                     
                     <div className="grid gap-6">
-                      {section.lessons?.map((lesson, lIdx) => (
+                      {section.lessons?.map((lesson, lIdx) => {
+                        const notesUrl = String(lesson.lectureNotesUrl || "").trim();
+                        const linkHint = !notesUrl
+                          ? ""
+                          : /docs\.google\.com\/(document|presentation|spreadsheets)\//i.test(notesUrl)
+                            ? "Google Docs link detected — students get an in-page reader, PDF download & print."
+                            : /drive\.google\.com\//i.test(notesUrl)
+                              ? "Google Drive link detected — students get an in-page viewer & download."
+                              : /\.pdf(\?.*)?$/i.test(notesUrl)
+                                ? "PDF link detected — students can read in-page, download & print."
+                                : "External document link — opens cleanly in Lecture Notes reader.";
+
+                        return (
                         <div key={lesson._id || lIdx} className="p-8 bg-surface border border-border rounded-3xl space-y-6 hover:border-secondary/40 transition-all group/lesson relative">
                           <div className="flex items-center justify-between">
                             <div className="flex items-center gap-4 flex-1">
-                               <span className="text-[10px] font-black text-text-muted italic">Slide {lIdx + 1}</span>
-                               <input value={lesson.title} onChange={(e) => updateLesson(sIdx, lIdx, "title", e.target.value)} className="bg-transparent border-none focus:ring-0 font-bold text-sm text-text-primary p-0 w-full" placeholder="Slide Title" />
+                               <span className="text-[10px] font-black text-text-muted uppercase">
+                                 {lesson.mediaType === "notes" ? `Notes ${lIdx + 1}` : `Slide ${lIdx + 1}`}
+                               </span>
+                               <input value={lesson.title} onChange={(e) => updateLesson(sIdx, lIdx, "title", e.target.value)} className="bg-transparent border-none focus:ring-0 font-bold text-sm text-text-primary p-0 w-full" placeholder="Lesson Title" />
                             </div>
-                            <div className="flex items-center gap-2 opacity-0 group-lesson:hover:opacity-100 transition-opacity">
-                               <button onClick={() => moveLesson(sIdx, lIdx, "up")} disabled={lIdx === 0} className="text-text-muted hover:text-secondary disabled:opacity-30">↑</button>
-                               <button onClick={() => moveLesson(sIdx, lIdx, "down")} disabled={lIdx === section.lessons.length - 1} className="text-text-muted hover:text-secondary disabled:opacity-30">↓</button>
-                               <button onClick={() => removeLesson(sIdx, lIdx)} className="text-error">✕</button>
+                            <div className="flex items-center gap-2 opacity-80 group-hover/lesson:opacity-100 transition-opacity">
+                               <button type="button" onClick={() => moveLesson(sIdx, lIdx, "up")} disabled={lIdx === 0} className="text-text-muted hover:text-secondary disabled:opacity-30">↑</button>
+                               <button type="button" onClick={() => moveLesson(sIdx, lIdx, "down")} disabled={lIdx === section.lessons.length - 1} className="text-text-muted hover:text-secondary disabled:opacity-30">↓</button>
+                               <button type="button" onClick={() => removeLesson(sIdx, lIdx)} className="text-error">✕</button>
                             </div>
                           </div>
 
                           <div className="grid md:grid-cols-2 gap-8">
                              <div className="space-y-4">
                                 <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Media Format</label>
-                                <div className="flex gap-4">
+                                <div className="flex gap-2.5">
                                    <button 
                                       type="button"
                                       onClick={() => updateLesson(sIdx, lIdx, "mediaType", "image")}
                                       className={`flex-1 py-3 rounded-xl border text-[10px] font-black uppercase tracking-widest transition-all ${lesson.mediaType === "image" ? "bg-secondary text-white border-secondary shadow-lg shadow-secondary/20" : "bg-foundation border-border text-text-muted hover:border-secondary/40"}`}
                                    >
-                                      ○ Image
+                                      Image
                                    </button>
                                    <button 
                                       type="button"
                                       onClick={() => updateLesson(sIdx, lIdx, "mediaType", "video")}
                                       className={`flex-1 py-3 rounded-xl border text-[10px] font-black uppercase tracking-widest transition-all ${lesson.mediaType === "video" || !lesson.mediaType ? "bg-secondary text-white border-secondary shadow-lg shadow-secondary/20" : "bg-foundation border-border text-text-muted hover:border-secondary/40"}`}
                                    >
-                                      ○ Video
+                                      Video
+                                   </button>
+                                   <button 
+                                      type="button"
+                                      onClick={() => {
+                                        updateLesson(sIdx, lIdx, "mediaType", "notes");
+                                        if (!lesson.duration || lesson.duration === "00:00") {
+                                          updateLesson(sIdx, lIdx, "duration", "Reading");
+                                        }
+                                      }}
+                                      className={`flex-1 py-3 rounded-xl border text-[10px] font-black uppercase tracking-widest transition-all ${lesson.mediaType === "notes" ? "bg-[#082B59] text-white border-[#082B59] shadow-lg shadow-[#082B59]/20" : "bg-foundation border-border text-text-muted hover:border-[#082B59]/40"}`}
+                                   >
+                                      Lecture Notes
                                    </button>
                                 </div>
                              </div>
@@ -535,6 +610,27 @@ export default function CourseBuilder({ course, onSave, onCancel }) {
                                       onFileChange={(file) => setLessonFiles(prev => ({ ...prev, [`${sIdx}-${lIdx}-image`]: file }))}
                                       placeholder="Image URL (Cloudinary, etc.)"
                                    />
+                                ) : lesson.mediaType === "notes" ? (
+                                   <div className="grid grid-cols-2 gap-4">
+                                      <div className="space-y-2">
+                                         <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Reading Time</label>
+                                         <input
+                                            value={lesson.duration || ""}
+                                            onChange={(e) => updateLesson(sIdx, lIdx, "duration", e.target.value)}
+                                            placeholder="e.g. 10 min read"
+                                            className="w-full px-4 py-3 bg-foundation border border-border rounded-xl font-bold text-xs"
+                                         />
+                                      </div>
+                                      <div className="space-y-2">
+                                         <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Short Summary</label>
+                                         <input
+                                            value={lesson.description || ""}
+                                            onChange={(e) => updateLesson(sIdx, lIdx, "description", e.target.value)}
+                                            placeholder="Brief overview for students"
+                                            className="w-full px-4 py-3 bg-foundation border border-border rounded-xl font-bold text-xs"
+                                         />
+                                      </div>
+                                   </div>
                                 ) : (
                                    <>
                                       <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Upload Video File</label>
@@ -564,7 +660,7 @@ export default function CourseBuilder({ course, onSave, onCancel }) {
                              </div>
                           </div>
 
-                          {lesson.mediaType === "video" && (
+                          {(lesson.mediaType === "video" || !lesson.mediaType) && (
                              <div className="grid md:grid-cols-3 gap-6">
                                 <div className="space-y-2">
                                    <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Video Platform</label>
@@ -579,6 +675,94 @@ export default function CourseBuilder({ course, onSave, onCancel }) {
                              </div>
                           )}
 
+                          {/* Lecture Notes & Google Docs / PDF Links (Available on EVERY lesson + reading-only lessons) */}
+                          <div className="p-5 rounded-2xl bg-foundation/70 border border-border space-y-4">
+                             <div className="flex flex-wrap items-center justify-between gap-2">
+                                <div>
+                                   <h5 className="text-[11px] font-extrabold uppercase tracking-wider text-[#082B59] dark:text-white">
+                                      Lecture Notes &amp; Reading Links (Google Docs / PDF)
+                                   </h5>
+                                   <p className="text-[11px] text-text-muted mt-0.5">
+                                      Attach a Google Docs link, PDF URL, or written notes for students to read, download, and print.
+                                   </p>
+                                </div>
+                                <button
+                                   type="button"
+                                   onClick={() => addLessonAttachment(sIdx, lIdx)}
+                                   className="text-[10px] font-bold px-3 py-1.5 rounded-lg border border-[#08B7B0]/30 text-[#067D78] dark:text-[#08B7B0] hover:bg-[#08B7B0] hover:text-white transition-colors"
+                                >
+                                   + Add Extra Note Link
+                                </button>
+                             </div>
+
+                             <div className="grid md:grid-cols-3 gap-4">
+                                <div className="space-y-1.5">
+                                   <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Notes Title (Optional)</label>
+                                   <input
+                                      value={lesson.lectureNotesTitle || ""}
+                                      onChange={(e) => updateLesson(sIdx, lIdx, "lectureNotesTitle", e.target.value)}
+                                      placeholder="e.g. Topic Lecture Notes (PDF)"
+                                      className="w-full px-4 py-2.5 bg-surface border border-border rounded-xl font-semibold text-xs"
+                                   />
+                                </div>
+                                <div className="md:col-span-2 space-y-1.5">
+                                   <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Google Docs or PDF URL</label>
+                                   <input
+                                      value={lesson.lectureNotesUrl || ""}
+                                      onChange={(e) => updateLesson(sIdx, lIdx, "lectureNotesUrl", e.target.value)}
+                                      placeholder="https://docs.google.com/document/d/... or https://.../notes.pdf"
+                                      className="w-full px-4 py-2.5 bg-surface border border-border rounded-xl font-medium text-xs"
+                                   />
+                                   {linkHint && (
+                                      <p className="text-[11px] font-medium text-[#067D78] dark:text-[#08B7B0] ml-1">{linkHint}</p>
+                                   )}
+                                </div>
+                             </div>
+
+                             <div className="space-y-1.5">
+                                <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">
+                                   Written Lecture Notes / Key Points {lesson.mediaType === "notes" ? "" : "(Optional)"}
+                                </label>
+                                <textarea
+                                   value={lesson.notes || ""}
+                                   onChange={(e) => updateLesson(sIdx, lIdx, "notes", e.target.value)}
+                                   rows={lesson.mediaType === "notes" ? 5 : 3}
+                                   placeholder="Paste or type formatted study notes, definitions, formulas, or reading key points..."
+                                   className="w-full px-4 py-3 bg-surface border border-border rounded-xl font-medium text-xs leading-relaxed"
+                                />
+                             </div>
+
+                             {Array.isArray(lesson.attachments) && lesson.attachments.length > 0 && (
+                                <div className="space-y-2.5 pt-2 border-t border-border/70">
+                                   <p className="text-[9px] font-black text-text-muted uppercase tracking-widest">Additional Note Links &amp; Handouts</p>
+                                   {lesson.attachments.map((att, aIdx) => (
+                                      <div key={aIdx} className="grid sm:grid-cols-12 gap-2.5 items-center">
+                                         <input
+                                            value={att.title || ""}
+                                            onChange={(e) => updateLessonAttachment(sIdx, lIdx, aIdx, "title", e.target.value)}
+                                            placeholder="Handout title"
+                                            className="sm:col-span-4 px-3.5 py-2 bg-surface border border-border rounded-xl text-xs font-semibold"
+                                         />
+                                         <input
+                                            value={att.url || ""}
+                                            onChange={(e) => updateLessonAttachment(sIdx, lIdx, aIdx, "url", e.target.value)}
+                                            placeholder="https://docs.google.com/... or PDF URL"
+                                            className="sm:col-span-7 px-3.5 py-2 bg-surface border border-border rounded-xl text-xs font-medium"
+                                         />
+                                         <button
+                                            type="button"
+                                            onClick={() => removeLessonAttachment(sIdx, lIdx, aIdx)}
+                                            className="sm:col-span-1 py-2 rounded-xl border border-border text-error hover:bg-error/10 text-xs font-bold transition-colors"
+                                            aria-label="Remove note link"
+                                         >
+                                            ✕
+                                         </button>
+                                      </div>
+                                   ))}
+                                </div>
+                             )}
+                          </div>
+
                           <div className="flex items-center gap-8">
                              <div className="flex items-center gap-3">
                                 <input type="checkbox" id={`free-${sIdx}-${lIdx}`} checked={lesson.freePreview} onChange={(e) => updateLesson(sIdx, lIdx, "freePreview", e.target.checked)} className="w-4 h-4 rounded border-border" />
@@ -590,19 +774,24 @@ export default function CourseBuilder({ course, onSave, onCancel }) {
                              </div>
                           </div>
                         </div>
-                      ))}
+                        );
+                      })}
                     </div>
                   </div>
 
                   <div className="space-y-6">
-                    <div className="flex items-center justify-between border-l-2 border-primary pl-4">
-                      <h4 className="text-[10px] font-black uppercase tracking-widest text-primary italic">Assessment Nodes (Quizzes)</h4>
+                    <div className="flex items-center justify-between border-b border-slate-200 dark:border-slate-700 pb-3">
+                      <h4 className="text-xs font-bold uppercase tracking-wider text-[#082B59] dark:text-white">Section Quizzes</h4>
                       <button 
+                        type="button"
                         onClick={() => {
-                          if (!formData._id) return alert("Please save the course as a draft first to enable quiz association.");
+                          if (!formData._id) {
+                            toast.error("Please save the course as a draft first before adding a section quiz.");
+                            return;
+                          }
                           setActiveQuizEditor({ sectionIndex: sIdx });
                         }} 
-                        className="text-[9px] font-black uppercase tracking-widest px-4 py-2 bg-primary/10 text-primary border border-primary/20 rounded-lg hover:bg-primary hover:text-white transition-all"
+                        className="text-xs font-bold px-4 py-2 bg-[#082B59]/10 text-[#082B59] dark:text-white border border-[#082B59]/20 rounded-lg hover:bg-[#082B59] hover:text-white transition-all"
                       >
                         + Add Quiz
                       </button>
@@ -610,17 +799,17 @@ export default function CourseBuilder({ course, onSave, onCancel }) {
                     
                     <div className="grid gap-6">
                       {section.quizzes?.map((quiz, qIdx) => (
-                        <div key={quiz._id || qIdx} className="p-8 bg-surface border border-border rounded-3xl flex items-center justify-between hover:border-primary/40 transition-all group/quiz">
-                           <div className="flex items-center gap-6">
+                        <div key={quiz._id || qIdx} className="p-6 bg-surface border border-border rounded-2xl flex items-center justify-between hover:border-primary/40 transition-all group/quiz">
+                           <div className="flex items-center gap-4">
                               <div className="w-10 h-10 rounded-xl bg-primary/5 text-primary flex items-center justify-center text-xl">📝</div>
                               <div>
-                                 <h5 className="text-sm font-black italic uppercase text-text-primary tracking-tightest">{quiz.title}</h5>
-                                 <p className="text-[10px] font-black text-text-muted uppercase tracking-widest mt-1 italic">{quiz.questions?.length || 0} Questions • {quiz.duration} Mins</p>
+                                 <h5 className="text-sm font-bold text-text-primary">{quiz.title}</h5>
+                                 <p className="text-xs text-text-muted mt-0.5 tabular-nums">{quiz.questions?.length || 0} Questions • {quiz.duration} Mins</p>
                               </div>
                            </div>
-                           <div className="flex items-center gap-3 opacity-0 group-quiz:hover:opacity-100 transition-opacity">
-                              <button onClick={() => setActiveQuizEditor({ sectionIndex: sIdx, quizIndex: qIdx, quizData: quiz })} className="text-[9px] font-black uppercase tracking-widest px-3 py-1 border border-border rounded-lg hover:border-primary hover:text-primary transition-all">Edit</button>
-                              <button onClick={() => removeQuiz(sIdx, qIdx)} className="text-[9px] font-black uppercase tracking-widest px-3 py-1 border border-border rounded-lg hover:border-error hover:text-error transition-all">Remove</button>
+                           <div className="flex items-center gap-2 opacity-80 group-hover/quiz:opacity-100 transition-opacity">
+                              <button type="button" onClick={() => setActiveQuizEditor({ sectionIndex: sIdx, quizIndex: qIdx, quizData: quiz })} className="text-xs font-bold px-3 py-1.5 border border-border rounded-lg hover:border-primary hover:text-primary transition-all">Edit</button>
+                              <button type="button" onClick={() => removeQuiz(sIdx, qIdx)} className="text-xs font-bold px-3 py-1.5 border border-border rounded-lg hover:border-error hover:text-error transition-all">Remove</button>
                            </div>
                         </div>
                       ))}
@@ -755,37 +944,38 @@ export default function CourseBuilder({ course, onSave, onCancel }) {
     <div className="fixed inset-0 z-[100] flex items-center justify-center bg-foundation/90 backdrop-blur-3xl p-4 md:p-8">
       <div className="w-full max-w-6xl h-full max-h-[90vh] bg-surface border border-border rounded-[48px] shadow-[0_0_100px_rgba(0,0,0,0.4)] flex flex-col overflow-hidden">
         {/* Header */}
-        <div className="p-10 border-b border-border flex flex-col md:flex-row md:items-center justify-between gap-8 bg-foundation/30">
+        <div className="p-6 sm:p-8 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between gap-6 bg-[#F4F7FB] dark:bg-slate-800/50">
           <div>
-            <h2 className="text-2xl font-black italic uppercase text-text-primary tracking-tightest">Course Assembly Terminal</h2>
-            <p className="text-[10px] font-black text-text-muted uppercase tracking-[0.2em] mt-2 italic">Module ID: {formData._id || "New Node"}</p>
+            <h2 className="text-xl sm:text-2xl font-extrabold text-[#082B59] dark:text-white">Course Builder</h2>
+            <p className="text-xs text-slate-500 mt-1">Course ID: {formData._id || "New Draft"}</p>
           </div>
-          <button onClick={onCancel} className="w-12 h-12 rounded-2xl bg-surface border border-border flex items-center justify-center text-text-muted hover:text-error transition-all">✕</button>
+          <button type="button" onClick={onCancel} className="w-10 h-10 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex items-center justify-center text-slate-500 hover:text-rose-600 transition-all">✕</button>
         </div>
 
         <div className="flex flex-1 overflow-hidden">
           {/* Stepper Sidebar */}
-          <div className="w-24 md:w-72 border-r border-border bg-foundation/10 overflow-y-auto hidden md:block">
-            <div className="p-8 space-y-4">
+          <div className="w-24 md:w-64 border-r border-slate-200 dark:border-slate-800 bg-[#F4F7FB]/50 dark:bg-slate-900/50 overflow-y-auto hidden md:block">
+            <div className="p-6 space-y-2">
               {STEPS.map((step) => (
                 <button
+                  type="button"
                   key={step.id}
                   onClick={() => setActiveStep(step.id)}
-                  className={`w-full flex items-center gap-5 p-5 rounded-2xl transition-all group ${activeStep === step.id ? 'bg-primary text-white shadow-xl shadow-primary/20' : 'text-text-muted hover:bg-foundation'}`}
+                  className={`w-full flex items-center gap-3.5 px-4 py-3 rounded-xl transition-all text-left ${activeStep === step.id ? 'bg-[#082B59] text-white shadow-sm' : 'text-slate-600 dark:text-slate-400 hover:bg-white dark:hover:bg-slate-800'}`}
                 >
-                  <span className="text-xl">{step.icon}</span>
-                  <span className={`text-[10px] font-black uppercase tracking-widest text-left ${activeStep === step.id ? 'text-white' : 'text-text-muted group-hover:text-text-primary'}`}>{step.label}</span>
+                  <span className="text-lg">{step.icon}</span>
+                  <span className="text-xs font-bold">{step.label}</span>
                 </button>
               ))}
             </div>
           </div>
 
           {/* Step Content */}
-          <div className="flex-1 overflow-y-auto p-10 md:p-16 custom-scrollbar">
+          <div className="flex-1 overflow-y-auto p-6 sm:p-10 custom-scrollbar">
             <div className="max-w-4xl mx-auto">
-              <div className="mb-12">
-                <h3 className="text-[10px] font-black uppercase tracking-[0.4em] text-primary italic border-l-2 border-primary pl-4">{STEPS.find(s => s.id === activeStep)?.label}</h3>
-                <p className="text-sm font-black text-text-muted mt-2 italic">Configure {STEPS.find(s => s.id === activeStep)?.label.toLowerCase()} for the curriculum node.</p>
+              <div className="mb-8 border-b border-slate-100 dark:border-slate-800 pb-4">
+                <h3 className="text-base font-extrabold text-[#082B59] dark:text-white">{STEPS.find(s => s.id === activeStep)?.label}</h3>
+                <p className="text-xs text-slate-500 mt-1">Configure {STEPS.find(s => s.id === activeStep)?.label.toLowerCase()} for this course.</p>
               </div>
               
               {renderStepContent()}

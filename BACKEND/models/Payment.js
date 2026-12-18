@@ -66,14 +66,14 @@ const paymentSchema = new mongoose.Schema(
     transactionId: {
       type: String,
       trim: true,
-      default: "",
+      default: undefined,
       sparse: true,
       index: true,
     },
     gatewayReference: {
       type: String,
       trim: true,
-      default: "",
+      default: undefined,
       sparse: true,
       index: true,
     },
@@ -150,6 +150,10 @@ const paymentSchema = new mongoose.Schema(
       index: true,
     },
     allowRepurchase: {
+      type: Boolean,
+      default: false,
+    },
+    completionProcessed: {
       type: Boolean,
       default: false,
     },

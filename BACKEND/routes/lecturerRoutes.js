@@ -1,7 +1,5 @@
 const express = require("express");
 const router = express.Router();
-const multer = require("multer");
-const path = require("path");
 const {
   createLecturer,
   getAllLecturers,
@@ -10,14 +8,21 @@ const {
   deleteLecturer,
 } = require("../controllers/lecturerController");
 const { protect, adminOnly } = require("../middleware/authMiddleware");
+const { createSecureUploadMiddleware } = require("../utils/uploadSecurity");
 
-const storage = multer.diskStorage({
-  destination: (req, file, cb) => cb(null, "uploads/"),
-  filename: (req, file, cb) => {
-    cb(null, `lecturer-${Date.now()}${path.extname(file.originalname)}`);
-  },
-});
-const upload = multer({ storage });
+const upload = {
+  single: (fieldName) =>
+    createSecureUploadMiddleware({
+      subDir: "",
+      categories: ["image"],
+      maxFileSize: 5 * 1024 * 1024,
+      maxFiles: 1,
+      mode: "single",
+      fieldName,
+      filenamePrefix: "lecturer",
+      errorMessage: "Only valid JPEG, PNG, GIF, or WebP lecturer photos are allowed.",
+    }),
+};
 
 router.route("/")
   .get(getAllLecturers)

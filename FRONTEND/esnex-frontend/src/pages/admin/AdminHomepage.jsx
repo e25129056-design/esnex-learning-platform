@@ -1,11 +1,12 @@
 import { useEffect, useState } from "react";
+import toast from "react-hot-toast";
 import API from "../../api/axios";
 import HeroCarousel from "../../components/HeroCarousel";
 import ImageInput from "../../components/ImageInput";
 import "../../styles/hero-carousel.css";
-import { useWindowSize, inputStyle, buttonStyle, sectionCardStyle, sectionHeadingStyle } from "./adminUtils";
+import { HERO_DEFAULT_IMAGE } from "../../utils/subjectAssets";
 
-const heroSampleImage = "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1400&q=80";
+const heroSampleImage = HERO_DEFAULT_IMAGE;
 
 const DEFAULT_HERO_SLIDE = {
   tagline: "Professional exam preparation",
@@ -110,6 +111,9 @@ const DEFAULT_HOMEPAGE = {
     badge: "ABOUT ESNex Learning",
     title: "Empowering Students. Transforming Education.",
     subtitle: "ESNex Learning is a modern online learning and assessment platform built to help students prepare for WAEC/WASSCE and other examinations.",
+    founderName: "Ebrima Sowe",
+    founderRole: "Founder & Director — ESNEX Learning",
+    founderImageUrl: "https://res.cloudinary.com/dl2uffxyl/image/upload/v1778113664/eboy_bkjhmd.png",
     primaryCtaText: "Explore Courses",
     primaryCtaLink: "/courses",
     secondaryCtaText: "Start Assessment",
@@ -141,14 +145,14 @@ const DEFAULT_HOMEPAGE = {
   contact: {
     heroTitle: "We Would Love To Hear From You",
     heroSubtitle: "Have questions or need help? Reach out to us anytime, and our team will respond with fast, friendly support.",
-    email: "support@esnex.com",
+    email: "esnexhelpdesk@gmail.com",
     phone: "+220 123 4567",
     whatsapp: "+220 123 4567",
     location: "Brikama, West Coast Region\nThe Gambia",
     supportHours: "Monday – Saturday\n8:00 AM – 8:00 PM",
     mapQuery: "Brikama, The Gambia",
     cards: [
-      { title: "Email Us", detail: "support@esnex.com\ninfo@esnex.com", icon: "✉️", action: "mailto:support@esnex.com" },
+      { title: "Email Us", detail: "esnexhelpdesk@gmail.com", icon: "✉️", action: "mailto:esnexhelpdesk@gmail.com" },
       { title: "Call Us", detail: "+220 123 4567\n+220 987 6543", icon: "📞", action: "tel:+2201234567" },
       { title: "WhatsApp", detail: "+220 123 4567", icon: "💬", action: "https://wa.me/2201234567" },
       { title: "Our Location", detail: "Brikama, West Coast Region\nThe Gambia", icon: "📍" },
@@ -173,7 +177,7 @@ const DEFAULT_HOMEPAGE = {
   },
   footer: {
     contactInfo: "Support Center",
-    email: "support@esnex.com",
+    email: "esnexhelpdesk@gmail.com",
     phone: "+232 76 123 456",
     address: "Freetown, Sierra Leone",
     social: {
@@ -192,7 +196,9 @@ const DEFAULT_HOMEPAGE = {
 export default function AdminHomepage() {
   const [homepageForm, setHomepageForm] = useState(DEFAULT_HOMEPAGE);
   const [heroImageFile, setHeroImageFile] = useState(null);
+  const [founderImageFile, setFounderImageFile] = useState(null);
   const [heroSlideImageFiles, setHeroSlideImageFiles] = useState({});
+  const [heroSlidePreviewUrls, setHeroSlidePreviewUrls] = useState({});
   const [courseImageFiles, setCourseImageFiles] = useState({});
   const [testimonialPhotoFiles, setTestimonialPhotoFiles] = useState({});
   const [studentStoryPhotoFiles, setStudentStoryPhotoFiles] = useState({});
@@ -708,6 +714,19 @@ export default function AdminHomepage() {
     loadHomepage();
   }, []);
 
+  useEffect(() => {
+    const nextUrls = {};
+    Object.entries(heroSlideImageFiles).forEach(([idx, file]) => {
+      if (file instanceof File || file instanceof Blob) {
+        nextUrls[idx] = URL.createObjectURL(file);
+      }
+    });
+    setHeroSlidePreviewUrls(nextUrls);
+    return () => {
+      Object.values(nextUrls).forEach((url) => URL.revokeObjectURL(url));
+    };
+  }, [heroSlideImageFiles]);
+
   const previewSlides = (Array.isArray(homepageForm.heroSlides) && homepageForm.heroSlides.length ? homepageForm.heroSlides : [
     {
       tagline: homepageForm.hero.badge || "Professional preview",
@@ -720,14 +739,18 @@ export default function AdminHomepage() {
       videoUrl: homepageForm.hero.backgroundType === "video" ? homepageForm.hero.backgroundUrl || "" : "",
       durationSeconds: 7,
     },
-  ]).map((slide) => ({
+  ]).map((slide, idx) => ({
     tagline: slide.tagline || "Professional preview",
     title: slide.title || "Live preview title",
     titleHighlight: slide.titleHighlight || "",
     titleEnd: slide.titleEnd || "",
     description: slide.description || "Edit text and image fields to update this preview instantly.",
     buttonText: slide.buttonText || "Preview CTA",
-    image: slide.imageUrl || heroSampleImage,
+    image:
+      heroSlidePreviewUrls[idx] ||
+      slide.imageUrl ||
+      (idx === 0 ? homepageForm.hero?.imageUrl : "") ||
+      heroSampleImage,
     videoUrl: slide.videoUrl || "",
     durationSeconds: Number(slide.durationSeconds) || 7,
     stats: (homepageForm.stats || []).slice(0, 4).map((item) => ({
@@ -747,7 +770,10 @@ export default function AdminHomepage() {
   const saveHomepageSettings = async (event) => {
     event.preventDefault();
     try {
-      const payloadToSave = { ...homepageForm };
+      const payloadToSave = {
+        ...homepageForm,
+        hero: { ...(homepageForm.hero || {}) },
+      };
       if (payloadToSave.hero) {
         if (!Array.isArray(payloadToSave.heroSlides) || payloadToSave.heroSlides.length === 0) {
           payloadToSave.heroSlides = [{
@@ -762,6 +788,11 @@ export default function AdminHomepage() {
             durationSeconds: 7,
           }];
         } else {
+          const slide0ImageUrl =
+            payloadToSave.heroSlides[0]?.imageUrl !== undefined
+              ? payloadToSave.heroSlides[0].imageUrl
+              : (payloadToSave.hero.imageUrl || "");
+          payloadToSave.hero.imageUrl = slide0ImageUrl;
           payloadToSave.heroSlides = payloadToSave.heroSlides.map((slide, idx) => {
             if (idx === 0) {
               return {
@@ -769,7 +800,7 @@ export default function AdminHomepage() {
                 title: payloadToSave.hero.title || slide.title,
                 tagline: payloadToSave.hero.badge || slide.tagline,
                 description: payloadToSave.hero.subtitle || slide.description,
-                imageUrl: payloadToSave.hero.imageUrl || slide.imageUrl,
+                imageUrl: slide0ImageUrl,
               };
             }
             return slide;
@@ -781,6 +812,9 @@ export default function AdminHomepage() {
       formData.append("homepage", JSON.stringify(payloadToSave));
       if (heroImageFile) {
         formData.append("heroImage", heroImageFile);
+      }
+      if (founderImageFile) {
+        formData.append("founderImage", founderImageFile);
       }
       (payloadToSave.heroSlides || []).forEach((slide, index) => {
         if (heroSlideImageFiles[index]) {
@@ -806,138 +840,160 @@ export default function AdminHomepage() {
       const canonicalData = response.data?.homepage || payloadToSave;
       setHomepageForm(normalizeHomepagePayload(canonicalData));
       setHeroImageFile(null);
+      setFounderImageFile(null);
       setHeroSlideImageFiles({});
       setCourseImageFiles({});
       setTestimonialPhotoFiles({});
       setStudentStoryPhotoFiles({});
-      setMessage({ type: "success", text: "Homepage settings successfully persisted to persistent database." });
+      setMessage({ type: "success", text: "Homepage settings saved." });
+      toast.success("Homepage settings saved");
     } catch (err) {
+      const msg =
+        err.response?.data?.message ||
+        "Failed to save homepage settings. Your edits are preserved — please retry.";
       setMessage({
         type: "error",
-        text: err.response?.data?.message || "Failed to persist homepage settings to database. Your edits are preserved — please retry.",
+        text: msg,
       });
+      toast.error(msg);
     }
   };
 
   const sections = [
-    { id: "hero", label: "Structural Terminal (Hero)", icon: "🏛️" },
-    { id: "stats", label: "Institutional Metrics (Stats)", icon: "📊" },
-    { id: "popular", label: "Best-Sellers (Popular)", icon: "🔥" },
-    { id: "space", label: "Space Level Up", icon: "🚀" },
-    { id: "categories", label: "Domain Grid (Categories)", icon: "🗂️" },
-    { id: "about", label: "Institutional Profile (About)", icon: "🎓" },
-    { id: "features", label: "Smart Engine (Features)", icon: "⚙️" },
-    { id: "latest", label: "Recent Missions (Assessments)", icon: "📝" },
-    { id: "testimonials", label: "Success Stories (Feedback)", icon: "💬" },
+    { id: "hero", label: "Hero Banner", icon: "🏛️" },
+    { id: "stats", label: "Platform Stats", icon: "📊" },
+    { id: "popular", label: "Popular Courses", icon: "🔥" },
+    { id: "space", label: "Featured Tools", icon: "🚀" },
+    { id: "categories", label: "Subject Categories", icon: "🗂️" },
+    { id: "about", label: "About Section", icon: "🎓" },
+    { id: "features", label: "Platform Features", icon: "⚙️" },
+    { id: "latest", label: "Latest Assessments", icon: "📝" },
+    { id: "testimonials", label: "Testimonials", icon: "💬" },
     { id: "stories", label: "Student Stories", icon: "📖" },
-    { id: "contact", label: "Communication Grid (Contact)", icon: "📡" },
-    { id: "footer", label: "Base Frame (Footer)", icon: "🧱" },
+    { id: "contact", label: "Contact Info", icon: "📡" },
+    { id: "footer", label: "Footer", icon: "🧱" },
   ];
 
   return (
-    <div className="space-y-12 pb-20">
-      {/* Live Preview Terminal */}
-      <div className="card p-8 bg-foundation/40 border-primary/20">
-        <div className="flex items-center justify-between mb-8">
+    <div className="space-y-10 pb-20 max-w-6xl mx-auto">
+      {/* Live Preview */}
+      <div className="card p-6 sm:p-8">
+        <div className="flex items-center justify-between mb-6">
            <div className="flex items-center gap-3">
-              <span className="w-2 h-2 rounded-full bg-success animate-pulse"></span>
-              <h2 className="text-sm font-black italic uppercase text-text-primary tracking-widest">Active System Preview</h2>
+              <span className="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+              <h2 className="text-sm font-bold uppercase tracking-wider text-[#082B59] dark:text-white">Live Hero Preview</h2>
            </div>
-           <div className="flex p-1 bg-surface rounded-lg gap-1">
+           <div className="flex p-1 bg-[#F4F7FB] dark:bg-slate-800 rounded-lg gap-1">
               {homepageForm.heroSlides.map((_, idx) => (
-                <button key={idx} onClick={() => selectPreviewSlide(idx)} className={`w-8 h-8 rounded flex items-center justify-center text-[10px] font-black ${selectedPreviewSlideIndex === idx ? 'bg-primary text-white shadow-lg shadow-primary/30' : 'text-text-muted hover:bg-foundation'}`}>{idx + 1}</button>
+                <button type="button" key={idx} onClick={() => selectPreviewSlide(idx)} className={`w-8 h-8 rounded flex items-center justify-center text-xs font-bold tabular-nums ${selectedPreviewSlideIndex === idx ? 'bg-[#082B59] text-white' : 'text-slate-500 hover:bg-white dark:hover:bg-slate-700'}`}>{idx + 1}</button>
               ))}
            </div>
         </div>
-        <div className="rounded-3xl overflow-hidden border border-border shadow-2xl">
+        <div className="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-lg">
           <HeroCarousel compact minimal slides={previewSlides} activeIndex={selectedPreviewSlideIndex} />
         </div>
       </div>
 
-      <form onSubmit={saveHomepageSettings} className="space-y-12">
-        {/* Navigation Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <form onSubmit={saveHomepageSettings} className="space-y-10">
+        {/* Section Quick Links */}
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
            {sections.map((sec) => (
-             <a key={sec.id} href={`#${sec.id}-section`} className="card p-6 flex flex-col items-center gap-4 hover:border-primary/50 transition-all group">
-                <span className="text-3xl group-hover:scale-110 transition-transform">{sec.icon}</span>
-                <span className="text-[9px] font-black uppercase tracking-[0.2em] text-text-muted text-center italic">{sec.label}</span>
+             <a key={sec.id} href={`#${sec.id}-section`} className="card p-4 flex items-center gap-3 hover:border-[#08B7B0] transition-all group">
+                <span className="text-xl">{sec.icon}</span>
+                <span className="text-xs font-bold text-[#082B59] dark:text-slate-200">{sec.label}</span>
              </a>
            ))}
         </div>
 
         {/* Hero Section */}
-        <div id="hero-section" className="space-y-8 scroll-mt-32">
-           <div className="flex items-center gap-4 border-l-4 border-primary pl-6 py-2">
-              <h3 className="text-2xl font-black italic uppercase text-text-primary tracking-tightest">Terminal Core (Hero)</h3>
-           </div>
-           
-           <div className="card p-10 space-y-10">
-              <div className="flex items-center gap-4">
-                 <input type="checkbox" id="hero-visible" checked={homepageForm.hero.visible} onChange={(e) => updateHeroField("visible", e.target.checked)} className="w-5 h-5 rounded-lg border-border bg-foundation text-primary" />
-                 <label htmlFor="hero-visible" className="text-[10px] font-black uppercase tracking-widest text-text-primary">Activate Core Projection</label>
+        <div id="hero-section" className="space-y-4 scroll-mt-24">
+           <h3 className="text-xl font-extrabold text-[#082B59] dark:text-white">Hero Banner</h3>
+
+           <div className="card p-6 sm:p-8 space-y-8">
+              <div className="flex items-center gap-3">
+                 <input type="checkbox" id="hero-visible" checked={homepageForm.hero.visible} onChange={(e) => updateHeroField("visible", e.target.checked)} className="w-4 h-4 rounded border-slate-300 text-[#082B59]" />
+                 <label htmlFor="hero-visible" className="text-xs font-bold text-slate-700 dark:text-slate-200">Show Hero Section on Homepage</label>
               </div>
 
-              <div className="grid md:grid-cols-2 gap-8">
-                 <div className="space-y-2">
-                    <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Projection Badge</label>
-                    <input value={homepageForm.hero.badge} onChange={(e) => updateHeroField("badge", e.target.value)} className="w-full px-6 py-4 bg-foundation border border-border rounded-xl focus:border-primary outline-none transition-all font-black text-xs uppercase tracking-widest" />
+              <div className="grid md:grid-cols-2 gap-6">
+                 <div className="space-y-1.5">
+                    <label className="text-xs font-bold text-slate-600 dark:text-slate-300">Hero Badge</label>
+                    <input value={homepageForm.hero.badge} onChange={(e) => updateHeroField("badge", e.target.value)} className="input-field" />
                  </div>
-                 <div className="space-y-2">
-                    <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Terminal Title</label>
-                    <input value={homepageForm.hero.title} onChange={(e) => updateHeroField("title", e.target.value)} className="w-full px-6 py-4 bg-foundation border border-border rounded-xl focus:border-primary outline-none transition-all font-black text-xs uppercase tracking-widest" />
+                 <div className="space-y-1.5">
+                    <label className="text-xs font-bold text-slate-600 dark:text-slate-300">Main Headline</label>
+                    <input value={homepageForm.hero.title} onChange={(e) => updateHeroField("title", e.target.value)} className="input-field" />
                  </div>
               </div>
 
-              <div className="space-y-2">
-                 <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Secondary Projection Subtitle</label>
-                 <textarea value={homepageForm.hero.subtitle} onChange={(e) => updateHeroField("subtitle", e.target.value)} rows={3} className="w-full px-6 py-4 bg-foundation border border-border rounded-xl focus:border-primary outline-none transition-all font-bold text-xs" />
+              <div className="space-y-1.5">
+                 <label className="text-xs font-bold text-slate-600 dark:text-slate-300">Hero Subtitle</label>
+                 <textarea value={homepageForm.hero.subtitle} onChange={(e) => updateHeroField("subtitle", e.target.value)} rows={3} className="input-field" />
               </div>
 
-              <div className="grid md:grid-cols-2 gap-8">
-                 <div className="space-y-2">
-                    <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Primary Protocol (CTA Text)</label>
-                    <input value={homepageForm.hero.primaryCtaText} onChange={(e) => updateHeroField("primaryCtaText", e.target.value)} className="w-full px-6 py-4 bg-foundation border border-border rounded-xl focus:border-primary outline-none transition-all font-black text-[10px] uppercase tracking-widest" />
+              <div className="grid md:grid-cols-2 gap-6">
+                 <div className="space-y-1.5">
+                    <label className="text-xs font-bold text-slate-600 dark:text-slate-300">Primary Button Text</label>
+                    <input value={homepageForm.hero.primaryCtaText} onChange={(e) => updateHeroField("primaryCtaText", e.target.value)} className="input-field" />
                  </div>
-                 <div className="space-y-2">
-                    <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Protocol Destination (CTA Link)</label>
-                    <input value={homepageForm.hero.primaryCtaLink} onChange={(e) => updateHeroField("primaryCtaLink", e.target.value)} className="w-full px-6 py-4 bg-foundation border border-border rounded-xl focus:border-primary outline-none transition-all font-black text-[10px]" />
+                 <div className="space-y-1.5">
+                    <label className="text-xs font-bold text-slate-600 dark:text-slate-300">Primary Button Link</label>
+                    <input value={homepageForm.hero.primaryCtaLink} onChange={(e) => updateHeroField("primaryCtaLink", e.target.value)} className="input-field" />
                  </div>
               </div>
 
-              <div className="space-y-6">
-                 <h4 className="text-[10px] font-black uppercase tracking-[0.3em] text-text-muted italic border-b border-border pb-4">Structural Nodes (Slides)</h4>
+              <div className="space-y-4">
+                 <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500 border-b border-slate-100 dark:border-slate-800 pb-3">Hero Slides</h4>
                  <div className="grid gap-6">
                     {homepageForm.heroSlides.map((slide, index) => (
-                      <div key={index} className="p-8 rounded-3xl bg-foundation border border-border group/slide relative">
-                        <div className="flex items-center justify-between mb-8">
-                           <div className="flex items-center gap-3">
-                              <span className="w-8 h-8 rounded-lg bg-surface border border-border flex items-center justify-center font-black text-xs italic">{index + 1}</span>
-                              <input value={slide.title} onChange={(e) => updateHeroSlideField(index, "title", e.target.value)} className="bg-transparent border-none focus:ring-0 font-black italic uppercase tracking-tightest text-lg text-text-primary p-0 w-full max-w-sm" />
+                      <div key={index} className="p-6 rounded-2xl bg-[#F4F7FB] dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 group/slide relative">
+                        <div className="flex items-center justify-between mb-6">
+                           <div className="flex items-center gap-3 flex-1">
+                              <span className="w-7 h-7 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 flex items-center justify-center font-bold text-xs tabular-nums">{index + 1}</span>
+                              <input value={slide.title} onChange={(e) => updateHeroSlideField(index, "title", e.target.value)} className="bg-transparent border-none focus:ring-0 font-bold text-base text-[#082B59] dark:text-white p-0 w-full max-w-sm" />
                            </div>
-                           <button type="button" onClick={() => removeHeroSlide(index)} className="w-8 h-8 rounded-lg bg-error/5 text-error flex items-center justify-center hover:bg-error hover:text-white transition-all text-xs opacity-0 group-hover/slide:opacity-100">✕</button>
+                           <button type="button" onClick={() => removeHeroSlide(index)} className="w-8 h-8 rounded-lg bg-rose-50 text-rose-600 flex items-center justify-center hover:bg-rose-600 hover:text-white transition-all text-xs opacity-70 group-hover/slide:opacity-100">✕</button>
                         </div>
-                        <div className="grid lg:grid-cols-2 gap-8">
+                        <div className="grid lg:grid-cols-2 gap-6">
                            <div className="space-y-4">
                               <ImageInput
-                                 label="Static Frame (Image)"
+                                 label="Slide Image"
                                  value={slide.imageUrl}
-                                 onChange={(val) => updateHeroSlideField(index, "imageUrl", val)}
-                                 onFileChange={(file) => setHeroSlideImageFiles((current) => ({ ...current, [index]: file }))}
+                                 onChange={(val) => {
+                                   updateHeroSlideField(index, "imageUrl", val);
+                                   if (index === 0) {
+                                     updateHeroField("imageUrl", val);
+                                   }
+                                 }}
+                                 onFileChange={(file) => {
+                                   setHeroSlideImageFiles((current) => {
+                                     const next = { ...current };
+                                     if (file) next[index] = file;
+                                     else delete next[index];
+                                     return next;
+                                   });
+                                 }}
                                  placeholder="Hero Image URL (Cloudinary, etc.)"
                               />
-                              <div className="space-y-2">
-                                 <label className="text-[9px] font-black text-text-muted uppercase tracking-widest">Motion Frame (Video URL)</label>
-                                 <input value={slide.videoUrl || ""} onChange={(e) => updateHeroSlideField(index, "videoUrl", e.target.value)} className="w-full px-6 py-3 bg-surface border border-border rounded-xl font-bold text-[10px]" />
+                              <div className="space-y-1.5">
+                                 <label className="text-xs font-bold text-slate-600 dark:text-slate-300">Video URL (Optional)</label>
+                                 <input value={slide.videoUrl || ""} onChange={(e) => updateHeroSlideField(index, "videoUrl", e.target.value)} className="input-field" />
                               </div>
                            </div>
-                           <div className="space-y-2">
-                              <label className="text-[9px] font-black text-text-muted uppercase tracking-widest">Projection Brief</label>
-                              <textarea value={slide.description} onChange={(e) => updateHeroSlideField(index, "description", e.target.value)} rows={4} className="w-full px-6 py-4 bg-surface border border-border rounded-xl focus:border-primary outline-none transition-all font-bold text-xs" />
+                           <div className="space-y-4">
+                              <div className="space-y-1.5">
+                                 <label className="text-xs font-bold text-slate-600 dark:text-slate-300">Slide Description</label>
+                                 <textarea value={slide.description} onChange={(e) => updateHeroSlideField(index, "description", e.target.value)} rows={4} className="input-field" />
+                              </div>
+                              <div className="space-y-1.5">
+                                 <label className="text-xs font-bold text-slate-600 dark:text-slate-300">Slide Duration (seconds)</label>
+                                 <input type="number" min={2} max={30} value={slide.durationSeconds ?? 7} onChange={(e) => updateHeroSlideField(index, "durationSeconds", Number(e.target.value) || 7)} className="input-field" />
+                              </div>
                            </div>
                         </div>
                       </div>
                     ))}
-                    <button type="button" onClick={addHeroSlide} className="w-full py-6 border-2 border-dashed border-border rounded-3xl text-[10px] font-black uppercase tracking-[0.2em] text-text-muted hover:border-primary/40 hover:text-primary transition-all">+ Inject New Slide Node</button>
+                    <button type="button" onClick={addHeroSlide} className="w-full py-4 border-2 border-dashed border-slate-300 dark:border-slate-700 rounded-2xl text-xs font-bold text-slate-500 hover:border-[#08B7B0] hover:text-[#08B7B0] transition-all">+ Add Hero Slide</button>
                  </div>
               </div>
            </div>
@@ -1150,6 +1206,27 @@ export default function AdminHomepage() {
               <div className="space-y-2">
                  <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Philosophical Subtitle</label>
                  <textarea value={homepageForm.about.subtitle} onChange={(e) => updateAboutField("subtitle", e.target.value)} rows={3} className="w-full px-6 py-4 bg-foundation border border-border rounded-xl focus:border-secondary outline-none transition-all font-bold text-xs leading-relaxed" />
+              </div>
+
+              <div className="p-6 rounded-2xl bg-foundation border border-border space-y-6">
+                 <h4 className="text-[10px] font-black uppercase tracking-[0.3em] text-text-muted italic border-b border-border pb-3">Leadership &amp; Founder Portrait</h4>
+                 <div className="grid md:grid-cols-2 gap-6">
+                    <div className="space-y-2">
+                       <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Founder Name</label>
+                       <input value={homepageForm.about.founderName || ""} onChange={(e) => updateAboutField("founderName", e.target.value)} placeholder="e.g. Mr. Alagie E. Suso" className="w-full px-6 py-4 bg-surface border border-border rounded-xl focus:border-secondary outline-none transition-all font-black text-xs tracking-wide" />
+                    </div>
+                    <div className="space-y-2">
+                       <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Founder Title / Role</label>
+                       <input value={homepageForm.about.founderRole || ""} onChange={(e) => updateAboutField("founderRole", e.target.value)} placeholder="e.g. Founder & Principal Educator" className="w-full px-6 py-4 bg-surface border border-border rounded-xl focus:border-secondary outline-none transition-all font-bold text-xs" />
+                    </div>
+                 </div>
+                 <ImageInput
+                    label="Founder Hero Image URL or Upload"
+                    value={homepageForm.about.founderImageUrl || ""}
+                    onChange={(val) => updateAboutField("founderImageUrl", val)}
+                    onFileChange={(file) => setFounderImageFile(file || null)}
+                    placeholder="https://res.cloudinary.com/..."
+                 />
               </div>
 
               <div className="space-y-6">
@@ -1386,15 +1463,15 @@ export default function AdminHomepage() {
            </div>
         </div>
 
-        {/* System Update Actions */}
-        <div className="sticky bottom-12 z-50 flex items-center justify-center">
-           <div className="px-12 py-6 bg-surface/80 backdrop-blur-2xl border border-border rounded-full shadow-2xl flex items-center gap-12 max-w-2xl w-full">
-              <div className="flex-1">
-                 <h4 className="text-[10px] font-black uppercase tracking-[0.2em] text-text-primary italic">Synchronize Terminal</h4>
-                 <p className="text-[8px] font-black text-text-muted uppercase tracking-widest mt-1">Updates live on platform commit</p>
+        {/* Save Sticky Bar */}
+        <div className="sticky bottom-8 z-40 flex items-center justify-center">
+           <div className="px-8 py-4 bg-white/95 dark:bg-slate-900/95 backdrop-blur-xl border border-slate-200 dark:border-slate-700 rounded-2xl shadow-2xl flex items-center justify-between gap-6 max-w-2xl w-full">
+              <div>
+                 <h4 className="text-sm font-bold text-[#082B59] dark:text-white">Save Homepage Content</h4>
+                 <p className="text-xs text-slate-500">Updates are published immediately after saving.</p>
               </div>
-              <button type="submit" className="btn-primary py-4 px-12 text-[10px] font-black uppercase tracking-widest shadow-xl shadow-primary/20 whitespace-nowrap">
-                Publish Configuration
+              <button type="submit" className="btn-primary py-3 px-8 text-sm font-bold whitespace-nowrap">
+                Save Changes
               </button>
            </div>
         </div>

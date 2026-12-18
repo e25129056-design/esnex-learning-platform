@@ -5,7 +5,8 @@ const { getModel } = require("../config/adapter");
 const crypto = require("crypto");
 const axios = require("axios");
 const ModemPay = require("modem-pay");
-const { buildModemPayUrls } = require("../utils/modemPayUrls");
+const { buildModemPayUrls, isPublicHttpsUrl } = require("../utils/modemPayUrls");
+const { sanitizeEnvValue } = require("../utils/envSanitizer");
 const {
   getAssessmentPrice,
   isFreeAssessment,
@@ -42,6 +43,68 @@ const selectPaymentSecrets = (query) =>
     ? query.select("+providerIntentSecret +paymentUrl")
     : query;
 
+const normalizeCurrencyCode = (c) => {
+  if (!c) return "";
+  const u = String(c).trim().toUpperCase();
+  if (u === "D" || u === "DALASI" || u === "GMD") return "GMD";
+  return u;
+};
+
+/**
+ * Canonical Modem Pay amount & currency validator shared by provider verification,
+ * return verification, and webhook verification. Accepts either an exact major-unit
+ * match (within 0.01) or an exact 100x minor-unit (bututs) representation.
+ */
+const normalizeModemPayAmount = ({
+  receivedAmount,
+  expectedAmount,
+  receivedCurrency,
+  expectedCurrency,
+} = {}) => {
+  const rec = Number(receivedAmount);
+  const exp = Number(expectedAmount);
+  const recCurr = normalizeCurrencyCode(receivedCurrency);
+  const expCurr = normalizeCurrencyCode(expectedCurrency);
+
+  if (!Number.isFinite(rec) || rec <= 0 || !Number.isFinite(exp) || exp <= 0) {
+    return { ok: false, code: "invalid_amount", reason: "Invalid payment amount" };
+  }
+  if (!recCurr || !expCurr) {
+    return { ok: false, code: "missing_currency", reason: "Missing payment currency" };
+  }
+  if (recCurr !== expCurr) {
+    return {
+      ok: false,
+      code: "currency_mismatch",
+      reason: `Currency mismatch: received ${recCurr}, expected ${expCurr}`,
+    };
+  }
+
+  if (Math.abs(rec - exp) <= 0.01) {
+    return { ok: true, normalizedAmount: exp, rawAmount: rec, currency: expCurr, unit: "major" };
+  }
+
+  // Exact minor-unit (100x bututs) match only when expected >= 1 and received >= 100
+  if (exp >= 1 && rec >= 100 && Math.abs(rec / 100 - exp) <= 0.01) {
+    return { ok: true, normalizedAmount: exp, rawAmount: rec, currency: expCurr, unit: "minor" };
+  }
+
+  const candidate = rec >= 100 && rec > exp * 10 ? rec / 100 : rec;
+  return {
+    ok: false,
+    code: "amount_mismatch",
+    reason: `Amount mismatch: received ${candidate}, expected ${exp}`,
+  };
+};
+
+const escapeCsvCell = (value) => {
+  let str = value === null || value === undefined ? "" : String(value);
+  if (/^[\s]*[=+\-@\t\r]/.test(str)) {
+    str = `'${str}`;
+  }
+  return `"${str.replace(/"/g, '""')}"`;
+};
+
 const findPayment = async ({ paymentId, transactionId, gatewayReference, paymentRef, studentId } = {}) => {
   const Payment = getPayment();
   const normalizedStudentId = studentId ? String(studentId).trim() : null;
@@ -50,24 +113,20 @@ const findPayment = async ({ paymentId, transactionId, gatewayReference, payment
   const normalizedGatewayReference = gatewayReference ? String(gatewayReference).trim() : "";
   const normalizedPaymentRef = paymentRef ? String(paymentRef).trim() : "";
 
-  // Build candidate exact-match queries first
   const candidateQueries = [];
   if (normalizedPaymentId) candidateQueries.push({ paymentId: normalizedPaymentId });
   if (normalizedTransactionId) candidateQueries.push({ transactionId: normalizedTransactionId });
   if (normalizedGatewayReference) candidateQueries.push({ gatewayReference: normalizedGatewayReference });
   if (normalizedPaymentRef) candidateQueries.push({ paymentId: normalizedPaymentRef });
 
-  const isSameStudent = (payment) => !normalizedStudentId || String(payment.studentId || "") === normalizedStudentId || String(payment.student_id || "") === normalizedStudentId;
-
-  const preferMatch = (payment) => {
-    if (!payment) return false;
-    if (normalizedStudentId && !isSameStudent(payment)) return false;
-    return true;
-  };
+  const isSameStudent = (payment) =>
+    !normalizedStudentId ||
+    String(payment.studentId || "") === normalizedStudentId ||
+    String(payment.student_id || "") === normalizedStudentId;
 
   for (const query of candidateQueries) {
     const payment = await selectPaymentSecrets(Payment.findOne(query));
-    if (!payment || !preferMatch(payment)) continue;
+    if (!payment || !isSameStudent(payment)) continue;
     return payment;
   }
 
@@ -78,50 +137,7 @@ const findPayment = async ({ paymentId, transactionId, gatewayReference, payment
     if (directMatch) return directMatch;
   }
 
-  const listQuery = typeof Payment.find === "function" ? Payment.find({}) : null;
-  const allPayments = listQuery ? (await listQuery) : [];
-  const paymentList = Array.isArray(allPayments)
-    ? allPayments
-    : Array.isArray(allPayments?._result)
-      ? allPayments._result
-      : [];
-
-  // More flexible matching: allow exact, suffix, contains, and match by receipt/gateway/metadata
-  const normalizedCandidates = paymentList.filter((payment) => !!payment && isSameStudent(payment));
-
-  const scoreFor = (payment) => {
-    let score = 0;
-    const pid = String(payment.paymentId || "").trim();
-    const tid = String(payment.transactionId || "").trim();
-    const greff = String(payment.gatewayReference || "").trim();
-    const receipt = String(payment.receiptNumber || "").trim();
-    const meta = JSON.stringify(payment.metadata || {}).toLowerCase();
-
-    if (normalizedPaymentId && pid === normalizedPaymentId) score += 10;
-    if (normalizedPaymentId && pid.endsWith(normalizedPaymentId)) score += 6;
-    if (normalizedPaymentId && pid.includes(normalizedPaymentId)) score += 3;
-
-    if (normalizedTransactionId && tid === normalizedTransactionId) score += 8;
-    if (normalizedTransactionId && tid.includes(normalizedTransactionId)) score += 3;
-
-    if (normalizedGatewayReference && greff === normalizedGatewayReference) score += 7;
-    if (normalizedGatewayReference && greff.includes(normalizedGatewayReference)) score += 3;
-
-    if (normalizedPaymentRef && pid === normalizedPaymentRef) score += 6;
-
-    if (receipt && (receipt === normalizedPaymentId || receipt.includes(normalizedPaymentId))) score += 4;
-
-    if (meta && normalizedPaymentId && meta.includes(normalizedPaymentId.toLowerCase())) score += 2;
-
-    return score;
-  };
-
-  const candidatesWithScores = normalizedCandidates
-    .map((p) => ({ p, score: scoreFor(p) }))
-    .filter(({ score }) => score > 0)
-    .sort((a, b) => b.score - a.score);
-
-  return (candidatesWithScores[0] && candidatesWithScores[0].p) || null;
+  return null;
 };
 
 const resolveProductInfo = async (productType, productId) => {
@@ -393,85 +409,115 @@ const createAssessmentEnrollment = async (payment) => {
   return created;
 };
 
+const inFlightCompletions = new Map();
+
 const completePayment = async (payment, options = {}) => {
   if (!payment || payment.status !== "completed" || payment.verificationStatus !== "verified") {
     return null;
   }
 
-  const updated = await getPayment().findById(payment._id);
-  if (!updated) return null;
+  const paymentKey = String(payment._id || payment.paymentId || "");
+  if (!paymentKey) return null;
 
-
-  if (!updated.metadata) {
-    updated.metadata = {};
+  if (inFlightCompletions.has(paymentKey)) {
+    return inFlightCompletions.get(paymentKey);
   }
 
-  let enrollmentWasMissing = false;
-  if (updated.productType === "course") {
-    const localCourseId = String(
-      updated.metadata?.localProductId || updated.productId,
-    );
-    const existingEnrollment =
-      (await getEnrollment().findOne({
-        student: updated.studentId,
-        localCourseId,
-      })) ||
-      (await getEnrollment().findOne({
-        student: updated.studentId,
-        course: updated.productId,
-      }));
-    enrollmentWasMissing = !existingEnrollment;
-    const enrollment = await createCourseEnrollment(updated);
-    updated.metadata.enrollmentId = enrollment._id || enrollment.id;
-  } else if (updated.productType === "assessment") {
-    const localAssessmentId = String(
-      updated.metadata?.localProductId || updated.productId,
-    );
-    const existingEnrollment =
-      (await getAssessmentEnrollment().findOne({
-        localAssessmentId,
-        studentId: updated.studentId,
-      })) ||
-      (await getAssessmentEnrollment().findOne({
-        assessmentId: updated.productId,
-        studentId: updated.studentId,
-      }));
-    enrollmentWasMissing = !existingEnrollment;
-    // Always reconcile the enrollment.  Previously this ran only for a
-    // missing enrollment, leaving an existing pending enrollment inaccessible
-    // even after its Modem Pay payment had been verified.
-    const assessmentEnrollment = await createAssessmentEnrollment(updated);
-    updated.metadata.assessmentEnrollmentId = assessmentEnrollment._id || assessmentEnrollment.id;
-  }
+  const runCompletion = async () => {
+    const PaymentModel = getPayment();
+    let claimed = null;
+    let claimedAtomic = false;
 
-  if (!updated.metadata.completionProcessed || enrollmentWasMissing) {
-    updated.metadata.completionProcessed = true;
-    updated.auditLogs = Array.isArray(updated.auditLogs) ? updated.auditLogs : [];
-    updated.auditLogs.push(createAuditLog("payment_enrollment_processed", `Enrollment ensured for ${updated.productType}`));
-    
-    // Update payment record with access dates as well for admin visibility
-    if (updated.productType === "course") {
-      updated.accessStartDate = new Date();
-      updated.accessExpiresAt = addMonths(updated.accessStartDate, 7);
-      updated.accessStatus = "active";
+    if (typeof PaymentModel.findOneAndUpdate === "function") {
+      claimed = await PaymentModel.findOneAndUpdate(
+        {
+          _id: payment._id,
+          status: "completed",
+          verificationStatus: "verified",
+          completionProcessed: { $ne: true },
+          "metadata.completionProcessed": { $ne: true },
+        },
+        {
+          $set: {
+            completionProcessed: true,
+            "metadata.completionProcessed": true,
+          },
+        },
+        { new: true },
+      );
+      if (!claimed) {
+        return await PaymentModel.findById(payment._id);
+      }
+      claimedAtomic = true;
     } else {
-      updated.accessStartDate = new Date();
-      updated.accessExpiresAt = new Date(updated.accessStartDate.getTime() + 30 * 24 * 60 * 60 * 1000);
-      updated.accessStatus = "active";
+      const current = await PaymentModel.findById(payment._id);
+      if (!current) return null;
+      if (current.completionProcessed || current.metadata?.completionProcessed) {
+        return current;
+      }
+      current.completionProcessed = true;
+      current.metadata = { ...(current.metadata || {}), completionProcessed: true };
+      claimed = current;
     }
-    
-    await updated.save();
-  }
 
-  try {
-    
-    if (updated.metadata && updated.metadata.assessmentEnrollmentId) {
-      console.log(`[COMPLETE_PAYMENT] assessmentEnrollmentId=${updated.metadata.assessmentEnrollmentId}`);
+    try {
+      if (!claimed.metadata) {
+        claimed.metadata = {};
+      }
+
+      if (claimed.productType === "course") {
+        const enrollment = await createCourseEnrollment(claimed);
+        claimed.metadata.enrollmentId = enrollment._id || enrollment.id;
+      } else if (claimed.productType === "assessment") {
+        const assessmentEnrollment = await createAssessmentEnrollment(claimed);
+        claimed.metadata.assessmentEnrollmentId = assessmentEnrollment._id || assessmentEnrollment.id;
+      }
+
+      claimed.completionProcessed = true;
+      claimed.metadata.completionProcessed = true;
+      claimed.auditLogs = Array.isArray(claimed.auditLogs) ? claimed.auditLogs : [];
+      claimed.auditLogs.push(createAuditLog("payment_enrollment_processed", `Enrollment ensured for ${claimed.productType}`));
+
+      const accessAnchorDate = claimed.verifiedAt ? new Date(claimed.verifiedAt) : new Date();
+      claimed.accessStartDate = accessAnchorDate;
+      claimed.accessExpiresAt =
+        claimed.productType === "course"
+          ? addMonths(accessAnchorDate, 7)
+          : new Date(accessAnchorDate.getTime() + 30 * 24 * 60 * 60 * 1000);
+      claimed.accessStatus = "active";
+
+      if (typeof claimed.save === "function") {
+        await claimed.save();
+      } else if (typeof PaymentModel.findByIdAndUpdate === "function") {
+        await PaymentModel.findByIdAndUpdate(claimed._id, {
+          completionProcessed: true,
+          metadata: claimed.metadata,
+          auditLogs: claimed.auditLogs,
+          accessStartDate: claimed.accessStartDate,
+          accessExpiresAt: claimed.accessExpiresAt,
+          accessStatus: claimed.accessStatus,
+        });
+      }
+
+      if (claimed.metadata && claimed.metadata.assessmentEnrollmentId) {
+        console.log(`[COMPLETE_PAYMENT] assessmentEnrollmentId=${claimed.metadata.assessmentEnrollmentId}`);
+      }
+      return claimed;
+    } catch (err) {
+      if (claimedAtomic && typeof PaymentModel.findByIdAndUpdate === "function") {
+        await PaymentModel.findByIdAndUpdate(payment._id, {
+          $set: { completionProcessed: false, "metadata.completionProcessed": false },
+        }).catch(() => {});
+      }
+      throw err;
     }
-  } catch (err) {
-    console.error('COMPLETE_PAYMENT log failed', err && err.message);
-  }
-  return updated;
+  };
+
+  const promise = runCompletion().finally(() => {
+    inFlightCompletions.delete(paymentKey);
+  });
+  inFlightCompletions.set(paymentKey, promise);
+  return promise;
 };
 
 // Payment API Configuration
@@ -490,11 +536,46 @@ const WAVE_API_KEY = process.env.WAVE_API_KEY;
 const WAVE_WEBHOOK_SECRET = process.env.WAVE_WEBHOOK_SECRET;
 const WAVE_API_URL = process.env.WAVE_API_URL || "https://api.wave.co/charges";
 
-const MODEM_PAY_API_KEY = process.env.MODEM_PAY_API_KEY;
-const MODEM_PAY_API_URL = process.env.MODEM_PAY_API_URL || "https://api.modempay.com";
-const MODEM_PAY_WEBHOOK_SECRET = process.env.MODEM_PAY_WEBHOOK_SECRET;
-const MODEM_PAY_SANDBOX = process.env.MODEM_PAY_SANDBOX === 'true';
-const MODEM_PAY_CLIENT = MODEM_PAY_API_KEY ? new ModemPay(MODEM_PAY_API_KEY, { maxRetries: 1, timeout: 15 }) : null;
+const IS_PRODUCTION = String(process.env.NODE_ENV || "").trim().toLowerCase() === "production";
+const rawModemPayKey = sanitizeEnvValue(process.env.MODEM_PAY_API_KEY, "MODEM_PAY_API_KEY");
+const isPlaceholderKey = (val) =>
+  !val || /^(your_|replace_|change_me|placeholder|test_key_here)/i.test(val);
+const MODEM_PAY_API_KEY = isPlaceholderKey(rawModemPayKey) ? "" : rawModemPayKey;
+
+const rawModemPayApiUrl = sanitizeEnvValue(process.env.MODEM_PAY_API_URL, "MODEM_PAY_API_URL");
+const MODEM_PAY_API_URL =
+  (rawModemPayApiUrl ? rawModemPayApiUrl.replace(/\/+$/, "").replace(/\/v1$/i, "") : "") ||
+  "https://api.modempay.com";
+
+const rawModemPayWebhookSecret = sanitizeEnvValue(
+  process.env.MODEM_PAY_WEBHOOK_SECRET,
+  "MODEM_PAY_WEBHOOK_SECRET",
+);
+const isPlaceholderWebhookSecret = (val) =>
+  !val || /^(replace_with_|your_|placeholder|change_me)/i.test(String(val).trim());
+const MODEM_PAY_WEBHOOK_SECRET = isPlaceholderWebhookSecret(rawModemPayWebhookSecret)
+  ? ""
+  : rawModemPayWebhookSecret;
+
+const REQUESTED_MODEM_PAY_SANDBOX =
+  sanitizeEnvValue(process.env.MODEM_PAY_SANDBOX, "MODEM_PAY_SANDBOX").toLowerCase() === "true";
+const SANDBOX_MISCONFIGURED_IN_PRODUCTION = IS_PRODUCTION && REQUESTED_MODEM_PAY_SANDBOX;
+// Production environments must never run in sandbox/test mode.
+const MODEM_PAY_SANDBOX = IS_PRODUCTION ? false : REQUESTED_MODEM_PAY_SANDBOX;
+const INVALID_LIVE_KEY_IN_PRODUCTION =
+  IS_PRODUCTION && Boolean(MODEM_PAY_API_KEY) && /^(?:sk_test_|pk_test_|pk_live_)/i.test(MODEM_PAY_API_KEY);
+const INVALID_API_URL_IN_PRODUCTION = IS_PRODUCTION && !isPublicHttpsUrl(MODEM_PAY_API_URL);
+
+const MODEM_PAY_CLIENT =
+  MODEM_PAY_API_KEY &&
+  !SANDBOX_MISCONFIGURED_IN_PRODUCTION &&
+  !INVALID_LIVE_KEY_IN_PRODUCTION &&
+  !INVALID_API_URL_IN_PRODUCTION
+    ? new ModemPay(MODEM_PAY_API_KEY, { maxRetries: 1, timeout: 15 })
+    : null;
+if (MODEM_PAY_CLIENT && MODEM_PAY_API_URL) {
+  MODEM_PAY_CLIENT.paymentIntents.apiURL = MODEM_PAY_API_URL;
+}
 // The official SDK supports webhook verification without an API key.
 const MODEM_PAY_WEBHOOK_CLIENT = new ModemPay();
 
@@ -514,8 +595,17 @@ const addMonths = (date, months) => {
   return d;
 };
 
-if (MODEM_PAY_API_KEY) {
-  console.log(`Modem Pay credentials configured (${MODEM_PAY_SANDBOX ? "sandbox/test" : "live"} mode flag).`);
+if (SANDBOX_MISCONFIGURED_IN_PRODUCTION) {
+  console.error("Modem Pay misconfiguration: MODEM_PAY_SANDBOX=true is not allowed when NODE_ENV=production. Live checkout is blocked.");
+} else if (INVALID_LIVE_KEY_IN_PRODUCTION) {
+  console.error("Modem Pay misconfiguration: A test or publishable key cannot be used in production live mode. Provide the live secret MODEM_PAY_API_KEY.");
+} else if (INVALID_API_URL_IN_PRODUCTION) {
+  console.error("Modem Pay misconfiguration: MODEM_PAY_API_URL must be a public HTTPS URL in production.");
+} else if (MODEM_PAY_API_KEY) {
+  console.log(`Modem Pay credentials configured (${MODEM_PAY_SANDBOX ? "sandbox/test" : "live"} mode).`);
+  if (!MODEM_PAY_SANDBOX && !MODEM_PAY_WEBHOOK_SECRET) {
+    console.warn("Modem Pay live mode active without MODEM_PAY_WEBHOOK_SECRET configured; set MODEM_PAY_WEBHOOK_SECRET in Render before processing live payments.");
+  }
 } else {
   console.warn("Modem Pay is not configured. Checkout and independent verification will remain unavailable; payments will not be simulated.");
 }
@@ -786,10 +876,16 @@ exports.initiatePayment = async (req, res) => {
       resolvedCurrency = normalizeCurrency(
         globalAssessment ? "GMD" : product?.currency || "GMD",
       );
+      if (resolvedCurrency !== "GMD") {
+        return res.status(400).json({
+          success: false,
+          message: "Modem Pay checkout requires currency GMD (Gambian Dalasi)",
+        });
+      }
       if (requestedCurrency !== resolvedCurrency) {
         return res.status(400).json({
           success: false,
-          message: "Currency does not match the product currency",
+          message: "Currency does not match the product currency (GMD)",
         });
       }
 
@@ -883,11 +979,35 @@ exports.initiatePayment = async (req, res) => {
       });
     }
 
-    // Never create a pending payment row when no provider client is available.
+    // Never create a pending payment row when production live configuration is invalid or missing.
+    if (SANDBOX_MISCONFIGURED_IN_PRODUCTION) {
+      return res.status(503).json({
+        success: false,
+        message: "Sandbox/Test mode cannot be enabled in production. Set MODEM_PAY_SANDBOX=false and configure live Modem Pay credentials.",
+      });
+    }
+    if (INVALID_LIVE_KEY_IN_PRODUCTION) {
+      return res.status(503).json({
+        success: false,
+        message: "A Modem Pay test or publishable key cannot be used in production live mode. Configure your live secret MODEM_PAY_API_KEY.",
+      });
+    }
+    if (INVALID_API_URL_IN_PRODUCTION) {
+      return res.status(503).json({
+        success: false,
+        message: "MODEM_PAY_API_URL must be a public HTTPS URL in production.",
+      });
+    }
     if (!MODEM_PAY_CLIENT) {
       return res.status(503).json({
         success: false,
         message: "Payment provider (Modem Pay) is not configured. Please contact the administrator.",
+      });
+    }
+    if (IS_PRODUCTION && !MODEM_PAY_WEBHOOK_SECRET) {
+      return res.status(503).json({
+        success: false,
+        message: "Live payment webhook secret (MODEM_PAY_WEBHOOK_SECRET) is not configured.",
       });
     }
 
@@ -895,14 +1015,14 @@ exports.initiatePayment = async (req, res) => {
     // or creating a payment record. Sandbox mode may return to localhost.
     const urlPreflight = buildModemPayUrls({
       paymentId: "configuration-check",
-      frontendBase: process.env.FRONTEND_URL,
+      frontendBase: sanitizeEnvValue(process.env.FRONTEND_URL, "FRONTEND_URL"),
       requestOrigin: req.get ? req.get("origin") : "",
       requestReferer: req.get ? req.get("referer") : "",
       requestProtocol: req.protocol || "http",
       requestHost: req.get ? req.get("host") : "localhost",
-      configuredReturnBase: process.env.MODEM_PAY_RETURN_URL,
-      configuredCancelBase: process.env.MODEM_PAY_CANCEL_URL,
-      configuredWebhook: process.env.MODEM_PAY_WEBHOOK_URL,
+      configuredReturnBase: sanitizeEnvValue(process.env.MODEM_PAY_RETURN_URL, "MODEM_PAY_RETURN_URL"),
+      configuredCancelBase: sanitizeEnvValue(process.env.MODEM_PAY_CANCEL_URL, "MODEM_PAY_CANCEL_URL"),
+      configuredWebhook: sanitizeEnvValue(process.env.MODEM_PAY_WEBHOOK_URL, "MODEM_PAY_WEBHOOK_URL"),
       sandbox: MODEM_PAY_SANDBOX,
     });
     if (urlPreflight.missingLiveConfiguration) {
@@ -912,6 +1032,7 @@ exports.initiatePayment = async (req, res) => {
       });
     }
 
+    const currentModeLabel = MODEM_PAY_SANDBOX ? "sandbox" : "live";
     const Payment = getPayment();
     if (idempotencyKey) {
       const existingPayment = await selectPaymentSecrets(
@@ -923,9 +1044,13 @@ exports.initiatePayment = async (req, res) => {
         }),
       );
       if (existingPayment) {
+        const existingMode = existingPayment.metadata?.mode || currentModeLabel;
         if (
           existingPayment.status !== "pending" ||
-          !existingPayment.paymentUrl
+          !existingPayment.paymentUrl ||
+          Number(existingPayment.amount) !== expectedAmount ||
+          String(existingPayment.currency || "").toUpperCase() !== resolvedCurrency ||
+          existingMode !== currentModeLabel
         ) {
           return res.status(409).json({
             success: false,
@@ -964,10 +1089,11 @@ exports.initiatePayment = async (req, res) => {
       idempotencyKey: idempotencyKey || "",
       allowRepurchase: Boolean(allowRepurchase),
       receiptNumber: `RCT_${paymentId}`,
-      auditLogs: [createAuditLog("payment_initiated", `Payment initiated for ${productInfo.productName}`)],
+      auditLogs: [createAuditLog("payment_initiated", `Payment initiated in ${currentModeLabel} mode for ${productInfo.productName} (${expectedAmount} ${resolvedCurrency})`)],
       metadata: {
         productTitle: productInfo.productName,
         localProductId: String(productId),
+        mode: currentModeLabel,
       },
     });
 
@@ -975,14 +1101,14 @@ exports.initiatePayment = async (req, res) => {
     // redirecting local tests to a legacy, hard-coded production domain.
     const urls = buildModemPayUrls({
       paymentId: payment.paymentId,
-      frontendBase: process.env.FRONTEND_URL,
+      frontendBase: sanitizeEnvValue(process.env.FRONTEND_URL, "FRONTEND_URL"),
       requestOrigin: req.get ? req.get("origin") : "",
       requestReferer: req.get ? req.get("referer") : "",
       requestProtocol: req.protocol || "http",
       requestHost: req.get ? req.get("host") : "localhost",
-      configuredReturnBase: process.env.MODEM_PAY_RETURN_URL,
-      configuredCancelBase: process.env.MODEM_PAY_CANCEL_URL,
-      configuredWebhook: process.env.MODEM_PAY_WEBHOOK_URL,
+      configuredReturnBase: sanitizeEnvValue(process.env.MODEM_PAY_RETURN_URL, "MODEM_PAY_RETURN_URL"),
+      configuredCancelBase: sanitizeEnvValue(process.env.MODEM_PAY_CANCEL_URL, "MODEM_PAY_CANCEL_URL"),
+      configuredWebhook: sanitizeEnvValue(process.env.MODEM_PAY_WEBHOOK_URL, "MODEM_PAY_WEBHOOK_URL"),
       sandbox: MODEM_PAY_SANDBOX,
     });
 
@@ -1042,18 +1168,30 @@ exports.initiatePayment = async (req, res) => {
       payment.paymentMethod = 'Modem Pay';
     } catch (err) {
       const providerStatus = Number(err?.statusCode || err?.response?.status) || undefined;
-      console.error("Failed to create Modem Pay checkout session", {
-        providerStatus,
-        errorType: err?.name || "Error",
-      });
+      const isAuthFailure = providerStatus === 401 || providerStatus === 403;
+      if (isAuthFailure) {
+        console.warn("Modem Pay rejected API authentication during checkout initiation", {
+          providerStatus,
+          sandbox: MODEM_PAY_SANDBOX,
+        });
+      } else {
+        console.error("Failed to create Modem Pay checkout session", {
+          providerStatus,
+          errorType: err?.name || "Error",
+        });
+      }
       payment.status = "failed";
       payment.verificationStatus = "rejected";
-      payment.paymentError = "Modem Pay checkout creation failed";
+      payment.paymentError = isAuthFailure
+        ? "Modem Pay authentication failed (invalid or mismatched API key)"
+        : "Modem Pay checkout creation failed";
       payment.auditLogs.push(createAuditLog("checkout_creation_failed", payment.paymentError));
       await payment.save();
-      return res.status(502).json({
+      return res.status(isAuthFailure ? 503 : 502).json({
         success: false,
-        message: "Failed to create Modem Pay checkout session. Please try again or contact support.",
+        message: isAuthFailure
+          ? "Modem Pay authentication failed. Please contact the administrator to verify the Modem Pay API key and sandbox/live mode."
+          : "Failed to create Modem Pay checkout session. Please try again or contact support.",
       });
     }
 
@@ -1184,13 +1322,15 @@ exports.verifyPayment = async (req, res) => {
       }
 
       // A successful status is not enough: the provider response must contain
-      // a usable amount and currency, and both must match the server's order.
-      const receivedAmount = Number(verificationResult.amount);
-      const requiredAmount = Number(payment.amount);
-      const receivedCurrency = String(verificationResult.currency || "").trim().toUpperCase();
-      const requiredCurrency = String(payment.currency || "").trim().toUpperCase();
+      // a usable amount and currency matching the server's order under the canonical helper.
+      const amountCheck = normalizeModemPayAmount({
+        receivedAmount: verificationResult.amount,
+        expectedAmount: payment.amount,
+        receivedCurrency: verificationResult.currency,
+        expectedCurrency: payment.currency,
+      });
 
-      if (!Number.isFinite(receivedAmount) || receivedAmount <= 0 || !Number.isFinite(requiredAmount) || requiredAmount <= 0 || !receivedCurrency || !requiredCurrency) {
+      if (!amountCheck.ok && (amountCheck.code === "invalid_amount" || amountCheck.code === "missing_currency")) {
         payment.auditLogs = Array.isArray(payment.auditLogs) ? payment.auditLogs : [];
         payment.paymentError = "Provider verification did not return a valid amount and currency; access remains locked.";
         payment.auditLogs.push(createAuditLog("payment_verification_incomplete", payment.paymentError));
@@ -1203,35 +1343,19 @@ exports.verifyPayment = async (req, res) => {
         });
       }
 
-      // Some provider endpoints report integer minor units; normalize only when
-      // the difference clearly indicates a 100x minor-unit representation.
-      const normalizedReceived = receivedAmount > requiredAmount * 50 ? receivedAmount / 100 : receivedAmount;
-      if (Math.abs(normalizedReceived - requiredAmount) > 0.01) {
+      if (!amountCheck.ok) {
         payment.status = "failed";
         payment.verificationStatus = "rejected";
-        payment.paymentError = `Amount mismatch: received ${normalizedReceived}, expected ${requiredAmount}`;
+        payment.paymentError = amountCheck.reason;
         payment.auditLogs = Array.isArray(payment.auditLogs) ? payment.auditLogs : [];
-        payment.auditLogs.push(createAuditLog("payment_amount_mismatch", payment.paymentError));
+        payment.auditLogs.push(createAuditLog(amountCheck.code === "currency_mismatch" ? "payment_currency_mismatch" : "payment_amount_mismatch", payment.paymentError));
         await payment.save();
         return res.status(400).json({
           success: false,
           status: "failed",
-          message: "Payment amount does not match the order. Access denied.",
-          data: formatPayment(payment),
-        });
-      }
-
-      if (receivedCurrency !== requiredCurrency) {
-        payment.status = "failed";
-        payment.verificationStatus = "rejected";
-        payment.paymentError = `Currency mismatch: received ${receivedCurrency}, expected ${requiredCurrency}`;
-        payment.auditLogs = Array.isArray(payment.auditLogs) ? payment.auditLogs : [];
-        payment.auditLogs.push(createAuditLog("payment_currency_mismatch", payment.paymentError));
-        await payment.save();
-        return res.status(400).json({
-          success: false,
-          status: "failed",
-          message: "Payment currency does not match the order. Access denied.",
+          message: amountCheck.code === "currency_mismatch"
+            ? "Payment currency does not match the order. Access denied."
+            : "Payment amount does not match the order. Access denied.",
           data: formatPayment(payment),
         });
       }
@@ -1243,7 +1367,7 @@ exports.verifyPayment = async (req, res) => {
       payment.paymentSource = "Modem Pay";
       payment.verificationStatus = "verified";
       payment.status = "completed";
-      payment.verifiedAt = new Date();
+      payment.verifiedAt = payment.verifiedAt || new Date();
       payment.auditLogs = Array.isArray(payment.auditLogs) ? payment.auditLogs : [];
       payment.auditLogs.push(createAuditLog("payment_verified", `Payment verified with Modem Pay: ${payment.paymentId}`));
       await payment.save();
@@ -1293,13 +1417,16 @@ exports.handleModemPayWebhook = async (req, res) => {
       return res.status(401).json({ success: false, message: "Missing signature" });
     }
 
+    const runtimeWebhookSecret = sanitizeEnvValue(
+      process.env.MODEM_PAY_WEBHOOK_SECRET,
+      "MODEM_PAY_WEBHOOK_SECRET",
+    );
     const webhookSecret =
-      process.env.MODEM_PAY_WEBHOOK_SECRET || MODEM_PAY_WEBHOOK_SECRET;
+      !isPlaceholderWebhookSecret(runtimeWebhookSecret)
+        ? runtimeWebhookSecret
+        : MODEM_PAY_WEBHOOK_SECRET;
     const hasConfiguredSecret = Boolean(
-      webhookSecret &&
-        !/^(replace_with_|your_|placeholder|change_me)/i.test(
-          String(webhookSecret).trim(),
-        ),
+      webhookSecret && !isPlaceholderWebhookSecret(webhookSecret),
     );
     const signatureSecrets = [];
     if (hasConfiguredSecret) signatureSecrets.push(webhookSecret);
@@ -1403,44 +1530,53 @@ exports.handleModemPayWebhook = async (req, res) => {
       return res.status(200).json({ success: true, message: "Duplicate webhook ignored" });
     }
 
+    if (typeof data?.test_mode !== "undefined") {
+      const webhookIsTestMode =
+        data.test_mode === true || String(data.test_mode).toLowerCase() === "true";
+      if (webhookIsTestMode !== MODEM_PAY_SANDBOX) {
+        return res.status(400).json({
+          success: false,
+          message: "Webhook test/live mode does not match server configuration",
+        });
+      }
+    }
+
     if (
       payment.status === "completed" &&
       payment.verificationStatus === "verified" &&
       event !== "charge.refunded"
     ) {
+      await completePayment(payment);
       payment.webhookEventIds.push(eventId);
       await payment.save();
       return res.status(200).json({ success: true, message: "Payment already completed" });
     }
 
     if (event === "charge.succeeded") {
-      const webhookAmount = Number(data.amount);
-      const expectedAmount = Number(payment.amount);
-      const webhookCurrency = String(data.currency || "").trim().toUpperCase();
-      const expectedCurrency = String(payment.currency || "").trim().toUpperCase();
+      const amountCheck = normalizeModemPayAmount({
+        receivedAmount: data.amount,
+        expectedAmount: payment.amount,
+        receivedCurrency: data.currency,
+        expectedCurrency: payment.currency,
+      });
 
-      if (!Number.isFinite(webhookAmount) || webhookAmount <= 0 || !Number.isFinite(expectedAmount) || expectedAmount <= 0 || !webhookCurrency || !expectedCurrency) {
+      if (!amountCheck.ok && (amountCheck.code === "invalid_amount" || amountCheck.code === "missing_currency")) {
         return res.status(400).json({ success: false, message: "Webhook amount or currency is missing; payment remains unverified" });
       }
 
-      if (Math.abs(webhookAmount - expectedAmount) > 0.01) {
+      if (!amountCheck.ok) {
         payment.status = "failed";
         payment.verificationStatus = "rejected";
-        payment.paymentError = "Webhook amount mismatch";
+        payment.paymentError = `Webhook ${amountCheck.reason}`;
         payment.auditLogs = Array.isArray(payment.auditLogs) ? payment.auditLogs : [];
-        payment.auditLogs.push(createAuditLog("webhook_amount_mismatch", payment.paymentError));
+        payment.auditLogs.push(createAuditLog(amountCheck.code === "currency_mismatch" ? "webhook_currency_mismatch" : "webhook_amount_mismatch", payment.paymentError));
         await payment.save();
-        return res.status(400).json({ success: false, message: "Transaction amount does not match the order" });
-      }
-
-      if (webhookCurrency !== expectedCurrency) {
-        payment.status = "failed";
-        payment.verificationStatus = "rejected";
-        payment.paymentError = `Webhook currency mismatch: received ${webhookCurrency}, required ${expectedCurrency}`;
-        payment.auditLogs = Array.isArray(payment.auditLogs) ? payment.auditLogs : [];
-        payment.auditLogs.push(createAuditLog("webhook_currency_mismatch", payment.paymentError));
-        await payment.save();
-        return res.status(400).json({ success: false, message: "Transaction currency does not match the order" });
+        return res.status(400).json({
+          success: false,
+          message: amountCheck.code === "currency_mismatch"
+            ? "Transaction currency does not match the order"
+            : "Transaction amount does not match the order",
+        });
       }
 
       const verificationResult = await verifyModemPayPaymentRecord(payment, {
@@ -1471,7 +1607,7 @@ exports.handleModemPayWebhook = async (req, res) => {
 
       payment.status = "completed";
       payment.verificationStatus = "verified";
-      payment.verifiedAt = new Date();
+      payment.verifiedAt = payment.verifiedAt || new Date();
       payment.transactionId = verificationResult.transactionId || providerIntentId;
       payment.gatewayReference =
         verificationResult.gatewayReference ||
@@ -1485,9 +1621,12 @@ exports.handleModemPayWebhook = async (req, res) => {
     } else if (
       ["charge.failed", "charge.cancelled", "payment_intent.cancelled", "payment_intent.expired"].includes(event)
     ) {
-      payment.status = "failed";
+      const isCancelledEvent = event.includes("cancelled");
+      payment.status = isCancelledEvent ? "cancelled" : event.includes("expired") ? "expired" : "failed";
       payment.verificationStatus = "rejected";
-      payment.paymentError = "Payment failed or was cancelled by Modem Pay";
+      payment.paymentError = isCancelledEvent
+        ? "Payment was cancelled on Modem Pay"
+        : "Payment failed or expired on Modem Pay";
       payment.auditLogs = Array.isArray(payment.auditLogs) ? payment.auditLogs : [];
       payment.auditLogs.push(createAuditLog("webhook_failed", payment.paymentError));
       payment.webhookEventIds.push(eventId);
@@ -1531,21 +1670,17 @@ exports.handleWaveWebhook = async (req, res) => {
     const { data } = req.body;
 
     const signature = req.headers["x-wave-signature"];
-    // If a webhook secret is configured, require a valid signature. If not configured, warn and accept payloads (dev only).
-    if (WAVE_WEBHOOK_SECRET) {
-      if (!signature) {
-        console.warn("Missing webhook signature while WAVE_WEBHOOK_SECRET is configured");
-        return res.status(401).json({ success: false, message: "Missing signature" });
-      }
-      if (!verifyWaveSignature(req.body, signature)) {
-        console.warn("Invalid webhook signature");
-        return res.status(401).json({ success: false, message: "Invalid signature" });
-      }
-    } else if (signature) {
-      // If secret not configured but signature present, warn that it cannot be verified
-      console.warn("Webhook signature present but WAVE_WEBHOOK_SECRET is not set; cannot verify signature");
-    } else {
-      console.warn("Warning: WAVE_WEBHOOK_SECRET not set. Webhook signatures will not be trusted.");
+    if (!WAVE_WEBHOOK_SECRET) {
+      console.warn("Rejecting Wave webhook: WAVE_WEBHOOK_SECRET is not configured");
+      return res.status(503).json({ success: false, message: "Wave webhook verification is not configured" });
+    }
+    if (!signature) {
+      console.warn("Missing webhook signature while WAVE_WEBHOOK_SECRET is configured");
+      return res.status(401).json({ success: false, message: "Missing signature" });
+    }
+    if (!verifyWaveSignature(req.body, signature)) {
+      console.warn("Invalid webhook signature");
+      return res.status(401).json({ success: false, message: "Invalid signature" });
     }
 
     if (!data?.event || !data.data) {
@@ -1565,12 +1700,28 @@ exports.handleWaveWebhook = async (req, res) => {
     }
 
     if (eventType === "charge.success") {
+      if (payload.amount !== undefined && Math.abs(Number(payload.amount) - Number(payment.amount)) > 0.01) {
+        console.warn(`Webhook amount mismatch for ${payment.paymentId}: expected ${payment.amount}, got ${payload.amount}`);
+        return res.status(400).json({ success: false, message: "Webhook payment amount mismatch" });
+      }
+      if (
+        payload.currency &&
+        payment.currency &&
+        String(payload.currency).toUpperCase() !== String(payment.currency).toUpperCase()
+      ) {
+        console.warn(`Webhook currency mismatch for ${payment.paymentId}: expected ${payment.currency}, got ${payload.currency}`);
+        return res.status(400).json({ success: false, message: "Webhook currency mismatch" });
+      }
+
+      if (payment.status === "completed" && payment.verificationStatus === "verified") {
+        await completePayment(payment);
+        return res.status(200).json({ success: true, message: "Webhook already processed" });
+      }
+
       payment.status = "completed";
       payment.verificationStatus = "verified";
       payment.transactionId = payment.transactionId || transactionId || payment.paymentId;
       payment.gatewayReference = payment.gatewayReference || gatewayReference;
-      payment.amount = payload.amount ?? payment.amount;
-      payment.currency = payload.currency || payment.currency;
       payment.verifiedAt = payment.verifiedAt || new Date();
       payment.auditLogs = Array.isArray(payment.auditLogs) ? payment.auditLogs : [];
       payment.auditLogs.push(createAuditLog("webhook_verified", `Webhook verified payment ${payment.paymentId}`));
@@ -1933,7 +2084,7 @@ exports.exportPayments = async (req, res) => {
         row.approvedAt ? new Date(row.approvedAt).toISOString() : "",
         row.approvalReason,
         row.createdAt ? new Date(row.createdAt).toISOString() : "",
-      ].map((value) => `"${String(value || "").replace(/"/g, '""')}"`).join(",")),
+      ].map((value) => escapeCsvCell(value)).join(",")),
     ].join("\n");
 
     const filename = `payments_export_${Date.now()}.${format === "excel" ? "xls" : "csv"}`;
@@ -2004,20 +2155,17 @@ const verifyModemPayPaymentRecord = async (payment, { transactionId, gatewayRefe
       };
     }
 
-    const amount = Number(resolvedPayload.amount);
-    const currency = String(resolvedPayload.currency || "").trim().toUpperCase();
-    const expectedAmount = Number(payment.amount);
-    const expectedCurrency = String(payment.currency || "").trim().toUpperCase();
-    if (
-      !Number.isFinite(amount) ||
-      !Number.isFinite(expectedAmount) ||
-      Math.abs(amount - expectedAmount) > 0.01 ||
-      currency !== expectedCurrency
-    ) {
+    const providerAmountCheck = normalizeModemPayAmount({
+      receivedAmount: resolvedPayload.amount,
+      expectedAmount: payment.amount,
+      receivedCurrency: resolvedPayload.currency,
+      expectedCurrency: payment.currency,
+    });
+    if (!providerAmountCheck.ok) {
       return {
         verified: false,
         status: "failed",
-        reason: "Provider amount or currency does not match the payment order",
+        reason: providerAmountCheck.reason || "Provider amount or currency does not match the payment order",
       };
     }
 
@@ -2037,7 +2185,8 @@ const verifyModemPayPaymentRecord = async (payment, { transactionId, gatewayRefe
       };
     }
 
-    const testModeValue = resolvedPayload.test_mode ?? payload.test_mode;
+    const testModeValue =
+      resolvedPayload.test_mode ?? payload.test_mode ?? responseBody.test_mode;
     if (typeof testModeValue === "undefined") {
       return {
         verified: false,
@@ -2073,8 +2222,8 @@ const verifyModemPayPaymentRecord = async (payment, { transactionId, gatewayRefe
     return {
       verified: true,
       status: "verified",
-      amount,
-      currency,
+      amount: providerAmountCheck.normalizedAmount,
+      currency: providerAmountCheck.currency,
       transactionId: providerId || transactionId || payment.transactionId,
       gatewayReference: String(
         resolvedPayload.transaction_reference ||

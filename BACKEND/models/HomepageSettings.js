@@ -136,6 +136,9 @@ const homepageSettingsSchema = new mongoose.Schema(
       badge: { type: String, default: "ABOUT ESNex Learning" },
       title: { type: String, default: "Empowering Students. Transforming Education." },
       subtitle: { type: String, default: "ESNex Learning is a modern online learning and assessment platform built to help students prepare for WAEC/WASSCE and other examinations." },
+      founderName: { type: String, default: "Ebrima Sowe" },
+      founderRole: { type: String, default: "Founder & Director — ESNEX Learning" },
+      founderImageUrl: { type: String, default: "https://res.cloudinary.com/dl2uffxyl/image/upload/v1778113664/eboy_bkjhmd.png" },
       primaryCtaText: { type: String, default: "Explore Courses" },
       primaryCtaLink: { type: String, default: "/courses" },
       secondaryCtaText: { type: String, default: "Start Assessment" },
@@ -170,7 +173,7 @@ const homepageSettingsSchema = new mongoose.Schema(
     contact: {
       heroTitle: { type: String, default: "We Would Love To Hear From You" },
       heroSubtitle: { type: String, default: "Have questions or need help? Reach out to us anytime, and our team will respond with fast, friendly support." },
-      email: { type: String, default: "support@esnex.com" },
+      email: { type: String, default: "esnexhelpdesk@gmail.com" },
       phone: { type: String, default: "+220 123 4567" },
       whatsapp: { type: String, default: "+220 123 4567" },
       location: { type: String, default: "Brikama, West Coast Region, The Gambia" },
@@ -179,9 +182,9 @@ const homepageSettingsSchema = new mongoose.Schema(
       cards: [
         {
           title: { type: String, default: "Email Us" },
-          detail: { type: String, default: "support@esnex.com\ninfo@esnex.com" },
+          detail: { type: String, default: "esnexhelpdesk@gmail.com" },
           icon: { type: String, default: "✉️" },
-          action: { type: String, default: "mailto:support@esnex.com" },
+          action: { type: String, default: "mailto:esnexhelpdesk@gmail.com" },
         },
       ],
       faqs: [
@@ -199,7 +202,7 @@ const homepageSettingsSchema = new mongoose.Schema(
     },
     footer: {
       contactInfo: { type: String, default: "Support Center" },
-      email: { type: String, default: "support@esnex.com" },
+      email: { type: String, default: "esnexhelpdesk@gmail.com" },
       phone: { type: String, default: "+232 76 123 456" },
       address: { type: String, default: "Freetown, Sierra Leone" },
       social: {

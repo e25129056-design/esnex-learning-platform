@@ -1,14 +1,13 @@
-export const DEFAULT_PRODUCTION_API_BASE =
-  "https://esnex-learning-platform.onrender.com/api";
+export const DEFAULT_PRODUCTION_API_BASE = "/api";
 
 export function resolveApiBase(configuredApiUrl, isProduction) {
   const configured = String(configuredApiUrl || "").trim();
-  if (!configured) {
-    return isProduction ? DEFAULT_PRODUCTION_API_BASE : "/api";
+  if (!configured || configured === "/api") {
+    return "/api";
   }
 
   if (isProduction && !/^https:\/\//i.test(configured)) {
-    return DEFAULT_PRODUCTION_API_BASE;
+    return "/api";
   }
 
   const normalized = configured.replace(/\/+$/, "");

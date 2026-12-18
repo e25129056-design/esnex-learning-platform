@@ -26,10 +26,18 @@ const getModel = (modelName) => {
     if (mongoose.modelNames().includes(modelName)) return mongoose.model(modelName);
 
     const modelFiles = {
+      user: "user",
       User: "user",
+      Course: "Courses",
+      Courses: "Courses",
       Enrollment: "Enrollment",
       Quiz: "Quiz",
+      attempt: "Attempt",
       Attempt: "Attempt",
+      Assessment: "Assessment",
+      GlobalAssessment: "Assessment",
+      CourseSectionAssessment: "Assessment",
+      StandardAssessment: "StandardAssessment",
       AssessmentAttempt: "AssessmentAttempt",
       AssessmentEnrollment: "StandardAssessmentEnrollment",
       Payment: "Payment",
@@ -38,10 +46,12 @@ const getModel = (modelName) => {
       Certificate: "Certificate",
       Role: "Role",
       HomepageSettings: "HomepageSettings",
+      ContactInquiry: "ContactInquiry",
     };
     const fileName = modelFiles[modelName] || modelName;
     const modelModule = require(`../models/${fileName}`);
     if (modelModule && modelModule[modelName]) return modelModule[modelName];
+    if (modelName === "Courses" && modelModule && modelModule.Course) return modelModule.Course;
     return modelModule;
   }
 
@@ -67,6 +77,7 @@ const getModel = (modelName) => {
     case "Payment": return mockDb.PaymentMock;
     case "Message": return mockDb.MessageMock;
     case "Lecturer": return mockDb.LecturerMock;
+    case "ContactInquiry": return mockDb.ContactInquiryMock;
     default: throw new Error(`No mock model for ${modelName}`);
   }
 };

@@ -1,385 +1,518 @@
-import React, { useState, useEffect, useContext } from "react";
-import { useNavigate } from "react-router-dom";
+import { useState, useEffect, useContext, useMemo } from "react";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
+import {
+  Search,
+  BookOpen,
+  CheckCircle2,
+  SlidersHorizontal,
+  ArrowRight,
+  Layers,
+  GraduationCap,
+} from "lucide-react";
 import axios from "../api/axios";
 import { isLoggedIn } from "../utils/auth";
 import { AuthContext } from "../context/AuthContext";
-import "../styles/courses-page.css";
+import Footer from "../components/Footer";
+import {
+  SUBJECT_CATEGORIES,
+  HERO_DEFAULT_IMAGE,
+  getSubjectMeta,
+  resolveMediaUrl,
+  formatDalasi,
+} from "../utils/subjectAssets";
 
-const PLACEHOLDER_IMAGE = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'%3E%3Crect width='400' height='200' fill='%23e5e7eb'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%23737475' font-family='Arial, sans-serif' font-size='24'%3ECourse Image%3C/text%3E%3C/svg%3E";
-
-const Courses = () => {
+export default function Courses() {
   const { user } = useContext(AuthContext);
   const navigate = useNavigate();
+  const [searchParams, setSearchParams] = useSearchParams();
+
   const [courses, setCourses] = useState([]);
   const [enrollments, setEnrollments] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
-  const [enrolling, setEnrolling] = useState(null);
-  const [searchTerm, setSearchTerm] = useState("");
-  const [selectedCategory, setSelectedCategory] = useState("all");
+
+  const [searchTerm, setSearchTerm] = useState(searchParams.get("q") || "");
+  const [selectedCategory, setSelectedCategory] = useState(
+    searchParams.get("category") || "all"
+  );
   const [selectedLevel, setSelectedLevel] = useState("all");
   const [selectedPrice, setSelectedPrice] = useState("all");
+  const [showAllCategories, setShowAllCategories] = useState(false);
   const [currentPage, setCurrentPage] = useState(1);
-  const [itemsPerPage, setItemsPerPage] = useState(12);
-
-  // Quick stats data
-  const stats = [
-    {
-      icon: "📚",
-      value: courses.length,
-      label: "Total Courses"
-    },
-    {
-      icon: "👥",
-      value: "2,500+",
-      label: "Students"
-    },
-    {
-      icon: "⭐",
-      value: "4.8",
-      label: "Avg Rating"
-    },
-    {
-      icon: "🎓",
-      value: "95%",
-      label: "Completion"
-    }
-  ];
-
-  const loadCourses = async () => {
-    setLoading(true);
-    setError(null);
-
-    try {
-      const response = await axios.get("/courses");
-      setCourses(response.data.courses || response.data || []);
-    } catch (err) {
-      setError(err.response?.data?.message || "Unable to load courses");
-      console.error("Error loading courses:", err);
-    } finally {
-      setLoading(false);
-    }
-  };
-
-  const loadEnrollments = async () => {
-    if (!user) return;
-
-    try {
-      const response = await axios.get("/enrollments/my-courses");
-      setEnrollments(response.data || []);
-    } catch (err) {
-      console.error("Failed to load enrollments", err);
-    }
-  };
-
-  const filterCourses = () => {
-    // This will be handled in the filteredCourses computation below
-  };
+  const itemsPerPage = 12;
 
   useEffect(() => {
-    loadCourses();
-    loadEnrollments();
+    const qParam = searchParams.get("q") || "";
+    const catParam = searchParams.get("category") || "all";
+    setSearchTerm(qParam);
+    setSelectedCategory(catParam);
+    setCurrentPage(1);
+  }, [searchParams]);
+
+  useEffect(() => {
+    let active = true;
+    const loadData = async () => {
+      setLoading(true);
+      setError(null);
+      try {
+        const res = await axios.get("/courses");
+        if (!active) return;
+        const list = res.data?.courses || res.data || [];
+        setCourses(Array.isArray(list) ? list : []);
+      } catch (err) {
+        if (!active) return;
+        setError(err.response?.data?.message || "Unable to load courses right now.");
+      } finally {
+        if (active) setLoading(false);
+      }
+
+      if (user || isLoggedIn()) {
+        try {
+          const enr = await axios.get("/enrollments/my-courses");
+          if (active && Array.isArray(enr.data)) {
+            setEnrollments(enr.data);
+          }
+        } catch (err) {
+          console.error("Failed to load enrollments", err);
+        }
+      }
+    };
+    loadData();
+    return () => {
+      active = false;
+    };
   }, [user]);
 
-  useEffect(() => {
-    filterCourses();
+  const handleCategorySelect = (cat) => {
+    setSelectedCategory(cat);
+    setCurrentPage(1);
+    const next = new URLSearchParams(searchParams);
+    if (cat === "all") next.delete("category");
+    else next.set("category", cat);
+    setSearchParams(next, { replace: true });
+  };
+
+  const handleSearchChange = (value) => {
+    setSearchTerm(value);
+    setCurrentPage(1);
+    const next = new URLSearchParams(searchParams);
+    if (!value.trim()) next.delete("q");
+    else next.set("q", value);
+    setSearchParams(next, { replace: true });
+  };
+
+  // Merge standard 19 ESNEX subjects with any additional categories present on DB courses
+  const availableCategories = useMemo(() => {
+    const set = new Set(SUBJECT_CATEGORIES);
+    courses.forEach((c) => {
+      if (c.category && String(c.category).trim()) {
+        set.add(String(c.category).trim());
+      }
+    });
+    return Array.from(set);
+  }, [courses]);
+
+  const visibleSidebarCategories = showAllCategories
+    ? availableCategories
+    : availableCategories.slice(0, 10);
+
+  const filteredCourses = useMemo(() => {
+    const q = searchTerm.trim().toLowerCase();
+    const catNorm = selectedCategory.toLowerCase();
+
+    return courses
+      .filter((course) => {
+        const title = String(course.title || "").toLowerCase();
+        const desc = String(course.description || "").toLowerCase();
+        const cat = String(course.category || "").toLowerCase();
+        const instructor =
+          typeof course.instructor === "string"
+            ? course.instructor.toLowerCase()
+            : String(course.instructor?.name || "").toLowerCase();
+
+        const matchesSearch =
+          !q || title.includes(q) || desc.includes(q) || cat.includes(q) || instructor.includes(q);
+
+        const matchesCategory =
+          selectedCategory === "all" ||
+          cat === catNorm ||
+          cat.includes(catNorm) ||
+          title.includes(catNorm);
+
+        const level = String(course.level || "Beginner");
+        const matchesLevel =
+          selectedLevel === "all" || level.toLowerCase() === selectedLevel.toLowerCase();
+
+        const price = Number(course.price || 0);
+        let matchesPrice = true;
+        if (selectedPrice === "free") matchesPrice = Boolean(course.isFree) || price === 0;
+        else if (selectedPrice === "under1500") matchesPrice = !course.isFree && price > 0 && price < 1500;
+        else if (selectedPrice === "1500to2500") matchesPrice = price >= 1500 && price <= 2500;
+        else if (selectedPrice === "above2500") matchesPrice = price > 2500;
+
+        return matchesSearch && matchesCategory && matchesLevel && matchesPrice;
+      })
+      .sort((a, b) => Number(b.enrollmentCount || 0) - Number(a.enrollmentCount || 0));
   }, [courses, searchTerm, selectedCategory, selectedLevel, selectedPrice]);
 
-  const enroll = (course, accessType = "full") => {
-    if (!isLoggedIn()) {
-      navigate("/login");
-      return;
-    }
-
-    navigate(`/payment/${course._id}`, { state: { course, accessType, email: user?.email } });
-  };
-
-  const getProgressBadge = (course) => {
-    // Simulate progress based on enrollment or random for demo
-    const progress = course.progress || Math.floor(Math.random() * 100);
-    if (progress >= 80) return { text: "Complete", type: "complete" };
-    if (progress > 0) return { text: `${progress}% Complete`, type: "in-progress" };
-    if (course.enrollmentCount > 50) return { text: "Best Seller", type: "bestseller" };
-    if (course.rating > 4.5) return { text: "Popular", type: "popular" };
-    return { text: "New Course", type: "new" };
-  };
-
-  const getCourseIcon = (title, category) => {
-    const lowerTitle = title.toLowerCase();
-    const lowerCategory = category.toLowerCase();
-
-    if (lowerTitle.includes('math') || lowerCategory.includes('math')) return '🧮';
-    if (lowerTitle.includes('english') || lowerTitle.includes('language') || lowerCategory.includes('english')) return '📚';
-    if (lowerTitle.includes('science') || lowerCategory.includes('science')) return '🧪';
-    if (lowerTitle.includes('computer') || lowerTitle.includes('it') || lowerCategory.includes('it')) return '💻';
-    if (lowerTitle.includes('business') || lowerCategory.includes('commerce')) return '💼';
-    if (lowerTitle.includes('art') || lowerCategory.includes('arts')) return '🎨';
-    return '📖'; // default book icon
-  };
-
-  const getCourseClass = (category) => {
-    const lowerCategory = category.toLowerCase();
-    if (lowerCategory.includes('math')) return 'course-math';
-    if (lowerCategory.includes('english')) return 'course-english';
-    if (lowerCategory.includes('science')) return 'course-science';
-    if (lowerCategory.includes('it')) return 'course-it';
-    return 'course-default';
-  };
-
-  const getInstructorInitials = (name) => {
-    if (!name) return "IN";
-    return name
-      .split(" ")
-      .filter((word) => word)
-      .map((word) => word[0])
-      .join("")
-      .substring(0, 2)
-      .toUpperCase();
-  };
-
-  const getBadgeType = (course, index) => {
-    if (course.enrollment > 100 || course.enrollmentCount > 100) return "bestseller";
-    if (course.rating > 4.5) return "popular";
-    if (course.createdAt && new Date(course.createdAt) > new Date(Date.now() - 30 * 24 * 60 * 60 * 1000)) return "new";
-    return "certified";
-  };
-
-  const getBadgeText = (type) => {
-    switch (type) {
-      case "bestseller": return "Bestseller";
-      case "popular": return "Popular";
-      case "new": return "New";
-      case "certified": return "Certified";
-      default: return "Premium";
-    }
-  };
-
-  // Filter and sort courses
-  const filteredCourses = courses
-    .filter((course) => {
-      const title = course.title || "";
-      const matchesSearch = title.toLowerCase().includes(searchTerm.toLowerCase()) ||
-                           (course.description || "").toLowerCase().includes(searchTerm.toLowerCase());
-      const category = course.category || "IT";
-      const level = course.level || "Beginner";
-      const matchesCategory = selectedCategory === "all" || category === selectedCategory;
-      const matchesLevel = selectedLevel === "all" || level === selectedLevel;
-      const coursePrice = Number(course.price || 0);
-
-      let matchesPrice = true;
-      if (selectedPrice === "Under D1000") matchesPrice = coursePrice < 1000;
-      else if (selectedPrice === "D1000 - D2000") matchesPrice = coursePrice >= 1000 && coursePrice <= 2000;
-      else if (selectedPrice === "D2000+") matchesPrice = coursePrice > 2000;
-
-      return matchesSearch && matchesCategory && matchesLevel && matchesPrice;
-    })
-    .sort((a, b) => (b.enrollment || 0) - (a.enrollment || 0)); // Sort by popularity
-
-  // Pagination
-  const totalPages = Math.ceil(filteredCourses.length / itemsPerPage);
+  const totalPages = Math.max(1, Math.ceil(filteredCourses.length / itemsPerPage));
   const startIndex = (currentPage - 1) * itemsPerPage;
   const currentCourses = filteredCourses.slice(startIndex, startIndex + itemsPerPage);
 
-  if (loading) {
-    return (
-      <div className="courses-page">
-        <div className="courses-container">
-          <div className="courses-loading">Loading premium courses...</div>
-        </div>
-      </div>
-    );
-  }
-
-  if (error) {
-    return (
-      <div className="courses-page">
-        <div className="courses-container">
-          <div className="courses-error">{error}</div>
-        </div>
-      </div>
-    );
-  }
+  const enroll = (course) => {
+    if (!isLoggedIn()) {
+      navigate("/login", { state: { from: `/course/${course._id}` } });
+      return;
+    }
+    navigate(`/payment/${course._id}`, {
+      state: { course, accessType: "full", email: user?.email },
+    });
+  };
 
   return (
-    <div className="min-h-screen bg-foundation py-24 px-8">
-      <div className="max-w-7xl mx-auto space-y-16">
-        {/* Header Section */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-12 border-b border-border pb-16">
-          <div className="space-y-6 max-w-2xl">
-            <div className="inline-flex items-center gap-3 px-4 py-2 bg-primary/10 rounded-full border border-primary/20">
-              <span className="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-              <span className="text-[10px] font-black uppercase tracking-widest text-primary">Academic Excellence</span>
+    <div className="min-h-screen flex flex-col bg-[#F4F7FB] dark:bg-slate-950">
+      {/* Header Banner */}
+      <section className="bg-gradient-to-r from-[#082B59] to-[#0E3E7B] text-white py-10 lg:py-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-6 items-center">
+          <div className="lg:col-span-8 space-y-2.5">
+            <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#F5B82E]">
+              <GraduationCap className="w-4 h-4" />
+              <span>Course Catalog</span>
             </div>
-            <h1 className="text-6xl font-black tracking-tightest leading-none">
-              Explore Our <span className="text-primary italic">Knowledge</span> Base
-            </h1>
-            <p className="text-xl text-text-secondary font-medium leading-relaxed">
-              Curated professional courses designed to empower the next generation of West African innovators.
+            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">Our Courses</h1>
+            <p className="text-sm sm:text-base text-slate-200 max-w-2xl leading-relaxed">
+              Explore structured WASSCE &amp; professional courses across Sciences, Mathematics, English, Commerce, and Humanities.
             </p>
           </div>
-          
-          <div className="flex flex-wrap gap-4">
-            {stats.map((stat, i) => (
-              <div key={i} className="px-8 py-4 bg-surface border border-border rounded-2xl flex flex-col items-center gap-1 group hover:border-primary/50 transition-all">
-                <div className="text-2xl font-black font-mono tracking-tightest">{stat.value}</div>
-                <div className="text-[8px] font-black text-text-muted uppercase tracking-widest">{stat.label}</div>
+          <div className="lg:col-span-4 hidden lg:block">
+            <div className="h-36 rounded-xl overflow-hidden border border-white/15 bg-white/10">
+              <img
+                src={HERO_DEFAULT_IMAGE}
+                alt="ESNEX Courses"
+                className="w-full h-full object-cover opacity-90"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Main Content Layout: Left Categories Sidebar + Right Catalog */}
+      <div className="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-10 flex-1">
+        <div className="grid lg:grid-cols-12 gap-8 items-start">
+          {/* Left Sidebar Filters */}
+          <aside className="lg:col-span-3 space-y-5">
+            <div className="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
+              <div className="flex items-center justify-between mb-4">
+                <h2 className="text-sm font-bold text-[#082B59] dark:text-white flex items-center gap-2">
+                  <Layers className="w-4 h-4 text-[#08B7B0]" />
+                  Categories
+                </h2>
+                {selectedCategory !== "all" && (
+                  <button
+                    type="button"
+                    onClick={() => handleCategorySelect("all")}
+                    className="text-xs font-semibold text-[#08B7B0] hover:underline"
+                  >
+                    Reset
+                  </button>
+                )}
               </div>
-            ))}
-          </div>
-        </div>
 
-        {/* Controls Section */}
-        <div className="flex flex-col lg:flex-row gap-6 sticky top-24 z-30 bg-foundation/80 backdrop-blur-xl p-4 rounded-2xl border border-border">
-          <div className="flex-1 relative group">
-            <span className="absolute left-4 top-1/2 -translate-y-1/2 text-xl opacity-50 group-focus-within:opacity-100 transition-opacity">🔍</span>
-            <input
-              type="text"
-              placeholder="Search by subject, level or instructor..."
-              value={searchTerm}
-              onChange={(e) => setSearchTerm(e.target.value)}
-              className="w-full pl-12 pr-6 py-4 bg-surface border border-border rounded-xl focus:ring-4 focus:ring-primary/10 focus:border-primary outline-none transition-all font-bold"
-            />
-          </div>
-          
-          <div className="flex flex-wrap gap-4">
-            {[
-              { id: 'filter-category', value: selectedCategory, setter: setSelectedCategory, options: ['All Categories', 'IT', 'Science', 'Commerce', 'Arts', 'Language'] },
-              { id: 'filter-level', value: selectedLevel, setter: setSelectedLevel, options: ['All Levels', 'Beginner', 'Intermediate', 'Advanced'] },
-            ].map((filter, i) => (
-              <select
-                key={i}
-                value={filter.value}
-                onChange={(e) => { filter.setter(e.target.value); setCurrentPage(1); }}
-                className="px-6 py-4 bg-surface border border-border rounded-xl font-black uppercase tracking-widest text-[10px] focus:ring-4 focus:ring-primary/10 outline-none cursor-pointer hover:border-primary/30 transition-all"
-              >
-                {filter.options.map(opt => <option key={opt} value={opt === 'All Categories' || opt === 'All Levels' ? 'all' : opt}>{opt}</option>)}
-              </select>
-            ))}
-          </div>
-        </div>
-
-        {/* Grid Section */}
-        {currentCourses.length === 0 ? (
-          <div className="h-96 flex flex-col items-center justify-center text-center space-y-6 bg-surface/30 rounded-3xl border border-dashed border-border">
-            <div className="text-6xl grayscale">🔎</div>
-            <div className="space-y-2">
-              <h3 className="text-2xl font-black tracking-tightest">No matches found</h3>
-              <p className="text-text-muted font-medium">Try adjusting your filters to find what you're looking for.</p>
-            </div>
-            <button onClick={() => { setSearchTerm(''); setSelectedCategory('all'); setSelectedLevel('all'); }} className="btn-primary">Clear Filters</button>
-          </div>
-        ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-            {currentCourses.map((course, i) => {
-              const instructorName = typeof course.instructor === "string" ? course.instructor : course.instructor?.name || "Course Instructor";
-              const isEnrolled = enrollments.some(e => (e.course?._id || e.course)?.toString() === course._id);
-              const progressBadge = getProgressBadge(course);
-              const courseIcon = getCourseIcon(course.title, course.category || "IT");
-
-              return (
-                <div 
-                  key={course._id} 
-                  className="card group hover:scale-[1.02]"
-                  onClick={() => navigate(`/course/${course._id}`)}
-                >
-                  <div className="aspect-[16/10] bg-foundation relative overflow-hidden flex items-center justify-center text-8xl font-black text-primary/5 transition-colors group-hover:bg-primary/5">
-                    {courseIcon}
-                    <div className="absolute top-4 left-4 flex flex-col gap-2">
-                      <div className="px-3 py-1 bg-surface/90 backdrop-blur shadow-sm rounded-lg text-[8px] font-black uppercase tracking-widest text-primary border border-primary/10">
-                        {course.category || 'Professional'}
-                      </div>
-                      {progressBadge.type === 'complete' && (
-                        <div className="px-3 py-1 bg-success text-white rounded-lg text-[8px] font-black uppercase tracking-widest">
-                          Completed
-                        </div>
-                      )}
-                    </div>
-                  </div>
-
-                  <div className="p-8 space-y-6">
-                    <div className="space-y-3">
-                      <div className="flex items-center gap-2 text-[8px] font-black text-text-muted uppercase tracking-widest">
-                        <span>{course.level || 'Beginner'}</span>
-                        <span className="text-border">•</span>
-                        <span>{course.duration || '12h'} Content</span>
-                      </div>
-                      <h3 className="text-xl font-black tracking-tightest leading-tight group-hover:text-primary transition-colors line-clamp-2 min-h-[3.5rem]">
-                        {course.title}
-                      </h3>
-                    </div>
-
-                    <div className="flex items-center justify-between pt-6 border-t border-border">
-                      <div className="flex items-center gap-3">
-                        <div className="w-8 h-8 rounded-lg bg-foundation border border-border flex items-center justify-center text-[10px] font-black text-primary uppercase">
-                          {getInstructorInitials(instructorName)}
-                        </div>
-                        <span className="text-[10px] font-black text-text-secondary uppercase tracking-widest truncate max-w-[100px]">{instructorName}</span>
-                      </div>
-                      <div className="text-right">
-                        {course.isFree ? (
-                          <div className="text-lg font-black font-mono tracking-tightest text-emerald-500 uppercase">FREE</div>
-                        ) : (
-                          <>
-                            <div className="text-lg font-black font-mono tracking-tightest text-primary">D{course.price?.toLocaleString() || '0'}</div>
-                            <div className="text-[8px] font-black text-text-muted line-through uppercase tracking-widest">D{((course.price || 0) * 1.3).toLocaleString()}</div>
-                          </>
-                        )}
-                      </div>
-                    </div>
-
-                    <button
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        if (isEnrolled || course.isFree) navigate(`/course/${course._id}`);
-                        else enroll(course, "full");
-                      }}
-                      className={`w-full py-4 rounded-xl font-black uppercase tracking-widest text-[10px] transition-all ${isEnrolled || course.isFree ? 'bg-foundation border border-border text-primary hover:bg-border' : 'bg-primary text-white shadow-lg shadow-primary/20 hover:scale-105 active:scale-95'}`}
-                    >
-                      {isEnrolled ? 'Continue Course' : course.isFree ? 'Start Course' : 'Enroll Now'}
-                    </button>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        )}
-
-        {/* Pagination Section */}
-        {totalPages > 1 && (
-          <div className="flex items-center justify-between pt-16 border-t border-border">
-            <p className="text-[10px] font-black text-text-muted uppercase tracking-widest">
-              Showing {startIndex + 1}-{Math.min(startIndex + itemsPerPage, filteredCourses.length)} of {filteredCourses.length}
-            </p>
-            <div className="flex gap-2">
-              <button
-                onClick={() => setCurrentPage(Math.max(1, currentPage - 1))}
-                disabled={currentPage === 1}
-                className="w-12 h-12 bg-surface border border-border rounded-xl flex items-center justify-center disabled:opacity-30 hover:border-primary/50 transition-all font-black"
-              >
-                ←
-              </button>
-              {Array.from({ length: totalPages }).map((_, i) => (
+              <div className="space-y-1">
                 <button
-                  key={i}
-                  onClick={() => setCurrentPage(i + 1)}
-                  className={`w-12 h-12 rounded-xl text-[10px] font-black transition-all ${currentPage === i + 1 ? 'bg-primary text-white shadow-lg shadow-primary/20 scale-110' : 'bg-surface border border-border hover:border-primary/30'}`}
+                  type="button"
+                  onClick={() => handleCategorySelect("all")}
+                  className={`w-full text-left px-3 py-2 rounded-lg text-sm font-medium transition-colors flex items-center justify-between ${
+                    selectedCategory === "all"
+                      ? "bg-[#082B59] text-white"
+                      : "text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
+                  }`}
                 >
-                  {i + 1}
+                  <span>All Subjects</span>
+                  <span className="text-xs opacity-75 tabular-nums">{courses.length}</span>
                 </button>
-              ))}
-              <button
-                onClick={() => setCurrentPage(Math.min(totalPages, currentPage + 1))}
-                disabled={currentPage === totalPages}
-                className="w-12 h-12 bg-surface border border-border rounded-xl flex items-center justify-center disabled:opacity-30 hover:border-primary/50 transition-all font-black"
-              >
-                →
-              </button>
+
+                {visibleSidebarCategories.map((cat) => {
+                  const isActive = selectedCategory.toLowerCase() === cat.toLowerCase();
+                  return (
+                    <button
+                      key={cat}
+                      type="button"
+                      onClick={() => handleCategorySelect(cat)}
+                      className={`w-full text-left px-3 py-2 rounded-lg text-sm font-medium transition-colors flex items-center gap-2 ${
+                        isActive
+                          ? "bg-[#082B59] text-white"
+                          : "text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
+                      }`}
+                    >
+                      <BookOpen className="w-3.5 h-3.5 shrink-0 opacity-70" />
+                      <span className="truncate">{cat}</span>
+                    </button>
+                  );
+                })}
+              </div>
+
+              {availableCategories.length > 10 && (
+                <button
+                  type="button"
+                  onClick={() => setShowAllCategories((prev) => !prev)}
+                  className="mt-3 text-xs font-semibold text-[#082B59] dark:text-[#08B7B0] hover:underline inline-flex items-center gap-1"
+                >
+                  {showAllCategories ? "Show fewer subjects" : `View all ${availableCategories.length} subjects`}
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </button>
+              )}
             </div>
+
+            {/* Level & Price Filters */}
+            <div className="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm space-y-4">
+              <h2 className="text-sm font-bold text-[#082B59] dark:text-white flex items-center gap-2">
+                <SlidersHorizontal className="w-4 h-4 text-[#08B7B0]" />
+                Filters
+              </h2>
+
+              <div>
+                <label className="block text-xs font-semibold text-slate-500 uppercase tracking-wider mb-1.5">
+                  Level
+                </label>
+                <select
+                  value={selectedLevel}
+                  onChange={(e) => {
+                    setSelectedLevel(e.target.value);
+                    setCurrentPage(1);
+                  }}
+                  className="input-field py-2 text-sm"
+                >
+                  <option value="all">All Levels</option>
+                  <option value="Beginner">Beginner</option>
+                  <option value="Intermediate">Intermediate</option>
+                  <option value="Advanced">Advanced</option>
+                </select>
+              </div>
+
+              <div>
+                <label className="block text-xs font-semibold text-slate-500 uppercase tracking-wider mb-1.5">
+                  Price (Gambian Dalasi)
+                </label>
+                <select
+                  value={selectedPrice}
+                  onChange={(e) => {
+                    setSelectedPrice(e.target.value);
+                    setCurrentPage(1);
+                  }}
+                  className="input-field py-2 text-sm"
+                >
+                  <option value="all">All Prices</option>
+                  <option value="free">Free Courses</option>
+                  <option value="under1500">Under D1,500</option>
+                  <option value="1500to2500">D1,500 – D2,500</option>
+                  <option value="above2500">Above D2,500</option>
+                </select>
+              </div>
+            </div>
+          </aside>
+
+          {/* Right Main Grid */}
+          <div className="lg:col-span-9 space-y-6">
+            {/* Search Bar */}
+            <div className="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-3 sm:p-4 shadow-sm flex flex-col sm:flex-row sm:items-center gap-3">
+              <div className="relative flex-1">
+                <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+                <input
+                  type="text"
+                  placeholder="Search courses by subject, title, or instructor..."
+                  value={searchTerm}
+                  onChange={(e) => handleSearchChange(e.target.value)}
+                  className="input-field pl-10"
+                />
+              </div>
+              <div className="text-xs font-semibold text-slate-500 dark:text-slate-400 px-2 tabular-nums shrink-0">
+                {filteredCourses.length} {filteredCourses.length === 1 ? "course" : "courses"}
+              </div>
+            </div>
+
+            {loading ? (
+              <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-6">
+                {Array.from({ length: 6 }).map((_, i) => (
+                  <div
+                    key={i}
+                    className="h-80 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 animate-pulse"
+                  />
+                ))}
+              </div>
+            ) : error ? (
+              <div className="bg-white dark:bg-slate-900 rounded-xl border border-red-200 dark:border-red-900 p-8 text-center space-y-3">
+                <p className="text-sm font-semibold text-red-600">{error}</p>
+                <button
+                  type="button"
+                  onClick={() => window.location.reload()}
+                  className="btn-primary text-xs"
+                >
+                  Try Again
+                </button>
+              </div>
+            ) : currentCourses.length === 0 ? (
+              <div className="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-12 text-center space-y-4">
+                <BookOpen className="w-10 h-10 text-slate-400 mx-auto" />
+                <div>
+                  <h3 className="text-lg font-bold text-[#082B59] dark:text-white">
+                    No matching courses found
+                  </h3>
+                  <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
+                    Try clearing your filters or searching another subject.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSearchTerm("");
+                    setSelectedLevel("all");
+                    setSelectedPrice("all");
+                    handleCategorySelect("all");
+                  }}
+                  className="btn-primary text-sm"
+                >
+                  Clear Filters
+                </button>
+              </div>
+            ) : (
+              <>
+                <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-6">
+                  {currentCourses.map((course) => {
+                    const meta = getSubjectMeta(`${course.category || ""} ${course.title || ""}`);
+                    const imageSrc = resolveMediaUrl(course.thumbnail || course.imageUrl, meta.image);
+                    const instructorName =
+                      typeof course.instructor === "string"
+                        ? course.instructor
+                        : course.instructor?.name || "ESNEX Instructor";
+                    const isEnrolled = enrollments.some(
+                      (e) => String(e.course?._id || e.course) === String(course._id)
+                    );
+                    const isFreeCourse = Boolean(course.isFree) || Number(course.price || 0) === 0;
+                    const priceText = isFreeCourse ? "Free" : formatDalasi(course.price);
+
+                    return (
+                      <article
+                        key={course._id}
+                        className="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow overflow-hidden flex flex-col"
+                      >
+                        <Link
+                          to={`/course/${course._id}`}
+                          className={`block relative h-40 bg-gradient-to-br ${meta.gradient} overflow-hidden`}
+                        >
+                          <img
+                            src={imageSrc}
+                            alt={course.title}
+                            className="w-full h-full object-cover opacity-90 hover:scale-105 transition-transform duration-300"
+                          />
+                        </Link>
+
+                        <div className="p-5 flex-1 flex flex-col justify-between gap-4">
+                          <div>
+                            <div className="flex items-center justify-between gap-2 text-xs font-medium text-slate-500 dark:text-slate-400 mb-1.5">
+                              <span className="font-semibold text-[#08B7B0] truncate">
+                                {course.category || "Subject"}
+                              </span>
+                              <span>{course.level || "All Levels"}</span>
+                            </div>
+                            <Link to={`/course/${course._id}`}>
+                              <h3 className="text-lg font-bold text-[#082B59] dark:text-white leading-snug line-clamp-2 hover:text-[#08B7B0] transition-colors">
+                                {course.title}
+                              </h3>
+                            </Link>
+                            <p className="text-sm text-slate-600 dark:text-slate-400 mt-1.5 line-clamp-2">
+                              {course.description || meta.shortDesc}
+                            </p>
+                          </div>
+
+                          <div className="space-y-3 pt-3 border-t border-slate-100 dark:border-slate-800">
+                            <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+                              <span className="truncate font-medium">{instructorName}</span>
+                              {isEnrolled && (
+                                <span className="inline-flex items-center gap-1 text-emerald-600 dark:text-emerald-400 font-semibold">
+                                  <CheckCircle2 className="w-3.5 h-3.5" />
+                                  Enrolled
+                                </span>
+                              )}
+                            </div>
+
+                            <div className="flex items-center justify-between gap-3">
+                              <span className="text-lg font-extrabold text-[#082B59] dark:text-white tabular-nums">
+                                {priceText}
+                              </span>
+                              <div className="flex items-center gap-2">
+                                <Link
+                                  to={`/course/${course._id}`}
+                                  className="btn-outline py-2 px-3 text-xs"
+                                >
+                                  View Course
+                                </Link>
+                                {!isEnrolled && !isFreeCourse && (
+                                  <button
+                                    type="button"
+                                    onClick={() => enroll(course)}
+                                    className="btn-teal py-2 px-3 text-xs"
+                                  >
+                                    Enroll
+                                  </button>
+                                )}
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </article>
+                    );
+                  })}
+                </div>
+
+                {/* Pagination */}
+                {totalPages > 1 && (
+                  <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-6 border-t border-slate-200 dark:border-slate-800">
+                    <p className="text-xs font-medium text-slate-500 tabular-nums">
+                      Showing {startIndex + 1}–{Math.min(startIndex + itemsPerPage, filteredCourses.length)} of{" "}
+                      {filteredCourses.length} courses
+                    </p>
+                    <div className="flex items-center gap-1.5">
+                      <button
+                        type="button"
+                        onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
+                        disabled={currentPage === 1}
+                        className="px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 text-xs font-semibold disabled:opacity-40"
+                      >
+                        Prev
+                      </button>
+                      {Array.from({ length: totalPages }).map((_, idx) => (
+                        <button
+                          key={idx}
+                          type="button"
+                          onClick={() => setCurrentPage(idx + 1)}
+                          className={`w-8 h-8 rounded-lg text-xs font-semibold tabular-nums ${
+                            currentPage === idx + 1
+                              ? "bg-[#082B59] text-white"
+                              : "bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300"
+                          }`}
+                        >
+                          {idx + 1}
+                        </button>
+                      ))}
+                      <button
+                        type="button"
+                        onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
+                        disabled={currentPage === totalPages}
+                        className="px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 text-xs font-semibold disabled:opacity-40"
+                      >
+                        Next
+                      </button>
+                    </div>
+                  </div>
+                )}
+              </>
+            )}
           </div>
-        )}
+        </div>
       </div>
+
+      <Footer />
     </div>
   );
-};
-
-export default Courses;
+}

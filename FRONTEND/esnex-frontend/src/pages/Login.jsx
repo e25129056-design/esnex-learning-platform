@@ -1,9 +1,10 @@
 import { useState } from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import toast from "react-hot-toast";
+import { Mail, Lock, Eye, EyeOff, ArrowRight, GraduationCap, CheckCircle2 } from "lucide-react";
 import API from "../api/axios";
 import { useAuth } from "../context/AuthContext";
-import GoogleLoginButton from "../components/GoogleLoginButton";
+import GoogleLoginButton, { isGoogleSignInConfigured } from "../components/GoogleLoginButton";
 
 export default function Login() {
   const navigate = useNavigate();
@@ -41,103 +42,170 @@ export default function Login() {
       const { data } = await API.post("/auth/login", form);
       handleAuthSuccess(data);
     } catch (error) {
-      toast.error(error?.response?.data?.message || "Login failed");
+      toast.error(error?.response?.data?.message || "Invalid email or password");
     } finally {
       setLoading(false);
     }
   };
 
   return (
-    <div className="min-h-screen bg-foundation flex items-center justify-center px-4 py-20 relative overflow-hidden">
-      {/* Background Grains/Glows */}
-      <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-primary/5 rounded-full blur-[120px] -translate-y-1/2 translate-x-1/2"></div>
-      <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-secondary/5 rounded-full blur-[100px] translate-y-1/3 -translate-x-1/3"></div>
+    <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex items-center justify-center px-4 py-12">
+      <div className="w-full max-w-5xl grid lg:grid-cols-2 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-lg overflow-hidden">
+        {/* Left Brand Panel */}
+        <div className="hidden lg:flex flex-col justify-between p-10 bg-gradient-to-br from-[#082B59] to-[#0B3975] text-white">
+          <div className="space-y-6">
+            <Link to="/" className="inline-flex items-center gap-3">
+              <div className="w-10 h-10 rounded-xl bg-[#08B7B0] flex items-center justify-center text-white">
+                <GraduationCap className="w-5 h-5" />
+              </div>
+              <div className="leading-none">
+                <span className="text-xl font-extrabold tracking-tight text-white">ESNEX</span>
+                <span className="block text-[11px] font-semibold tracking-wider uppercase text-[#F5B82E]">
+                  Learning
+                </span>
+              </div>
+            </Link>
 
-      <div className="max-w-md w-full space-y-10 animate-in fade-in slide-in-from-bottom-12 duration-1000 relative z-10">
-        <div className="text-center space-y-4">
-          <Link to="/" className="text-5xl font-black tracking-tightest text-primary italic mb-6 inline-block group">
-            ESNex<span className="text-text-primary group-hover:text-primary transition-colors">Learning</span>
-          </Link>
-          <div className="space-y-2">
-            <h2 className="text-3xl font-black tracking-tightest text-text-primary leading-none italic uppercase">Account Login</h2>
-            <p className="text-sm text-text-secondary font-medium">Please enter your verified email and password to sign in.</p>
+            <div className="pt-4 space-y-4">
+              <h1 className="text-3xl font-extrabold leading-tight text-white">
+                Continue Your Learning &amp; Exam Preparation
+              </h1>
+              <p className="text-sm text-slate-200 leading-relaxed">
+                Access structured video courses, WASSCE CBT practice assessments, oral exams, and official certificates from anywhere.
+              </p>
+            </div>
           </div>
+
+          <ul className="space-y-3 text-sm text-slate-100">
+            <li className="flex items-center gap-2.5">
+              <CheckCircle2 className="w-4 h-4 text-[#08B7B0] shrink-0" />
+              <span>Expert-led subjects aligned to WASSCE curricula</span>
+            </li>
+            <li className="flex items-center gap-2.5">
+              <CheckCircle2 className="w-4 h-4 text-[#08B7B0] shrink-0" />
+              <span>Real-time exam timer and instant analytics</span>
+            </li>
+            <li className="flex items-center gap-2.5">
+              <CheckCircle2 className="w-4 h-4 text-[#08B7B0] shrink-0" />
+              <span>Verifiable certificates &amp; academic transcripts</span>
+            </li>
+          </ul>
         </div>
-        
-        <form className="card p-10 space-y-8 bg-surface/40 backdrop-blur-3xl shadow-2xl shadow-primary/5 border-primary/10 raised-rim inner-glow" onSubmit={handleSubmit}>
-          <div className="space-y-3">
-            <label className="text-[10px] font-black text-text-muted uppercase tracking-widest ml-1">Email</label>
-            <div className="relative group">
-              <span className="absolute left-4 top-1/2 -translate-y-1/2 text-lg opacity-30 group-focus-within:opacity-100 transition-opacity">📧</span>
-              <input
-                type="email"
-                name="email"
-                required
-                className="w-full pl-12 pr-6 py-4 bg-foundation/30 border border-border rounded-xl focus:ring-4 focus:ring-primary/10 focus:border-primary outline-none transition-all font-bold placeholder:font-medium"
-                placeholder="name@institution.com"
-                value={form.email}
-                onChange={handleChange}
-              />
+
+        {/* Right Login Form */}
+        <div className="p-8 sm:p-10 lg:p-12 flex flex-col justify-center">
+          <div className="mb-8">
+            <div className="lg:hidden mb-6">
+              <Link to="/" className="inline-flex items-center gap-2.5">
+                <div className="w-9 h-9 rounded-lg bg-[#082B59] flex items-center justify-center text-white">
+                  <GraduationCap className="w-5 h-5" />
+                </div>
+                <span className="text-lg font-extrabold text-[#082B59] dark:text-white">
+                  ESNEX Learning
+                </span>
+              </Link>
             </div>
-          </div>
-          
-          <div className="space-y-3">
-            <div className="flex justify-between items-center px-1">
-              <label className="text-[10px] font-black text-text-muted uppercase tracking-widest">Password</label>
-              <Link to="/forgot-password" size="sm" className="text-[10px] font-black text-primary uppercase tracking-widest hover:underline decoration-2 underline-offset-4 italic">Recovery?</Link>
-            </div>
-            <div className="relative group">
-              <span className="absolute left-4 top-1/2 -translate-y-1/2 text-lg opacity-30 group-focus-within:opacity-100 transition-opacity">🔐</span>
-              <input
-                type={showPassword ? "text" : "password"}
-                name="password"
-                required
-                className="w-full pl-12 pr-14 py-4 bg-foundation/30 border border-border rounded-xl focus:ring-4 focus:ring-primary/10 focus:border-primary outline-none transition-all font-bold placeholder:font-medium"
-                placeholder="••••••••"
-                value={form.password}
-                onChange={handleChange}
-              />
-              <button
-                type="button"
-                onClick={() => setShowPassword(!showPassword)}
-                className="absolute right-4 top-1/2 -translate-y-1/2 w-8 h-8 flex items-center justify-center rounded-lg hover:bg-primary/10 text-text-muted hover:text-primary transition-all"
-              >
-                {showPassword ? "👁️" : "👁️‍🗨️"}
-              </button>
-            </div>
+            <h2 className="text-2xl font-bold text-[#082B59] dark:text-white">
+              Sign in to your account
+            </h2>
+            <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
+              Enter your email and password to access your portal.
+            </p>
           </div>
 
-          <div className="space-y-5 pt-2">
+          <form className="space-y-5" onSubmit={handleSubmit}>
+            <div>
+              <label
+                htmlFor="login-email"
+                className="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-1.5"
+              >
+                Email Address
+              </label>
+              <div className="relative">
+                <Mail className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+                <input
+                  id="login-email"
+                  type="email"
+                  name="email"
+                  required
+                  autoComplete="email"
+                  placeholder="name@example.com"
+                  value={form.email}
+                  onChange={handleChange}
+                  className="input-field pl-10"
+                />
+              </div>
+            </div>
+
+            <div>
+              <div className="flex items-center justify-between mb-1.5">
+                <label
+                  htmlFor="login-password"
+                  className="text-sm font-semibold text-slate-700 dark:text-slate-300"
+                >
+                  Password
+                </label>
+                <Link
+                  to="/forgot-password"
+                  className="text-xs font-semibold text-[#08B7B0] hover:underline"
+                >
+                  Forgot password?
+                </Link>
+              </div>
+              <div className="relative">
+                <Lock className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+                <input
+                  id="login-password"
+                  type={showPassword ? "text" : "password"}
+                  name="password"
+                  required
+                  autoComplete="current-password"
+                  placeholder="Enter your password"
+                  value={form.password}
+                  onChange={handleChange}
+                  className="input-field pl-10 pr-11"
+                />
+                <button
+                  type="button"
+                  onClick={() => setShowPassword((prev) => !prev)}
+                  aria-label={showPassword ? "Hide password" : "Show password"}
+                  className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1.5 rounded-md text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 transition-colors"
+                >
+                  {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                </button>
+              </div>
+            </div>
+
             <button
               type="submit"
               disabled={loading}
-              className="w-full btn-primary py-4 text-xs font-black uppercase tracking-widest shadow-2xl shadow-primary/30 hover:scale-[1.02] active:scale-[0.98] transition-all bg-gradient-to-br from-primary to-primary-hover"
+              className="w-full btn-primary py-3 text-sm"
             >
-              {loading ? 'Authenticating...' : 'Sign In'}
+              {loading ? "Signing in..." : "Sign In"}
+              {!loading && <ArrowRight className="w-4 h-4" />}
             </button>
-            <div className="flex items-center gap-4">
-              <div className="h-[1px] flex-1 bg-border"></div>
-              <span className="text-[8px] font-black text-text-muted uppercase tracking-widest italic">OR</span>
-              <div className="h-[1px] flex-1 bg-border"></div>
-            </div>
-            <GoogleLoginButton />
-          </div>
-        </form>
 
-        <div className="text-center space-y-4">
-          <p className="text-text-secondary font-bold text-xs italic">
-            New Prospect?{' '}
-            <Link to="/register" className="text-primary hover:underline ml-1 uppercase tracking-widest decoration-2 underline-offset-4">
-              Create account
+            {isGoogleSignInConfigured && (
+              <>
+                <div className="relative flex items-center py-1">
+                  <div className="flex-1 border-t border-slate-200 dark:border-slate-800" />
+                  <span className="px-3 text-xs font-medium text-slate-400 uppercase">or</span>
+                  <div className="flex-1 border-t border-slate-200 dark:border-slate-800" />
+                </div>
+
+                <GoogleLoginButton />
+              </>
+            )}
+          </form>
+
+          <p className="mt-7 text-center text-sm text-slate-600 dark:text-slate-400">
+            Don&apos;t have an account?{" "}
+            <Link to="/register" className="font-semibold text-[#082B59] dark:text-[#08B7B0] hover:underline">
+              Create free account
             </Link>
           </p>
-          <div className="flex items-center justify-center gap-6 opacity-40 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-500">
-            <span className="text-[10px] font-black uppercase tracking-widest">WASSCE CERTIFIED</span>
-            <span className="text-[10px] font-black uppercase tracking-widest">ISO 27001</span>
-          </div>
         </div>
       </div>
     </div>
   );
 }
-

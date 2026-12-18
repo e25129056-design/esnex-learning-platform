@@ -41,12 +41,28 @@ const normalizeQuestionImage = (image, bankPath) => {
 const normalizeQuestionItems = (questions = [], bankPath = "") => {
   const seen = new Set();
 
+  const WRITTEN_TYPE_SET = new Set([
+    "theory",
+    "practical",
+    "essay",
+    "comprehension",
+    "summary",
+    "short-answer",
+    "text",
+  ]);
+
   const getDefaultQuestionType = (question) => {
     if (question.type || question.questionType) {
       return question.type || question.questionType;
     }
     if (question.options) {
       return "mcq";
+    }
+    if (question.apparatus || question.procedure) {
+      return "practical";
+    }
+    if (Array.isArray(question.parts) && question.parts.length > 0) {
+      return "theory";
     }
     if (question.answer || question.correctAnswer || question.sampleAnswer || question.solution) {
       return "text";
@@ -56,14 +72,39 @@ const normalizeQuestionItems = (questions = [], bankPath = "") => {
 
   const normalizeOptionsAndAnswer = (question) => {
     let options = question.options;
-    let correctAnswer = question.correctAnswer ?? question.answer;
     const defaultType = getDefaultQuestionType(question);
+    const explicitType = question.type || question.questionType;
+    const hasOptionsArray = Array.isArray(options) && options.length > 0;
+    const hasOptionsObject =
+      options && !Array.isArray(options) && typeof options === "object" && Object.keys(options).length > 0;
+    const hasOptions = hasOptionsArray || hasOptionsObject;
+
+    const normalizedType = hasOptions
+      ? explicitType &&
+        !["comprehension", "summary", "standard"].includes(
+          String(explicitType).trim().toLowerCase(),
+        )
+        ? explicitType
+        : "mcq"
+      : explicitType || defaultType;
+
+    const typeLower = String(normalizedType || "").trim().toLowerCase();
+    const isWrittenQuestion = !hasOptions && WRITTEN_TYPE_SET.has(typeLower);
+
     const sampleAnswer =
       question.sampleAnswer ||
       question.sample_answer ||
       question.sample_answer_summary ||
-      question.answer ||
+      question.modelAnswer ||
+      question.model_answer ||
+      (isWrittenQuestion && typeof question.answer === "string"
+        ? question.answer
+        : "") ||
       "";
+
+    let correctAnswer = isWrittenQuestion
+      ? undefined
+      : (question.correctAnswer ?? question.answer);
 
     if (options && !Array.isArray(options) && typeof options === "object") {
       const optionList = Object.values(options);
@@ -76,45 +117,71 @@ const normalizeQuestionItems = (questions = [], bankPath = "") => {
       options = optionList;
     }
 
-    if (Array.isArray(options) && typeof correctAnswer === "string" && /^[A-Z]$/.test(correctAnswer.trim().toUpperCase())) {
+    if (
+      Array.isArray(options) &&
+      typeof correctAnswer === "string" &&
+      /^[A-Z]$/.test(correctAnswer.trim().toUpperCase())
+    ) {
       const index = correctAnswer.trim().toUpperCase().charCodeAt(0) - 65;
       if (options[index] !== undefined) {
         correctAnswer = options[index];
       }
     }
 
-    const explicitType = question.type || question.questionType;
-    const normalizedType = options && Array.isArray(options) && options.length > 0
-      ? (explicitType && !["comprehension", "summary", "standard"].includes(String(explicitType).trim().toLowerCase())
-        ? explicitType
-        : "mcq")
-      : explicitType || defaultType;
+    const resolvedText =
+      question.text ||
+      question.prompt ||
+      question.question ||
+      question.title ||
+      question.topic ||
+      "";
 
     return {
       ...question,
       type: normalizedType,
       questionType: normalizedType,
       options,
-      correctAnswer,
-      answer: correctAnswer,
+      ...(isWrittenQuestion
+        ? {
+            correctAnswer: undefined,
+            answer: undefined,
+            modelAnswer: question.modelAnswer || sampleAnswer,
+          }
+        : {
+            correctAnswer,
+            answer: correctAnswer,
+          }),
       sampleAnswer,
-      text: question.text || question.prompt || question.question || question.topic || "",
+      text: resolvedText,
+      prompt: question.prompt || resolvedText,
     };
   };
 
   const normalizeQuestion = (question, index) => {
-    const id = String(question.questionId || question.id || question._id || `${bankPath || "bank"}_${index}`).trim();
+    const id = String(
+      question.questionId || question.id || question._id || `${bankPath || "bank"}_${index}`,
+    ).trim();
+    const rawImage =
+      question.image || question.question_images || question.specimen_images;
     const normalized = {
       ...question,
       questionId: id,
-      ...(question.image
-        ? { image: normalizeQuestionImage(question.image, bankPath) }
+      ...(rawImage
+        ? { image: normalizeQuestionImage(rawImage, bankPath) }
         : {}),
-      text: question.text || question.prompt || question.question || question.topic || "",
+      text:
+        question.text ||
+        question.prompt ||
+        question.question ||
+        question.title ||
+        question.topic ||
+        "",
       sampleAnswer:
         question.sampleAnswer ||
         question.sample_answer ||
         question.sample_answer_summary ||
+        question.modelAnswer ||
+        question.model_answer ||
         question.answer ||
         "",
     };

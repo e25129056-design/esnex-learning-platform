@@ -19,7 +19,7 @@ const lessonSchema = new mongoose.Schema(
     },
     mediaType: {
       type: String,
-      enum: ["image", "video"],
+      enum: ["image", "video", "notes"],
       default: "video",
     },
     sourceType: {
@@ -38,6 +38,16 @@ const lessonSchema = new mongoose.Schema(
     notes: {
       type: String,
       default: "",
+    },
+    lectureNotesUrl: {
+      type: String,
+      default: "",
+      trim: true,
+    },
+    lectureNotesTitle: {
+      type: String,
+      default: "",
+      trim: true,
     },
     attachments: [
       {

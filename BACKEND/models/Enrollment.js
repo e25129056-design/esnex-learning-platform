@@ -118,6 +118,6 @@ const enrollmentSchema = new mongoose.Schema(
 // Add indexes for better query performance
 enrollmentSchema.index({ student: 1 });
 enrollmentSchema.index({ course: 1 });
-enrollmentSchema.index({ student: 1, course: 1 }); // Compound index for common queries
+enrollmentSchema.index({ student: 1, course: 1 }, { unique: true }); // Unique compound index preventing duplicate course enrollments
 
 module.exports = mongoose.model("Enrollment", enrollmentSchema);

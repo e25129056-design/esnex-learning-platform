@@ -1,206 +1,323 @@
-import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useState, useEffect } from "react";
+import { Link, useLocation, useNavigate } from "react-router-dom";
+import {
+  Search,
+  Menu,
+  X,
+  User,
+  LogOut,
+  ShieldCheck,
+  LayoutDashboard,
+  Sun,
+  Moon,
+  GraduationCap,
+} from "lucide-react";
 import { isLoggedIn, getRole, getName, getProfileImage, logout as authLogout } from "../utils/auth";
 import { useAuth } from "../context/AuthContext";
 import { useTheme } from "../context/ThemeContext";
+import { resolveMediaUrl } from "../utils/subjectAssets";
 
-export default function Navbar({ _onUserClick, sidebarOpen }) {
+export default function Navbar({ onUserClick }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [searchQuery, setSearchQuery] = useState("");
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
   const navigate = useNavigate();
   const { user, logout: authContextLogout } = useAuth();
+  const { isDark, toggleTheme } = useTheme();
+
   const loggedIn = Boolean(user || isLoggedIn());
   const activeRole = user?.role || user?.roleString || getRole();
-  const name = user?.name || getName();
-  const { isDark, toggleTheme } = useTheme();
+  const name = user?.name || getName() || "Student";
+  const profileImg = getProfileImage();
 
   const adminRoles = ["admin", "super-admin", "75eu8hn1v", "9xe3q6xx1"];
   const isAdmin = adminRoles.includes(activeRole);
 
-  const handleLogout = () => {
-    if (authContextLogout) authContextLogout();
-    authLogout();
-    navigate("/");
-  };
-
   useEffect(() => {
-    const handleScroll = () => setScrolled(window.scrollY > 20);
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
+    const handleScroll = () => setScrolled(window.scrollY > 12);
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   if (location.pathname.startsWith("/admin")) return null;
 
-  const closeMobileMenu = () => setMobileMenuOpen(false);
+  const navLinks = [
+    { label: "Home", to: "/" },
+    { label: "Courses", to: "/courses" },
+    { label: "Assessments", to: "/assessments" },
+    { label: "About", to: "/about" },
+    { label: "Contact", to: "/contact" },
+  ];
+
+  const handleLogout = () => {
+    if (authContextLogout) authContextLogout();
+    authLogout();
+    setMobileMenuOpen(false);
+    navigate("/");
+  };
+
+  const handleSearchSubmit = (e) => {
+    e.preventDefault();
+    const q = searchQuery.trim();
+    setSearchOpen(false);
+    setMobileMenuOpen(false);
+    navigate(q ? `/courses?q=${encodeURIComponent(q)}` : "/courses");
+  };
+
+  const isActive = (to) =>
+    to === "/" ? location.pathname === "/" : location.pathname.startsWith(to);
 
   return (
-    <nav className={`fixed top-0 right-0 z-50 transition-all duration-500 ${scrolled ? "py-4 bg-surface/90 backdrop-blur-xl border-b border-border shadow-xl shadow-primary/5" : "py-6 bg-transparent"} ${sidebarOpen ? 'left-[260px]' : 'left-0'}`}>
-      <div className="max-w-7xl mx-auto px-8 flex items-center justify-between">
-        <Link to="/" className="text-4xl font-black tracking-tightest text-primary italic group flex items-center gap-1">
-          ESNex<span className="text-text-primary group-hover:text-primary transition-colors italic">Learning</span>
+    <header
+      className={`sticky top-0 z-50 w-full bg-[#082B59] text-white transition-shadow duration-200 print:hidden ${
+        scrolled ? "shadow-lg shadow-[#082B59]/20" : "border-b border-white/10"
+      }`}
+    >
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+        {/* Left: ESNEX Learning Logo */}
+        <Link
+          to="/"
+          className="flex items-center gap-2.5 shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#08B7B0] rounded-lg"
+        >
+          <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-[#08B7B0] to-[#069E98] flex items-center justify-center text-white shadow-sm">
+            <GraduationCap className="w-5 h-5" />
+          </div>
+          <div className="leading-none whitespace-nowrap">
+            <span className="text-lg font-extrabold tracking-tight text-white">ESNEX</span>
+            <span className="block text-[10px] font-semibold tracking-wider uppercase text-[#F5B82E]">
+              Learning
+            </span>
+          </div>
         </Link>
 
-        {/* Desktop Nav */}
-        <div className="hidden lg:flex items-center gap-10 ml-[30px]">
-          <div className="flex items-center gap-8">
-            {['Home', 'Courses', 'Assessments', 'About', 'Contact'].map((item) => (
+        {/* Center: Primary Navigation */}
+        <nav className="hidden lg:flex items-center gap-1" aria-label="Main navigation">
+          {navLinks.map((link) => {
+            const active = isActive(link.to);
+            return (
               <Link
-                key={item}
-                to={item === 'Home' ? '/' : `/${item.toLowerCase()}`}
-                className={`text-base font-black uppercase tracking-widest transition-all relative group py-2 ${location.pathname === (item === 'Home' ? '/' : `/${item.toLowerCase()}`) ? 'text-primary' : 'text-text-secondary hover:text-primary'}`}
+                key={link.to}
+                to={link.to}
+                className={`px-3.5 py-2 rounded-lg text-sm font-semibold whitespace-nowrap transition-colors ${
+                  active
+                    ? "text-[#F5B82E] bg-white/10"
+                    : "text-white/85 hover:text-white hover:bg-white/5"
+                }`}
               >
-                {item}
-                <span className={`absolute bottom-0 left-0 w-full h-0.5 bg-primary transform origin-left transition-transform duration-300 ${location.pathname === (item === 'Home' ? '/' : `/${item.toLowerCase()}`) ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`}></span>
+                {link.label}
               </Link>
-            ))}
-          </div>
+            );
+          })}
+        </nav>
 
-          <div className="flex items-center gap-4 pl-8 border-l border-border">
+        {/* Right: Search, Theme & Account Actions */}
+        <div className="flex items-center gap-2.5 shrink-0">
+          {/* Expandable Search */}
+          {searchOpen ? (
+            <form onSubmit={handleSearchSubmit} className="hidden md:flex items-center">
+              <input
+                type="search"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder="Search courses..."
+                autoFocus
+                className="w-44 lg:w-56 px-3 py-1.5 rounded-l-lg bg-white text-[#082B59] text-sm placeholder:text-slate-400 outline-none"
+              />
+              <button
+                type="submit"
+                className="px-3 py-1.5 bg-[#08B7B0] hover:bg-[#069E98] text-white rounded-r-lg text-sm font-semibold"
+                aria-label="Submit search"
+              >
+                <Search className="w-4 h-4" />
+              </button>
+              <button
+                type="button"
+                onClick={() => setSearchOpen(false)}
+                className="ml-1.5 p-1.5 text-white/75 hover:text-white rounded-lg"
+                aria-label="Close search"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </form>
+          ) : (
+            <button
+              type="button"
+              onClick={() => setSearchOpen(true)}
+              className="hidden sm:inline-flex p-2 rounded-lg text-white/85 hover:text-white hover:bg-white/10 transition-colors"
+              aria-label="Search courses"
+              title="Search courses"
+            >
+              <Search className="w-4 h-4" />
+            </button>
+          )}
+
+          <button
+            type="button"
+            onClick={toggleTheme}
+            className="hidden sm:inline-flex p-2 rounded-lg text-white/85 hover:text-white hover:bg-white/10 transition-colors"
+            aria-label="Toggle color theme"
+            title={isDark ? "Switch to light mode" : "Switch to dark mode"}
+          >
+            {isDark ? <Sun className="w-4 h-4 text-[#F5B82E]" /> : <Moon className="w-4 h-4" />}
+          </button>
+
+          <div className="hidden lg:flex items-center gap-2.5">
             {!loggedIn ? (
-              <div className="flex items-center gap-3">
-                <Link to="/login" className="text-xs font-black uppercase tracking-widest text-text-primary hover:text-primary transition-colors px-3">Sign In</Link>
-                <Link to="/register" className="btn-primary py-2.5 px-6 text-xs uppercase tracking-widest shadow-lg shadow-primary/20">Get Started</Link>
-                <button
-                  onClick={toggleTheme}
-                  className="w-9 h-9 rounded-xl bg-foundation border border-border flex items-center justify-center text-lg hover:bg-primary/10 hover:border-primary/30 transition-all group"
-                  title="Toggle Appearance"
+              <>
+                <Link
+                  to="/login"
+                  className="px-4 py-2 rounded-lg text-sm font-semibold text-white border border-white/25 hover:bg-white/10 transition-colors whitespace-nowrap"
                 >
-                  <span className="group-hover:rotate-12 transition-transform duration-500">
-                    {isDark ? "☀️" : "🌙"}
-                  </span>
-                </button>
-              </div>
+                  Sign In
+                </Link>
+                <Link
+                  to="/register"
+                  className="px-4 py-2 rounded-lg text-sm font-semibold bg-[#08B7B0] hover:bg-[#069E98] text-white shadow-sm transition-colors whitespace-nowrap"
+                >
+                  Get Started
+                </Link>
+              </>
             ) : (
-              <div className="flex items-center gap-3">
+              <>
                 {isAdmin ? (
                   <button
+                    type="button"
                     onClick={() => navigate("/admin")}
-                    className={`px-4 py-2.5 rounded-xl font-black uppercase tracking-wider text-xs flex items-center gap-2 border transition-all ${location.pathname.startsWith('/admin') ? 'bg-primary text-white border-primary shadow-md' : 'bg-primary/10 text-primary border-primary/30 hover:bg-primary/20'}`}
+                    className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-[#08B7B0] hover:bg-[#069E98] text-white text-sm font-semibold transition-colors whitespace-nowrap"
                   >
-                    <span>🛡️</span>
+                    <ShieldCheck className="w-4 h-4" />
                     <span>Admin Console</span>
                   </button>
                 ) : (
                   <button
-                    onClick={() => navigate("/dashboard")}
-                    className={`px-4 py-2.5 rounded-xl font-black uppercase tracking-wider text-xs flex items-center gap-2 border transition-all ${location.pathname.startsWith('/dashboard') ? 'bg-secondary text-white border-secondary shadow-md' : 'bg-surface text-text-primary border-border hover:bg-border/60'}`}
+                    type="button"
+                    onClick={() => (onUserClick ? onUserClick() : navigate("/dashboard"))}
+                    className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white text-sm font-semibold transition-colors whitespace-nowrap"
                   >
-                    {getProfileImage() ? (
-                      <img src={getProfileImage()} alt={name} className="w-5 h-5 rounded-lg object-cover border border-primary/20" />
+                    {profileImg ? (
+                      <img
+                        src={resolveMediaUrl(profileImg, "")}
+                        alt={name}
+                        className="w-5 h-5 rounded-full object-cover border border-white/30"
+                      />
                     ) : (
-                      <span>👨‍🎓</span>
+                      <LayoutDashboard className="w-4 h-4 text-[#08B7B0]" />
                     )}
-                    <span>Student View</span>
+                    <span>Dashboard</span>
                   </button>
                 )}
                 <button
+                  type="button"
                   onClick={handleLogout}
-                  className="w-10 h-10 rounded-xl bg-error/10 text-error flex items-center justify-center text-xl hover:bg-error/20 transition-all border border-error/10"
+                  className="p-2 rounded-lg text-white/80 hover:text-white hover:bg-white/10 transition-colors"
                   title="Sign Out"
+                  aria-label="Sign Out"
                 >
-                  🚪
+                  <LogOut className="w-4 h-4" />
                 </button>
-                <button
-                  onClick={toggleTheme}
-                  className="w-9 h-9 rounded-xl bg-foundation border border-border flex items-center justify-center text-lg hover:bg-primary/10 hover:border-primary/30 transition-all group"
-                  title="Toggle Appearance"
-                >
-                  <span className="group-hover:rotate-12 transition-transform duration-500">
-                    {isDark ? "☀️" : "🌙"}
-                  </span>
-                </button>
-              </div>
+              </>
             )}
           </div>
-        </div>
 
-        {/* Mobile/Desktop menu button area */}
-        <div className="flex items-center gap-4">
+          {/* Mobile Menu Toggle */}
           <button
-            className="p-3 bg-foundation border border-border rounded-xl text-text-primary"
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            type="button"
+            onClick={() => setMobileMenuOpen((v) => !v)}
+            className="lg:hidden p-2 rounded-lg text-white hover:bg-white/10 transition-colors"
+            aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
           >
-            <div className="w-6 h-5 relative flex flex-col justify-between">
-              <span className={`w-full h-0.5 bg-current rounded-full transition-all ${mobileMenuOpen ? 'rotate-45 translate-y-2' : ''}`}></span>
-              <span className={`w-full h-0.5 bg-current rounded-full transition-all ${mobileMenuOpen ? 'opacity-0' : ''}`}></span>
-              <span className={`w-full h-0.5 bg-current rounded-full transition-all ${mobileMenuOpen ? '-rotate-45 -translate-y-2' : ''}`}></span>
-            </div>
+            {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
         </div>
       </div>
 
-
-      {/* Mobile Menu */}
-      <div className={`fixed inset-0 w-screen h-screen bg-foundation z-[90] lg:hidden transition-all duration-700 overflow-hidden ${mobileMenuOpen ? 'opacity-100 translate-y-0' : 'opacity-0 -translate-y-full pointer-events-none'}`}>
-        <div className="flex flex-col items-center justify-center h-full gap-8 p-8 relative">
-          <div className="absolute top-8 left-8">
+      {/* Mobile Drawer */}
+      {mobileMenuOpen && (
+        <div className="lg:hidden bg-[#061F42] border-t border-white/10 px-4 py-5 space-y-4">
+          <form onSubmit={handleSearchSubmit} className="flex items-center">
+            <input
+              type="search"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              placeholder="Search courses or subjects..."
+              className="flex-1 px-3.5 py-2 rounded-l-lg bg-white text-[#082B59] text-sm outline-none"
+            />
             <button
-              onClick={toggleTheme}
-              className="w-10 h-10 rounded-xl bg-foundation border border-border flex items-center justify-center text-xl hover:bg-primary/10 hover:border-primary/30 transition-all group"
-              title="Toggle Appearance"
+              type="submit"
+              className="px-4 py-2 bg-[#08B7B0] text-white rounded-r-lg text-sm font-semibold"
             >
-              <span className="group-hover:rotate-12 transition-transform duration-500">
-                {isDark ? "☀️" : "🌙"}
-              </span>
+              Search
             </button>
-          </div>
-          <button 
-            onClick={closeMobileMenu}
-            className="absolute top-8 right-8 w-12 h-12 rounded-xl bg-surface border border-border flex items-center justify-center text-2xl text-text-primary"
-          >
-            ✕
-          </button>
-          
-          <div className="flex flex-col items-center gap-6">
-            {['Home', 'Courses', 'Assessments', 'About', 'Contact'].map((item) => (
+          </form>
+
+          <nav className="flex flex-col space-y-1">
+            {navLinks.map((link) => (
               <Link
-                key={item}
-                to={item === 'Home' ? '/' : `/${item.toLowerCase()}`}
-                onClick={closeMobileMenu}
-                className="text-3xl font-black tracking-tightest uppercase italic text-text-primary hover:text-primary transition-all hover:scale-105 active:scale-95"
+                key={link.to}
+                to={link.to}
+                onClick={() => setMobileMenuOpen(false)}
+                className={`px-3.5 py-2.5 rounded-lg text-sm font-semibold ${
+                  isActive(link.to)
+                    ? "bg-white/10 text-[#F5B82E]"
+                    : "text-white/90 hover:bg-white/5"
+                }`}
               >
-                {item}
+                {link.label}
               </Link>
             ))}
-          </div>
+          </nav>
 
-          <div className="w-full max-w-xs space-y-3 pt-6 border-t border-border">
+          <div className="pt-3 border-t border-white/10 flex flex-col gap-2">
+            <button
+              type="button"
+              onClick={toggleTheme}
+              className="flex items-center justify-between px-3.5 py-2.5 rounded-lg bg-white/5 text-sm font-semibold text-white"
+            >
+              <span>{isDark ? "Switch to Light Mode" : "Switch to Dark Mode"}</span>
+              {isDark ? <Sun className="w-4 h-4 text-[#F5B82E]" /> : <Moon className="w-4 h-4" />}
+            </button>
+
             {!loggedIn ? (
-              <>
-                <Link to="/login" onClick={closeMobileMenu} className="w-full py-4 bg-surface border border-border rounded-xl font-black uppercase tracking-widest text-center block text-text-primary text-xs">Sign In</Link>
-                <Link to="/register" onClick={closeMobileMenu} className="w-full btn-primary py-4 text-xs uppercase tracking-widest shadow-xl shadow-primary/20 text-center block">Create account</Link>
-              </>
+              <div className="grid grid-cols-2 gap-2 pt-1">
+                <Link
+                  to="/login"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="py-2.5 text-center rounded-lg border border-white/25 text-white text-sm font-semibold"
+                >
+                  Sign In
+                </Link>
+                <Link
+                  to="/register"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="py-2.5 text-center rounded-lg bg-[#08B7B0] text-white text-sm font-semibold"
+                >
+                  Get Started
+                </Link>
+              </div>
             ) : (
               <>
-                {isAdmin ? (
-                  <Link
-                    to="/admin"
-                    onClick={closeMobileMenu}
-                    className="w-full py-3.5 bg-primary/10 border border-primary/30 rounded-xl font-black uppercase tracking-wider text-center block text-primary text-xs"
-                  >
-                    🛡️ Admin Console
-                  </Link>
-                ) : (
-                  <Link
-                    to="/dashboard"
-                    onClick={closeMobileMenu}
-                    className="w-full py-3.5 bg-secondary/10 border border-secondary/30 rounded-xl font-black uppercase tracking-wider text-center block text-secondary text-xs"
-                  >
-                    👨‍🎓 Student View
-                  </Link>
-                )}
-                <button
-                  onClick={() => { handleLogout(); closeMobileMenu(); }}
-                  className="w-full py-4 bg-error/10 border border-error/20 text-error rounded-xl font-black uppercase tracking-widest text-xs"
+                <Link
+                  to={isAdmin ? "/admin" : "/dashboard"}
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="flex items-center justify-center gap-2 py-2.5 rounded-lg bg-[#08B7B0] text-white text-sm font-semibold"
                 >
-                  Logout 🚪
+                  {isAdmin ? <ShieldCheck className="w-4 h-4" /> : <User className="w-4 h-4" />}
+                  <span>{isAdmin ? "Admin Console" : "Student Dashboard"}</span>
+                </Link>
+                <button
+                  type="button"
+                  onClick={handleLogout}
+                  className="py-2.5 rounded-lg bg-red-500/20 text-red-200 text-sm font-semibold"
+                >
+                  Sign Out
                 </button>
               </>
             )}
           </div>
         </div>
-      </div>
-    </nav>
+      )}
+    </header>
   );
 }

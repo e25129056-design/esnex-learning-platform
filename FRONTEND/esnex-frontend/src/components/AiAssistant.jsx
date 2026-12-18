@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef, useContext } from "react";
-import { useLocation, useParams } from "react-router-dom";
+import { useLocation } from "react-router-dom";
 import { Send, Bot, User, X, Maximize2, Minimize2, Trash2, Sparkles, MessageSquare } from "lucide-react";
 import ReactMarkdown from "react-markdown";
 import { clsx } from "clsx";
@@ -17,7 +17,6 @@ function cn(...inputs) {
 export default function AiAssistant() {
   const { user } = useContext(AuthContext);
   const location = useLocation();
-  const params = useParams();
   
   const [isOpen, setIsOpen] = useState(false);
   const [isMinimized, setIsMinimized] = useState(false);
@@ -66,6 +65,7 @@ export default function AiAssistant() {
       setMessages([
         {
           role: "assistant",
+          isWelcome: true,
           content: `Hello ${user.name || "Student"}! 👋 I'm your **ESNex Learning AI Assistant**. \n\nI can help you explain lessons, prepare for WASSCE, understand your assessment results, or give you practice questions. \n\nHow can I support your learning today?`,
           timestamp: new Date(),
         },
@@ -73,27 +73,27 @@ export default function AiAssistant() {
     }
   }, [user, messages.length]);
 
-  // Context Detection
+  // Context Detection via pathname (AiAssistant mounts outside <Routes>)
   const getContext = () => {
     const context = { ...pageContext };
-    
-    // 1. Course Context from URL (as fallback or primary)
-    if (location.pathname.startsWith("/course/")) {
-      context.courseId = params.id;
+    const path = location.pathname || "";
+
+    const courseMatch = path.match(/\/course\/([^/]+)/);
+    if (courseMatch?.[1]) {
+      context.courseId = courseMatch[1];
     }
-    
-    // 2. Assessment Context from URL
-    if (location.pathname.includes("/assessment/results/")) {
-      context.attemptId = params.attemptId;
-    } else if (location.pathname.startsWith("/assessment/")) {
-      context.attemptId = params.id;
-    } else if (location.pathname.startsWith("/attempt/")) {
-      context.attemptId = params.id;
-    } else if (location.pathname.startsWith("/quiz/")) {
-      // Unified quiz/assessment
-      context.attemptId = params.id;
+
+    const resultMatch = path.match(/\/assessment\/results\/([^/]+)/);
+    const examMatch = path.match(/\/assessment-exam\/([^/]+)/);
+    const attemptMatch = path.match(/\/(?:assessment|attempt|quiz)\/([^/]+)/);
+    if (resultMatch?.[1]) {
+      context.attemptId = resultMatch[1];
+    } else if (examMatch?.[1]) {
+      context.attemptId = examMatch[1];
+    } else if (attemptMatch?.[1] && !["public", "standard", "results"].includes(attemptMatch[1])) {
+      context.attemptId = attemptMatch[1];
     }
-    
+
     return context;
   };
 
@@ -114,17 +114,22 @@ export default function AiAssistant() {
 
     try {
       const context = getContext();
-      // Prepare messages for API (backend expects { role, content })
-      const apiMessages = [...messages, userMessage].map(({ role, content }) => ({
-        role,
-        content,
-      }));
+      // Exclude synthetic welcome greeting so conversation turns start cleanly from student's prompts
+      const apiMessages = [...messages.filter((m) => !m.isWelcome), userMessage].map(
+        ({ role, content }) => ({
+          role,
+          content,
+        }),
+      );
 
-      console.log("[AI-DEBUG] Sending request to /ai-assistant/chat", { context, messageCount: apiMessages.length });
-      const response = await API.post("/ai-assistant/chat", {
-        messages: apiMessages,
-        context,
-      });
+      const response = await API.post(
+        "/ai-assistant/chat",
+        {
+          messages: apiMessages,
+          context,
+        },
+        { timeout: 45000 },
+      );
       console.log("[AI-DEBUG] Received response", response.data);
 
       const assistantMessage = {
@@ -136,9 +141,43 @@ export default function AiAssistant() {
       setMessages((prev) => [...prev, assistantMessage]);
     } catch (err) {
       console.error("AI Assistant Error:", err);
-      const backendMsg = err.response?.data?.message;
+      const rawBackendMsg =
+        err.response?.data?.message || err.response?.data?.error || "";
+      const lower = String(rawBackendMsg).toLowerCase();
+      let friendlyError = rawBackendMsg;
+
+      if (
+        lower.includes("free tier is not available") ||
+        lower.includes("aistudio.google.com/billing")
+      ) {
+        friendlyError =
+          "Gemini free tier is not available for the current Google project/key. Please add a free-tier GEMINI_API_KEY (or GROQ_API_KEY) in Settings > Secrets.";
+      } else if (!friendlyError) {
+        if (
+          err.code === "ECONNABORTED" ||
+          String(err.message || "").toLowerCase().includes("timeout")
+        ) {
+          friendlyError =
+            "The AI Assistant took too long to respond. Please try again.";
+        } else if (!err.response) {
+          friendlyError =
+            "Unable to reach the AI Assistant server. Please check your connection and try again.";
+        } else if (err.response.status === 429) {
+          friendlyError =
+            "The free AI assistant has reached its temporary usage limit. Please wait a moment and try again later.";
+        } else if (err.response.status === 401) {
+          friendlyError =
+            "Your session expired. Please sign in again to use the AI Assistant.";
+        } else if (err.response.status >= 500) {
+          friendlyError =
+            "The AI Assistant is currently unavailable on the server. Please try again later.";
+        } else {
+          friendlyError = "Unable to get a response right now. Please try again.";
+        }
+      }
+
+      setError(friendlyError);
       const details = err.response?.data?.details;
-      setError(backendMsg || "Failed to get response. Please try again.");
       if (details) console.error("Error details:", details);
     } finally {
       setIsLoading(false);

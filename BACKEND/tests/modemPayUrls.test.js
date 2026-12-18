@@ -47,4 +47,19 @@ assert.equal(isSandboxLocalUrl("http://127.0.0.1:3000/payment/return", true), tr
 assert.equal(isSandboxLocalUrl("http://127.0.0.1:3000/payment/return", false), false);
 assert.equal(localSandbox.returnUrl.includes("esnexlearning.netlify.app"), false);
 
-console.log("Modem Pay URL configuration tests passed (15 assertions)." );
+const hostedPreviewSandbox = buildModemPayUrls({
+  paymentId: "ESNEX-COURSE-PREVIEW1",
+  frontendBase: "http://localhost:3000",
+  requestOrigin: "https://ais-dev-example.europe-west1.run.app",
+  sandbox: true,
+});
+assert.equal(
+  hostedPreviewSandbox.returnUrl,
+  "https://ais-dev-example.europe-west1.run.app/payment/return?paymentId=ESNEX-COURSE-PREVIEW1",
+);
+assert.equal(
+  hostedPreviewSandbox.cancelUrl,
+  "https://ais-dev-example.europe-west1.run.app/payment/return?paymentId=ESNEX-COURSE-PREVIEW1&cancelled=true",
+);
+
+console.log("Modem Pay URL configuration tests passed (17 assertions)." );
