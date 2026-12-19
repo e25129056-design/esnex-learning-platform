@@ -1,4 +1,4 @@
-import { useEffect, useState, useMemo } from "react";
+import { Suspense, lazy, useEffect, useState, useMemo } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import toast from "react-hot-toast";
 import {
@@ -28,7 +28,7 @@ import messageAPI from "../api/messageAPI";
 import { useAuth } from "../context/AuthContext";
 import { getName, getProfileImage } from "../utils/auth";
 import { useTheme } from "../context/ThemeContext";
-import CertificateModal from "../components/CertificateModal";
+const CertificateModal = lazy(() => import("../components/CertificateModal"));
 import ImageInput from "../components/ImageInput";
 import { getSubjectMeta, resolveMediaUrl } from "../utils/subjectAssets";
 
@@ -1184,11 +1184,15 @@ export default function StudentDashboard() {
         </main>
       </div>
 
-      <CertificateModal
-        isOpen={Boolean(selectedCertificateModal)}
-        onClose={() => setSelectedCertificateModal(null)}
-        certificate={selectedCertificateModal}
-      />
+      {selectedCertificateModal && (
+        <Suspense fallback={null}>
+          <CertificateModal
+            isOpen={Boolean(selectedCertificateModal)}
+            onClose={() => setSelectedCertificateModal(null)}
+            certificate={selectedCertificateModal}
+          />
+        </Suspense>
+      )}
     </div>
   );
 }

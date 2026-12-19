@@ -1,6 +1,8 @@
+import { Suspense, lazy } from "react";
 import { Navigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
-import StudentDashboard from "./StudentDashboard";
+
+const StudentDashboard = lazy(() => import("./StudentDashboard"));
 
 export default function Dashboard() {
   const { user } = useAuth();
@@ -11,5 +13,15 @@ export default function Dashboard() {
     return <Navigate to="/admin" replace />;
   }
 
-  return <StudentDashboard />;
+  return (
+    <Suspense
+      fallback={
+        <div className="flex justify-center items-center min-h-screen">
+          <div className="w-10 h-10 border-4 border-[#08B7B0] border-t-transparent rounded-full animate-spin" />
+        </div>
+      }
+    >
+      <StudentDashboard />
+    </Suspense>
+  );
 }

@@ -4,8 +4,7 @@ import { Award, CheckCircle2, Download, Eye, Trash2 } from "lucide-react";
 import toast from "react-hot-toast";
 import API from "../../api/axios";
 import CourseCertificate from "../../components/CourseCertificate";
-import html2canvas from "html2canvas";
-import { jsPDF } from "jspdf";
+import { exportCertificatePdf } from "../../utils/exportCertificatePdf";
 
 const formatDate = (value) => {
   if (!value) return "—";
@@ -188,12 +187,10 @@ export default function AdminCertificates() {
     if (!certificateRef.current) return;
     setDownloading(true);
     try {
-      const canvas = await html2canvas(certificateRef.current, {
-        scale: 2,
-        useCORS: true,
-        backgroundColor: "#ffffff",
-        allowTaint: true,
-        onclone: (clonedDoc) => {
+      await exportCertificatePdf({
+        element: certificateRef.current,
+        filename: `ESNex-Certificate-${previewData.certificateId}.pdf`,
+        onClone: (clonedDoc) => {
           const elements = clonedDoc.querySelectorAll('[style*="transform"]');
           elements.forEach((el) => {
             if (el.querySelector(".certificate-component")) {
@@ -206,14 +203,6 @@ export default function AdminCertificates() {
           });
         },
       });
-      const imgData = canvas.toDataURL("image/png");
-      const pdf = new jsPDF({
-        orientation: "landscape",
-        unit: "px",
-        format: [canvas.width, canvas.height],
-      });
-      pdf.addImage(imgData, "PNG", 0, 0, canvas.width, canvas.height);
-      pdf.save(`ESNex-Certificate-${previewData.certificateId}.pdf`);
     } catch (err) {
       console.error(err);
       toast.error("Failed to generate preview PDF");

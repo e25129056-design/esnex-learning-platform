@@ -3,11 +3,10 @@ import { useParams, Link } from "react-router-dom";
 import API from "../api/axios";
 import CourseCertificate from "../components/CourseCertificate";
 import Navbar from "../components/Navbar";
-import html2canvas from "html2canvas";
-import { jsPDF } from "jspdf";
 import { getToken } from "../utils/auth";
 import toast from "react-hot-toast";
 import { ArrowLeft, Download, Printer, FileText, Award } from "lucide-react";
+import { exportCertificatePdf } from "../utils/exportCertificatePdf";
 
 export default function CertificateView() {
   const { id } = useParams();
@@ -57,22 +56,10 @@ export default function CertificateView() {
     try {
       window.scrollTo(0, 0);
 
-      const canvas = await html2canvas(certificateRef.current, {
-        scale: 2,
-        useCORS: true,
-        backgroundColor: "#ffffff",
-        allowTaint: true,
+      await exportCertificatePdf({
+        element: certificateRef.current,
+        filename: `ESNex-Certificate-${certificate.certificateId}.pdf`,
       });
-
-      const imgData = canvas.toDataURL("image/png");
-      const pdf = new jsPDF({
-        orientation: "landscape",
-        unit: "px",
-        format: [canvas.width, canvas.height],
-      });
-
-      pdf.addImage(imgData, "PNG", 0, 0, canvas.width, canvas.height);
-      pdf.save(`ESNex-Certificate-${certificate.certificateId}.pdf`);
       toast.success("Certificate downloaded successfully");
     } catch (err) {
       console.error("PDF generation error:", err);

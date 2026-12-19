@@ -50,11 +50,12 @@ const VerifyCertificate = lazy(() => import("./pages/VerifyCertificate"));
 
 import ProtectedRoute from "./components/ProtectedRoute";
 import Navbar from "./components/Navbar";
-import PremiumSidebar from "./components/PremiumSidebar";
-import AdminLayout from "./components/AdminLayout";
 import { useAuth } from "./context/AuthContext";
 import BackToTop from "./components/BackToTop";
-import AiAssistant from "./components/AiAssistant";
+
+const PremiumSidebar = lazy(() => import("./components/PremiumSidebar"));
+const AdminLayout = lazy(() => import("./components/AdminLayout"));
+const AiAssistant = lazy(() => import("./components/AiAssistant"));
 
 function AppContent() {
   const location = useLocation();
@@ -99,7 +100,11 @@ function AppContent() {
       {showNavbar && <Navbar onUserClick={allowSidebar ? toggleSidebar : undefined} sidebarOpen={sidebarOpen} />}
       
       <div className={`flex transition-all duration-300 print:block print:h-auto print:overflow-visible ${allowSidebar ? 'student-portal-layout h-screen overflow-hidden' : 'min-h-screen'}`}>
-        {allowSidebar && <PremiumSidebar isOpen={sidebarOpen} onClose={() => setSidebarOpen(false)} />}
+        {allowSidebar && (
+          <Suspense fallback={null}>
+            <PremiumSidebar isOpen={sidebarOpen} onClose={() => setSidebarOpen(false)} />
+          </Suspense>
+        )}
         <main id="main-content" tabIndex={-1} className={`flex-1 transition-all duration-300 print:h-auto print:overflow-visible ${sidebarOpen ? "with-sidebar" : ""} ${allowSidebar ? 'h-screen overflow-y-auto' : ''}`}>
           <Suspense fallback={<div className="flex justify-center items-center min-h-screen"><div className="animate-spin rounded-full h-32 w-32 border-b-2 border-blue-600"></div></div>}>
             <Routes>
@@ -331,7 +336,9 @@ function AppContent() {
       </div>
       <div className="print:hidden">
         <BackToTop />
-        <AiAssistant />
+        <Suspense fallback={null}>
+          <AiAssistant />
+        </Suspense>
       </div>
     </>
   );
