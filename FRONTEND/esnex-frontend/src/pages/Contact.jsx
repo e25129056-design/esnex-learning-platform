@@ -18,11 +18,11 @@ const DEFAULT_CONTACT = {
   heroSubtitle:
     "We'd love to hear from you! Whether you have a question about courses, WASSCE assessments, payments, or technical support, our team is here to help.",
   email: "esnexhelpdesk@gmail.com",
-  phone: "+220 123 4567",
-  whatsapp: "+220 123 4567",
-  location: "Banjul, The Gambia",
+  phone: "+220 872228142",
+  whatsapp: "+220 872228142",
+  location: "Latrikunda Sabiji, Kanifing, The Gambia",
   supportHours: "Monday – Saturday, 8:00 AM – 8:00 PM",
-  mapQuery: "Banjul, The Gambia",
+  mapQuery: "Latrikunda Sabiji, Kanifing, The Gambia",
   faqs: [
     {
       question: "How do I enroll in a course?",

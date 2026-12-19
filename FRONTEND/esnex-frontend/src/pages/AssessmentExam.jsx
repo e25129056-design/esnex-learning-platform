@@ -9,19 +9,25 @@ import {
   Save,
   ArrowRight,
   GraduationCap,
+  Lock,
 } from "lucide-react";
 import toast from "react-hot-toast";
 import API from "../api/axios";
+import { useAuth } from "../context/AuthContext";
+import useExamLockdown from "../hooks/useExamLockdown";
+import ExamSecurityOverlay from "../components/ExamSecurityOverlay";
 import ObjectiveRenderer from "../components/renderers/ObjectiveRenderer";
 
 export default function AssessmentExam() {
   const navigate = useNavigate();
+  const { user } = useAuth();
+  const studentLabel = user?.name || user?.fullName || user?.email || "ESNEX Student";
   const [attempt, setAttempt] = useState(null);
   const [answers, setAnswers] = useState({});
   const [timeLeft, setTimeLeft] = useState(0);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
-  const [warnings, setWarnings] = useState(0);
+  const [isSubmitted, setIsSubmitted] = useState(false);
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   const [showSubmitConfirm, setShowSubmitConfirm] = useState(false);
 
@@ -94,23 +100,31 @@ export default function AssessmentExam() {
     loadAssessment();
   }, [attemptId]);
 
-  const submitAssessment = useCallback(async () => {
+  const formatAnswersPayload = useCallback((raw) => {
+    return Object.entries(raw || {}).map(([qid, val]) => ({
+      questionId: qid,
+      studentAnswer: val,
+    }));
+  }, []);
+
+  const submitAssessment = useCallback(async (opts = {}) => {
     if (submittingRef.current) return;
     submittingRef.current = true;
     setLoading(true);
     try {
-      const formattedAnswers = Object.entries(answersRef.current).map(([qid, val]) => ({
-        questionId: qid,
-        studentAnswer: val,
-      }));
+      const formattedAnswers = formatAnswersPayload(answersRef.current);
 
       const res = await API.post(`/assessments/submit/${attemptId}`, {
         answers: formattedAnswers,
         timeLeft: timeLeftRef.current,
+        ...(opts?.autoSubmitted ? { autoSubmitted: true, reason: opts.reason } : {}),
       });
 
       if (res.data.success || res.data.attempt) {
-        if (res.data.markingPending) {
+        setIsSubmitted(true);
+        if (opts?.autoSubmitted) {
+          toast.error("Assessment was automatically submitted due to a lockdown/exit event.");
+        } else if (res.data.markingPending) {
           toast.success(
             "Assessment submitted! AI marking is currently pending — you can retry on the results page.",
           );
@@ -128,7 +142,30 @@ export default function AssessmentExam() {
       toast.error(msg);
       setLoading(false);
     }
+  }, [attemptId, formatAnswersPayload, navigate]);
+
+  const handleAutoSubmitted = useCallback(() => {
+    submittingRef.current = true;
+    setIsSubmitted(true);
+    navigate(`/assessment/results/${attemptId}`);
   }, [attemptId, navigate]);
+
+  const lockdown = useExamLockdown({
+    active: Boolean(attempt && !error && !isSubmitted),
+    attemptId,
+    answersRef,
+    timeLeftRef,
+    formatAnswersForSubmit: formatAnswersPayload,
+    submitEndpoint: `/assessments/submit/${attemptId}`,
+    onAutoSubmitted: handleAutoSubmitted,
+    onManualSubmit: (opts) => submitAssessment(opts),
+  });
+
+  useEffect(() => {
+    if (attempt && !isSubmitted) {
+      lockdown.enterFullScreen();
+    }
+  }, [Boolean(attempt), isSubmitted]);
 
   useEffect(() => {
     if (!attempt || timeLeft <= 0) return;
@@ -152,18 +189,6 @@ export default function AssessmentExam() {
       clearInterval(sync);
     };
   }, [attempt, attemptId, submitAssessment]);
-
-  useEffect(() => {
-    const handleBlur = () => {
-      setWarnings((w) => {
-        const next = w + 1;
-        if (next >= 3) submitAssessment();
-        return next;
-      });
-    };
-    window.addEventListener("blur", handleBlur);
-    return () => window.removeEventListener("blur", handleBlur);
-  }, [submitAssessment]);
 
   const handleAnswerChange = (qid, val) => {
     setAnswers((prev) => {
@@ -283,15 +308,15 @@ export default function AssessmentExam() {
       <div className="flex flex-1 overflow-hidden">
         <main ref={mainScrollRef} className="flex-1 overflow-y-auto p-6 lg:p-10">
           <div className="max-w-4xl mx-auto space-y-8">
-            {warnings > 0 && (
+            {lockdown.violationCount > 0 && (
               <div className="p-4 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-xl flex items-start gap-3">
                 <AlertTriangle className="w-5 h-5 text-red-600 shrink-0 mt-0.5" />
                 <div>
                   <h4 className="font-bold text-red-800 dark:text-red-300 text-sm">
-                    Focus Warning ({warnings}/3)
+                    Security Warning ({lockdown.violationCount}/{lockdown.maxWarnings})
                   </h4>
                   <p className="text-red-700 dark:text-red-400 text-xs mt-0.5">
-                    Please keep this assessment window active until submission.
+                    Keep this window active. Copy/paste, screenshots, and leaving are blocked and trigger auto-submit.
                   </p>
                 </div>
               </div>
@@ -305,10 +330,11 @@ export default function AssessmentExam() {
 
             <div className="pt-6 border-t border-slate-200 dark:border-slate-800 flex justify-between items-center pb-12">
               <button
-                onClick={() => navigate("/dashboard")}
+                type="button"
+                onClick={lockdown.requestExitModal}
                 className="btn-outline text-xs px-5 py-2.5"
               >
-                Exit to Dashboard
+                <Lock className="w-3.5 h-3.5" /> Exit (Submits Exam)
               </button>
               <button
                 onClick={() => setShowSubmitConfirm(true)}
@@ -399,6 +425,20 @@ export default function AssessmentExam() {
           </div>
         </div>
       )}
+
+      <ExamSecurityOverlay
+        active={Boolean(attempt && !error && !isSubmitted)}
+        studentLabel={studentLabel}
+        attemptId={attemptId}
+        shielded={lockdown.shielded}
+        shieldReason={lockdown.shieldReason}
+        violationCount={lockdown.violationCount}
+        maxWarnings={lockdown.maxWarnings}
+        showExitModal={lockdown.showExitModal}
+        isForceSubmitting={lockdown.isForceSubmitting}
+        onReturnToExam={lockdown.returnToExam}
+        onForceExitAndSubmit={lockdown.forceExitAndSubmit}
+      />
     </div>
   );
 }

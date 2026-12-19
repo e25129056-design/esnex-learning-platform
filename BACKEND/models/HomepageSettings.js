@@ -174,11 +174,11 @@ const homepageSettingsSchema = new mongoose.Schema(
       heroTitle: { type: String, default: "We Would Love To Hear From You" },
       heroSubtitle: { type: String, default: "Have questions or need help? Reach out to us anytime, and our team will respond with fast, friendly support." },
       email: { type: String, default: "esnexhelpdesk@gmail.com" },
-      phone: { type: String, default: "+220 123 4567" },
-      whatsapp: { type: String, default: "+220 123 4567" },
-      location: { type: String, default: "Brikama, West Coast Region, The Gambia" },
+      phone: { type: String, default: "+220 872228142" },
+      whatsapp: { type: String, default: "+220 872228142" },
+      location: { type: String, default: "Latrikunda Sabiji, Kanifing, The Gambia" },
       supportHours: { type: String, default: "Monday – Saturday\n8:00 AM – 8:00 PM" },
-      mapQuery: { type: String, default: "Brikama, The Gambia" },
+      mapQuery: { type: String, default: "Latrikunda Sabiji, Kanifing, The Gambia" },
       cards: [
         {
           title: { type: String, default: "Email Us" },
@@ -203,8 +203,8 @@ const homepageSettingsSchema = new mongoose.Schema(
     footer: {
       contactInfo: { type: String, default: "Support Center" },
       email: { type: String, default: "esnexhelpdesk@gmail.com" },
-      phone: { type: String, default: "+232 76 123 456" },
-      address: { type: String, default: "Freetown, Sierra Leone" },
+      phone: { type: String, default: "+220 872228142" },
+      address: { type: String, default: "Latrikunda Sabiji, Kanifing, The Gambia" },
       social: {
         facebook: { type: String, default: "" },
         twitter: { type: String, default: "" },

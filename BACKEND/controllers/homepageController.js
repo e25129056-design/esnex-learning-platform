@@ -220,16 +220,16 @@ const getHomepage = async (req, res) => {
           heroTitle: "We Would Love To Hear From You",
           heroSubtitle: "Have questions or need help? Reach out to us anytime, and our team will respond with fast, friendly support.",
           email: "esnexhelpdesk@gmail.com",
-          phone: "+220 123 4567",
-          whatsapp: "+220 123 4567",
-          location: "Brikama, West Coast Region\nThe Gambia",
+          phone: "+220 872228142",
+          whatsapp: "+220 872228142",
+          location: "Latrikunda Sabiji, Kanifing\nThe Gambia",
           supportHours: "Monday – Saturday\n8:00 AM – 8:00 PM",
-          mapQuery: "Brikama, The Gambia",
+          mapQuery: "Latrikunda Sabiji, Kanifing, The Gambia",
           cards: [
             { title: "Email Us", detail: "esnexhelpdesk@gmail.com", icon: "✉️", action: "mailto:esnexhelpdesk@gmail.com" },
-            { title: "Call Us", detail: "+220 123 4567\n+220 987 6543", icon: "📞", action: "tel:+2201234567" },
-            { title: "WhatsApp", detail: "+220 123 4567", icon: "💬", action: "https://wa.me/2201234567" },
-            { title: "Our Location", detail: "Brikama, West Coast Region\nThe Gambia", icon: "📍" },
+            { title: "Call Us", detail: "+220 872228142", icon: "📞", action: "tel:+220872228142" },
+            { title: "WhatsApp", detail: "+220 872228142", icon: "💬", action: "https://wa.me/220872228142" },
+            { title: "Our Location", detail: "Latrikunda Sabiji, Kanifing\nThe Gambia", icon: "📍" },
             { title: "Support Hours", detail: "Monday – Saturday\n8:00 AM – 8:00 PM", icon: "⏰" },
           ],
           faqs: [
@@ -245,8 +245,8 @@ const getHomepage = async (req, res) => {
         footer: {
           contactInfo: "Support Center",
           email: "esnexhelpdesk@gmail.com",
-          phone: "+232 76 123 456",
-          address: "Freetown, Sierra Leone",
+          phone: "+220 872228142",
+          address: "Latrikunda Sabiji, Kanifing, The Gambia",
           social: { facebook: "", twitter: "", linkedin: "" },
           text: "© 2026 ESNex Learning. All rights reserved.",
           logoUrl: "",
@@ -299,16 +299,16 @@ const getHomepage = async (req, res) => {
         heroTitle: "We Would Love To Hear From You",
         heroSubtitle: "Have questions or need help? Reach out to us anytime, and our team will respond with fast, friendly support.",
         email: "esnexhelpdesk@gmail.com",
-        phone: "+220 123 4567",
-        whatsapp: "+220 123 4567",
-        location: "Brikama, West Coast Region\nThe Gambia",
+        phone: "+220 872228142",
+        whatsapp: "+220 872228142",
+        location: "Latrikunda Sabiji, Kanifing\nThe Gambia",
         supportHours: "Monday – Saturday\n8:00 AM – 8:00 PM",
-        mapQuery: "Brikama, The Gambia",
+        mapQuery: "Latrikunda Sabiji, Kanifing, The Gambia",
         cards: [
           { title: "Email Us", detail: "esnexhelpdesk@gmail.com", icon: "✉️", action: "mailto:esnexhelpdesk@gmail.com" },
-          { title: "Call Us", detail: "+220 123 4567\n+220 987 6543", icon: "📞", action: "tel:+2201234567" },
-          { title: "WhatsApp", detail: "+220 123 4567", icon: "💬", action: "https://wa.me/2201234567" },
-          { title: "Our Location", detail: "Brikama, West Coast Region\nThe Gambia", icon: "📍" },
+          { title: "Call Us", detail: "+220 872228142", icon: "📞", action: "tel:+220872228142" },
+          { title: "WhatsApp", detail: "+220 872228142", icon: "💬", action: "https://wa.me/220872228142" },
+          { title: "Our Location", detail: "Latrikunda Sabiji, Kanifing\nThe Gambia", icon: "📍" },
           { title: "Support Hours", detail: "Monday – Saturday\n8:00 AM – 8:00 PM", icon: "⏰" },
         ],
         faqs: [
@@ -344,17 +344,87 @@ const getHomepage = async (req, res) => {
     }
 
     if (homepageData.contact && typeof homepageData.contact === "object") {
+      const legacyPhones = new Set(["+220 123 4567", "+2201234567", "+232 76 123 456", "+23276123456"]);
+      const legacyLocations = new Set([
+        "brikama, west coast region, the gambia",
+        "brikama, west coast region the gambia",
+        "banjul, the gambia",
+        "freetown, sierra leone",
+      ]);
+      const isLegacyPhone = (v) => {
+        const s = String(v || "").trim().replace(/^\++/, "+");
+        return !s || legacyPhones.has(s) || legacyPhones.has(s.replace(/\s+/g, ""));
+      };
+      const isLegacyLocation = (v) => {
+        const s = String(v || "").replace(/\r?\n+/g, ", ").replace(/\s+,/g, ",").trim().toLowerCase();
+        return !s || legacyLocations.has(s);
+      };
+
+      const cards = Array.isArray(homepageData.contact.cards)
+        ? homepageData.contact.cards.map((card) => {
+            const detail = upgradeLegacyEmailText(card?.detail).replace(/\+\+220/g, "+220");
+            const action = upgradeLegacyEmailText(card?.action);
+            return { ...card, detail, action };
+          })
+        : homepageData.contact.cards;
+
+      const findCardDetail = (kws) => {
+        if (!Array.isArray(cards)) return "";
+        const found = cards.find((c) => kws.some((k) => String(c?.title || "").toLowerCase().includes(k)));
+        return String(found?.detail || "").trim();
+      };
+
+      const cardPhone = findCardDetail(["call", "phone"]).split(/\r?\n/)[0]?.trim().replace(/^\++/, "+") || "";
+      const cardWhatsapp = findCardDetail(["whatsapp"]).split(/\r?\n/)[0]?.trim().replace(/^\++/, "+") || "";
+      const cardLocation = findCardDetail(["location", "address"]).replace(/\r?\n+/g, ", ").trim();
+
+      const resolvedPhone = !isLegacyPhone(homepageData.contact.phone)
+        ? String(homepageData.contact.phone).trim().replace(/^\++/, "+")
+        : cardPhone || homepageData.contact.phone || "+220 872228142";
+      const resolvedWhatsapp = !isLegacyPhone(homepageData.contact.whatsapp)
+        ? String(homepageData.contact.whatsapp).trim().replace(/^\++/, "+")
+        : cardWhatsapp || resolvedPhone || "+220 872228142";
+      const resolvedLocation = !isLegacyLocation(homepageData.contact.location)
+        ? homepageData.contact.location
+        : cardLocation || homepageData.contact.location || "Latrikunda Sabiji, Kanifing, The Gambia";
+
+      // Ensure card tel:/wa.me actions match normalized numbers if they still point to legacy numbers
+      const syncedCards = Array.isArray(cards)
+        ? cards.map((card) => {
+            const title = String(card?.title || "").toLowerCase();
+            if (title.includes("call") || title.includes("phone")) {
+              const digits = resolvedPhone.replace(/\D/g, "");
+              if (digits && /2201234567|23276123456/.test(String(card?.action || ""))) {
+                return { ...card, action: `tel:+${digits}` };
+              }
+            }
+            if (title.includes("whatsapp")) {
+              const digits = resolvedWhatsapp.replace(/\D/g, "");
+              if (digits && /2201234567|23276123456/.test(String(card?.action || ""))) {
+                return { ...card, action: `https://wa.me/${digits}` };
+              }
+            }
+            return card;
+          })
+        : cards;
+
       homepageData.contact = {
         ...homepageData.contact,
         email: upgradeLegacyEmailText(homepageData.contact.email || "esnexhelpdesk@gmail.com"),
-        cards: Array.isArray(homepageData.contact.cards)
-          ? homepageData.contact.cards.map((card) => ({
-              ...card,
-              detail: upgradeLegacyEmailText(card?.detail),
-              action: upgradeLegacyEmailText(card?.action),
-            }))
-          : homepageData.contact.cards,
+        phone: resolvedPhone,
+        whatsapp: resolvedWhatsapp,
+        location: resolvedLocation,
+        cards: syncedCards,
       };
+
+      if (homepageData.footer && typeof homepageData.footer === "object") {
+        if (isLegacyPhone(homepageData.footer.phone) && !isLegacyPhone(resolvedPhone)) {
+          homepageData.footer.phone = resolvedPhone;
+        }
+        if (isLegacyLocation(homepageData.footer.address) && !isLegacyLocation(resolvedLocation)) {
+          homepageData.footer.address = String(resolvedLocation).replace(/\r?\n+/g, ", ").trim();
+        }
+      }
     }
 
     if (homepageData.about && typeof homepageData.about === "object") {

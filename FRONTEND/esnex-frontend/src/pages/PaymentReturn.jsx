@@ -13,6 +13,7 @@ export default function PaymentReturn() {
   const [productType, setProductType] = useState("assessment");
   const [isVerifying, setIsVerifying] = useState(false);
   const [verifiedSummary, setVerifiedSummary] = useState(null);
+  const [statusMessage, setStatusMessage] = useState("");
 
   const completeAccess = useCallback(async (verifiedPayment, initialProductType, pid) => {
     try {
@@ -106,6 +107,9 @@ export default function PaymentReturn() {
         });
 
         const verifyData = verifyRes?.data?.data || verifyRes?.data || {};
+        if (verifyRes?.data?.message) {
+          setStatusMessage(String(verifyRes.data.message));
+        }
         if (
           verifyRes?.data?.success &&
           verifyData?.status === "completed" &&
@@ -222,11 +226,23 @@ export default function PaymentReturn() {
             <div className="w-14 h-14 rounded-full bg-red-100 dark:bg-red-900/30 text-red-600 flex items-center justify-center mx-auto">
               <XCircle className="w-7 h-7" />
             </div>
-            <h1 className="text-2xl font-bold text-[#082B59] dark:text-white">Payment Failed</h1>
+            <h1 className="text-2xl font-bold text-[#082B59] dark:text-white">Payment Not Confirmed</h1>
             <p className="text-sm text-slate-600 dark:text-slate-300">
-              Your transaction could not be completed. Access remains locked until a verified payment is received.
+              {statusMessage ||
+                "Your transaction could not be confirmed yet. Access remains locked until a verified payment is received."}
+            </p>
+            <p className="text-xs text-amber-700 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 rounded-xl px-3 py-2">
+              If money was already deducted from your account, do not pay again—click <strong>Recheck Payment</strong> below or verify it in <strong>Admin → Payments</strong>.
             </p>
             <div className="space-y-2.5 pt-2">
+              <button
+                type="button"
+                disabled={isVerifying}
+                onClick={runVerification}
+                className="btn-teal w-full py-3 text-sm"
+              >
+                {isVerifying ? "Checking Modem Pay..." : "Recheck Payment with Modem Pay"}
+              </button>
               <button
                 type="button"
                 onClick={() =>
@@ -238,9 +254,9 @@ export default function PaymentReturn() {
                       : "/assessments"
                   )
                 }
-                className="btn-primary w-full py-3 text-sm"
+                className="btn-outline w-full py-2.5 text-sm"
               >
-                Try Again
+                Open Checkout Again
               </button>
               <button
                 type="button"
@@ -291,7 +307,8 @@ export default function PaymentReturn() {
               Confirmation Pending
             </h1>
             <p className="text-sm text-slate-600 dark:text-slate-300">
-              Modem Pay has not finalized confirmation yet. Click retry in a moment or check your dashboard.
+              {statusMessage ||
+                "Modem Pay has not finalized confirmation yet. Click retry in a moment or check your dashboard—do not pay again while this is pending."}
             </p>
             <div className="space-y-2.5 pt-2">
               <button

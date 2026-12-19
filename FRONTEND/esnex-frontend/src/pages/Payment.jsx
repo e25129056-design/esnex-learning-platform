@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useLocation, useNavigate, useParams } from "react-router-dom";
 import toast from "react-hot-toast";
 import { ArrowLeft, ShieldCheck, CheckCircle2, ArrowRight, CreditCard, ExternalLink } from "lucide-react";
@@ -20,6 +20,7 @@ export default function Payment() {
   const [activePaymentId, setActivePaymentId] = useState("");
   const [paymentError, setPaymentError] = useState("");
   const [confirmedPayment, setConfirmedPayment] = useState(false);
+  const submittingRef = useRef(false);
 
   const storedName = sessionStorage.getItem("name") || localStorage.getItem("name") || "";
   const storedEmail = sessionStorage.getItem("email") || localStorage.getItem("email") || "";
@@ -145,6 +146,7 @@ export default function Payment() {
 
   const handlePayment = async (e) => {
     e.preventDefault();
+    if (submittingRef.current || loading) return;
     const token = getToken();
     if (!token) {
       toast.error("Please log in to complete payment");
@@ -160,9 +162,25 @@ export default function Payment() {
       return;
     }
 
+    submittingRef.current = true;
     setPaymentError("");
     setLoading(true);
     try {
+      const idempotencyStorageKey = `esnex_pay_idem_${productType}_${resolvedProductId}_${totalAmount}`;
+      let idempotencyKey = "";
+      try {
+        idempotencyKey = window.sessionStorage.getItem(idempotencyStorageKey) || "";
+        if (!idempotencyKey) {
+          idempotencyKey =
+            typeof crypto !== "undefined" && typeof crypto.randomUUID === "function"
+              ? crypto.randomUUID()
+              : `${Date.now()}-${Math.random().toString(36).slice(2, 12)}`;
+          window.sessionStorage.setItem(idempotencyStorageKey, idempotencyKey);
+        }
+      } catch {
+        // sessionStorage unavailable
+      }
+
       const payload = {
         productType,
         productId: resolvedProductId,
@@ -173,10 +191,28 @@ export default function Payment() {
         lastName: formData.fullName.trim().split(" ").slice(1).join(" ") || "User",
         paymentSource: "Modem Pay",
         paymentMethod: "Modem Pay",
+        idempotencyKey: idempotencyKey || undefined,
       };
 
       const response = await API.post("/payments/initiate", payload);
       const data = response.data?.data || response.data;
+      const pId = data?.paymentId || data?.id || response.data?.paymentId;
+
+      if (response.data?.alreadyPaid || response.data?.status === "completed") {
+        try {
+          window.sessionStorage.removeItem(idempotencyStorageKey);
+        } catch {
+          // ignore
+        }
+        toast.success("Your previous payment was confirmed. Unlocking access...");
+        navigate(
+          `/payment/return?paymentId=${encodeURIComponent(pId || "")}&productId=${encodeURIComponent(
+            resolvedProductId
+          )}&productType=${encodeURIComponent(productType)}`
+        );
+        return;
+      }
+
       const paymentUrl = data?.paymentUrl || data?.checkoutUrl || data?.url;
       if (!paymentUrl) {
         throw new Error(
@@ -184,7 +220,6 @@ export default function Payment() {
         );
       }
 
-      const pId = data?.paymentId || data?.id || response.data?.paymentId;
       const txId = data?.transactionId || data?.paymentId || response.data?.paymentId;
       setActivePaymentId(pId);
       setCheckoutUrl(paymentUrl);
@@ -201,6 +236,11 @@ export default function Payment() {
           createdAt: Date.now(),
         })
       );
+
+      if (response.data?.reusedSession) {
+        toast.success("Resuming your existing pending payment session to avoid a duplicate charge.");
+        return;
+      }
 
       const isEmbedded = (() => {
         try {
@@ -225,6 +265,7 @@ export default function Payment() {
       setPaymentError(msg);
       toast.error(msg);
     } finally {
+      submittingRef.current = false;
       setLoading(false);
     }
   };

@@ -15,9 +15,13 @@ import {
   ArrowRight,
   Layers,
   GraduationCap,
+  Lock,
 } from "lucide-react";
 import toast from "react-hot-toast";
 import API from "../api/axios";
+import { useAuth } from "../context/AuthContext";
+import useExamLockdown from "../hooks/useExamLockdown";
+import ExamSecurityOverlay from "../components/ExamSecurityOverlay";
 import AssessmentAccessModal from "../components/AssessmentAccessModal";
 import QuestionImages from "../components/QuestionImages";
 import {
@@ -127,6 +131,8 @@ export default function UnifiedAssessment() {
     part: partCode,
   } = useParams();
   const navigate = useNavigate();
+  const { user } = useAuth();
+  const studentLabel = user?.name || user?.fullName || user?.email || "ESNEX Student";
 
   /* =========================
      STATE
@@ -143,7 +149,6 @@ export default function UnifiedAssessment() {
   const [showAccessModal, setShowAccessModal] = useState(false);
   const [submissionResult, setSubmissionResult] = useState(null);
   const [showSubmitConfirm, setShowSubmitConfirm] = useState(false);
-  const [tabSwitchCount, setTabSwitchCount] = useState(0);
   const [lastSavedTime, setLastSavedTime] = useState(null);
 
   // Selection States
@@ -159,7 +164,6 @@ export default function UnifiedAssessment() {
   const [oralAudioDuration, setOralAudioDuration] = useState(0);
 
   const autoSaveTimerRef = useRef(null);
-  const tabVisibilityRef = useRef(true);
   const oralAudioRef = useRef(null);
   const oralAudioActivationRef = useRef(false);
   const submissionGuardRef = useRef(false);
@@ -183,6 +187,8 @@ export default function UnifiedAssessment() {
     ["english", "english language", "oral english"].includes(normalizedSubjectLower) ||
     normalizedSubjectLower.includes("english");
   const isSubjectMode = Boolean(subjectSlug);
+  const resolvedAssessmentId =
+    assessmentId || assessmentMeta?._id || assessmentMeta?.assessmentId || "";
   const isFree = isFreeAssessment(assessmentMeta);
   const assessmentPaid =
     assessmentMeta?.enrolled || assessmentMeta?.accessGranted || isFree || false;
@@ -338,27 +344,17 @@ export default function UnifiedAssessment() {
     });
   };
 
-  const enterFullScreen = useCallback(() => {
-    try {
-      if (document.documentElement.requestFullscreen) {
-        document.documentElement.requestFullscreen();
-      }
-    } catch {
-      // Fullscreen unavailable
-    }
+  const handleAutoSubmitted = useCallback((payload, reason) => {
+    submissionGuardRef.current = true;
+    setShowSubmitConfirm(false);
+    setSubmissionResult({
+      ...payload,
+      autoSubmitted: true,
+      submissionReason: payload?.submissionReason || reason || "security-violation",
+    });
   }, []);
 
-  const exitFullScreen = useCallback(() => {
-    try {
-      if (document.fullscreenElement) {
-        document.exitFullscreen();
-      }
-    } catch {
-      // Exit fullscreen failed
-    }
-  }, []);
-
-  const submitAssessment = useCallback(async () => {
+  const submitAssessment = useCallback(async (opts = {}) => {
     if (loading || submissionGuardRef.current) return;
     submissionGuardRef.current = true;
     setLoading(true);
@@ -372,12 +368,16 @@ export default function UnifiedAssessment() {
       const res = await API.post(`/assessments/${attemptId}/submit`, {
         answers: answersRef.current,
         timeLeft: timeLeftRef.current,
+        ...(opts?.autoSubmitted ? { autoSubmitted: true, reason: opts.reason } : {}),
       });
 
       if (res.data.success || res.data.attempt) {
         setSubmissionResult(res.data);
-        toast.success("Assessment submitted successfully!");
-        exitFullScreen();
+        toast.success(
+          opts?.autoSubmitted
+            ? "Assessment automatically submitted."
+            : "Assessment submitted successfully!"
+        );
       } else {
         throw new Error(res.data.message || "Submission failed");
       }
@@ -394,7 +394,25 @@ export default function UnifiedAssessment() {
       setLoading(false);
       setShowSubmitConfirm(false);
     }
-  }, [loading, attemptId, exitFullScreen]);
+  }, [loading, attemptId]);
+
+  const lockdown = useExamLockdown({
+    active: Boolean(started && !submissionResult),
+    attemptId,
+    answersRef,
+    timeLeftRef,
+    submitEndpoint: attemptId ? `/assessments/${attemptId}/submit` : null,
+    onAutoSubmitted: handleAutoSubmitted,
+    onManualSubmit: (opts) => submitAssessment(opts),
+  });
+
+  const { enterFullScreen, markSubmitted } = lockdown;
+
+  useEffect(() => {
+    if (submissionResult) {
+      markSubmitted();
+    }
+  }, [submissionResult, markSubmitted]);
 
   const autoSubmit = useCallback(() => {
     submitAssessment();
@@ -433,14 +451,14 @@ export default function UnifiedAssessment() {
     try {
       const endpoint = isSubjectMode
         ? `/assessments/global/subject/${subjectSlug || "english"}/start`
-        : `/assessments/${assessmentId || assessmentMeta?._id}/start`;
+        : `/assessments/${resolvedAssessmentId}/start`;
 
       const res = await API.post(endpoint, {
         selectedPart: selectedPartObj?.code || selectedPart,
         partName: selectedPartObj?.rawPart?.partName || selectedPartObj?.partName,
         essayType: isEssayTheorySelected ? selectedEssayType : undefined,
         oralMode: isOralSelected ? selectedOralMode : undefined,
-        assessmentId: assessmentId || assessmentMeta?._id,
+        assessmentId: resolvedAssessmentId,
       });
 
       const data = res.data.attempt || res.data;
@@ -467,42 +485,33 @@ export default function UnifiedAssessment() {
       toast.success("Assessment started. Good luck!");
     } catch (err) {
       console.error("Failed to start assessment", err);
-      setStatusMessage(
-        err.response?.data?.message || "Unable to start assessment session."
-      );
-      toast.error("Unable to start assessment.");
+      const errData = err.response?.data || {};
+      if (err.response?.status === 402 || errData.requiresPayment) {
+        setAssessmentMeta((prev) => ({
+          ...(prev || {}),
+          _id: prev?._id || errData.assessmentId || resolvedAssessmentId,
+          assessmentId: prev?.assessmentId || errData.assessmentId || resolvedAssessmentId,
+          isFree: false,
+          price: errData.price ?? prev?.price,
+          enrolled: false,
+          accessGranted: false,
+        }));
+        setStatusMessage(
+          errData.message || "Please complete enrollment payment to start this assessment."
+        );
+        toast.error(errData.message || "Enrollment payment required to start.");
+      } else {
+        setStatusMessage(
+          errData.message || "Unable to start assessment session."
+        );
+        toast.error("Unable to start assessment.");
+      }
     } finally {
       setLoading(false);
     }
   };
 
-  useEffect(() => {
-    const handleVisibilityChange = () => {
-      if (started && !submissionResult) {
-        if (document.visibilityState === "hidden") {
-          tabVisibilityRef.current = false;
-          const newCount = tabSwitchCount + 1;
-          setTabSwitchCount(newCount);
-
-          API.post(`/assessments/${attemptId}/tab-switch`, {
-            count: newCount,
-            timestamp: new Date().toISOString(),
-          }).catch(console.error);
-
-          toast.error(
-            "Focus Alert: Tab switching detected and recorded.",
-            { duration: 5000 }
-          );
-        } else {
-          tabVisibilityRef.current = true;
-        }
-      }
-    };
-
-    document.addEventListener("visibilitychange", handleVisibilityChange);
-    return () =>
-      document.removeEventListener("visibilitychange", handleVisibilityChange);
-  }, [started, submissionResult, tabSwitchCount, attemptId]);
+  /* Visibility, blur, clipboard, screenshot, and exit lockdown are managed by useExamLockdown. */
 
   useEffect(() => {
     if (
@@ -766,8 +775,9 @@ export default function UnifiedAssessment() {
                   {[
                     "Ensure you have a stable internet connection before starting the assessment.",
                     "The countdown timer starts immediately once you select Start Assessment.",
-                    "Switching tabs or leaving full-screen mode is logged during the examination.",
-                    "Your responses are automatically saved so you can resume if interrupted.",
+                    "You are locked inside this assessment once started. Attempting to leave, close the page, or force exit will automatically submit your answers.",
+                    "Copy, paste, right-click, printing, developer tools, and screenshot shortcuts are blocked and monitored during the examination.",
+                    "Your responses are automatically saved as you answer.",
                   ].map((rule, idx) => (
                     <div key={idx} className="flex gap-3">
                       <div className="flex-shrink-0 w-6 h-6 rounded-full bg-[#082B59]/10 dark:bg-[#08B7B0]/20 flex items-center justify-center font-bold text-[#082B59] dark:text-[#08B7B0] text-xs tabular-nums">
@@ -1053,8 +1063,9 @@ export default function UnifiedAssessment() {
                       </span>
                     </div>
                     <button
-                      onClick={() => navigate(`/payment/${assessmentMeta?._id}`)}
-                      className="btn-primary w-full py-3 justify-center"
+                      onClick={() => navigate(`/payment/${resolvedAssessmentId}`)}
+                      disabled={!resolvedAssessmentId}
+                      className="btn-primary w-full py-3 justify-center disabled:opacity-50"
                     >
                       Proceed to Payment
                       <ExternalLink className="w-4 h-4" />
@@ -1079,6 +1090,24 @@ export default function UnifiedAssessment() {
 
   // SUBMISSION COMPLETED VIEW
   if (submissionResult) {
+    const isPending = Boolean(submissionResult?.markingPending);
+    const obtained =
+      submissionResult?.obtainedMarks ?? submissionResult?.attempt?.obtainedMarks ?? null;
+    const total =
+      submissionResult?.totalMarks ?? submissionResult?.attempt?.totalMarks ?? null;
+    const pct =
+      submissionResult?.percentage ?? submissionResult?.attempt?.percentage ?? null;
+    const grade = submissionResult?.grade ?? submissionResult?.attempt?.grade ?? null;
+    const correctCount =
+      submissionResult?.correct ??
+      submissionResult?.score ??
+      submissionResult?.attempt?.correct ??
+      null;
+    const totalQuestions =
+      submissionResult?.total ?? submissionResult?.attempt?.total ?? null;
+    const passed =
+      submissionResult?.result?.passed ?? submissionResult?.attempt?.passed ?? null;
+
     return (
       <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex flex-col items-center justify-center p-6">
         <div className="card p-10 max-w-lg w-full text-center space-y-6">
@@ -1090,9 +1119,53 @@ export default function UnifiedAssessment() {
               Assessment Submitted
             </h1>
             <p className="text-sm text-slate-600 dark:text-slate-400">
-              Your responses have been recorded and submitted for grading.
+              {submissionResult?.autoSubmitted
+                ? "Your assessment was automatically submitted due to a lockdown or exit event and has been flagged for review."
+                : isPending
+                  ? "Your written answers have been submitted and are queued for AI marking."
+                  : "Your responses have been graded immediately against the official answer key."}
             </p>
           </div>
+
+          {!isPending && obtained !== null && total !== null && (
+            <div className="p-5 rounded-2xl bg-[#082B59] text-white space-y-2 tabular-nums">
+              <p className="text-xs uppercase tracking-wider text-slate-300 font-semibold">
+                Final Score
+              </p>
+              <div className="flex items-baseline justify-center gap-2">
+                <span className="text-4xl font-extrabold">{obtained}</span>
+                <span className="text-lg text-slate-300 font-semibold">/ {total}</span>
+              </div>
+              <div className="flex flex-wrap items-center justify-center gap-3 text-xs font-semibold pt-1">
+                {pct !== null && (
+                  <span className="px-2.5 py-1 rounded-lg bg-white/15">
+                    {Number(pct).toFixed(1)}%
+                  </span>
+                )}
+                {grade && (
+                  <span className="px-2.5 py-1 rounded-lg bg-white/15">
+                    Grade: {grade}
+                  </span>
+                )}
+                {passed !== null && (
+                  <span
+                    className={`px-2.5 py-1 rounded-lg ${
+                      passed
+                        ? "bg-emerald-500/25 text-emerald-200"
+                        : "bg-red-500/25 text-red-200"
+                    }`}
+                  >
+                    {passed ? "PASS" : "FAIL"}
+                  </span>
+                )}
+              </div>
+              {correctCount !== null && totalQuestions !== null && (
+                <p className="text-[11px] text-slate-300 pt-1">
+                  {correctCount} of {totalQuestions} questions answered correctly
+                </p>
+              )}
+            </div>
+          )}
 
           <div className="grid grid-cols-2 gap-4 text-left">
             <div className="p-4 bg-[#F4F7FB] dark:bg-slate-800 rounded-xl">
@@ -1103,8 +1176,18 @@ export default function UnifiedAssessment() {
             </div>
             <div className="p-4 bg-[#F4F7FB] dark:bg-slate-800 rounded-xl">
               <p className="text-xs text-slate-500 dark:text-slate-400">Status</p>
-              <p className="text-sm font-bold text-emerald-600 dark:text-emerald-400 mt-1">
-                Submitted
+              <p
+                className={`text-sm font-bold mt-1 ${
+                  submissionResult?.autoSubmitted || isPending
+                    ? "text-amber-600 dark:text-amber-400"
+                    : "text-emerald-600 dark:text-emerald-400"
+                }`}
+              >
+                {submissionResult?.autoSubmitted
+                  ? "Auto-Submitted"
+                  : isPending
+                    ? "Pending AI Marking"
+                    : "Marked"}
               </p>
             </div>
           </div>
@@ -1190,9 +1273,33 @@ export default function UnifiedAssessment() {
                 <p className="text-[10px] text-slate-300 leading-none mt-0.5">Remaining</p>
               </div>
             </div>
+
+            <button
+              type="button"
+              onClick={lockdown.requestExitModal}
+              className="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-semibold text-white transition-colors"
+              title="Locked exam session"
+            >
+              <Lock className="w-3.5 h-3.5 text-[#F5B82E]" />
+              <span>Locked</span>
+            </button>
           </div>
         </div>
       </header>
+
+      <ExamSecurityOverlay
+        active={Boolean(started && !submissionResult)}
+        studentLabel={studentLabel}
+        attemptId={attemptId}
+        shielded={lockdown.shielded}
+        shieldReason={lockdown.shieldReason}
+        violationCount={lockdown.violationCount}
+        maxWarnings={lockdown.maxWarnings}
+        showExitModal={lockdown.showExitModal}
+        isForceSubmitting={lockdown.isForceSubmitting}
+        onReturnToExam={lockdown.returnToExam}
+        onForceExitAndSubmit={lockdown.forceExitAndSubmit}
+      />
 
       {/* Main Content */}
       <main className="flex-1 p-4 lg:p-8">

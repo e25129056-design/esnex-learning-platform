@@ -11,18 +11,24 @@ const targets = [
   {
     name: "backend",
     dir: path.join(root, "BACKEND"),
-    readyMarker: path.join(root, "BACKEND", "node_modules", "express", "package.json"),
+    readyMarkers: [
+      path.join(root, "BACKEND", "node_modules", "express", "package.json"),
+      path.join(root, "BACKEND", "node_modules", "helmet", "package.json"),
+    ],
   },
   {
     name: "frontend",
     dir: path.join(root, "FRONTEND", "esnex-frontend"),
-    readyMarker: path.join(root, "FRONTEND", "esnex-frontend", "node_modules", ".bin", "vite"),
+    readyMarkers: [
+      path.join(root, "FRONTEND", "esnex-frontend", "node_modules", ".bin", "vite"),
+    ],
   },
 ];
 
 function installTarget(target) {
   return new Promise((resolve, reject) => {
-    if (!force && fs.existsSync(target.readyMarker)) {
+    const allPresent = target.readyMarkers.every((marker) => fs.existsSync(marker));
+    if (!force && allPresent) {
       console.log(`[install:all] ${target.name} dependencies already present; skipping.`);
       resolve();
       return;

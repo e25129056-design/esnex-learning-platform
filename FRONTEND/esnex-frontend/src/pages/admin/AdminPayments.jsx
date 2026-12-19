@@ -47,6 +47,8 @@ export default function AdminPayments() {
   const [payments, setPayments] = useState([]);
   const [loading, setLoading] = useState(true);
   const [details, setDetails] = useState(null);
+  const [verifyingPayment, setVerifyingPayment] = useState(false);
+  const [verifyNotice, setVerifyNotice] = useState(null);
   const [chartPeriod, setChartPeriod] = useState("month");
   const [filters, setFilters] = useState({
     search: searchTerm || "",
@@ -122,11 +124,37 @@ export default function AdminPayments() {
   };
 
   const openDetails = async (paymentId) => {
+    setVerifyNotice(null);
     try {
       const res = await API.get(`/payments/admin/${paymentId}/details`);
       setDetails(res.data?.data || null);
     } catch (err) {
       console.error("Failed to load payment detail", err);
+    }
+  };
+
+  const handleVerifyPayment = async (paymentId) => {
+    if (!paymentId || verifyingPayment) return;
+    setVerifyingPayment(true);
+    setVerifyNotice(null);
+    try {
+      const res = await API.post("/payments/verify", { paymentId });
+      const ok = Boolean(res.data?.success && res.data?.status === "completed");
+      setVerifyNotice({
+        type: ok ? "success" : "info",
+        text: res.data?.message || (ok ? "Payment verified and access granted." : "Verification still pending."),
+      });
+      if (res.data?.data) {
+        setDetails(res.data.data);
+      }
+      await Promise.all([loadPayments(), loadSummary()]);
+    } catch (err) {
+      setVerifyNotice({
+        type: "error",
+        text: err.response?.data?.message || "Failed to verify payment with Modem Pay.",
+      });
+    } finally {
+      setVerifyingPayment(false);
     }
   };
 
@@ -145,7 +173,7 @@ export default function AdminPayments() {
           },
           {
             label: "Verified Payments",
-            value: (summary?.successfulPayments || 0).toLocaleString("en-US"),
+            value: (summary?.successfulPayments ?? summary?.completedPayments ?? 0).toLocaleString("en-US"),
             icon: CheckCircle2,
             iconBg: "bg-emerald-500/15 text-emerald-600 dark:text-emerald-400",
           },
@@ -286,7 +314,7 @@ export default function AdminPayments() {
             className="px-4 py-2.5 bg-[#F4F7FB] dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-sm focus:outline-none focus:border-[#08B7B0]"
           >
             <option value="">All Statuses</option>
-            <option value="paid">Completed</option>
+            <option value="completed">Completed</option>
             <option value="pending">Pending</option>
             <option value="failed">Failed</option>
             <option value="refunded">Refunded</option>
@@ -366,9 +394,22 @@ export default function AdminPayments() {
                       {formatCurrency(p.amountPaid)}
                     </td>
                     <td className="px-6 py-4 text-xs">
-                      <p className="font-semibold text-slate-800 dark:text-slate-200">
-                        {p.paymentMethod} • {p.paymentSource || "Modem Pay"}
-                      </p>
+                      <div className="flex items-center gap-1.5 flex-wrap">
+                        <p className="font-semibold text-slate-800 dark:text-slate-200">
+                          {p.paymentMethod} • {p.paymentSource || "Modem Pay"}
+                        </p>
+                        {p.metadata?.mode && (
+                          <span
+                            className={`px-1.5 py-0.5 rounded text-[10px] font-bold uppercase ${
+                              String(p.metadata.mode).toLowerCase() === "live"
+                                ? "bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300"
+                                : "bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300"
+                            }`}
+                          >
+                            {p.metadata.mode}
+                          </span>
+                        )}
+                      </div>
                       <p className="text-slate-500 tabular-nums">{p.transactionId || "—"}</p>
                     </td>
                     <td className="px-6 py-4">
@@ -383,6 +424,16 @@ export default function AdminPayments() {
                       >
                         {STATUS_LABELS[p.paymentStatus] || p.paymentStatus}
                       </span>
+                      {p.verificationStatus && (
+                        <p className="text-[11px] text-slate-500 mt-1 capitalize">
+                          Verification: {p.verificationStatus}
+                        </p>
+                      )}
+                      {p.paymentStatus === "failed" && p.paymentError && (
+                        <p className="text-[11px] text-rose-600 dark:text-rose-400 mt-0.5 max-w-[220px] truncate" title={p.paymentError}>
+                          {p.paymentError}
+                        </p>
+                      )}
                       {p.accessExpiresAt && (
                         <p className="text-[11px] text-slate-500 mt-1 tabular-nums">
                           {new Date(p.accessExpiresAt) < new Date() ? "Expired" : "Expires"}{" "}
@@ -488,6 +539,30 @@ export default function AdminPayments() {
                     {details.paymentId}
                   </span>
                 </div>
+                <div className="flex justify-between gap-2">
+                  <span className="text-slate-500">Transaction ID</span>
+                  <span className="font-mono text-slate-700 dark:text-slate-200 break-all text-right">
+                    {details.transactionId || "—"}
+                  </span>
+                </div>
+                <div className="flex justify-between gap-2">
+                  <span className="text-slate-500">Gateway Ref</span>
+                  <span className="font-mono text-slate-700 dark:text-slate-200 break-all text-right">
+                    {details.gatewayReference || "—"}
+                  </span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="text-slate-500">Mode</span>
+                  <span className="font-bold uppercase text-slate-700 dark:text-slate-200">
+                    {details.metadata?.mode || "Unknown"}
+                  </span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="text-slate-500">Verification Status</span>
+                  <span className="font-semibold capitalize text-slate-700 dark:text-slate-200">
+                    {details.verificationStatus || "—"}
+                  </span>
+                </div>
                 <div className="flex justify-between tabular-nums">
                   <span className="text-slate-500">Verified At</span>
                   <span className="font-medium">
@@ -500,6 +575,40 @@ export default function AdminPayments() {
                 </div>
               </div>
             </div>
+
+            {details.paymentError && (
+              <div className="p-3 rounded-xl border border-rose-200 bg-rose-50 text-rose-800 dark:bg-rose-950/40 dark:border-rose-800 dark:text-rose-300 text-xs font-medium">
+                <span className="font-bold">Reason: </span>
+                {details.paymentError}
+              </div>
+            )}
+
+            {verifyNotice && (
+              <div
+                className={`p-3 rounded-xl border text-xs font-medium ${
+                  verifyNotice.type === "success"
+                    ? "bg-emerald-50 border-emerald-200 text-emerald-800 dark:bg-emerald-950/40 dark:border-emerald-800 dark:text-emerald-300"
+                    : verifyNotice.type === "error"
+                    ? "bg-rose-50 border-rose-200 text-rose-800 dark:bg-rose-950/40 dark:border-rose-800 dark:text-rose-300"
+                    : "bg-amber-50 border-amber-200 text-amber-800 dark:bg-amber-950/40 dark:border-amber-800 dark:text-amber-300"
+                }`}
+              >
+                {verifyNotice.text}
+              </div>
+            )}
+
+            {(details.paymentStatus === "pending" || details.paymentStatus === "failed") && (
+              <div className="flex justify-end">
+                <button
+                  type="button"
+                  disabled={verifyingPayment}
+                  onClick={() => handleVerifyPayment(details.paymentId)}
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#08B7B0] text-white text-xs font-bold hover:opacity-90 disabled:opacity-50"
+                >
+                  {verifyingPayment ? "Checking Modem Pay..." : "Verify Now with Modem Pay"}
+                </button>
+              </div>
+            )}
 
             {Array.isArray(details.auditLogs) && details.auditLogs.length > 0 && (
               <div className="space-y-3">

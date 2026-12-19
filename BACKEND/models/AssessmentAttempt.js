@@ -177,6 +177,8 @@ const assessmentAttemptSchema = new mongoose.Schema(
     proctorNotes: String,
     flaggedForReview: { type: Boolean, default: false },
     suspiciousActivity: { type: Boolean, default: false },
+    autoSubmitted: { type: Boolean, default: false },
+    submissionReason: String,
 
     // Metadata
     attemptNumber: { type: Number, default: 1 },

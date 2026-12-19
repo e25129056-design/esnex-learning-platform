@@ -239,6 +239,7 @@ const formatPayment = (payment) => {
     status: payment.status,
     paymentStatus: payment.status,
     verificationStatus: payment.verificationStatus,
+    paymentError: payment.paymentError || "",
     receiptNumber: payment.receiptNumber,
     receiptUrl: payment.receiptUrl,
     approvedBy: payment.approvedBy,
@@ -248,6 +249,10 @@ const formatPayment = (payment) => {
     createdAt: payment.createdAt,
     updatedAt: payment.updatedAt,
     verifiedAt: payment.verifiedAt,
+    paidAt: payment.paidAt,
+    accessStatus: payment.accessStatus,
+    accessStartDate: payment.accessStartDate,
+    accessExpiresAt: payment.accessExpiresAt,
     auditLogs: payment.auditLogs || [],
     metadata: payment.metadata || {},
   };
@@ -560,11 +565,21 @@ const MODEM_PAY_WEBHOOK_SECRET = isPlaceholderWebhookSecret(rawModemPayWebhookSe
 const REQUESTED_MODEM_PAY_SANDBOX =
   sanitizeEnvValue(process.env.MODEM_PAY_SANDBOX, "MODEM_PAY_SANDBOX").toLowerCase() === "true";
 const SANDBOX_MISCONFIGURED_IN_PRODUCTION = IS_PRODUCTION && REQUESTED_MODEM_PAY_SANDBOX;
-// Production environments must never run in sandbox/test mode.
-const MODEM_PAY_SANDBOX = IS_PRODUCTION ? false : REQUESTED_MODEM_PAY_SANDBOX;
+const HAS_LIVE_SECRET_KEY = /^sk_live_/i.test(MODEM_PAY_API_KEY);
+const SANDBOX_OVERRIDDEN_BY_LIVE_KEY =
+  !IS_PRODUCTION && REQUESTED_MODEM_PAY_SANDBOX && HAS_LIVE_SECRET_KEY;
+// Production environments and sk_live_ keys must never verify or run as sandbox/test mode.
+const MODEM_PAY_SANDBOX =
+  IS_PRODUCTION || HAS_LIVE_SECRET_KEY ? false : REQUESTED_MODEM_PAY_SANDBOX;
 const INVALID_LIVE_KEY_IN_PRODUCTION =
   IS_PRODUCTION && Boolean(MODEM_PAY_API_KEY) && /^(?:sk_test_|pk_test_|pk_live_)/i.test(MODEM_PAY_API_KEY);
 const INVALID_API_URL_IN_PRODUCTION = IS_PRODUCTION && !isPublicHttpsUrl(MODEM_PAY_API_URL);
+
+if (SANDBOX_OVERRIDDEN_BY_LIVE_KEY) {
+  console.warn(
+    "Modem Pay configuration notice: sk_live_ key detected while MODEM_PAY_SANDBOX=true. Enforcing live mode so real payments match provider verification.",
+  );
+}
 
 const MODEM_PAY_CLIENT =
   MODEM_PAY_API_KEY &&
@@ -1068,6 +1083,96 @@ exports.initiatePayment = async (req, res) => {
       }
     }
 
+    // Guard against double charges: check for a recent pending Modem Pay session
+    // for the same student + product + mode before creating a new provider intent.
+    if (!allowRepurchase) {
+      const thirtyMinutesAgo = new Date(Date.now() - 30 * 60 * 1000);
+      const pendingQuery = {
+        studentId: userId,
+        productType: resolvedProductType,
+        productId: finalProductId,
+        status: "pending",
+      };
+      const candidateResult = Payment.find(pendingQuery);
+      const candidateDocs =
+        candidateResult && typeof candidateResult.sort === "function"
+          ? await selectPaymentSecrets(candidateResult.sort({ createdAt: -1 }))
+          : await selectPaymentSecrets(candidateResult);
+      const recentPending = (Array.isArray(candidateDocs) ? candidateDocs : [])
+        .find((p) => {
+          if (!p || p.status !== "pending") return false;
+          if (p.paymentSource !== "Modem Pay") return false;
+          if ((p.metadata?.mode || currentModeLabel) !== currentModeLabel) return false;
+          if (Number(p.amount) !== expectedAmount) return false;
+          if (String(p.currency || "").toUpperCase() !== resolvedCurrency) return false;
+          const created = p.createdAt ? new Date(p.createdAt) : null;
+          return !created || created >= thirtyMinutesAgo;
+        });
+
+      if (recentPending) {
+        if (recentPending.providerIntentSecret || recentPending.metadata?.modemPayId) {
+          const check = await verifyModemPayPaymentRecord(recentPending, {
+            transactionId: recentPending.transactionId,
+            gatewayReference: recentPending.gatewayReference,
+          });
+          if (check.verified) {
+            const amountCheck = normalizeModemPayAmount({
+              receivedAmount: check.amount,
+              expectedAmount: recentPending.amount,
+              receivedCurrency: check.currency,
+              expectedCurrency: recentPending.currency,
+            });
+            if (amountCheck.ok) {
+              recentPending.transactionId =
+                check.transactionId || recentPending.transactionId || recentPending.paymentId;
+              recentPending.gatewayReference =
+                check.gatewayReference || recentPending.gatewayReference || recentPending.paymentId;
+              recentPending.paymentMethod =
+                check.paymentMethod || recentPending.paymentMethod || "Modem Pay";
+              recentPending.paymentSource = "Modem Pay";
+              recentPending.verificationStatus = "verified";
+              recentPending.status = "completed";
+              recentPending.paymentError = "";
+              recentPending.verifiedAt = recentPending.verifiedAt || new Date();
+              recentPending.auditLogs = Array.isArray(recentPending.auditLogs)
+                ? recentPending.auditLogs
+                : [];
+              recentPending.auditLogs.push(
+                createAuditLog(
+                  "payment_verified",
+                  `Payment verified with Modem Pay before initiating new charge: ${recentPending.paymentId}`,
+                ),
+              );
+              await recentPending.save();
+              await completePayment(recentPending);
+              return res.status(200).json({
+                success: true,
+                alreadyPaid: true,
+                status: "completed",
+                message: "Your previous payment was confirmed and access is now active.",
+                data: formatPayment(recentPending),
+                paymentId: recentPending.paymentId,
+              });
+            }
+          }
+        }
+
+        if (recentPending.paymentUrl) {
+          return res.status(200).json({
+            success: true,
+            reusedSession: true,
+            message:
+              "You already have a pending checkout session for this item. Complete or verify it before starting another payment.",
+            data: {
+              ...formatPayment(recentPending),
+              paymentUrl: recentPending.paymentUrl,
+            },
+            paymentId: recentPending.paymentId,
+          });
+        }
+      }
+    }
+
     const paymentId = generatePaymentId(userId, resolvedProductType, finalProductId);
     const studentName = req.user.name || `${firstName || ""} ${lastName || ""}`.trim() || "Student";
 
@@ -1291,9 +1396,22 @@ exports.verifyPayment = async (req, res) => {
     // provider's server-side verification result may confirm a payment.
 
     if (MODEM_PAY_CLIENT) {
-      const verificationResult = await verifyModemPayPaymentRecord(payment, { transactionId, gatewayReference });
+      const verificationResult = await verifyModemPayPaymentRecord(payment, {
+        transactionId,
+        gatewayReference,
+        allowRecheck: payment.status === "failed",
+      });
       
       if (!verificationResult.verified) {
+        const currentLocalStatus = String(payment.status || "").toLowerCase();
+        if (["refunded", "cancelled", "canceled", "expired"].includes(currentLocalStatus)) {
+          return res.status(200).json({
+            success: false,
+            status: currentLocalStatus,
+            message: payment.paymentError || `This payment is ${currentLocalStatus} and cannot be reopened.`,
+            data: formatPayment(payment),
+          });
+        }
         if (verificationResult.status === "failed") {
           payment.status = "failed";
           payment.verificationStatus = "rejected";
@@ -1310,13 +1428,14 @@ exports.verifyPayment = async (req, res) => {
         }
 
         // Verification still pending or temporary network status: fail safe, KEEP ACCESS LOCKED
+        const pendingReason = String(verificationResult.reason || "awaiting confirmation");
         payment.auditLogs = Array.isArray(payment.auditLogs) ? payment.auditLogs : [];
-        payment.auditLogs.push(createAuditLog("payment_verification_pending", `Verification pending with Modem Pay for ${payment.paymentId}: ${verificationResult.reason || "awaiting confirmation"}`));
+        payment.auditLogs.push(createAuditLog("payment_verification_pending", `Verification pending with Modem Pay for ${payment.paymentId}: ${pendingReason}`));
         await payment.save();
         return res.status(200).json({
           success: false,
           status: "pending",
-          message: "Payment is pending verification with Modem Pay. Access remains locked until verified.",
+          message: `Payment is pending verification with Modem Pay (${pendingReason}). Access remains locked until verified.`,
           data: formatPayment(payment),
         });
       }
@@ -1367,6 +1486,7 @@ exports.verifyPayment = async (req, res) => {
       payment.paymentSource = "Modem Pay";
       payment.verificationStatus = "verified";
       payment.status = "completed";
+      payment.paymentError = "";
       payment.verifiedAt = payment.verifiedAt || new Date();
       payment.auditLogs = Array.isArray(payment.auditLogs) ? payment.auditLogs : [];
       payment.auditLogs.push(createAuditLog("payment_verified", `Payment verified with Modem Pay: ${payment.paymentId}`));
@@ -1868,6 +1988,7 @@ exports.getAdminPaymentSummary = async (req, res) => {
     let completedPayments = 0;
     let failedPayments = 0;
     let cancelledPayments = 0;
+    let refundedPayments = 0;
     let todaysRevenue = 0;
 
     const studentSet = new Set();
@@ -1879,6 +2000,7 @@ exports.getAdminPaymentSummary = async (req, res) => {
       if (status === "completed") completedPayments += 1;
       if (status === "failed") failedPayments += 1;
       if (status === "cancelled") cancelledPayments += 1;
+      if (status === "refunded") refundedPayments += 1;
       statusTrend[status] = (statusTrend[status] || 0) + 1;
 
       if (payment.studentId) {
@@ -1921,8 +2043,10 @@ exports.getAdminPaymentSummary = async (req, res) => {
         monthlyRevenue: monthlyRevenue.reduce((sum, item) => sum + item.revenue, 0),
         pendingPayments,
         completedPayments,
+        successfulPayments: completedPayments,
         failedPayments,
         cancelledPayments,
+        refundedPayments,
         totalStudents: studentSet.size,
         dailyRevenue: last7Days.map((item) => ({ label: item.label, revenue: item.revenue })),
         monthlyRevenueChart: monthlyRevenue.map((item) => ({ label: item.label, revenue: item.revenue })),
@@ -2103,45 +2227,160 @@ exports.exportPayments = async (req, res) => {
   }
 };
 
-const verifyModemPayPaymentRecord = async (payment, { transactionId, gatewayReference } = {}) => {
+const verifyModemPayPaymentRecord = async (payment, { transactionId, gatewayReference, allowRecheck = false } = {}) => {
   if (!MODEM_PAY_CLIENT) {
     return { verified: false, status: "failed", reason: "Modem Pay is not configured" };
   }
 
   const localStatus = String(payment?.status || "").toLowerCase();
   const localVerification = String(payment?.verificationStatus || "").toLowerCase();
+  const isFinalLocal = ["cancelled", "canceled", "expired", "refunded"].includes(localStatus);
   if (
-    ["failed", "cancelled", "canceled", "expired", "refunded"].includes(localStatus) ||
-    ["rejected", "failed"].includes(localVerification)
+    isFinalLocal ||
+    (!allowRecheck &&
+      (localStatus === "failed" || ["rejected", "failed"].includes(localVerification)))
   ) {
     return { verified: false, status: "failed", reason: payment?.paymentError || "Payment is already marked failed or cancelled" };
   }
 
+  const parseMeta = (raw) => {
+    if (!raw) return {};
+    if (typeof raw === "string") {
+      try {
+        const parsed = JSON.parse(raw);
+        return parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : {};
+      } catch {
+        return {};
+      }
+    }
+    return typeof raw === "object" && !Array.isArray(raw) ? raw : {};
+  };
+
+  const extractVerificationPayload = (responseBody = {}) => {
+    const payload =
+      responseBody?.data?.data ||
+      responseBody?.data ||
+      responseBody ||
+      {};
+    const intent = payload?.payment_intent || payload?.paymentIntent || {};
+    const resolvedPayload =
+      intent && typeof intent === "object" && Object.keys(intent).length
+        ? intent
+        : payload;
+    const remoteStatus = String(
+      resolvedPayload.status ||
+        resolvedPayload.payment_status ||
+        resolvedPayload.state ||
+        resolvedPayload.transaction_status ||
+        payload.status ||
+        "",
+    )
+      .trim()
+      .toLowerCase();
+    return { responseBody, payload, resolvedPayload, remoteStatus };
+  };
+
   try {
     const intentSecret = String(payment?.providerIntentSecret || "").trim();
-    if (!intentSecret) {
+    const expectedProviderId = String(
+      payment?.metadata?.modemPayId ||
+        (payment?.transactionId && payment.transactionId !== payment.paymentId
+          ? payment.transactionId
+          : ""),
+    ).trim();
+    const safeProviderId = /^[A-Za-z0-9_-]+$/.test(expectedProviderId)
+      ? expectedProviderId
+      : "";
+
+    if (!intentSecret && !safeProviderId) {
       return {
         verified: false,
         status: "pending",
-        reason: "Stored provider intent secret is unavailable",
+        reason: "Stored provider payment identifier is unavailable",
       };
     }
 
     const apiBase = MODEM_PAY_API_URL.replace(/\/+$/, "").replace(/\/v1$/i, "");
-    const response = await axios.get(`${apiBase}/v1/payments/verify`, {
-      params: { intent_secret: intentSecret },
-      headers: { Authorization: `Bearer ${MODEM_PAY_API_KEY}` },
-      timeout: 15000,
-    });
-    const responseBody = response?.data || {};
-    const payload =
-      responseBody?.data?.data ||
-      responseBody?.data ||
-      responseBody;
-    const intent = payload?.payment_intent || payload?.paymentIntent || {};
-    const resolvedPayload = Object.keys(intent).length ? intent : payload;
-    const remoteStatus = String(resolvedPayload.status || resolvedPayload.payment_status || resolvedPayload.state || resolvedPayload.transaction_status || "").toLowerCase();
-    const resolvedStatus = ["paid", "completed", "success", "succeeded", "successful", "settled"].includes(remoteStatus)
+    const authHeaders = { Authorization: `Bearer ${MODEM_PAY_API_KEY}` };
+
+    let parsed = null;
+    let sourceEndpoint = "";
+    let primaryErrorStatus = null;
+
+    if (intentSecret) {
+      try {
+        const response = await axios.get(`${apiBase}/v1/payments/verify`, {
+          params: { intent_secret: intentSecret },
+          headers: authHeaders,
+          timeout: 15000,
+        });
+        const candidate = extractVerificationPayload(response?.data || {});
+        if (candidate.remoteStatus) {
+          parsed = candidate;
+          sourceEndpoint = "verify";
+        }
+      } catch (err) {
+        primaryErrorStatus = Number(err?.response?.status || err?.statusCode) || null;
+      }
+    }
+
+    // Official Modem Pay SDK retrieval fallback (GET /v1/payments/:id)
+    if (!parsed && safeProviderId) {
+      try {
+        const response = await axios.get(
+          `${apiBase}/v1/payments/${encodeURIComponent(safeProviderId)}`,
+          {
+            headers: authHeaders,
+            timeout: 15000,
+          },
+        );
+        const candidate = extractVerificationPayload(response?.data || {});
+        if (candidate.remoteStatus) {
+          parsed = candidate;
+          sourceEndpoint = "retrieve";
+        }
+      } catch (retrieveErr) {
+        const retrieveStatus =
+          Number(retrieveErr?.response?.status || retrieveErr?.statusCode) || null;
+        console.warn("Modem Pay retrieval fallback failed", {
+          paymentId: payment.paymentId,
+          verifyStatus: primaryErrorStatus,
+          retrieveStatus,
+          errorType: retrieveErr?.name || "Error",
+        });
+        return {
+          verified: false,
+          status: "pending",
+          reason:
+            retrieveStatus === 401 || retrieveStatus === 403
+              ? "Modem Pay rejected API authentication while verifying payment"
+              : "Modem Pay verification endpoint did not confirm status yet",
+        };
+      }
+    }
+
+    if (!parsed) {
+      console.warn("Modem Pay verification returned no payment status", {
+        paymentId: payment.paymentId,
+        verifyStatus: primaryErrorStatus,
+        hasProviderId: Boolean(safeProviderId),
+      });
+      return {
+        verified: false,
+        status: "pending",
+        reason: "Modem Pay did not return a payment status yet",
+      };
+    }
+
+    const { responseBody, payload, resolvedPayload, remoteStatus } = parsed;
+    const resolvedStatus = [
+      "paid",
+      "completed",
+      "success",
+      "succeeded",
+      "successful",
+      "settled",
+    ].includes(remoteStatus)
       ? "verified"
       : ["failed", "cancelled", "canceled", "declined", "expired", "rejected"].includes(remoteStatus)
         ? "failed"
@@ -2151,56 +2390,189 @@ const verifyModemPayPaymentRecord = async (payment, { transactionId, gatewayRefe
       return {
         verified: false,
         status: resolvedStatus,
-        reason: resolvedPayload.message || "Modem Pay has not confirmed a successful payment",
+        reason:
+          resolvedPayload.message ||
+          `Modem Pay reports status "${remoteStatus || "pending"}"`,
       };
     }
 
     const providerAmountCheck = normalizeModemPayAmount({
-      receivedAmount: resolvedPayload.amount,
+      receivedAmount: resolvedPayload.amount ?? payload.amount,
       expectedAmount: payment.amount,
-      receivedCurrency: resolvedPayload.currency,
+      receivedCurrency: resolvedPayload.currency ?? payload.currency,
       expectedCurrency: payment.currency,
     });
     if (!providerAmountCheck.ok) {
+      console.warn("Modem Pay verification amount/currency mismatch", {
+        paymentId: payment.paymentId,
+        sourceEndpoint,
+        code: providerAmountCheck.code,
+        expectedAmount: payment.amount,
+        expectedCurrency: payment.currency,
+        receivedAmountType: typeof (resolvedPayload.amount ?? payload.amount),
+        hasCurrency: Boolean(resolvedPayload.currency ?? payload.currency),
+      });
       return {
         verified: false,
         status: "failed",
-        reason: providerAmountCheck.reason || "Provider amount or currency does not match the payment order",
+        reason:
+          providerAmountCheck.reason ||
+          "Provider amount or currency does not match the payment order",
       };
     }
 
-    const metadata = resolvedPayload.metadata || payload.metadata || {};
-    if (
-      String(metadata.paymentId || "") !== String(payment.paymentId) ||
-      String(metadata.productType || "") !== String(payment.productType) ||
-      String(metadata.productId || "") !== String(payment.productId) ||
-      String(metadata.localProductId || "") !==
-        String(payment.metadata?.localProductId || payment.productId) ||
-      String(metadata.studentId || "") !== String(payment.studentId)
-    ) {
-      return {
-        verified: false,
-        status: "failed",
-        reason: "Provider order metadata does not match the payment record",
-      };
-    }
+    const metadata = Object.assign(
+      {},
+      parseMeta(responseBody.metadata),
+      parseMeta(payload.metadata),
+      parseMeta(payload.transaction?.metadata),
+      parseMeta(resolvedPayload.metadata),
+    );
+    const hasReturnedMetadata = Object.keys(metadata).length > 0;
+    const providerIdCandidate = String(
+      resolvedPayload.payment_intent_id ||
+        resolvedPayload.id ||
+        payload.payment_intent_id ||
+        payload.id ||
+        resolvedPayload.transaction_id ||
+        "",
+    ).trim();
+    const returnedIntentSecret = String(
+      resolvedPayload.intent_secret || payload.intent_secret || "",
+    ).trim();
+    const storedModemId = String(payment.metadata?.modemPayId || "").trim();
+    const strongProviderIdentityMatch = Boolean(
+      (storedModemId && providerIdCandidate && storedModemId === providerIdCandidate) ||
+        (intentSecret && returnedIntentSecret && intentSecret === returnedIntentSecret),
+    );
 
-    const testModeValue =
-      resolvedPayload.test_mode ?? payload.test_mode ?? responseBody.test_mode;
-    if (typeof testModeValue === "undefined") {
+    if (hasReturnedMetadata) {
+      const paymentIdOk =
+        !metadata.paymentId || String(metadata.paymentId) === String(payment.paymentId);
+      const productTypeOk =
+        !metadata.productType || String(metadata.productType) === String(payment.productType);
+      const productIdOk =
+        !metadata.productId || String(metadata.productId) === String(payment.productId);
+      const localProductIdOk =
+        !metadata.localProductId ||
+        String(metadata.localProductId) ===
+          String(payment.metadata?.localProductId || payment.productId);
+      const studentIdOk =
+        !metadata.studentId || String(metadata.studentId) === String(payment.studentId);
+      const hasAnyOrderKey = Boolean(
+        metadata.paymentId || metadata.productId || metadata.studentId,
+      );
+      if (
+        !paymentIdOk ||
+        !productTypeOk ||
+        !productIdOk ||
+        !localProductIdOk ||
+        !studentIdOk ||
+        (!hasAnyOrderKey && !strongProviderIdentityMatch)
+      ) {
+        console.warn("Modem Pay verification metadata mismatch", {
+          paymentId: payment.paymentId,
+          sourceEndpoint,
+          metadataKeys: Object.keys(metadata),
+          paymentIdOk,
+          productTypeOk,
+          productIdOk,
+          localProductIdOk,
+          studentIdOk,
+          strongProviderIdentityMatch,
+        });
+        return {
+          verified: false,
+          status: "failed",
+          reason: "Provider order metadata does not match the payment record",
+        };
+      }
+    } else if (!strongProviderIdentityMatch) {
+      console.warn("Modem Pay verification missing metadata and intent match", {
+        paymentId: payment.paymentId,
+        sourceEndpoint,
+        hasStoredModemId: Boolean(storedModemId),
+        hasProviderIdCandidate: Boolean(providerIdCandidate),
+      });
       return {
         verified: false,
         status: "pending",
-        reason: "Provider verification did not include test/live mode",
+        reason: "Modem Pay response did not include order metadata yet",
       };
     }
-    const isTestMode =
-      testModeValue === true || String(testModeValue).toLowerCase() === "true";
+
+    // Resolve test/live mode across Modem Pay response variants (test_mode, livemode, mode/environment)
+    const rawTestMode =
+      resolvedPayload.test_mode ?? payload.test_mode ?? responseBody.test_mode;
+    const rawLiveMode =
+      resolvedPayload.livemode ?? payload.livemode ?? responseBody.livemode;
+    const rawModeLabel = String(
+      resolvedPayload.mode ??
+        payload.mode ??
+        resolvedPayload.environment ??
+        payload.environment ??
+        "",
+    )
+      .trim()
+      .toLowerCase();
+
+    let isTestMode;
+    if (typeof rawTestMode !== "undefined") {
+      isTestMode =
+        rawTestMode === true || String(rawTestMode).toLowerCase() === "true";
+    } else if (typeof rawLiveMode !== "undefined") {
+      const isLive =
+        rawLiveMode === true || String(rawLiveMode).toLowerCase() === "true";
+      isTestMode = !isLive;
+    } else if (["test", "sandbox"].includes(rawModeLabel)) {
+      isTestMode = true;
+    } else if (["live", "production"].includes(rawModeLabel)) {
+      isTestMode = false;
+    } else {
+      // Official PaymentIntent retrieve responses may omit test_mode; verify
+      // consistency using the checkout link host and recorded session mode.
+      const linkValue = String(
+        resolvedPayload.payment_link ||
+          resolvedPayload.link ||
+          payment.paymentUrl ||
+          "",
+      );
+      if (linkValue) {
+        try {
+          const linkHost = new URL(linkValue).hostname.toLowerCase();
+          if (linkHost.startsWith("test.") || linkHost.includes("sandbox")) {
+            isTestMode = true;
+          } else if (linkHost === "checkout.modempay.com") {
+            isTestMode = false;
+          }
+        } catch {
+          // ignore malformed URL
+        }
+      }
+      if (typeof isTestMode === "undefined") {
+        const recordedMode = String(payment.metadata?.mode || "").toLowerCase();
+        if (recordedMode === "sandbox" && MODEM_PAY_SANDBOX) {
+          isTestMode = true;
+        } else if (recordedMode === "live" && !MODEM_PAY_SANDBOX) {
+          isTestMode = false;
+        }
+      }
+    }
+
+    if (typeof isTestMode === "undefined") {
+      return {
+        verified: false,
+        status: "pending",
+        reason: "Provider verification did not confirm test/live mode",
+      };
+    }
     if (isTestMode !== MODEM_PAY_SANDBOX) {
+      const expectedLabel = MODEM_PAY_SANDBOX ? "sandbox/test" : "live";
+      const receivedLabel = isTestMode ? "sandbox/test" : "live";
       return {
         verified: false,
         status: "failed",
-        reason: "Provider test/live mode does not match server configuration",
+        reason: `Provider test/live mode does not match server configuration (Modem Pay returned ${receivedLabel}, server is set to ${expectedLabel})`,
       };
     }
 
@@ -2210,8 +2582,7 @@ const verifyModemPayPaymentRecord = async (payment, { transactionId, gatewayRefe
         resolvedPayload.transaction_id ||
         "",
     );
-    const expectedProviderId = String(payment.metadata?.modemPayId || "");
-    if (expectedProviderId && providerId && expectedProviderId !== providerId) {
+    if (storedModemId && providerId && storedModemId !== providerId) {
       return {
         verified: false,
         status: "failed",

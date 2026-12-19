@@ -1,9 +1,11 @@
 import React, { useEffect, useState, useRef, useCallback } from "react";
 import { useParams, useNavigate, useLocation } from "react-router-dom";
 import OralAudioPlayer from "../components/OralAudioPlayer";
-import Navbar from "../components/Navbar";
+import ExamSecurityOverlay from "../components/ExamSecurityOverlay";
+import useExamLockdown from "../hooks/useExamLockdown";
+import { useAuth } from "../context/AuthContext";
 import API from "../api/axios";
-import { Clock, Save, Send } from "lucide-react";
+import { Clock, Save, Send, Lock, GraduationCap } from "lucide-react";
 
 const TOTAL_QUESTIONS = 60;
 const DURATION_SECONDS = 40 * 60;
@@ -18,6 +20,8 @@ export default function OralAssessment() {
   const { assessmentId } = useParams();
   const navigate = useNavigate();
   const location = useLocation();
+  const { user } = useAuth();
+  const studentLabel = user?.name || user?.fullName || user?.email || "ESNEX Student";
   const oralType = location?.state?.oralType || "wassce";
 
   const [questions, setQuestions] = useState([]);
@@ -26,6 +30,7 @@ export default function OralAssessment() {
   const [attemptId, setAttemptId] = useState(null);
   const [timeLeft, setTimeLeft] = useState(DURATION_SECONDS);
   const [saveStatus, setSaveStatus] = useState("Ready");
+  const [submitted, setSubmitted] = useState(false);
 
   const answersRef = useRef({});
   const timeLeftRef = useRef(DURATION_SECONDS);
@@ -81,23 +86,46 @@ export default function OralAssessment() {
     startAttempt();
   }, [assessmentId, location, oralType]);
 
-  const handleSubmit = useCallback(async () => {
+  const handleSubmit = useCallback(async (opts = {}) => {
     setSaveStatus("Submitting...");
     if (!attemptId) {
       setSaveStatus("Submitted (local)");
+      setSubmitted(true);
       return;
     }
     try {
       await API.post(`/assessments/${attemptId}/submit`, {
         answers: answersRef.current,
         timeLeft: timeLeftRef.current,
+        ...(opts?.autoSubmitted ? { autoSubmitted: true, reason: opts.reason } : {}),
       });
       setSaveStatus("Submitted");
+      setSubmitted(true);
       navigate(`/assessment/results/${attemptId}`);
     } catch {
       setSaveStatus("Submit failed");
     }
   }, [attemptId, navigate]);
+
+  const handleAutoSubmitted = useCallback(() => {
+    setSaveStatus("Auto-submitted");
+    setSubmitted(true);
+    if (attemptId && !String(attemptId).startsWith("local-")) {
+      navigate(`/assessment/results/${attemptId}`);
+    } else {
+      navigate("/dashboard");
+    }
+  }, [attemptId, navigate]);
+
+  const lockdown = useExamLockdown({
+    active: Boolean(attemptId && !submitted),
+    attemptId,
+    answersRef,
+    timeLeftRef,
+    submitEndpoint: attemptId ? `/assessments/${attemptId}/submit` : null,
+    onAutoSubmitted: handleAutoSubmitted,
+    onManualSubmit: (opts) => handleSubmit(opts),
+  });
 
   useEffect(() => {
     timerRef.current = setInterval(() => {
@@ -116,7 +144,7 @@ export default function OralAssessment() {
 
   useEffect(() => {
     const iv = setInterval(() => {
-      if (!attemptId) return;
+      if (!attemptId || String(attemptId).startsWith("local-")) return;
       API.patch(`/assessments/${attemptId}/timeleft`, {
         timeLeft: timeLeftRef.current,
       }).catch(() => {});
@@ -161,7 +189,31 @@ export default function OralAssessment() {
 
   return (
     <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex flex-col">
-      <Navbar />
+      <header className="bg-[#082B59] text-white sticky top-0 z-[60] shadow-md px-4 sm:px-6 lg:px-8 py-3">
+        <div className="max-w-6xl mx-auto flex items-center justify-between gap-4">
+          <div className="flex items-center gap-3 min-w-0">
+            <div className="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center text-[#F5B82E] shrink-0">
+              <GraduationCap className="w-5 h-5" />
+            </div>
+            <div className="min-w-0">
+              <h1 className="text-sm sm:text-base font-bold truncate">
+                English Oral Assessment ({oralType === "private" ? "Private" : "WASSCE"})
+              </h1>
+              <p className="text-[11px] text-slate-300">
+                Locked exam mode — do not leave this page
+              </p>
+            </div>
+          </div>
+          <button
+            type="button"
+            onClick={lockdown.requestExitModal}
+            className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-semibold text-white transition-colors shrink-0"
+          >
+            <Lock className="w-3.5 h-3.5 text-[#F5B82E]" />
+            <span>Locked</span>
+          </button>
+        </div>
+      </header>
 
       <div className="max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 grid lg:grid-cols-[1.6fr_0.9fr] gap-6">
         <div className="space-y-6">
@@ -295,7 +347,7 @@ export default function OralAssessment() {
             </div>
 
             <button
-              onClick={handleSubmit}
+              onClick={() => handleSubmit()}
               className="btn-teal w-full py-2.5 text-xs justify-center"
             >
               <Send className="w-4 h-4" /> Submit Oral Exam
@@ -303,6 +355,20 @@ export default function OralAssessment() {
           </div>
         </aside>
       </div>
+
+      <ExamSecurityOverlay
+        active={Boolean(attemptId && !submitted)}
+        studentLabel={studentLabel}
+        attemptId={attemptId}
+        shielded={lockdown.shielded}
+        shieldReason={lockdown.shieldReason}
+        violationCount={lockdown.violationCount}
+        maxWarnings={lockdown.maxWarnings}
+        showExitModal={lockdown.showExitModal}
+        isForceSubmitting={lockdown.isForceSubmitting}
+        onReturnToExam={lockdown.returnToExam}
+        onForceExitAndSubmit={lockdown.forceExitAndSubmit}
+      />
     </div>
   );
 }

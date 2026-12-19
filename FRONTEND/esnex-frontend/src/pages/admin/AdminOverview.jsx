@@ -89,7 +89,7 @@ export default function AdminOverview() {
     {
       label: "Total Revenue",
       value: `D${totalRevenue.toLocaleString("en-US")}`,
-      subtext: `${paymentSummary?.successfulPayments || 0} verified payments`,
+      subtext: `${paymentSummary?.successfulPayments ?? paymentSummary?.completedPayments ?? 0} verified payments`,
       icon: CreditCard,
       iconBg: "bg-emerald-500/15 text-emerald-600 dark:text-emerald-400",
       to: "/admin/payments",

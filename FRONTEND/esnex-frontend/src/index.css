@@ -158,4 +158,35 @@
   .no-print {
     display: none !important;
   }
+
+  body.exam-locked * {
+    display: none !important;
+    visibility: hidden !important;
+  }
+
+  body.exam-locked::after {
+    content: "Printing and screenshot capture are disabled during an active ESNEX assessment.";
+    display: block !important;
+    visibility: visible !important;
+    padding: 4rem 2rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-align: center;
+    color: #082B59;
+  }
 }
+
+body.exam-locked {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  overscroll-behavior: none;
+}
+
+body.exam-locked input,
+body.exam-locked textarea,
+body.exam-locked [contenteditable="true"] {
+  user-select: text;
+  -webkit-user-select: text;
+}
+

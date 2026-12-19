@@ -599,6 +599,8 @@ const getObjectiveAnswerCandidates = (question = {}) => {
 
   const correctValues = [
     question.correctAnswer,
+    question.correct_answer,
+    question.correctOption,
     question.answer,
     question.expectedAnswer,
   ]
@@ -2453,17 +2455,27 @@ const getAssessmentById = async (req, res) => {
         studentId,
       });
       if (enrollment) {
+        const expiryDate = parseEnrollmentExpiryDate(enrollment.expiryDate);
+        const isExpiredOrCancelled =
+          enrollment.subscriptionStatus === "expired" ||
+          enrollment.subscriptionStatus === "cancelled" ||
+          Boolean(expiryDate && new Date() > expiryDate);
         const verifiedPayment =
           isFreeAssessment(assessmentData) ||
           (enrollment.accessGranted &&
+            !isExpiredOrCancelled &&
             (await hasVerifiedGlobalAssessmentPayment(
               enrollment,
               assessmentData,
               studentId,
             )));
-        assessmentData.enrolled = Boolean(verifiedPayment && enrollment.accessGranted);
+        assessmentData.enrolled = Boolean(
+          verifiedPayment && enrollment.accessGranted && !isExpiredOrCancelled,
+        );
         assessmentData.accessGranted = assessmentData.enrolled;
-        assessmentData.subscriptionStatus = enrollment.subscriptionStatus;
+        assessmentData.subscriptionStatus = isExpiredOrCancelled
+          ? "expired"
+          : enrollment.subscriptionStatus;
       }
     }
 
@@ -4793,7 +4805,16 @@ const submitAssessment = async (req, res) => {
         message: "This assessment attempt has already been submitted",
       });
     }
-    if (attempt.oralMode === "school" && !attempt.audioStartedAt) {
+    const isAutoSubmit = Boolean(
+      req._antiCheatAutoSubmit || req.body?.autoSubmitted === true,
+    );
+    const autoSubmitReason = isAutoSubmit
+      ? String(req._antiCheatReason || req.body?.reason || "security-violation")
+          .trim()
+          .slice(0, 120)
+      : null;
+
+    if (attempt.oralMode === "school" && !attempt.audioStartedAt && !isAutoSubmit) {
       return res
         .status(409)
         .json({ message: "Start the Oral School audio before submitting" });
@@ -4815,6 +4836,21 @@ const submitAssessment = async (req, res) => {
     attempt.status = "submitted";
     attempt.submittedAt = new Date();
     attempt.timeLeft = 0;
+    if (isAutoSubmit) {
+      attempt.autoSubmitted = true;
+      attempt.submissionReason = autoSubmitReason;
+      attempt.flaggedForReview = true;
+      attempt.suspiciousActivity = true;
+      if (!req._antiCheatAutoSubmit) {
+        attempt.antiCheatLog = attempt.antiCheatLog || [];
+        attempt.antiCheatLog.push({
+          event: autoSubmitReason,
+          timestamp: new Date(),
+          severity: "critical",
+        });
+        attempt.warnings = (attempt.warnings || 0) + 1;
+      }
+    }
 
     const questions = attempt.questions || [];
     const flattenedQuestions = flattenAttemptQuestions(questions);
@@ -5036,11 +5072,17 @@ const submitAssessment = async (req, res) => {
       }
 
       const isObjectiveQ = isObjectiveQuestionItem(question);
+      const rawObjectiveCorrect =
+        question.correctAnswer ??
+        question.correct_answer ??
+        question.correctOption ??
+        question.answer ??
+        question.expectedAnswer;
       const hasCorrectAnswer =
         isObjectiveQ &&
-        question.correctAnswer !== undefined &&
-        question.correctAnswer !== null &&
-        String(question.correctAnswer).trim() !== "";
+        rawObjectiveCorrect !== undefined &&
+        rawObjectiveCorrect !== null &&
+        String(rawObjectiveCorrect).trim() !== "";
       let isCorrect = false;
       let marks = 0;
       const defaultTotalMarks = getExpectedTotalMarksForQuestion(
@@ -5059,7 +5101,7 @@ const submitAssessment = async (req, res) => {
         const normalizedUserAnswer = String(userAnswer).trim().toLowerCase();
         isCorrect =
           normalizedUserAnswer !== "" &&
-          (String(question.correctAnswer || question.answer || "")
+          (String(rawObjectiveCorrect)
             .trim()
             .toLowerCase() === normalizedUserAnswer ||
             evaluateObjectiveAnswer(question, userAnswer));
@@ -5068,7 +5110,7 @@ const submitAssessment = async (req, res) => {
           marks = answerTotalMarks;
         }
         console.log(
-          `[SUBMIT] Q${index} (OBJECTIVE): user="${userAnswer}" vs correct="${question.correctAnswer}" => ${isCorrect ? "CORRECT" : "WRONG"}`,
+          `[SUBMIT] Q${index} (OBJECTIVE): user="${userAnswer}" vs correct="${rawObjectiveCorrect}" => ${isCorrect ? "CORRECT" : "WRONG"}`,
         );
       } else {
         console.log(
@@ -5082,7 +5124,7 @@ const submitAssessment = async (req, res) => {
         questionText,
         studentAnswer: userAnswer,
         correctAnswer: isObjectiveQ
-          ? question.correctAnswer || question.answer || ""
+          ? rawObjectiveCorrect ?? ""
           : question.sampleAnswer || question.modelAnswer || "",
         totalMarks: answerTotalMarks,
         questionType: normalizeQuestionTypeForStorage(
@@ -5217,12 +5259,17 @@ const submitAssessment = async (req, res) => {
       `[SUBMIT] Graded: correct=${correctCount}/${totalQuestions}, marks=${attempt.totalMarks}, percentage=${attempt.percentage.toFixed(2)}%, passed=${attempt.passed}`,
     );
 
-    // Queue written answers (Theory, Practical, Essay, Comprehension, Summary) for AI marking
-    if (hasNonBlankWritten || assessment?.markingScheme?.aiTheoryMarking) {
+    // Objective (and oral MCQ / blank written) attempts are finalized immediately with deterministic marks.
+    // Only non-blank written responses (Essay, Theory, Practical, Comprehension, Summary, Short-Answer) enter pending-review for AI marking.
+    if (hasNonBlankWritten) {
       attempt.status = "pending-review";
+      attempt.markingStatus = "pending";
     } else {
       attempt.status = "marked";
+      attempt.markingStatus = "marked";
+      attempt.markingError = null;
       attempt.markedAt = new Date();
+      attempt.grade = calculateAttemptGrade(attempt);
     }
 
     let savedAttempt;
@@ -5275,7 +5322,7 @@ const submitAssessment = async (req, res) => {
     let markingFailureMessage = null;
     try {
       const needsAiMarking = (savedAttempt.answers || []).some((a) => {
-        const isTheory = [
+        const isWritten = [
           "essay",
           "comprehension",
           "summary",
@@ -5283,7 +5330,12 @@ const submitAssessment = async (req, res) => {
           "theory",
           "practical",
         ].includes(String(a.questionType || "").toLowerCase());
-        return isTheory && !a.isCorrect && !a.aiMarked;
+        return (
+          isWritten &&
+          !a.isCorrect &&
+          !a.aiMarked &&
+          String(a.studentAnswer || "").trim() !== ""
+        );
       });
 
       if (needsAiMarking) {
@@ -5662,6 +5714,8 @@ const submitAssessment = async (req, res) => {
       markingPending: isPendingAi,
       retryAvailable: isPendingAi,
       markingError: finalAttempt.markingError || markingFailureMessage || null,
+      autoSubmitted: Boolean(finalAttempt.autoSubmitted),
+      submissionReason: finalAttempt.submissionReason || null,
       status: isPendingAi
         ? "PENDING_REVIEW"
         : finalAttempt.passed
@@ -6304,11 +6358,25 @@ const recordTabSwitch = async (req, res) => {
         .json({ message: "Not authorized to update this attempt" });
     }
 
+    // Idempotency: if attempt is already submitted/finalized, avoid double-submission
+    if (attempt.status && attempt.status !== "in-progress") {
+      return res.json({
+        alreadySubmitted: true,
+        submitted: true,
+        status: attempt.status,
+        warnings: attempt.warnings || 0,
+        autoSubmitted: Boolean(attempt.autoSubmitted),
+        submissionReason: attempt.submissionReason || null,
+        attempt,
+      });
+    }
+
     // Support multiple anti-cheat event types via request body
     const rawEvent = (req.body && req.body.event) || "tab-switch";
     const eventType = String(rawEvent || "tab-switch")
       .trim()
-      .toLowerCase();
+      .toLowerCase()
+      .slice(0, 50);
 
     // Load assessment and anti-cheat configuration
     const AssessmentModel = getAssessmentModel();
@@ -6321,22 +6389,42 @@ const recordTabSwitch = async (req, res) => {
       typeof antiCheatConfig.thresholds === "object"
         ? antiCheatConfig.thresholds
         : {};
+    const maxWarnings = Number(antiCheatConfig.maxWarnings) || 3;
     const eventMax =
       Number(eventThresholds[eventType]) ||
-      (eventType === "tab-switch" ? 3 : 1);
-    const maxWarnings = Number(antiCheatConfig.maxWarnings) || 3;
+      (eventType === "tab-switch" ||
+      eventType === "window-blur" ||
+      eventType === "fullscreen-exit"
+        ? maxWarnings
+        : 1);
     const exitAction = antiCheatConfig.exitAction || "warning";
     const autoSubmitOnCritical =
       typeof antiCheatConfig.autoSubmitOnCritical === "boolean"
         ? antiCheatConfig.autoSubmitOnCritical
         : true;
 
-    // Decide severity by event type (critical events may trigger immediate actions)
+    const forceSubmitEvents = ["force-exit", "page-exit"];
+    const defaultCriticalEvents = [
+      "inspect-opened",
+      "copy-paste",
+      "force-exit",
+      "page-exit",
+      "screenshot-attempt",
+      "screen-record-attempt",
+    ];
+    // Decide severity by event type (critical events trigger immediate auto-submit)
     const criticalEvents =
       Array.isArray(antiCheatConfig.criticalEvents) &&
       antiCheatConfig.criticalEvents.length
-        ? antiCheatConfig.criticalEvents
-        : ["inspect-opened", "copy-paste"];
+        ? Array.from(
+            new Set([
+              ...antiCheatConfig.criticalEvents.map((e) =>
+                String(e || "").trim().toLowerCase(),
+              ),
+              ...forceSubmitEvents,
+            ]),
+          )
+        : defaultCriticalEvents;
     const severity = criticalEvents.includes(eventType)
       ? "critical"
       : "warning";
@@ -6362,29 +6450,36 @@ const recordTabSwitch = async (req, res) => {
       attempt.flaggedForReview = true;
     }
 
+    const eventCount = attempt.antiCheatLog.filter(
+      (entry) => String(entry?.event || "").toLowerCase() === eventType,
+    ).length;
+
     await attempt.save();
 
-    // If this event is critical and configured to auto-submit, do so immediately
-    if (severity === "critical" && autoSubmitOnCritical) {
-      console.warn(
-        `[ANTI-CHEAT] Critical event (${eventType}) detected for attempt ${attemptId}. Auto-submitting.`,
-      );
-      // Reuse submitAssessment controller to perform grading and finalization
-      return submitAssessment(req, res);
-    }
+    const shouldForceSubmit =
+      forceSubmitEvents.includes(eventType) ||
+      (severity === "critical" && autoSubmitOnCritical) ||
+      (eventType === "tab-switch" && exitAction === "submit") ||
+      (attempt.warnings || 0) >= maxWarnings ||
+      (eventMax > 0 && eventCount >= eventMax);
 
-    // If cumulative warnings exceed configured maximum, auto-submit
-    if ((attempt.warnings || 0) >= maxWarnings) {
+    if (shouldForceSubmit) {
       console.warn(
-        `[ANTI-CHEAT] Max warnings reached for attempt ${attemptId} (${attempt.warnings}). Auto-submitting.`,
+        `[ANTI-CHEAT] Triggering auto-submit (${eventType}, warnings=${attempt.warnings}/${maxWarnings}) for attempt ${attemptId}.`,
       );
+      req._antiCheatAutoSubmit = true;
+      req._antiCheatReason = eventType;
       return submitAssessment(req, res);
     }
 
     return res.json({
+      submitted: false,
       warnings: attempt.warnings,
+      maxWarnings,
+      remainingWarnings: Math.max(0, maxWarnings - attempt.warnings),
       action: exitAction,
       event: eventType,
+      severity,
     });
   } catch (error) {
     console.error(
@@ -6430,6 +6525,96 @@ const getAttempt = async (req, res) => {
       return res
         .status(403)
         .json({ message: "Not authorized to view this attempt" });
+    }
+
+    // Auto-finalize any legacy objective-only (or all-blank-written) attempt stuck in pending-review
+    const isStuckPending =
+      attempt.status === "pending-review" ||
+      attempt.markingStatus === "unavailable" ||
+      attempt.markingStatus === "failed";
+    if (isStuckPending && Array.isArray(attempt.answers) && attempt.answers.length > 0) {
+      const attemptQuestions = flattenAttemptQuestions(attempt.questions || []);
+      const hasUnmarkedWritten = attempt.answers.some((a, idx) => {
+        const q = attemptQuestions[a?.questionIndex ?? idx] || {};
+        if (isObjectiveQuestionItem(q, a)) return false;
+        if (a?.isCorrect || a?.aiMarked) return false;
+        return String(a?.studentAnswer || "").trim() !== "";
+      });
+
+      if (!hasUnmarkedWritten) {
+        const assessment = await getAssessmentModel()
+          .findById(attempt.assessmentId)
+          .catch(() => null);
+        let correctCount = 0;
+        attempt.answers = attempt.answers.map((a, idx) => {
+          const item = a && typeof a.toObject === "function" ? a.toObject() : { ...(a || {}) };
+          const q = attemptQuestions[item.questionIndex ?? idx] || {};
+          if (isObjectiveQuestionItem(q, item)) {
+            const rawCorrect =
+              q.correctAnswer ??
+              q.correct_answer ??
+              q.correctOption ??
+              q.answer ??
+              q.expectedAnswer ??
+              item.correctAnswer;
+            const userAnswer = String(item.studentAnswer || "").trim();
+            const isCorrect =
+              userAnswer !== "" &&
+              ((rawCorrect !== undefined &&
+                rawCorrect !== null &&
+                String(rawCorrect).trim() !== "" &&
+                String(rawCorrect).trim().toLowerCase() === userAnswer.toLowerCase()) ||
+                evaluateObjectiveAnswer(
+                  { ...q, correctAnswer: rawCorrect },
+                  userAnswer,
+                ));
+            const totalMarks = Number(item.totalMarks) || 1;
+            item.isCorrect = isCorrect;
+            item.marks = isCorrect ? totalMarks : 0;
+            item.correctAnswer = rawCorrect ?? item.correctAnswer ?? "";
+            item.markingStatus = "marked";
+            if (isCorrect) correctCount += 1;
+          } else {
+            item.marks = Number(item.marks) || 0;
+            item.markingStatus = "marked";
+          }
+          return item;
+        });
+
+        attempt.correct = correctCount;
+        attempt.totalMarks =
+          attempt.answers.reduce((s, a) => s + (Number(a.totalMarks) || 0), 0) ||
+          attempt.totalMarks ||
+          assessment?.totalMarks ||
+          0;
+        attempt.obtainedMarks = Math.max(
+          0,
+          Number(
+            attempt.answers
+              .reduce((s, a) => s + (Number(a.marks) || 0), 0)
+              .toFixed(2),
+          ),
+        );
+        attempt.percentage =
+          attempt.totalMarks > 0
+            ? Math.max(
+                0,
+                Math.min(
+                  100,
+                  Number(((attempt.obtainedMarks / attempt.totalMarks) * 100).toFixed(2)),
+                ),
+              )
+            : 0;
+        attempt.passed = attempt.percentage >= (assessment?.passingScore || 50);
+        attempt.status = "marked";
+        attempt.markingStatus = "marked";
+        attempt.markingError = null;
+        attempt.markedAt = new Date();
+        attempt.grade = calculateAttemptGrade(attempt);
+        if (typeof attempt.save === "function") {
+          await attempt.save().catch(() => {});
+        }
+      }
     }
 
     const sanitizedAttempt =
@@ -6795,6 +6980,21 @@ const getEnrolledAssessments = async (req, res) => {
         continue;
       }
 
+      if (currentStatus === "expired") {
+        continue;
+      }
+
+      if (!isFreeAssessment(assessment)) {
+        const hasPaidAccess = await hasVerifiedGlobalAssessmentPayment(
+          enrollment,
+          assessment,
+          studentId,
+        );
+        if (!hasPaidAccess) {
+          continue;
+        }
+      }
+
       const expiryDate = enrollment.expiryDate
         ? new Date(enrollment.expiryDate)
         : null;
@@ -6848,6 +7048,7 @@ const getAssessmentWithParts = async (req, res) => {
 
     // Return assessment with parts for UI to display part selection
     const response = {
+      _id: assessment._id,
       assessmentId: assessment._id,
       type: assessment.type,
       name: assessment.name,
@@ -6888,9 +7089,27 @@ const getAssessmentWithParts = async (req, res) => {
         studentId,
       });
       if (enrollment) {
-        response.enrolled = true;
-        response.accessGranted = enrollment.accessGranted;
-        response.subscriptionStatus = enrollment.subscriptionStatus;
+        const expiryDate = parseEnrollmentExpiryDate(enrollment.expiryDate);
+        const isExpiredOrCancelled =
+          enrollment.subscriptionStatus === "expired" ||
+          enrollment.subscriptionStatus === "cancelled" ||
+          Boolean(expiryDate && new Date() > expiryDate);
+        const verifiedPayment =
+          isFreeAssessment(assessment) ||
+          (enrollment.accessGranted &&
+            !isExpiredOrCancelled &&
+            (await hasVerifiedGlobalAssessmentPayment(
+              enrollment,
+              assessment,
+              studentId,
+            )));
+        response.enrolled = Boolean(
+          verifiedPayment && enrollment.accessGranted && !isExpiredOrCancelled,
+        );
+        response.accessGranted = response.enrolled;
+        response.subscriptionStatus = isExpiredOrCancelled
+          ? "expired"
+          : enrollment.subscriptionStatus;
       }
     }
 

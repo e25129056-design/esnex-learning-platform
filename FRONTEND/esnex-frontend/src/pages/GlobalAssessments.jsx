@@ -264,7 +264,7 @@ export default function GlobalAssessments() {
                         isFree || isEnrolled ? "btn-teal" : "btn-primary"
                       }`}
                     >
-                      {isFree || isEnrolled ? "Start Assessment" : "Open Exam Details"}
+                      {isFree || isEnrolled ? "Start Assessment" : `Enroll for Assessment (D${price})`}
                       <ArrowRight className="w-4 h-4" />
                     </button>
                   </div>

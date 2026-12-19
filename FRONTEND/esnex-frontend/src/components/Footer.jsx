@@ -1,14 +1,83 @@
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { GraduationCap, Mail, Phone, MapPin, Facebook, Twitter, Linkedin } from "lucide-react";
+import API from "../api/axios";
 
-export default function Footer({ homepage }) {
+const LEGACY_PHONES = new Set(["+220 123 4567", "+2201234567", "+232 76 123 456", "+23276123456"]);
+const LEGACY_ADDRESSES = new Set([
+  "brikama, west coast region, the gambia",
+  "brikama, west coast region the gambia",
+  "banjul, the gambia",
+  "freetown, sierra leone",
+]);
+
+const normalizePhone = (value) => String(value || "").trim().replace(/^\++/, "+");
+const normalizeAddress = (value) => String(value || "").replace(/\r?\n+/g, ", ").replace(/\s+,/g, ",").trim();
+
+const isLegacyPhone = (value) => {
+  const norm = normalizePhone(value).replace(/\s+/g, "");
+  return !norm || LEGACY_PHONES.has(normalizePhone(value)) || LEGACY_PHONES.has(norm);
+};
+
+const isLegacyAddress = (value) => {
+  const norm = normalizeAddress(value).toLowerCase();
+  return !norm || LEGACY_ADDRESSES.has(norm);
+};
+
+const extractCardDetail = (cards, keywords) => {
+  if (!Array.isArray(cards)) return "";
+  const match = cards.find((card) => {
+    const title = String(card?.title || "").toLowerCase();
+    return keywords.some((kw) => title.includes(kw));
+  });
+  return match?.detail || "";
+};
+
+export default function Footer({ homepage: homepageProp }) {
+  const [fetchedHomepage, setFetchedHomepage] = useState(null);
+
+  useEffect(() => {
+    if (homepageProp) return;
+    let active = true;
+    API.get("/homepage", { params: { _t: Date.now() }, headers: { "Cache-Control": "no-cache" } })
+      .then((res) => {
+        if (active) setFetchedHomepage(res.data?.homepage || null);
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, [homepageProp]);
+
+  const homepage = homepageProp || fetchedHomepage;
   const footerData = homepage?.footer || {};
   const contactData = homepage?.contact || {};
+  const cards = contactData.cards || [];
 
-  const email = contactData.email || footerData.email || "esnexhelpdesk@gmail.com";
-  const phone = contactData.phone || footerData.phone || "+220 123 4567";
+  const cardPhone = normalizePhone(extractCardDetail(cards, ["call", "phone"]).split(/\r?\n/)[0]);
+  const cardAddress = normalizeAddress(extractCardDetail(cards, ["location", "address"]));
+  const cardEmail = String(extractCardDetail(cards, ["email"])).trim();
+
+  const email = footerData.email || contactData.email || cardEmail || "esnexhelpdesk@gmail.com";
+
+  const phoneCandidates = [
+    footerData.phone,
+    contactData.phone,
+    cardPhone,
+    contactData.whatsapp,
+  ].map(normalizePhone).filter(Boolean);
+  const phone = phoneCandidates.find((p) => !isLegacyPhone(p)) || phoneCandidates[0] || "+220 872228142";
+
+  const addressCandidates = [
+    footerData.address,
+    contactData.location,
+    cardAddress,
+  ].map(normalizeAddress).filter(Boolean);
   const address =
-    (contactData.location || footerData.address || "Banjul, The Gambia").replace(/\n/g, ", ");
+    addressCandidates.find((a) => !isLegacyAddress(a)) ||
+    addressCandidates[0] ||
+    "Latrikunda Sabiji, Kanifing, The Gambia";
+
   const social = footerData.social || contactData.social || {};
 
   return (

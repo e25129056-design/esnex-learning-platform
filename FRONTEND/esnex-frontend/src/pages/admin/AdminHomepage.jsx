@@ -146,16 +146,16 @@ const DEFAULT_HOMEPAGE = {
     heroTitle: "We Would Love To Hear From You",
     heroSubtitle: "Have questions or need help? Reach out to us anytime, and our team will respond with fast, friendly support.",
     email: "esnexhelpdesk@gmail.com",
-    phone: "+220 123 4567",
-    whatsapp: "+220 123 4567",
-    location: "Brikama, West Coast Region\nThe Gambia",
+    phone: "+220 872228142",
+    whatsapp: "+220 872228142",
+    location: "Latrikunda Sabiji, Kanifing\nThe Gambia",
     supportHours: "Monday – Saturday\n8:00 AM – 8:00 PM",
-    mapQuery: "Brikama, The Gambia",
+    mapQuery: "Latrikunda Sabiji, Kanifing, The Gambia",
     cards: [
       { title: "Email Us", detail: "esnexhelpdesk@gmail.com", icon: "✉️", action: "mailto:esnexhelpdesk@gmail.com" },
-      { title: "Call Us", detail: "+220 123 4567\n+220 987 6543", icon: "📞", action: "tel:+2201234567" },
-      { title: "WhatsApp", detail: "+220 123 4567", icon: "💬", action: "https://wa.me/2201234567" },
-      { title: "Our Location", detail: "Brikama, West Coast Region\nThe Gambia", icon: "📍" },
+      { title: "Call Us", detail: "+220 872228142", icon: "📞", action: "tel:+220872228142" },
+      { title: "WhatsApp", detail: "+220 872228142", icon: "💬", action: "https://wa.me/220872228142" },
+      { title: "Our Location", detail: "Latrikunda Sabiji, Kanifing\nThe Gambia", icon: "📍" },
       { title: "Support Hours", detail: "Monday – Saturday\n8:00 AM – 8:00 PM", icon: "⏰" },
     ],
     faqs: [
@@ -178,8 +178,8 @@ const DEFAULT_HOMEPAGE = {
   footer: {
     contactInfo: "Support Center",
     email: "esnexhelpdesk@gmail.com",
-    phone: "+232 76 123 456",
-    address: "Freetown, Sierra Leone",
+    phone: "+220 872228142",
+    address: "Latrikunda Sabiji, Kanifing, The Gambia",
     social: {
       facebook: "",
       twitter: "",
@@ -343,13 +343,55 @@ export default function AdminHomepage() {
   };
 
   const updateContactCardField = (index, field, value) => {
-    setHomepageForm((current) => ({
-      ...current,
-      contact: {
-        ...current.contact,
-        cards: current.contact.cards.map((item, idx) => (idx === index ? { ...item, [field]: value } : item)),
-      },
-    }));
+    setHomepageForm((current) => {
+      const updatedCards = current.contact.cards.map((item, idx) =>
+        idx === index ? { ...item, [field]: value } : item
+      );
+      const nextCard = updatedCards[index];
+      const nextContact = { ...current.contact, cards: updatedCards };
+      const nextFooter = { ...current.footer };
+
+      if (field === "detail" && nextCard) {
+        const title = String(nextCard.title || "").toLowerCase();
+        const firstLine = String(value || "")
+          .split(/\r?\n/)
+          .map((line) => line.trim())
+          .find(Boolean) || "";
+        const normalizedPhone = firstLine.replace(/^\++/, "+");
+        const phoneDigits = normalizedPhone.replace(/\D/g, "");
+
+        if (title.includes("call") || title.includes("phone")) {
+          if (normalizedPhone) {
+            nextContact.phone = normalizedPhone;
+            nextFooter.phone = normalizedPhone;
+            if (phoneDigits) updatedCards[index] = { ...nextCard, action: `tel:+${phoneDigits}` };
+          }
+        } else if (title.includes("whatsapp")) {
+          if (normalizedPhone) {
+            nextContact.whatsapp = normalizedPhone;
+            if (phoneDigits) updatedCards[index] = { ...nextCard, action: `https://wa.me/${phoneDigits}` };
+          }
+        } else if (title.includes("location") || title.includes("address")) {
+          const singleLine = String(value || "").replace(/\r?\n+/g, ", ").trim();
+          if (singleLine) {
+            nextContact.location = value;
+            nextFooter.address = singleLine;
+          }
+        } else if (title.includes("email")) {
+          if (firstLine) {
+            nextContact.email = firstLine;
+            nextFooter.email = firstLine;
+            updatedCards[index] = { ...nextCard, action: `mailto:${firstLine}` };
+          }
+        }
+      }
+
+      return {
+        ...current,
+        contact: nextContact,
+        footer: nextFooter,
+      };
+    });
   };
 
   const updateContactFaqField = (index, field, value) => {
@@ -1418,6 +1460,18 @@ export default function AdminHomepage() {
                     <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Uplink Email</label>
                     <input value={homepageForm.contact.email} onChange={(e) => updateContactField("email", e.target.value)} className="w-full px-6 py-4 bg-foundation border border-border rounded-xl focus:border-primary outline-none transition-all font-black text-xs italic" />
                  </div>
+                 <div className="space-y-2">
+                    <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Phone Number</label>
+                    <input value={homepageForm.contact.phone || ""} onChange={(e) => { updateContactField("phone", e.target.value); updateFooterField("phone", e.target.value); }} className="w-full px-6 py-4 bg-foundation border border-border rounded-xl focus:border-primary outline-none transition-all font-black text-xs" placeholder="+220 872228142" />
+                 </div>
+                 <div className="space-y-2">
+                    <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">WhatsApp Number</label>
+                    <input value={homepageForm.contact.whatsapp || ""} onChange={(e) => updateContactField("whatsapp", e.target.value)} className="w-full px-6 py-4 bg-foundation border border-border rounded-xl focus:border-primary outline-none transition-all font-black text-xs" placeholder="+220 872228142" />
+                 </div>
+                 <div className="space-y-2 md:col-span-2">
+                    <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Location / Address</label>
+                    <input value={(homepageForm.contact.location || "").replace(/\n/g, ", ")} onChange={(e) => { updateContactField("location", e.target.value); updateFooterField("address", e.target.value); }} className="w-full px-6 py-4 bg-foundation border border-border rounded-xl focus:border-primary outline-none transition-all font-black text-xs" placeholder="Latrikunda Sabiji, Kanifing, The Gambia" />
+                 </div>
               </div>
 
               <div className="space-y-6">
@@ -1446,7 +1500,7 @@ export default function AdminHomepage() {
            </div>
            
            <div className="card p-10 space-y-10">
-              <div className="grid md:grid-cols-3 gap-8">
+              <div className="grid md:grid-cols-2 gap-8">
                  <div className="space-y-2">
                     <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Copyright Signature</label>
                     <input value={homepageForm.footer.text} onChange={(e) => updateFooterField("text", e.target.value)} className="w-full px-6 py-4 bg-foundation border border-border rounded-xl focus:border-primary outline-none transition-all font-black text-[10px] uppercase italic" />
@@ -1454,6 +1508,10 @@ export default function AdminHomepage() {
                  <div className="space-y-2">
                     <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Support Endpoint (Email)</label>
                     <input value={homepageForm.footer.email} onChange={(e) => updateFooterField("email", e.target.value)} className="w-full px-6 py-4 bg-foundation border border-border rounded-xl focus:border-primary outline-none transition-all font-black text-[10px] italic" />
+                 </div>
+                 <div className="space-y-2">
+                    <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Support Phone</label>
+                    <input value={homepageForm.footer.phone || ""} onChange={(e) => updateFooterField("phone", e.target.value)} className="w-full px-6 py-4 bg-foundation border border-border rounded-xl focus:border-primary outline-none transition-all font-black text-[10px]" placeholder="+220 872228142" />
                  </div>
                  <div className="space-y-2">
                     <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Base Location</label>

@@ -35,9 +35,13 @@ function needsFrontendBuild() {
   return watchPaths.some((p) => latestMtimeMs(p) > distMtime);
 }
 
-const backendReady = fs.existsSync(
-  path.join(root, "BACKEND", "node_modules", "express", "package.json"),
-);
+const backendReady =
+  fs.existsSync(
+    path.join(root, "BACKEND", "node_modules", "express", "package.json"),
+  ) &&
+  fs.existsSync(
+    path.join(root, "BACKEND", "node_modules", "helmet", "package.json"),
+  );
 const frontendReady = fs.existsSync(
   path.join(frontendDir, "node_modules", ".bin", "vite"),
 );

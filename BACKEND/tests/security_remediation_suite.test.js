@@ -355,8 +355,8 @@ test("1. Auth & RBAC: production JWT requirement, token revocation, plaintext re
   });
   try {
     r = mockRes();
-    await authController.googleLogin({ body: { idToken: "fake-id-token" } }, r);
-    assert.ok([401, 403].includes(r.statusCode));
+    await authController.googleLogin({ body: { credential: "fake-id-token" } }, r);
+    assert.equal(r.statusCode, 403);
   } finally {
     OAuth2Client.prototype.verifyIdToken = origVerifyIdToken;
     if (origGoogleClientId === undefined) delete process.env.GOOGLE_CLIENT_ID;
@@ -431,13 +431,13 @@ test("2. Paid Course Security: getCourseById redaction, unpaid progress/certific
       {
         title: "Free Preview",
         isFree: true,
-        lessons: [{ title: "Intro", videoUrl: "https://cdn.example/intro.mp4", notes: "Free notes", lectureNotesUrl: "https://cdn.example/intro.pdf", isFreePreview: true }],
+        lessons: [{ title: "Intro", videoUrl: "https://cdn.example/intro.mp4", notes: "Free notes", lectureNotesUrl: "https://cdn.example/intro.pdf", freePreview: true }],
       },
       {
         title: "Paid Module",
         isFree: false,
         quizId: "quiz_secret_1",
-        lessons: [{ title: "Secret", videoUrl: "https://cdn.example/secret.mp4", notes: "Secret paid notes", lectureNotesUrl: "https://cdn.example/secret.pdf", isFreePreview: false }],
+        lessons: [{ title: "Secret", videoUrl: "https://cdn.example/secret.mp4", notes: "Secret paid notes", lectureNotesUrl: "https://cdn.example/secret.pdf", freePreview: false }],
       },
     ],
   };
@@ -471,14 +471,15 @@ test("2. Paid Course Security: getCourseById redaction, unpaid progress/certific
   assert.equal(r.statusCode, 200);
   const cUnpaid = r.body.course || r.body;
   assert.equal(cUnpaid.sections[0].lessons[0].notes, "Free notes");
-  assert.equal(cUnpaid.sections[1].lessons[0].videoUrl, undefined);
-  assert.equal(cUnpaid.sections[1].lessons[0].notes, undefined);
-  assert.equal(cUnpaid.sections[1].lessons[0].lectureNotesUrl, undefined);
+  assert.equal(cUnpaid.sections[1].lessons[0].videoUrl, "");
+  assert.equal(cUnpaid.sections[1].lessons[0].notes, "");
+  assert.equal(cUnpaid.sections[1].lessons[0].lectureNotesUrl, "");
+  assert.equal(cUnpaid.sections[1].lessons[0].notesLocked, true);
   assert.equal(cUnpaid.sections[1].quizId, undefined);
 
-  // Paid student sees full paid lesson notes and videoUrl
+  // Paid student gets full paid lesson content via protected getCourseContent route
   r = mockRes();
-  await courseController.getCourseById({ params: { id: paidCourse._id }, user: { id: stuPaid._id, roleString: "student" } }, r);
+  await courseController.getCourseContent({ params: { id: paidCourse._id }, user: { id: stuPaid._id, roleString: "student" } }, r);
   assert.equal(r.statusCode, 200);
   const cPaid = r.body.course || r.body;
   assert.equal(cPaid.sections[1].lessons[0].notes, "Secret paid notes");
@@ -723,7 +724,7 @@ test("5. Payment Security: minor-unit normalization, atomic concurrency lock, un
   await paymentController.exportPayments({ query: {} }, csvRes);
   assert.ok(csvRes.body.includes('"\'=CMD|\'/C calc\'!A0"'));
   assert.ok(csvRes.body.includes('"\'@SUM(1,2)"'));
-  assert.ok(csvRes.body.includes('"\'+1+1"'));
+  assert.ok(csvRes.body.includes('"\'+1+1 (course)"'));
   assert.ok(csvRes.body.includes('"\'-2+3"'));
 });
 
