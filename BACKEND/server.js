@@ -2,7 +2,7 @@ const express = require("express");
 console.log(
   "[SERVER] Starting ESNEX Learning Backend at " + new Date().toISOString(),
 );
-const cors = require("cors");
+const { createCorsMiddleware } = require("./config/cors");
 const compression = require("compression");
 const helmet = require("helmet");
 const dotenv = require("dotenv");
@@ -157,55 +157,10 @@ app.use(
   }),
 );
 
-const configuredOrigins = [
-  process.env.FRONTEND_URL,
-  "https://esnexlearning.netlify.app",
-  ...(process.env.CORS_ORIGINS || "").split(","),
-]
-  .map((origin) =>
-    String(origin || "")
-      .trim()
-      .replace(/\/$/, ""),
-  )
-  .filter(Boolean);
-const allowedOrigins = new Set(configuredOrigins);
+const corsMiddleware = createCorsMiddleware(process.env);
 
-app.use(
-  cors((req, callback) => {
-    const origin = req.headers.origin;
-    const hostHeader = String(
-      req.headers["x-forwarded-host"] || req.headers.host || "",
-    )
-      .split(",")[0]
-      .trim();
-    const isSameOrigin = Boolean(
-      origin &&
-      hostHeader &&
-      (origin === `https://${hostHeader}` || origin === `http://${hostHeader}`),
-    );
-    const isLocalDevOrigin =
-      process.env.NODE_ENV !== "production" &&
-      Boolean(
-        origin && /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin),
-      );
-    const isAllowed =
-      !origin ||
-      isSameOrigin ||
-      isLocalDevOrigin ||
-      allowedOrigins.has(origin.replace(/\/$/, ""));
-
-    callback(
-      isAllowed ? null : new Error("Origin is not allowed by the ESNEX CORS policy"),
-      {
-        origin: isAllowed,
-        credentials: false,
-        methods: ["GET", "HEAD", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-        allowedHeaders: ["Content-Type", "Authorization"],
-        optionsSuccessStatus: 204,
-      },
-    );
-  }),
-);
+app.use(corsMiddleware);
+app.options(/.*/, corsMiddleware);
 app.use(compression());
 app.use(express.json({
   limit: "10mb",
