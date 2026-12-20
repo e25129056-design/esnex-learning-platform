@@ -187,7 +187,8 @@ export default function About() {
             <div className="rounded-2xl overflow-hidden border border-white/15 bg-white/5 shadow-2xl">
               <img
                 src={founderPhoto}
-                alt="ESNEX Learning Academic Community"
+                alt={`${about.founderName || "Ebrima Sowe"}, Founder and Director of ESNEX Learning`}
+                decoding="async"
                 className="w-full h-64 sm:h-72 object-cover"
               />
               <div className="p-5 bg-[#061F42]/90 flex items-center justify-between gap-4">

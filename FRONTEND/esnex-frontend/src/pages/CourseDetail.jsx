@@ -31,7 +31,13 @@ import { AuthContext } from "../context/AuthContext";
 import { isLoggedIn } from "../utils/auth";
 import Footer from "../components/Footer";
 import { getSubjectMeta, resolveMediaUrl, formatDalasi } from "../utils/subjectAssets";
-import { applyPageSeo } from "../components/SeoManager";
+import {
+  applyPageSeo,
+  buildBreadcrumbJsonLd,
+  clearDynamicJsonLd,
+  setDynamicJsonLd,
+} from "../components/SeoManager";
+import { buildCourseSeoMeta } from "../utils/subjectSeo";
 import OfflineWatermark from "../components/OfflineWatermark";
 import { useOnlineStatus } from "../hooks/useOnlineStatus";
 import {
@@ -342,24 +348,67 @@ export default function CourseDetail() {
     }
   }, [id, selectedSection, selectedLesson, course]);
 
-  // Keep course detail SEO metadata aligned with the loaded course.
+  // Keep course detail SEO metadata and Course/BreadcrumbList JSON-LD aligned with the loaded course.
   useEffect(() => {
     if (!course) return;
-    const rawDesc = String(course.shortDescription || course.description || "").replace(/\s+/g, " ").trim();
-    const safeDesc = rawDesc
-      ? rawDesc.slice(0, 157) + (rawDesc.length > 157 ? "..." : "")
-      : "Explore course curriculum, WASSCE preparation lessons, and practice quizzes on ESNEX Learning.";
+    const courseId = String(course._id || id);
+    const { title, description, subjectLabel } = buildCourseSeoMeta(course);
     const ogImg =
       typeof course.thumbnail === "string" && /^https:\/\//i.test(course.thumbnail)
         ? course.thumbnail
         : undefined;
+    const canonicalPath = `/courses/${courseId}`;
+    const courseUrl = `https://esnexlearning.netlify.app${canonicalPath}`;
+    const isFreeCourseMeta = Boolean(course.isFree) || !course.price || Number(course.price) === 0;
+    const priceValue = isFreeCourseMeta ? "0" : String(Number(course.price));
+
     applyPageSeo({
-      title: `${course.title || "Course"} | ESNEX Learning`,
-      description: safeDesc,
-      canonicalPath: `/courses/${course._id || id}`,
+      title,
+      description,
+      canonicalPath,
       noindex: false,
       ...(ogImg ? { ogImage: ogImg } : {}),
     });
+
+    setDynamicJsonLd(
+      "breadcrumb",
+      buildBreadcrumbJsonLd([
+        { name: "Home", path: "/" },
+        { name: "Courses", path: "/courses" },
+        { name: course.title || subjectLabel || "Course", path: canonicalPath },
+      ])
+    );
+
+    setDynamicJsonLd("course", {
+      "@context": "https://schema.org",
+      "@type": "Course",
+      name: course.title || subjectLabel || "ESNEX Learning Course",
+      description,
+      url: courseUrl,
+      provider: {
+        "@type": "EducationalOrganization",
+        name: "ESNEX Learning",
+        url: "https://esnexlearning.netlify.app/",
+        parentOrganization: {
+          "@type": "Organization",
+          name: "ESNEX Technologies",
+        },
+      },
+      ...(ogImg ? { image: ogImg } : {}),
+      inLanguage: "en",
+      offers: {
+        "@type": "Offer",
+        category: isFreeCourseMeta ? "Free" : "Paid",
+        price: priceValue,
+        priceCurrency: "GMD",
+        url: courseUrl,
+        availability: "https://schema.org/InStock",
+      },
+    });
+
+    return () => {
+      clearDynamicJsonLd("course");
+    };
   }, [course, id]);
 
   const isExpired =
@@ -1060,7 +1109,8 @@ export default function CourseDetail() {
                   <div className="relative w-full h-full">
                     <img
                       src={resolveMediaUrl(course.thumbnail || course.imageUrl, subjectMeta.image)}
-                      alt={course.title}
+                      alt={`${course.title} online course cover on ESNEX Learning`}
+                      decoding="async"
                       className="w-full h-full object-cover opacity-80"
                     />
                     <div className="absolute inset-0 bg-[#082B59]/55 flex flex-col items-center justify-center text-white text-center p-6">
@@ -1749,7 +1799,9 @@ export default function CourseDetail() {
                 {course.instructor?.avatar ? (
                   <img
                     src={resolveMediaUrl(course.instructor.avatar, subjectMeta.image)}
-                    alt={instructorName}
+                    alt={`${instructorName}, instructor for ${course.title}`}
+                    loading="lazy"
+                    decoding="async"
                     className="w-12 h-12 rounded-full object-cover"
                   />
                 ) : (

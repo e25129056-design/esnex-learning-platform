@@ -147,7 +147,7 @@ export default function Footer({ homepage: homepageProp }) {
               <li><Link to="/assessments" className="hover:text-white transition-colors">WASSCE Assessments</Link></li>
               <li><Link to="/about" className="hover:text-white transition-colors">About ESNEX</Link></li>
               <li><Link to="/contact" className="hover:text-white transition-colors">Contact Support</Link></li>
-              <li><Link to="/register" className="hover:text-white transition-colors">Create Student Account</Link></li>
+              <li><Link to="/register" rel="nofollow" className="hover:text-white transition-colors">Create Student Account</Link></li>
             </ul>
           </div>
 

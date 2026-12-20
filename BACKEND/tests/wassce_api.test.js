@@ -14,12 +14,78 @@ let temporaryRoot;
 let server;
 let baseUrl;
 let adminToken;
+let studentToken;
+let blockedToken;
 
 before(async () => {
   temporaryRoot = await fs.mkdtemp(path.join(os.tmpdir(), "esnex-wassce-api-"));
   process.env.WASSCE_QUESTIONS_ROOT = temporaryRoot;
+
+  const users = new Map([
+    [
+      "test-admin",
+      {
+        _id: "test-admin",
+        role: "admin",
+        roleString: "admin",
+        isBlocked: false,
+        tokenVersion: 0,
+        name: "Admin User",
+        email: "admin@test.local",
+      },
+    ],
+    [
+      "test-student",
+      {
+        _id: "test-student",
+        role: "student",
+        roleString: "student",
+        isBlocked: false,
+        tokenVersion: 0,
+        name: "Student User",
+        email: "student@test.local",
+      },
+    ],
+    [
+      "test-blocked",
+      {
+        _id: "test-blocked",
+        role: "admin",
+        roleString: "admin",
+        isBlocked: true,
+        tokenVersion: 0,
+        name: "Blocked Admin",
+        email: "blocked@test.local",
+      },
+    ],
+  ]);
+
+  const adapter = require("../config/adapter");
+  adapter.getModel = (name) => {
+    if (name === "User") {
+      return {
+        findById: (id) => {
+          const doc = users.get(String(id)) || null;
+          return {
+            select: async () => doc,
+            then: (resolve, reject) => Promise.resolve(doc).then(resolve, reject),
+          };
+        },
+      };
+    }
+    throw new Error(`Unexpected model lookup in wassce_api.test.js: ${name}`);
+  };
+
   adminToken = jwt.sign(
-    { id: "test-admin", role: "admin" },
+    { id: "test-admin", role: "admin", tokenVersion: 0 },
+    process.env.JWT_SECRET,
+  );
+  studentToken = jwt.sign(
+    { id: "test-student", role: "student", tokenVersion: 0 },
+    process.env.JWT_SECRET,
+  );
+  blockedToken = jwt.sign(
+    { id: "test-blocked", role: "admin", tokenVersion: 0 },
     process.env.JWT_SECRET,
   );
 
@@ -122,8 +188,73 @@ after(async () => {
   delete process.env.WASSCE_QUESTIONS_ROOT;
 });
 
-test("lists indexed years and hides answers and review metadata from students", async () => {
-  const yearResponse = await fetch(`${baseUrl}/questions/mathematics/years`);
+test("blocks unauthenticated (401), student (403), and blocked-admin (403) access on all /api/questions/mathematics endpoints", async () => {
+  const endpoints = [
+    { path: "/questions/mathematics/years", method: "GET" },
+    { path: "/questions/mathematics/objectives?year=2095&limit=1", method: "GET" },
+    { path: "/questions/mathematics/objectives/2095/1", method: "GET" },
+    {
+      path: "/questions/mathematics/objectives/2095/1/check-answer",
+      method: "POST",
+      body: JSON.stringify({ answer: "A" }),
+    },
+    { path: "/questions/mathematics/theories?year=2095&limit=1", method: "GET" },
+    { path: "/questions/mathematics/theories/2095/1", method: "GET" },
+    { path: "/questions/mathematics/theories/2095/1/solution", method: "GET" },
+  ];
+
+  for (const endpoint of endpoints) {
+    const baseHeaders = endpoint.body
+      ? { "content-type": "application/json" }
+      : {};
+
+    const unauth = await fetch(`${baseUrl}${endpoint.path}`, {
+      method: endpoint.method,
+      headers: baseHeaders,
+      body: endpoint.body,
+    });
+    assert.equal(
+      unauth.status,
+      401,
+      `Expected 401 unauthenticated for ${endpoint.method} ${endpoint.path}`,
+    );
+
+    const asStudent = await fetch(`${baseUrl}${endpoint.path}`, {
+      method: endpoint.method,
+      headers: {
+        ...baseHeaders,
+        authorization: `Bearer ${studentToken}`,
+      },
+      body: endpoint.body,
+    });
+    assert.equal(
+      asStudent.status,
+      403,
+      `Expected 403 for student on ${endpoint.method} ${endpoint.path}`,
+    );
+
+    const asBlocked = await fetch(`${baseUrl}${endpoint.path}`, {
+      method: endpoint.method,
+      headers: {
+        ...baseHeaders,
+        authorization: `Bearer ${blockedToken}`,
+      },
+      body: endpoint.body,
+    });
+    assert.equal(
+      asBlocked.status,
+      403,
+      `Expected 403 for blocked user on ${endpoint.method} ${endpoint.path}`,
+    );
+  }
+});
+
+test("allows authorized admins to list indexed years while hiding answers and review metadata from listing endpoints", async () => {
+  const adminHeaders = { authorization: `Bearer ${adminToken}` };
+
+  const yearResponse = await fetch(`${baseUrl}/questions/mathematics/years`, {
+    headers: adminHeaders,
+  });
   assert.equal(yearResponse.status, 200);
   const years = await yearResponse.json();
   assert.equal(years.years[0].objectiveCount, 2);
@@ -131,6 +262,7 @@ test("lists indexed years and hides answers and review metadata from students", 
 
   const response = await fetch(
     `${baseUrl}/questions/mathematics/objectives?year=2095&limit=1`,
+    { headers: adminHeaders },
   );
   assert.equal(response.status, 200);
   const result = await response.json();
@@ -153,16 +285,19 @@ test("lists indexed years and hides answers and review metadata from students", 
 
   const flagged = await fetch(
     `${baseUrl}/questions/mathematics/objectives/2095/2`,
+    { headers: adminHeaders },
   );
   assert.equal(flagged.status, 404);
 });
 
-test("reveals objective answers only on check and theory answers only on solution request", async () => {
+test("reveals objective answers and theory solutions only to authorized admins on explicit check/solution endpoints", async () => {
+  const adminHeaders = { authorization: `Bearer ${adminToken}` };
+
   const invalid = await fetch(
     `${baseUrl}/questions/mathematics/objectives/2095/1/check-answer`,
     {
       method: "POST",
-      headers: { "content-type": "application/json" },
+      headers: { "content-type": "application/json", ...adminHeaders },
       body: JSON.stringify({ answer: "Z" }),
     },
   );
@@ -172,7 +307,7 @@ test("reveals objective answers only on check and theory answers only on solutio
     `${baseUrl}/questions/mathematics/objectives/2095/1/check-answer`,
     {
       method: "POST",
-      headers: { "content-type": "application/json" },
+      headers: { "content-type": "application/json", ...adminHeaders },
       body: JSON.stringify({ answer: "b" }),
     },
   );
@@ -185,6 +320,7 @@ test("reveals objective answers only on check and theory answers only on solutio
 
   const theoryQuestion = await fetch(
     `${baseUrl}/questions/mathematics/theories/2095/1`,
+    { headers: adminHeaders },
   );
   assert.equal(theoryQuestion.status, 200);
   assert.equal(
@@ -194,12 +330,14 @@ test("reveals objective answers only on check and theory answers only on solutio
 
   const solution = await fetch(
     `${baseUrl}/questions/mathematics/theories/2095/1/solution`,
+    { headers: adminHeaders },
   );
   assert.equal(solution.status, 200);
   assert.deepEqual((await solution.json()).answer.final, { a: "2" });
 
   const flaggedSolution = await fetch(
     `${baseUrl}/questions/mathematics/theories/2095/2/solution`,
+    { headers: adminHeaders },
   );
   assert.equal(flaggedSolution.status, 404);
 });
@@ -207,6 +345,12 @@ test("reveals objective answers only on check and theory answers only on solutio
 test("protects review routes and lets an admin clear a review flag", async () => {
   const denied = await fetch(`${baseUrl}/admin/questions/mathematics/review`);
   assert.equal(denied.status, 401);
+
+  const studentDenied = await fetch(
+    `${baseUrl}/admin/questions/mathematics/review`,
+    { headers: { authorization: `Bearer ${studentToken}` } },
+  );
+  assert.equal(studentDenied.status, 403);
 
   const review = await fetch(`${baseUrl}/admin/questions/mathematics/review`, {
     headers: { authorization: `Bearer ${adminToken}` },
@@ -229,6 +373,7 @@ test("protects review routes and lets an admin clear a review flag", async () =>
 
   const nowVisible = await fetch(
     `${baseUrl}/questions/mathematics/objectives/2095/2`,
+    { headers: { authorization: `Bearer ${adminToken}` } },
   );
   assert.equal(nowVisible.status, 200);
   assert.equal(

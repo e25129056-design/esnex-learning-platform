@@ -4951,8 +4951,7 @@ const submitAssessment = async (req, res) => {
         );
         const answerTotalMarks =
           Number(
-            submitted?.totalMarks ??
-              question.totalMarks ??
+            question.totalMarks ??
               question.total_marks ??
               defaultTotalMarks,
           ) || defaultTotalMarks;
@@ -5761,70 +5760,60 @@ const buildOralAttemptQuestions = async ({
   subject,
   oralType,
   oralYear,
-  count = 60,
+  durationMinutes = 40,
 }) => {
   const normalized =
     normalizeSubjectKey(subject) ||
     String(subject || "")
       .trim()
       .toLowerCase();
-  const section = {
-    files: ["oral.json"],
-    questionCount: count,
-    key: String(oralType || "oral").toLowerCase(),
-  };
 
-  const loadedQuestions = await loadOralSectionQuestions(
-    normalized,
-    section,
-    Number(count) || 60,
-    oralType,
-    oralYear,
-  );
-  if (!Array.isArray(loadedQuestions) || loadedQuestions.length === 0) {
-    return {
-      questions: Array.from({ length: Number(count) || 60 }).map(
-        (_, index) => ({
-          questionId: `oral-${String(oralType || "oral").toLowerCase()}-${index + 1}`,
-          questionIndex: index,
-          text: `Oral question ${index + 1}`,
-          prompt: `Oral question ${index + 1}`,
-          type: "oral",
-          questionType: "oral",
-          oralType,
-          oralYear: oralYear || null,
-        }),
-      ),
-      meta: {
-        oralType,
-        oralYear: oralYear || null,
-        durationMinutes: 40,
-        fullAudio: null,
-      },
-    };
+  if (normalized !== "english") {
+    const err = new Error(
+      `Oral examination bank is not configured for subject "${subject}".`,
+    );
+    err.statusCode = 400;
+    throw err;
   }
 
-  const questions = loadedQuestions.map((question, index) => ({
+  const configuredDuration =
+    Number.isFinite(Number(durationMinutes)) && Number(durationMinutes) > 0
+      ? Number(durationMinutes)
+      : 40;
+
+  const oralAssessment = await loadEnglishOralQuestions(
+    oralType,
+    configuredDuration,
+  );
+
+  const questions = (oralAssessment.questions || []).map((question, index) => ({
     ...question,
     questionIndex: index,
     questionId:
       question.questionId ||
       question.id ||
-      `oral-${String(oralType || "oral").toLowerCase()}-${index + 1}`,
+      `oral-${String(oralAssessment.mode || oralType || "oral").toLowerCase()}-${index + 1}`,
+    oralType: String(oralType || oralAssessment.mode || "oral").toLowerCase(),
+    oralYear: oralYear || null,
   }));
 
-  const oralMeta = loadedQuestions._oralMeta || {};
   return {
     questions,
     meta: {
-      oralType: oralMeta.oralType || String(oralType || "oral").toLowerCase(),
-      oralYear:
-        oralMeta.oralYear || String(oralYear || "").toLowerCase() || null,
-      durationMinutes:
-        Number(
-          oralMeta.duration_minutes || questions[0]?.oralDurationMinutes || 40,
-        ) || 40,
-      fullAudio: oralMeta.full_audio || questions[0]?.fullAudio || null,
+      oralType: String(oralType || oralAssessment.mode || "oral").toLowerCase(),
+      oralMode: oralAssessment.mode,
+      paperId: oralAssessment.paperId || null,
+      oralYear: String(oralYear || "").toLowerCase() || null,
+      durationSeconds: Number(oralAssessment.durationSeconds) || configuredDuration * 60,
+      durationMinutes: Math.max(
+        1,
+        Math.ceil(
+          (Number(oralAssessment.durationSeconds) || configuredDuration * 60) /
+            60,
+        ),
+      ),
+      audioDurationSeconds: oralAssessment.audioDurationSeconds || null,
+      fullAudio: oralAssessment.audioUrl || null,
     },
   };
 };
@@ -5832,16 +5821,27 @@ const buildOralAttemptQuestions = async ({
 const startOralAssessment = async (req, res) => {
   try {
     const { assessmentId } = req.params;
-    const { oralType = "wassce", oralYear } = req.body;
+    const rawOralType = String(req.body?.oralType || "wassce").trim().toLowerCase();
+    const allowedOralTypes = new Set(["wassce", "school", "private"]);
+    const oralType = allowedOralTypes.has(rawOralType) ? rawOralType : "wassce";
+    const { oralYear } = req.body || {};
     const studentId = req.user?.id || req.user?._id;
 
     if (!studentId) {
       return res.status(401).json({ message: "Unauthorized" });
     }
 
+    if (!isValidObjectId(assessmentId)) {
+      return res.status(400).json({ message: "Invalid assessmentId" });
+    }
+
     const AssessmentModel = getAssessmentModel();
     const AssessmentAttemptModel = getAssessmentAttemptModel();
     const assessment = await AssessmentModel.findById(assessmentId);
+    if (!assessment) {
+      return res.status(404).json({ message: "Assessment not found" });
+    }
+
     const subject = assessment?.subject || assessment?.name || "english";
     const normalizedSubject = normalizeSubjectKey(subject) || "english";
 
@@ -5850,29 +5850,32 @@ const startOralAssessment = async (req, res) => {
       assessmentId,
       studentId,
       status: "in-progress",
-      oralType: String(oralType).toLowerCase(),
+      oralType,
     });
 
     if (existingAttempt) {
+      const safeQuestions = removeQuestionAnswers(existingAttempt.questions || []);
       return res.json({
         message: "Existing oral attempt resumed",
         attemptId: existingAttempt._id,
         timeLeft: existingAttempt.timeLeft,
         oralType: existingAttempt.oralType,
         oralYear: existingAttempt.oralYear,
-        fullAudio: existingAttempt.fullAudio,
+        fullAudio: existingAttempt.fullAudio || null,
+        questionCount: safeQuestions.length,
+        questions: safeQuestions,
       });
     }
 
     const { questions, meta } = await buildOralAttemptQuestions({
       subject: normalizedSubject,
-      oralType: String(oralType).toLowerCase(),
+      oralType,
       oralYear,
-      count: 60,
+      durationMinutes: Number(assessment?.duration) || 40,
     });
 
     const durationMinutes = Number(meta.durationMinutes || 40) || 40;
-    const timeLeft = durationMinutes * 60;
+    const timeLeft = Number(meta.durationSeconds) || durationMinutes * 60;
 
     const totalMarks = questions.reduce((sum, question) => {
       const marks = Number(
@@ -5894,24 +5897,33 @@ const startOralAssessment = async (req, res) => {
       timeLeft,
       duration: durationMinutes,
       totalMarks,
-      questions: removeQuestionAnswers(questions),
+      // Persist answer keys strictly on the server for submitAssessment grading;
+      // strip all answers and rubrics before returning JSON to the client.
+      questions,
       total: questions.length,
       fullAudio: meta.fullAudio || null,
-      oralType: String(oralType).toLowerCase(),
+      oralType,
+      oralMode: meta.oralMode || null,
       oralYear: meta.oralYear || String(oralYear || "").toLowerCase() || null,
     };
 
     const attempt = await AssessmentAttemptModel.create(attemptPayload);
+    const safeQuestions = removeQuestionAnswers(attempt.questions || questions);
 
     res.json({
       message: "Oral assessment started",
       attemptId: attempt._id,
       timeLeft: attempt.timeLeft,
-      fullAudio: attempt.fullAudio,
+      fullAudio: attempt.fullAudio || null,
       oralType: attempt.oralType,
       oralYear: attempt.oralYear,
+      questionCount: safeQuestions.length,
+      questions: safeQuestions,
     });
   } catch (error) {
+    if (error?.statusCode === 400) {
+      return res.status(400).json({ message: error.message });
+    }
     console.error("Start oral assessment error", error);
     res.status(500).json({ message: "Unable to start oral assessment" });
   }

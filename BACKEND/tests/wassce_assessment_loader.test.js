@@ -271,8 +271,12 @@ test("builds one English Theory payload with an essay, comprehension, and summar
   );
 });
 
-test("does not substitute placeholder questions for a missing English essay category", async () => {
-  await assert.rejects(loadEnglishTheoryQuestions("article"), {
+test("loads existing article essays and does not substitute placeholders for a missing category", async () => {
+  const articleQuestions = await loadEnglishTheoryQuestions("article");
+  assert.ok(Array.isArray(articleQuestions) && articleQuestions.length > 0);
+  assert.equal(articleQuestions[0].sectionName, "Essay Writing");
+
+  await assert.rejects(loadEnglishTheoryQuestions("report"), {
     statusCode: 400,
   });
 });

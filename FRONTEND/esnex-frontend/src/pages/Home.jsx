@@ -26,11 +26,11 @@ import {
 } from "../utils/subjectAssets";
 
 const DEFAULT_HERO = {
-  badge: "Online Learning & WASSCE Preparation",
-  title: "Learn Anytime, Anywhere.",
-  titleAccent: "Build Your Future With ESNEX.",
+  badge: "Online Courses & WASSCE Preparation in The Gambia",
+  title: "Online Courses & WASSCE Prep",
+  titleAccent: "Built for Learners in The Gambia.",
   subtitle:
-    "ESNex Learning is an all-in-one learning and assessment platform designed to help learners and organizations achieve excellence through structured courses, real WASSCE practice, and verified certification.",
+    "ESNEX Learning provides flexible online courses and WASSCE-style examination preparation for secondary school students, private WASSCE candidates, resit students, and working adults across The Gambia.",
   primaryCtaText: "Explore Courses",
   primaryCtaLink: "/courses",
   secondaryCtaText: "Take WASSCE Assessment",
@@ -292,8 +292,8 @@ export default function Home() {
           priceDisplay: c.isFree || Number(c.price) === 0 ? "Free" : formatDalasi(c.price),
           image: resolveMediaUrl(c.thumbnail || c.imageUrl, meta.image),
           gradient: meta.gradient,
-          viewLink: `/course/${c._id}`,
-          enrollLink: c.isFree || Number(c.price) === 0 ? `/course/${c._id}` : `/payment/${c._id}`,
+          viewLink: `/courses/${c._id}`,
+          enrollLink: `/courses/${c._id}`,
         };
       });
     }
@@ -402,7 +402,13 @@ export default function Home() {
                       <img
                         key={`hero-slide-${idx}-${slide.imageUrl}`}
                         src={slide.imageUrl}
-                        alt={slide.title || `ESNEX Learning slide ${idx + 1}`}
+                        alt={
+                          slide.title ||
+                          `ESNEX Learning online courses and WASSCE preparation in The Gambia`
+                        }
+                        loading={idx === 0 ? "eager" : "lazy"}
+                        decoding="async"
+                        fetchPriority={idx === 0 ? "high" : "low"}
                         className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ease-in-out ${
                           isActive ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none"
                         }`}
@@ -537,7 +543,9 @@ export default function Home() {
                   <div className={`relative h-40 bg-gradient-to-br ${course.gradient} overflow-hidden`}>
                     <img
                       src={course.image}
-                      alt={course.title}
+                      alt={`${course.title} online course on ESNEX Learning`}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover opacity-90"
                     />
                   </div>
@@ -747,7 +755,9 @@ export default function Home() {
                       {hasCustomAvatar ? (
                         <img
                           src={resolveMediaUrl(item.photoUrl, HERO_DEFAULT_IMAGE)}
-                          alt={item.name}
+                          alt={`${item.name}, ESNEX Learning student`}
+                          loading="lazy"
+                          decoding="async"
                           className="w-10 h-10 rounded-full object-cover"
                         />
                       ) : (

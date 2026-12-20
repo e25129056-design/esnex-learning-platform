@@ -48,17 +48,17 @@ router.get("/admin/reconciliation", protect, adminOnly, getPaymentReconciliation
 router.get("/admin/list", protect, adminOnly, getAdminPayments);
 
 /**
+ * GET /api/payments/admin/export
+ * Export payment records
+ */
+router.get("/admin/export", protect, adminOnly, exportPayments);
+
+/**
  * GET /api/payments/admin/:paymentId
  * Get admin payment details for a single payment
  */
 router.get("/admin/:paymentId", protect, adminOnly, getPaymentDetails);
 router.get("/admin/:paymentId/details", protect, adminOnly, getPaymentDetails);
-
-/**
- * GET /api/payments/admin/export
- * Export payment records
- */
-router.get("/admin/export", protect, adminOnly, exportPayments);
 
 /**
  * GET /api/payments/status/:enrollmentId

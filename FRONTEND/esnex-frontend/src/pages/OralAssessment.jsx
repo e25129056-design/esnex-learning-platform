@@ -5,15 +5,39 @@ import ExamSecurityOverlay from "../components/ExamSecurityOverlay";
 import useExamLockdown from "../hooks/useExamLockdown";
 import { useAuth } from "../context/AuthContext";
 import API from "../api/axios";
-import { Clock, Save, Send, Lock, GraduationCap } from "lucide-react";
+import { resolveMediaUrl } from "../utils/subjectAssets";
+import { Clock, Save, Send, Lock, GraduationCap, AlertCircle } from "lucide-react";
 
-const TOTAL_QUESTIONS = 60;
+const DEFAULT_TOTAL_QUESTIONS = 60;
 const DURATION_SECONDS = 40 * 60;
 
 function formatTimeLeft(sec) {
-  const m = Math.floor(sec / 60).toString().padStart(2, "0");
-  const s = Math.floor(sec % 60).toString().padStart(2, "0");
+  const safe = Math.max(0, Number(sec) || 0);
+  const m = Math.floor(safe / 60).toString().padStart(2, "0");
+  const s = Math.floor(safe % 60).toString().padStart(2, "0");
   return `${m}:${s}`;
+}
+
+function getOptionValue(opt) {
+  if (opt && typeof opt === "object") {
+    return opt.id ?? opt.value ?? opt.label ?? opt.text ?? "";
+  }
+  return opt;
+}
+
+function getOptionLabel(opt) {
+  if (opt && typeof opt === "object") {
+    const key = opt.id || opt.label || "";
+    const text = opt.text || opt.value || "";
+    if (key && text && String(key).toLowerCase() !== String(text).toLowerCase()) {
+      return `${String(key).toUpperCase()}. ${text}`;
+    }
+    return text || String(key);
+  }
+  if (typeof opt === "string" && opt.length <= 2) {
+    return `${opt}. Option ${opt}`;
+  }
+  return String(opt);
 }
 
 export default function OralAssessment() {
@@ -25,12 +49,15 @@ export default function OralAssessment() {
   const oralType = location?.state?.oralType || "wassce";
 
   const [questions, setQuestions] = useState([]);
+  const [fullAudio, setFullAudio] = useState(location?.state?.fullAudio || null);
   const [current, setCurrent] = useState(0);
   const [answers, setAnswers] = useState({});
   const [attemptId, setAttemptId] = useState(null);
   const [timeLeft, setTimeLeft] = useState(DURATION_SECONDS);
   const [saveStatus, setSaveStatus] = useState("Ready");
   const [submitted, setSubmitted] = useState(false);
+  const [loading, setLoading] = useState(true);
+  const [accessError, setAccessError] = useState("");
 
   const answersRef = useRef({});
   const timeLeftRef = useRef(DURATION_SECONDS);
@@ -45,54 +72,118 @@ export default function OralAssessment() {
   }, [timeLeft]);
 
   useEffect(() => {
-    const qPath =
-      oralType === "private"
-        ? `/questions/english/oral/private/questions.json`
-        : `/questions/english/oral/wassce/questions.json`;
+    let active = true;
 
-    API.get(qPath)
-      .then((r) => setQuestions(r.data || []))
-      .catch(() =>
-        setQuestions(
-          Array.from({ length: TOTAL_QUESTIONS }, (_, i) => ({
-            id: i + 1,
-            text: `Question ${i + 1}`,
-          }))
-        )
-      );
-
-    const providedAttempt = location?.state?.attemptId;
-    if (providedAttempt) {
-      setAttemptId(providedAttempt);
-      if (typeof location.state.timeLeft === "number") {
-        setTimeLeft(location.state.timeLeft);
+    const restoreAttemptAnswers = (savedAnswers) => {
+      if (!Array.isArray(savedAnswers) || !savedAnswers.length) return;
+      const mapped = {};
+      savedAnswers.forEach((a) => {
+        if (typeof a?.questionIndex === "number" && a?.studentAnswer !== undefined) {
+          mapped[a.questionIndex] = a.studentAnswer;
+        }
+      });
+      if (Object.keys(mapped).length) {
+        setAnswers(mapped);
+        answersRef.current = mapped;
       }
-      return;
-    }
+    };
 
-    const startAttempt = async () => {
+    const handleAuthError = (err) => {
+      const status = err?.response?.status;
+      if (status === 401) {
+        navigate("/login", {
+          replace: true,
+          state: { from: `/assessment/${assessmentId}/oral` },
+        });
+        return;
+      }
+      if (status === 402) {
+        navigate(`/assessment-payment/${assessmentId}`, { replace: true });
+        return;
+      }
+      setAccessError(
+        err?.response?.data?.message ||
+          "You are not authorized to access this oral assessment right now."
+      );
+    };
+
+    const init = async () => {
+      setLoading(true);
+      setAccessError("");
+
+      const providedAttempt = location?.state?.attemptId;
+      if (providedAttempt) {
+        try {
+          const res = await API.get(`/assessments/${providedAttempt}/resume`);
+          if (!active) return;
+          const attempt = res.data?.attempt || {};
+          if (attempt.status && attempt.status !== "in-progress") {
+            navigate(`/assessment/results/${providedAttempt}`, { replace: true });
+            return;
+          }
+          setAttemptId(attempt._id || providedAttempt);
+          if (typeof attempt.timeLeft === "number") {
+            setTimeLeft(attempt.timeLeft);
+          } else if (typeof location?.state?.timeLeft === "number") {
+            setTimeLeft(location.state.timeLeft);
+          }
+          if (attempt.fullAudio) {
+            setFullAudio(attempt.fullAudio);
+          }
+          const serverQuestions = Array.isArray(attempt.questions)
+            ? attempt.questions
+            : [];
+          const fallbackStateQuestions = Array.isArray(location?.state?.questions)
+            ? location.state.questions
+            : [];
+          setQuestions(serverQuestions.length ? serverQuestions : fallbackStateQuestions);
+          restoreAttemptAnswers(attempt.answers);
+        } catch (err) {
+          if (!active) return;
+          handleAuthError(err);
+        } finally {
+          if (active) setLoading(false);
+        }
+        return;
+      }
+
       try {
         const res = await API.post(`/assessments/${assessmentId}/oral/start`, {
           oralType,
         });
-        setAttemptId(res.data.attemptId || res.data.id || `local-${Date.now()}`);
-        if (typeof res.data.timeLeft === "number") {
-          setTimeLeft(res.data.timeLeft);
+        if (!active) return;
+        const data = res.data || {};
+        if (!data.attemptId) {
+          setAccessError("Unable to initialize an authorized oral exam attempt.");
+          return;
         }
-      } catch {
-        setAttemptId(`local-${Date.now()}`);
+        setAttemptId(data.attemptId);
+        if (typeof data.timeLeft === "number") {
+          setTimeLeft(data.timeLeft);
+        }
+        if (data.fullAudio) {
+          setFullAudio(data.fullAudio);
+        }
+        setQuestions(Array.isArray(data.questions) ? data.questions : []);
+      } catch (err) {
+        if (!active) return;
+        handleAuthError(err);
+      } finally {
+        if (active) setLoading(false);
       }
     };
-    startAttempt();
-  }, [assessmentId, location, oralType]);
+
+    init();
+    return () => {
+      active = false;
+    };
+  }, [assessmentId, location, navigate, oralType]);
+
+  const totalQuestions = questions.length > 0 ? questions.length : DEFAULT_TOTAL_QUESTIONS;
 
   const handleSubmit = useCallback(async (opts = {}) => {
+    if (!attemptId) return;
     setSaveStatus("Submitting...");
-    if (!attemptId) {
-      setSaveStatus("Submitted (local)");
-      setSubmitted(true);
-      return;
-    }
     try {
       await API.post(`/assessments/${attemptId}/submit`, {
         answers: answersRef.current,
@@ -110,7 +201,7 @@ export default function OralAssessment() {
   const handleAutoSubmitted = useCallback(() => {
     setSaveStatus("Auto-submitted");
     setSubmitted(true);
-    if (attemptId && !String(attemptId).startsWith("local-")) {
+    if (attemptId) {
       navigate(`/assessment/results/${attemptId}`);
     } else {
       navigate("/dashboard");
@@ -118,7 +209,7 @@ export default function OralAssessment() {
   }, [attemptId, navigate]);
 
   const lockdown = useExamLockdown({
-    active: Boolean(attemptId && !submitted),
+    active: Boolean(attemptId && !submitted && !accessError),
     attemptId,
     answersRef,
     timeLeftRef,
@@ -128,6 +219,7 @@ export default function OralAssessment() {
   });
 
   useEffect(() => {
+    if (!attemptId || submitted || accessError) return undefined;
     timerRef.current = setInterval(() => {
       setTimeLeft((t) => {
         if (t <= 1) {
@@ -140,35 +232,32 @@ export default function OralAssessment() {
     }, 1000);
 
     return () => clearInterval(timerRef.current);
-  }, [handleSubmit]);
+  }, [attemptId, submitted, accessError, handleSubmit]);
 
   useEffect(() => {
+    if (!attemptId || submitted || accessError) return undefined;
     const iv = setInterval(() => {
-      if (!attemptId || String(attemptId).startsWith("local-")) return;
       API.patch(`/assessments/${attemptId}/timeleft`, {
         timeLeft: timeLeftRef.current,
       }).catch(() => {});
     }, 10000);
     return () => clearInterval(iv);
-  }, [attemptId]);
+  }, [attemptId, submitted, accessError]);
 
   const handleSelect = async (opt) => {
-    const q = questions[current] || { id: current + 1 };
-    const newAnswers = { ...answers, [current]: opt };
+    if (!attemptId) return;
+    const q = questions[current] || { questionId: current + 1 };
+    const value = getOptionValue(opt);
+    const newAnswers = { ...answers, [current]: value };
     setAnswers(newAnswers);
     answersRef.current = newAnswers;
     setSaveStatus("Saving...");
 
-    if (!attemptId) {
-      setSaveStatus("Saved locally");
-      return;
-    }
-
     try {
       await API.post(`/assessments/${attemptId}/answer`, {
         questionIndex: current,
-        questionId: q.id,
-        answer: opt,
+        questionId: q.questionId || q.id || current + 1,
+        answer: value,
       });
       setSaveStatus("Saved");
     } catch {
@@ -177,15 +266,66 @@ export default function OralAssessment() {
   };
 
   const goTo = (idx) =>
-    setCurrent(Math.max(0, Math.min(TOTAL_QUESTIONS - 1, idx)));
+    setCurrent(Math.max(0, Math.min(totalQuestions - 1, idx)));
+
+  if (loading) {
+    return (
+      <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex items-center justify-center p-6">
+        <div className="text-center space-y-3">
+          <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-[#082B59] mx-auto" />
+          <p className="text-sm font-semibold text-slate-600 dark:text-slate-300">
+            Loading your authorized oral assessment...
+          </p>
+        </div>
+      </div>
+    );
+  }
+
+  if (accessError || !attemptId) {
+    return (
+      <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex items-center justify-center p-6">
+        <div className="card max-w-md w-full p-8 text-center space-y-4">
+          <AlertCircle className="w-10 h-10 text-red-500 mx-auto" />
+          <h1 className="text-xl font-bold text-[#082B59] dark:text-white">
+            Assessment Access Required
+          </h1>
+          <p className="text-sm text-slate-600 dark:text-slate-400">
+            {accessError || "Please start this oral assessment through an authorized enrollment."}
+          </p>
+          <div className="flex flex-wrap justify-center gap-3 pt-2">
+            <button
+              type="button"
+              onClick={() => navigate(`/assessment/${assessmentId}/oral`)}
+              className="btn-outline px-5 py-2.5 text-sm"
+            >
+              Go Back
+            </button>
+            <button
+              type="button"
+              onClick={() => navigate("/assessments")}
+              className="btn-primary px-5 py-2.5 text-sm"
+            >
+              View Assessments
+            </button>
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   const answeredCount = Object.keys(answers).length;
-  const progress = Math.round((answeredCount / TOTAL_QUESTIONS) * 100);
+  const progress = totalQuestions ? Math.round((answeredCount / totalQuestions) * 100) : 0;
   const currentQuestion = questions[current] || {
     id: current + 1,
     text: `Question ${current + 1}`,
     options: ["A", "B", "C", "D"],
   };
+  const resolvedAudioSrc =
+    oralType === "private"
+      ? null
+      : fullAudio
+      ? resolveMediaUrl(fullAudio, "")
+      : "/audio/english/oral/wassce/audio.mp3";
 
   return (
     <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex flex-col">
@@ -220,29 +360,30 @@ export default function OralAssessment() {
           <div className="card p-6 space-y-5">
             <div className="flex items-center justify-between text-xs font-semibold text-slate-500 dark:text-slate-400">
               <span>
-                Question {current + 1} of {TOTAL_QUESTIONS}
+                Question {current + 1} of {totalQuestions}
               </span>
               <span className="uppercase">
                 Oral ({oralType === "private" ? "Private" : "WASSCE"})
               </span>
             </div>
 
-            {oralType !== "private" && (
+            {resolvedAudioSrc && (
               <div className="p-4 rounded-xl bg-[#F4F7FB] dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
                 <OralAudioPlayer
-                  audioSrc={`/audio/english/oral/wassce/audio.mp3`}
+                  audioSrc={resolvedAudioSrc}
                   autoPlay={true}
                 />
               </div>
             )}
 
             <h2 className="text-lg sm:text-xl font-bold text-[#082B59] dark:text-white">
-              {currentQuestion.text}
+              {currentQuestion.text || currentQuestion.prompt || `Question ${current + 1}`}
             </h2>
 
             <div className="space-y-3">
               {(currentQuestion.options || ["A", "B", "C", "D"]).map((opt, i) => {
-                const selected = answers[current] === opt;
+                const value = getOptionValue(opt);
+                const selected = answers[current] === value;
                 return (
                   <label
                     key={i}
@@ -260,9 +401,7 @@ export default function OralAssessment() {
                       className="accent-[#08B7B0]"
                     />
                     <span className="font-medium text-sm">
-                      {typeof opt === "string" && opt.length <= 2
-                        ? `${opt}. Option ${opt}`
-                        : opt}
+                      {getOptionLabel(opt)}
                     </span>
                   </label>
                 );
@@ -279,7 +418,7 @@ export default function OralAssessment() {
               </button>
               <button
                 onClick={() => goTo(current + 1)}
-                disabled={current >= TOTAL_QUESTIONS - 1}
+                disabled={current >= totalQuestions - 1}
                 className="btn-primary px-5 py-2 text-xs disabled:opacity-40"
               >
                 Next
@@ -308,7 +447,7 @@ export default function OralAssessment() {
               <div className="flex justify-between text-xs font-semibold tabular-nums">
                 <span className="text-slate-500 dark:text-slate-400">Answered</span>
                 <span className="text-[#082B59] dark:text-white">
-                  {answeredCount} / {TOTAL_QUESTIONS}
+                  {answeredCount} / {totalQuestions}
                 </span>
               </div>
               <div className="w-full h-2 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
@@ -324,7 +463,7 @@ export default function OralAssessment() {
                 Question Navigator
               </p>
               <div className="grid grid-cols-10 gap-1.5 tabular-nums">
-                {Array.from({ length: TOTAL_QUESTIONS }).map((_, idx) => {
+                {Array.from({ length: totalQuestions }).map((_, idx) => {
                   const isCur = idx === current;
                   const isAns = Boolean(answers[idx]);
                   return (
@@ -357,7 +496,7 @@ export default function OralAssessment() {
       </div>
 
       <ExamSecurityOverlay
-        active={Boolean(attemptId && !submitted)}
+        active={Boolean(attemptId && !submitted && !accessError)}
         studentLabel={studentLabel}
         attemptId={attemptId}
         shielded={lockdown.shielded}

@@ -246,31 +246,55 @@ const filterQuestions = (questions = [], filters = {}) => {
 const removeQuestionAnswers = (questions = []) => {
   const sanitize = (question) => {
     if (!question || typeof question !== "object") return question;
+    const plain =
+      typeof question.toObject === "function" ? question.toObject() : question;
     const {
-      correctAnswer,
-      answer,
-      sampleAnswer,
-      explanation,
-      solution,
-      rationale,
+      correctAnswer: _correctAnswer,
+      correct_answer: _correct_answer,
+      correctOption: _correctOption,
+      expectedAnswer: _expectedAnswer,
+      answer: _answer,
+      answerKey: _answerKey,
+      answer_key: _answer_key,
+      sampleAnswer: _sampleAnswer,
+      modelAnswer: _modelAnswer,
+      model_answer: _model_answer,
+      referenceAnswer: _referenceAnswer,
+      reference_answer: _reference_answer,
+      explanation: _explanation,
+      solution: _solution,
+      rationale: _rationale,
+      markingScheme: _markingScheme,
+      marking_scheme: _marking_scheme,
+      markingGuide: _markingGuide,
+      marking_guide: _marking_guide,
+      rubric: _rubric,
+      gradingCriteria: _gradingCriteria,
+      grading_criteria: _grading_criteria,
+      gradingRubric: _gradingRubric,
+      grading_rubric: _grading_rubric,
       ...safeFields
-    } = question;
+    } = plain;
 
-    if (Array.isArray(question.questions)) {
-      safeFields.questions = question.questions.map((subQuestion) => sanitize(subQuestion));
+    if (Array.isArray(plain.questions)) {
+      safeFields.questions = plain.questions.map((subQuestion) =>
+        sanitize(subQuestion),
+      );
     }
 
-    if (question.summary && Array.isArray(question.summary.questions)) {
+    if (plain.summary && Array.isArray(plain.summary.questions)) {
       safeFields.summary = {
-        ...question.summary,
-        questions: question.summary.questions.map((subQuestion) => sanitize(subQuestion)),
+        ...plain.summary,
+        questions: plain.summary.questions.map((subQuestion) =>
+          sanitize(subQuestion),
+        ),
       };
     }
 
     return safeFields;
   };
 
-  return questions.map((question) => sanitize(question));
+  return Array.isArray(questions) ? questions.map((question) => sanitize(question)) : [];
 };
 
 const loadQuestionsForSection = async (subject, partType, section = {}, questionCount, filters = {}, excludeIds = new Set()) => {

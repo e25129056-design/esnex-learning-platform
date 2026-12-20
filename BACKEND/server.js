@@ -409,9 +409,39 @@ app.get("/api/progress/:courseId", protect, getCourseProgress);
 
 app.use(express.static(frontendDistDir));
 
+const PRIVATE_SPA_PREFIXES = [
+  "/admin",
+  "/dashboard",
+  "/payment",
+  "/assessment-payment",
+  "/results",
+  "/messages",
+  "/progress",
+  "/quizzes",
+  "/quiz",
+  "/assessment",
+  "/assessment-exam",
+  "/student",
+  "/attempt",
+  "/login",
+  "/register",
+  "/forgot-password",
+  "/reset-password",
+  "/certificate",
+  "/verify-certificate",
+];
+
 app.get(
   /^(?!\/api(?:\/|$)|\/uploads(?:\/|$)|\/audio(?:\/|$)|\/questions(?:\/|$)|\/health$).*/,
   (req, res, next) => {
+    const reqPath = String(req.path || "/").toLowerCase().replace(/\/+$/, "") || "/";
+    if (
+      PRIVATE_SPA_PREFIXES.some(
+        (prefix) => reqPath === prefix || reqPath.startsWith(`${prefix}/`),
+      )
+    ) {
+      res.setHeader("X-Robots-Tag", "noindex, nofollow");
+    }
     if (hasFrontendBuild()) {
       return res.sendFile(frontendIndexHtml);
     }

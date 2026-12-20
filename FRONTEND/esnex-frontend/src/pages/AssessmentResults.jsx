@@ -135,9 +135,13 @@ export default function AssessmentResults() {
     if (
       lower.includes("free tier is not available") ||
       lower.includes("aistudio.google.com/billing") ||
+      lower.includes("gemini_api_key") ||
+      lower.includes("groq_api_key") ||
+      lower.includes("openai_api_key") ||
+      lower.includes("settings > secrets") ||
       (lower.includes("403") && lower.includes("gemini"))
     ) {
-      return "Gemini free tier is not available for the current Google project/key. Please add a free-tier GEMINI_API_KEY (or GROQ_API_KEY) in Settings > Secrets and click Retry AI Marking.";
+      return "Automated marking is temporarily unavailable. Your answers are saved safely — please try Retry AI Marking again shortly or contact support if the issue continues.";
     }
     return text;
   };

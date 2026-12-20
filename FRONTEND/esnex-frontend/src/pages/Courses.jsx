@@ -20,6 +20,8 @@ import {
   resolveMediaUrl,
   formatDalasi,
 } from "../utils/subjectAssets";
+import { applyPageSeo } from "../components/SeoManager";
+import { buildCatalogCategoryMeta } from "../utils/subjectSeo";
 
 export default function Courses() {
   const { user } = useContext(AuthContext);
@@ -48,6 +50,19 @@ export default function Courses() {
     setSelectedCategory(catParam);
     setCurrentPage(1);
   }, [searchParams]);
+
+  // Reflect active category in title/description while keeping /courses canonical.
+  useEffect(() => {
+    const meta = buildCatalogCategoryMeta(
+      selectedCategory !== "all" ? selectedCategory : ""
+    );
+    applyPageSeo({
+      title: meta.title,
+      description: meta.description,
+      canonicalPath: "/courses",
+      noindex: false,
+    });
+  }, [selectedCategory]);
 
   useEffect(() => {
     let active = true;
@@ -188,7 +203,8 @@ export default function Courses() {
             <div className="h-36 rounded-xl overflow-hidden border border-white/15 bg-white/10">
               <img
                 src={HERO_DEFAULT_IMAGE}
-                alt="ESNEX Courses"
+                alt="Students studying online courses and preparing for WASSCE with ESNEX Learning in The Gambia"
+                decoding="async"
                 className="w-full h-full object-cover opacity-90"
               />
             </div>
@@ -397,12 +413,14 @@ export default function Courses() {
                         className="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow overflow-hidden flex flex-col"
                       >
                         <Link
-                          to={`/course/${course._id}`}
+                          to={`/courses/${course._id}`}
                           className={`block relative h-40 bg-gradient-to-br ${meta.gradient} overflow-hidden`}
                         >
                           <img
                             src={imageSrc}
-                            alt={course.title}
+                            alt={`${course.title} online course on ESNEX Learning`}
+                            loading="lazy"
+                            decoding="async"
                             className="w-full h-full object-cover opacity-90 hover:scale-105 transition-transform duration-300"
                           />
                         </Link>
@@ -415,7 +433,7 @@ export default function Courses() {
                               </span>
                               <span>{course.level || "All Levels"}</span>
                             </div>
-                            <Link to={`/course/${course._id}`}>
+                            <Link to={`/courses/${course._id}`}>
                               <h3 className="text-lg font-bold text-[#082B59] dark:text-white leading-snug line-clamp-2 hover:text-[#08B7B0] transition-colors">
                                 {course.title}
                               </h3>
@@ -442,7 +460,7 @@ export default function Courses() {
                               </span>
                               <div className="flex items-center gap-2">
                                 <Link
-                                  to={`/course/${course._id}`}
+                                  to={`/courses/${course._id}`}
                                   className="btn-outline py-2 px-3 text-xs"
                                 >
                                   View Course

@@ -182,7 +182,7 @@ const HeroCarousel = ({ compact = false, slides: propsSlides = [], initialSlide 
                   playsInline
                 />
               ) : (
-                <img key={mediaSrc} className="hero-main-img" style={{ width: '100%', height: '100%', objectFit: 'cover' }} src={mediaSrc} alt="hero" />
+                <img key={mediaSrc} className="hero-main-img" style={{ width: '100%', height: '100%', objectFit: 'cover' }} src={mediaSrc} alt={slide.title || "ESNEX Learning online courses in The Gambia"} decoding="async" />
               )}
               <button className="carousel-arrow carousel-arrow-prev" onClick={prevSlide} aria-label="Previous slide" style={{ position: 'absolute', left: 12, top: '50%', transform: 'translateY(-50%)' }}>&#10094;</button>
               <button className="carousel-arrow carousel-arrow-next" onClick={nextSlide} aria-label="Next slide" style={{ position: 'absolute', right: 12, top: '50%', transform: 'translateY(-50%)' }}>&#10095;</button>
@@ -233,7 +233,7 @@ const HeroCarousel = ({ compact = false, slides: propsSlides = [], initialSlide 
               playsInline
             />
           ) : (
-            <img key={mediaSrc} className="hero-main-img compact-preview-img" src={mediaSrc} alt="hero preview" />
+            <img key={mediaSrc} className="hero-main-img compact-preview-img" src={mediaSrc} alt={slide.title || "ESNEX Learning homepage slide preview"} decoding="async" />
           )}
           <div className="compact-preview-overlay" />
           <div className="compact-preview-badge">Homepage preview</div>
@@ -285,7 +285,7 @@ const HeroCarousel = ({ compact = false, slides: propsSlides = [], initialSlide 
               playsInline
             />
           ) : (
-            <img key={mediaSrc} className="hero-main-img" src={mediaSrc} alt="hero" />
+            <img key={mediaSrc} className="hero-main-img" src={mediaSrc} alt={slide.title || "ESNEX Learning WASSCE preparation in The Gambia"} decoding="async" />
           )}
           <div className="hero-badge" style={{ position: 'absolute', left: '1rem', bottom: '1rem', background: 'rgba(10,20,40,0.9)', color: '#fff', padding: '0.6rem 0.9rem', borderRadius: '999px', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
             <span style={{ width: '2rem', height: '2rem', borderRadius: '50%', background: 'rgba(255,255,255,0.12)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>🎓</span>

@@ -27,7 +27,9 @@ Disallow: /login
 Disallow: /register
 Disallow: /forgot-password
 Disallow: /reset-password
+Disallow: /certificate
 Disallow: /certificate/
+Disallow: /verify-certificate
 Disallow: /verify-certificate/
 Disallow: /api/
 Disallow: /questions/

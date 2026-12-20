@@ -3,6 +3,7 @@
 const express = require("express");
 const { rateLimit } = require("express-rate-limit");
 const controller = require("../controllers/wassceQuestionController");
+const { protect, adminOnly } = require("../middleware/authMiddleware");
 
 const router = express.Router();
 const questionRateLimit = rateLimit({
@@ -13,7 +14,7 @@ const questionRateLimit = rateLimit({
   message: { message: "Too many question requests. Please try again shortly." },
 });
 
-router.use(questionRateLimit);
+router.use(questionRateLimit, protect, adminOnly);
 router.get("/years", controller.listYears);
 router.get("/objectives", (req, res) => {
   req.params.type = "objective";

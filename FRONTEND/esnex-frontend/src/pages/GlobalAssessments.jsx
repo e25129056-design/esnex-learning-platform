@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import {
   Search,
   BookOpen,
@@ -88,10 +88,13 @@ export default function GlobalAssessments() {
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div>
               <h1 className="text-2xl sm:text-3xl font-extrabold text-[#082B59] dark:text-white">
-                Assessments
+                WASSCE &amp; Practice Assessments
               </h1>
               <p className="text-sm text-slate-600 dark:text-slate-400 mt-1">
-                Timed CBT objectives, theory essays, practicals, and WASSCE Oral English exams.
+                Timed CBT objectives, theory essays, practicals, and Oral English prep for school, private, and resit candidates in The Gambia.{" "}
+                <Link to="/courses" className="font-semibold text-[#08B7B0] hover:underline">
+                  Explore online courses
+                </Link>
               </p>
             </div>
 

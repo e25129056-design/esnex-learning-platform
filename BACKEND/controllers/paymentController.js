@@ -1789,16 +1789,20 @@ exports.handleWaveWebhook = async (req, res) => {
   try {
     const { data } = req.body;
 
+    const rawBody = Buffer.isBuffer(req.rawBody) ? req.rawBody : null;
     const signature = req.headers["x-wave-signature"];
     if (!WAVE_WEBHOOK_SECRET) {
       console.warn("Rejecting Wave webhook: WAVE_WEBHOOK_SECRET is not configured");
       return res.status(503).json({ success: false, message: "Wave webhook verification is not configured" });
     }
-    if (!signature) {
+    if (!rawBody || rawBody.length === 0) {
+      return res.status(400).json({ success: false, message: "Raw webhook body is required for signature verification" });
+    }
+    if (!signature || typeof signature !== "string") {
       console.warn("Missing webhook signature while WAVE_WEBHOOK_SECRET is configured");
       return res.status(401).json({ success: false, message: "Missing signature" });
     }
-    if (!verifyWaveSignature(req.body, signature)) {
+    if (!verifyWaveSignature(rawBody, signature)) {
       console.warn("Invalid webhook signature");
       return res.status(401).json({ success: false, message: "Invalid signature" });
     }
@@ -2624,14 +2628,29 @@ const verifyModemPayPaymentRecord = async (payment, { transactionId, gatewayRefe
 /**
  * Helper: Verify Wave Webhook Signature
  */
-function verifyWaveSignature(payload, signature) {
+function verifyWaveSignature(rawBody, signature) {
   try {
-    const hash = crypto
+    if (!WAVE_WEBHOOK_SECRET || !Buffer.isBuffer(rawBody) || !rawBody.length) {
+      return false;
+    }
+    if (typeof signature !== "string") {
+      return false;
+    }
+    const providedHex = signature.trim().toLowerCase();
+    if (!/^[a-f0-9]{64}$/.test(providedHex)) {
+      return false;
+    }
+    const expectedHex = crypto
       .createHmac("sha256", WAVE_WEBHOOK_SECRET)
-      .update(JSON.stringify(payload))
+      .update(rawBody)
       .digest("hex");
 
-    return hash === signature;
+    const providedBuf = Buffer.from(providedHex, "hex");
+    const expectedBuf = Buffer.from(expectedHex, "hex");
+    if (providedBuf.length !== expectedBuf.length) {
+      return false;
+    }
+    return crypto.timingSafeEqual(providedBuf, expectedBuf);
   } catch (error) {
     console.error("Signature verification error:", error);
     return false;

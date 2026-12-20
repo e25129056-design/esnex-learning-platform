@@ -1,16 +1,16 @@
 import heroImg from "../assets/hero.png";
-import englishImg from "../assets/images/english.png";
-import mathsImg from "../assets/images/maths.png";
-import scienceImg from "../assets/images/science.png";
-import physicsImg from "../assets/images/physics.png";
-import chemistryImg from "../assets/images/chemistry.png";
-import agricImg from "../assets/images/agric.png";
-import bmImg from "../assets/images/bm.png";
-import civicImg from "../assets/images/civic.png";
-import costAccountingImg from "../assets/images/cost accounting.png";
-import financialImg from "../assets/images/financial.png";
-import governmentImg from "../assets/images/government.png";
-import historyImg from "../assets/images/history.png";
+import englishImg from "../assets/images/english.webp";
+import mathsImg from "../assets/images/maths.webp";
+import scienceImg from "../assets/images/science.webp";
+import physicsImg from "../assets/images/physics.webp";
+import chemistryImg from "../assets/images/chemistry.webp";
+import agricImg from "../assets/images/agric.webp";
+import bmImg from "../assets/images/bm.webp";
+import civicImg from "../assets/images/civic.webp";
+import costAccountingImg from "../assets/images/cost-accounting.webp";
+import financialImg from "../assets/images/financial.webp";
+import governmentImg from "../assets/images/government.webp";
+import historyImg from "../assets/images/history.webp";
 import { resolveApiBase } from "../api/apiBase";
 
 export const HERO_DEFAULT_IMAGE = heroImg;
