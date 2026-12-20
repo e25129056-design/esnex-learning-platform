@@ -1,0 +1,36 @@
+User-agent: *
+Allow: /
+Allow: /courses
+Allow: /course/
+Allow: /assessments
+Allow: /about
+Allow: /contact
+
+Disallow: /admin
+Disallow: /admin/
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /payment
+Disallow: /payment/
+Disallow: /assessment-payment
+Disallow: /assessment-payment/
+Disallow: /results
+Disallow: /messages
+Disallow: /progress
+Disallow: /quizzes
+Disallow: /quiz/
+Disallow: /assessment/
+Disallow: /assessment-exam/
+Disallow: /student/
+Disallow: /attempt/
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /certificate/
+Disallow: /verify-certificate/
+Disallow: /api/
+Disallow: /questions/
+Disallow: /audio/
+
+Sitemap: https://esnexlearning.netlify.app/sitemap.xml

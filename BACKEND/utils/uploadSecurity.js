@@ -386,12 +386,34 @@ function createSecureUploadMiddleware({
   };
 }
 
+const PROTECTED_COURSE_VIDEO_EXTENSIONS = new Set([
+  ".mp4",
+  ".webm",
+  ".mov",
+  ".m4v",
+  ".m3u8",
+  ".ts",
+  ".m4s",
+  ".key",
+  ".enc",
+]);
+
 function uploadsStaticSecurityMiddleware(req, res, next) {
   const cleanPath = String(req.path || "").split("?")[0];
   const ext = path.extname(cleanPath).toLowerCase();
 
   if (BLOCKED_EXTENSIONS.has(ext)) {
     return res.status(403).json({ message: "File type is not permitted." });
+  }
+
+  // Never serve course lecture videos or packaged segments as permanent public URLs.
+  if (
+    /^\/resources\//i.test(cleanPath) &&
+    PROTECTED_COURSE_VIDEO_EXTENSIONS.has(ext)
+  ) {
+    return res.status(403).json({
+      message: "Direct video access is disabled. Use authorized ESNEX course playback.",
+    });
   }
 
   res.setHeader("X-Content-Type-Options", "nosniff");

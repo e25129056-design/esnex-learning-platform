@@ -1,6 +1,7 @@
 import { defineConfig, loadEnv } from "vite";
 import react from "@vitejs/plugin-react";
 import { visualizer } from "rollup-plugin-visualizer";
+import { VitePWA } from "vite-plugin-pwa";
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), "");
@@ -9,6 +10,101 @@ export default defineConfig(({ mode }) => {
   return {
     plugins: [
       react(),
+      VitePWA({
+        registerType: "autoUpdate",
+        includeAssets: [
+          "icon.svg",
+          "apple-touch-icon.png",
+          "pwa-192x192.png",
+          "pwa-512x512.png",
+          "pwa-maskable-512x512.png",
+        ],
+        manifest: {
+          id: "/",
+          name: "ESNEX Learning",
+          short_name: "ESNEX",
+          description:
+            "Prepare for WASSCE with online courses, realistic assessments, and protected offline lecture viewing.",
+          theme_color: "#082B59",
+          background_color: "#071326",
+          display: "standalone",
+          start_url: "/",
+          scope: "/",
+          icons: [
+            {
+              src: "/pwa-192x192.png",
+              sizes: "192x192",
+              type: "image/png",
+              purpose: "any",
+            },
+            {
+              src: "/pwa-512x512.png",
+              sizes: "512x512",
+              type: "image/png",
+              purpose: "any",
+            },
+            {
+              src: "/pwa-maskable-512x512.png",
+              sizes: "512x512",
+              type: "image/png",
+              purpose: "maskable",
+            },
+          ],
+        },
+        workbox: {
+          // App-shell assets only; exclude heavy hero/subject media, videos, and API responses.
+          globPatterns: ["**/*.{js,css,html,woff,woff2}"],
+          globIgnores: ["**/stats.html", "**/questions/**", "**/audio/**"],
+          navigateFallback: "/index.html",
+          navigateFallbackDenylist: [
+            /^\/api\//,
+            /^\/uploads\//,
+            /^\/questions\//,
+            /^\/audio\//,
+            /^\/health$/,
+            /^\/payment/,
+            /^\/assessment-payment/,
+            /^\/sitemap\.xml$/,
+            /^\/robots\.txt$/,
+          ],
+          runtimeCaching: [
+            {
+              urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,
+              handler: "CacheFirst",
+              options: {
+                cacheName: "google-fonts-cache",
+                expiration: {
+                  maxEntries: 10,
+                  maxAgeSeconds: 60 * 60 * 24 * 365,
+                },
+                cacheableResponse: {
+                  statuses: [0, 200],
+                },
+              },
+            },
+            {
+              urlPattern: /^https:\/\/fonts\.gstatic\.com\/.*/i,
+              handler: "CacheFirst",
+              options: {
+                cacheName: "gstatic-fonts-cache",
+                expiration: {
+                  maxEntries: 10,
+                  maxAgeSeconds: 60 * 60 * 24 * 365,
+                },
+                cacheableResponse: {
+                  statuses: [0, 200],
+                },
+              },
+            },
+          ],
+          // Never intercept/cache API requests, auth endpoints, payments, or hosted videos.
+          maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
+        },
+        devOptions: {
+          enabled: false,
+          type: "module",
+        },
+      }),
       analyze &&
         visualizer({
           filename: "dist/stats.html",

@@ -20,12 +20,29 @@ import {
   Download,
   Printer,
   ExternalLink,
+  Trash2,
+  WifiOff,
+  HardDrive,
+  ShieldCheck,
 } from "lucide-react";
 import API from "../api/axios";
+import { resolveApiBase } from "../api/apiBase";
 import { AuthContext } from "../context/AuthContext";
 import { isLoggedIn } from "../utils/auth";
 import Footer from "../components/Footer";
 import { getSubjectMeta, resolveMediaUrl, formatDalasi } from "../utils/subjectAssets";
+import { applyPageSeo } from "../components/SeoManager";
+import OfflineWatermark from "../components/OfflineWatermark";
+import { useOnlineStatus } from "../hooks/useOnlineStatus";
+import {
+  attachOfflinePlaybackToVideo,
+  deleteOfflineLecture,
+  formatBytes,
+  formatRemainingDays,
+  listOfflineLecturesForCourse,
+  saveLectureOffline,
+  syncAndRenewOfflineLicenses,
+} from "../utils/offlineLectureStore";
 
 const isYouTubeUrl = (url) => {
   if (!url) return false;
@@ -179,8 +196,15 @@ export default function CourseDetail() {
   const [selectedLesson, setSelectedLesson] = useState(0);
   const [expandedSections, setExpandedSections] = useState({ 0: true });
   const [activeLessonTab, setActiveLessonTab] = useState("overview");
+  const [offlineMap, setOfflineMap] = useState({});
+  const [savingLessonId, setSavingLessonId] = useState("");
+  const [saveProgress, setSaveProgress] = useState({ percent: 0, label: "" });
+  const [offlinePlaybackError, setOfflinePlaybackError] = useState("");
+  const [isPlayingOffline, setIsPlayingOffline] = useState(false);
 
+  const isOnline = useOnlineStatus();
   const videoRef = useRef(null);
+  const offlineCleanupRef = useRef(null);
 
   const courseSections = useMemo(() => {
     if (course?.sections?.length > 0) return course.sections;
@@ -223,9 +247,35 @@ export default function CourseDetail() {
         try {
           const publicRes = await API.get(`/courses/${id}`);
           setCourse(publicRes.data);
+          return;
         } catch {
-          toast.error("Unable to load course details.");
+          // Fall through to offline fallback below
         }
+      }
+
+      // Offline fallback: reconstruct playable shell from locally saved encrypted lectures.
+      const savedList = await listOfflineLecturesForCourse(id);
+      if (savedList.length > 0) {
+        setCourse({
+          _id: id,
+          title: savedList[0].courseTitle || "Saved Offline Course",
+          description: "Viewing saved offline lectures. Reconnect to load full course details and notes.",
+          sections: [
+            {
+              title: "Saved Offline Lectures",
+              lessons: savedList.map((pkg) => ({
+                _id: pkg.lessonId,
+                title: pkg.lessonTitle,
+                duration: pkg.duration || "Saved",
+                mediaType: "video",
+                sourceType: "MP4",
+                hostedVideo: true,
+                offlineSupported: true,
+              })),
+            },
+          ],
+        });
+        toast("Offline mode: showing your saved lectures.");
       } else {
         toast.error("Unable to load course details.");
       }
@@ -292,32 +342,193 @@ export default function CourseDetail() {
     }
   }, [id, selectedSection, selectedLesson, course]);
 
+  // Keep course detail SEO metadata aligned with the loaded course.
+  useEffect(() => {
+    if (!course) return;
+    const rawDesc = String(course.shortDescription || course.description || "").replace(/\s+/g, " ").trim();
+    const safeDesc = rawDesc
+      ? rawDesc.slice(0, 157) + (rawDesc.length > 157 ? "..." : "")
+      : "Explore course curriculum, WASSCE preparation lessons, and practice quizzes on ESNEX Learning.";
+    const ogImg =
+      typeof course.thumbnail === "string" && /^https:\/\//i.test(course.thumbnail)
+        ? course.thumbnail
+        : undefined;
+    applyPageSeo({
+      title: `${course.title || "Course"} | ESNEX Learning`,
+      description: safeDesc,
+      canonicalPath: `/courses/${course._id || id}`,
+      noindex: false,
+      ...(ogImg ? { ogImage: ogImg } : {}),
+    });
+  }, [course, id]);
+
   const isExpired =
     progressData.accessStatus === "expired" ||
     (progressData.validUntil && new Date(progressData.validUntil) < new Date());
   const hasFullAccess = progressData.enrolled && progressData.accessType === "full" && !isExpired;
   const isCourseFree = course?.isFree || !course?.price || Number(course.price) === 0;
-  const isFreeSection = selectedSection === 0;
 
   const stored = JSON.parse(localStorage.getItem("user") || "{}");
   const userRole = user?.roleString || user?.role || stored?.roleString || stored?.role;
   const isStaff = ["admin", "super-admin", "lecturer"].includes(userRole);
 
+  const currentVideo = selectedVideo;
+  const currentLessonId = String(
+    currentVideo?._id || currentVideo?.id || `${selectedSection}:${selectedLesson}`
+  );
+  const currentOfflinePkg = offlineMap[currentLessonId] || null;
+  const savedOfflineList = useMemo(() => Object.values(offlineMap), [offlineMap]);
+
+  // Strict freePreview gating (matches backend redactCourseForPublic — no automatic Section 0 bypass).
   const canWatchCurrent =
     hasFullAccess ||
-    isFreeSection ||
     isCourseFree ||
     Boolean(currentVideo?.freePreview) ||
+    Boolean(currentOfflinePkg) ||
     isStaff;
 
-  const currentVideo = selectedVideo;
   const currentSection = courseSections[selectedSection];
   const sectionHasQuiz = currentSection?.quizzes?.some((q) => q.isActive);
   const sectionHasLessons =
     currentSection?.lessons?.length > 0 || currentSection?.videos?.length > 0;
 
   const youtubeUrl = getYouTubeEmbedUrl(currentVideo?.videoUrl || currentVideo?.url);
-  const nativeUrl = getStreamableVideoUrl(currentVideo?.videoUrl || currentVideo?.url);
+  const signedStreamPath = currentVideo?.playbackUrl || "";
+  const apiBaseOrigin = resolveApiBase(
+    String(import.meta.env.VITE_API_URL || "").trim(),
+    import.meta.env.PROD
+  ).replace(/\/api\/?$/, "");
+  const resolvedSignedStreamUrl = signedStreamPath
+    ? signedStreamPath.startsWith("http")
+      ? signedStreamPath
+      : `${apiBaseOrigin}${signedStreamPath}`
+    : "";
+  const nativeUrl =
+    resolvedSignedStreamUrl || getStreamableVideoUrl(currentVideo?.videoUrl || currentVideo?.url);
+
+  const isLessonOfflineEligible = Boolean(
+    currentVideo?.offlineSupported &&
+      !youtubeUrl &&
+      (hasFullAccess || isCourseFree || isStaff)
+  );
+  const offlineWatermarkLabel = useMemo(() => {
+    const rawId = String(user?._id || user?.id || stored?._id || stored?.id || "");
+    const shortTag = rawId ? rawId.slice(-6).toUpperCase() : "STUDENT";
+    const namePart = String(user?.name || stored?.name || "ESNEX Learner").split(" ")[0];
+    return `${namePart} • ID-${shortTag}`;
+  }, [user, stored]);
+
+  const refreshOfflinePackages = async () => {
+    const list = await listOfflineLecturesForCourse(id);
+    const map = {};
+    list.forEach((pkg) => {
+      map[String(pkg.lessonId)] = pkg;
+    });
+    setOfflineMap(map);
+  };
+
+  useEffect(() => {
+    refreshOfflinePackages();
+    if (isOnline && isLoggedIn()) {
+      syncAndRenewOfflineLicenses()
+        .then((res) => {
+          if (res.removed?.length > 0) {
+            toast.error("Some offline lectures were removed because course access changed.");
+          }
+          refreshOfflinePackages();
+        })
+        .catch(() => {});
+    }
+  }, [id, isOnline]);
+
+  // Attach encrypted offline playback when offline (or when no online stream URL is available).
+  useEffect(() => {
+    let active = true;
+    const cleanupPrevious = () => {
+      if (offlineCleanupRef.current) {
+        offlineCleanupRef.current();
+        offlineCleanupRef.current = null;
+      }
+      setIsPlayingOffline(false);
+    };
+
+    cleanupPrevious();
+    setOfflinePlaybackError("");
+
+    const shouldPlayOffline =
+      Boolean(currentOfflinePkg) &&
+      (!isOnline || !nativeUrl);
+
+    if (!shouldPlayOffline || !videoRef.current) {
+      return cleanupPrevious;
+    }
+
+    attachOfflinePlaybackToVideo({
+      videoEl: videoRef.current,
+      pkg: currentOfflinePkg,
+    })
+      .then((handle) => {
+        if (!active) {
+          handle?.cleanup?.();
+          return;
+        }
+        offlineCleanupRef.current = handle.cleanup;
+        setIsPlayingOffline(true);
+      })
+      .catch((err) => {
+        if (!active) return;
+        setOfflinePlaybackError(
+          err?.message || "Unable to play this offline lecture. Reconnect to renew access."
+        );
+      });
+
+    return () => {
+      active = false;
+      cleanupPrevious();
+    };
+  }, [currentOfflinePkg, isOnline, nativeUrl, currentLessonId]);
+
+  const handleSaveOffline = async () => {
+    if (!currentVideo || savingLessonId) return;
+    if (!isOnline) {
+      toast.error("Connect to the internet to save lectures offline.");
+      return;
+    }
+    setSavingLessonId(currentLessonId);
+    setSaveProgress({ percent: 1, label: "Starting..." });
+    try {
+      const pkg = await saveLectureOffline({
+        courseId: id,
+        courseTitle: course?.title || "",
+        lesson: currentVideo,
+        lessonId: currentLessonId,
+        onProgress: (p) => setSaveProgress(p),
+      });
+      setOfflineMap((prev) => ({ ...prev, [currentLessonId]: pkg }));
+      toast.success("Lecture saved securely for offline viewing (7-day license).");
+    } catch (err) {
+      toast.error(
+        err?.response?.data?.message || err?.message || "Unable to save lecture offline."
+      );
+    } finally {
+      setSavingLessonId("");
+      setSaveProgress({ percent: 0, label: "" });
+    }
+  };
+
+  const handleDeleteOffline = async (licenseId, lessonIdKey) => {
+    try {
+      await deleteOfflineLecture(licenseId, { notifyServer: true });
+      setOfflineMap((prev) => {
+        const next = { ...prev };
+        delete next[String(lessonIdKey)];
+        return next;
+      });
+      toast.success("Offline lecture deleted from this device.");
+    } catch {
+      toast.error("Unable to delete offline copy.");
+    }
+  };
 
   const currentNotesLinks = useMemo(() => {
     if (!currentVideo) return [];
@@ -746,13 +957,58 @@ export default function CourseDetail() {
                       Enroll to Unlock This Lesson
                     </h2>
                     <p className="text-sm text-slate-200 max-w-md mb-6">
-                      Module 1 previews are open. Enroll in {course.title} for full access to all video modules, lecture notes, section quizzes, and your certificate.
+                      Enroll in {course.title} for full access to all video modules, lecture notes, section quizzes, and your certificate. Lessons marked Free Preview remain open to sample.
                     </p>
                     <button type="button" onClick={handleEnroll} className="btn-teal px-6 py-3">
                       {isCourseFree
                         ? "Enroll Free"
                         : `Enroll Now — ${formatDalasi(course.price)}`}
                     </button>
+                  </div>
+                ) : !isOnline && !currentOfflinePkg ? (
+                  <div className="absolute inset-0 flex flex-col items-center justify-center bg-[#082B59] p-6 text-center text-white">
+                    <WifiOff className="w-11 h-11 text-[#F5B82E] mb-3" />
+                    <h2 className="text-xl font-bold mb-1.5 text-white">
+                      You&apos;re Offline
+                    </h2>
+                    <p className="text-sm text-slate-200 max-w-md">
+                      This lecture is not saved for offline viewing on this device. Connect to the internet to watch it online
+                      {youtubeUrl ? " (YouTube lessons are online-only)." : " or save it for offline playback."}
+                    </p>
+                    {savedOfflineList.length > 0 && (
+                      <p className="text-xs text-[#08B7B0] mt-3 font-semibold">
+                        You have {savedOfflineList.length} saved lecture(s) available in Course Content below.
+                      </p>
+                    )}
+                  </div>
+                ) : offlinePlaybackError ? (
+                  <div className="absolute inset-0 flex flex-col items-center justify-center bg-[#082B59] p-6 text-center text-white">
+                    <Lock className="w-10 h-10 text-[#F5B82E] mb-3" />
+                    <h2 className="text-lg font-bold mb-1.5 text-white">
+                      Offline Playback Locked
+                    </h2>
+                    <p className="text-sm text-slate-200 max-w-md">
+                      {offlinePlaybackError}
+                    </p>
+                  </div>
+                ) : currentOfflinePkg && (!isOnline || !nativeUrl) ? (
+                  <div className="relative w-full h-full bg-black">
+                    <video
+                      ref={videoRef}
+                      controls
+                      controlsList="nodownload"
+                      playsInline
+                      className="w-full h-full"
+                      onContextMenu={(e) => e.preventDefault()}
+                      onEnded={() => markLessonCompleted(true)}
+                    />
+                    <OfflineWatermark label={offlineWatermarkLabel} />
+                    {isPlayingOffline && (
+                      <div className="pointer-events-none absolute top-3 left-3 z-20 inline-flex items-center gap-1.5 rounded-md bg-[#082B59]/85 border border-[#08B7B0]/50 px-2 py-1 text-[10px] font-semibold text-white">
+                        <ShieldCheck className="w-3 h-3 text-[#08B7B0]" />
+                        Encrypted Offline · {formatRemainingDays(currentOfflinePkg.expiresAt, currentOfflinePkg.serverClockOffsetMs)}
+                      </div>
+                    )}
                   </div>
                 ) : currentVideo?.mediaType === "image" ? (
                   <img
@@ -772,13 +1028,19 @@ export default function CourseDetail() {
                     allowFullScreen
                   />
                 ) : nativeUrl ? (
-                  <video
-                    ref={videoRef}
-                    src={nativeUrl}
-                    controls
-                    className="w-full h-full"
-                    onEnded={() => markLessonCompleted(true)}
-                  />
+                  <div className="relative w-full h-full bg-black">
+                    <video
+                      ref={videoRef}
+                      src={nativeUrl}
+                      controls
+                      controlsList="nodownload"
+                      playsInline
+                      className="w-full h-full"
+                      onContextMenu={(e) => e.preventDefault()}
+                      onEnded={() => markLessonCompleted(true)}
+                    />
+                    <OfflineWatermark label={offlineWatermarkLabel} />
+                  </div>
                 ) : !sectionHasLessons && sectionHasQuiz ? (
                   <div className="absolute inset-0 flex flex-col items-center justify-center bg-[#082B59] text-white p-6 text-center">
                     <ClipboardCheck className="w-12 h-12 text-[#08B7B0] mb-4" />
@@ -871,6 +1133,79 @@ export default function CourseDetail() {
                   </button>
                 </div>
               </div>
+
+              {/* Offline Lecture Saving Controls */}
+              {canWatchCurrent && currentVideo && currentVideo.mediaType !== "notes" && (
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-[#F4F7FB] dark:bg-slate-800/50 px-4 py-3 print:hidden">
+                  {savingLessonId === currentLessonId ? (
+                    <div className="flex-1 space-y-1.5">
+                      <div className="flex items-center justify-between text-xs font-semibold text-[#082B59] dark:text-white">
+                        <span>{saveProgress.label || "Saving offline..."}</span>
+                        <span className="tabular-nums">{saveProgress.percent}%</span>
+                      </div>
+                      <div className="h-2 w-full rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+                        <div
+                          className="h-full bg-[#08B7B0] transition-all duration-200"
+                          style={{ width: `${saveProgress.percent}%` }}
+                        />
+                      </div>
+                    </div>
+                  ) : currentOfflinePkg ? (
+                    <>
+                      <div className="flex items-center gap-2.5 text-xs text-slate-700 dark:text-slate-200">
+                        <ShieldCheck className="w-4 h-4 text-[#08B7B0] shrink-0" />
+                        <span>
+                          <strong>Saved for Offline Viewing</strong> ·{" "}
+                          {formatBytes(currentOfflinePkg.totalBytes)} ·{" "}
+                          {formatRemainingDays(
+                            currentOfflinePkg.expiresAt,
+                            currentOfflinePkg.serverClockOffsetMs
+                          )}{" "}
+                          (renews automatically online)
+                        </span>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          handleDeleteOffline(currentOfflinePkg.licenseId, currentLessonId)
+                        }
+                        className="inline-flex items-center gap-1.5 rounded-lg border border-red-200 dark:border-red-900/50 px-3 py-1.5 text-xs font-semibold text-red-600 dark:text-red-400 hover:bg-red-50 dark:hover:bg-red-950/30 transition-colors shrink-0"
+                      >
+                        <Trash2 className="w-3.5 h-3.5" />
+                        Delete Offline Copy
+                      </button>
+                    </>
+                  ) : isLessonOfflineEligible ? (
+                    <>
+                      <div className="flex items-center gap-2 text-xs text-slate-600 dark:text-slate-300">
+                        <HardDrive className="w-4 h-4 text-[#082B59] dark:text-[#08B7B0] shrink-0" />
+                        <span>
+                          Save encrypted segments to watch offline for up to 7 days on this device.
+                        </span>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={handleSaveOffline}
+                        disabled={!isOnline}
+                        className="inline-flex items-center gap-1.5 rounded-lg bg-[#082B59] hover:bg-[#0B3975] disabled:opacity-50 text-white px-3.5 py-2 text-xs font-semibold transition-colors shrink-0"
+                      >
+                        <Download className="w-3.5 h-3.5" />
+                        Save for Offline Viewing
+                      </button>
+                    </>
+                  ) : (
+                    <div className="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+                      <WifiOff className="w-4 h-4 shrink-0" />
+                      <span>
+                        {youtubeUrl
+                          ? "Online only — YouTube lectures cannot be saved for offline viewing."
+                          : currentVideo?.offlineReason ||
+                            "Online only — this lecture format does not support offline saving."}
+                      </span>
+                    </div>
+                  )}
+                </div>
+              )}
 
               {/* Lesson Tabs: Overview vs Lecture Notes */}
               <div className="flex items-center gap-2 border-b border-slate-200 dark:border-slate-800 print:hidden">
@@ -1171,7 +1506,7 @@ export default function CourseDetail() {
                   {courseSections.map((section, sIdx) => {
                     const lessons = section.lessons ?? section.videos ?? [];
                     const isOpen = expandedSections[sIdx] !== false;
-                    const isSectionFree = sIdx === 0 || isCourseFree;
+                    const isSectionFree = isCourseFree;
                     const sectionCompleted =
                       lessons.length > 0 &&
                       lessons.every((_, lIdx) => completedMap[`${sIdx}:${lIdx}`]);
@@ -1263,6 +1598,14 @@ export default function CourseDetail() {
                                     </span>
                                   </div>
                                   <span className="inline-flex items-center gap-2 text-xs text-slate-500 tabular-nums shrink-0">
+                                    {Boolean(
+                                      offlineMap[String(lesson._id || lesson.id || `${sIdx}:${lIdx}`)]
+                                    ) && (
+                                      <span className="inline-flex items-center gap-1 rounded bg-[#08B7B0]/15 px-1.5 py-0.5 text-[10px] font-semibold text-[#067D78] dark:text-[#08B7B0]">
+                                        <ShieldCheck className="w-3 h-3" />
+                                        Offline
+                                      </span>
+                                    )}
                                     {!isNotesLesson && lessonHasNotes && (
                                       <span className="text-[11px] font-semibold text-[#067D78] dark:text-[#08B7B0]">
                                         Notes

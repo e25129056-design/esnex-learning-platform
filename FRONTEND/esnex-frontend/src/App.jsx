@@ -52,6 +52,9 @@ import ProtectedRoute from "./components/ProtectedRoute";
 import Navbar from "./components/Navbar";
 import { useAuth } from "./context/AuthContext";
 import BackToTop from "./components/BackToTop";
+import SeoManager from "./components/SeoManager";
+import OfflineIndicator from "./components/OfflineIndicator";
+import OfflineSyncManager from "./components/OfflineSyncManager";
 
 const PremiumSidebar = lazy(() => import("./components/PremiumSidebar"));
 const AdminLayout = lazy(() => import("./components/AdminLayout"));
@@ -347,7 +350,10 @@ function AppContent() {
 function App() {
   return (
     <Router>
+      <SeoManager />
+      <OfflineSyncManager />
       <AppContent />
+      <OfflineIndicator />
     </Router>
   );
 }

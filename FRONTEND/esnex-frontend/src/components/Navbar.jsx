@@ -16,6 +16,7 @@ import { isLoggedIn, getRole, getName, getProfileImage, logout as authLogout } f
 import { useAuth } from "../context/AuthContext";
 import { useTheme } from "../context/ThemeContext";
 import { resolveMediaUrl } from "../utils/subjectAssets";
+import PWAInstallButton from "./PWAInstallButton";
 
 export default function Navbar({ onUserClick }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -152,6 +153,8 @@ export default function Navbar({ onUserClick }) {
               <Search className="w-4 h-4" />
             </button>
           )}
+
+          <PWAInstallButton compact />
 
           <button
             type="button"

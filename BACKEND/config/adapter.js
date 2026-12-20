@@ -47,6 +47,7 @@ const getModel = (modelName) => {
       Role: "Role",
       HomepageSettings: "HomepageSettings",
       ContactInquiry: "ContactInquiry",
+      OfflineLicense: "OfflineLicense",
     };
     const fileName = modelFiles[modelName] || modelName;
     const modelModule = require(`../models/${fileName}`);
@@ -78,6 +79,7 @@ const getModel = (modelName) => {
     case "Message": return mockDb.MessageMock;
     case "Lecturer": return mockDb.LecturerMock;
     case "ContactInquiry": return mockDb.ContactInquiryMock;
+    case "OfflineLicense": return mockDb.OfflineLicenseMock;
     default: throw new Error(`No mock model for ${modelName}`);
   }
 };

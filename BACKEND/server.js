@@ -119,6 +119,7 @@ const standardAssessmentRoutes = require("./routes/standardAssessmentRoutes");
 const aiAssistantRoutes = require("./routes/aiAssistantRoutes");
 const lecturerRoutes = require("./routes/lecturerRoutes");
 const analyticsRoutes = require("./routes/analyticsRoutes");
+const offlineRoutes = require("./routes/offlineRoutes");
 
 const printRouterPaths = (router, label) => {
   try {
@@ -224,6 +225,12 @@ app.use((req, res, next) => {
       `${new Date().toISOString()} ${req.method} ${req.path} ${res.statusCode} ${Date.now() - start}ms`,
     );
   });
+  next();
+});
+
+// Keep API JSON, uploads, audio, and question data out of search engine indexes.
+app.use(["/api", "/uploads", "/audio", "/questions"], (_req, res, next) => {
+  res.setHeader("X-Robots-Tag", "noindex, nofollow");
   next();
 });
 
@@ -337,6 +344,7 @@ app.use("/api/payments", paymentRoutes);
 app.use("/api/auth", authRoutes);
 printRouterPaths(authRoutes, "authRoutes");
 app.use("/api/courses", courseRoutes);
+app.use("/api/offline", offlineRoutes);
 app.use("/api/lecturers", lecturerRoutes);
 app.use("/api/certificates", certificateRoutes);
 printRouterPaths(certificateRoutes, "certificateRoutes");

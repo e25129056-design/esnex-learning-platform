@@ -635,9 +635,9 @@ export default function CourseBuilder({ course, onSave, onCancel }) {
                                    <>
                                       <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Upload Video File</label>
                                       <div className="relative h-24 rounded-xl border-2 border-dashed border-border flex items-center justify-center overflow-hidden hover:border-secondary/40 transition-all bg-foundation/30">
-                                         {lessonFiles[`${sIdx}-${lIdx}-video`] || (lesson.videoUrl && lesson.sourceType === "MP4") ? (
+                                         {lessonFiles[`${sIdx}-${lIdx}-video`] || lesson.hasHostedVideo || (lesson.videoUrl && lesson.sourceType === "MP4") ? (
                                             <div className="text-[9px] font-black text-secondary uppercase text-center px-4">
-                                               {lessonFiles[`${sIdx}-${lIdx}-video`]?.name || "Video selected"}
+                                               {lessonFiles[`${sIdx}-${lIdx}-video`]?.name || "Protected hosted video ready"}
                                             </div>
                                          ) : (
                                             <span className="text-[9px] font-black text-text-muted uppercase italic">Select MP4 file</span>

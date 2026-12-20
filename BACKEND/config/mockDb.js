@@ -29,6 +29,7 @@ const ROLES_FILE = path.join(DATA_DIR, "roles.json");
 const MESSAGES_FILE = path.join(DATA_DIR, "messages.json");
 const LECTURERS_FILE = path.join(DATA_DIR, "lecturers.json");
 const CONTACT_INQUIRIES_FILE = path.join(DATA_DIR, "contact-inquiries.json");
+const OFFLINE_LICENSES_FILE = path.join(DATA_DIR, "offline-licenses.json");
 
 // Initialize files if they don't exist
 const initializeFiles = () => {
@@ -76,6 +77,9 @@ const initializeFiles = () => {
   }
   if (!fs.existsSync(STANDARD_ASSESSMENTS_FILE)) {
     fs.writeFileSync(STANDARD_ASSESSMENTS_FILE, JSON.stringify([], null, 2));
+  }
+  if (!fs.existsSync(OFFLINE_LICENSES_FILE)) {
+    fs.writeFileSync(OFFLINE_LICENSES_FILE, JSON.stringify([], null, 2));
   }
   const paymentsDir = path.join(__dirname, "../data");
   if (!fs.existsSync(paymentsDir)) {
@@ -1453,6 +1457,49 @@ const ContactInquiryMock = {
   },
 };
 
+const OfflineLicenseMock = {
+  find(query = {}) {
+    let items = readJSON(OFFLINE_LICENSES_FILE);
+    if (query && typeof query === "object" && !Array.isArray(query)) {
+      items = items.filter((item) => matchQuery(item, query));
+    }
+    return createMockQuery(items.map((item) => wrapDoc(item, OFFLINE_LICENSES_FILE)));
+  },
+  findOne(query = {}) {
+    const items = readJSON(OFFLINE_LICENSES_FILE);
+    const match = items.find((item) => matchQuery(item, query)) || null;
+    return createMockQuery(wrapDoc(match, OFFLINE_LICENSES_FILE));
+  },
+  findById(id) {
+    const items = readJSON(OFFLINE_LICENSES_FILE);
+    const match = items.find((i) => String(i._id) === String(id)) || null;
+    return createMockQuery(wrapDoc(match, OFFLINE_LICENSES_FILE));
+  },
+  async create(data) {
+    const items = readJSON(OFFLINE_LICENSES_FILE);
+    const created = {
+      _id: generateId(),
+      status: "active",
+      revokedReason: "",
+      renewalCount: 0,
+      ...data,
+      createdAt: new Date().toISOString(),
+      updatedAt: new Date().toISOString(),
+    };
+    items.push(created);
+    writeJSON(OFFLINE_LICENSES_FILE, items);
+    return wrapDoc(created, OFFLINE_LICENSES_FILE);
+  },
+  async findByIdAndUpdate(id, update) {
+    const items = readJSON(OFFLINE_LICENSES_FILE);
+    const idx = items.findIndex((i) => String(i._id) === String(id));
+    if (idx === -1) return null;
+    items[idx] = { ...items[idx], ...update, updatedAt: new Date().toISOString() };
+    writeJSON(OFFLINE_LICENSES_FILE, items);
+    return wrapDoc(items[idx], OFFLINE_LICENSES_FILE);
+  },
+};
+
 module.exports = {
   UserMock,
   CourseMock,
@@ -1471,5 +1518,6 @@ module.exports = {
   MessageMock,
   LecturerMock,
   ContactInquiryMock,
+  OfflineLicenseMock,
   isConnected: false,
 };

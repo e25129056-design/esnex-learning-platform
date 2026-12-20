@@ -1,6 +1,10 @@
 const mongoose = require("mongoose");
 const { getModel } = require("../config/adapter");
 const connectDB = require("../config/db");
+const {
+  classifyLessonOfflineSupport,
+  createStreamToken,
+} = require("../services/offlineVideoService");
 require("../models/Quiz");
 
 const getCourse = () => getModel("Course");
@@ -62,6 +66,8 @@ const normalizeLesson = (lesson) => {
     notes.trim() || lectureNotesUrl || attachments.some((a) => Boolean(a.url)),
   );
 
+  const support = classifyLessonOfflineSupport(lesson);
+
   return {
     _id: lesson._id,
     title: lesson.title || "Untitled Lesson",
@@ -82,6 +88,9 @@ const normalizeLesson = (lesson) => {
     lectureNotesTitle: String(lesson.lectureNotesTitle || "").trim(),
     attachments,
     hasLectureNotes,
+    hostedVideo: support.hostedVideo,
+    offlineSupported: support.offlineSupported,
+    offlineReason: support.offlineReason,
     duration: lesson.duration || (mediaType === "notes" ? "Reading" : "00:00"),
     freePreview: Boolean(lesson.freePreview),
     isPublished: lesson.isPublished !== false,
@@ -607,7 +616,7 @@ exports.createCourse = async (req, res) => {
 
     res.status(201).json({
       message: "Course created successfully",
-      course: normalizeCourse(course),
+      course: sanitizeAuthorizedCourseMedia(normalizeCourse(course), req.user),
     });
   } catch (err) {
     console.error("Create course error:", err);
@@ -631,27 +640,61 @@ const isPrivilegedCourseUser = (course, reqUser) => {
   return false;
 };
 
+const attachSignedPlaybackIfHosted = (lesson, courseId, userId = null, isPreview = false) => {
+  if (!lesson || !lesson.hostedVideo) return lesson;
+  const lessonId = String(lesson._id || lesson.id || "");
+  if (!lessonId) return lesson;
+  const token = createStreamToken({ courseId, lessonId, userId, isPreview });
+  return {
+    ...lesson,
+    // Never expose permanent /uploads/resources/*.mp4 URLs to clients.
+    videoUrl: "",
+    url: "",
+    src: "",
+    playbackUrl: `/api/offline/stream/${encodeURIComponent(courseId)}/${encodeURIComponent(lessonId)}?st=${encodeURIComponent(token)}`,
+    hasHostedVideo: true,
+  };
+};
+
+const sanitizeAuthorizedCourseMedia = (courseObj, reqUser = null) => {
+  const courseId = String(courseObj._id || courseObj.id || "");
+  const userId = reqUser?.id || reqUser?._id || null;
+  courseObj.sections = (courseObj.sections || []).map((section) => {
+    const lessons = (section.lessons || []).map((lesson) =>
+      attachSignedPlaybackIfHosted(lesson, courseId, userId, false)
+    );
+    return {
+      ...section,
+      lessons,
+      videos: lessons,
+    };
+  });
+  return courseObj;
+};
+
 const redactCourseForPublic = (course, reqUser) => {
   const publicCourse = normalizeCourse(course);
+  const courseId = String(publicCourse._id || publicCourse.id || "");
+  const userId = reqUser?.id || reqUser?._id || null;
   const isFreeCourse =
     publicCourse.isFree === true ||
     !publicCourse.price ||
     Number(publicCourse.price) <= 0;
 
   if (isFreeCourse || isPrivilegedCourseUser(course, reqUser)) {
-    return publicCourse;
+    return sanitizeAuthorizedCourseMedia(publicCourse, reqUser);
   }
 
-  publicCourse.sections = (course.sections || []).map((origSection, sIdx) => {
+  publicCourse.sections = (course.sections || []).map((origSection) => {
     const normSection = normalizeSection(origSection);
-    const isSectionPreview = sIdx === 0;
-    let hasPreviewLesson = isSectionPreview;
+    let hasPreviewLesson = false;
 
     normSection.lessons = (normSection.lessons || []).map((lesson, lIdx) => {
       const origLesson =
         origSection.lessons?.[lIdx] ||
         (Array.isArray(origSection.videos) ? origSection.videos[lIdx] : null);
-      const isPreview = isSectionPreview || origLesson?.freePreview === true;
+      // Only explicitly approved freePreview lessons are publicly accessible (no sIdx === 0 bypass).
+      const isPreview = origLesson?.freePreview === true;
       if (isPreview) hasPreviewLesson = true;
 
       if (!isPreview) {
@@ -667,24 +710,31 @@ const redactCourseForPublic = (course, reqUser) => {
           imageUrl: "",
           url: "",
           src: "",
+          playbackUrl: "",
+          hasHostedVideo: Boolean(lesson.hostedVideo),
           notes: "",
           lectureNotesUrl: "",
           lectureNotesTitle: "",
           attachments: [],
           hasLectureNotes: lessonHasNotes,
           notesLocked: lessonHasNotes,
+          offlineSupported: false,
+          offlineReason: "Enroll to unlock this lecture.",
         };
       }
 
-      return {
+      const previewLesson = {
         ...lesson,
         notesLocked: false,
         url: lesson.videoUrl || lesson.url || "",
       };
+      return attachSignedPlaybackIfHosted(previewLesson, courseId, userId, !userId);
     });
 
     if (!hasPreviewLesson) {
       normSection.resources = [];
+      normSection.quizzes = [];
+      delete normSection.quizId;
     }
     normSection.videos = normSection.lessons;
     return normSection;
@@ -757,11 +807,16 @@ exports.getCourseContent = async (req, res) => {
     if (!course) return res.status(404).json({ message: 'Course not found' });
 
     console.log(`[CONTENT-FETCH] Returning full content for course: ${req.params.id}`);
-    const normalized = normalizeCourse(course);
+    const normalized = sanitizeAuthorizedCourseMedia(normalizeCourse(course), req.user);
     
-    // Debug: check if first lesson has a video URL
+    // Debug: check if first lesson has a video URL or signed hosted stream URL
     if (normalized.sections?.[0]?.lessons?.[0]) {
-      console.log(`[CONTENT-FETCH] Section 0 Lesson 0 videoUrl: ${normalized.sections[0].lessons[0].videoUrl ? 'PRESENT' : 'MISSING'}`);
+      const firstLesson = normalized.sections[0].lessons[0];
+      console.log(
+        `[CONTENT-FETCH] Section 0 Lesson 0 video: ${
+          firstLesson.playbackUrl || firstLesson.videoUrl ? "PRESENT" : "MISSING"
+        }`
+      );
     }
 
     res.json({ message: 'Course content', course: normalized });
@@ -825,7 +880,48 @@ exports.updateCourse = async (req, res) => {
       });
     }
 
+    // Preserve existing private hosted videoUrl when admin updates metadata without re-uploading.
+    const existingCourse = await getCourse().findById(req.params.id);
+    if (!existingCourse) {
+      return res.status(404).json({ message: "Course not found" });
+    }
+    const existingObj = existingCourse.toObject ? existingCourse.toObject() : existingCourse;
+    const existingLessonsById = new Map();
+    (existingObj.sections || []).forEach((s) => {
+      (s.lessons || s.videos || []).forEach((l) => {
+        if (l && l._id) existingLessonsById.set(String(l._id), l);
+      });
+    });
+
     const updatedData = normalizeCourseInput(courseData);
+    updatedData.sections = (updatedData.sections || []).map((section, sIdx) => {
+      const origSection = existingObj.sections?.[sIdx];
+      const origLessons = origSection?.lessons || origSection?.videos || [];
+      const incomingLessons = courseData.sections?.[sIdx]?.lessons || courseData.sections?.[sIdx]?.videos || [];
+      return {
+        ...section,
+        lessons: (section.lessons || []).map((lesson, lIdx) => {
+          const incomingRaw = incomingLessons[lIdx] || {};
+          const prev =
+            (incomingRaw._id && existingLessonsById.get(String(incomingRaw._id))) ||
+            origLessons[lIdx];
+          if (
+            lesson.mediaType === "video" &&
+            !lesson.videoUrl &&
+            prev?.videoUrl &&
+            classifyLessonOfflineSupport(prev).hostedVideo
+          ) {
+            return {
+              ...lesson,
+              videoUrl: prev.videoUrl,
+              sourceType: prev.sourceType || "MP4",
+            };
+          }
+          return lesson;
+        }),
+      };
+    });
+
     const updated = await getCourse().findByIdAndUpdate(req.params.id, updatedData, {
       new: true,
       runValidators: true,
@@ -837,7 +933,7 @@ exports.updateCourse = async (req, res) => {
 
     res.json({
       message: "Course updated successfully",
-      course: normalizeCourse(updated),
+      course: sanitizeAuthorizedCourseMedia(normalizeCourse(updated), req.user),
     });
   } catch (err) {
     console.error(err);
