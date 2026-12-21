@@ -1,26 +1,76 @@
 import { useState } from "react";
 import API from "../api/axios";
 
-const resolveImageSource = (source) => {
-  const apiBase = String(API.defaults.baseURL || "").trim();
-  if (!apiBase || apiBase.startsWith("/")) return source;
+const normalizeSubjectSlug = (subject) => {
+  const raw = String(subject || "").trim().toLowerCase();
+  if (!raw) return "";
+  if (raw.includes("physics")) return "physics";
+  if (raw.includes("math")) return "mathematics";
+  if (raw.includes("chemistry")) return "chemistry";
+  if (raw.includes("biology")) return "biology";
+  if (raw.includes("english")) return "english";
+  return raw.replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, "");
+};
 
+const getFilenameLabel = (src) => {
   try {
-    const backendOrigin = new URL(apiBase, window.location.origin).origin;
-    return new URL(source, `${backendOrigin}/`).toString();
+    const clean = String(src || "").split("?")[0].split("#")[0];
+    const parts = clean.split("/").filter(Boolean);
+    return decodeURIComponent(parts[parts.length - 1] || "");
   } catch {
-    return source;
+    return "";
   }
 };
 
-function QuestionImage({ src, alt }) {
+const resolveImageSource = (source, subject) => {
+  let normalized = String(source || "").trim().replace(/\\/g, "/");
+  if (!normalized) return "";
+
+  if (/^(data:|blob:|https?:\/\/)/i.test(normalized)) {
+    return normalized;
+  }
+
+  const relativeNoDot = normalized.replace(/^(?:\.\/)+/, "");
+  if (!relativeNoDot.startsWith("/") && relativeNoDot.toLowerCase().startsWith("images/")) {
+    const slug = normalizeSubjectSlug(subject);
+    if (slug) {
+      normalized = `/questions/${encodeURIComponent(slug)}/${relativeNoDot
+        .split("/")
+        .map(encodeURIComponent)
+        .join("/")}`;
+    }
+  }
+
+  const apiBase = String(API.defaults.baseURL || "").trim();
+  if (!apiBase || apiBase.startsWith("/")) return normalized;
+
+  try {
+    const backendOrigin = new URL(apiBase, window.location.origin).origin;
+    return new URL(normalized, `${backendOrigin}/`).toString();
+  } catch {
+    return normalized;
+  }
+};
+
+function QuestionImage({ src, alt, fallbackText }) {
   const [failed, setFailed] = useState(false);
 
   if (failed) {
+    const filename = getFilenameLabel(src);
     return (
-      <p className="text-sm text-rose-600" role="status">
-        This question image could not be loaded.
-      </p>
+      <div
+        className="rounded-lg border border-amber-200 bg-amber-50/70 px-4 py-3 text-sm text-amber-800 dark:border-amber-800/60 dark:bg-amber-950/30 dark:text-amber-200"
+        role="status"
+      >
+        <p className="font-medium">
+          {fallbackText || `This diagram (${alt}) could not be loaded.`}
+        </p>
+        {filename && (
+          <p className="mt-1 text-xs text-amber-700/80 dark:text-amber-300/80">
+            Missing or unreachable image file: {filename}
+          </p>
+        )}
+      </div>
     );
   }
 
@@ -38,20 +88,32 @@ function QuestionImage({ src, alt }) {
   );
 }
 
-export default function QuestionImages({ image, questionNumber }) {
-  const sources = (Array.isArray(image) ? image : [image])
-    .filter((source) => typeof source === "string" && source.trim())
-    .map((source) => resolveImageSource(source.trim()));
+export default function QuestionImages({
+  image,
+  questionNumber,
+  subject,
+  label = "Diagram",
+  fallbackText,
+}) {
+  const sources = [
+    ...new Set(
+      (Array.isArray(image) ? image : [image])
+        .filter((source) => typeof source === "string" && source.trim())
+        .map((source) => resolveImageSource(source.trim(), subject))
+        .filter(Boolean)
+    ),
+  ];
 
   if (!sources.length) return null;
 
   return (
-    <div className="my-5 space-y-3" aria-label="Question images">
+    <div className="my-5 space-y-3" aria-label={`${label} images`}>
       {sources.map((src, index) => (
         <QuestionImage
           key={`${src}-${index}`}
           src={src}
-          alt={`Diagram for question ${questionNumber || ""}`.trim()}
+          alt={`${label} for question ${questionNumber || ""}`.trim()}
+          fallbackText={fallbackText}
         />
       ))}
     </div>

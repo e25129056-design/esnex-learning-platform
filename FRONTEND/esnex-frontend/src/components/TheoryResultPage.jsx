@@ -1,5 +1,13 @@
 import { useState, useEffect } from 'react';
 import API from '../api/axios';
+import QuestionImages from './QuestionImages';
+import {
+  formatDisplayText,
+  extractWorkingAndFinal,
+  getQuestionImagesList,
+  getAnswerImagesList,
+  isEnglishEssayQuestion,
+} from '../utils/formatAnswer';
 import './TheoryResultPage.css';
 
 const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToDashboard = () => {} }) => {
@@ -93,23 +101,32 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
   };
 
   const getTheorySectionType = (answer) => {
+    const meta = getAnswerMeta(answer);
+    const subjectContext = `${attempt?.subject || ''} ${attempt?.assessmentName || ''} ${assessment?.subject || ''} ${assessment?.name || ''} ${meta?.subject || ''}`.toLowerCase();
+    const isScienceOrMath = /\b(math|mathematics|physics|chemistry|biology|science|economics|government|commerce|accounting|agriculture|geography|history)\b/i.test(subjectContext);
+
     const sectionName = String(answer.sectionName || answer.section_title || answer.section || '').toLowerCase();
-    if (sectionName.includes('essay')) return 'Essay';
+    if (sectionName.includes('practical')) return 'Practical';
     if (sectionName.includes('comprehension')) return 'Comprehension';
     if (sectionName.includes('summary')) return 'Summary';
+    if (sectionName.includes('essay')) return isScienceOrMath ? 'Theory' : 'Essay';
+
+    const metaType = String(meta?.questionType || meta?.type || meta?.sectionName || meta?.section_title || '').toLowerCase();
+    if (metaType.includes('practical')) return 'Practical';
+    if (metaType.includes('comprehension')) return 'Comprehension';
+    if (metaType.includes('summary')) return 'Summary';
+    if (metaType.includes('theory')) return 'Theory';
+
+    if (isScienceOrMath) return 'Theory';
 
     const qId = String(answer.questionId || '').toLowerCase();
     if (qId.includes('essay') || qId.includes('letter') || qId.includes('report') || qId.includes('article')) return 'Essay';
     if (qId.includes('comprehension') || qId.includes('reading')) return 'Comprehension';
     if (qId.includes('summary')) return 'Summary';
 
-    const meta = getAnswerMeta(answer);
-    const metaType = String(meta?.questionType || meta?.type || meta?.sectionName || meta?.section_title || '').toLowerCase();
     if (metaType.includes('essay')) return 'Essay';
-    if (metaType.includes('comprehension')) return 'Comprehension';
-    if (metaType.includes('summary')) return 'Summary';
 
-    return 'Essay';
+    return isEnglishEssayQuestion(meta || answer, attempt) ? 'Essay' : 'Theory';
   };
 
   const FIXED_SECTION_MAX = {
@@ -235,7 +252,10 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
     }
   };
 
-  const totalMarks = (sectionTotals.Essay?.obtained || 0) + (sectionTotals.Comprehension?.obtained || 0) + (sectionTotals.Summary?.obtained || 0);
+  const totalMarks = Object.values(sectionTotals).reduce(
+    (sum, section) => sum + Number(section?.obtained || 0),
+    0
+  );
   const maxMarks = attempt?.totalMarks || 100;
   const percentage = maxMarks ? (totalMarks / maxMarks) * 100 : 0;
   const passed = !isPendingAi && (percentage >= (assessment?.passingScore || 50));
@@ -360,9 +380,14 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
               {attempt.answers?.map((answer, idx) => {
                 const sectionType = getTheorySectionType(answer);
                 const meta = getAnswerMeta(answer);
+                const isEssay = sectionType === 'Essay' || isEnglishEssayQuestion(meta || answer, attempt);
+                const subjectHint = attempt?.subject || attempt?.assessmentName || assessment?.subject || assessment?.name || '';
                 const passage = meta?.passage || meta?.passageText || meta?.question?.passage || meta?.question?.passageText || answer.passage || answer.passageText || answer.aiReport?.passage || null;
                 const summaryInstructions = meta?.summary?.instruction || meta?.instruction || answer.aiReport?.instructions || answer.aiReport?.summaryInstructions || null;
-                const correctAnswer = answer.correctAnswer || meta?.answer || meta?.sampleAnswer || answer.aiReport?.modelAnswer || 'N/A';
+                const { working, finalAnswer, fullAnswer } = extractWorkingAndFinal(meta || {}, answer);
+                const correctAnswer = finalAnswer || fullAnswer || 'N/A';
+                const questionImages = getQuestionImagesList(meta || answer);
+                const answerImages = getAnswerImagesList(meta || answer);
                 const answerScore = getAnswerObtainedMarks(answer);
                 const answerMax = getAnswerMaxMarks(answer);
                 const categoryScores = answer.aiReport?.categoryScores || {};
@@ -380,22 +405,57 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
                   <div key={idx} className="review-item theory-review">
                     <div className="review-q">
                       <strong>{sectionType} Question {idx + 1}</strong>
-                      <p>{answer.questionText}</p>
+                      <p style={{ whiteSpace: 'pre-line' }}>
+                        {formatDisplayText(answer.questionText || meta?.question || meta?.prompt || meta?.text)}
+                      </p>
+                      {questionImages.length > 0 && (
+                        <QuestionImages
+                          image={questionImages}
+                          questionNumber={meta?.number || idx + 1}
+                          subject={subjectHint}
+                        />
+                      )}
                     </div>
 
                     {(sectionType === 'Comprehension' || sectionType === 'Summary') && passage && (
                       <div className="review-passage">
                         <h4>Passage</h4>
                         {Array.isArray(passage)
-                          ? passage.map((para, pidx) => <p key={pidx}>{para.text || para}</p>)
-                          : <p>{passage}</p>}
+                          ? passage.map((para, pidx) => <p key={pidx}>{formatDisplayText(para?.text ?? para)}</p>)
+                          : <p style={{ whiteSpace: 'pre-line' }}>{formatDisplayText(passage)}</p>}
                       </div>
                     )}
 
                     <div className="review-answer">
                       <h4>Student Answer</h4>
-                      <div className="answer-text">{answer.studentAnswer || '—'}</div>
+                      <div className="answer-text" style={{ whiteSpace: 'pre-line' }}>
+                        {formatDisplayText(answer.studentAnswer) || '—'}
+                      </div>
                     </div>
+
+                    {!isEssay && (sectionType === 'Theory' || sectionType === 'Practical') && (
+                      <div className="feedback-block">
+                        {working && (
+                          <>
+                            <h5>Step-by-Step Working</h5>
+                            <div className="answer-text" style={{ whiteSpace: 'pre-line' }}>{working}</div>
+                          </>
+                        )}
+                        <h5 style={{ marginTop: working ? '12px' : 0 }}>Expected / Final Answer</h5>
+                        <div className="answer-text" style={{ whiteSpace: 'pre-line' }}>{correctAnswer}</div>
+                        {answerImages.length > 0 && (
+                          <>
+                            <h5 style={{ marginTop: '12px' }}>Solution / Graph Diagram</h5>
+                            <QuestionImages
+                              image={answerImages}
+                              questionNumber={meta?.number || idx + 1}
+                              subject={subjectHint}
+                              label="Solution diagram"
+                            />
+                          </>
+                        )}
+                      </div>
+                    )}
 
                     {sectionType === 'Essay' && (
                       <div className="essay-review">
@@ -422,7 +482,7 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
                               <div key={catKey}>
                                 <strong>{getCategoryLabel(catKey)}</strong>
                                 <span>
-                                  {categoryScores[catKey] ?? 'N/A'} / {getCategoryTotalMarks(catKey, answer.aiReport?.categoryTotalMarks, answer.aiReport?.rubric)}
+                                  {formatDisplayText(categoryScores[catKey] ?? 'N/A')} / {getCategoryTotalMarks(catKey, answer.aiReport?.categoryTotalMarks, answer.aiReport?.rubric)}
                                 </span>
                               </div>
                             ));
@@ -433,14 +493,14 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
                         {strengths.length > 0 && (
                           <div className="feedback-block">
                             <h5>Strengths</h5>
-                            <ul>{strengths.map((item, i) => <li key={i}>{item}</li>)}</ul>
+                            <ul>{strengths.map((item, i) => <li key={i}>{formatDisplayText(item)}</li>)}</ul>
                           </div>
                         )}
 
                         {weaknesses.length > 0 && (
                           <div className="feedback-block">
                             <h5>Weaknesses</h5>
-                            <ul>{weaknesses.map((item, i) => <li key={i}>{item}</li>)}</ul>
+                            <ul>{weaknesses.map((item, i) => <li key={i}>{formatDisplayText(item)}</li>)}</ul>
                           </div>
                         )}
 
@@ -452,7 +512,7 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
                                 <li key={ci}>
                                   {typeof c === 'string'
                                     ? c
-                                    : `"${c.error}" -> "${c.correction}"${c.explanation ? ` (${c.explanation})` : ''}`}
+                                    : `"${formatDisplayText(c?.error)}" -> "${formatDisplayText(c?.correction)}"${c?.explanation ? ` (${formatDisplayText(c.explanation)})` : ''}`}
                                 </li>
                               ))}
                             </ul>
@@ -460,14 +520,14 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
                         ) : grammarCorrections ? (
                           <div className="feedback-block">
                             <h5>Grammar Corrections</h5>
-                            <p>{grammarCorrections}</p>
+                            <p style={{ whiteSpace: 'pre-line' }}>{formatDisplayText(grammarCorrections)}</p>
                           </div>
                         ) : null}
 
                         {suggestions && (
                           <div className="feedback-block">
                             <h5>Suggestions</h5>
-                            <p>{Array.isArray(suggestions) ? suggestions.join(' ') : suggestions}</p>
+                            <p style={{ whiteSpace: 'pre-line' }}>{formatDisplayText(suggestions)}</p>
                           </div>
                         )}
                       </div>
@@ -480,15 +540,21 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
                           <div className="review-passage">
                             <h5>Passage</h5>
                             {Array.isArray(passage)
-                              ? passage.map((para, pidx) => <p key={pidx}>{para.text || para}</p>)
-                              : <p>{passage}</p>}
+                              ? passage.map((para, pidx) => <p key={pidx}>{formatDisplayText(para?.text ?? para)}</p>)
+                              : <p style={{ whiteSpace: 'pre-line' }}>{formatDisplayText(passage)}</p>}
                           </div>
                         )}
-                        <p><strong>Question:</strong> {answer.questionText}</p>
+                        <p><strong>Question:</strong> {formatDisplayText(answer.questionText)}</p>
                         <p><strong>Your Answer:</strong></p>
-                        <div className="answer-text">{answer.studentAnswer || '—'}</div>
+                        <div className="answer-text" style={{ whiteSpace: 'pre-line' }}>{formatDisplayText(answer.studentAnswer) || '—'}</div>
+                        {working && (
+                          <>
+                            <p><strong>Step-by-Step Working:</strong></p>
+                            <div className="answer-text" style={{ whiteSpace: 'pre-line' }}>{working}</div>
+                          </>
+                        )}
                         <p><strong>Correct / Model Answer:</strong></p>
-                        <div className="answer-text">{correctAnswer}</div>
+                        <div className="answer-text" style={{ whiteSpace: 'pre-line' }}>{correctAnswer}</div>
                         <p><strong>Marks Awarded:</strong> {answerScore.toFixed(2)} / {answerMax}</p>
                         <div className="breakdown-grid">
                           {Object.entries(categoryScores).map(([category, score]) => (
@@ -499,14 +565,14 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
                           <div className="feedback-block">
                             <h5>AI Feedback</h5>
                             {Object.entries(categoryFeedback).map(([category, feedback]) => (
-                              <p key={category}><strong>{getCategoryLabel(category)}:</strong> {feedback}</p>
+                              <p key={category}><strong>{getCategoryLabel(category)}:</strong> {formatDisplayText(feedback)}</p>
                             ))}
                           </div>
                         )}
                         {suggestions && (
                           <div className="feedback-block">
                             <h5>Suggestions</h5>
-                            <p>{suggestions}</p>
+                            <p style={{ whiteSpace: 'pre-line' }}>{formatDisplayText(suggestions)}</p>
                           </div>
                         )}
                       </div>
@@ -519,18 +585,24 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
                           <div className="review-passage">
                             <h5>Passage</h5>
                             {Array.isArray(passage)
-                              ? passage.map((para, pidx) => <p key={pidx}>{para.text || para}</p>)
-                              : <p>{passage}</p>}
+                              ? passage.map((para, pidx) => <p key={pidx}>{formatDisplayText(para?.text ?? para)}</p>)
+                              : <p style={{ whiteSpace: 'pre-line' }}>{formatDisplayText(passage)}</p>}
                           </div>
                         )}
                         {summaryInstructions && (
                           <div className="summary-instructions">
                             <h5>Instructions</h5>
-                            <p>{summaryInstructions}</p>
+                            <p style={{ whiteSpace: 'pre-line' }}>{formatDisplayText(summaryInstructions)}</p>
                           </div>
                         )}
                         <p><strong>Your Summary:</strong></p>
-                        <div className="answer-text">{answer.studentAnswer || '—'}</div>
+                        <div className="answer-text" style={{ whiteSpace: 'pre-line' }}>{formatDisplayText(answer.studentAnswer) || '—'}</div>
+                        {correctAnswer !== 'N/A' && (
+                          <>
+                            <p><strong>Expected / Model Summary:</strong></p>
+                            <div className="answer-text" style={{ whiteSpace: 'pre-line' }}>{correctAnswer}</div>
+                          </>
+                        )}
                         <p><strong>Summary Score:</strong> {answerScore.toFixed(2)} / {answerMax}</p>
                         <div className="breakdown-grid">
                           {Object.entries(categoryScores).map(([category, score]) => (
@@ -541,7 +613,7 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
                         {expectedPoints.length > 0 && (
                           <div className="feedback-block">
                             <h5>Key Points Expected</h5>
-                            <ul>{expectedPoints.map((item, i) => <li key={i}>{item}</li>)}</ul>
+                            <ul>{expectedPoints.map((item, i) => <li key={i}>{formatDisplayText(item)}</li>)}</ul>
                           </div>
                         )}
 
@@ -555,28 +627,28 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
                         {strengths.length > 0 && (
                           <div className="feedback-block">
                             <h5>Key Points Found</h5>
-                            <ul>{strengths.map((item, i) => <li key={i}>{item}</li>)}</ul>
+                            <ul>{strengths.map((item, i) => <li key={i}>{formatDisplayText(item)}</li>)}</ul>
                           </div>
                         )}
 
                         {missingPoints.length > 0 && (
                           <div className="feedback-block">
                             <h5>Key Points Missed</h5>
-                            <ul>{missingPoints.map((item, i) => <li key={i}>{item}</li>)}</ul>
+                            <ul>{missingPoints.map((item, i) => <li key={i}>{formatDisplayText(item)}</li>)}</ul>
                           </div>
                         )}
 
                         {grammarCorrections && (
                           <div className="feedback-block">
                             <h5>Grammar Corrections</h5>
-                            <p>{grammarCorrections}</p>
+                            <p style={{ whiteSpace: 'pre-line' }}>{formatDisplayText(grammarCorrections)}</p>
                           </div>
                         )}
 
                         {suggestions && (
                           <div className="feedback-block">
                             <h5>Suggestions</h5>
-                            <p>{suggestions}</p>
+                            <p style={{ whiteSpace: 'pre-line' }}>{formatDisplayText(suggestions)}</p>
                           </div>
                         )}
                       </div>
@@ -585,7 +657,7 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
                     {answer.aiReport?.feedback && (
                       <div className="general-feedback">
                         <h4>Overall Feedback</h4>
-                        <p>{answer.aiReport.feedback}</p>
+                        <p style={{ whiteSpace: 'pre-line' }}>{formatDisplayText(answer.aiReport.feedback)}</p>
                       </div>
                     )}
                   </div>

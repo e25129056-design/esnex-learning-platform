@@ -626,12 +626,22 @@ const listAvailableSubjects = async () => {
   }));
 };
 
+const toStringArray = (value) => {
+  if (!value) return [];
+  if (Array.isArray(value)) {
+    return value
+      .map((item) => (typeof item === "string" ? item.trim() : ""))
+      .filter(Boolean);
+  }
+  return typeof value === "string" && value.trim() ? [value.trim()] : [];
+};
+
 const formatStructuredAnswerValue = (ans) => {
   if (ans === undefined || ans === null) return "";
   if (typeof ans === "string") return ans.trim();
   if (typeof ans === "number" || typeof ans === "boolean") return String(ans).trim();
   if (Array.isArray(ans)) {
-    return ans.map(formatStructuredAnswerValue).filter(Boolean).join("; ");
+    return ans.map(formatStructuredAnswerValue).filter(Boolean).join("\n");
   }
   if (typeof ans === "object") {
     if (Array.isArray(ans.columns) && Array.isArray(ans.rows)) {
@@ -645,12 +655,103 @@ const formatStructuredAnswerValue = (ans) => {
         .join("\n");
       return [header, rows].filter(Boolean).join("\n");
     }
+
+    const hasWorking = ans.working !== undefined && ans.working !== null;
+    const hasFinal = ans.final !== undefined && ans.final !== null;
+    if (hasWorking || hasFinal) {
+      const sections = [];
+      if (hasWorking) {
+        const workingText = formatWorkingBlock(ans.working);
+        if (workingText) sections.push(`Working / Steps:\n${workingText}`);
+      }
+      if (hasFinal) {
+        const finalText = formatFinalBlock(ans.final);
+        if (finalText) sections.push(`Final Answer:\n${finalText}`);
+      }
+      const extraEntries = Object.entries(ans).filter(
+        ([key]) => key !== "working" && key !== "final",
+      );
+      if (extraEntries.length > 0) {
+        const extraText = extraEntries
+          .map(([key, val]) => {
+            const formatted = formatStructuredAnswerValue(val);
+            if (!formatted) return "";
+            return key.trim() ? `${key}: ${formatted}` : formatted;
+          })
+          .filter(Boolean)
+          .join("\n");
+        if (extraText) sections.push(extraText);
+      }
+      return sections.join("\n\n");
+    }
+
     return Object.entries(ans)
-      .map(([key, val]) => `${key}: ${formatStructuredAnswerValue(val)}`)
+      .map(([key, val]) => {
+        const formatted = formatStructuredAnswerValue(val);
+        if (!formatted) return "";
+        return key.trim() ? `${key}: ${formatted}` : formatted;
+      })
       .filter(Boolean)
       .join("\n");
   }
   return String(ans).trim();
+};
+
+const formatWorkingBlock = (working) => {
+  if (working === undefined || working === null) return "";
+  if (typeof working === "string") return working.trim();
+  if (Array.isArray(working)) {
+    return working
+      .map((step) => formatStructuredAnswerValue(step))
+      .filter(Boolean)
+      .join("\n");
+  }
+  if (typeof working === "object") {
+    return Object.entries(working)
+      .map(([label, steps]) => {
+        const body = Array.isArray(steps)
+          ? steps.map((s) => formatStructuredAnswerValue(s)).filter(Boolean).join("\n")
+          : formatStructuredAnswerValue(steps);
+        if (!body) return "";
+        const cleanLabel = String(label || "").trim();
+        return cleanLabel ? `(${cleanLabel})\n${body}` : body;
+      })
+      .filter(Boolean)
+      .join("\n\n");
+  }
+  return String(working).trim();
+};
+
+const formatFinalBlock = (finalValue) => {
+  if (finalValue === undefined || finalValue === null) return "";
+  if (typeof finalValue === "string") return finalValue.trim();
+  if (Array.isArray(finalValue)) {
+    return finalValue
+      .map((item) => formatStructuredAnswerValue(item))
+      .filter(Boolean)
+      .join("\n");
+  }
+  if (typeof finalValue === "object") {
+    return Object.entries(finalValue)
+      .map(([label, val]) => {
+        const formatted = formatStructuredAnswerValue(val);
+        if (!formatted) return "";
+        const cleanLabel = String(label || "").trim();
+        return cleanLabel ? `${cleanLabel}: ${formatted}` : formatted;
+      })
+      .filter(Boolean)
+      .join("\n");
+  }
+  return String(finalValue).trim();
+};
+
+const extractStructuredSolutionFields = (ans) => {
+  if (!ans || typeof ans !== "object" || Array.isArray(ans)) {
+    return { workingText: "", finalText: "" };
+  }
+  const workingText = ans.working !== undefined ? formatWorkingBlock(ans.working) : "";
+  const finalText = ans.final !== undefined ? formatFinalBlock(ans.final) : "";
+  return { workingText, finalText };
 };
 
 const normalizeStructuredPartsItem = (item, contextHint = "") => {
@@ -675,10 +776,26 @@ const normalizeStructuredPartsItem = (item, contextHint = "") => {
 
   const questionLines = [];
   const answerLines = [];
+  const collectedQuestionImages = [
+    ...toStringArray(item.image),
+    ...toStringArray(item.question_images),
+    ...toStringArray(item.specimen_images),
+  ];
+  const collectedAnswerImages = [
+    ...toStringArray(item.answerImages),
+    ...toStringArray(item.answer_images),
+    ...toStringArray(item.solutionImages),
+    ...toStringArray(item.solution_images),
+  ];
+
   const normalizedParts = item.parts.map((part) => {
     const label = String(part?.label || "").trim();
     const partQuestion =
-      typeof part?.question === "string" ? part.question.trim() : "";
+      typeof part?.question === "string" && part.question.trim()
+        ? part.question.trim()
+        : typeof part?.text === "string"
+          ? part.text.trim()
+          : "";
     const partAnswerText = formatStructuredAnswerValue(part?.answer);
 
     if (partQuestion) {
@@ -687,6 +804,18 @@ const normalizeStructuredPartsItem = (item, contextHint = "") => {
     if (partAnswerText) {
       answerLines.push(label ? `${label} ${partAnswerText}` : partAnswerText);
     }
+
+    collectedQuestionImages.push(
+      ...toStringArray(part?.image),
+      ...toStringArray(part?.question_images),
+      ...toStringArray(part?.specimen_images),
+    );
+    collectedAnswerImages.push(
+      ...toStringArray(part?.answerImages),
+      ...toStringArray(part?.answer_images),
+      ...toStringArray(part?.solutionImages),
+      ...toStringArray(part?.solution_images),
+    );
 
     const subSource = Array.isArray(part?.sub)
       ? part.sub
@@ -699,7 +828,11 @@ const normalizeStructuredPartsItem = (item, contextHint = "") => {
       normalizedSub = subSource.map((subItem) => {
         const subLabel = String(subItem?.label || "").trim();
         const subQ =
-          typeof subItem?.question === "string" ? subItem.question.trim() : "";
+          typeof subItem?.question === "string" && subItem.question.trim()
+            ? subItem.question.trim()
+            : typeof subItem?.text === "string"
+              ? subItem.text.trim()
+              : "";
         const subAns = formatStructuredAnswerValue(subItem?.answer);
         const prefix = [label, subLabel].filter(Boolean).join(" ");
         if (subQ) {
@@ -708,6 +841,17 @@ const normalizeStructuredPartsItem = (item, contextHint = "") => {
         if (subAns) {
           answerLines.push(prefix ? `${prefix} ${subAns}` : subAns);
         }
+        collectedQuestionImages.push(
+          ...toStringArray(subItem?.image),
+          ...toStringArray(subItem?.question_images),
+          ...toStringArray(subItem?.specimen_images),
+        );
+        collectedAnswerImages.push(
+          ...toStringArray(subItem?.answerImages),
+          ...toStringArray(subItem?.answer_images),
+          ...toStringArray(subItem?.solutionImages),
+          ...toStringArray(subItem?.solution_images),
+        );
         return {
           ...subItem,
           answerText: subAns,
@@ -725,22 +869,31 @@ const normalizeStructuredPartsItem = (item, contextHint = "") => {
   const headerParts = [item.title, item.topic, item.intro]
     .map((v) => (typeof v === "string" ? v.trim() : ""))
     .filter(Boolean);
+  const stemText = [item.text, item.prompt, item.question]
+    .find((v) => typeof v === "string" && v.trim() !== "") || "";
 
-  const combinedText =
-    [item.text, item.prompt, item.question]
-      .find((v) => typeof v === "string" && v.trim() !== "") ||
-    [...new Set([...headerParts, ...questionLines])].filter(Boolean).join("\n\n");
+  const combinedText = stemText
+    ? questionLines.length > 0 && !questionLines.every((line) => stemText.includes(line))
+      ? [stemText, ...questionLines].join("\n")
+      : stemText
+    : [...new Set([...headerParts, ...questionLines])].filter(Boolean).join("\n\n");
 
+  const itemFormattedAnswer = formatStructuredAnswerValue(item.answer);
+  const { workingText, finalText } = extractStructuredSolutionFields(item.answer);
+  const existingSample = formatStructuredAnswerValue(
+    item.sampleAnswer || item.sample_answer || item.modelAnswer || item.model_answer,
+  );
   const combinedAnswer =
-    [item.sampleAnswer, item.sample_answer, item.modelAnswer, item.model_answer]
-      .find((v) => typeof v === "string" && v.trim() !== "") ||
-    answerLines.join("\n");
+    existingSample || itemFormattedAnswer || answerLines.join("\n\n");
 
+  const uniqueQuestionImages = [...new Set(collectedQuestionImages)];
+  const uniqueAnswerImages = [...new Set(collectedAnswerImages)];
   const images =
-    item.image ||
-    item.question_images ||
-    item.specimen_images ||
-    undefined;
+    uniqueQuestionImages.length === 1
+      ? uniqueQuestionImages[0]
+      : uniqueQuestionImages.length > 1
+        ? uniqueQuestionImages
+        : undefined;
 
   return {
     ...item,
@@ -752,10 +905,13 @@ const normalizeStructuredPartsItem = (item, contextHint = "") => {
     ...(combinedAnswer
       ? {
           sampleAnswer: combinedAnswer,
-          modelAnswer: item.modelAnswer || combinedAnswer,
+          modelAnswer: formatStructuredAnswerValue(item.modelAnswer) || combinedAnswer,
         }
       : {}),
+    ...(workingText ? { working: workingText } : {}),
+    ...(finalText ? { finalAnswer: finalText } : {}),
     ...(images ? { image: images } : {}),
+    ...(uniqueAnswerImages.length > 0 ? { answerImages: uniqueAnswerImages } : {}),
     ...(isPractical && !item.answerPlaceholder
       ? {
           answerPlaceholder:

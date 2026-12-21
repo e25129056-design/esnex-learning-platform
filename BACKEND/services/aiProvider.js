@@ -1,5 +1,6 @@
 const { GoogleGenAI } = require("@google/genai");
 const axios = require("axios");
+const { sanitizeEnvValue } = require("../utils/envSanitizer");
 
 const PRIMARY_GROQ_MODEL = "openai/gpt-oss-120b";
 const FALLBACK_GROQ_MODEL = "openai/gpt-oss-20b";
@@ -9,29 +10,58 @@ const GROQ_CHAT_COMPLETIONS_URL =
 const PRIMARY_GEMINI_MODEL = "gemini-4-hydrogen";
 const FALLBACK_GEMINI_MODEL = "gemini-3.5-flash-lite";
 
+const SAFE_AI_UNAVAILABLE_MESSAGE =
+  "The AI assistant is temporarily unavailable. Please try again later.";
+const SAFE_AI_NOT_CONFIGURED_MESSAGE =
+  "The AI assistant is currently unavailable. Please try again later or contact support.";
+const SAFE_AI_RATE_LIMIT_MESSAGE =
+  "The AI assistant has reached its temporary usage limit. Please wait a moment and try again later.";
+const SAFE_AI_AUTH_MESSAGE =
+  "The AI assistant is temporarily unavailable due to a service issue. Please try again later.";
+const SAFE_AI_PERMISSION_MESSAGE =
+  "The AI assistant is temporarily unavailable due to a service access issue. Please try again later.";
+const SAFE_AI_BILLING_QUOTA_MESSAGE =
+  "The AI assistant is temporarily unavailable due to a service capacity or billing limit. Please try again later.";
+const SAFE_AI_NETWORK_MESSAGE =
+  "Unable to connect to the AI assistant right now. Please try again later.";
+
+const normalizeApiKey = (val, keyName = "") => {
+  if (val === undefined || val === null) return "";
+  return sanitizeEnvValue(val, keyName);
+};
+
 const isPlaceholder = (val) => {
   const s = String(val || "").trim();
-  return !s || s.length < 16 || /your|placeholder|my_gemini|example|replace_me/i.test(s);
+  if (!s) return true;
+  return (
+    /^(your[_-]?|placeholder|my[_-]?gemini|my[_-]?groq|my[_-]?openai|example|replace[_-]?me|change[_-]?me|insert[_-]?)/i.test(
+      s,
+    ) ||
+    /^<.+>$/.test(s) ||
+    /^\[.+\]$/.test(s)
+  );
 };
 
 const resolveGroqApiKey = () => {
-  const key = process.env.GROQ_API_KEY;
-  return key && !isPlaceholder(key) ? String(key).trim() : null;
+  const key = normalizeApiKey(process.env.GROQ_API_KEY, "GROQ_API_KEY");
+  return key && !isPlaceholder(key) ? key : null;
 };
 
 const resolveGeminiApiKey = () => {
-  if (process.env.GEMINI_API_KEY && !isPlaceholder(process.env.GEMINI_API_KEY)) {
-    return String(process.env.GEMINI_API_KEY).trim();
+  const geminiKey = normalizeApiKey(process.env.GEMINI_API_KEY, "GEMINI_API_KEY");
+  if (geminiKey && !isPlaceholder(geminiKey)) {
+    return geminiKey;
   }
-  if (process.env.GOOGLE_API_KEY && !isPlaceholder(process.env.GOOGLE_API_KEY)) {
-    return String(process.env.GOOGLE_API_KEY).trim();
+  const googleKey = normalizeApiKey(process.env.GOOGLE_API_KEY, "GOOGLE_API_KEY");
+  if (googleKey && !isPlaceholder(googleKey)) {
+    return googleKey;
   }
   return null;
 };
 
 const resolveOpenAiApiKey = () => {
-  const key = process.env.OPENAI_API_KEY;
-  return key && !isPlaceholder(key) ? String(key).trim() : null;
+  const key = normalizeApiKey(process.env.OPENAI_API_KEY, "OPENAI_API_KEY");
+  return key && !isPlaceholder(key) ? key : null;
 };
 
 const getActiveProvider = (explicitProvider = null) => {
@@ -48,26 +78,32 @@ const getActiveProvider = (explicitProvider = null) => {
     String(process.env.ALLOW_LEGACY_AI_PROVIDER || "")
       .trim()
       .toLowerCase() === "true";
-  const forceGemini =
-    String(process.env.FORCE_AI_PROVIDER || "")
+  const allowGroqFallback =
+    String(process.env.ALLOW_GROQ_FALLBACK || "")
       .trim()
-      .toLowerCase() === "gemini";
+      .toLowerCase() === "true";
+  const forceProvider = String(process.env.FORCE_AI_PROVIDER || "")
+    .trim()
+    .toLowerCase();
 
-  if (forceGemini && hasGemini) {
+  if (forceProvider === "gemini") {
     return "gemini";
+  }
+
+  if (forceProvider === "groq") {
+    return "groq";
   }
 
   if (configured === "groq") {
     return "groq";
   }
 
-  // Prefer Groq whenever GROQ_API_KEY is configured, even if platform runtime defaults AI_PROVIDER=gemini
-  if (hasGroq && (!configured || configured === "auto" || configured === "gemini")) {
-    return "groq";
-  }
-
+  // Respect AI_PROVIDER=gemini even when GROQ_API_KEY is also configured.
+  // Only fall back to Groq when ALLOW_GROQ_FALLBACK=true is explicitly enabled and Gemini is absent.
   if (configured === "gemini") {
-    if (hasGemini) return "gemini";
+    if (!hasGemini && hasGroq && allowGroqFallback) {
+      return "groq";
+    }
     return "gemini";
   }
 
@@ -75,9 +111,10 @@ const getActiveProvider = (explicitProvider = null) => {
     return "openai";
   }
 
-  // Unset or auto without GROQ_API_KEY: use free-tier Gemini when configured
+  // Unset or auto: prefer Gemini when configured, otherwise Groq only when configured.
   if (hasGemini) return "gemini";
-  return "groq";
+  if (hasGroq) return "groq";
+  return "gemini";
 };
 
 const formatUserFriendlyAiError = (errOrMessage) => {
@@ -96,23 +133,30 @@ const formatUserFriendlyAiError = (errOrMessage) => {
   const lower = raw.toLowerCase();
 
   if (
+    code === "BILLING_OR_QUOTA_ERROR" ||
     code === "GEMINI_FREE_TIER_UNAVAILABLE" ||
     lower.includes("free tier is not available") ||
     lower.includes("aistudio.google.com/billing") ||
     lower.includes("project-unavailable") ||
-    (lower.includes("403") && lower.includes("gemini"))
+    lower.includes("billing")
   ) {
-    return "Gemini free tier is not available for the current Google project/key. Please set a free-tier GEMINI_API_KEY (or GROQ_API_KEY) in Settings > Secrets.";
+    return SAFE_AI_BILLING_QUOTA_MESSAGE;
+  }
+
+  if (code === "PERMISSION_DENIED" || lower.includes("permission_denied")) {
+    return SAFE_AI_PERMISSION_MESSAGE;
   }
 
   if (
     code === "AI_PROVIDER_NOT_CONFIGURED" ||
     lower.includes("groq_api_key") ||
+    lower.includes("gemini_api_key") ||
+    lower.includes("openai_api_key") ||
     lower.includes("not configured on the server") ||
     lower.includes("not configured") ||
     lower.includes("no ai provider")
   ) {
-    return "No free AI provider API key is configured. Set GEMINI_API_KEY or GROQ_API_KEY in Settings > Secrets (or backend environment variables).";
+    return SAFE_AI_NOT_CONFIGURED_MESSAGE;
   }
 
   if (
@@ -123,27 +167,39 @@ const formatUserFriendlyAiError = (errOrMessage) => {
     lower.includes("quota") ||
     lower.includes("resource_exhausted")
   ) {
-    return "The free AI service has reached its temporary usage limit. Please wait a moment and try again later.";
+    return SAFE_AI_RATE_LIMIT_MESSAGE;
   }
 
   if (
     code === "INVALID_API_KEY" ||
     status === 401 ||
     lower.includes("invalid api key") ||
-    lower.includes("api_key_invalid")
+    lower.includes("api_key_invalid") ||
+    lower.includes("api key not valid")
   ) {
-    return "AI provider authentication failed on the backend server. Please verify GEMINI_API_KEY or GROQ_API_KEY in Settings > Secrets.";
+    return SAFE_AI_AUTH_MESSAGE;
   }
 
-  if (code === "MODEL_UNAVAILABLE" || lower.includes("model is unavailable")) {
-    return "The configured AI model is temporarily unavailable. Please try again later.";
+  if (
+    code === "MODEL_UNAVAILABLE" ||
+    code === "MODEL_ACCESS_ERROR" ||
+    lower.includes("model is unavailable")
+  ) {
+    return SAFE_AI_UNAVAILABLE_MESSAGE;
   }
 
-  if (code === "NETWORK_ERROR" || lower.includes("unable to connect") || lower.includes("unable to reach")) {
-    return "Unable to connect to the free AI service right now. Please try again later.";
+  if (
+    code === "NETWORK_ERROR" ||
+    lower.includes("unable to connect") ||
+    lower.includes("unable to reach") ||
+    lower.includes("timeout") ||
+    lower.includes("econn") ||
+    lower.includes("enotfound")
+  ) {
+    return SAFE_AI_NETWORK_MESSAGE;
   }
 
-  return raw.trim() || "AI service is temporarily unavailable. Please try again later.";
+  return SAFE_AI_UNAVAILABLE_MESSAGE;
 };
 
 const getEffectiveGroqModel = (requestedModel) => {
@@ -261,12 +317,11 @@ const classifyGroqError = (err) => {
 
   if (status === 429 || apiCode.includes("rate_limit") || lower.includes("rate limit")) {
     const retryAfter = err?.response?.headers?.["retry-after"] || null;
-    const formatted = new Error(
-      "The free AI service has reached its temporary usage limit. Please try again in a few moments.",
-    );
+    const formatted = new Error(SAFE_AI_RATE_LIMIT_MESSAGE);
     formatted.status = 429;
     formatted.code = "RATE_LIMIT";
     formatted.provider = "groq";
+    formatted.upstreamStatus = status || 429;
     formatted.retryAfter = retryAfter;
     formatted.upstreamMessage = rawMsg;
     return formatted;
@@ -278,23 +333,21 @@ const classifyGroqError = (err) => {
     apiCode.includes("invalid_api_key") ||
     lower.includes("invalid api key")
   ) {
-    const formatted = new Error(
-      "Groq API authentication failed. Please verify GROQ_API_KEY in backend environment variables.",
-    );
-    formatted.status = 401;
-    formatted.code = "INVALID_API_KEY";
+    const formatted = new Error(SAFE_AI_AUTH_MESSAGE);
+    formatted.status = status === 403 ? 503 : 401;
+    formatted.code = status === 403 ? "PERMISSION_DENIED" : "INVALID_API_KEY";
     formatted.provider = "groq";
+    formatted.upstreamStatus = status || 401;
     formatted.upstreamMessage = rawMsg;
     return formatted;
   }
 
   if (isModelNotFoundError(err)) {
-    const formatted = new Error(
-      "The configured Groq AI model is unavailable. Check GROQ_MODEL in backend environment variables.",
-    );
+    const formatted = new Error(SAFE_AI_UNAVAILABLE_MESSAGE);
     formatted.status = 502;
     formatted.code = "MODEL_UNAVAILABLE";
     formatted.provider = "groq";
+    formatted.upstreamStatus = status || 404;
     formatted.upstreamMessage = rawMsg;
     return formatted;
   }
@@ -309,22 +362,20 @@ const classifyGroqError = (err) => {
       lower.includes("network") ||
       lower.includes("timeout"))
   ) {
-    const formatted = new Error(
-      "Unable to connect to the free AI service right now. Please try again later.",
-    );
+    const formatted = new Error(SAFE_AI_NETWORK_MESSAGE);
     formatted.status = 503;
     formatted.code = "NETWORK_ERROR";
     formatted.provider = "groq";
+    formatted.upstreamStatus = 0;
     formatted.upstreamMessage = rawMsg;
     return formatted;
   }
 
-  const formatted = new Error(
-    `AI provider request failed (${status || "error"}): ${rawMsg}`,
-  );
+  const formatted = new Error(SAFE_AI_UNAVAILABLE_MESSAGE);
   formatted.status = status >= 400 && status < 600 ? status : 502;
   formatted.code = apiCode || "PROVIDER_ERROR";
   formatted.provider = "groq";
+  formatted.upstreamStatus = status || 0;
   formatted.upstreamMessage = rawMsg;
   return formatted;
 };
@@ -339,12 +390,11 @@ async function runGroqCompletion({
 }) {
   const apiKey = resolveGroqApiKey();
   if (!apiKey) {
-    const err = new Error(
-      "Groq AI is not configured on the server. Set GROQ_API_KEY in backend environment variables.",
-    );
+    const err = new Error(SAFE_AI_NOT_CONFIGURED_MESSAGE);
     err.status = 503;
     err.code = "AI_PROVIDER_NOT_CONFIGURED";
     err.provider = "groq";
+    err.upstreamMessage = "Groq credentials are not configured.";
     throw err;
   }
 
@@ -444,8 +494,10 @@ async function runGroqCompletion({
   throw lastError || new Error("Groq request failed");
 }
 
-const isGemini4Model = (name = "") =>
-  String(name || "").toLowerCase().startsWith("gemini-4");
+const omitsSamplingParams = (name = "") => {
+  const lower = String(name || "").toLowerCase();
+  return lower.startsWith("gemini-4") || lower === "gemini-helium";
+};
 
 const extractInteractionText = (interaction) => {
   if (!interaction) return "";
@@ -481,96 +533,251 @@ const extractInteractionText = (interaction) => {
   return "";
 };
 
-const classifyGeminiError = (err) => {
-  const status = Number(err?.status || err?.response?.status || err?.code || 0);
+const buildGeminiError = ({
+  message,
+  status,
+  code,
+  upstreamStatus,
+  apiStatus,
+  upstreamMessage,
+  retryable = false,
+  fallbackEligible = false,
+  model = null,
+}) => {
+  const formatted = new Error(message);
+  formatted.status = status;
+  formatted.code = code;
+  formatted.provider = "gemini";
+  formatted.upstreamStatus = upstreamStatus || 0;
+  formatted.apiStatus = apiStatus || null;
+  formatted.upstreamMessage = upstreamMessage;
+  formatted.retryable = retryable;
+  formatted.fallbackEligible = fallbackEligible;
+  if (model) formatted.model = model;
+  return formatted;
+};
+
+const classifyGeminiError = (err, model = null) => {
+  const status = Number(
+    err?.status ||
+      err?.response?.status ||
+      err?.error?.code ||
+      (typeof err?.code === "number" ? err.code : 0) ||
+      0,
+  );
+  const apiStatus = String(
+    err?.error?.status ||
+      err?.response?.data?.error?.status ||
+      (typeof err?.code === "string" ? err.code : "") ||
+      "",
+  ).toUpperCase();
   const rawMsg = String(
-    err?.message || err?.response?.data?.error?.message || "Gemini request failed",
+    err?.error?.message ||
+      err?.response?.data?.error?.message ||
+      err?.message ||
+      "Gemini request failed",
   );
   const lower = rawMsg.toLowerCase();
 
-  if (
-    status === 429 ||
-    lower.includes("429") ||
-    lower.includes("resource_exhausted") ||
-    lower.includes("rate limit") ||
-    lower.includes("quota")
-  ) {
-    const formatted = new Error(
-      "The free Gemini AI service has reached its temporary usage limit. Please wait a moment and try again later.",
-    );
-    formatted.status = 429;
-    formatted.code = "RATE_LIMIT";
-    formatted.provider = "gemini";
-    formatted.upstreamMessage = rawMsg;
-    return formatted;
-  }
-
-  if (
-    status === 403 ||
-    lower.includes("403") ||
-    lower.includes("free tier is not available") ||
-    lower.includes("permission_denied") ||
-    lower.includes("billing") ||
-    lower.includes("project-unavailable")
-  ) {
-    const formatted = new Error(
-      "Gemini free tier is not available for the current Google project/key. Please set a free-tier GEMINI_API_KEY (or GROQ_API_KEY) in Settings > Secrets.",
-    );
-    formatted.status = 503;
-    formatted.code = "GEMINI_FREE_TIER_UNAVAILABLE";
-    formatted.provider = "gemini";
-    formatted.upstreamMessage = rawMsg;
-    return formatted;
-  }
-
+  // 1. Invalid API key / authentication failures (401 or API_KEY_INVALID, even when Google returns 400)
   if (
     status === 401 ||
+    apiStatus === "UNAUTHENTICATED" ||
+    apiStatus === "API_KEY_INVALID" ||
     lower.includes("api_key_invalid") ||
-    lower.includes("invalid api key")
+    lower.includes("api key not valid") ||
+    lower.includes("invalid api key") ||
+    lower.includes("invalid authentication credentials")
   ) {
-    const formatted = new Error(
-      "The configured Gemini API key is invalid. Please check GEMINI_API_KEY in Settings > Secrets.",
-    );
-    formatted.status = 503;
-    formatted.code = "INVALID_API_KEY";
-    formatted.provider = "gemini";
-    formatted.upstreamMessage = rawMsg;
-    return formatted;
+    return buildGeminiError({
+      message: SAFE_AI_AUTH_MESSAGE,
+      status: 503,
+      code: "INVALID_API_KEY",
+      upstreamStatus: status || 401,
+      apiStatus: apiStatus || "UNAUTHENTICATED",
+      upstreamMessage: rawMsg,
+      retryable: false,
+      fallbackEligible: false,
+      model,
+    });
   }
 
-  if (isModelNotFoundError(err)) {
-    const formatted = new Error(
-      "The configured Gemini model is temporarily unavailable. Please try again later.",
-    );
-    formatted.status = 502;
-    formatted.code = "MODEL_UNAVAILABLE";
-    formatted.provider = "gemini";
-    formatted.upstreamMessage = rawMsg;
-    return formatted;
+  // 2. Model-specific access or paid-tier model restriction (eligible for fallback model)
+  const isModelAccessDenied =
+    (status === 403 || apiStatus === "PERMISSION_DENIED" || lower.includes("permission_denied")) &&
+    (lower.includes("does not have access to model") ||
+      lower.includes("model access") ||
+      lower.includes("requires a paid") ||
+      lower.includes("paid-only model") ||
+      (lower.includes("model") && lower.includes("access denied")));
+  if (isModelAccessDenied) {
+    return buildGeminiError({
+      message: SAFE_AI_UNAVAILABLE_MESSAGE,
+      status: 502,
+      code: "MODEL_ACCESS_ERROR",
+      upstreamStatus: status || 403,
+      apiStatus: apiStatus || "PERMISSION_DENIED",
+      upstreamMessage: rawMsg,
+      retryable: false,
+      fallbackEligible: true,
+      model,
+    });
   }
 
+  // 3. Project-level billing or free-tier unavailability (do not mask unrelated 403s)
+  const isBillingOrFreeTierError =
+    lower.includes("free tier is not available") ||
+    lower.includes("aistudio.google.com/billing") ||
+    lower.includes("project-unavailable") ||
+    lower.includes("billing is not enabled") ||
+    lower.includes("billing must be enabled") ||
+    lower.includes("billing account") ||
+    lower.includes("quota exceeded for billing") ||
+    (lower.includes("billing") && !lower.includes("model"));
+  if (isBillingOrFreeTierError) {
+    return buildGeminiError({
+      message: SAFE_AI_BILLING_QUOTA_MESSAGE,
+      status: 503,
+      code: "BILLING_OR_QUOTA_ERROR",
+      upstreamStatus: status || 403,
+      apiStatus: apiStatus || null,
+      upstreamMessage: rawMsg,
+      retryable: false,
+      fallbackEligible: false,
+      model,
+    });
+  }
+
+  // 4. Rate limit / temporary quota errors (429 / RESOURCE_EXHAUSTED)
   if (
+    status === 429 ||
+    apiStatus === "RESOURCE_EXHAUSTED" ||
+    lower.includes("resource_exhausted") ||
+    lower.includes("rate limit") ||
+    lower.includes("rate_limit") ||
+    lower.includes("quota")
+  ) {
+    return buildGeminiError({
+      message: SAFE_AI_RATE_LIMIT_MESSAGE,
+      status: 429,
+      code: "RATE_LIMIT",
+      upstreamStatus: status || 429,
+      apiStatus: apiStatus || "RESOURCE_EXHAUSTED",
+      upstreamMessage: rawMsg,
+      retryable: true,
+      fallbackEligible: true,
+      model,
+    });
+  }
+
+  // 5. Permission / API restriction errors (HTTP 403 / PERMISSION_DENIED) — never retry or fall back
+  if (
+    status === 403 ||
+    apiStatus === "PERMISSION_DENIED" ||
+    lower.includes("permission_denied") ||
+    lower.includes("api has not been used in project") ||
+    lower.includes("requests from referer") ||
+    lower.includes("requests from this ip") ||
+    lower.includes("caller does not have permission") ||
+    lower.includes("api key expired") ||
+    lower.includes("service disabled")
+  ) {
+    return buildGeminiError({
+      message: SAFE_AI_PERMISSION_MESSAGE,
+      status: 503,
+      code: "PERMISSION_DENIED",
+      upstreamStatus: status || 403,
+      apiStatus: apiStatus || "PERMISSION_DENIED",
+      upstreamMessage: rawMsg,
+      retryable: false,
+      fallbackEligible: false,
+      model,
+    });
+  }
+
+  // 6. Model availability / not found errors (404 / deprecated / unsupported model)
+  if (
+    isModelNotFoundError(err) ||
+    apiStatus === "NOT_FOUND" ||
+    (lower.includes("model") &&
+      (lower.includes("not available") ||
+        lower.includes("not supported") ||
+        lower.includes("no longer available") ||
+        lower.includes("deprecated") ||
+        lower.includes("unavailable")))
+  ) {
+    return buildGeminiError({
+      message: SAFE_AI_UNAVAILABLE_MESSAGE,
+      status: 502,
+      code: "MODEL_UNAVAILABLE",
+      upstreamStatus: status || 404,
+      apiStatus: apiStatus || "NOT_FOUND",
+      upstreamMessage: rawMsg,
+      retryable: false,
+      fallbackEligible: true,
+      model,
+    });
+  }
+
+  // 7. Network and timeout errors
+  if (
+    err?.code === "ECONNABORTED" ||
+    err?.code === "ETIMEDOUT" ||
+    err?.code === "ECONNREFUSED" ||
+    err?.code === "ENOTFOUND" ||
+    err?.code === "ECONNRESET" ||
     lower.includes("network") ||
     lower.includes("timeout") ||
+    lower.includes("timed out") ||
     lower.includes("econn") ||
-    lower.includes("enotfound")
+    lower.includes("enotfound") ||
+    lower.includes("fetch failed")
   ) {
-    const formatted = new Error(
-      "Unable to connect to the free Gemini AI service right now. Please try again later.",
-    );
-    formatted.status = 503;
-    formatted.code = "NETWORK_ERROR";
-    formatted.provider = "gemini";
-    formatted.upstreamMessage = rawMsg;
-    return formatted;
+    return buildGeminiError({
+      message: SAFE_AI_NETWORK_MESSAGE,
+      status: 503,
+      code: "NETWORK_ERROR",
+      upstreamStatus: 0,
+      apiStatus: apiStatus || null,
+      upstreamMessage: rawMsg,
+      retryable: false,
+      fallbackEligible: false,
+      model,
+    });
   }
 
-  const formatted = new Error(rawMsg);
-  formatted.status = status >= 400 && status < 600 ? status : 502;
-  formatted.code = "PROVIDER_ERROR";
-  formatted.provider = "gemini";
-  formatted.upstreamMessage = rawMsg;
-  return formatted;
+  // 8. Transient upstream service unavailability (503/504/UNAVAILABLE)
+  if (
+    status === 503 ||
+    status === 504 ||
+    apiStatus === "UNAVAILABLE" ||
+    apiStatus === "DEADLINE_EXCEEDED"
+  ) {
+    return buildGeminiError({
+      message: SAFE_AI_UNAVAILABLE_MESSAGE,
+      status: 503,
+      code: "PROVIDER_UNAVAILABLE",
+      upstreamStatus: status || 503,
+      apiStatus: apiStatus || "UNAVAILABLE",
+      upstreamMessage: rawMsg,
+      retryable: true,
+      fallbackEligible: true,
+      model,
+    });
+  }
+
+  // 9. All other upstream errors
+  return buildGeminiError({
+    message: SAFE_AI_UNAVAILABLE_MESSAGE,
+    status: status >= 400 && status < 600 ? status : 502,
+    code: "PROVIDER_ERROR",
+    upstreamStatus: status || 0,
+    apiStatus: apiStatus || null,
+    upstreamMessage: rawMsg,
+    retryable: false,
+    fallbackEligible: false,
+    model,
+  });
 };
 
 const runGeminiInteraction = async (
@@ -583,10 +790,12 @@ const runGeminiInteraction = async (
       : [modelName, FALLBACK_GEMINI_MODEL];
 
   let lastError = null;
-  for (const targetModel of candidateModels) {
+  for (let modelIdx = 0; modelIdx < candidateModels.length; modelIdx += 1) {
+    const targetModel = candidateModels[modelIdx];
+    const isPrimaryModel = modelIdx === 0;
     for (let attempt = 0; attempt < 2; attempt += 1) {
       try {
-        const generationConfig = isGemini4Model(targetModel)
+        const generationConfig = omitsSamplingParams(targetModel)
           ? { thinking_level: "low" }
           : {
               temperature,
@@ -612,31 +821,30 @@ const runGeminiInteraction = async (
         }
         return {
           content: text,
-          provider: targetModel === modelName ? "gemini" : "gemini-fallback",
+          provider: isPrimaryModel ? "gemini" : "gemini-fallback",
           model: targetModel,
         };
       } catch (err) {
-        const classified = classifyGeminiError(err);
+        const classified = classifyGeminiError(err, targetModel);
         lastError = classified;
-        if (classified.code === "GEMINI_FREE_TIER_UNAVAILABLE" || classified.code === "INVALID_API_KEY") {
+
+        // Never retry or fall back on invalid credentials, permissions, billing, network, or non-eligible errors
+        if (!classified.fallbackEligible) {
           throw classified;
         }
-        const rateLimited = classified.code === "RATE_LIMIT";
-        const missingModel = classified.code === "MODEL_UNAVAILABLE";
 
-        if (rateLimited && attempt === 0 && targetModel === modelName) {
+        if (classified.code === "RATE_LIMIT" && attempt === 0 && isPrimaryModel) {
           await sleep(1200);
           continue;
         }
-        if (rateLimited || missingModel) {
-          break;
-        }
+
+        // Eligible for fallback model: move to the next candidate model
         break;
       }
     }
   }
 
-  throw lastError || classifyGeminiError(new Error("Gemini interaction failed"));
+  throw lastError || classifyGeminiError(new Error("Gemini interaction failed"), modelName);
 };
 
 async function runOpenAiChat({
@@ -700,9 +908,11 @@ async function callProvider({
   if (activeProvider === "gemini") {
     const ai = getGeminiClient();
     if (!ai) {
-      const err = new Error("Gemini API key is not configured.");
+      const err = new Error(SAFE_AI_NOT_CONFIGURED_MESSAGE);
       err.status = 503;
       err.code = "AI_PROVIDER_NOT_CONFIGURED";
+      err.provider = "gemini";
+      err.upstreamMessage = "Gemini credentials are not configured.";
       throw err;
     }
     const modelName = getEffectiveGeminiModel(model);
@@ -725,9 +935,10 @@ async function callProvider({
     });
   }
 
-  const err = new Error(`Unsupported AI provider: ${activeProvider}`);
+  const err = new Error(SAFE_AI_NOT_CONFIGURED_MESSAGE);
   err.status = 500;
   err.code = "UNSUPPORTED_PROVIDER";
+  err.upstreamMessage = `Unsupported AI provider: ${activeProvider}`;
   throw err;
 }
 
@@ -784,9 +995,11 @@ async function chat({
   if (activeProvider === "gemini") {
     const ai = getGeminiClient();
     if (!ai) {
-      const err = new Error("Gemini API key is not configured.");
+      const err = new Error(SAFE_AI_NOT_CONFIGURED_MESSAGE);
       err.status = 503;
       err.code = "AI_PROVIDER_NOT_CONFIGURED";
+      err.provider = "gemini";
+      err.upstreamMessage = "Gemini credentials are not configured.";
       throw err;
     }
     const modelName = getEffectiveGeminiModel(model);
@@ -826,9 +1039,10 @@ async function chat({
     });
   }
 
-  const err = new Error(`Unsupported AI provider: ${activeProvider}`);
+  const err = new Error(SAFE_AI_NOT_CONFIGURED_MESSAGE);
   err.status = 500;
   err.code = "UNSUPPORTED_PROVIDER";
+  err.upstreamMessage = `Unsupported AI provider: ${activeProvider}`;
   throw err;
 }
 
@@ -842,6 +1056,10 @@ module.exports = {
   getEffectiveGroqModel,
   getEffectiveGeminiModel,
   resolveGroqApiKey,
+  resolveGeminiApiKey,
+  normalizeApiKey,
+  classifyGeminiError,
+  runGeminiInteraction,
   formatUserFriendlyAiError,
   PRIMARY_GROQ_MODEL,
   FALLBACK_GROQ_MODEL,

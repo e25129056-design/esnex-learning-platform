@@ -231,15 +231,19 @@ async function run() {
       delete process.env.ALLOW_LEGACY_AI_PROVIDER;
       delete process.env.FORCE_AI_PROVIDER;
       delete process.env.GROQ_MODEL;
+      assert.strictEqual(aiProvider.getActiveProvider(), "gemini");
+      assert.strictEqual(aiProvider.getEffectiveModel(), "gemini-4-hydrogen");
+
+      process.env.AI_PROVIDER = "groq";
       assert.strictEqual(aiProvider.getActiveProvider(), "groq");
       assert.strictEqual(aiProvider.getEffectiveModel(), "openai/gpt-oss-120b");
 
       process.env.GROQ_MODEL = "openai/gpt-oss-20b";
       assert.strictEqual(aiProvider.getEffectiveModel(), "openai/gpt-oss-20b");
 
-      // Even when runtime defaults AI_PROVIDER=gemini, configured GROQ_API_KEY prefers Groq
+      // When AI_PROVIDER=gemini, Gemini must remain selected even if GROQ_API_KEY is configured
       process.env.AI_PROVIDER = "gemini";
-      assert.strictEqual(aiProvider.getActiveProvider(), "groq");
+      assert.strictEqual(aiProvider.getActiveProvider(), "gemini");
 
       // Removing GROQ_API_KEY falls back to free-tier Gemini
       delete process.env.GROQ_API_KEY;
@@ -398,7 +402,9 @@ async function run() {
       await aiAssistantController.test(diagCall.req, diagCall.res);
       assert.strictEqual(diagCall.res.data.activeProvider, "groq");
       assert.strictEqual(diagCall.res.data.resolvedModel, "openai/gpt-oss-120b");
-      assert.strictEqual(diagCall.res.data.env.GROQ_API_KEY.prefix, "gsk_...");
+      assert.strictEqual(diagCall.res.data.configured, true);
+      assert.strictEqual(diagCall.res.data.fallbackConfigured, true);
+      assert.strictEqual(diagCall.res.data.env, undefined);
       assert.ok(
         !JSON.stringify(diagCall.res.data).includes("gsk_super_secret_do_not_leak_9999"),
         "Diagnostic output must never leak full secret key",

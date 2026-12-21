@@ -38,6 +38,108 @@ const normalizeQuestionImage = (image, bankPath) => {
     .join("/")}`;
 };
 
+const formatWorkingText = (working) => {
+  if (working === undefined || working === null) return "";
+  if (typeof working === "string") return working.trim();
+  if (Array.isArray(working)) {
+    return working.map((step) => formatAnswerText(step)).filter(Boolean).join("\n");
+  }
+  if (typeof working === "object") {
+    return Object.entries(working)
+      .map(([label, steps]) => {
+        const body = Array.isArray(steps)
+          ? steps.map((s) => formatAnswerText(s)).filter(Boolean).join("\n")
+          : formatAnswerText(steps);
+        if (!body) return "";
+        const cleanLabel = String(label || "").trim();
+        return cleanLabel ? `(${cleanLabel})\n${body}` : body;
+      })
+      .filter(Boolean)
+      .join("\n\n");
+  }
+  return String(working).trim();
+};
+
+const formatFinalText = (finalValue) => {
+  if (finalValue === undefined || finalValue === null) return "";
+  if (typeof finalValue === "string") return finalValue.trim();
+  if (Array.isArray(finalValue)) {
+    return finalValue.map((item) => formatAnswerText(item)).filter(Boolean).join("\n");
+  }
+  if (typeof finalValue === "object") {
+    return Object.entries(finalValue)
+      .map(([label, val]) => {
+        const formatted = formatAnswerText(val);
+        if (!formatted) return "";
+        const cleanLabel = String(label || "").trim();
+        return cleanLabel ? `${cleanLabel}: ${formatted}` : formatted;
+      })
+      .filter(Boolean)
+      .join("\n");
+  }
+  return String(finalValue).trim();
+};
+
+const formatAnswerText = (value) => {
+  if (value === undefined || value === null) return "";
+  if (typeof value === "string") return value.trim();
+  if (typeof value === "number" || typeof value === "boolean") return String(value).trim();
+  if (Array.isArray(value)) {
+    return value.map((item) => formatAnswerText(item)).filter(Boolean).join("\n");
+  }
+  if (typeof value === "object") {
+    if (Array.isArray(value.columns) && Array.isArray(value.rows)) {
+      const header = value.columns.join(" | ");
+      const rows = value.rows
+        .map((row) =>
+          Array.isArray(row) ? row.join(" | ") : Object.values(row || {}).join(" | "),
+        )
+        .join("\n");
+      return [header, rows].filter(Boolean).join("\n");
+    }
+    const hasWorking = value.working !== undefined && value.working !== null;
+    const hasFinal = value.final !== undefined && value.final !== null;
+    if (hasWorking || hasFinal) {
+      const sections = [];
+      if (hasWorking) {
+        const workingText = formatWorkingText(value.working);
+        if (workingText) sections.push(`Working / Steps:\n${workingText}`);
+      }
+      if (hasFinal) {
+        const finalText = formatFinalText(value.final);
+        if (finalText) sections.push(`Final Answer:\n${finalText}`);
+      }
+      const extras = Object.entries(value)
+        .filter(([key]) => key !== "working" && key !== "final")
+        .map(([key, val]) => {
+          const formatted = formatAnswerText(val);
+          if (!formatted) return "";
+          return key.trim() ? `${key}: ${formatted}` : formatted;
+        })
+        .filter(Boolean);
+      if (extras.length > 0) sections.push(extras.join("\n"));
+      return sections.join("\n\n");
+    }
+    return Object.entries(value)
+      .map(([key, val]) => {
+        const formatted = formatAnswerText(val);
+        if (!formatted) return "";
+        return key.trim() ? `${key}: ${formatted}` : formatted;
+      })
+      .filter(Boolean)
+      .join("\n");
+  }
+  return String(value).trim();
+};
+
+const normalizeImageList = (raw, bankPath) => {
+  if (!raw) return [];
+  const items = Array.isArray(raw) ? raw : [raw];
+  return items
+    .map((entry) => normalizeQuestionImage(entry, bankPath))
+    .filter((entry) => typeof entry === "string" && entry.trim() !== "");
+};
+
 const normalizeQuestionItems = (questions = [], bankPath = "") => {
   const seen = new Set();
 
@@ -91,16 +193,25 @@ const normalizeQuestionItems = (questions = [], bankPath = "") => {
     const typeLower = String(normalizedType || "").trim().toLowerCase();
     const isWrittenQuestion = !hasOptions && WRITTEN_TYPE_SET.has(typeLower);
 
-    const sampleAnswer =
+    const rawAnswerObj =
+      question.answer && typeof question.answer === "object" && !Array.isArray(question.answer)
+        ? question.answer
+        : null;
+    const extractedWorking =
+      formatWorkingText(question.working || question.steps || rawAnswerObj?.working);
+    const extractedFinal =
+      formatFinalText(question.finalAnswer || question.final_answer || rawAnswerObj?.final);
+
+    const rawSampleCandidate =
       question.sampleAnswer ||
       question.sample_answer ||
       question.sample_answer_summary ||
       question.modelAnswer ||
       question.model_answer ||
-      (isWrittenQuestion && typeof question.answer === "string"
-        ? question.answer
-        : "") ||
+      (isWrittenQuestion ? question.answer : "") ||
       "";
+    const sampleAnswer = formatAnswerText(rawSampleCandidate);
+    const modelAnswer = formatAnswerText(question.modelAnswer || question.model_answer) || sampleAnswer;
 
     let correctAnswer = isWrittenQuestion
       ? undefined
@@ -145,16 +256,52 @@ const normalizeQuestionItems = (questions = [], bankPath = "") => {
         ? {
             correctAnswer: undefined,
             answer: undefined,
-            modelAnswer: question.modelAnswer || sampleAnswer,
+            modelAnswer,
           }
         : {
             correctAnswer,
             answer: correctAnswer,
           }),
       sampleAnswer,
+      ...(extractedWorking ? { working: extractedWorking } : {}),
+      ...(extractedFinal ? { finalAnswer: extractedFinal } : {}),
       text: resolvedText,
       prompt: question.prompt || resolvedText,
     };
+  };
+
+  const normalizePartImages = (parts) => {
+    if (!Array.isArray(parts)) return parts;
+    return parts.map((part) => {
+      if (!part || typeof part !== "object") return part;
+      const partOut = { ...part };
+      if (partOut.image) partOut.image = normalizeQuestionImage(partOut.image, bankPath);
+      if (partOut.question_images) {
+        partOut.question_images = normalizeImageList(partOut.question_images, bankPath);
+      }
+      if (partOut.specimen_images) {
+        partOut.specimen_images = normalizeImageList(partOut.specimen_images, bankPath);
+      }
+      if (partOut.answer_images) {
+        partOut.answer_images = normalizeImageList(partOut.answer_images, bankPath);
+      }
+      if (partOut.answerImages) {
+        partOut.answerImages = normalizeImageList(partOut.answerImages, bankPath);
+      }
+      if (partOut.solution_images) {
+        partOut.solution_images = normalizeImageList(partOut.solution_images, bankPath);
+      }
+      if (partOut.answerText === undefined && partOut.answer !== undefined) {
+        partOut.answerText = formatAnswerText(partOut.answer);
+      }
+      if (Array.isArray(partOut.sub)) {
+        partOut.sub = normalizePartImages(partOut.sub);
+      }
+      if (Array.isArray(partOut.sub_questions)) {
+        partOut.sub_questions = normalizePartImages(partOut.sub_questions);
+      }
+      return partOut;
+    });
   };
 
   const normalizeQuestion = (question, index) => {
@@ -163,11 +310,33 @@ const normalizeQuestionItems = (questions = [], bankPath = "") => {
     ).trim();
     const rawImage =
       question.image || question.question_images || question.specimen_images;
+    const rawAnswerImages = [
+      ...normalizeImageList(question.answerImages, bankPath),
+      ...normalizeImageList(question.answer_images, bankPath),
+      ...normalizeImageList(question.solutionImages, bankPath),
+      ...normalizeImageList(question.solution_images, bankPath),
+    ];
+    const uniqueAnswerImages = [...new Set(rawAnswerImages)];
+    const formattedSample = formatAnswerText(
+      question.sampleAnswer ||
+        question.sample_answer ||
+        question.sample_answer_summary ||
+        question.modelAnswer ||
+        question.model_answer ||
+        question.answer ||
+        "",
+    );
     const normalized = {
       ...question,
       questionId: id,
       ...(rawImage
         ? { image: normalizeQuestionImage(rawImage, bankPath) }
+        : {}),
+      ...(uniqueAnswerImages.length > 0
+        ? { answerImages: uniqueAnswerImages }
+        : {}),
+      ...(Array.isArray(question.parts)
+        ? { parts: normalizePartImages(question.parts) }
         : {}),
       text:
         question.text ||
@@ -176,14 +345,7 @@ const normalizeQuestionItems = (questions = [], bankPath = "") => {
         question.title ||
         question.topic ||
         "",
-      sampleAnswer:
-        question.sampleAnswer ||
-        question.sample_answer ||
-        question.sample_answer_summary ||
-        question.modelAnswer ||
-        question.model_answer ||
-        question.answer ||
-        "",
+      sampleAnswer: formattedSample,
     };
     return normalizeOptionsAndAnswer(normalized);
   };
@@ -244,6 +406,42 @@ const filterQuestions = (questions = [], filters = {}) => {
 };
 
 const removeQuestionAnswers = (questions = []) => {
+  const sanitizePart = (part) => {
+    if (!part || typeof part !== "object") return part;
+    const plainPart = typeof part.toObject === "function" ? part.toObject() : part;
+    const {
+      answer: _answer,
+      answerText: _answerText,
+      answer_text: _answer_text,
+      answerImages: _answerImages,
+      answer_images: _answer_images,
+      solution: _solution,
+      solutionImages: _solutionImages,
+      solution_images: _solution_images,
+      working: _working,
+      steps: _steps,
+      finalAnswer: _finalAnswer,
+      final_answer: _final_answer,
+      explanation: _explanation,
+      note: _note,
+      markingScheme: _markingScheme,
+      marking_scheme: _marking_scheme,
+      rubric: _rubric,
+      ...safePart
+    } = plainPart;
+
+    if (Array.isArray(plainPart.sub)) {
+      safePart.sub = plainPart.sub.map((subItem) => sanitizePart(subItem));
+    }
+    if (Array.isArray(plainPart.sub_questions)) {
+      safePart.sub_questions = plainPart.sub_questions.map((subItem) =>
+        sanitizePart(subItem),
+      );
+    }
+
+    return safePart;
+  };
+
   const sanitize = (question) => {
     if (!question || typeof question !== "object") return question;
     const plain =
@@ -256,13 +454,23 @@ const removeQuestionAnswers = (questions = []) => {
       answer: _answer,
       answerKey: _answerKey,
       answer_key: _answer_key,
+      answerImages: _answerImages,
+      answer_images: _answer_images,
       sampleAnswer: _sampleAnswer,
+      sample_answer: _sample_answer,
+      sample_answer_summary: _sample_answer_summary,
       modelAnswer: _modelAnswer,
       model_answer: _model_answer,
       referenceAnswer: _referenceAnswer,
       reference_answer: _reference_answer,
       explanation: _explanation,
       solution: _solution,
+      solutionImages: _solutionImages,
+      solution_images: _solution_images,
+      working: _working,
+      steps: _steps,
+      finalAnswer: _finalAnswer,
+      final_answer: _final_answer,
       rationale: _rationale,
       markingScheme: _markingScheme,
       marking_scheme: _marking_scheme,
@@ -275,6 +483,10 @@ const removeQuestionAnswers = (questions = []) => {
       grading_rubric: _grading_rubric,
       ...safeFields
     } = plain;
+
+    if (Array.isArray(plain.parts)) {
+      safeFields.parts = plain.parts.map((part) => sanitizePart(part));
+    }
 
     if (Array.isArray(plain.questions)) {
       safeFields.questions = plain.questions.map((subQuestion) =>

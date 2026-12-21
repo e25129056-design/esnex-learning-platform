@@ -2,6 +2,13 @@ import { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import API from "../api/axios";
 import Navbar from "../components/Navbar";
+import QuestionImages from "../components/QuestionImages";
+import {
+  formatDisplayText,
+  extractWorkingAndFinal,
+  getQuestionImagesList,
+  getAnswerImagesList,
+} from "../utils/formatAnswer";
 import { ArrowLeft, CheckCircle2, XCircle, HelpCircle, ChevronDown } from "lucide-react";
 
 export default function ResultReview() {
@@ -29,12 +36,13 @@ export default function ResultReview() {
   }, [id]);
 
   const safeAnswer = (answer) => {
-    if (answer === undefined || answer === null || answer === "") return "Not Answered";
-    return Array.isArray(answer) ? answer.join(", ") : String(answer);
+    const text = formatDisplayText(answer);
+    return text || "Not Answered";
   };
 
   const getCorrectAnswerText = (q) => {
-    return q.correctAnswer || q.answer || q.sampleAnswer || "N/A";
+    const { finalAnswer, fullAnswer } = extractWorkingAndFinal(q);
+    return finalAnswer || fullAnswer || "N/A";
   };
 
   const isCorrectAnswer = (userAnswer, q) => {
@@ -163,8 +171,12 @@ export default function ResultReview() {
           {quiz.questions.map((q, i) => {
             const userAnswer = answers[i];
             const isCorrect = isCorrectAnswer(userAnswer, q);
-            const isUnanswered = !userAnswer || String(userAnswer).trim() === "";
+            const isUnanswered = !formatDisplayText(userAnswer);
             const isExpanded = expandedQuestion === i;
+            const { working, finalAnswer, fullAnswer } = extractWorkingAndFinal(q);
+            const questionImages = getQuestionImagesList(q);
+            const answerImages = getAnswerImagesList(q);
+            const subjectHint = quiz?.subject || quiz?.title || "";
 
             return (
               <div key={i} className="card overflow-hidden">
@@ -197,8 +209,8 @@ export default function ResultReview() {
                         {isCorrect ? "Correct" : isUnanswered ? "Unanswered" : "Incorrect"}
                       </span>
                     </div>
-                    <p className="text-base font-semibold text-[#082B59] dark:text-white">
-                      {q.question || q.text}
+                    <p className="text-base font-semibold text-[#082B59] dark:text-white whitespace-pre-line">
+                      {formatDisplayText(q.question || q.text)}
                     </p>
                   </div>
                   <ChevronDown
@@ -210,13 +222,20 @@ export default function ResultReview() {
 
                 {isExpanded && (
                   <div className="px-6 pb-6 pt-2 border-t border-slate-100 dark:border-slate-800 space-y-4">
+                    {questionImages.length > 0 && (
+                      <QuestionImages
+                        image={questionImages}
+                        questionNumber={q.number || i + 1}
+                        subject={subjectHint}
+                      />
+                    )}
                     <div className="grid md:grid-cols-2 gap-4">
                       <div className="p-4 rounded-xl bg-[#F4F7FB] dark:bg-slate-800/60">
                         <p className="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-1">
                           Your Answer
                         </p>
                         <p
-                          className={`text-sm font-bold ${
+                          className={`text-sm font-bold whitespace-pre-line ${
                             isCorrect
                               ? "text-emerald-600 dark:text-emerald-400"
                               : "text-red-600 dark:text-red-400"
@@ -225,24 +244,45 @@ export default function ResultReview() {
                           {safeAnswer(userAnswer)}
                         </p>
                       </div>
-                      {!isCorrect && (
-                        <div className="p-4 rounded-xl bg-emerald-50/60 dark:bg-emerald-900/15">
-                          <p className="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-1">
-                            Correct Answer
-                          </p>
-                          <p className="text-sm font-bold text-emerald-700 dark:text-emerald-400">
-                            {getCorrectAnswerText(q)}
-                          </p>
-                        </div>
-                      )}
+                      <div className="p-4 rounded-xl bg-emerald-50/60 dark:bg-emerald-900/15">
+                        <p className="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-1">
+                          Expected Answer
+                        </p>
+                        <p className="text-sm font-bold text-emerald-700 dark:text-emerald-400 whitespace-pre-line">
+                          {finalAnswer || fullAnswer || "N/A"}
+                        </p>
+                      </div>
                     </div>
+                    {working && (
+                      <div className="p-4 rounded-xl bg-sky-50/70 dark:bg-sky-900/15 border border-sky-200/70 dark:border-sky-800/50">
+                        <p className="text-xs font-bold text-[#082B59] dark:text-sky-300 mb-1">
+                          Step-by-Step Working
+                        </p>
+                        <p className="text-sm text-slate-700 dark:text-slate-200 whitespace-pre-line leading-relaxed">
+                          {working}
+                        </p>
+                      </div>
+                    )}
+                    {answerImages.length > 0 && (
+                      <div className="space-y-2">
+                        <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+                          Solution Diagram
+                        </p>
+                        <QuestionImages
+                          image={answerImages}
+                          questionNumber={q.number || i + 1}
+                          subject={subjectHint}
+                          label="Solution diagram"
+                        />
+                      </div>
+                    )}
                     {q.explanation && (
                       <div className="p-4 rounded-xl bg-[#082B59]/5 dark:bg-[#08B7B0]/10">
                         <p className="text-xs font-bold text-[#082B59] dark:text-[#08B7B0] mb-1">
                           Explanation
                         </p>
-                        <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
-                          {q.explanation}
+                        <p className="text-sm text-slate-700 dark:text-slate-300 whitespace-pre-line leading-relaxed">
+                          {formatDisplayText(q.explanation)}
                         </p>
                       </div>
                     )}

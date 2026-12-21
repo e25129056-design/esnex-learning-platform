@@ -29,16 +29,44 @@ const log = (msg) => {
   console.log(line.trim());
 };
 
+const redactSecrets = (text) =>
+  String(text || "")
+    .replace(/Bearer\s+[A-Za-z0-9._~+/=-]+/gi, "Bearer [REDACTED]")
+    .replace(/AIza[0-9A-Za-z_-]{10,}/g, "[REDACTED_KEY]")
+    .replace(/gsk_[0-9A-Za-z_-]{10,}/g, "[REDACTED_KEY]")
+    .replace(/sk-[0-9A-Za-z_-]{10,}/g, "[REDACTED_KEY]");
+
 exports.test = async (req, res) => {
   const aiProvider = require("../services/aiProvider");
   const activeProvider = aiProvider.getActiveProvider();
+  const geminiConfigured = Boolean(aiProvider.resolveGeminiApiKey());
+  const groqConfigured = Boolean(aiProvider.resolveGroqApiKey());
+  const configured =
+    activeProvider === "gemini"
+      ? geminiConfigured
+      : activeProvider === "groq"
+        ? groqConfigured
+        : Boolean(activeProvider);
+  const resolvedModel = aiProvider.getEffectiveModel();
+  const fallbackModel =
+    activeProvider === "gemini"
+      ? aiProvider.FALLBACK_GEMINI_MODEL
+      : activeProvider === "groq"
+        ? aiProvider.FALLBACK_GROQ_MODEL
+        : null;
+  const fallbackConfigured = Boolean(
+    fallbackModel && fallbackModel !== resolvedModel,
+  );
 
   res.json({
     status: "ok",
     message: "AI Assistant operational status",
-    configured: Boolean(activeProvider),
+    configured,
+    geminiConfigured,
     activeProvider: activeProvider || null,
-    resolvedModel: aiProvider.getEffectiveModel(),
+    resolvedModel,
+    fallbackConfigured,
+    fallbackModel: fallbackConfigured ? fallbackModel : null,
   });
 };
 
@@ -347,54 +375,54 @@ INSTRUCTIONS FOR YOUR RESPONSE:
       provider: result.provider,
     });
   } catch (error) {
-    log(`FATAL ERROR: ${error.message}\n${error.stack}`);
+    const errCode = String(error?.code || "").toUpperCase();
+    const rawStatus = Number(error?.status || error?.response?.status || 0);
+    const upstreamStatus = Number(error?.upstreamStatus || 0);
+    const safeDiagMessage = redactSecrets(error?.message || "Unknown AI error");
+    const safeUpstreamMessage = redactSecrets(
+      error?.upstreamMessage || error?.message || "",
+    );
+    const safeStack = redactSecrets(error?.stack || "");
 
-    // Provide more descriptive error for debugging in the console
-    console.error("[AI-CONTROLLER-FATAL]", error);
+    log(
+      `FATAL ERROR [provider=${error?.provider || "unknown"} code=${errCode || "UNKNOWN"} status=${rawStatus || 0} upstreamStatus=${upstreamStatus || 0}]: ${safeUpstreamMessage || safeDiagMessage}\n${safeStack}`,
+    );
 
-    const errorStr = String(error.message || "").toLowerCase();
-    const errCode = String(error.code || "").toUpperCase();
-    const rawStatus = Number(error.status || error.response?.status || 0);
+    // Keep detailed diagnostics strictly in protected server logs (redacted of secrets).
+    console.error("[AI-CONTROLLER-FATAL]", {
+      provider: error?.provider || "unknown",
+      code: errCode || "UNKNOWN",
+      status: rawStatus || 0,
+      upstreamStatus: upstreamStatus || 0,
+      apiStatus: error?.apiStatus || null,
+      model: error?.model || null,
+      message: safeUpstreamMessage || safeDiagMessage,
+    });
 
-    if (errCode === "GEMINI_FREE_TIER_UNAVAILABLE") {
-      return res.status(503).json({
-        message:
-          "Gemini free tier is not available for the current Google project/key. Please add a free-tier GEMINI_API_KEY (or GROQ_API_KEY) in Settings > Secrets.",
-        code: "GEMINI_FREE_TIER_UNAVAILABLE",
-      });
-    }
+    const errorMessage = formatUserFriendlyAiError(error);
 
     if (
       errCode === "AI_PROVIDER_NOT_CONFIGURED" ||
-      errorStr.includes("not configured") ||
-      errorStr.includes("no ai provider available") ||
-      errorStr.includes("no ai provider configured")
+      errCode === "GEMINI_FREE_TIER_UNAVAILABLE" ||
+      errCode === "BILLING_OR_QUOTA_ERROR" ||
+      errCode === "PERMISSION_DENIED" ||
+      errCode === "INVALID_API_KEY" ||
+      errCode === "NETWORK_ERROR"
     ) {
       return res.status(503).json({
-        message:
-          "No free AI provider API key is configured. Set GEMINI_API_KEY or GROQ_API_KEY in Settings > Secrets (or backend environment variables).",
-        code: "AI_PROVIDER_NOT_CONFIGURED",
+        message: errorMessage,
+        code: errCode,
       });
     }
 
-    if (
-      rawStatus === 429 ||
-      errCode === "RATE_LIMIT" ||
-      errorStr.includes("429") ||
-      errorStr.includes("rate limit") ||
-      errorStr.includes("usage limit") ||
-      errorStr.includes("quota") ||
-      errorStr.includes("resource_exhausted")
-    ) {
+    if (rawStatus === 429 || errCode === "RATE_LIMIT") {
       return res.status(429).json({
-        message:
-          "The free AI assistant has reached its temporary usage limit. Please wait a moment and try again later.",
+        message: errorMessage,
         code: "RATE_LIMIT",
-        retryAfter: error.retryAfter || null,
+        retryAfter: error?.retryAfter || null,
       });
     }
 
-    const errorMessage = formatUserFriendlyAiError(error);
     const httpStatus = rawStatus >= 400 && rawStatus < 600 ? rawStatus : 503;
 
     res.status(httpStatus).json({

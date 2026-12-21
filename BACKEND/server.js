@@ -10,6 +10,7 @@ const path = require("path");
 const fs = require("fs");
 const crypto = require("crypto");
 const { uploadsStaticSecurityMiddleware } = require("./utils/uploadSecurity");
+const { sanitizeEnvValue } = require("./utils/envSanitizer");
 
 dotenv.config({ path: path.join(__dirname, ".env"), override: true });
 dotenv.config({ path: path.join(__dirname, "..", ".env"), override: false });
@@ -49,17 +50,7 @@ const ENV_KEYS_TO_NORMALIZE = [
 ];
 for (const key of ENV_KEYS_TO_NORMALIZE) {
   if (typeof process.env[key] !== "string") continue;
-  let val = process.env[key].trim();
-  if (val.startsWith(`${key}=`)) {
-    val = val.slice(key.length + 1).trim();
-  }
-  if (
-    (val.startsWith('"') && val.endsWith('"')) ||
-    (val.startsWith("'") && val.endsWith("'"))
-  ) {
-    val = val.slice(1, -1).trim();
-  }
-  process.env[key] = val;
+  process.env[key] = sanitizeEnvValue(process.env[key], key);
 }
 
 if (!process.env.JWT_SECRET) {

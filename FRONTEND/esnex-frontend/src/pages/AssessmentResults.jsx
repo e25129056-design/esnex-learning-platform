@@ -1,7 +1,15 @@
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import API from "../api/axios";
 import Navbar from "../components/Navbar";
+import QuestionImages from "../components/QuestionImages";
+import {
+  formatDisplayText,
+  extractWorkingAndFinal,
+  getQuestionImagesList,
+  getAnswerImagesList,
+  isEnglishEssayQuestion,
+} from "../utils/formatAnswer";
 import {
   ArrowLeft,
   CheckCircle2,
@@ -155,14 +163,40 @@ export default function AssessmentResults() {
   const percentage = attempt?.percentage ?? (totalMarks ? (score / totalMarks) * 100 : 0);
   const isPassed = !isPendingAi && (attempt?.passed ?? percentage >= 50);
 
+  const answerLookups = useMemo(() => {
+    const byIndex = new Map();
+    const byId = new Map();
+    const answersList = attempt?.answers;
+    if (Array.isArray(answersList)) {
+      answersList.forEach((ans) => {
+        if (!ans) return;
+        if (ans.questionIndex !== undefined && ans.questionIndex !== null) {
+          byIndex.set(ans.questionIndex, ans);
+        }
+        if (ans.questionId !== undefined && ans.questionId !== null) {
+          byId.set(String(ans.questionId), ans);
+        }
+      });
+    }
+    return { byIndex, byId };
+  }, [attempt]);
+
+  const getAnswerForQuestion = (q, idx) => {
+    if (answerLookups.byIndex.has(idx)) return answerLookups.byIndex.get(idx);
+    const qId = q?.questionId ?? q?.id;
+    if (qId !== undefined && qId !== null && answerLookups.byId.has(String(qId))) {
+      return answerLookups.byId.get(String(qId));
+    }
+    return undefined;
+  };
+
   const totalQuestions = attempt?.questions?.length || 0;
   const answeredCount =
-    attempt?.answers?.filter((a) => a.studentAnswer && String(a.studentAnswer).trim() !== "")
-      .length || 0;
-  const correctCount = attempt?.answers?.filter((a) => a.isCorrect).length || 0;
+    attempt?.answers?.filter((a) => formatDisplayText(a?.studentAnswer) !== "").length || 0;
+  const correctCount = attempt?.answers?.filter((a) => a?.isCorrect).length || 0;
   const incorrectCount =
     attempt?.answers?.filter(
-      (a) => !a.isCorrect && a.studentAnswer && String(a.studentAnswer).trim() !== ""
+      (a) => !a?.isCorrect && formatDisplayText(a?.studentAnswer) !== ""
     ).length || 0;
   const unansweredCount = Math.max(0, totalQuestions - answeredCount);
 
@@ -170,24 +204,30 @@ export default function AssessmentResults() {
     ? `${Math.floor(attempt.timeTaken / 60)}m ${attempt.timeTaken % 60}s`
     : "N/A";
 
-  const getFilteredQuestions = () => {
-    if (!attempt?.questions) return [];
-    return attempt.questions
+  const filteredQuestions = useMemo(() => {
+    const questionsList = attempt?.questions;
+    if (!Array.isArray(questionsList)) return [];
+    return questionsList
       .map((q, idx) => {
-        const ans = attempt.answers?.find(
-          (a) => a.questionIndex === idx || a.questionId === q.questionId
-        );
-        const isUnanswered = !ans?.studentAnswer || String(ans.studentAnswer).trim() === "";
-        return { ...q, index: idx, answer: ans, isUnanswered };
+        const ans = answerLookups.byIndex.has(idx)
+          ? answerLookups.byIndex.get(idx)
+          : (() => {
+              const qId = q?.questionId ?? q?.id;
+              return qId !== undefined && qId !== null
+                ? answerLookups.byId.get(String(qId))
+                : undefined;
+            })();
+        const isUnanswered = formatDisplayText(ans?.studentAnswer) === "";
+        return { ...q, index: idx, studentAnswerRecord: ans, isUnanswered };
       })
       .filter((q) => {
         if (reviewFilter === "all") return true;
-        if (reviewFilter === "correct") return q.answer?.isCorrect;
-        if (reviewFilter === "incorrect") return !q.answer?.isCorrect && !q.isUnanswered;
+        if (reviewFilter === "correct") return q.studentAnswerRecord?.isCorrect;
+        if (reviewFilter === "incorrect") return !q.studentAnswerRecord?.isCorrect && !q.isUnanswered;
         if (reviewFilter === "unanswered") return q.isUnanswered;
         return true;
       });
-  };
+  }, [attempt, answerLookups, reviewFilter]);
 
   if (loading) {
     return (
@@ -458,8 +498,8 @@ export default function AssessmentResults() {
                     <p className="text-xs font-bold text-[#082B59] dark:text-[#08B7B0]">
                       Examiner&apos;s Overall Comment
                     </p>
-                    <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
-                      {attempt.aiReport.examinerComment || attempt.aiReport.feedback}
+                    <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 whitespace-pre-line leading-relaxed">
+                      {formatDisplayText(attempt.aiReport.examinerComment || attempt.aiReport.feedback)}
                     </p>
                   </div>
                 )}
@@ -478,7 +518,7 @@ export default function AssessmentResults() {
                           className="p-3 rounded-lg bg-emerald-50 dark:bg-emerald-900/15 text-xs text-slate-700 dark:text-slate-300 flex gap-2"
                         >
                           <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                          <span>{s}</span>
+                          <span>{formatDisplayText(s)}</span>
                         </li>
                       ))}
                     </ul>
@@ -497,7 +537,7 @@ export default function AssessmentResults() {
                           className="p-3 rounded-lg bg-amber-50 dark:bg-amber-900/15 text-xs text-slate-700 dark:text-slate-300 flex gap-2"
                         >
                           <HelpCircle className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
-                          <span>{w}</span>
+                          <span>{formatDisplayText(w)}</span>
                         </li>
                       ))}
                     </ul>
@@ -521,14 +561,14 @@ export default function AssessmentResults() {
                             ) : (
                               <>
                                 <span className="line-through text-red-600 dark:text-red-400 mr-2">
-                                  {item.error}
+                                  {formatDisplayText(item?.error)}
                                 </span>
                                 <span className="font-bold text-emerald-700 dark:text-emerald-400 mr-2">
-                                  &rarr; {item.correction}
+                                  &rarr; {formatDisplayText(item?.correction)}
                                 </span>
-                                {item.explanation && (
+                                {item?.explanation && (
                                   <span className="text-slate-500 dark:text-slate-400">
-                                    ({item.explanation})
+                                    ({formatDisplayText(item.explanation)})
                                   </span>
                                 )}
                               </>
@@ -537,8 +577,8 @@ export default function AssessmentResults() {
                         ))}
                       </ul>
                     ) : (
-                      <p className="p-3 rounded-lg bg-[#F4F7FB] dark:bg-slate-800/60 text-xs text-slate-700 dark:text-slate-300">
-                        {attempt.aiReport.grammarCorrections}
+                      <p className="p-3 rounded-lg bg-[#F4F7FB] dark:bg-slate-800/60 text-xs text-slate-700 dark:text-slate-300 whitespace-pre-line">
+                        {formatDisplayText(attempt.aiReport.grammarCorrections)}
                       </p>
                     )}
                   </div>
@@ -547,7 +587,7 @@ export default function AssessmentResults() {
                 {attempt.aiReport.suggestions && (
                   <div className="p-3.5 rounded-lg bg-[#082B59]/5 dark:bg-[#08B7B0]/10 text-xs text-slate-700 dark:text-slate-300 space-y-1">
                     <p className="font-bold text-[#082B59] dark:text-[#08B7B0]">Suggestions</p>
-                    <p>{Array.isArray(attempt.aiReport.suggestions) ? attempt.aiReport.suggestions.join(" ") : attempt.aiReport.suggestions}</p>
+                    <p className="whitespace-pre-line">{formatDisplayText(attempt.aiReport.suggestions)}</p>
                   </div>
                 )}
               </div>
@@ -576,14 +616,9 @@ export default function AssessmentResults() {
               </div>
 
               <div className="flex flex-wrap justify-center gap-1.5 max-w-md tabular-nums">
-                {attempt.questions?.map((_, i) => {
-                  const ans = attempt.answers?.find(
-                    (a) =>
-                      a.questionIndex === i ||
-                      a.questionId === attempt.questions[i].questionId
-                  );
-                  const isUn =
-                    !ans?.studentAnswer || String(ans.studentAnswer).trim() === "";
+                {attempt.questions?.map((questionItem, i) => {
+                  const ans = getAnswerForQuestion(questionItem, i);
+                  const isUn = formatDisplayText(ans?.studentAnswer) === "";
                   const isCor = ans?.isCorrect;
                   return (
                     <button
@@ -607,12 +642,19 @@ export default function AssessmentResults() {
             </div>
 
             <div className="space-y-4">
-              {getFilteredQuestions().map((q) => {
+              {filteredQuestions.map((q) => {
                 const idx = q.index;
-                const answer = q.answer;
+                const answer = q.studentAnswerRecord;
                 const isCorrect = answer?.isCorrect || false;
                 const isUnanswered = q.isUnanswered;
                 const isExpanded = expandedQuestion === idx;
+                const isEssay = isEnglishEssayQuestion(q, attempt);
+                const { working, finalAnswer, fullAnswer } = extractWorkingAndFinal(q, answer);
+                const questionImages = getQuestionImagesList(q);
+                const answerImages = getAnswerImagesList(q);
+                const subjectHint = attempt?.subject || attempt?.assessmentName || "";
+                const studentAnswerText = formatDisplayText(answer?.studentAnswer);
+                const expectedAnswerText = finalAnswer || fullAnswer;
 
                 return (
                   <div key={idx} className="card overflow-hidden">
@@ -648,8 +690,8 @@ export default function AssessmentResults() {
                             Score: {answer?.marks || 0} / {answer?.totalMarks || q.totalMarks || 1}
                           </span>
                         </div>
-                        <p className="text-base font-semibold text-[#082B59] dark:text-white leading-relaxed">
-                          {q.question || q.prompt || q.text}
+                        <p className="text-base font-semibold text-[#082B59] dark:text-white leading-relaxed whitespace-pre-line">
+                          {formatDisplayText(q.question || q.prompt || q.text)}
                         </p>
                       </div>
                       <ChevronDown
@@ -661,13 +703,21 @@ export default function AssessmentResults() {
 
                     {isExpanded && (
                       <div className="px-6 pb-6 pt-3 border-t border-slate-100 dark:border-slate-800 space-y-5">
-                        <div className="grid md:grid-cols-2 gap-4">
+                        {questionImages.length > 0 && (
+                          <QuestionImages
+                            image={questionImages}
+                            questionNumber={q.number || idx + 1}
+                            subject={subjectHint}
+                          />
+                        )}
+
+                        <div className={`grid gap-4 ${isEssay ? "md:grid-cols-1" : "md:grid-cols-2"}`}>
                           <div className="p-4 rounded-xl bg-[#F4F7FB] dark:bg-slate-800/60">
                             <p className="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-1">
                               Your Answer
                             </p>
                             <p
-                              className={`text-sm font-bold ${
+                              className={`text-sm font-bold whitespace-pre-line ${
                                 isUnanswered
                                   ? "text-slate-500"
                                   : isCorrect
@@ -677,42 +727,71 @@ export default function AssessmentResults() {
                             >
                               {isUnanswered
                                 ? "Not Answered"
-                                : answer?.studentAnswer || "No response recorded"}
+                                : studentAnswerText || "No response recorded"}
                             </p>
                           </div>
-                          {(!isCorrect || isUnanswered) && (
+
+                          {!isEssay && (
                             <div className="p-4 rounded-xl bg-emerald-50/60 dark:bg-emerald-900/15">
                               <p className="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-1">
-                                Expected / Model Answer
+                                Expected / Final Answer
                               </p>
                               <p className="text-sm font-bold text-emerald-700 dark:text-emerald-400 whitespace-pre-line">
-                                {q.correctAnswer ||
-                                  q.answer ||
-                                  q.sampleAnswer ||
-                                  q.modelAnswer ||
-                                  "See rubric feedback below"}
+                                {expectedAnswerText ||
+                                  (working
+                                    ? "See step-by-step working below."
+                                    : answer?.aiReport
+                                    ? "See examiner feedback below."
+                                    : "No model answer is stored for this question yet.")}
                               </p>
                             </div>
                           )}
                         </div>
 
-                        {q.options && (
+                        {isEssay && (
+                          <p className="text-xs text-slate-500 dark:text-slate-400 italic">
+                            English essays are evaluated against the WAEC rubric below rather than a single expected answer.
+                          </p>
+                        )}
+
+                        {!isEssay && working && (
+                          <div className="p-4 rounded-xl bg-sky-50/70 dark:bg-sky-900/15 border border-sky-200/70 dark:border-sky-800/50 space-y-1.5">
+                            <p className="text-xs font-bold text-[#082B59] dark:text-sky-300">
+                              Step-by-Step Working
+                            </p>
+                            <p className="text-sm text-slate-700 dark:text-slate-200 whitespace-pre-line leading-relaxed">
+                              {working}
+                            </p>
+                          </div>
+                        )}
+
+                        {!isEssay && answerImages.length > 0 && (
+                          <div className="space-y-2">
+                            <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+                              Expected Solution / Graph Diagram
+                            </p>
+                            <QuestionImages
+                              image={answerImages}
+                              questionNumber={q.number || idx + 1}
+                              subject={subjectHint}
+                              label="Solution diagram"
+                            />
+                          </div>
+                        )}
+
+                        {Array.isArray(q.options) && q.options.length > 0 && (
                           <div className="space-y-2">
                             <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">
                               Options
                             </p>
                             <div className="grid sm:grid-cols-2 gap-2.5">
                               {q.options.map((option, optIdx) => {
+                                const optionText = formatDisplayText(option);
                                 const isCorrectOpt =
-                                  String(option).trim().toLowerCase() ===
-                                  String(q.correctAnswer || q.answer || "")
-                                    .trim()
-                                    .toLowerCase();
+                                  optionText.toLowerCase() ===
+                                  formatDisplayText(q.correctAnswer || q.answer).toLowerCase();
                                 const isSelectedOpt =
-                                  String(option).trim().toLowerCase() ===
-                                  String(answer?.studentAnswer || "")
-                                    .trim()
-                                    .toLowerCase();
+                                  optionText.toLowerCase() === studentAnswerText.toLowerCase();
                                 return (
                                   <div
                                     key={optIdx}
@@ -727,7 +806,7 @@ export default function AssessmentResults() {
                                     <span className="font-bold mr-2">
                                       {String.fromCharCode(65 + optIdx)}.
                                     </span>
-                                    {option}
+                                    {optionText}
                                   </div>
                                 );
                               })}
@@ -748,7 +827,7 @@ export default function AssessmentResults() {
                                     answer.rubric || {},
                                     answer.aiReport.categoryTotalMarks
                                   );
-                                  const pct = maxVal ? (val / maxVal) * 100 : 0;
+                                  const pct = maxVal ? (Number(val) / maxVal) * 100 : 0;
                                   return (
                                     <div
                                       key={cat}
@@ -759,7 +838,7 @@ export default function AssessmentResults() {
                                           {getCategoryLabel(cat)}
                                         </span>
                                         <span className="text-[#082B59] dark:text-white">
-                                          {val} / {maxVal}
+                                          {formatDisplayText(val)} / {maxVal}
                                         </span>
                                       </div>
                                       <div className="w-full bg-slate-200 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden">
@@ -778,8 +857,8 @@ export default function AssessmentResults() {
                                 <p className="text-xs font-bold text-[#082B59] dark:text-[#08B7B0] mb-1">
                                   Examiner Feedback
                                 </p>
-                                <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
-                                  {answer.aiReport.examinerComment || answer.aiReport.feedback}
+                                <p className="text-sm text-slate-700 dark:text-slate-300 whitespace-pre-line leading-relaxed">
+                                  {formatDisplayText(answer.aiReport.examinerComment || answer.aiReport.feedback)}
                                 </p>
                               </div>
                             )}
@@ -796,17 +875,17 @@ export default function AssessmentResults() {
                                           c
                                         ) : (
                                           <>
-                                            <span className="line-through text-red-600 mr-1.5">{c.error}</span>
-                                            <span className="font-semibold text-emerald-700 mr-1.5">&rarr; {c.correction}</span>
-                                            {c.explanation ? `(${c.explanation})` : ""}
+                                            <span className="line-through text-red-600 mr-1.5">{formatDisplayText(c?.error)}</span>
+                                            <span className="font-semibold text-emerald-700 mr-1.5">&rarr; {formatDisplayText(c?.correction)}</span>
+                                            {c?.explanation ? `(${formatDisplayText(c.explanation)})` : ""}
                                           </>
                                         )}
                                       </li>
                                     ))}
                                   </ul>
                                 ) : (
-                                  <p className="text-xs text-slate-700 dark:text-slate-300">
-                                    {answer.aiReport.grammarCorrections}
+                                  <p className="text-xs text-slate-700 dark:text-slate-300 whitespace-pre-line">
+                                    {formatDisplayText(answer.aiReport.grammarCorrections)}
                                   </p>
                                 )}
                               </div>
@@ -819,8 +898,8 @@ export default function AssessmentResults() {
                             <p className="text-xs font-bold text-[#082B59] dark:text-[#08B7B0] mb-1">
                               Explanation
                             </p>
-                            <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
-                              {q.explanation}
+                            <p className="text-sm text-slate-700 dark:text-slate-300 whitespace-pre-line leading-relaxed">
+                              {formatDisplayText(q.explanation)}
                             </p>
                           </div>
                         )}
