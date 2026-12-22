@@ -10,25 +10,46 @@ const GROQ_CHAT_COMPLETIONS_URL =
 const PRIMARY_GEMINI_MODEL = "gemini-4-hydrogen";
 const FALLBACK_GEMINI_MODEL = "gemini-3.5-flash-lite";
 const DEFAULT_GEMINI_TIMEOUT_MS = 25000;
+const DEFAULT_GEMINI_CHAT_TIMEOUT_MS = 20000;
+const DEFAULT_GEMINI_MARKING_TIMEOUT_MS = 35000;
+const DEFAULT_GEMINI_PROBE_TIMEOUT_MS = 8000;
 
-const getGeminiTimeoutMs = () => {
+const getGeminiTimeoutMs = (purpose = "default") => {
   const raw = Number(process.env.GEMINI_TIMEOUT_MS);
-  if (!Number.isFinite(raw) || raw <= 0) return DEFAULT_GEMINI_TIMEOUT_MS;
-  return Math.max(1000, Math.min(60000, Math.floor(raw)));
+  if (Number.isFinite(raw) && raw > 0) {
+    return Math.max(1000, Math.min(60000, Math.floor(raw)));
+  }
+  if (purpose === "chat") return DEFAULT_GEMINI_CHAT_TIMEOUT_MS;
+  if (purpose === "marking") return DEFAULT_GEMINI_MARKING_TIMEOUT_MS;
+  if (purpose === "probe") return DEFAULT_GEMINI_PROBE_TIMEOUT_MS;
+  return DEFAULT_GEMINI_TIMEOUT_MS;
 };
 
-const withTimeout = (promise, timeoutMs, modelName = null) => {
+const createTimeoutError = (timeoutMs, modelName = null) => {
+  const timeoutErr = new Error(
+    `Gemini request timed out after ${timeoutMs}ms`,
+  );
+  timeoutErr.name = "TimeoutError";
+  timeoutErr.code = "ETIMEDOUT";
+  timeoutErr.apiStatus = "DEADLINE_EXCEEDED";
+  timeoutErr.timedOut = true;
+  if (modelName) timeoutErr.model = modelName;
+  return timeoutErr;
+};
+
+const withTimeout = (promise, timeoutMs, modelName = null, controller = null) => {
   const effectiveTimeout = Math.max(1, Number(timeoutMs) || DEFAULT_GEMINI_TIMEOUT_MS);
   let timeoutHandle = null;
   const timeoutPromise = new Promise((_, reject) => {
     timeoutHandle = setTimeout(() => {
-      const timeoutErr = new Error(
-        `Gemini request timed out after ${effectiveTimeout}ms`,
-      );
-      timeoutErr.name = "TimeoutError";
-      timeoutErr.code = "ETIMEDOUT";
-      timeoutErr.apiStatus = "DEADLINE_EXCEEDED";
-      if (modelName) timeoutErr.model = modelName;
+      const timeoutErr = createTimeoutError(effectiveTimeout, modelName);
+      if (controller && !controller.signal.aborted) {
+        try {
+          controller.abort(timeoutErr);
+        } catch {
+          // Ignore abort errors and still reject with timeoutErr
+        }
+      }
       reject(timeoutErr);
     }, effectiveTimeout);
   });
@@ -289,9 +310,6 @@ const getGeminiClient = () => {
         apiKey,
         httpOptions: {
           timeout,
-          headers: {
-            "User-Agent": "aistudio-build",
-          },
         },
       });
       console.log("[AI] Gemini client initialized.");
@@ -751,26 +769,40 @@ const classifyGeminiError = (err, model = null) => {
     });
   }
 
-  // 7. Network and timeout errors (including SDK AbortController timeout)
+  // 7. Network and timeout errors (including SDK AbortController timeout, DNS, and TLS)
   const isTimeoutError =
+    Boolean(err?.timedOut) ||
     err?.name === "AbortError" ||
     err?.name === "TimeoutError" ||
+    err?.name === "RequestTimeoutError" ||
+    err?.name === "RequestAbortedError" ||
     err?.code === "ECONNABORTED" ||
     err?.code === "ETIMEDOUT" ||
+    apiStatus === "DEADLINE_EXCEEDED" ||
     lower.includes("timeout") ||
     lower.includes("timed out") ||
     lower.includes("aborted");
-  if (
-    isTimeoutError ||
+  const isConnectivityError =
+    err?.name === "ConnectionError" ||
     err?.code === "ECONNREFUSED" ||
     err?.code === "ENOTFOUND" ||
+    err?.code === "EAI_AGAIN" ||
     err?.code === "ECONNRESET" ||
+    err?.code === "EHOSTUNREACH" ||
+    err?.code === "ENETUNREACH" ||
+    err?.code === "CERT_HAS_EXPIRED" ||
+    err?.code === "UNABLE_TO_VERIFY_LEAF_SIGNATURE" ||
+    err?.code === "DEPTH_ZERO_SELF_SIGNED_CERT" ||
     lower.includes("network") ||
     lower.includes("econn") ||
     lower.includes("enotfound") ||
-    lower.includes("fetch failed")
-  ) {
-    return buildGeminiError({
+    lower.includes("eai_again") ||
+    lower.includes("tls") ||
+    lower.includes("ssl") ||
+    lower.includes("certificate") ||
+    lower.includes("fetch failed");
+  if (isTimeoutError || isConnectivityError) {
+    const netErr = buildGeminiError({
       message: SAFE_AI_NETWORK_MESSAGE,
       status: 503,
       code: "NETWORK_ERROR",
@@ -781,6 +813,8 @@ const classifyGeminiError = (err, model = null) => {
       fallbackEligible: false,
       model,
     });
+    netErr.timedOut = isTimeoutError;
+    return netErr;
   }
 
   // 8. Transient upstream service unavailability (503/504/UNAVAILABLE)
@@ -827,11 +861,14 @@ const runGeminiInteraction = async (
     maxTokens = 1000,
     jsonMode = false,
     timeoutMs = getGeminiTimeoutMs(),
+    maxSdkRetries = 0,
+    allowFallback = true,
+    allowRateLimitRetry = true,
   },
 ) => {
   const candidateModels =
-    modelName === FALLBACK_GEMINI_MODEL
-      ? [FALLBACK_GEMINI_MODEL]
+    !allowFallback || modelName === FALLBACK_GEMINI_MODEL
+      ? [modelName]
       : [modelName, FALLBACK_GEMINI_MODEL];
 
   let lastError = null;
@@ -840,6 +877,7 @@ const runGeminiInteraction = async (
     const isPrimaryModel = modelIdx === 0;
     let useJsonMode = Boolean(jsonMode);
     for (let attempt = 0; attempt < 2; attempt += 1) {
+      const controller = new AbortController();
       try {
         const generationConfig = omitsSamplingParams(targetModel)
           ? { thinking_level: "low" }
@@ -866,10 +904,20 @@ const runGeminiInteraction = async (
           };
         }
 
+        // Bound retries to prevent SDK's default 5x retry loop from masking upstream
+        // HTTP errors or duplicating paid assessment marking requests.
+        // Pass AbortController signal so timeout cancels the real HTTP fetch.
+        const requestOptions = {
+          timeout_ms: timeoutMs,
+          maxRetries: Math.max(0, Math.min(1, Number(maxSdkRetries) || 0)),
+          fetchOptions: { signal: controller.signal },
+        };
+
         const interaction = await withTimeout(
-          ai.interactions.create(params),
+          ai.interactions.create(params, requestOptions),
           timeoutMs,
           targetModel,
+          controller,
         );
         const text = extractInteractionText(interaction);
         if (!text) {
@@ -914,7 +962,12 @@ const runGeminiInteraction = async (
           throw classified;
         }
 
-        if (classified.code === "RATE_LIMIT" && attempt === 0 && isPrimaryModel) {
+        if (
+          allowRateLimitRetry &&
+          classified.code === "RATE_LIMIT" &&
+          attempt === 0 &&
+          isPrimaryModel
+        ) {
           await sleep(1200);
           continue;
         }
@@ -997,6 +1050,7 @@ async function callProvider({
       throw err;
     }
     const modelName = getEffectiveGeminiModel(model);
+    const timeoutPurpose = jsonMode ? "marking" : "default";
     return runGeminiInteraction(ai, {
       modelName,
       input: String(prompt || ""),
@@ -1004,7 +1058,9 @@ async function callProvider({
       temperature,
       maxTokens,
       jsonMode,
-      timeoutMs: getGeminiTimeoutMs(),
+      timeoutMs: getGeminiTimeoutMs(timeoutPurpose),
+      maxSdkRetries: 0,
+      allowRateLimitRetry: !jsonMode,
     });
   }
 
@@ -1109,6 +1165,9 @@ async function chat({
       systemInstruction,
       temperature: 0.7,
       maxTokens,
+      timeoutMs: getGeminiTimeoutMs("chat"),
+      maxSdkRetries: 0,
+      allowRateLimitRetry: true,
     });
   }
 
@@ -1129,11 +1188,90 @@ async function chat({
   throw err;
 }
 
+const probeGeminiConnectivity = async ({
+  timeoutMs = getGeminiTimeoutMs("probe"),
+  model = null,
+  aiClient = null,
+} = {}) => {
+  const ai = aiClient || getGeminiClient();
+  const targetModel = getEffectiveGeminiModel(model);
+  if (!ai) {
+    return {
+      ok: false,
+      errorKind: "not_configured",
+      provider: "gemini",
+      model: targetModel,
+      code: "AI_PROVIDER_NOT_CONFIGURED",
+      status: 503,
+      upstreamStatus: 0,
+      apiStatus: null,
+      timedOut: false,
+      latencyMs: 0,
+    };
+  }
+  const startedAt = Date.now();
+  try {
+    const result = await runGeminiInteraction(ai, {
+      modelName: targetModel,
+      input: "Reply with OK.",
+      maxTokens: 16,
+      temperature: 0,
+      timeoutMs,
+      maxSdkRetries: 0,
+      allowFallback: false,
+      allowRateLimitRetry: false,
+    });
+    return {
+      ok: true,
+      errorKind: "ok",
+      provider: result.provider,
+      model: result.model,
+      code: null,
+      status: 200,
+      upstreamStatus: 200,
+      apiStatus: null,
+      timedOut: false,
+      latencyMs: Date.now() - startedAt,
+    };
+  } catch (err) {
+    const code = String(err?.code || "PROVIDER_ERROR");
+    const timedOut = Boolean(err?.timedOut || err?.apiStatus === "DEADLINE_EXCEEDED");
+    const errorKind = timedOut
+      ? "timeout"
+      : code === "NETWORK_ERROR"
+        ? "connectivity"
+        : code === "INVALID_API_KEY"
+          ? "auth"
+          : code === "PERMISSION_DENIED"
+            ? "permission"
+            : code === "BILLING_OR_QUOTA_ERROR" || code === "GEMINI_FREE_TIER_UNAVAILABLE"
+              ? "billing"
+              : code === "RATE_LIMIT"
+                ? "rate_limit"
+                : code === "MODEL_UNAVAILABLE" || code === "MODEL_ACCESS_ERROR"
+                  ? "model"
+                  : "upstream";
+    return {
+      ok: false,
+      errorKind,
+      provider: err?.provider || "gemini",
+      model: err?.model || targetModel,
+      code,
+      status: Number(err?.status || 503),
+      upstreamStatus: Number(err?.upstreamStatus || 0),
+      apiStatus: err?.apiStatus || null,
+      timedOut,
+      latencyMs: Date.now() - startedAt,
+    };
+  }
+};
+
 module.exports = {
   callProvider,
   generateModelAnswer,
   getEmbedding,
   chat,
+  probeGeminiConnectivity,
   getActiveProvider,
   getEffectiveModel,
   getEffectiveGroqModel,
@@ -1149,6 +1287,9 @@ module.exports = {
   PRIMARY_GEMINI_MODEL,
   FALLBACK_GEMINI_MODEL,
   DEFAULT_GEMINI_TIMEOUT_MS,
+  DEFAULT_GEMINI_CHAT_TIMEOUT_MS,
+  DEFAULT_GEMINI_MARKING_TIMEOUT_MS,
+  DEFAULT_GEMINI_PROBE_TIMEOUT_MS,
   getGeminiTimeoutMs,
   withTimeout,
 };

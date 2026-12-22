@@ -58,7 +58,7 @@ exports.test = async (req, res) => {
     fallbackModel && fallbackModel !== resolvedModel,
   );
 
-  res.json({
+  const payload = {
     status: "ok",
     message: "AI Assistant operational status",
     configured,
@@ -67,7 +67,25 @@ exports.test = async (req, res) => {
     resolvedModel,
     fallbackConfigured,
     fallbackModel: fallbackConfigured ? fallbackModel : null,
-  });
+    timeoutsMs: {
+      chat: aiProvider.getGeminiTimeoutMs("chat"),
+      marking: aiProvider.getGeminiTimeoutMs("marking"),
+      probe: aiProvider.getGeminiTimeoutMs("probe"),
+    },
+  };
+
+  if (
+    activeProvider === "gemini" &&
+    (String(req.query?.probe || "") === "1" ||
+      String(req.query?.probe || "").toLowerCase() === "true")
+  ) {
+    payload.probe = await aiProvider.probeGeminiConnectivity({
+      timeoutMs: aiProvider.getGeminiTimeoutMs("probe"),
+      model: resolvedModel,
+    });
+  }
+
+  res.json(payload);
 };
 
 exports.chat = async (req, res) => {
