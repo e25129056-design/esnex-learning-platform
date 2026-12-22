@@ -238,14 +238,26 @@ const TheoryResultPage = ({ attemptId, assessment, onReview, onRetake, onBackToD
     try {
       setRetryingAi(true);
       setRetryMessage('');
-      const response = await API.post(`/assessments/${attemptId}/ai-mark`);
+      const response = await API.post(`/assessments/${attemptId}/ai-mark`, {}, { timeout: 60000 });
       const updated = response.data?.attempt || response.data;
       if (updated && typeof updated === 'object') setAttempt(updated);
     } catch (err) {
-      if (err.response?.data?.attempt) setAttempt(err.response.data.attempt);
+      if (err.response?.data?.attempt) {
+        setAttempt(err.response.data.attempt);
+      } else if (err.code === 'ECONNABORTED') {
+        try {
+          const refreshed = await API.get(`/assessments/attempt/${attemptId}`);
+          const attemptData = refreshed.data?.attempt ?? refreshed.data;
+          if (attemptData && typeof attemptData === 'object') setAttempt(attemptData);
+        } catch {
+          // Keep current state safely
+        }
+      }
       setRetryMessage(
         err.response?.data?.message ||
-          'AI marking is temporarily unavailable. Please try again later.'
+          (err.code === 'ECONNABORTED'
+            ? 'AI marking is taking longer than expected. Any completed answers have been saved — please refresh or try Retry AI Marking again.'
+            : 'AI marking is temporarily unavailable. Please try again later.')
       );
     } finally {
       setRetryingAi(false);

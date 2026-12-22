@@ -125,11 +125,15 @@ export default function AssessmentResults() {
     } catch (err) {
       if (err.response?.data?.attempt) {
         setAttempt(err.response.data.attempt);
+      } else if (err.code === "ECONNABORTED") {
+        await loadAttempt();
       }
       setRetryMessage(
         err.response?.data?.message ||
           err.response?.data?.error ||
-          "AI marking is still temporarily unavailable. Please try again shortly.",
+          (err.code === "ECONNABORTED"
+            ? "AI marking is taking longer than expected. Any completed answers have been saved — please refresh or try Retry AI Marking again."
+            : "AI marking is still temporarily unavailable. Please try again shortly."),
       );
     } finally {
       setRetryingAi(false);

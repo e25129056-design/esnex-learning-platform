@@ -279,17 +279,38 @@ function simpleLocalGrader({ questionText, rubric, markingCriteria, modelAnswer,
 }
 
 function safeParseJson(text) {
+  const buildParseError = (message) => {
+    const parseErr = new Error(message);
+    parseErr.code = 'INVALID_AI_RESPONSE';
+    parseErr.status = 502;
+    return parseErr;
+  };
+  const rawText = String(text ?? '');
+  if (!rawText.trim()) {
+    throw buildParseError('Empty JSON response from AI model');
+  }
+  const validateObject = (value) => {
+    if (!value || typeof value !== 'object' || Array.isArray(value)) {
+      throw buildParseError('AI model returned non-object JSON payload');
+    }
+    return value;
+  };
   try {
     // Some models may wrap JSON in backticks or ```
-    const cleaned = text.replace(/^\s*```json\s*/, '').replace(/```\s*$/, '').trim();
-    return JSON.parse(cleaned);
+    const cleaned = rawText.replace(/^\s*```json\s*/i, '').replace(/^\s*```\s*/, '').replace(/```\s*$/, '').trim();
+    return validateObject(JSON.parse(cleaned));
   } catch (err) {
+    if (err?.code === 'INVALID_AI_RESPONSE') throw err;
     // Try to extract first { ... } block
-    const m = text.match(/\{[\s\S]*\}/);
+    const m = rawText.match(/\{[\s\S]*\}/);
     if (m) {
-      try { return JSON.parse(m[0]); } catch (e) { /* fallthrough */ }
+      try {
+        return validateObject(JSON.parse(m[0]));
+      } catch (innerErr) {
+        if (innerErr?.code === 'INVALID_AI_RESPONSE') throw innerErr;
+      }
     }
-    throw new Error('Failed to parse JSON from model response');
+    throw buildParseError('Failed to parse JSON from model response');
   }
 }
 
@@ -393,17 +414,37 @@ async function evaluateAnswer({
     });
     const parsed = safeParseJson(String(content || ''));
 
-    // Normalise category scores and compute total against rubricObject
-    const rawCatScores = parsed.categoryScores || {};
+    // Normalise category scores and validate required rubric structure before accepting marks
+    if (!parsed.categoryScores || typeof parsed.categoryScores !== 'object' || Array.isArray(parsed.categoryScores)) {
+      const scoreErr = new Error('AI response is missing categoryScores object');
+      scoreErr.code = 'INVALID_AI_SCORES';
+      scoreErr.status = 502;
+      throw scoreErr;
+    }
+    const rawCatScores = parsed.categoryScores;
     const categoryScores = {};
     let computedTotal = 0;
+    let validCategoryCount = 0;
     Object.keys(rubricObject).forEach((cat) => {
       const max = Number(rubricObject[cat] || 0);
-      let val = Number(extractCategoryScoreValue(rawCatScores, cat));
-      if (!Number.isFinite(val)) val = 0;
-      val = Math.round(Math.max(0, Math.min(val, max)) * 100) / 100;
+      const rawVal = extractCategoryScoreValue(rawCatScores, cat);
+      const valNum = Number(rawVal);
+      if (rawVal === undefined || rawVal === null || !Number.isFinite(valNum)) {
+        return;
+      }
+      validCategoryCount += 1;
+      const val = Math.round(Math.max(0, Math.min(valNum, max)) * 100) / 100;
       categoryScores[cat] = val;
       computedTotal += val;
+    });
+    if (validCategoryCount === 0) {
+      const scoreErr = new Error('AI response contained no valid rubric scores');
+      scoreErr.code = 'INVALID_AI_SCORES';
+      scoreErr.status = 502;
+      throw scoreErr;
+    }
+    Object.keys(rubricObject).forEach((cat) => {
+      if (categoryScores[cat] === undefined) categoryScores[cat] = 0;
     });
 
     const maxPossible = Object.values(rubricObject).reduce((s, v) => s + Number(v || 0), 0);
@@ -1327,16 +1368,34 @@ async function evaluateComprehensionOrSummary({ passageText, questionText, stude
   });
   const parsed = safeParseJson(String(content || ''));
 
-  const categoryScores = parsed.categoryScores || {};
+  if (!parsed.categoryScores || typeof parsed.categoryScores !== 'object' || Array.isArray(parsed.categoryScores)) {
+    const scoreErr = new Error('AI comprehension/summary response is missing categoryScores object');
+    scoreErr.code = 'INVALID_AI_SCORES';
+    scoreErr.status = 502;
+    throw scoreErr;
+  }
+  const categoryScores = parsed.categoryScores;
   let totalScore = 0;
+  let validCategoryCount = 0;
   Object.keys(rubric).forEach((cat) => {
     const max = Number(rubric[cat] || 0);
-    let val = Number(categoryScores[cat]);
-    if (!Number.isFinite(val)) val = 0;
-    val = Math.max(0, Math.min(val, max));
-    categoryScores[cat] = val;
-    totalScore += val;
+    const rawVal = categoryScores[cat];
+    const parsedVal = Number(rawVal);
+    if (rawVal !== undefined && rawVal !== null && Number.isFinite(parsedVal)) {
+      validCategoryCount += 1;
+      const clamped = Math.max(0, Math.min(parsedVal, max));
+      categoryScores[cat] = clamped;
+      totalScore += clamped;
+    } else {
+      categoryScores[cat] = 0;
+    }
   });
+  if (validCategoryCount === 0) {
+    const scoreErr = new Error('AI comprehension/summary response contained no valid rubric scores');
+    scoreErr.code = 'INVALID_AI_SCORES';
+    scoreErr.status = 502;
+    throw scoreErr;
+  }
 
   parsed.categoryScores = categoryScores;
   parsed.categoryTotalMarks = rubric;

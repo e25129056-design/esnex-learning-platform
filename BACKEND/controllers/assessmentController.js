@@ -5560,11 +5560,12 @@ const submitAssessment = async (req, res) => {
               ? Math.max(0, Math.min(totalMarks, Number(report.score)))
               : 0;
           } catch (err) {
-            console.error(
-              "[SUBMIT] AI inline mark error for answer",
-              ans.questionId,
-              err.message || err,
-            );
+            logAiMarkingDiagnostic({
+              stage: "submit_inline_mark",
+              attemptId: attempt?._id || attemptId,
+              questionIndex: ans?.questionIndex,
+              err,
+            });
             // Honest AI failure reporting across ALL written Theory, Practical, Essay, Comprehension, and Summary questions
             ans.aiMarked = false;
             ans.markingStatus = err.code === "INVALID_AI_SCORES" || err.code === "INVALID_AI_RESPONSE" ? "failed" : "unavailable";
@@ -7666,6 +7667,35 @@ const startAssessmentPart = async (req, res) => {
   }
 };
 
+const logAiMarkingDiagnostic = ({
+  stage,
+  attemptId = null,
+  questionIndex = null,
+  err = null,
+}) => {
+  console.error(
+    "[AI_MARK_DIAG]",
+    JSON.stringify({
+      stage: String(stage || "unknown"),
+      attemptId: attemptId ? String(attemptId) : null,
+      questionIndex:
+        questionIndex !== undefined && questionIndex !== null && Number.isFinite(Number(questionIndex))
+          ? Number(questionIndex)
+          : null,
+      provider: err?.provider ? String(err.provider) : null,
+      model: err?.model ? String(err.model) : null,
+      code: err?.code ? String(err.code) : null,
+      status: Number.isFinite(Number(err?.status)) && Number(err.status) > 0 ? Number(err.status) : null,
+      upstreamStatus:
+        Number.isFinite(Number(err?.upstreamStatus)) && Number(err.upstreamStatus) > 0
+          ? Number(err.upstreamStatus)
+          : null,
+      apiStatus: err?.apiStatus ? String(err.apiStatus) : null,
+      retryable: typeof err?.retryable === "boolean" ? err.retryable : null,
+    }),
+  );
+};
+
 const aiMarkAttempt = async (req, res) => {
   let attempt = null;
   try {
@@ -7676,7 +7706,6 @@ const aiMarkAttempt = async (req, res) => {
     if (!attemptId || (isMongo && !mongoose.Types.ObjectId.isValid(attemptId))) {
       return res.status(400).json({ message: "Invalid attemptId" });
     }
-    console.log("aiMarkAttempt called for", attemptId);
     const AssessmentAttemptModel = getAssessmentAttemptModel();
     attempt = await AssessmentAttemptModel.findById(attemptId);
     if (!attempt) return res.status(404).json({ message: "Attempt not found" });
@@ -7947,8 +7976,27 @@ const aiMarkAttempt = async (req, res) => {
         ans.marks = Number.isFinite(Number(report?.score))
           ? Math.max(0, Math.min(totalMarks, Number(report.score)))
           : 0;
+
+        // Persist each completed question incrementally while keeping attempt recoverable
+        // so partial runs or client timeouts never discard already-marked answers.
+        if (typeof attempt.save === "function") {
+          attempt.obtainedMarks = attempt.answers.reduce(
+            (sum, answer) => sum + (Number(answer.marks) || 0),
+            0,
+          );
+          if (attempt.status !== "marked") {
+            attempt.status = "pending-review";
+            attempt.markingStatus = "unavailable";
+          }
+          await attempt.save().catch(() => {});
+        }
       } catch (err) {
-        console.error("AI mark error", err.message || err);
+        logAiMarkingDiagnostic({
+          stage: "question_mark",
+          attemptId: attempt?._id || attemptId,
+          questionIndex: ans?.questionIndex,
+          err,
+        });
         ans.aiMarked = false;
         ans.markingStatus =
           err.code === "INVALID_AI_SCORES" || err.code === "INVALID_AI_RESPONSE"
@@ -7959,7 +8007,7 @@ const aiMarkAttempt = async (req, res) => {
         ans.aiReport = null;
         ans.aiFeedback =
           err.code === "RATE_LIMIT"
-            ? "The free AI marker has reached its usage limit. Please try again later."
+            ? "The AI marker has reached its temporary usage limit. Please try again later."
             : "AI marking could not be completed right now. Please retry later.";
         if (!firstFailure) firstFailure = err;
       }
@@ -7994,6 +8042,16 @@ const aiMarkAttempt = async (req, res) => {
           )
         : 0;
 
+    const writtenAnswers = attempt.answers.filter((a) => {
+      const q = questions[a.questionIndex] || {};
+      return !isObjectiveQuestionItem(q, a) && String(a.studentAnswer || "").trim() !== "";
+    });
+    const markedCount = writtenAnswers.filter((a) => a.aiMarked).length;
+    const failedCount = writtenAnswers.filter(
+      (a) => !a.aiMarked && a.markingStatus === "failed",
+    ).length;
+    const pendingCount = writtenAnswers.filter((a) => !a.aiMarked).length;
+
     if (stillPending || firstFailure) {
       attempt.status = "pending-review";
       attempt.markingStatus = "unavailable";
@@ -8005,14 +8063,22 @@ const aiMarkAttempt = async (req, res) => {
       await attempt.save();
 
       const errStatus = Number(firstFailure?.status) === 429 ? 429 : 503;
+      const isPartial = markedCount > 0 && pendingCount > 0;
+      const baseMessage =
+        errStatus === 429
+          ? "The AI marker has reached its temporary usage limit. Please wait a moment and try again later."
+          : attempt.markingError;
       return res.status(errStatus).json({
         success: false,
         retryAvailable: true,
         markingStatus: "unavailable",
-        message:
-          errStatus === 429
-            ? "The free AI marker has reached its temporary usage limit. Please wait a moment and try again later."
-            : attempt.markingError,
+        partial: isPartial,
+        markedCount,
+        pendingCount,
+        failedCount,
+        message: isPartial
+          ? `${markedCount} of ${writtenAnswers.length} written answer(s) were marked and saved. ${baseMessage}`
+          : baseMessage,
         error: attempt.markingError,
         attempt,
       });
@@ -8043,20 +8109,26 @@ const aiMarkAttempt = async (req, res) => {
       }
     }
 
-    res.json({ success: true, markingStatus: "marked", attempt });
+    res.json({ success: true, markingStatus: "marked", markedCount, pendingCount: 0, failedCount: 0, attempt });
   } catch (error) {
-    console.error("aiMarkAttempt error", error);
+    logAiMarkingDiagnostic({
+      stage: "attempt_mark",
+      attemptId: attempt?._id || req.params?.attemptId,
+      err: error,
+    });
     const cleanErrorMsg = formatUserFriendlyAiError(error);
     if (attempt) {
       try {
         attempt.status = "pending-review";
         attempt.markingStatus = "unavailable";
         attempt.markingError = cleanErrorMsg;
+        attempt.passed = false;
+        attempt.grade = null;
         await attempt.save();
       } catch (saveErr) {
         console.error(
           "Failed to save attempt after AI marking failure",
-          saveErr,
+          saveErr?.code || saveErr?.name || "SAVE_ERROR",
         );
       }
     }
@@ -8067,7 +8139,7 @@ const aiMarkAttempt = async (req, res) => {
       markingStatus: "unavailable",
       message:
         errStatus === 429
-          ? "The free AI marker has reached its temporary usage limit. Please try again later."
+          ? "The AI marker has reached its temporary usage limit. Please try again later."
           : cleanErrorMsg,
       error: cleanErrorMsg,
       attempt: attempt || null,

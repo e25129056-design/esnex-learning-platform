@@ -9,6 +9,33 @@ const GROQ_CHAT_COMPLETIONS_URL =
 
 const PRIMARY_GEMINI_MODEL = "gemini-4-hydrogen";
 const FALLBACK_GEMINI_MODEL = "gemini-3.5-flash-lite";
+const DEFAULT_GEMINI_TIMEOUT_MS = 25000;
+
+const getGeminiTimeoutMs = () => {
+  const raw = Number(process.env.GEMINI_TIMEOUT_MS);
+  if (!Number.isFinite(raw) || raw <= 0) return DEFAULT_GEMINI_TIMEOUT_MS;
+  return Math.max(1000, Math.min(60000, Math.floor(raw)));
+};
+
+const withTimeout = (promise, timeoutMs, modelName = null) => {
+  const effectiveTimeout = Math.max(1, Number(timeoutMs) || DEFAULT_GEMINI_TIMEOUT_MS);
+  let timeoutHandle = null;
+  const timeoutPromise = new Promise((_, reject) => {
+    timeoutHandle = setTimeout(() => {
+      const timeoutErr = new Error(
+        `Gemini request timed out after ${effectiveTimeout}ms`,
+      );
+      timeoutErr.name = "TimeoutError";
+      timeoutErr.code = "ETIMEDOUT";
+      timeoutErr.apiStatus = "DEADLINE_EXCEEDED";
+      if (modelName) timeoutErr.model = modelName;
+      reject(timeoutErr);
+    }, effectiveTimeout);
+  });
+  return Promise.race([promise, timeoutPromise]).finally(() => {
+    if (timeoutHandle !== null) clearTimeout(timeoutHandle);
+  });
+};
 
 const SAFE_AI_UNAVAILABLE_MESSAGE =
   "The AI assistant is temporarily unavailable. Please try again later.";
@@ -247,17 +274,21 @@ const getEffectiveModel = (requestedModel, explicitProvider = null) => {
 
 let cachedAi = null;
 let lastResolvedKey = null;
+let lastResolvedTimeout = null;
 
 const getGeminiClient = () => {
   const apiKey = resolveGeminiApiKey();
   if (!apiKey) return null;
+  const timeout = getGeminiTimeoutMs();
 
-  if (!cachedAi || lastResolvedKey !== apiKey) {
+  if (!cachedAi || lastResolvedKey !== apiKey || lastResolvedTimeout !== timeout) {
     lastResolvedKey = apiKey;
+    lastResolvedTimeout = timeout;
     try {
       cachedAi = new GoogleGenAI({
         apiKey,
         httpOptions: {
+          timeout,
           headers: {
             "User-Agent": "aistudio-build",
           },
@@ -568,6 +599,7 @@ const classifyGeminiError = (err, model = null) => {
   const apiStatus = String(
     err?.error?.status ||
       err?.response?.data?.error?.status ||
+      err?.apiStatus ||
       (typeof err?.code === "string" ? err.code : "") ||
       "",
   ).toUpperCase();
@@ -719,16 +751,21 @@ const classifyGeminiError = (err, model = null) => {
     });
   }
 
-  // 7. Network and timeout errors
-  if (
+  // 7. Network and timeout errors (including SDK AbortController timeout)
+  const isTimeoutError =
+    err?.name === "AbortError" ||
+    err?.name === "TimeoutError" ||
     err?.code === "ECONNABORTED" ||
     err?.code === "ETIMEDOUT" ||
+    lower.includes("timeout") ||
+    lower.includes("timed out") ||
+    lower.includes("aborted");
+  if (
+    isTimeoutError ||
     err?.code === "ECONNREFUSED" ||
     err?.code === "ENOTFOUND" ||
     err?.code === "ECONNRESET" ||
     lower.includes("network") ||
-    lower.includes("timeout") ||
-    lower.includes("timed out") ||
     lower.includes("econn") ||
     lower.includes("enotfound") ||
     lower.includes("fetch failed")
@@ -738,7 +775,7 @@ const classifyGeminiError = (err, model = null) => {
       status: 503,
       code: "NETWORK_ERROR",
       upstreamStatus: 0,
-      apiStatus: apiStatus || null,
+      apiStatus: isTimeoutError ? (apiStatus || "DEADLINE_EXCEEDED") : (apiStatus || null),
       upstreamMessage: rawMsg,
       retryable: false,
       fallbackEligible: false,
@@ -782,7 +819,15 @@ const classifyGeminiError = (err, model = null) => {
 
 const runGeminiInteraction = async (
   ai,
-  { modelName, input, systemInstruction, temperature = 0.1, maxTokens = 1000 },
+  {
+    modelName,
+    input,
+    systemInstruction,
+    temperature = 0.1,
+    maxTokens = 1000,
+    jsonMode = false,
+    timeoutMs = getGeminiTimeoutMs(),
+  },
 ) => {
   const candidateModels =
     modelName === FALLBACK_GEMINI_MODEL
@@ -793,6 +838,7 @@ const runGeminiInteraction = async (
   for (let modelIdx = 0; modelIdx < candidateModels.length; modelIdx += 1) {
     const targetModel = candidateModels[modelIdx];
     const isPrimaryModel = modelIdx === 0;
+    let useJsonMode = Boolean(jsonMode);
     for (let attempt = 0; attempt < 2; attempt += 1) {
       try {
         const generationConfig = omitsSamplingParams(targetModel)
@@ -813,11 +859,26 @@ const runGeminiInteraction = async (
         if (systemInstruction) {
           params.system_instruction = String(systemInstruction);
         }
+        if (useJsonMode) {
+          params.response_format = {
+            type: "text",
+            mime_type: "application/json",
+          };
+        }
 
-        const interaction = await ai.interactions.create(params);
+        const interaction = await withTimeout(
+          ai.interactions.create(params),
+          timeoutMs,
+          targetModel,
+        );
         const text = extractInteractionText(interaction);
         if (!text) {
-          throw new Error(`Empty response from Gemini (${targetModel})`);
+          const emptyErr = new Error(`Empty response from Gemini (${targetModel})`);
+          emptyErr.status = 502;
+          emptyErr.code = "EMPTY_PROVIDER_RESPONSE";
+          emptyErr.provider = "gemini";
+          emptyErr.model = targetModel;
+          throw emptyErr;
         }
         return {
           content: text,
@@ -825,10 +886,30 @@ const runGeminiInteraction = async (
           model: targetModel,
         };
       } catch (err) {
+        const errStatus = Number(err?.status || err?.response?.status || err?.error?.code || 0);
+        const errMsgLower = String(
+          err?.error?.message || err?.response?.data?.error?.message || err?.message || "",
+        ).toLowerCase();
+        if (
+          useJsonMode &&
+          attempt === 0 &&
+          (errStatus === 400 || errMsgLower.includes("invalid_argument")) &&
+          (errMsgLower.includes("response_format") || errMsgLower.includes("mime_type"))
+        ) {
+          useJsonMode = false;
+          continue;
+        }
+
+        if (err?.code === "EMPTY_PROVIDER_RESPONSE") {
+          err.retryable = false;
+          err.fallbackEligible = false;
+          throw err;
+        }
+
         const classified = classifyGeminiError(err, targetModel);
         lastError = classified;
 
-        // Never retry or fall back on invalid credentials, permissions, billing, network, or non-eligible errors
+        // Never retry or fall back on invalid credentials, permissions, billing, network/timeout, or non-eligible errors
         if (!classified.fallbackEligible) {
           throw classified;
         }
@@ -922,6 +1003,8 @@ async function callProvider({
       systemInstruction,
       temperature,
       maxTokens,
+      jsonMode,
+      timeoutMs: getGeminiTimeoutMs(),
     });
   }
 
@@ -1065,4 +1148,7 @@ module.exports = {
   FALLBACK_GROQ_MODEL,
   PRIMARY_GEMINI_MODEL,
   FALLBACK_GEMINI_MODEL,
+  DEFAULT_GEMINI_TIMEOUT_MS,
+  getGeminiTimeoutMs,
+  withTimeout,
 };
