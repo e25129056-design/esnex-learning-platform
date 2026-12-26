@@ -63,13 +63,31 @@ const normalizeSubjectKey = (subject) => {
     "english language": "english",
     "english-language": "english",
     eng: "english",
-    literature: "english",
+    literature: "literature",
+    "literature in english": "literature",
+    "literature-in-english": "literature",
+    lit: "literature",
+    "lit in english": "literature",
+    "english literature": "literature",
     language: "english",
     "islamic studies": "islamic",
     ict: "ict",
     it: "ict",
+    "ict (elective)": "ict",
+    "information and communications technology": "ict",
+    "information & communications technology": "ict",
     computer: "ict",
     information: "ict",
+    geo: "geography",
+    com: "commerce",
+    accounting: "accounting",
+    "financial accounting": "accounting",
+    "financial-accounting": "accounting",
+    "principles of accounts": "accounting",
+    "principles-of-accounts": "accounting",
+    accounts: "accounting",
+    acct: "accounting",
+    poa: "accounting",
   };
   return aliasMap[cleaned] || cleaned;
 };
@@ -195,6 +213,7 @@ const subjectCategoryMap = {
   mathematics: "Science Subjects",
   english: "Arts Subjects",
   literature: "Arts Subjects",
+  "literature in english": "Arts Subjects",
   arts: "Arts Subjects",
   history: "Arts Subjects",
   geography: "Arts Subjects",
@@ -206,6 +225,7 @@ const subjectCategoryMap = {
   arabic: "Arts Subjects",
   french: "Arts Subjects",
   "principles of accounts": "Commerce Subjects",
+  accounting: "Commerce Subjects",
   economics: "Commerce Subjects",
   commerce: "Commerce Subjects",
   "financial accounting": "Commerce Subjects",
@@ -456,7 +476,6 @@ const findMatchingSubjectDirs = async (subject) => {
     "christian religious studies (crs)": "Christian Religious Studies (CRS)",
     "islamic religious studies": "Islamic Religious Studies (IRS)",
     "islamic religious studies (irs)": "Islamic Religious Studies (IRS)",
-    english: "Literature in English",
     literature: "Literature in English",
     "literature in english": "Literature in English",
   };
@@ -645,6 +664,8 @@ const formatStructuredAnswerValue = (ans) => {
   }
   if (typeof ans === "object") {
     if (Array.isArray(ans.columns) && Array.isArray(ans.rows)) {
+      const title =
+        typeof ans.title === "string" && ans.title.trim() ? ans.title.trim() : "";
       const header = ans.columns.join(" | ");
       const rows = ans.rows
         .map((row) =>
@@ -653,7 +674,19 @@ const formatStructuredAnswerValue = (ans) => {
             : Object.values(row || {}).join(" | "),
         )
         .join("\n");
-      return [header, rows].filter(Boolean).join("\n");
+      return [title, header, rows].filter(Boolean).join("\n");
+    }
+
+    if (Array.isArray(ans.points)) {
+      const partLabel =
+        typeof ans.part === "string" && ans.part.trim()
+          ? `(${ans.part.trim()})`
+          : "";
+      const bulletLines = ans.points
+        .map((pt) => formatStructuredAnswerValue(pt))
+        .filter(Boolean)
+        .map((pt) => `- ${pt}`);
+      return [partLabel, ...bulletLines].filter(Boolean).join("\n");
     }
 
     const hasWorking = ans.working !== undefined && ans.working !== null;
@@ -821,7 +854,9 @@ const normalizeStructuredPartsItem = (item, contextHint = "") => {
       ? part.sub
       : Array.isArray(part?.sub_questions)
         ? part.sub_questions
-        : null;
+        : Array.isArray(part?.parts)
+          ? part.parts
+          : null;
 
     let normalizedSub;
     if (subSource) {

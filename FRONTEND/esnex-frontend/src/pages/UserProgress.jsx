@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { BookOpen, CheckCircle2, Award, ClipboardCheck, BarChart3, Clock } from "lucide-react";
 import API from "../api/axios";
+import { formatTimeUntilExpiry } from "../utils/subscriptionHelper";
 
 const getCourseId = (course) => course?.courseId || course?.course?._id || course?.course || null;
 
@@ -53,12 +54,17 @@ export default function UserProgress({ compact = false, certificates = [], onVie
               return {
                 ...data,
                 courseId,
+                validUntil: data?.validUntil || course?.validUntil || null,
+                accessExpiresAt:
+                  data?.accessExpiresAt || course?.accessExpiresAt || data?.validUntil || course?.validUntil || null,
                 title: course?.course?.title || data?.courseTitle || "Course",
               };
             } catch {
               return {
                 enrolled: false,
                 courseId,
+                validUntil: course?.validUntil || null,
+                accessExpiresAt: course?.accessExpiresAt || course?.validUntil || null,
                 title: course?.course?.title || "Course",
                 progress: { completedLessons: [], percentage: 0 },
                 totalLessons: 0,
@@ -228,6 +234,10 @@ export default function UserProgress({ compact = false, certificates = [], onVie
                   item.completedCount || item.progress?.completedLessons?.length || 0
                 );
                 const cert = getCourseCertificate(item.courseId);
+                const courseExpiry = formatTimeUntilExpiry(
+                  item.accessExpiresAt || item.validUntil,
+                  { includeMonths: true },
+                );
 
                 return (
                   <div
@@ -237,6 +247,18 @@ export default function UserProgress({ compact = false, certificates = [], onVie
                     <h3 className="text-sm font-bold text-[#082B59] dark:text-white truncate">
                       {item.title || `Course ${idx + 1}`}
                     </h3>
+                    <p
+                      className={`text-xs font-medium flex items-center gap-1.5 tabular-nums ${
+                        courseExpiry.isExpired
+                          ? "text-rose-600 dark:text-rose-400"
+                          : courseExpiry.isExpiringSoon
+                          ? "text-amber-600 dark:text-amber-400"
+                          : "text-[#08B7B0]"
+                      }`}
+                    >
+                      <Clock className="w-3.5 h-3.5 shrink-0" />
+                      <span>{courseExpiry.label}</span>
+                    </p>
                     <p className="text-xs text-slate-500 tabular-nums">
                       {totalLessons
                         ? `${completedCount} of ${totalLessons} lessons completed`

@@ -1,0 +1,1002 @@
+[
+  {
+    "no": 1,
+    "number": 1,
+    "id": "acc-2019-th-01",
+    "year": 2019,
+    "section": "A",
+    "original_number": 1,
+    "type": "theory",
+    "question": "Explain the following and state how each is treated in the final accounts: (a) increase in provision for doubtful debts (b) decrease in provision for doubtful debts (c) provision for discount on debtors (d) provision for discount on creditors (e) provision for depreciation.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "The new provision is higher than last year's. Debit the increase to profit and loss; deduct the full new provision from debtors in the balance sheet."
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "The new provision is lower than last year's. Credit the decrease to profit and loss; deduct the new provision from debtors."
+        ]
+      },
+      {
+        "part": "c",
+        "points": [
+          "An estimate of discount debtors will take, calculated after deducting doubtful debts. Debit profit and loss (first year or increase) and deduct from debtors."
+        ]
+      },
+      {
+        "part": "d",
+        "points": [
+          "An estimate of discount to be received from creditors. Credit profit and loss and deduct from creditors."
+        ]
+      },
+      {
+        "part": "e",
+        "points": [
+          "The accumulated cost of a fixed asset used up. Charge the year's depreciation to profit and loss and deduct the total provision from the asset's cost."
+        ]
+      }
+    ]
+  },
+  {
+    "no": 2,
+    "number": 2,
+    "id": "acc-2019-th-02",
+    "year": 2019,
+    "section": "A",
+    "original_number": 2,
+    "type": "theory",
+    "question": "(a) What are closing entries?\n(b) Distinguish between a branch and a department.\n(c) State four reasons for preparing branch accounts.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "Entries that transfer the balances of revenue and expense accounts to the trading and profit and loss account at the end of a period."
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "A branch is a unit located away from the head office; a department is a section of a business usually under the same roof."
+        ]
+      },
+      {
+        "part": "c",
+        "points": [
+          "Find the profit or loss of each branch.",
+          "Control stock and cash at branches.",
+          "Detect fraud and errors.",
+          "Help decide whether to expand or close a branch."
+        ]
+      }
+    ],
+    "note": "'Brand' in the print means 'branch'."
+  },
+  {
+    "no": 3,
+    "number": 3,
+    "id": "acc-2019-th-03",
+    "year": 2019,
+    "section": "A",
+    "original_number": 3,
+    "type": "theory",
+    "question": "(a) State three effects of drawings on a sole proprietor's business.\n(b) Explain the balance sheet treatment of: (i) accrued expenses (ii) prepaid expenses (iii) accrued income.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "Reduces capital.",
+          "Reduces cash or bank, or stock.",
+          "Reduces working capital."
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Accrued expenses: current liability.",
+          "Prepaid expenses: current asset.",
+          "Accrued income: current asset."
+        ]
+      }
+    ]
+  },
+  {
+    "no": 4,
+    "number": 4,
+    "id": "acc-2019-th-04",
+    "year": 2019,
+    "section": "A",
+    "original_number": 4,
+    "type": "theory",
+    "question": "(a) Outline three reasons why a cheque would be dishonoured.\n(b) Explain: (i) petty cash float (ii) contra entry (iii) imprest system.\n(c) State three advantages of keeping a petty cash book on the imprest system.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "Insufficient funds",
+          "Signature differs or is missing",
+          "Words and figures differ",
+          "Cheque is stale or post-dated"
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Float: the fixed sum given to the petty cashier.",
+          "Contra entry: an entry on both sides of the cash book, moving money between cash and bank.",
+          "Imprest system: the float is restored at the end of each period by refunding the amount spent."
+        ]
+      },
+      {
+        "part": "c",
+        "points": [
+          "Controls small expenses.",
+          "Relieves the main cashier and main cash book of small items.",
+          "Reduces fraud as spending is limited and checked."
+        ]
+      }
+    ]
+  },
+  {
+    "no": 5,
+    "number": 5,
+    "id": "acc-2020-th-01",
+    "year": 2020,
+    "section": "A",
+    "original_number": 1,
+    "type": "theory",
+    "question": "(a) Outline two differences between book-keeping and accounting.\n(b) List one source document for: (i) sales (ii) purchases (iii) cash deposit (iv) salary (v) returns outwards.\n(c) State three purposes of source documents.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "Book-keeping records transactions; accounting also classifies, summarises, interprets and communicates them.",
+          "Book-keeping is routine clerical work; accounting requires professional skill."
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Sales: sales invoice",
+          "Purchases: purchases invoice",
+          "Cash deposit: pay-in slip",
+          "Salary: pay slip or payment voucher",
+          "Returns outwards: credit note received from the supplier"
+        ]
+      },
+      {
+        "part": "c",
+        "points": [
+          "Provide the details for entries in the books of original entry.",
+          "Serve as evidence of transactions.",
+          "Allow the records to be checked and audited."
+        ]
+      }
+    ]
+  },
+  {
+    "no": 6,
+    "number": 6,
+    "id": "acc-2020-th-02",
+    "year": 2020,
+    "section": "A",
+    "original_number": 2,
+    "type": "theory",
+    "question": "(a) What is a not-for-profit organisation?\n(b) Outline two differences between it and a profit-making organisation.\n(c) Explain: subscription, life membership fee, entrance fee, donation.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "An organisation formed to serve its members or a cause rather than to make profit."
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Its aim is service; a business aims at profit.",
+          "It prepares an income and expenditure account; a business prepares a profit and loss account."
+        ]
+      },
+      {
+        "part": "c",
+        "points": [
+          "Subscription: regular contribution by members.",
+          "Life membership fee: a one-time payment covering membership for life.",
+          "Entrance fee: paid once on joining.",
+          "Donation: cash or items given as a gift."
+        ]
+      }
+    ]
+  },
+  {
+    "no": 7,
+    "number": 7,
+    "id": "acc-2020-th-03",
+    "year": 2020,
+    "section": "A",
+    "original_number": 3,
+    "type": "theory",
+    "question": "(a) Explain a fixed capital account.\n(b) State three conditions that change a partnership's profit sharing ratio.\n(c) Outline three circumstances that give rise to goodwill in a partnership.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "A capital account that changes only when capital is introduced or permanently withdrawn; profits, drawings and interest go to current accounts."
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Admission of a partner",
+          "Retirement or death of a partner",
+          "Agreement to change the ratio, e.g. after a change in capital contributions"
+        ]
+      },
+      {
+        "part": "c",
+        "points": [
+          "Admission of a new partner",
+          "Retirement or death of a partner",
+          "Change in the profit sharing ratio"
+        ]
+      }
+    ]
+  },
+  {
+    "no": 8,
+    "number": 8,
+    "id": "acc-2020-th-04",
+    "year": 2020,
+    "section": "A",
+    "original_number": 4,
+    "type": "theory",
+    "question": "(a) List (i) three books of account used in public sector accounting (ii) four users of public sector accounting information.\n(b) State four differences between private and public sector accounting.",
+    "answer": [
+      {
+        "part": "a (i)",
+        "points": [
+          "Cash book",
+          "Vote book (expenditure ledger)",
+          "Register of vouchers"
+        ]
+      },
+      {
+        "part": "a (ii)",
+        "points": [
+          "Legislature",
+          "Government",
+          "Lenders and donors",
+          "Auditors"
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Public sector accounts aim at accountability for public funds; private sector accounts measure profit.",
+          "Public sector mainly uses the cash basis; private sector uses the accrual basis.",
+          "Public sector writes off fixed assets when bought; private sector depreciates them.",
+          "Public sector uses fund and vote accounting; private sector uses entity accounting."
+        ]
+      }
+    ]
+  },
+  {
+    "no": 9,
+    "number": 9,
+    "id": "acc-2021-th-01",
+    "year": 2021,
+    "section": "A",
+    "original_number": 1,
+    "type": "theory",
+    "question": "(a) What are accounting concepts?\n(b) Explain: (i) business entity (ii) accrual (iii) going concern (iv) consistency (v) periodicity (vi) historical cost.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "The assumptions, principles and rules that form the basis for preparing and presenting financial statements."
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Business entity: the business is treated as separate from its owner.",
+          "Accrual: revenue and expenses are recorded when they occur, not when cash is received or paid.",
+          "Going concern: the business is assumed to continue for the foreseeable future.",
+          "Consistency: a chosen method is not changed without good reason.",
+          "Periodicity: statements are prepared at regular intervals, usually yearly.",
+          "Historical cost: assets are recorded at their cost of acquisition."
+        ]
+      }
+    ],
+    "note": "(vi) is printed as 'History'; it means historical cost."
+  },
+  {
+    "no": 10,
+    "number": 10,
+    "id": "acc-2021-th-02",
+    "year": 2021,
+    "section": "A",
+    "original_number": 2,
+    "type": "theory",
+    "question": "(a) Explain the operation of a petty cash book using the imprest system.\n(b) Outline two disadvantages of the imprest system.\n(c) State four uses of a petty cash voucher.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "The petty cashier receives a fixed float from the main cashier and pays small expenses from it.",
+          "At the end of the period the amount spent is reimbursed, restoring the float to its original figure."
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "The float may not be enough for the period's expenses.",
+          "Recording many small payments is time consuming and tedious."
+        ]
+      },
+      {
+        "part": "c",
+        "points": [
+          "Authority to pay money",
+          "Basis for reimbursement",
+          "Evidence of payment",
+          "Helps classify and control expenses"
+        ]
+      }
+    ]
+  },
+  {
+    "no": 11,
+    "number": 11,
+    "id": "acc-2021-th-03",
+    "year": 2021,
+    "section": "A",
+    "original_number": 3,
+    "type": "theory",
+    "question": "(a) Explain these terms in not-for-profit organisations: (i) entrance fee (ii) subscription.\n(b) State five features of an income and expenditure account.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "Entrance fee: a one-time payment made to become a member.",
+          "Subscription: the periodic dues paid by members."
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "It is like the profit and loss account of a trading business.",
+          "Expenses are debited and income is credited.",
+          "It is a nominal account.",
+          "Its balance is a surplus or deficit.",
+          "It is prepared at the end of a period.",
+          "It records only revenue income and revenue expenditure."
+        ]
+      }
+    ]
+  },
+  {
+    "no": 12,
+    "number": 12,
+    "id": "acc-2021-th-04",
+    "year": 2021,
+    "section": "A",
+    "original_number": 4,
+    "type": "theory",
+    "question": "(a) What is a bank reconciliation statement?\n(b) Explain: (i) bank charges (ii) standing order (iii) credit transfer (iv) dishonoured cheques (v) unpresented cheques (vi) uncredited cheques.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "A statement prepared by an account holder to agree the cash book bank balance with the bank statement balance at a date."
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Bank charges: amounts the bank debits for its services.",
+          "Standing order: an instruction to the bank to pay a named person a set amount on set dates.",
+          "Credit transfer: money paid directly into an account by another person or firm.",
+          "Dishonoured cheques: cheques deposited but returned unpaid.",
+          "Unpresented cheques: cheques issued but not yet presented to the bank.",
+          "Uncredited cheques: cheques deposited but not yet credited by the bank."
+        ]
+      }
+    ]
+  },
+  {
+    "no": 13,
+    "number": 13,
+    "id": "acc-2022-th-01",
+    "year": 2022,
+    "section": "A",
+    "original_number": 1,
+    "type": "theory",
+    "question": "(a) Identify three books of account from which entries are made into control accounts.\n(b) State two uses of control accounts.\n(c) List four items each that would be recorded on the debit side of: (i) Purchases Ledger Control Account (ii) Sales Ledger Control Account.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "Sales day book",
+          "Purchases day book",
+          "Returns inwards book",
+          "Returns outwards book",
+          "Cash book",
+          "General journal"
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Detect missing figures",
+          "Locate errors quickly",
+          "Check the work of accounts clerks",
+          "Give total debtors and creditors",
+          "Prevent fraud"
+        ]
+      },
+      {
+        "part": "c (i)",
+        "points": [
+          "Cash and cheques paid to suppliers",
+          "Discount received",
+          "Returns outwards",
+          "Bills payable",
+          "Set-offs to the sales ledger",
+          "Closing credit balance c/d"
+        ]
+      },
+      {
+        "part": "c (ii)",
+        "points": [
+          "Opening balance of debtors",
+          "Credit sales",
+          "Dishonoured cheques",
+          "Interest charged on overdue accounts",
+          "Refunds to customers"
+        ]
+      }
+    ]
+  },
+  {
+    "no": 14,
+    "number": 14,
+    "id": "acc-2022-th-02",
+    "year": 2022,
+    "section": "A",
+    "original_number": 2,
+    "type": "theory",
+    "question": "(a) What is goodwill?\n(b) List four items of recurrent expenditure for a local government.\n(c) Explain the three types of inventory in a manufacturing account.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "The reputation and other advantages that enable a business to earn more than normal profit; also the excess of the purchase price over the net assets acquired."
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Salaries and wages",
+          "Stationery",
+          "Fuel for vehicles",
+          "Maintenance of vehicles",
+          "Utility bills",
+          "Rent and rates"
+        ]
+      },
+      {
+        "part": "c",
+        "points": [
+          "Raw materials: unprocessed inputs not yet put into production.",
+          "Work-in-progress: partly completed goods.",
+          "Finished goods: completed goods held for sale."
+        ]
+      }
+    ]
+  },
+  {
+    "no": 15,
+    "number": 15,
+    "id": "acc-2022-th-03",
+    "year": 2022,
+    "section": "A",
+    "original_number": 3,
+    "type": "theory",
+    "question": "(a) Explain (i) accumulated fund (ii) statement of affairs.\n(b) List five sources of income of a not-for-profit organisation.\n(c) State three differences between a Receipts and Payments Account and an Income and Expenditure Account.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "Accumulated fund: the capital of a not-for-profit organisation (assets less liabilities).",
+          "Statement of affairs: a statement of assets, liabilities and capital at a date, usually drawn from incomplete records."
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Subscriptions",
+          "Donations",
+          "Entrance fees",
+          "Grants",
+          "Interest on investments",
+          "Income from bar, dances and bazaars"
+        ]
+      },
+      {
+        "part": "c",
+        "points": [
+          "Receipts and Payments is a real account; Income and Expenditure is a nominal account.",
+          "Receipts and Payments is on a cash basis; Income and Expenditure is on an accrual basis.",
+          "Receipts and Payments shows cash or overdraft; Income and Expenditure shows surplus or deficit.",
+          "Receipts and Payments includes capital items; Income and Expenditure includes only revenue items."
+        ]
+      }
+    ]
+  },
+  {
+    "no": 16,
+    "number": 16,
+    "id": "acc-2022-th-04",
+    "year": 2022,
+    "section": "A",
+    "original_number": 4,
+    "type": "theory",
+    "question": "(a) List three accounts prepared by the head office for a branch.\n(b) Explain two methods of accounting for goods sent to a branch.\n(c) State four reasons for preparing departmental accounts.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "Goods sent to branch account",
+          "Branch stock account",
+          "Branch debtors account",
+          "Branch adjustment account",
+          "Branch profit and loss account"
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Independent branch: the branch keeps its own full records and sends balances to head office.",
+          "Dependent branch: head office keeps the branch accounts in its own books."
+        ]
+      },
+      {
+        "part": "c",
+        "points": [
+          "Compare departments' results.",
+          "Find each department's profit or loss.",
+          "Decide which department to expand or close.",
+          "Provide a basis for rewarding departments.",
+          "Control departmental sales and costs."
+        ]
+      }
+    ],
+    "note": "The book's answer to (b) describes types of branch records; goods may also be charged at cost, cost plus a mark-up, or selling price."
+  },
+  {
+    "no": 17,
+    "number": 17,
+    "id": "acc-2023-th-01",
+    "year": 2023,
+    "section": "A",
+    "original_number": 1,
+    "type": "theory",
+    "question": "(a) Explain (i) assets (ii) liabilities.\n(b) List one accounting concept underlying the treatment of each: (i) prepayment (ii) provision for doubtful debts (iii) depreciation (iv) drawings.\n(c) State seven benefits of keeping accounting records.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "Assets are resources owned by a business that are expected to give future benefit, e.g. buildings, stock and cash.",
+          "Liabilities are obligations owed to others, payable in money or money's worth, e.g. creditors and bank overdraft."
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Prepayment: matching (accrual) concept.",
+          "Provision for doubtful debts: prudence concept.",
+          "Depreciation: matching concept (also going concern).",
+          "Drawings: business entity concept."
+        ]
+      },
+      {
+        "part": "c",
+        "points": [
+          "Checks fraud by employees.",
+          "Allows comparison with other businesses and periods.",
+          "Monitors the progress of the business.",
+          "Measures performance and profit.",
+          "Shows liquidity and financial position.",
+          "Supports decision making and planning.",
+          "Provides evidence for tax assessment and loan applications."
+        ]
+      }
+    ]
+  },
+  {
+    "no": 18,
+    "number": 18,
+    "id": "acc-2023-th-02",
+    "year": 2023,
+    "section": "A",
+    "original_number": 2,
+    "type": "theory",
+    "question": "(a) Explain drawings.\n(b) Outline the treatment of goodwill on the admission of a new partner when no goodwill account is to be kept.\n(c) State six factors that may lead to the dissolution of a partnership.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "Drawings are cash, goods or other assets taken from the business by the owner or a partner for private use."
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Credit the old partners' capital accounts with goodwill in the old profit sharing ratio.",
+          "Debit all partners' capital accounts, including the new partner's, with goodwill in the new ratio.",
+          "If the new partner pays a premium in cash instead: debit Bank and credit the old partners in their sacrificing ratio."
+        ]
+      },
+      {
+        "part": "c",
+        "points": [
+          "Death of a partner",
+          "Admission of a new partner",
+          "Insanity of a partner",
+          "Withdrawal or retirement of a partner",
+          "Bankruptcy of a partner",
+          "Illegality of the business"
+        ]
+      }
+    ],
+    "note": "Part (b) was corrected: the book's wording is incomplete."
+  },
+  {
+    "no": 19,
+    "number": 19,
+    "id": "acc-2023-th-03",
+    "year": 2023,
+    "section": "A",
+    "original_number": 3,
+    "type": "theory",
+    "question": "(a) State the basis of apportionment in departmental accounts for: (i) rent and rates (ii) discount allowed (iii) discount received (iv) supervisor's wages (v) advertisement.\n(b) Explain these manufacturing account terms: (i) production cost (ii) direct expenses (iii) factory overheads (iv) work-in-progress (v) direct materials cost.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "Rent and rates: floor area",
+          "Discount allowed: turnover (sales)",
+          "Discount received: purchases",
+          "Supervisor's wages: number of employees",
+          "Advertisement: turnover (sales)"
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Production cost: the total cost of all resources used to make the goods.",
+          "Direct expenses: costs other than materials and labour that are traceable to a product, e.g. royalties.",
+          "Factory overheads: production costs that cannot be traced to particular units.",
+          "Work-in-progress: goods partly completed at the end of the period.",
+          "Direct materials cost: cost of materials that become part of the product and can be traced to it."
+        ]
+      }
+    ]
+  },
+  {
+    "no": 20,
+    "number": 20,
+    "id": "acc-2023-th-04",
+    "year": 2023,
+    "section": "A",
+    "original_number": 4,
+    "type": "theory",
+    "question": "(a) What is public sector accounting?\n(b) List five sources of central or federal government revenue.\n(c) State four purposes of public sector accounting.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "The process of recording, analysing and interpreting the financial transactions of government."
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Direct and indirect taxes",
+          "Earnings and sales",
+          "Revenue from the armed forces",
+          "Rent on government property",
+          "Interest and dividends from investments and corporations"
+        ]
+      },
+      {
+        "part": "c",
+        "points": [
+          "Ascertains government expenditure.",
+          "Shows the government's financial accountability.",
+          "Aids decision making.",
+          "Controls expenditure and revenue."
+        ]
+      }
+    ]
+  },
+  {
+    "no": 21,
+    "number": 21,
+    "id": "acc-2024-th-01",
+    "year": 2024,
+    "section": "A",
+    "original_number": 1,
+    "type": "theory",
+    "question": "(a) Identify the book of original entry for: (i) purchase of office equipment on credit (ii) credit purchases (iii) bank charges (iv) goods returned by a customer. (b) State one source from which each is transferred into the purchases ledger control account: (i) purchases (ii) cash payments (iii) returns outwards (iv) discount received (v) petty cash payments. (c) Explain (i) sales ledger (ii) purchases ledger (iii) general ledger.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "Office equipment on credit: general journal",
+          "Credit purchases: purchases day book",
+          "Bank charges: cash book",
+          "Goods returned by a customer: returns inwards book"
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Purchases: purchases journal",
+          "Cash payments: cash book",
+          "Returns outwards: returns outwards journal",
+          "Discount received: cash book (discount column)",
+          "Petty cash payments: petty cash book"
+        ]
+      },
+      {
+        "part": "c",
+        "points": [
+          "Sales ledger: individual accounts of credit customers.",
+          "Purchases ledger: individual accounts of suppliers.",
+          "General ledger: all other accounts (assets, liabilities, capital, revenue and expenses) needed for the financial statements."
+        ]
+      }
+    ]
+  },
+  {
+    "no": 22,
+    "number": 22,
+    "id": "acc-2024-th-02",
+    "year": 2024,
+    "section": "A",
+    "original_number": 2,
+    "type": "theory",
+    "question": "(a) List six adjustments shown in the final accounts. (b) State three differences between capital expenditure and revenue expenditure.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "Accruals",
+          "Prepayments",
+          "Depreciation",
+          "Provision for bad and doubtful debts",
+          "Closing stock",
+          "Amortisation"
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Capital expenditure acquires or improves long-term assets; revenue expenditure pays for day-to-day running.",
+          "Capital expenditure goes to the balance sheet; revenue expenditure goes to the profit and loss account.",
+          "Capital expenditure benefits more than one year; revenue expenditure benefits the current year."
+        ]
+      }
+    ]
+  },
+  {
+    "no": 23,
+    "number": 23,
+    "id": "acc-2024-th-03",
+    "year": 2024,
+    "section": "A",
+    "original_number": 3,
+    "type": "theory",
+    "question": "Ose, a sole proprietor, does not keep proper books of account. (a) Identify and explain his system of book-keeping. (b) State three advantages and three disadvantages of it.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "Single entry: an incomplete system where usually only one side of a transaction is recorded, often just cash and personal accounts."
+        ]
+      },
+      {
+        "part": "b Advantages",
+        "points": [
+          "Takes less time.",
+          "Easy to understand without accounting training.",
+          "Cheap to run."
+        ]
+      },
+      {
+        "part": "b Disadvantages",
+        "points": [
+          "A trial balance cannot be prepared to check accuracy.",
+          "Profit and financial position are hard to determine accurately.",
+          "Errors and fraud are harder to detect."
+        ]
+      }
+    ],
+    "note": "The book's answer omits the disadvantages; these were added."
+  },
+  {
+    "no": 24,
+    "number": 24,
+    "id": "acc-2024-th-04",
+    "year": 2024,
+    "section": "A",
+    "original_number": 4,
+    "type": "theory",
+    "question": "(a) State three differences between equity shareholders and debenture holders. (b) Explain (i) cumulative (ii) redeemable (iii) participating preference shares.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "Equity shareholders usually vote; debenture holders do not.",
+          "Equity shareholders are owners; debenture holders are creditors.",
+          "Equity shareholders get dividends that depend on profit and bear more risk; debenture holders get fixed interest and bear less risk."
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Cumulative: unpaid dividends are carried forward and paid before any ordinary dividend.",
+          "Redeemable: the company can buy them back at an agreed price and time.",
+          "Participating: holders get a fixed dividend plus a share of further profits."
+        ]
+      }
+    ]
+  },
+  {
+    "no": 25,
+    "number": 25,
+    "id": "acc-2025-th-01",
+    "year": 2025,
+    "section": "A",
+    "original_number": 1,
+    "type": "theory",
+    "question": "(a) Match these items in Young Stars Social Club's accounts with their equivalents in a profit-making organisation: surplus, accumulated fund, receipts and payments account, deficit, income and expenditure account. Choose from: cash book, net profit, net loss, capital, profit and loss account.\n(b) State five differences between a social club's account and a limited liability company's account.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "Surplus = Net profit",
+          "Accumulated fund = Capital",
+          "Receipts and payments account = Cash book",
+          "Deficit = Net loss",
+          "Income and expenditure account = Profit and loss account"
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Purpose: a club serves its members and is non-profit; a company aims to make profit.",
+          "Ownership: a club belongs to its members; a company belongs to its shareholders.",
+          "Statements: a club prepares an income and expenditure account; a company prepares a profit and loss account.",
+          "Result: a club reports a surplus or deficit; a company reports a net profit or net loss.",
+          "Capital: a club has an accumulated fund; a company has share capital invested by owners."
+        ]
+      }
+    ]
+  },
+  {
+    "no": 26,
+    "number": 26,
+    "id": "acc-2025-th-02",
+    "year": 2025,
+    "section": "A",
+    "original_number": 2,
+    "type": "theory",
+    "question": "(a) State three uses each of an invoice to the (i) seller (ii) buyer.\n(b) State three advantages of dividing the ledger into different classes.",
+    "answer": [
+      {
+        "part": "a(i) Seller",
+        "points": [
+          "Helps track inventory by showing what has been sold.",
+          "Serves as proof of a sale, showing goods, quantity, price and date.",
+          "Serves as a formal request for payment, stating the amount and terms."
+        ]
+      },
+      {
+        "part": "a(ii) Buyer",
+        "points": [
+          "Helps track business expenses for accounting and tax.",
+          "Serves as proof of purchase for warranties, returns and exchanges.",
+          "Records the amount owed and payment terms, which helps budgeting."
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "Accuracy: grouping entries reduces errors and makes auditing and reconciliation easier.",
+          "Organisation: specific information is found more easily.",
+          "Analysis: separate classes allow more detailed study of performance."
+        ]
+      }
+    ]
+  },
+  {
+    "no": 27,
+    "number": 27,
+    "id": "acc-2025-th-03",
+    "year": 2025,
+    "section": "A",
+    "original_number": 3,
+    "type": "theory",
+    "question": "Mr. Obi, former accountant of XYZ Ltd (a private company), is now treasurer of PQ Local Government/District Assembly. State five differences between the financial statements he prepared before and those he would prepare now.",
+    "answer": [
+      {
+        "part": "XYZ Ltd vs PQ Local Government",
+        "points": [
+          "Statements: a profit and loss account and balance sheet, versus a statement of receipts and payments and statement of financial position.",
+          "Emphasis: profitability and return on investment, versus accountability, transparency and compliance with financial regulations.",
+          "Aim: to show profit, versus to show how well public funds were used to deliver services.",
+          "Standards: International Financial Reporting Standards (IFRS), versus International Public Sector Accounting Standards (IPSAS).",
+          "Users: mainly shareholders, lenders and management, versus the legislature, taxpayers and government."
+        ]
+      }
+    ]
+  },
+  {
+    "no": 28,
+    "number": 28,
+    "id": "acc-2025-th-04",
+    "year": 2025,
+    "section": "A",
+    "original_number": 4,
+    "type": "theory",
+    "question": "Explain these items and outline how they are treated in the final accounts: (a) increase in provision for doubtful debts (b) decrease in provision for doubtful debts (c) provision for discount on debtors (d) provision for discount on creditors (e) provision for depreciation.",
+    "answer": [
+      {
+        "part": "a",
+        "points": [
+          "A rise in the amount the business expects not to collect from debtors.",
+          "Profit and loss: the increase is debited as an expense.",
+          "Balance sheet: the new total provision is deducted from debtors."
+        ]
+      },
+      {
+        "part": "b",
+        "points": [
+          "A fall in the estimated uncollectable debts.",
+          "Profit and loss: the decrease is credited as a gain.",
+          "Balance sheet: the reduced provision is deducted from debtors."
+        ]
+      },
+      {
+        "part": "c",
+        "points": [
+          "An allowance for discounts debtors may take for prompt payment.",
+          "Profit and loss: debited as an expense.",
+          "Balance sheet: deducted from debtors (after doubtful debts)."
+        ]
+      },
+      {
+        "part": "d",
+        "points": [
+          "An allowance for discounts the business expects to receive from creditors.",
+          "Profit and loss: credited as a gain.",
+          "Balance sheet: deducted from creditors."
+        ]
+      },
+      {
+        "part": "e",
+        "points": [
+          "The systematic spreading of a fixed asset's cost over its useful life.",
+          "Profit and loss: the year's charge is debited as an expense.",
+          "Balance sheet: accumulated depreciation is deducted from cost to give net book value."
+        ]
+      }
+    ]
+  }
+]

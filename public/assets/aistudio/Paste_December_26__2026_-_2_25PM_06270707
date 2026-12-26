@@ -1,0 +1,1511 @@
+{
+      "no": 1,
+      "id": "com-2009-obj-01",
+      "year": 2009,
+      "number": 1,
+      "question": "An inventor of a new beverage-making machine may protect his exclusive right by",
+      "options": {
+        "A": "labelling the product",
+        "B": "obtaining a patent",
+        "C": "choosing a name for the product",
+        "D": "obtaining a trade mark"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 2,
+      "id": "com-2009-obj-02",
+      "year": 2009,
+      "number": 2,
+      "question": "Which are extractive? I cattle rearing, lumbering, farming; II mining, quarrying, hunting; III ship building, road construction; IV singing, dancing, barbing",
+      "options": {
+        "A": "I, II and III only",
+        "B": "I, II and IV only",
+        "C": "I and II only",
+        "D": "II and III only"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 3,
+      "id": "com-2009-obj-03",
+      "year": 2009,
+      "number": 3,
+      "question": "Which is sent by a supplier who does not want to sell on credit?",
+      "options": {
+        "A": "Proforma invoice",
+        "B": "Quotation",
+        "C": "Consular invoice",
+        "D": "Advice note"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 4,
+      "id": "com-2009-obj-04",
+      "year": 2009,
+      "number": 4,
+      "question": "Retail outlets with identical store design, layout and stock display are",
+      "options": {
+        "A": "multiple shops",
+        "B": "tied shops",
+        "C": "mobile shops",
+        "D": "supermarkets"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 5,
+      "id": "com-2009-obj-05",
+      "year": 2009,
+      "number": 5,
+      "question": "A life assurance premium is determined by the assured's",
+      "options": {
+        "A": "educational level",
+        "B": "age",
+        "C": "reputation",
+        "D": "number of children"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 6,
+      "id": "com-2009-obj-06",
+      "year": 2009,
+      "number": 6,
+      "question": "Which is not a contract of indemnity?",
+      "options": {
+        "A": "Marine insurance",
+        "B": "Fire insurance",
+        "C": "Life assurance",
+        "D": "Burglary insurance"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 7,
+      "id": "com-2009-obj-07",
+      "year": 2009,
+      "number": 7,
+      "question": "A stale cheque is one whose date for payment is",
+      "options": {
+        "A": "overdue",
+        "B": "yet to come",
+        "C": "missing",
+        "D": "due"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 8,
+      "id": "com-2009-obj-08",
+      "year": 2009,
+      "number": 8,
+      "question": "When an order cheque is endorsed it becomes a",
+      "options": {
+        "A": "confirmed cheque",
+        "B": "bearer cheque",
+        "C": "dishonoured cheque",
+        "D": "cleared cheque"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 9,
+      "id": "com-2009-obj-09",
+      "year": 2009,
+      "number": 9,
+      "question": "The authority to a bank to make regular payments for a customer is a",
+      "options": {
+        "A": "credit transfer",
+        "B": "bank endorsement",
+        "C": "standing order",
+        "D": "bank overdraft"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 10,
+      "id": "com-2009-obj-10",
+      "year": 2009,
+      "number": 10,
+      "question": "The taking over of privately owned businesses by government is",
+      "options": {
+        "A": "indigenisation",
+        "B": "commercialisation",
+        "C": "nationalisation",
+        "D": "privatisation"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 11,
+      "id": "com-2009-obj-11",
+      "year": 2009,
+      "number": 11,
+      "question": "The number of times stock is sold and replaced in a period is the",
+      "options": {
+        "A": "rate of turnover",
+        "B": "closing stock",
+        "C": "purchases added to stock",
+        "D": "average stock sold"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 12,
+      "id": "com-2009-obj-12",
+      "year": 2009,
+      "number": 12,
+      "question": "Which is used when goods are sent through independent carriers?",
+      "options": {
+        "A": "Delivery note",
+        "B": "Despatch note",
+        "C": "Consignment note",
+        "D": "Advice note"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 13,
+      "id": "com-2009-obj-13",
+      "year": 2009,
+      "number": 13,
+      "question": "Which is a feature of sole proprietorship?",
+      "options": {
+        "A": "Legal entity",
+        "B": "Unlimited liability",
+        "C": "Limited liability",
+        "D": "Continuity"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 14,
+      "id": "com-2009-obj-14",
+      "year": 2009,
+      "number": 14,
+      "question": "If a country devalues its currency there would be",
+      "options": {
+        "A": "reduction in imports",
+        "B": "reduction in exports",
+        "C": "increase in local production",
+        "D": "increase in standard of living"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 15,
+      "id": "com-2009-obj-15",
+      "year": 2009,
+      "number": 15,
+      "question": "Maintaining mutual understanding between an organisation and its customers is",
+      "options": {
+        "A": "marketing concept",
+        "B": "advertising",
+        "C": "public relations",
+        "D": "sales promotion"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 16,
+      "id": "com-2009-obj-16",
+      "year": 2009,
+      "number": 16,
+      "question": "Which requires a certificate of trading to start business?",
+      "options": {
+        "A": "Public corporation",
+        "B": "Public limited company",
+        "C": "Cooperative society",
+        "D": "Private limited company"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 17,
+      "id": "com-2009-obj-17",
+      "year": 2009,
+      "number": 17,
+      "question": "The document inviting the public to subscribe to shares is a",
+      "options": {
+        "A": "Memorandum of association",
+        "B": "Article of association",
+        "C": "Prospectus",
+        "D": "Debenture"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 18,
+      "id": "com-2009-obj-18",
+      "year": 2009,
+      "number": 18,
+      "question": "The tax paid on goods produced within a country is",
+      "options": {
+        "A": "import duty",
+        "B": "excise duty",
+        "C": "ad valorem duty",
+        "D": "customs drawback"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 19,
+      "id": "com-2009-obj-19",
+      "year": 2009,
+      "number": 19,
+      "question": "R/D on a cheque shows that it is",
+      "options": {
+        "A": "paid",
+        "B": "dishonoured",
+        "C": "certified",
+        "D": "accepted"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 20,
+      "id": "com-2009-obj-20",
+      "year": 2009,
+      "number": 20,
+      "question": "The mode of conveying liquids and gases through an underground channel is",
+      "options": {
+        "A": "pipeline",
+        "B": "rail transport",
+        "C": "road transport",
+        "D": "sea transport"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 21,
+      "id": "com-2009-obj-21",
+      "year": 2009,
+      "number": 21,
+      "question": "Which is a source of capital to a sole proprietorship?",
+      "options": {
+        "A": "Loans from friends",
+        "B": "Admission of new members",
+        "C": "Issue of shares",
+        "D": "Issue of debentures"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 22,
+      "id": "com-2009-obj-22",
+      "year": 2009,
+      "number": 22,
+      "question": "A ship that travels without schedule is a",
+      "options": {
+        "A": "passenger liner",
+        "B": "tramp",
+        "C": "cargo liner",
+        "D": "tanker"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 23,
+      "id": "com-2009-obj-23",
+      "year": 2009,
+      "number": 23,
+      "question": "The fine charged on a ship for overstaying in a port is",
+      "options": {
+        "A": "dock due",
+        "B": "commission",
+        "C": "interest",
+        "D": "demurrage"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 24,
+      "id": "com-2009-obj-24",
+      "year": 2009,
+      "number": 24,
+      "question": "Stocks, shares and debentures traded on the stock exchange are called",
+      "options": {
+        "A": "bears",
+        "B": "bulls",
+        "C": "securities",
+        "D": "collaterals"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 25,
+      "id": "com-2009-obj-25",
+      "year": 2009,
+      "number": 25,
+      "question": "Which is a reduction in the catalogue price?",
+      "options": {
+        "A": "Rebate",
+        "B": "Cash discount",
+        "C": "Commission",
+        "D": "Trade discount"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 26,
+      "id": "com-2009-obj-26",
+      "year": 2009,
+      "number": 26,
+      "question": "The document that shows the country goods came from is the",
+      "options": {
+        "A": "bill of lading",
+        "B": "ship's manifest",
+        "C": "certificate of origin",
+        "D": "certificate of trading"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 27,
+      "id": "com-2009-obj-27",
+      "year": 2009,
+      "number": 27,
+      "question": "The internal regulations of a company are stated in the",
+      "options": {
+        "A": "Memorandum of association",
+        "B": "Articles of association",
+        "C": "Certificate of incorporation",
+        "D": "Share certificate"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 28,
+      "id": "com-2009-obj-28",
+      "year": 2009,
+      "number": 28,
+      "question": "Which is common to all retailers?",
+      "options": {
+        "A": "Operating as sole proprietors",
+        "B": "Selling to the final consumers",
+        "C": "Operating with small capital",
+        "D": "Selling on hire purchase"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 29,
+      "id": "com-2009-obj-29",
+      "year": 2009,
+      "number": 29,
+      "question": "A private limited company differs from a public one because it",
+      "options": {
+        "A": "offers rights issues",
+        "B": "has a separate entity",
+        "C": "cannot easily transfer shares",
+        "D": "declares dividend"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 30,
+      "id": "com-2009-obj-30",
+      "year": 2009,
+      "number": 30,
+      "question": "Exchange is facilitated by",
+      "options": {
+        "A": "taxation",
+        "B": "quotas",
+        "C": "specialisation",
+        "D": "good supervision"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 31,
+      "id": "com-2009-obj-31",
+      "year": 2009,
+      "number": 31,
+      "question": "Which is not a means of transport by water?",
+      "options": {
+        "A": "Canoes",
+        "B": "Launches",
+        "C": "Tramps",
+        "D": "Carts"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 32,
+      "id": "com-2009-obj-32",
+      "year": 2009,
+      "number": 32,
+      "question": "A share of nominal value 50k with market value 70k is selling",
+      "options": {
+        "A": "at par",
+        "B": "ex dividend",
+        "C": "cum dividend",
+        "D": "at a premium"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 33,
+      "id": "com-2009-obj-33",
+      "year": 2009,
+      "number": 33,
+      "question": "Those who exploit natural resources are in",
+      "options": {
+        "A": "commercial occupation",
+        "B": "constructive occupation",
+        "C": "manufacturing occupation",
+        "D": "extractive occupation"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 34,
+      "id": "com-2009-obj-34",
+      "year": 2009,
+      "number": 34,
+      "question": "An agreement where the buyer takes possession but not title to goods is",
+      "options": {
+        "A": "credit purchase",
+        "B": "hire purchase",
+        "C": "auction sale",
+        "D": "direct sale"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 35,
+      "id": "com-2009-obj-35",
+      "year": 2009,
+      "number": 35,
+      "question": "Which is not an example of marine insurance?",
+      "options": {
+        "A": "Fidelity",
+        "B": "Hull",
+        "C": "Cargo",
+        "D": "Freight"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 36,
+      "id": "com-2009-obj-36",
+      "year": 2009,
+      "number": 36,
+      "question": "The owners of a public limited company are the",
+      "options": {
+        "A": "board of directors",
+        "B": "management team",
+        "C": "shareholders",
+        "D": "government"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 37,
+      "id": "com-2009-obj-37",
+      "year": 2009,
+      "number": 37,
+      "question": "Which justifies the existence of public enterprises?",
+      "options": {
+        "A": "Making quick decisions",
+        "B": "Creating monopoly",
+        "C": "Making profit for government",
+        "D": "Providing essential services"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 38,
+      "id": "com-2009-obj-38",
+      "year": 2009,
+      "number": 38,
+      "question": "Who has no voting right?",
+      "options": {
+        "A": "Preferred ordinary shareholders",
+        "B": "Ordinary shareholders",
+        "C": "Deferred shareholders",
+        "D": "Debenture holders"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 39,
+      "id": "com-2009-obj-39",
+      "year": 2009,
+      "number": 39,
+      "question": "One main objective of the IBRD is to",
+      "options": {
+        "A": "settle interbank indebtedness",
+        "B": "lend to poor countries",
+        "C": "oversee banks abroad",
+        "D": "encourage trade liberalisation"
+      },
+      "answer": "B",
+      "book_answer": null,
+      "note": "The printed key was cut off in the photo; this answer is from general knowledge."
+    },
+    {
+      "no": 40,
+      "id": "com-2009-obj-40",
+      "year": 2009,
+      "number": 40,
+      "question": "Which is not a function of a commercial bank?",
+      "options": {
+        "A": "Collection of deposits",
+        "B": "Safe custody services",
+        "C": "Issuing of currency",
+        "D": "Agent of payment"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 41,
+      "id": "com-2009-obj-41",
+      "year": 2009,
+      "number": 41,
+      "question": "[Chart: Trade splits into P and Foreign Trade; P splits into U and V] P represents",
+      "options": {
+        "A": "commerce",
+        "B": "home trade",
+        "C": "wholesale trade",
+        "D": "entrepot trade"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 42,
+      "id": "com-2009-obj-42",
+      "year": 2009,
+      "number": 42,
+      "question": "[Chart: Trade splits into P and Foreign Trade; P splits into U and V] V represents",
+      "options": {
+        "A": "Trade",
+        "B": "Home trade",
+        "C": "Retail trade",
+        "D": "Commerce"
+      },
+      "answer": "C",
+      "book_answer": null,
+      "note": "The printed key was cut off in the photo; this answer is from general knowledge."
+    },
+    {
+      "no": 43,
+      "id": "com-2009-obj-43",
+      "year": 2009,
+      "number": 43,
+      "question": "The Police and the Army are engaged in",
+      "options": {
+        "A": "direct service occupation",
+        "B": "indirect service occupation",
+        "C": "industrial occupation",
+        "D": "primary occupation"
+      },
+      "answer": "A",
+      "book_answer": "B",
+      "note": "Differs from the book's key. Please confirm with your teacher."
+    },
+    {
+      "no": 44,
+      "id": "com-2009-obj-44",
+      "year": 2009,
+      "number": 44,
+      "question": "Which are exclusively functions of marketing?",
+      "options": {
+        "A": "Buying, pricing, selling and promotion",
+        "B": "Risk-bearing, storage, production and transporting",
+        "C": "Organising, risk-bearing, transporting and storage",
+        "D": "Production, promotion, distribution and recruiting"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 45,
+      "id": "com-2009-obj-45",
+      "year": 2009,
+      "number": 45,
+      "question": "A life policy where nothing is paid if the assured survives the period is a",
+      "options": {
+        "A": "group policy",
+        "B": "whole life policy",
+        "C": "endowment policy",
+        "D": "term policy"
+      },
+      "answer": "D",
+      "book_answer": null,
+      "note": "The printed key was cut off in the photo; this answer is from general knowledge."
+    },
+    {
+      "no": 46,
+      "id": "com-2009-obj-46",
+      "year": 2009,
+      "number": 46,
+      "question": "Which note informs a buyer that goods he ordered have been despatched?",
+      "options": {
+        "A": "Advice note",
+        "B": "Delivery note",
+        "C": "Credit note",
+        "D": "Consignment note"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 47,
+      "id": "com-2009-obj-47",
+      "year": 2009,
+      "number": 47,
+      "question": "The post office service letting a traveller without a fixed address collect letters is",
+      "options": {
+        "A": "poste restante",
+        "B": "recorded delivery",
+        "C": "speed post",
+        "D": "express service"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 48,
+      "id": "com-2009-obj-48",
+      "year": 2009,
+      "number": 48,
+      "question": "Which is not a function of an entrepreneur?",
+      "options": {
+        "A": "Co-ordination",
+        "B": "Risk bearing",
+        "C": "Entertaining",
+        "D": "Making decisions"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 49,
+      "id": "com-2009-obj-49",
+      "year": 2009,
+      "number": 49,
+      "question": "A place where dutiable goods are kept until duty is paid is a",
+      "options": {
+        "A": "private warehouse",
+        "B": "public warehouse",
+        "C": "bonded warehouse",
+        "D": "manufacturer's warehouse"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 50,
+      "id": "com-2009-obj-50",
+      "year": 2009,
+      "number": 50,
+      "question": "The cost of advertising is ultimately borne by the",
+      "options": {
+        "A": "manufacturer",
+        "B": "consumer",
+        "C": "wholesaler",
+        "D": "retailer"
+      },
+      "answer": "B",
+      "book_answer": "C",
+      "note": "Differs from the book's key. Please confirm with your teacher."
+    },
+    {
+      "no": 51,
+      "id": "com-2010-obj-01",
+      "year": 2010,
+      "number": 1,
+      "question": "A bonded warehouse is a place for keeping",
+      "options": {
+        "A": "contraband goods",
+        "B": "dutiable goods",
+        "C": "tax free goods",
+        "D": "smuggled goods"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 52,
+      "id": "com-2010-obj-02",
+      "year": 2010,
+      "number": 2,
+      "question": "Which can quote its shares on the stock exchange?",
+      "options": {
+        "A": "Partnership",
+        "B": "Sole proprietorship",
+        "C": "Cooperative society",
+        "D": "Public limited company"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 53,
+      "id": "com-2010-obj-03",
+      "year": 2010,
+      "number": 3,
+      "question": "To insure against dishonesty of a cashier, a businessman takes",
+      "options": {
+        "A": "a burglary policy",
+        "B": "an employer's liability cover",
+        "C": "a fidelity guarantee cover",
+        "D": "a consequential loss policy"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 54,
+      "id": "com-2010-obj-04",
+      "year": 2010,
+      "number": 4,
+      "question": "Which describes the reason for international trade?",
+      "options": {
+        "A": "Balance of payment",
+        "B": "Comparative cost advantage",
+        "C": "Absolute cost advantage",
+        "D": "Balance of trade"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 55,
+      "id": "com-2010-obj-05",
+      "year": 2010,
+      "number": 5,
+      "question": "Small retailers survive competition because they",
+      "options": {
+        "A": "buy from many manufacturers",
+        "B": "maintain personal relationships with customers",
+        "C": "stock only one line of goods",
+        "D": "do not separate business and personal money"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 56,
+      "id": "com-2010-obj-06",
+      "year": 2010,
+      "number": 6,
+      "question": "Which is not considered in starting a retail trade?",
+      "options": {
+        "A": "Size of the business",
+        "B": "Nature of business",
+        "C": "Amount of capital required",
+        "D": "Level of tax payable"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 57,
+      "id": "com-2010-obj-07",
+      "year": 2010,
+      "number": 7,
+      "question": "Importing foreign goods to be re-exported is",
+      "options": {
+        "A": "domestic trade",
+        "B": "wholesale trade",
+        "C": "entrepot trade",
+        "D": "counter trade"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 58,
+      "id": "com-2010-obj-08",
+      "year": 2010,
+      "number": 8,
+      "question": "One roof containing a number of shops is a",
+      "options": {
+        "A": "tied shop",
+        "B": "mail order firm",
+        "C": "department store",
+        "D": "chain store"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 59,
+      "id": "com-2010-obj-09",
+      "year": 2010,
+      "number": 9,
+      "question": "Selling articles from place to place on foot is",
+      "options": {
+        "A": "mail order",
+        "B": "itinerant trading",
+        "C": "barter",
+        "D": "self service"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 60,
+      "id": "com-2010-obj-10",
+      "year": 2010,
+      "number": 10,
+      "question": "A company whose shares are not easily transferable is a",
+      "options": {
+        "A": "private limited company",
+        "B": "public limited company",
+        "C": "public corporation",
+        "D": "company limited by guarantee"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 61,
+      "id": "com-2010-obj-11",
+      "year": 2010,
+      "number": 11,
+      "question": "Which must be stated in the articles of association?",
+      "options": {
+        "A": "The objects of the company",
+        "B": "The registered office address",
+        "C": "The method of issue and transfer of shares",
+        "D": "Statement that liabilities are limited"
+      },
+      "answer": "C",
+      "book_answer": "D",
+      "note": "Differs from the book's key. Please confirm with your teacher."
+    },
+    {
+      "no": 62,
+      "id": "com-2010-obj-12",
+      "year": 2010,
+      "number": 12,
+      "question": "Which principle states that a person must stand to suffer financially from a loss?",
+      "options": {
+        "A": "Proximate cause",
+        "B": "Indemnity",
+        "C": "Insurable interest",
+        "D": "Subrogation"
+      },
+      "answer": "C",
+      "book_answer": "A",
+      "note": "Differs from the book's key. Please confirm with your teacher."
+    },
+    {
+      "no": 63,
+      "id": "com-2010-obj-13",
+      "year": 2010,
+      "number": 13,
+      "question": "Catalogues are mostly used by",
+      "options": {
+        "A": "chain stores",
+        "B": "department stores",
+        "C": "mail order firms",
+        "D": "supermarkets"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 64,
+      "id": "com-2010-obj-14",
+      "year": 2010,
+      "number": 14,
+      "question": "The main function of a thrift and credit society is to",
+      "options": {
+        "A": "encourage members to buy cheaply",
+        "B": "get members the highest profit",
+        "C": "help members get legal redress",
+        "D": "encourage members to save"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 65,
+      "id": "com-2010-obj-15",
+      "year": 2010,
+      "number": 15,
+      "question": "Exchange of goods for goods in home trade is",
+      "options": {
+        "A": "entrepot trade",
+        "B": "trade by barter",
+        "C": "commodity trade",
+        "D": "distributive trade"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 66,
+      "id": "com-2010-obj-16",
+      "year": 2010,
+      "number": 16,
+      "question": "The safest way of sending important documents by post is",
+      "options": {
+        "A": "registered mail",
+        "B": "parcel post",
+        "C": "letter post",
+        "D": "express mail"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 67,
+      "id": "com-2010-obj-17",
+      "year": 2010,
+      "number": 17,
+      "question": "Which is not true of the stock exchange?",
+      "options": {
+        "A": "It is a commodity market",
+        "B": "It provides a market for shares",
+        "C": "Governments and companies raise funds through it",
+        "D": "It gives investment advice"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 68,
+      "id": "com-2010-obj-18",
+      "year": 2010,
+      "number": 18,
+      "question": "A cheque issued in January 1997 and not presented until September 1997 is a",
+      "options": {
+        "A": "crossed cheque",
+        "B": "traveller's cheque",
+        "C": "post-dated cheque",
+        "D": "stale cheque"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 69,
+      "id": "com-2010-obj-19",
+      "year": 2010,
+      "number": 19,
+      "question": "When the buyer of a share is to receive the pending dividend, the price is",
+      "options": {
+        "A": "cum div",
+        "B": "ex-div",
+        "C": "at par",
+        "D": "at a discount"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 70,
+      "id": "com-2010-obj-20",
+      "year": 2010,
+      "number": 20,
+      "question": "The service where a bank makes regular payments for customers is",
+      "options": {
+        "A": "direct debit",
+        "B": "credit transfer",
+        "C": "standing order",
+        "D": "bank draft"
+      },
+      "answer": "C",
+      "book_answer": "B",
+      "note": "Differs from the book's key. Please confirm with your teacher."
+    },
+    {
+      "no": 71,
+      "id": "com-2010-obj-21",
+      "year": 2010,
+      "number": 21,
+      "question": "The enterprise whose main objective is essential public services is a",
+      "options": {
+        "A": "cooperative society",
+        "B": "partnership",
+        "C": "private company",
+        "D": "public corporation"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 72,
+      "id": "com-2010-obj-22",
+      "year": 2010,
+      "number": 22,
+      "question": "The more suitable medium for advertising a new tractor is",
+      "options": {
+        "A": "radio",
+        "B": "poster",
+        "C": "neon sign",
+        "D": "trade fair"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 73,
+      "id": "com-2010-obj-23",
+      "year": 2010,
+      "number": 23,
+      "question": "Which is an advertising function?",
+      "options": {
+        "A": "Packaging",
+        "B": "Persuading",
+        "C": "Grading",
+        "D": "Segmenting"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 74,
+      "id": "com-2010-obj-24",
+      "year": 2010,
+      "number": 24,
+      "question": "The document of title to goods shipped abroad is the",
+      "options": {
+        "A": "consignment note",
+        "B": "ship's manifest",
+        "C": "bill of entry",
+        "D": "bill of lading"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 75,
+      "id": "com-2010-obj-25",
+      "year": 2010,
+      "number": 25,
+      "question": "Customers buying without being attended to by shop assistants is",
+      "options": {
+        "A": "pre sales service",
+        "B": "after sales service",
+        "C": "self service",
+        "D": "impulse buying"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 76,
+      "id": "com-2010-obj-26",
+      "year": 2010,
+      "number": 26,
+      "question": "In which organisation does each member have one vote?",
+      "options": {
+        "A": "Public corporation",
+        "B": "Partnership",
+        "C": "Limited company",
+        "D": "Cooperative society"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 77,
+      "id": "com-2010-obj-27",
+      "year": 2010,
+      "number": 27,
+      "question": "Mobile shopping involves selling",
+      "options": {
+        "A": "from a motor van",
+        "B": "at a spot in the city",
+        "C": "in multiple shops only",
+        "D": "from vending machines"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 78,
+      "id": "com-2010-obj-28",
+      "year": 2010,
+      "number": 28,
+      "question": "Providing berths for ships to load and off-load is the function of the",
+      "options": {
+        "A": "Customs and Excise",
+        "B": "Ports Authority",
+        "C": "Forwarding Agent",
+        "D": "National Shipping Line"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 79,
+      "id": "com-2010-obj-29",
+      "year": 2010,
+      "number": 29,
+      "question": "Which is not a disadvantage of a one-man business?",
+      "options": {
+        "A": "Unlimited liability",
+        "B": "Life limited to the owner's",
+        "C": "Personal control of business",
+        "D": "Difficulty raising capital"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 80,
+      "id": "com-2010-obj-30",
+      "year": 2010,
+      "number": 30,
+      "question": "Unlimited liability means that",
+      "options": {
+        "A": "the owner's risk is limited to the amount invested",
+        "B": "debts are paid with subventions",
+        "C": "owners' property cannot secure loans",
+        "D": "owners' private property can be used to settle debts"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 81,
+      "id": "com-2010-obj-31",
+      "year": 2010,
+      "number": 31,
+      "question": "Sole proprietorship is owned by",
+      "options": {
+        "A": "an individual",
+        "B": "two or more persons",
+        "C": "a registered subsidiary",
+        "D": "the government"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 82,
+      "id": "com-2010-obj-32",
+      "year": 2010,
+      "number": 32,
+      "question": "Which quality of money allows it to be kept for long?",
+      "options": {
+        "A": "Acceptability",
+        "B": "Divisibility",
+        "C": "Durability",
+        "D": "Homogeneity"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 83,
+      "id": "com-2010-obj-33",
+      "year": 2010,
+      "number": 33,
+      "question": "Which is not a source of funds for a sole proprietor?",
+      "options": {
+        "A": "Personal savings",
+        "B": "Friends and relatives",
+        "C": "Financial institutions",
+        "D": "Government bonds"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 84,
+      "id": "com-2010-obj-34",
+      "year": 2010,
+      "number": 34,
+      "question": "Which is not an advantage of partnership?",
+      "options": {
+        "A": "Diverse managerial talents",
+        "B": "Greater financial resources",
+        "C": "Freedom to terminate business",
+        "D": "Accounts not made public"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 85,
+      "id": "com-2010-obj-35",
+      "year": 2010,
+      "number": 35,
+      "question": "Which pays many people at once through a bank?",
+      "options": {
+        "A": "Debit transfer",
+        "B": "Credit transfer",
+        "C": "Certified cheque",
+        "D": "Crossed cheque"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 86,
+      "id": "com-2010-obj-36",
+      "year": 2010,
+      "number": 36,
+      "question": "The legal document protecting an invention is a",
+      "options": {
+        "A": "copyright",
+        "B": "licence",
+        "C": "patent right",
+        "D": "trade mark"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 87,
+      "id": "com-2010-obj-37",
+      "year": 2010,
+      "number": 37,
+      "question": "A mortgage bank primarily finances",
+      "options": {
+        "A": "motor vehicles",
+        "B": "research equipment",
+        "C": "computers",
+        "D": "dwelling houses"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 88,
+      "id": "com-2010-obj-38",
+      "year": 2010,
+      "number": 38,
+      "question": "The work of actuaries is to",
+      "options": {
+        "A": "underwrite risks",
+        "B": "calculate insurance premiums",
+        "C": "settle claims",
+        "D": "assess profits"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 89,
+      "id": "com-2010-obj-39",
+      "year": 2010,
+      "number": 39,
+      "question": "Government grants are a source of capital to a",
+      "options": {
+        "A": "partnership",
+        "B": "public limited company",
+        "C": "public corporation",
+        "D": "cooperative society"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 90,
+      "id": "com-2010-obj-40",
+      "year": 2010,
+      "number": 40,
+      "question": "Which is not a feature of a cooperative society?",
+      "options": {
+        "A": "Owners are the customers",
+        "B": "Capital can be repaid to a member",
+        "C": "Votes are according to shares held",
+        "D": "Dividend is based on patronage"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 91,
+      "id": "com-2010-obj-41",
+      "year": 2010,
+      "number": 41,
+      "question": "Selling a product below cost to attract customers is",
+      "options": {
+        "A": "hedging",
+        "B": "loss leader",
+        "C": "skimming",
+        "D": "under-invoicing"
+      },
+      "answer": "B",
+      "book_answer": "A",
+      "note": "Differs from the book's key. Please confirm with your teacher."
+    },
+    {
+      "no": 92,
+      "id": "com-2010-obj-42",
+      "year": 2010,
+      "number": 42,
+      "question": "Which is not in a deed of partnership?",
+      "options": {
+        "A": "Names and addresses of partners",
+        "B": "Profit sharing ratio",
+        "C": "Investment of each partner",
+        "D": "Rate of taxation"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 93,
+      "id": "com-2010-obj-43",
+      "year": 2010,
+      "number": 43,
+      "question": "Publication of facts on a firm's product is",
+      "options": {
+        "A": "merchandising",
+        "B": "exhibition",
+        "C": "feature articles",
+        "D": "mass advertising"
+      },
+      "answer": "C",
+      "book_answer": "B",
+      "note": "Differs from the book's key. Please confirm with your teacher."
+    },
+    {
+      "no": 94,
+      "id": "com-2010-obj-44",
+      "year": 2010,
+      "number": 44,
+      "question": "Which is not a function of a retailer?",
+      "options": {
+        "A": "After sales service",
+        "B": "Stocking variety",
+        "C": "Selling in small units",
+        "D": "Financing manufacturers"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 95,
+      "id": "com-2010-obj-45",
+      "year": 2010,
+      "number": 45,
+      "question": "A firm that agrees to buy shares not taken up after a public offer is a",
+      "options": {
+        "A": "broker",
+        "B": "stag",
+        "C": "jobber",
+        "D": "underwriter"
+      },
+      "answer": "D",
+      "book_answer": "C",
+      "note": "Differs from the book's key. Please confirm with your teacher."
+    },
+    {
+      "no": 96,
+      "id": "com-2010-obj-46",
+      "year": 2010,
+      "number": 46,
+      "question": "Which service makes goods available where required?",
+      "options": {
+        "A": "Communication",
+        "B": "Banking",
+        "C": "Transportation",
+        "D": "Insurance"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 97,
+      "id": "com-2010-obj-47",
+      "year": 2010,
+      "number": 47,
+      "question": "Ojo bought a bicycle for N20,000, repaired it for N5,000 and sold it for N30,000. His net profit was",
+      "options": {
+        "A": "N35,000",
+        "B": "N25,000",
+        "C": "N15,000",
+        "D": "N5,000"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 98,
+      "id": "com-2010-obj-48",
+      "year": 2010,
+      "number": 48,
+      "question": "Ojo bought a bicycle for N20,000 and spent N5,000 on repairs. Expenses as a percentage of cost are",
+      "options": {
+        "A": "50%",
+        "B": "33%",
+        "C": "25%",
+        "D": "17%"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 99,
+      "id": "com-2010-obj-49",
+      "year": 2010,
+      "number": 49,
+      "question": "Ojo bought a bicycle for N20,000, repaired it for N5,000 and sold it for N30,000. The cost of goods sold is",
+      "options": {
+        "A": "N30,000",
+        "B": "N25,000",
+        "C": "N20,000",
+        "D": "N15,000"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 100,
+      "id": "com-2010-obj-50",
+      "year": 2010,
+      "number": 50,
+      "question": "The use of tramps involves",
+      "options": {
+        "A": "land transport",
+        "B": "sea transport",
+        "C": "air transport",
+        "D": "pipeline"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },

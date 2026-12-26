@@ -1,0 +1,906 @@
+{
+  "subject": "Geography",
+  "exam": "WAEC May/June",
+  "year": 2024,
+  "section": "objective",
+  "total": 50,
+  "questions": [
+    {
+      "id": "geo-2024-obj-01",
+      "number": 1,
+      "question": "Using the scale bar on the map below, what is the total distance represented by the scale?",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "5 km",
+        "B": "8 km",
+        "C": "10 km",
+        "D": "12 km"
+      },
+      "answer": "C",
+      "explanation": "The scale bar runs from 0 to 10 km, so the total distance represented is 10 km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)"
+    },
+    {
+      "id": "geo-2024-obj-02",
+      "number": 2,
+      "question": "The contour interval of the map below is",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "50 metres.",
+        "B": "100 metres.",
+        "C": "150 metres.",
+        "D": "200 metres."
+      },
+      "answer": "A",
+      "explanation": "Consecutive contours are labelled 50, 100 and 150 m, so the contour interval is 50 m.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)"
+    },
+    {
+      "id": "geo-2024-obj-03",
+      "number": 3,
+      "question": "On the map below, the feature at the mouth of River Bala is likely to be a",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "waterfall.",
+        "B": "river capture.",
+        "C": "saddle.",
+        "D": "delta."
+      },
+      "answer": "D",
+      "explanation": "River Bala ends in a fan of deposited sediment where it enters the sea, so the feature at its mouth is a delta.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)"
+    },
+    {
+      "id": "geo-2024-obj-04",
+      "number": 4,
+      "question": "On the map below, what is the direction of Sasa from Moma?",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "North east",
+        "B": "South west",
+        "C": "North west",
+        "D": "South east"
+      },
+      "answer": "B",
+      "explanation": "Sasa lies to the west and south of Moma, so its direction from Moma is southwest.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)"
+    },
+    {
+      "id": "geo-2024-obj-05",
+      "number": 5,
+      "question": "On the map below, the highest point is approximately",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "325 metres.",
+        "B": "375 metres.",
+        "C": "390 metres.",
+        "D": "395 metres."
+      },
+      "answer": "A",
+      "explanation": "The highest closed contour of the hills is 300 m, and the next would be 350 m. The highest point is between them, approximately 325 m.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)"
+    },
+    {
+      "id": "geo-2024-obj-06",
+      "number": 6,
+      "question": "On the map below, the distance as the crow flies from Opom to Moma is approximately",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "4 kilometres.",
+        "B": "6 kilometres.",
+        "C": "12 kilometres.",
+        "D": "16 kilometres."
+      },
+      "answer": "C",
+      "explanation": "Measured with the scale bar, the straight-line distance from Opom to Moma is about 12–13 km, i.e. approximately 12 km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)"
+    },
+    {
+      "id": "geo-2024-obj-07",
+      "number": 7,
+      "question": "On the map below, in which part can coastal fishing be practised?",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "South western",
+        "B": "South eastern",
+        "C": "North eastern",
+        "D": "North western"
+      },
+      "answer": "C",
+      "explanation": "The sea is in the northeastern part of the map, so coastal fishing is practised there.",
+      "topic": "Patterns Of Communication, Settlement And Land Use"
+    },
+    {
+      "id": "geo-2024-obj-08",
+      "number": 8,
+      "question": "On the map below, the feature marked Q can be described as",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "meander.",
+        "B": "levee.",
+        "C": "elbow of capture.",
+        "D": "ox-bow lake."
+      },
+      "answer": "D",
+      "explanation": "Q is a curved, cut-off loop of water beside the river, which is an ox-bow lake.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)"
+    },
+    {
+      "id": "geo-2024-obj-09",
+      "number": 9,
+      "question": "On the map below, which of the following settlements is likely to engage in fish processing?",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "Lola",
+        "B": "Sasa",
+        "C": "Kako",
+        "D": "Opom"
+      },
+      "answer": "C",
+      "explanation": "Kako lies on the coast beside the sea, so its people are likely to process fish.",
+      "topic": "Patterns Of Communication, Settlement And Land Use"
+    },
+    {
+      "id": "geo-2024-obj-10",
+      "number": 10,
+      "question": "On the map below, what is the approximate bearing of Lola from Sasa?",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "63°",
+        "B": "154°",
+        "C": "206°",
+        "D": "334°"
+      },
+      "answer": "B",
+      "explanation": "Lola lies south-southeast of Sasa. Measuring clockwise from north gives about 154°.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)"
+    },
+    {
+      "id": "geo-2024-obj-11",
+      "number": 11,
+      "question": "The table below shows the temperature and rainfall distribution of Station F. Study and use it to answer the question below.\nStation F\nThe annual rainfall recorded at Station F is",
+      "image": null,
+      "options": {
+        "A": "831 mm.",
+        "B": "813 mm.",
+        "C": "381 mm.",
+        "D": "318 mm."
+      },
+      "answer": "A",
+      "explanation": "Annual rainfall = 10 + 108 + 133 + 187 + 201 + 187 + 5 = 831 mm (the other months have 0 mm).",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan.",
+          "Feb.",
+          "Mar.",
+          "Apr.",
+          "May",
+          "Jun.",
+          "Jul.",
+          "Aug.",
+          "Sep.",
+          "Oct.",
+          "Nov.",
+          "Dec."
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            23,
+            24,
+            29,
+            34,
+            36,
+            35,
+            33,
+            31,
+            33,
+            32,
+            28,
+            23
+          ],
+          [
+            "Rainfall (mm)",
+            0,
+            0,
+            0,
+            10,
+            108,
+            133,
+            187,
+            201,
+            187,
+            5,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "geo-2024-obj-12",
+      "number": 12,
+      "question": "The table below shows the temperature and rainfall distribution of Station F. Study and use it to answer the question below.\nStation F\nWhich of the following months is the hottest?",
+      "image": null,
+      "options": {
+        "A": "January",
+        "B": "April",
+        "C": "May",
+        "D": "September"
+      },
+      "answer": "C",
+      "explanation": "May has the highest temperature, 36 °C, so it is the hottest month.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan.",
+          "Feb.",
+          "Mar.",
+          "Apr.",
+          "May",
+          "Jun.",
+          "Jul.",
+          "Aug.",
+          "Sep.",
+          "Oct.",
+          "Nov.",
+          "Dec."
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            23,
+            24,
+            29,
+            34,
+            36,
+            35,
+            33,
+            31,
+            33,
+            32,
+            28,
+            23
+          ],
+          [
+            "Rainfall (mm)",
+            0,
+            0,
+            0,
+            10,
+            108,
+            133,
+            187,
+            201,
+            187,
+            5,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "geo-2024-obj-13",
+      "number": 13,
+      "question": "The table below shows the temperature and rainfall distribution of Station F. Study and use it to answer the question below.\nStation F\nWhat is the annual range of temperature for Station F?",
+      "image": null,
+      "options": {
+        "A": "36° C",
+        "B": "23° C",
+        "C": "13° C",
+        "D": "3° C"
+      },
+      "answer": "C",
+      "explanation": "Annual range = 36 °C (May) − 23 °C (January/December) = 13 °C.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan.",
+          "Feb.",
+          "Mar.",
+          "Apr.",
+          "May",
+          "Jun.",
+          "Jul.",
+          "Aug.",
+          "Sep.",
+          "Oct.",
+          "Nov.",
+          "Dec."
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            23,
+            24,
+            29,
+            34,
+            36,
+            35,
+            33,
+            31,
+            33,
+            32,
+            28,
+            23
+          ],
+          [
+            "Rainfall (mm)",
+            0,
+            0,
+            0,
+            10,
+            108,
+            133,
+            187,
+            201,
+            187,
+            5,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "geo-2024-obj-14",
+      "number": 14,
+      "question": "Which of the following represents the correct sequence in which denudation occurs?",
+      "image": null,
+      "options": {
+        "A": "Weathering, erosion and deposition",
+        "B": "Erosion, weathering and deposition",
+        "C": "Weathering, deposition and erosion",
+        "D": "Deposition, erosion and weathering"
+      },
+      "answer": "A",
+      "explanation": "Denudation proceeds from weathering (breaking down rocks) to erosion (removal) to deposition (laying down).",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)"
+    },
+    {
+      "id": "geo-2024-obj-15",
+      "number": 15,
+      "question": "Which drainage pattern is best formed in areas of alternate hard and soft rocks?",
+      "image": null,
+      "options": {
+        "A": "Trellised",
+        "B": "Dendritic",
+        "C": "Radial",
+        "D": "Annular"
+      },
+      "answer": "A",
+      "explanation": "Trellised drainage develops where alternate bands of hard and soft rock occur, with tributaries joining at right angles.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)"
+    },
+    {
+      "id": "geo-2024-obj-16",
+      "number": 16,
+      "question": "Rocks formed through cementation of accumulated materials under water are",
+      "image": null,
+      "options": {
+        "A": "metamorphic.",
+        "B": "igneous.",
+        "C": "sedimentary.",
+        "D": "acidic."
+      },
+      "answer": "C",
+      "explanation": "Sedimentary rocks form from layers of sediment laid down under water and cemented together.",
+      "topic": "Types, Characteristics And Formation Of Rocks"
+    },
+    {
+      "id": "geo-2024-obj-17",
+      "number": 17,
+      "question": "An intrusion of thick acid lava which forces overlying sedimentary rock layers to bulge into a dome may cool and solidify to form a",
+      "image": null,
+      "options": {
+        "A": "batholith.",
+        "B": "laccolith.",
+        "C": "dyke.",
+        "D": "lopolith."
+      },
+      "answer": "B",
+      "explanation": "Viscous acid magma forced between rock layers pushes the overlying beds up into a dome, forming a laccolith.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)"
+    },
+    {
+      "id": "geo-2024-obj-18",
+      "number": 18,
+      "question": "The Greek system of classifying climate is based on",
+      "image": null,
+      "options": {
+        "A": "temperature.",
+        "B": "rainfall and temperature.",
+        "C": "rainfall and vegetation.",
+        "D": "humidity."
+      },
+      "answer": "A",
+      "explanation": "The Greek system divides the world into torrid, temperate and frigid zones on the basis of temperature.",
+      "topic": "Climate Classification (Greek And Koppen)"
+    },
+    {
+      "id": "geo-2024-obj-19",
+      "number": 19,
+      "question": "What will be the time at Greenwich meridian when it is 12 noon at longitude 60°E?",
+      "image": null,
+      "options": {
+        "A": "4.00 a.m.",
+        "B": "4.00 p.m.",
+        "C": "8.00 a.m.",
+        "D": "8.00 p.m."
+      },
+      "answer": "C",
+      "explanation": "60° × 4 min = 240 min = 4 hours. Greenwich is west of 60° E, so it is 4 hours behind: 12 noon − 4 h = 8.00 a.m.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2024-obj-20",
+      "number": 20,
+      "question": "The movement of the earth around the sun on its elliptical orbit is called",
+      "image": null,
+      "options": {
+        "A": "rotation.",
+        "B": "axis.",
+        "C": "revolution.",
+        "D": "gravitation."
+      },
+      "answer": "C",
+      "explanation": "The movement of the earth round the sun on its elliptical orbit is revolution.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2024-obj-21",
+      "number": 21,
+      "question": "The Deccan plateau in India is a good example of",
+      "image": null,
+      "options": {
+        "A": "dissected plateau.",
+        "B": "volcanic plateau.",
+        "C": "tectonic plateau.",
+        "D": "intermontane plateau."
+      },
+      "answer": "B",
+      "explanation": "The Deccan plateau was built up by successive outpourings of basaltic lava, so it is a volcanic (lava) plateau.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2024-obj-22",
+      "number": 22,
+      "question": "Horst is a feature associated with",
+      "image": null,
+      "options": {
+        "A": "volcanic mountain.",
+        "B": "residual mountain.",
+        "C": "block mountain.",
+        "D": "fold mountain."
+      },
+      "answer": "C",
+      "explanation": "A horst is a block uplifted between faults, i.e. a block mountain.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)"
+    },
+    {
+      "id": "geo-2024-obj-23",
+      "number": 23,
+      "question": "Which of the following pair of landforms are surface features of a karst region?\nI. Clint\nII. Grikes\nIII. Stalagmite\nIV. Cavern",
+      "image": null,
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "III and IV only"
+      },
+      "answer": "A",
+      "explanation": "Clints (limestone blocks) and grikes (widened joints) form limestone pavements on the surface. Stalagmites and caverns are underground features.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2024-obj-24",
+      "number": 24,
+      "question": "Two towns, A and B are on the International Dateline, what would be the distance between the two towns if town A is located on latitude 40°N and town B is located on latitude 10°N?",
+      "image": null,
+      "options": {
+        "A": "8880 kilometres",
+        "B": "5550 kilometres",
+        "C": "3330 kilometres",
+        "D": "2220 kilometres"
+      },
+      "answer": "C",
+      "explanation": "Both towns are on the same meridian. Latitude difference = 40° − 10° = 30°, so distance = 30 × 111 = 3330 km.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2024-obj-25",
+      "number": 25,
+      "question": "Wind erosion results in the formation of the following landforms except",
+      "image": null,
+      "options": {
+        "A": "zeugen.",
+        "B": "yardang.",
+        "C": "ventifact.",
+        "D": "barchan."
+      },
+      "answer": "D",
+      "explanation": "A barchan is formed by wind deposition. Zeugen, yardangs and ventifacts are features of wind erosion.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2024-obj-26",
+      "number": 26,
+      "question": "Which of the following best explains the breaking down of well jointed rocks into large rectangular shaped features by mechanical weathering?",
+      "image": null,
+      "options": {
+        "A": "Block disintegration",
+        "B": "Exfoliation dome",
+        "C": "Landslide",
+        "D": "Solifluction"
+      },
+      "answer": "A",
+      "explanation": "Block disintegration is the breaking of well-jointed rocks into rectangular blocks by repeated heating and cooling.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)"
+    },
+    {
+      "id": "geo-2024-obj-27",
+      "number": 27,
+      "question": "Which of the following conditions can produce a waterfall?",
+      "image": null,
+      "options": {
+        "A": "A sharp break in the bed of a river",
+        "B": "Elbow of capture of young river",
+        "C": "Backward erosion",
+        "D": "Lateral erosion"
+      },
+      "answer": "A",
+      "explanation": "A waterfall forms where there is a sudden break (vertical drop) in the bed of a river.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)"
+    },
+    {
+      "id": "geo-2024-obj-28",
+      "number": 28,
+      "question": "Which of the following sequence is correct in the formation of a stack?",
+      "image": null,
+      "options": {
+        "A": "Cave, arch, headland, stack",
+        "B": "Headland, cave, arch, stack",
+        "C": "Headland, arch, cave, stack",
+        "D": "Cave, headland, arch, stack"
+      },
+      "answer": "B",
+      "explanation": "Waves attack a headland, forming a cave; caves on both sides join into an arch; the arch collapses, leaving a stack.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2024-obj-29",
+      "number": 29,
+      "question": "In which of the following regions is weathering by frost action most likely to occur?",
+      "image": null,
+      "options": {
+        "A": "Cool temperate",
+        "B": "Equatorial",
+        "C": "Monsoon",
+        "D": "Mediterranean"
+      },
+      "answer": "A",
+      "explanation": "Frost action needs temperatures that fall below freezing. Of the regions listed, only the cool temperate region has freezing temperatures, so frost action is most likely there.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)"
+    },
+    {
+      "id": "geo-2024-obj-30",
+      "number": 30,
+      "question": "The normal lapse rate refers to the average rate at which",
+      "image": null,
+      "options": {
+        "A": "radiant energy is converted to heat.",
+        "B": "air pressure decreases with altitude.",
+        "C": "air pressure increases with altitude.",
+        "D": "temperature decreases with altitude."
+      },
+      "answer": "D",
+      "explanation": "The normal lapse rate is the average fall in temperature with height, about 6.5 °C per 1000 m.",
+      "topic": "Factors Affecting Climatic Elements"
+    },
+    {
+      "id": "geo-2024-obj-31",
+      "number": 31,
+      "question": "Which of the following is a proof of the earth's spherical shape?",
+      "image": null,
+      "options": {
+        "A": "Circumnavigation",
+        "B": "Variations in the length of day and night",
+        "C": "Marking of a year",
+        "D": "Rise and fall of tides"
+      },
+      "answer": "A",
+      "explanation": "People can sail or fly round the earth in one direction and return to their starting point (circumnavigation), which proves it is spherical.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2024-obj-32",
+      "number": 32,
+      "question": "Which of the following types of rocks contain fossils?",
+      "image": null,
+      "options": {
+        "A": "Igneous",
+        "B": "Sedimentary",
+        "C": "Metamorphic",
+        "D": "Volcanic"
+      },
+      "answer": "B",
+      "explanation": "Fossils are preserved in sedimentary rocks, which form from layers of sediment containing plant and animal remains.",
+      "topic": "Types, Characteristics And Formation Of Rocks"
+    },
+    {
+      "id": "geo-2024-obj-33",
+      "number": 33,
+      "question": "The natural exchange of water between land, oceans and the atmosphere is known as the",
+      "image": null,
+      "options": {
+        "A": "energy cycle.",
+        "B": "hydrological cycle.",
+        "C": "nitrogen cycle.",
+        "D": "carbon cycle."
+      },
+      "answer": "B",
+      "explanation": "The continuous exchange of water between land, oceans and atmosphere is the hydrological (water) cycle.",
+      "topic": "Hydrosphere (Ocean Basins, Salinity, Ocean Currents, Lakes)"
+    },
+    {
+      "id": "geo-2024-obj-34",
+      "number": 34,
+      "question": "Lines drawn on maps connecting places with equal duration of sunshine are called",
+      "image": null,
+      "options": {
+        "A": "isohels.",
+        "B": "isotherms.",
+        "C": "isonephs.",
+        "D": "isohyets."
+      },
+      "answer": "A",
+      "explanation": "Isohels join places with equal duration of sunshine.",
+      "topic": "Simple Weather Study And Weather Instruments"
+    },
+    {
+      "id": "geo-2024-obj-35",
+      "number": 35,
+      "question": "Which of the following examples of rock is most likely to be weathered by the process of solution?",
+      "image": null,
+      "options": {
+        "A": "Slate",
+        "B": "Graphite",
+        "C": "Limestone",
+        "D": "Granite"
+      },
+      "answer": "C",
+      "explanation": "Limestone (calcium carbonate) is dissolved by rainwater containing carbon dioxide, so it is weathered by solution.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)"
+    },
+    {
+      "id": "geo-2024-obj-36",
+      "number": 36,
+      "question": "Which of the following occurs when the sun is vertically overhead at the equator?",
+      "image": null,
+      "options": {
+        "A": "Equinox",
+        "B": "Solstice",
+        "C": "Deflection of winds and ocean currents",
+        "D": "Rise and fall of tides"
+      },
+      "answer": "A",
+      "explanation": "When the sun is overhead at the equator (21 March and 23 September), the equinox occurs, with equal day and night everywhere.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2024-obj-37",
+      "number": 37,
+      "question": "Which of the following pair of ways can be used to solve the world's high population concentration problems?\nI. Family planning\nII. Sex education\nIII. Early marriage\nIV. Industrialization",
+      "image": null,
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "III and IV only"
+      },
+      "answer": "A",
+      "explanation": "Family planning and sex education reduce birth rates and so ease population concentration. Early marriage increases births.",
+      "topic": "Population Problems (Overpopulation, Underpopulation, Migration)"
+    },
+    {
+      "id": "geo-2024-obj-38",
+      "number": 38,
+      "question": "Which of the following countries in West Africa is well known for the production of diamonds?",
+      "image": null,
+      "options": {
+        "A": "Togo",
+        "B": "Burkina Faso",
+        "C": "Sierra Leone",
+        "D": "Benin"
+      },
+      "answer": "C",
+      "explanation": "Sierra Leone is well known in West Africa for diamond production.",
+      "topic": "Types Of Environmental Resources (Vegetation, Water, Mineral)"
+    },
+    {
+      "id": "geo-2024-obj-39",
+      "number": 39,
+      "question": "Which of the following is a leading industrial area in North America?",
+      "image": null,
+      "options": {
+        "A": "The North Eastern industrial area of USA",
+        "B": "Central Canada industrial area",
+        "C": "South Mexico industrial area",
+        "D": "The Guatemala industrial area"
+      },
+      "answer": "A",
+      "explanation": "The northeastern industrial belt of the USA is the leading industrial area of North America.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)"
+    },
+    {
+      "id": "geo-2024-obj-40",
+      "number": 40,
+      "question": "'It is an intensive cultivation of fruits, vegetables or flowers, it is small scale farming, the yields are very high per hectare, produce sold to customers are usually fresh and commonly practised in urban communities'. The above statements are characteristics of",
+      "image": null,
+      "options": {
+        "A": "mixed farming.",
+        "B": "sericulture.",
+        "C": "market gardening.",
+        "D": "viniculture."
+      },
+      "answer": "C",
+      "explanation": "Market gardening is small-scale, intensive cultivation of vegetables, fruits and flowers near towns for sale fresh to urban customers.",
+      "topic": "Agriculture In Nigeria (Types, Crops, Importance And Problems)"
+    },
+    {
+      "id": "geo-2024-obj-41",
+      "number": 41,
+      "question": "An advantage of large population is",
+      "image": null,
+      "options": {
+        "A": "increase in government expenditure.",
+        "B": "surplus employment opportunities.",
+        "C": "abundant labour force.",
+        "D": "small market for goods."
+      },
+      "answer": "C",
+      "explanation": "A large population provides an abundant labour force for development.",
+      "topic": "World Population: Growth, Distribution And Movement"
+    },
+    {
+      "id": "geo-2024-obj-42",
+      "number": 42,
+      "question": "Which of the following best describes the relationship between rural and urban areas?",
+      "image": null,
+      "options": {
+        "A": "Urban areas are not as important as rural areas.",
+        "B": "Urban areas and rural areas depend on each other.",
+        "C": "Rural areas exist only to serve urban areas.",
+        "D": "Urban areas can exist without rural areas."
+      },
+      "answer": "B",
+      "explanation": "Rural areas supply food, raw materials and labour, while urban areas supply manufactured goods and services, so each depends on the other.",
+      "topic": "Urban-Rural Interaction And Migration"
+    },
+    {
+      "id": "geo-2024-obj-43",
+      "number": 43,
+      "question": "Which of the following factors has the greatest influence on the location of cement industry?",
+      "image": null,
+      "options": {
+        "A": "Proximity to source of raw materials",
+        "B": "Nearness to market",
+        "C": "Source of capital",
+        "D": "Manpower development"
+      },
+      "answer": "A",
+      "explanation": "Cement uses bulky, heavy limestone that loses weight in processing, so cement plants are sited near the raw material.",
+      "topic": "Factors Of Industrial Location"
+    },
+    {
+      "id": "geo-2024-obj-44",
+      "number": 44,
+      "question": "Which of the following best describes high population growth?",
+      "image": null,
+      "options": {
+        "A": "Number of births equals number of deaths.",
+        "B": "Birth rates are equal to death rates.",
+        "C": "Emigration is equal to immigration.",
+        "D": "Birth rates are higher than death rates."
+      },
+      "answer": "D",
+      "explanation": "Population grows rapidly when birth rates are much higher than death rates.",
+      "topic": "World Population: Growth, Distribution And Movement"
+    },
+    {
+      "id": "geo-2024-obj-45",
+      "number": 45,
+      "question": "Which of the following pairs of activities can initiate deforestation?\nI. Lumbering\nII. Afforestation\nIII. Excavation\nIV. Grazing",
+      "image": null,
+      "options": {
+        "A": "I and IV only",
+        "B": "II and III only",
+        "C": "II and IV only",
+        "D": "I and II only"
+      },
+      "answer": "A",
+      "explanation": "Lumbering and grazing remove trees and stop regeneration, starting deforestation. Afforestation adds trees.",
+      "topic": "Vegetation As An Environmental Resource And Conservation"
+    },
+    {
+      "id": "geo-2024-obj-46",
+      "number": 46,
+      "question": "Which of the following is a major disadvantage of plantation agriculture?",
+      "image": null,
+      "options": {
+        "A": "Control weeds with herbicides",
+        "B": "Encourages monoculture",
+        "C": "Foreign exchange earner",
+        "D": "Application of modern technology"
+      },
+      "answer": "B",
+      "explanation": "Plantations grow a single crop on large estates (monoculture), which exhausts the soil and spreads pests and diseases.",
+      "topic": "Agriculture In Nigeria (Types, Crops, Importance And Problems)"
+    },
+    {
+      "id": "geo-2024-obj-47",
+      "number": 47,
+      "question": "Which of the following is arranged according to increasing size of settlement?",
+      "image": null,
+      "options": {
+        "A": "Town, conurbation, hamlet and village",
+        "B": "Hamlet, village, town and conurbation",
+        "C": "Village, town, conurbation and hamlet",
+        "D": "Conurbation, town, hamlet and village"
+      },
+      "answer": "B",
+      "explanation": "In order of increasing size: hamlet, village, town, conurbation.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)"
+    },
+    {
+      "id": "geo-2024-obj-48",
+      "number": 48,
+      "question": "Wood carving, leatherwork and cloth weaving are examples of",
+      "image": null,
+      "options": {
+        "A": "chemical industry.",
+        "B": "power industry.",
+        "C": "heavy industry.",
+        "D": "local craft industry."
+      },
+      "answer": "D",
+      "explanation": "Wood carving, leatherwork and cloth weaving are traditional local craft industries.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)"
+    },
+    {
+      "id": "geo-2024-obj-49",
+      "number": 49,
+      "question": "Population density is defined as the average",
+      "image": null,
+      "options": {
+        "A": "number of people in the capital towns.",
+        "B": "number of people living in a unit area.",
+        "C": "number of human resources.",
+        "D": "number of deaths and births in a unit area."
+      },
+      "answer": "B",
+      "explanation": "Population density is the average number of people living in a unit area, e.g. persons per km².",
+      "topic": "World Population: Growth, Distribution And Movement"
+    },
+    {
+      "id": "geo-2024-obj-50",
+      "number": 50,
+      "question": "A settlement pattern with houses arranged along lines of transportation is described as",
+      "image": null,
+      "options": {
+        "A": "dispersed.",
+        "B": "linear.",
+        "C": "radial.",
+        "D": "nucleated."
+      },
+      "answer": "B",
+      "explanation": "A linear settlement has houses arranged along a road, railway, river or coastline.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)"
+    }
+  ]
+}

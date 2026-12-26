@@ -2,6 +2,7 @@ import React, { useEffect, useState, useRef, useCallback } from "react";
 import { useParams, useNavigate, useLocation } from "react-router-dom";
 import OralAudioPlayer from "../components/OralAudioPlayer";
 import ExamSecurityOverlay from "../components/ExamSecurityOverlay";
+import FormattedExamText from "../components/FormattedExamText";
 import useExamLockdown from "../hooks/useExamLockdown";
 import { useAuth } from "../context/AuthContext";
 import API from "../api/axios";
@@ -38,6 +39,23 @@ function getOptionLabel(opt) {
     return `${opt}. Option ${opt}`;
   }
   return String(opt);
+}
+
+function getExampleOptions(options) {
+  if (!options) return [];
+  if (Array.isArray(options)) {
+    return options.map((opt, idx) => ({
+      label: typeof opt === "object" ? opt.id || opt.label || String.fromCharCode(65 + idx) : String.fromCharCode(65 + idx),
+      text: typeof opt === "object" ? opt.text || opt.value || "" : String(opt),
+    }));
+  }
+  if (typeof options === "object") {
+    return Object.entries(options).map(([label, text]) => ({
+      label,
+      text: String(text ?? ""),
+    }));
+  }
+  return [];
 }
 
 export default function OralAssessment() {
@@ -376,9 +394,76 @@ export default function OralAssessment() {
               </div>
             )}
 
-            <h2 className="text-lg sm:text-xl font-bold text-[#082B59] dark:text-white">
-              {currentQuestion.text || currentQuestion.prompt || `Question ${current + 1}`}
-            </h2>
+            {(currentQuestion.sectionName || currentQuestion.sectionInstructions) && (
+              <div className="p-4 rounded-xl bg-[#F4F7FB] dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-2">
+                {currentQuestion.sectionName && (
+                  <p className="text-xs font-bold uppercase tracking-wide text-[#08B7B0]">
+                    {currentQuestion.sectionName}
+                    {currentQuestion.sectionDescription
+                      ? ` · ${currentQuestion.sectionDescription}`
+                      : ""}
+                  </p>
+                )}
+                {currentQuestion.sectionInstructions && (
+                  <p className="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                    <FormattedExamText text={currentQuestion.sectionInstructions} />
+                  </p>
+                )}
+              </div>
+            )}
+
+            {currentQuestion.sectionExample && (
+              <div className="p-4 rounded-xl bg-amber-50/70 dark:bg-amber-900/15 border border-amber-200/80 dark:border-amber-800/50 space-y-2">
+                <p className="text-[11px] font-bold uppercase tracking-wide text-amber-700 dark:text-amber-300">
+                  Example
+                </p>
+                {currentQuestion.sectionExample.context && (
+                  <p className="text-sm font-bold text-[#082B59] dark:text-white">
+                    <FormattedExamText text={currentQuestion.sectionExample.context} />
+                  </p>
+                )}
+                {getExampleOptions(currentQuestion.sectionExample.options).length > 0 && (
+                  <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-700 dark:text-slate-200">
+                    {getExampleOptions(currentQuestion.sectionExample.options).map((exOpt) => (
+                      <span key={exOpt.label}>
+                        <strong>{exOpt.label}.</strong>{" "}
+                        <FormattedExamText text={exOpt.text} />
+                      </span>
+                    ))}
+                  </div>
+                )}
+                {(currentQuestion.sectionExample.answer ||
+                  currentQuestion.sectionExample.explanation) && (
+                  <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                    {currentQuestion.sectionExample.answer && (
+                      <>
+                        <strong>Answer: {currentQuestion.sectionExample.answer}.</strong>{" "}
+                      </>
+                    )}
+                    {currentQuestion.sectionExample.explanation && (
+                      <FormattedExamText text={currentQuestion.sectionExample.explanation} />
+                    )}
+                  </p>
+                )}
+              </div>
+            )}
+
+            {(() => {
+              const promptText =
+                currentQuestion.text ||
+                currentQuestion.prompt ||
+                `Question ${current + 1}`;
+              const duplicatesInstruction =
+                Boolean(currentQuestion.sectionInstructions) &&
+                String(promptText).trim() ===
+                  String(currentQuestion.sectionInstructions).trim();
+              if (duplicatesInstruction) return null;
+              return (
+                <h2 className="text-lg sm:text-xl font-bold text-[#082B59] dark:text-white leading-relaxed">
+                  <FormattedExamText text={promptText} />
+                </h2>
+              );
+            })()}
 
             <div className="space-y-3">
               {(currentQuestion.options || ["A", "B", "C", "D"]).map((opt, i) => {
@@ -401,7 +486,7 @@ export default function OralAssessment() {
                       className="accent-[#08B7B0]"
                     />
                     <span className="font-medium text-sm">
-                      {getOptionLabel(opt)}
+                      <FormattedExamText text={getOptionLabel(opt)} />
                     </span>
                   </label>
                 );

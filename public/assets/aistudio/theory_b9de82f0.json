@@ -1,0 +1,1940 @@
+{
+  "subject": "Commerce",
+  "type": "theory",
+  "questions": [
+    {
+      "no": 1,
+      "id": "com-2011-th-1a",
+      "year": 2011,
+      "number": 1,
+      "part": "a",
+      "question": "Explain industrial occupation with three examples.",
+      "answer_points": [
+        "Physical production of goods from raw materials: extraction, construction, manufacturing"
+      ]
+    },
+    {
+      "no": 2,
+      "id": "com-2011-th-1b",
+      "year": 2011,
+      "number": 1,
+      "part": "b",
+      "question": "State three uses of capital as a factor of production.",
+      "answer_points": [
+        "Starting a business",
+        "acquiring assets",
+        "paying wages",
+        "buying raw materials"
+      ]
+    },
+    {
+      "no": 3,
+      "id": "com-2011-th-1c",
+      "year": 2011,
+      "number": 1,
+      "part": "c",
+      "question": "State four uses of land as a factor of production.",
+      "answer_points": [
+        "Farming",
+        "mining",
+        "building",
+        "transportation",
+        "boreholes"
+      ]
+    },
+    {
+      "no": 4,
+      "id": "com-2011-th-2a",
+      "year": 2011,
+      "number": 2,
+      "part": "a",
+      "question": "State five features of a partnership.",
+      "answer_points": [
+        "No separate legal entity",
+        "unlimited liability",
+        "easy to register",
+        "profits shared equally unless the deed says otherwise",
+        "one partner's acts bind others"
+      ]
+    },
+    {
+      "no": 5,
+      "id": "com-2011-th-2b",
+      "year": 2011,
+      "number": 2,
+      "part": "b",
+      "question": "Explain five reasons governments participate in business.",
+      "answer_points": [
+        "Essential services at affordable prices",
+        "avoiding wasteful duplication",
+        "large capital",
+        "even development",
+        "preventing exploitation",
+        "security",
+        "employment"
+      ]
+    },
+    {
+      "no": 6,
+      "id": "com-2011-th-3a",
+      "year": 2011,
+      "number": 3,
+      "part": "a",
+      "question": "State four advantages of a public limited company.",
+      "answer_points": [
+        "Large capital",
+        "limited liability",
+        "continuity",
+        "large-scale operation",
+        "transferable shares"
+      ]
+    },
+    {
+      "no": 7,
+      "id": "com-2011-th-3b",
+      "year": 2011,
+      "number": 3,
+      "part": "b",
+      "question": "Explain ordinary shares, cumulative preference shares and debenture.",
+      "answer_points": [
+        "Ordinary shares: ownership, paid last, carry votes",
+        "Cumulative preference: fixed dividend, arrears carried forward",
+        "Debenture: long-term loan with fixed interest"
+      ]
+    },
+    {
+      "no": 8,
+      "id": "com-2011-th-4a",
+      "year": 2011,
+      "number": 4,
+      "part": "a",
+      "question": "List four means of payment in business.",
+      "answer_points": [
+        "Cash",
+        "cheques",
+        "bank drafts",
+        "money order",
+        "postal order",
+        "bills of exchange",
+        "credit card"
+      ]
+    },
+    {
+      "no": 9,
+      "id": "com-2011-th-4b",
+      "year": 2011,
+      "number": 4,
+      "part": "b",
+      "question": "Explain quotation, hire purchase, deferred payment and quantity discount.",
+      "answer_points": [
+        "Quotation: statement of price and terms",
+        "Hire purchase: ownership passes at last instalment",
+        "Deferred payment: ownership passes at once, balance paid later",
+        "Quantity discount: reduction for buying in bulk"
+      ]
+    },
+    {
+      "no": 10,
+      "id": "com-2011-th-5a",
+      "year": 2011,
+      "number": 5,
+      "part": "a",
+      "question": "State two advantages of courier services.",
+      "answer_points": [
+        "Safe and quick delivery",
+        "personal collection and delivery"
+      ]
+    },
+    {
+      "no": 11,
+      "id": "com-2011-th-5b",
+      "year": 2011,
+      "number": 5,
+      "part": "b",
+      "question": "List and explain six communication services of the post office.",
+      "answer_points": [
+        "Express delivery",
+        "poste restante",
+        "recorded delivery",
+        "business reply",
+        "sale of stamps",
+        "parcel post",
+        "registered mail",
+        "P.O. box"
+      ]
+    },
+    {
+      "no": 12,
+      "id": "com-2011-th-6",
+      "year": 2011,
+      "number": 6,
+      "part": "",
+      "question": "Explain insurance underwriter, promoter, auctioneer, factor and broker.",
+      "answer_points": [
+        "Underwriter: insures risks",
+        "Promoter: forms a company",
+        "Auctioneer: sells to highest bidder",
+        "Factor: agent holding goods and selling in own name",
+        "Broker: brings buyer and seller together without holding goods"
+      ]
+    },
+    {
+      "no": 13,
+      "id": "com-2011-th-7a",
+      "year": 2011,
+      "number": 7,
+      "part": "a",
+      "question": "Outline six functions of advertising.",
+      "answer_points": [
+        "Information",
+        "increasing demand",
+        "differentiating products",
+        "maintaining quality",
+        "introducing new products",
+        "persuasion"
+      ]
+    },
+    {
+      "no": 14,
+      "id": "com-2011-th-7b",
+      "year": 2011,
+      "number": 7,
+      "part": "b",
+      "question": "Explain seven factors in choosing an advertising medium.",
+      "answer_points": [
+        "Target audience",
+        "age group",
+        "cost",
+        "area covered",
+        "number reached",
+        "competitors' media",
+        "market size",
+        "type of product"
+      ]
+    },
+    {
+      "no": 15,
+      "id": "com-2011-th-8a",
+      "year": 2011,
+      "number": 8,
+      "part": "a",
+      "question": "State four differences between a loan and an overdraft.",
+      "answer_points": [
+        "Loan needs a loan account, overdraft does not",
+        "Loan is longer term",
+        "Loan interest is on the whole sum, overdraft on the amount used",
+        "Overdraft is only for current account holders"
+      ]
+    },
+    {
+      "no": 16,
+      "id": "com-2011-th-8b",
+      "year": 2011,
+      "number": 8,
+      "part": "b",
+      "question": "Explain six factors a bank manager considers before granting a loan.",
+      "answer_points": [
+        "Customer's turnover",
+        "viability of project",
+        "character",
+        "collateral",
+        "financial position",
+        "government policy",
+        "purpose",
+        "amount"
+      ]
+    },
+    {
+      "no": 17,
+      "id": "com-2011-th-9a",
+      "year": 2011,
+      "number": 9,
+      "part": "a",
+      "question": "Give five reasons for consumer protection.",
+      "answer_points": [
+        "Prevent harmful products",
+        "stop misleading adverts",
+        "stop fake goods",
+        "stop overcharging",
+        "ensure value for money"
+      ]
+    },
+    {
+      "no": 18,
+      "id": "com-2011-th-9b",
+      "year": 2011,
+      "number": 9,
+      "part": "b",
+      "question": "State five measures to protect consumers.",
+      "answer_points": [
+        "Regulatory agencies",
+        "laws",
+        "advertising control",
+        "consumer education",
+        "consumer associations",
+        "licensing professionals"
+      ]
+    },
+    {
+      "no": 19,
+      "id": "com-2011-th-10",
+      "year": 2011,
+      "number": 10,
+      "part": "",
+      "question": "Stock 120,000; fixtures 335,000; debtors 111,000; overdraft 27,000; machinery 348,000; motor vehicles 232,000; cash 82,000; creditors 101,000. Calculate fixed assets, current assets, current liabilities, working capital and capital employed.",
+      "answer_points": [
+        "Fixed assets Le915,000",
+        "Current assets Le313,000",
+        "Current liabilities Le128,000",
+        "Working capital Le185,000",
+        "Capital employed Le1,100,000"
+      ]
+    },
+    {
+      "no": 20,
+      "id": "com-2012-th-1a",
+      "year": 2012,
+      "number": 1,
+      "part": "a",
+      "question": "Complete the chart of the main divisions of commerce.",
+      "answer_points": [
+        "Trade",
+        "home trade and foreign trade",
+        "retail and wholesale",
+        "Aids to trade: banking, insurance, advertising, transport (also warehousing, communication, tourism)"
+      ]
+    },
+    {
+      "no": 21,
+      "id": "com-2012-th-1b",
+      "year": 2012,
+      "number": 1,
+      "part": "b",
+      "question": "Explain primary, secondary and tertiary production with one example each.",
+      "answer_points": [
+        "Primary: extraction, e.g. farming",
+        "Secondary: manufacturing and construction, e.g. textiles",
+        "Tertiary: services, e.g. teaching"
+      ]
+    },
+    {
+      "no": 22,
+      "id": "com-2012-th-2a",
+      "year": 2012,
+      "number": 2,
+      "part": "a",
+      "question": "Explain limited liability, separate legal entity, certificate of incorporation, participating preference shares and ordinary shares.",
+      "answer_points": [
+        "Limited liability: loss limited to capital contributed",
+        "Separate entity: company can sue and be sued",
+        "Certificate: issued by Registrar on registration",
+        "Participating preference: further share of profit",
+        "Ordinary: bear most risk"
+      ]
+    },
+    {
+      "no": 23,
+      "id": "com-2012-th-2b",
+      "year": 2012,
+      "number": 2,
+      "part": "b",
+      "question": "State five advantages of a public corporation.",
+      "answer_points": [
+        "Essential services",
+        "employment",
+        "prevents private monopoly",
+        "revenue",
+        "economies of scale"
+      ]
+    },
+    {
+      "no": 24,
+      "id": "com-2012-th-3a",
+      "year": 2012,
+      "number": 3,
+      "part": "a",
+      "question": "What is a channel of distribution?",
+      "answer_points": [
+        "The path a product takes from manufacturer to consumer or user"
+      ]
+    },
+    {
+      "no": 25,
+      "id": "com-2012-th-3b",
+      "year": 2012,
+      "number": 3,
+      "part": "b",
+      "question": "Show four channels of distribution with diagrams.",
+      "answer_points": [
+        "Manufacturer to consumer",
+        "Manufacturer to retailer to consumer",
+        "Manufacturer to wholesaler to retailer to consumer",
+        "Manufacturer to agent to consumer"
+      ]
+    },
+    {
+      "no": 26,
+      "id": "com-2012-th-3c",
+      "year": 2012,
+      "number": 3,
+      "part": "c",
+      "question": "Explain five advantages of home trade over foreign trade.",
+      "answer_points": [
+        "Local currency",
+        "market better known",
+        "fewer measurement and language problems",
+        "shorter distance",
+        "less documentation",
+        "less risk"
+      ]
+    },
+    {
+      "no": 27,
+      "id": "com-2012-th-4a",
+      "year": 2012,
+      "number": 4,
+      "part": "a",
+      "question": "What is credit?",
+      "answer_points": [
+        "A promise to pay at a future date for value received now"
+      ]
+    },
+    {
+      "no": 28,
+      "id": "com-2012-th-4b",
+      "year": 2012,
+      "number": 4,
+      "part": "b",
+      "question": "List and explain six principles of insurance.",
+      "answer_points": [
+        "Indemnity",
+        "contribution",
+        "subrogation",
+        "proximate cause",
+        "insurable interest",
+        "utmost good faith",
+        "abandonment"
+      ]
+    },
+    {
+      "no": 29,
+      "id": "com-2012-th-5a",
+      "year": 2012,
+      "number": 5,
+      "part": "a",
+      "question": "Explain five factors in choosing transport for frozen products.",
+      "answer_points": [
+        "Reliability",
+        "urgency",
+        "distance",
+        "refrigeration facilities",
+        "cost",
+        "nature of goods",
+        "weather",
+        "quantity"
+      ]
+    },
+    {
+      "no": 30,
+      "id": "com-2012-th-5b",
+      "year": 2012,
+      "number": 5,
+      "part": "b",
+      "question": "State five disadvantages of air transport.",
+      "answer_points": [
+        "Expensive",
+        "limited for bulky goods",
+        "weather risk",
+        "needs other transport to finish journey",
+        "fixed schedules"
+      ]
+    },
+    {
+      "no": 31,
+      "id": "com-2012-th-6a",
+      "year": 2012,
+      "number": 6,
+      "part": "a",
+      "question": "Define market segmentation.",
+      "answer_points": [
+        "Dividing a market into groups and serving each with a suitable marketing mix"
+      ]
+    },
+    {
+      "no": 32,
+      "id": "com-2012-th-6b",
+      "year": 2012,
+      "number": 6,
+      "part": "b",
+      "question": "List six factors that influence market segmentation.",
+      "answer_points": [
+        "Population",
+        "occupation",
+        "age",
+        "sex",
+        "income",
+        "education",
+        "social class",
+        "location",
+        "religion"
+      ]
+    },
+    {
+      "no": 33,
+      "id": "com-2012-th-6c",
+      "year": 2012,
+      "number": 6,
+      "part": "c",
+      "question": "State five advantages of advertising.",
+      "answer_points": [
+        "Increases sales",
+        "informs",
+        "improves quality",
+        "widens market",
+        "enables mass production",
+        "creates employment"
+      ]
+    },
+    {
+      "no": 34,
+      "id": "com-2012-th-7a",
+      "year": 2012,
+      "number": 7,
+      "part": "a",
+      "question": "What is a contract?",
+      "answer_points": [
+        "A legally binding agreement enforceable in court"
+      ]
+    },
+    {
+      "no": 35,
+      "id": "com-2012-th-7b",
+      "year": 2012,
+      "number": 7,
+      "part": "b",
+      "question": "List five elements of a valid contract.",
+      "answer_points": [
+        "Offer",
+        "acceptance",
+        "consideration",
+        "intention to be legally bound",
+        "capacity"
+      ]
+    },
+    {
+      "no": 36,
+      "id": "com-2012-th-7c",
+      "year": 2012,
+      "number": 7,
+      "part": "c",
+      "question": "Explain four ways a contract may be discharged.",
+      "answer_points": [
+        "Agreement",
+        "performance",
+        "frustration",
+        "breach",
+        "lapse of time",
+        "operation of law"
+      ]
+    },
+    {
+      "no": 37,
+      "id": "com-2012-th-8",
+      "year": 2012,
+      "number": 8,
+      "part": "",
+      "question": "Explain indent, bill of lading, consular invoice, certificate of origin and bill of exchange.",
+      "answer_points": [
+        "Indent: importer's order through an agent",
+        "Bill of lading: receipt, contract of carriage and title",
+        "Consular invoice: certified invoice for duty",
+        "Certificate of origin: states where goods were made",
+        "Bill of exchange: unconditional written order to pay"
+      ]
+    },
+    {
+      "no": 38,
+      "id": "com-2012-th-9a",
+      "year": 2012,
+      "number": 9,
+      "part": "a",
+      "question": "Differentiate nationalisation and indigenisation.",
+      "answer_points": [
+        "Nationalisation: government takes ownership",
+        "Indigenisation: ownership moves from foreigners to citizens"
+      ]
+    },
+    {
+      "no": 39,
+      "id": "com-2012-th-9b",
+      "year": 2012,
+      "number": 9,
+      "part": "b",
+      "question": "State six reasons for indigenising industries.",
+      "answer_points": [
+        "Local participation",
+        "national security",
+        "local technology",
+        "development",
+        "employment",
+        "self-reliance",
+        "less capital flight",
+        "skills"
+      ]
+    },
+    {
+      "no": 40,
+      "id": "com-2012-th-10",
+      "year": 2012,
+      "number": 10,
+      "part": "",
+      "question": "Ade Company: 80,000 shares of N20, 30,000 issued and paid; motor van 90,000; buildings 65,000; stock 60,000; debtors 15,000; cash 5,000; creditors 35,000. Calculate issued capital, unissued capital, total assets and working capital.",
+      "answer_points": [
+        "Issued N600,000",
+        "Unissued N1,000,000",
+        "Total assets N235,000",
+        "Working capital N45,000"
+      ]
+    },
+    {
+      "no": 41,
+      "id": "com-2013-th-1a",
+      "year": 2013,
+      "number": 1,
+      "part": "a",
+      "question": "Distinguish between commerce and industry.",
+      "answer_points": [
+        "Commerce: exchange and distribution",
+        "Industry: production of goods"
+      ]
+    },
+    {
+      "no": 42,
+      "id": "com-2013-th-1b",
+      "year": 2013,
+      "number": 1,
+      "part": "b",
+      "question": "Explain three activities in industry and five in commerce.",
+      "answer_points": [
+        "Industry: extraction, manufacturing, construction",
+        "Commerce: trade, banking, insurance, transport, communication, advertising, warehousing, tourism"
+      ]
+    },
+    {
+      "no": 43,
+      "id": "com-2013-th-2a",
+      "year": 2013,
+      "number": 2,
+      "part": "a",
+      "question": "State five features of a public corporation.",
+      "answer_points": [
+        "Created by Act of parliament",
+        "government controlled",
+        "appointed board",
+        "essential services",
+        "not profit oriented",
+        "legal entity"
+      ]
+    },
+    {
+      "no": 44,
+      "id": "com-2013-th-2b",
+      "year": 2013,
+      "number": 2,
+      "part": "b",
+      "question": "Explain five sources of capital for a limited company.",
+      "answer_points": [
+        "Shares",
+        "debentures",
+        "retained profit",
+        "bank loans",
+        "overdraft",
+        "trade credit",
+        "leasing",
+        "factoring",
+        "sale of assets",
+        "hire purchase"
+      ]
+    },
+    {
+      "no": 45,
+      "id": "com-2013-th-3a",
+      "year": 2013,
+      "number": 3,
+      "part": "a",
+      "question": "What is mail order business?",
+      "answer_points": [
+        "Selling by post using catalogues"
+      ]
+    },
+    {
+      "no": 46,
+      "id": "com-2013-th-3b",
+      "year": 2013,
+      "number": 3,
+      "part": "b",
+      "question": "Explain six trends in retailing.",
+      "answer_points": [
+        "Vending machines",
+        "branding",
+        "self-service",
+        "shopping malls",
+        "trading stamps",
+        "after-sales service",
+        "vouchers",
+        "e-retailing",
+        "credit cards"
+      ]
+    },
+    {
+      "no": 47,
+      "id": "com-2013-th-4",
+      "year": 2013,
+      "number": 4,
+      "part": "",
+      "question": "Explain bull, bear, option, backwardation and contango.",
+      "answer_points": [
+        "Bull: buys expecting a price rise",
+        "Bear: sells expecting a fall",
+        "Option: right to buy or sell at an agreed price",
+        "Backwardation: charge on a seller who delays delivery",
+        "Contango: charge on a buyer who delays payment"
+      ]
+    },
+    {
+      "no": 48,
+      "id": "com-2013-th-5",
+      "year": 2013,
+      "number": 5,
+      "part": "",
+      "question": "Explain proximate cause, surrender value, contribution, utmost good faith and premium.",
+      "answer_points": [
+        "Proximate cause: loss must result directly from the insured risk",
+        "Surrender value: paid when a life policy is ended early",
+        "Contribution: insurers share the loss",
+        "Good faith: disclose all material facts",
+        "Premium: payment for cover"
+      ]
+    },
+    {
+      "no": 49,
+      "id": "com-2013-th-6a",
+      "year": 2013,
+      "number": 6,
+      "part": "a",
+      "question": "State five importances of personal selling.",
+      "answer_points": [
+        "Demonstration",
+        "public relations",
+        "two-way feedback",
+        "introducing products",
+        "on-the-spot sales"
+      ]
+    },
+    {
+      "no": 50,
+      "id": "com-2013-th-6b",
+      "year": 2013,
+      "number": 6,
+      "part": "b",
+      "question": "Explain five reasons communication is important to business.",
+      "answer_points": [
+        "Informs buyers",
+        "links buyers and sellers",
+        "stimulates demand",
+        "spreads government policy",
+        "aids payments and trade",
+        "saves travel"
+      ]
+    },
+    {
+      "no": 51,
+      "id": "com-2013-th-7",
+      "year": 2013,
+      "number": 7,
+      "part": "",
+      "question": "Give two differences: tramp and liner; factor and broker; commission and del credere agent; consular and proforma invoice; insurance and assurance.",
+      "answer_points": [
+        "Tramp has no fixed route, liner does",
+        "Factor holds goods, broker does not",
+        "Del credere guarantees payment for extra commission",
+        "Consular is for duty assessment, proforma is sent before a sale",
+        "Insurance covers possible events, assurance covers certain ones"
+      ]
+    },
+    {
+      "no": 52,
+      "id": "com-2013-th-8a",
+      "year": 2013,
+      "number": 8,
+      "part": "a",
+      "question": "What is market segmentation?",
+      "answer_points": [
+        "Dividing a market into groups of buyers with common needs"
+      ]
+    },
+    {
+      "no": 53,
+      "id": "com-2013-th-8b",
+      "year": 2013,
+      "number": 8,
+      "part": "b",
+      "question": "Explain four factors used to segment a market.",
+      "answer_points": [
+        "Income",
+        "gender",
+        "location",
+        "age",
+        "family size",
+        "occupation",
+        "education",
+        "social class"
+      ]
+    },
+    {
+      "no": 54,
+      "id": "com-2013-th-9a",
+      "year": 2013,
+      "number": 9,
+      "part": "a",
+      "question": "Define nationalisation, indigenisation, commercialisation and privatisation.",
+      "answer_points": [
+        "Nationalisation: state takes over",
+        "Indigenisation: ownership reserved for citizens",
+        "Commercialisation: state firm run for profit",
+        "Privatisation: state firm transferred to private owners"
+      ]
+    },
+    {
+      "no": 55,
+      "id": "com-2013-th-9b",
+      "year": 2013,
+      "number": 9,
+      "part": "b",
+      "question": "State four reasons government participates in business.",
+      "answer_points": [
+        "Employment",
+        "essential utilities",
+        "affordable prices",
+        "avoiding duplication",
+        "security",
+        "large capital"
+      ]
+    },
+    {
+      "no": 56,
+      "id": "com-2013-th-10a",
+      "year": 2013,
+      "number": 10,
+      "part": "a",
+      "question": "Leonard: sales 850,000; return inwards 25,000. Calculate turnover.",
+      "answer_points": [
+        "Le825,000"
+      ]
+    },
+    {
+      "no": 57,
+      "id": "com-2013-th-10b",
+      "year": 2013,
+      "number": 10,
+      "part": "b",
+      "question": "Purchases 400,000; returns outwards 15,000; no stock figures. Find cost of goods sold.",
+      "answer_points": [
+        "Le385,000 (assuming no opening or closing stock)"
+      ]
+    },
+    {
+      "no": 58,
+      "id": "com-2013-th-10c",
+      "year": 2013,
+      "number": 10,
+      "part": "c",
+      "question": "Find gross profit.",
+      "answer_points": [
+        "Le440,000"
+      ]
+    },
+    {
+      "no": 59,
+      "id": "com-2013-th-10d",
+      "year": 2013,
+      "number": 10,
+      "part": "d",
+      "question": "Rent 25,000; insurance 45,000; wages 112,000; transport 6,000. Find net profit.",
+      "answer_points": [
+        "Le252,000"
+      ]
+    },
+    {
+      "no": 60,
+      "id": "com-2020-th-1a",
+      "year": 2020,
+      "number": 1,
+      "part": "a",
+      "question": "List four advertising media a sole proprietor could use and state four factors in choosing one.",
+      "answer_points": [
+        "Press",
+        "television",
+        "radio",
+        "billboards",
+        "Coverage",
+        "cost",
+        "target audience",
+        "nature of goods"
+      ]
+    },
+    {
+      "no": 61,
+      "id": "com-2020-th-1b",
+      "year": 2020,
+      "number": 1,
+      "part": "b",
+      "question": "State four advantages of advertising to her business.",
+      "answer_points": [
+        "Awareness",
+        "information",
+        "more sales and profit",
+        "lower unit cost",
+        "better quality"
+      ]
+    },
+    {
+      "no": 62,
+      "id": "com-2020-th-2a",
+      "year": 2020,
+      "number": 2,
+      "part": "a",
+      "question": "State four functions of a cartel.",
+      "answer_points": [
+        "Regulating price",
+        "production quotas",
+        "restricting output",
+        "market sharing"
+      ]
+    },
+    {
+      "no": 63,
+      "id": "com-2020-th-2b",
+      "year": 2020,
+      "number": 2,
+      "part": "b",
+      "question": "Explain three advantages and three disadvantages of public enterprises.",
+      "answer_points": [
+        "Infrastructure",
+        "large capital",
+        "continuity",
+        "employment",
+        "Government interference",
+        "inefficiency",
+        "monopoly",
+        "corruption"
+      ]
+    },
+    {
+      "no": 64,
+      "id": "com-2020-th-3a",
+      "year": 2020,
+      "number": 3,
+      "part": "a",
+      "question": "List six credit instruments.",
+      "answer_points": [
+        "Promissory note",
+        "bill of exchange",
+        "cheque",
+        "letter of credit",
+        "bond",
+        "bank draft"
+      ]
+    },
+    {
+      "no": 65,
+      "id": "com-2020-th-3b",
+      "year": 2020,
+      "number": 3,
+      "part": "b",
+      "question": "State four advantages and three disadvantages of hire purchase to Mr. Sylva.",
+      "answer_points": [
+        "Acquire expensive goods",
+        "access to credit",
+        "more turnover",
+        "Higher total price",
+        "high interest",
+        "possible court action"
+      ]
+    },
+    {
+      "no": 66,
+      "id": "com-2020-th-4a",
+      "year": 2020,
+      "number": 4,
+      "part": "a",
+      "question": "Explain four factors in setting up a retail business.",
+      "answer_points": [
+        "Capital",
+        "location",
+        "nearness to customers",
+        "transport",
+        "supply source",
+        "competition"
+      ]
+    },
+    {
+      "no": 67,
+      "id": "com-2020-th-4b",
+      "year": 2020,
+      "number": 4,
+      "part": "b",
+      "question": "How does government use business name registration, patent, trade mark and copyright to regulate business?",
+      "answer_points": [
+        "Registration: businesses must register",
+        "Patent: exclusive right to an invention",
+        "Trade mark: protects a distinctive mark",
+        "Copyright: protects creative works"
+      ]
+    },
+    {
+      "no": 68,
+      "id": "com-2020-th-5a",
+      "year": 2020,
+      "number": 5,
+      "part": "a",
+      "question": "State four functions of a stock exchange.",
+      "answer_points": [
+        "Rules for trading",
+        "advice",
+        "fixing prices by demand and supply",
+        "transfer of shares",
+        "raising funds"
+      ]
+    },
+    {
+      "no": 69,
+      "id": "com-2020-th-5b",
+      "year": 2020,
+      "number": 5,
+      "part": "b",
+      "question": "Explain debentures, bonds, shares and stock.",
+      "answer_points": [
+        "Debenture: document of a company loan",
+        "Bond: government or company promise to repay with interest",
+        "Share: unit of company ownership",
+        "Stock: bundle of fully paid shares"
+      ]
+    },
+    {
+      "no": 70,
+      "id": "com-2020-th-6a",
+      "year": 2020,
+      "number": 6,
+      "part": "a",
+      "question": "State five functions of an Export Promotion Council.",
+      "answer_points": [
+        "Simplify procedures",
+        "finance and incentives",
+        "training",
+        "documents",
+        "trade information",
+        "publicity"
+      ]
+    },
+    {
+      "no": 71,
+      "id": "com-2020-th-6b",
+      "year": 2020,
+      "number": 6,
+      "part": "b",
+      "question": "Outline five roles of the Customs and Excise Authority.",
+      "answer_points": [
+        "Revenue",
+        "enforcing trade rules",
+        "preventing smuggling",
+        "supervising bonded warehouses",
+        "quarantine",
+        "trade statistics"
+      ]
+    },
+    {
+      "no": 72,
+      "id": "com-2020-th-7a",
+      "year": 2020,
+      "number": 7,
+      "part": "a",
+      "question": "State five reasons a sales representative may miss his target.",
+      "answer_points": [
+        "Poor networking",
+        "weak advertising",
+        "poor product quality",
+        "poor follow-up",
+        "long sales cycle"
+      ]
+    },
+    {
+      "no": 73,
+      "id": "com-2020-th-7b",
+      "year": 2020,
+      "number": 7,
+      "part": "b",
+      "question": "Explain five promotional tools he could use.",
+      "answer_points": [
+        "Advertising",
+        "personal selling",
+        "sales promotion",
+        "public relations",
+        "internet and telephone"
+      ]
+    },
+    {
+      "no": 74,
+      "id": "com-2020-th-8a",
+      "year": 2020,
+      "number": 8,
+      "part": "a",
+      "question": "Raisa's store: opening stock 20,000; purchases 150,000; carriage inwards 4,000; closing stock 35,000. Find cost of goods sold.",
+      "answer_points": [
+        "Le139,000"
+      ]
+    },
+    {
+      "no": 75,
+      "id": "com-2020-th-8b",
+      "year": 2020,
+      "number": 8,
+      "part": "b",
+      "question": "Sales 230,000. Find gross profit.",
+      "answer_points": [
+        "Le91,000"
+      ]
+    },
+    {
+      "no": 76,
+      "id": "com-2020-th-8c",
+      "year": 2020,
+      "number": 8,
+      "part": "c",
+      "question": "Rent received 80,000; salaries 29,000. Find net profit.",
+      "answer_points": [
+        "Le142,000"
+      ]
+    },
+    {
+      "no": 77,
+      "id": "com-2020-th-8d",
+      "year": 2020,
+      "number": 8,
+      "part": "d",
+      "question": "Find the gross profit percentage.",
+      "answer_points": [
+        "39.57% (91,000 / 230,000 x 100). The book wrongly uses 142,000."
+      ]
+    },
+    {
+      "no": 78,
+      "id": "com-2021-th-1a",
+      "year": 2021,
+      "number": 1,
+      "part": "a",
+      "question": "Differentiate between a merger and an acquisition.",
+      "answer_points": [
+        "Merger: companies join to form a new one",
+        "Acquisition: one company buys another"
+      ]
+    },
+    {
+      "no": 79,
+      "id": "com-2021-th-1b",
+      "year": 2021,
+      "number": 1,
+      "part": "b",
+      "question": "Explain five ways commerce is important to a nation.",
+      "answer_points": [
+        "Communication",
+        "exchange of goods",
+        "creating wealth",
+        "insurance",
+        "advertising",
+        "warehousing",
+        "employment",
+        "finance"
+      ]
+    },
+    {
+      "no": 80,
+      "id": "com-2021-th-2",
+      "year": 2021,
+      "number": 2,
+      "part": "",
+      "question": "Differentiate: interest and profit; share and debenture; ordinary and preference share; cumulative and participating preference share; cum div and ex div.",
+      "answer_points": [
+        "Interest rewards capital, profit rewards enterprise",
+        "Share is ownership, debenture is debt",
+        "Ordinary is paid last and votes, preference is paid first",
+        "Cumulative carries unpaid dividend forward, participating gets extra dividend",
+        "Cum div includes the coming dividend, ex div excludes it"
+      ]
+    },
+    {
+      "no": 81,
+      "id": "com-2021-th-3a",
+      "year": 2021,
+      "number": 3,
+      "part": "a",
+      "question": "State four functions of money.",
+      "answer_points": [
+        "Medium of exchange",
+        "standard of deferred payment",
+        "unit of account",
+        "measure and store of value"
+      ]
+    },
+    {
+      "no": 82,
+      "id": "com-2021-th-3b",
+      "year": 2021,
+      "number": 3,
+      "part": "b",
+      "question": "Explain how operators function on the stock exchange.",
+      "answer_points": [
+        "Bull: buys to resell higher",
+        "Jobber: deals for own profit",
+        "Broker: links buyers and sellers for commission",
+        "Stag: buys new issues to sell at a profit"
+      ]
+    },
+    {
+      "no": 83,
+      "id": "com-2021-th-4a",
+      "year": 2021,
+      "number": 4,
+      "part": "a",
+      "question": "List five ways of payment in home trade.",
+      "answer_points": [
+        "Cash",
+        "cheques",
+        "bills of exchange",
+        "bank transfer",
+        "cards",
+        "POS",
+        "money order",
+        "postal order",
+        "bank draft"
+      ]
+    },
+    {
+      "no": 84,
+      "id": "com-2021-th-4b",
+      "year": 2021,
+      "number": 4,
+      "part": "b",
+      "question": "Explain five ways a computer is useful to a motor vehicle seller.",
+      "answer_points": [
+        "Communication",
+        "letters",
+        "accounting",
+        "finding cars online",
+        "customer records",
+        "vehicle diagnostics",
+        "stock control",
+        "receipts"
+      ]
+    },
+    {
+      "no": 85,
+      "id": "com-2021-th-5a",
+      "year": 2021,
+      "number": 5,
+      "part": "a",
+      "question": "What is entrepot trade?",
+      "answer_points": [
+        "Importing goods in order to re-export them"
+      ]
+    },
+    {
+      "no": 86,
+      "id": "com-2021-th-5b",
+      "year": 2021,
+      "number": 5,
+      "part": "b",
+      "question": "Differentiate a bill of lading from a consignment note, and explain a bill of sight.",
+      "answer_points": [
+        "Bill of lading: sea carriage",
+        "Consignment note: domestic carriage by carrier",
+        "Bill of sight: lets customs inspect goods when full details have not arrived"
+      ]
+    },
+    {
+      "no": 87,
+      "id": "com-2021-th-5c",
+      "year": 2021,
+      "number": 5,
+      "part": "c",
+      "question": "State five criticisms of advertising.",
+      "answer_points": [
+        "Raises prices",
+        "can mislead",
+        "induces needless buying",
+        "drives out small firms",
+        "promotes harmful products",
+        "can encourage monopoly"
+      ]
+    },
+    {
+      "no": 88,
+      "id": "com-2021-th-6i",
+      "year": 2021,
+      "number": 6,
+      "part": "i",
+      "question": "A manager assigns duties to an assistant while on leave. Identify and explain the principle.",
+      "answer_points": [
+        "Delegation: a superior assigns some duties to a subordinate"
+      ]
+    },
+    {
+      "no": 89,
+      "id": "com-2021-th-6ii",
+      "year": 2021,
+      "number": 6,
+      "part": "ii",
+      "question": "State four duties of a human resources manager.",
+      "answer_points": [
+        "Recruitment",
+        "appraisal",
+        "liaising with unions",
+        "training",
+        "disengagement"
+      ]
+    },
+    {
+      "no": 90,
+      "id": "com-2021-th-6iii",
+      "year": 2021,
+      "number": 6,
+      "part": "iii",
+      "question": "Explain planning, organising, controlling and directing.",
+      "answer_points": [
+        "Planning: setting objectives and strategies",
+        "Organising: arranging and assigning tasks",
+        "Controlling: monitoring and correcting",
+        "Directing: guiding subordinates"
+      ]
+    },
+    {
+      "no": 91,
+      "id": "com-2021-th-7a",
+      "year": 2021,
+      "number": 7,
+      "part": "a",
+      "question": "What is an economic grouping?",
+      "answer_points": [
+        "Countries with common economic interests joining to achieve goals"
+      ]
+    },
+    {
+      "no": 92,
+      "id": "com-2021-th-7b",
+      "year": 2021,
+      "number": 7,
+      "part": "b",
+      "question": "State three objectives each of the Lake Chad Basin Commission, ECOWAS and the Niger Basin Commission.",
+      "answer_points": [
+        "Lake Chad: regulate, survey and develop water resources",
+        "ECOWAS: cooperation",
+        "higher living standards",
+        "free movement",
+        "Niger: develop river resources",
+        "share information",
+        "control floods"
+      ]
+    },
+    {
+      "no": 93,
+      "id": "com-2021-th-8",
+      "year": 2021,
+      "number": 8,
+      "part": "",
+      "question": "Explain authorised capital and liquid capital.",
+      "answer_points": [
+        "Authorised: maximum a company may raise, stated in the Memorandum",
+        "Liquid: assets easily turned into cash"
+      ]
+    },
+    {
+      "no": 94,
+      "id": "com-2021-th-9",
+      "year": 2021,
+      "number": 9,
+      "part": "",
+      "question": "Garbi partnership: equipment 150,000; motor van 300,000; fittings 40,000; creditors 120,000; overdraft 45,000; stock 25,000; debtors 150,000; cash at bank 25,000. Find fixed assets, current liabilities, current assets and working capital.",
+      "answer_points": [
+        "Fixed assets D490,000",
+        "Current liabilities D165,000",
+        "Current assets D200,000",
+        "Working capital D35,000"
+      ]
+    },
+    {
+      "no": 95,
+      "id": "com-2022-th-1a",
+      "year": 2022,
+      "number": 1,
+      "part": "a",
+      "question": "A carpentry workshop has three employees, each doing one task. Identify the production process.",
+      "answer_points": [
+        "Division of labour"
+      ]
+    },
+    {
+      "no": 96,
+      "id": "com-2022-th-1b",
+      "year": 2022,
+      "number": 1,
+      "part": "b",
+      "question": "State five advantages and four disadvantages of division of labour.",
+      "answer_points": [
+        "Greater skill",
+        "more output",
+        "time saved",
+        "large-scale production",
+        "better use of people",
+        "Monotony",
+        "low mobility of labour",
+        "interdependence",
+        "machines replace workers"
+      ]
+    },
+    {
+      "no": 97,
+      "id": "com-2022-th-2a",
+      "year": 2022,
+      "number": 2,
+      "part": "a",
+      "question": "A textile company merges with a cotton processing company. Identify and explain the type of merger.",
+      "answer_points": [
+        "Vertical merger: firms at different stages of production combine"
+      ]
+    },
+    {
+      "no": 98,
+      "id": "com-2022-th-2b",
+      "year": 2022,
+      "number": 2,
+      "part": "b",
+      "question": "State four reasons for the merger.",
+      "answer_points": [
+        "Guaranteed supplies",
+        "more resources",
+        "lower unit costs",
+        "better management"
+      ]
+    },
+    {
+      "no": 99,
+      "id": "com-2022-th-2c",
+      "year": 2022,
+      "number": 2,
+      "part": "c",
+      "question": "List and explain three sources of finance for the new company.",
+      "answer_points": [
+        "Bank loans and overdrafts",
+        "shares",
+        "trade credit"
+      ]
+    },
+    {
+      "no": 100,
+      "id": "com-2022-th-3a",
+      "year": 2022,
+      "number": 3,
+      "part": "a",
+      "question": "Differentiate between a trade association and a chamber of commerce.",
+      "answer_points": [
+        "Trade association: members in the same line of business",
+        "Chamber: open to all businesses"
+      ]
+    },
+    {
+      "no": 101,
+      "id": "com-2022-th-3b",
+      "year": 2022,
+      "number": 3,
+      "part": "b",
+      "question": "State four functions of a chamber of commerce.",
+      "answer_points": [
+        "Trade fairs",
+        "promoting trade",
+        "information to members",
+        "settling disputes",
+        "educating members"
+      ]
+    },
+    {
+      "no": 102,
+      "id": "com-2022-th-3c",
+      "year": 2022,
+      "number": 3,
+      "part": "c",
+      "question": "State four functions of an employers' association.",
+      "answer_points": [
+        "Coordinating members",
+        "protecting business rights",
+        "networking",
+        "sharing information"
+      ]
+    },
+    {
+      "no": 103,
+      "id": "com-2022-th-4a",
+      "year": 2022,
+      "number": 4,
+      "part": "a",
+      "question": "Name eight computer devices shown in the diagram.",
+      "answer_points": [
+        "Speaker",
+        "microphone",
+        "webcam",
+        "flash drive",
+        "monitor",
+        "printer",
+        "keyboard",
+        "light pen",
+        "joystick"
+      ]
+    },
+    {
+      "no": 104,
+      "id": "com-2022-th-4b",
+      "year": 2022,
+      "number": 4,
+      "part": "b",
+      "question": "State one use of six input devices.",
+      "answer_points": [
+        "Microphone: sound",
+        "webcam: images",
+        "keyboard: text",
+        "light pen: drawing",
+        "joystick: cursor control",
+        "flash drive: file transfer"
+      ]
+    },
+    {
+      "no": 105,
+      "id": "com-2022-th-5a",
+      "year": 2022,
+      "number": 5,
+      "part": "a",
+      "question": "List four sources of credit available to a sole trader.",
+      "answer_points": [
+        "Hire purchase",
+        "bank loans",
+        "personal savings",
+        "government loans",
+        "trade credit"
+      ]
+    },
+    {
+      "no": 106,
+      "id": "com-2022-th-5b",
+      "year": 2022,
+      "number": 5,
+      "part": "b",
+      "question": "Explain acceptance credit, luncheon voucher and bill of exchange.",
+      "answer_points": [
+        "Acceptance credit: letter of credit paid by time draft",
+        "Luncheon voucher: employer's voucher for food",
+        "Bill of exchange: unconditional written order to pay a sum of money"
+      ]
+    },
+    {
+      "no": 107,
+      "id": "com-2022-th-5c",
+      "year": 2022,
+      "number": 5,
+      "part": "c",
+      "question": "State two advantages and three disadvantages of hire purchase to the seller.",
+      "answer_points": [
+        "More sales",
+        "more profit",
+        "Capital tied down",
+        "bad debts",
+        "cost of recovering debts"
+      ]
+    },
+    {
+      "no": 108,
+      "id": "com-2022-th-6a",
+      "year": 2022,
+      "number": 6,
+      "part": "a",
+      "question": "Explain three means of payment in international trade and two in home trade.",
+      "answer_points": [
+        "International: mail transfer",
+        "travellers' cheque",
+        "documentary credit",
+        "Home: bank draft",
+        "cheque",
+        "credit card"
+      ]
+    },
+    {
+      "no": 109,
+      "id": "com-2022-th-6b",
+      "year": 2022,
+      "number": 6,
+      "part": "b",
+      "question": "Explain five reasons countries engage in international trade.",
+      "answer_points": [
+        "Differences in technology",
+        "differences in skills",
+        "wider markets",
+        "uneven natural resources",
+        "different climates"
+      ]
+    },
+    {
+      "no": 110,
+      "id": "com-2022-th-7a",
+      "year": 2022,
+      "number": 7,
+      "part": "a",
+      "question": "State four benefits of advertising on television.",
+      "answer_points": [
+        "Large audience",
+        "sight and sound",
+        "prestige",
+        "shows product colour and use"
+      ]
+    },
+    {
+      "no": 111,
+      "id": "com-2022-th-7b",
+      "year": 2022,
+      "number": 7,
+      "part": "b",
+      "question": "Explain four other promotional means for a shoe company.",
+      "answer_points": [
+        "Radio",
+        "window display",
+        "trade fairs",
+        "catalogues",
+        "press",
+        "handbills"
+      ]
+    },
+    {
+      "no": 112,
+      "id": "com-2022-th-8a",
+      "year": 2022,
+      "number": 8,
+      "part": "a",
+      "question": "Ade Company: 80,000 shares of N20 each, 30,000 issued and paid. Calculate issued capital.",
+      "answer_points": [
+        "N600,000"
+      ]
+    },
+    {
+      "no": 113,
+      "id": "com-2022-th-8b",
+      "year": 2022,
+      "number": 8,
+      "part": "b",
+      "question": "Calculate unissued capital.",
+      "answer_points": [
+        "N1,000,000"
+      ]
+    },
+    {
+      "no": 114,
+      "id": "com-2022-th-8c",
+      "year": 2022,
+      "number": 8,
+      "part": "c",
+      "question": "Motor van 90,000; buildings 65,000; stock 60,000; debtors 15,000; cash 5,000. Calculate total assets.",
+      "answer_points": [
+        "N235,000"
+      ]
+    },
+    {
+      "no": 115,
+      "id": "com-2022-th-8d",
+      "year": 2022,
+      "number": 8,
+      "part": "d",
+      "question": "Current assets: stock 60,000, debtors 15,000, cash 5,000; creditors 35,000. Calculate working capital.",
+      "answer_points": [
+        "N45,000"
+      ]
+    },
+    {
+      "no": 116,
+      "id": "com-2023-th-1a",
+      "year": 2023,
+      "number": 1,
+      "part": "a",
+      "question": "Explain five factors that delayed the growth of commerce in West Africa.",
+      "answer_points": [
+        "Limited access to finance",
+        "Dominance of the informal economy",
+        "Weak institutional frameworks",
+        "Slavery",
+        "Lack of infrastructure",
+        "Disease",
+        "Political instability"
+      ]
+    },
+    {
+      "no": 117,
+      "id": "com-2023-th-1b",
+      "year": 2023,
+      "number": 1,
+      "part": "b",
+      "question": "Classify these workers: oil driller, potter, policeman, brewer, stock broker, mason, farmer.",
+      "answer_points": [
+        "Oil driller: industrial",
+        "Potter: artisan",
+        "Policeman: civil servant/service",
+        "Brewer: industrial",
+        "Stock broker: commercial",
+        "Mason: construction",
+        "Farmer: agricultural"
+      ]
+    },
+    {
+      "no": 118,
+      "id": "com-2023-th-2a",
+      "year": 2023,
+      "number": 2,
+      "part": "a",
+      "question": "Victor and Samba have been partners for two years. Samba wants to dissolve the partnership to become a sole trader. State five problems he could face as a sole trader.",
+      "answer_points": [
+        "Inadequate capital",
+        "Bearing all risks alone",
+        "Unlimited liability",
+        "Limited expansion",
+        "Lack of specialisation"
+      ]
+    },
+    {
+      "no": 119,
+      "id": "com-2023-th-2b",
+      "year": 2023,
+      "number": 2,
+      "part": "b",
+      "question": "State five benefits Samba could enjoy if he remained in the partnership.",
+      "answer_points": [
+        "Sufficient capital",
+        "Increase in production",
+        "Joint decision-making",
+        "Better management",
+        "Sharing of risks and liabilities",
+        "Better chance of continuity",
+        "Greater possibility of expansion"
+      ]
+    },
+    {
+      "no": 120,
+      "id": "com-2023-th-3a",
+      "year": 2023,
+      "number": 3,
+      "part": "a",
+      "question": "State four functions of warehousing.",
+      "answer_points": [
+        "Storage of goods",
+        "Protection of goods",
+        "Facilitation of continuity",
+        "Transportation",
+        "Grading and branding",
+        "Reduction of risk of loss",
+        "Sales promotion"
+      ]
+    },
+    {
+      "no": 121,
+      "id": "com-2023-th-3b",
+      "year": 2023,
+      "number": 3,
+      "part": "b",
+      "question": "State two features each of a chain store, a mobile shop and a mail order business.",
+      "answer_points": [
+        "Chain store: identical store design; many outlets; uniform prices; located in cities and towns",
+        "Mobile shop: moves from place to place in vans; focuses on specific products",
+        "Mail order: shopping by post; cash with order or cash on delivery; uses catalogues; removes middlemen"
+      ]
+    },
+    {
+      "no": 122,
+      "id": "com-2023-th-4a",
+      "year": 2023,
+      "number": 4,
+      "part": "a",
+      "question": "As a stock exchange employee, explain to investors five securities they could trade in.",
+      "answer_points": [
+        "Stocks/shares",
+        "Bonds",
+        "Mutual funds",
+        "Exchange-traded funds",
+        "Options",
+        "Futures",
+        "Real estate investment trusts"
+      ]
+    },
+    {
+      "no": 123,
+      "id": "com-2023-th-4b",
+      "year": 2023,
+      "number": 4,
+      "part": "b",
+      "question": "State five duties of an agent to his principal.",
+      "answer_points": [
+        "Loyalty",
+        "Obedience",
+        "Care and skill",
+        "Disclosure of information",
+        "Accounting",
+        "Confidentiality",
+        "Good faith"
+      ]
+    },
+    {
+      "no": 124,
+      "id": "com-2023-th-5a",
+      "year": 2023,
+      "number": 5,
+      "part": "a",
+      "question": "Differentiate between indent and quotation.",
+      "answer_points": [
+        "Indent: order sent through an agent asking to buy goods from abroad",
+        "Quotation: seller's offer stating price and terms of goods or services"
+      ]
+    },
+    {
+      "no": 125,
+      "id": "com-2023-th-5b",
+      "year": 2023,
+      "number": 5,
+      "part": "b",
+      "question": "State four functions each of (i) an export promotion council and (ii) the customs and excise authority.",
+      "answer_points": [
+        "Council: market research; advising exporters; help with documents; trade fairs; representing exporters",
+        "Customs: examining and clearing goods; collecting duties; enforcing trade laws; border security; collecting trade statistics"
+      ]
+    },
+    {
+      "no": 126,
+      "id": "com-2023-th-6a",
+      "year": 2023,
+      "number": 6,
+      "part": "a",
+      "question": "What is tourism?",
+      "answer_points": [
+        "Travelling to places of interest for pleasure, or the business of providing services to tourists"
+      ]
+    },
+    {
+      "no": 127,
+      "id": "com-2023-th-6b",
+      "year": 2023,
+      "number": 6,
+      "part": "b",
+      "question": "State one negative effect of tourism on the economy, society and environment.",
+      "answer_points": [
+        "Economy: seasonal income and jobs; higher cost of living",
+        "Society: loss of traditional values; spread of disease",
+        "Environment: pollution; destruction of habitats"
+      ]
+    },
+    {
+      "no": 128,
+      "id": "com-2023-th-6c",
+      "year": 2023,
+      "number": 6,
+      "part": "c",
+      "question": "State two positive effects of tourism on the economy, society and environment.",
+      "answer_points": [
+        "Economy: jobs and income; foreign exchange",
+        "Society: cultural exchange; preservation of heritage",
+        "Environment: conservation; environmental awareness"
+      ]
+    },
+    {
+      "no": 129,
+      "id": "com-2023-th-7a",
+      "year": 2023,
+      "number": 7,
+      "part": "a",
+      "question": "State two differences between marketing and selling.",
+      "answer_points": [
+        "Marketing is customer-oriented; selling is money-oriented",
+        "Marketing aims at customer satisfaction; selling aims at maximising sales",
+        "Marketing is long-term; selling is short-term"
+      ]
+    },
+    {
+      "no": 130,
+      "id": "com-2023-th-7b",
+      "year": 2023,
+      "number": 7,
+      "part": "b",
+      "question": "List four main elements of the marketing mix.",
+      "answer_points": [
+        "Product",
+        "Price",
+        "Place",
+        "Promotion"
+      ]
+    },
+    {
+      "no": 131,
+      "id": "com-2023-th-7c",
+      "year": 2023,
+      "number": 7,
+      "part": "c",
+      "question": "Country Z has decided to leave ECOWAS. As adviser, explain four benefits of remaining.",
+      "answer_points": [
+        "Trade facilitation",
+        "Access to a larger market",
+        "Economic cooperation",
+        "Harmonised policies",
+        "Regional development",
+        "Peace and security",
+        "Political cooperation"
+      ]
+    },
+    {
+      "no": 132,
+      "id": "com-2023-th-8i",
+      "year": 2023,
+      "number": 8,
+      "part": "i",
+      "question": "Lompat Ventures (2022): opening stock 37,500; closing stock 15,000; goods bought 30,000; sales 70,000; wages 2,500; rent 3,500; transport 2,600. Calculate net profit.",
+      "answer_points": [
+        "Cost of goods sold = 37,500 + 30,000 - 15,000 = 52,500",
+        "Gross profit = 70,000 - 52,500 = 17,500",
+        "Net profit = 17,500 - 8,600 = 8,900"
+      ]
+    },
+    {
+      "no": 133,
+      "id": "com-2023-th-8ii",
+      "year": 2023,
+      "number": 8,
+      "part": "ii",
+      "question": "Lompat Ventures: closing stock 15,000; debtors 100,000; cash at bank 25,000; creditors 50,000; bank overdraft 60,000. Calculate working capital.",
+      "answer_points": [
+        "Current assets = 140,000",
+        "Current liabilities = 110,000",
+        "Working capital = 30,000"
+      ]
+    },
+    {
+      "no": 134,
+      "id": "com-2023-th-8iii",
+      "year": 2023,
+      "number": 8,
+      "part": "iii",
+      "question": "Lompat Ventures: opening stock 37,500; closing stock 15,000; cost of goods sold 52,500. Calculate the rate of stock turnover.",
+      "answer_points": [
+        "Average stock = 26,250",
+        "Rate of turnover = 2 times"
+      ]
+    }
+  ]
+}

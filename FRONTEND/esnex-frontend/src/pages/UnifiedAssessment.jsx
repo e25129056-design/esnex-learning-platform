@@ -24,6 +24,8 @@ import useExamLockdown from "../hooks/useExamLockdown";
 import ExamSecurityOverlay from "../components/ExamSecurityOverlay";
 import AssessmentAccessModal from "../components/AssessmentAccessModal";
 import QuestionImages from "../components/QuestionImages";
+import QuestionDetails from "../components/QuestionDetails";
+import FormattedExamText from "../components/FormattedExamText";
 import {
   getAssessmentPrice,
   isFreeAssessment,
@@ -1469,9 +1471,11 @@ export default function UnifiedAssessment() {
           ) : (
             <div className="space-y-6 pb-8">
               {assessment.map((question, index) => {
+                const prevQuestion = assessment[index - 1];
                 const showPassage =
                   question.passage &&
-                  question.passage !== assessment[index - 1]?.passage;
+                  (question.passage !== prevQuestion?.passage ||
+                    (question.passageTitle || "") !== (prevQuestion?.passageTitle || ""));
 
                 return (
                   <article
@@ -1484,11 +1488,11 @@ export default function UnifiedAssessment() {
                         <div className="mb-3 flex items-center gap-2">
                           <BookOpen className="h-4 w-4 text-[#08B7B0]" />
                           <h3 className="text-xs font-bold uppercase tracking-wider text-[#082B59] dark:text-[#08B7B0]">
-                            Reading Passage
+                            {question.passageTitle || "Reading Passage"}
                           </h3>
                         </div>
                         <div className="whitespace-pre-wrap font-serif text-base leading-relaxed text-slate-700 dark:text-slate-300">
-                          {question.passage}
+                          <FormattedExamText text={question.passage} />
                         </div>
                       </div>
                     )}
@@ -1618,15 +1622,20 @@ function QuestionContent({ question, index, total, answer, onAnswerChange }) {
             </div>
           )}
         <h2 className="text-lg sm:text-xl font-bold text-[#082B59] dark:text-white leading-snug whitespace-pre-line">
-          {question?.text ||
-            question?.question ||
-            question?.prompt ||
-            "No question text available"}
+          <FormattedExamText
+            text={
+              question?.text ||
+              question?.question ||
+              question?.prompt ||
+              "No question text available"
+            }
+          />
         </h2>
         <QuestionImages
           image={question?.image}
           questionNumber={question?.number || index + 1}
         />
+        <QuestionDetails question={question} />
         {question?.apparatus && (
           <div className="p-4 rounded-xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800 space-y-1">
             <div className="text-xs font-extrabold uppercase tracking-wider text-amber-800 dark:text-amber-300">
@@ -1690,7 +1699,7 @@ function QuestionContent({ question, index, total, answer, onAnswerChange }) {
                       : "text-slate-700 dark:text-slate-300"
                   }`}
                 >
-                  {opt}
+                  <FormattedExamText text={opt} />
                 </div>
                 {isSelected && (
                   <CheckCircle className="w-5 h-5 text-[#08B7B0] shrink-0" />

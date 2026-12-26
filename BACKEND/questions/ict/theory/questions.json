@@ -1,0 +1,719 @@
+{
+  "subject": "ICT (Elective)",
+  "type": "theory",
+  "total_questions": 14,
+  "exam": "WASSCE, The Gambia",
+  "grading": "Marked by a teacher. answer lists acceptable points; a candidate needs only as many as the question asks for, in any wording.",
+  "questions": [
+    {
+      "number": 1,
+      "parts": [
+        {
+          "label": "A",
+          "text": "Describe transaction processing system.",
+          "marks": 3,
+          "answer": [
+            "A transaction processing system (TPS) is an information system that collects, processes, stores and retrieves the data of an organisation's routine daily transactions."
+          ]
+        },
+        {
+          "label": "B",
+          "text": "State three features of a transaction processing system.",
+          "marks": 6,
+          "answer": [
+            "Fast response time",
+            "Reliability with little downtime",
+            "Consistency: every transaction is processed the same way",
+            "Controlled access by authorised users only",
+            "Data integrity: a transaction completes fully or not at all"
+          ]
+        },
+        {
+          "label": "C",
+          "text": "Give two example of a transaction processing system.",
+          "marks": 1,
+          "answer": [
+            "Point-of-sale system",
+            "ATM system",
+            "Payroll system",
+            "Airline reservation system"
+          ]
+        }
+      ],
+      "year": 2024,
+      "series": "SC",
+      "type": "theory",
+      "instruction": "Answer three questions only. All questions carry equal marks.",
+      "id": "ict-theory-01",
+      "original_number": 1,
+      "paper": "WASSCE 2024 School Candidates (SC)",
+      "exam": "WASSCE, The Gambia"
+    },
+    {
+      "number": 2,
+      "parts": [
+        {
+          "label": "A",
+          "text": "List Two:",
+          "parts": [
+            {
+              "label": "i",
+              "text": "Tools for telecommuting:",
+              "marks": 2,
+              "answer": [
+                "Computer or laptop",
+                "Smartphone",
+                "Internet connection",
+                "Video conferencing software",
+                "Email",
+                "VPN"
+              ]
+            },
+            {
+              "label": "ii",
+              "text": "Application that enable teacher to integrate in teaching and learning.",
+              "marks": 2,
+              "answer": [
+                "Google Classroom",
+                "Moodle",
+                "Zoom",
+                "Microsoft Teams",
+                "PowerPoint",
+                "Kahoot"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "B",
+          "text": "State three advantage of bleeding traditional classroom learning with educational technologies.",
+          "marks": 6,
+          "answer": [
+            "Learners can study at their own pace",
+            "Access to learning anytime and anywhere",
+            "Wider range of learning resources",
+            "More interaction and engagement",
+            "Quick feedback on performance"
+          ]
+        }
+      ],
+      "year": 2024,
+      "series": "SC",
+      "type": "theory",
+      "instruction": "Answer three questions only. All questions carry equal marks.",
+      "id": "ict-theory-02",
+      "original_number": 2,
+      "paper": "WASSCE 2024 School Candidates (SC)",
+      "exam": "WASSCE, The Gambia"
+    },
+    {
+      "number": 3,
+      "parts": [
+        {
+          "label": "A",
+          "text": "What is computer network?",
+          "marks": 2,
+          "answer": [
+            "Two or more computers and devices connected so that they can communicate and share data and resources."
+          ]
+        },
+        {
+          "label": "B",
+          "text": "Describe the following networks:",
+          "parts": [
+            {
+              "label": "i",
+              "text": "Client-server network?",
+              "marks": 4,
+              "answer": [
+                "One or more central servers provide services and resources.",
+                "Client computers request them.",
+                "Security, data and users are managed centrally."
+              ]
+            },
+            {
+              "label": "ii",
+              "text": "Peer-to-peer network:",
+              "marks": 4,
+              "answer": [
+                "All computers have equal status.",
+                "Each acts as both client and server.",
+                "No central server; each user controls sharing. Suited to small networks."
+              ]
+            }
+          ]
+        }
+      ],
+      "year": 2024,
+      "series": "SC",
+      "type": "theory",
+      "instruction": "Answer three questions only. All questions carry equal marks.",
+      "id": "ict-theory-03",
+      "original_number": 3,
+      "paper": "WASSCE 2024 School Candidates (SC)",
+      "exam": "WASSCE, The Gambia"
+    },
+    {
+      "number": 4,
+      "parts": [
+        {
+          "label": "A",
+          "text": "List:",
+          "parts": [
+            {
+              "label": "i",
+              "text": "Four items that desktop publishing software can be used to create;",
+              "marks": 4,
+              "answer": [
+                "Newsletters",
+                "Brochures",
+                "Posters",
+                "Flyers",
+                "Business cards",
+                "Magazines"
+              ]
+            },
+            {
+              "label": "ii",
+              "text": "Three software that can be used for desktop publishing designs.",
+              "marks": 3,
+              "answer": [
+                "Microsoft Publisher",
+                "Adobe InDesign",
+                "QuarkXPress",
+                "Scribus",
+                "CorelDRAW"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "B",
+          "text": "Write the steps used to display vertical or horizontal guidelines on a page in MS publisher.",
+          "marks": 3,
+          "answer": [
+            "Open the publication in MS Publisher.",
+            "Click the View tab.",
+            "In the Show group, tick Guides; or turn on Rulers and drag a guide from the vertical or horizontal ruler onto the page."
+          ]
+        }
+      ],
+      "year": 2024,
+      "series": "SC",
+      "type": "theory",
+      "instruction": "Answer three questions only. All questions carry equal marks.",
+      "id": "ict-theory-04",
+      "original_number": 4,
+      "paper": "WASSCE 2024 School Candidates (SC)",
+      "exam": "WASSCE, The Gambia"
+    },
+    {
+      "number": 5,
+      "parts": [
+        {
+          "label": "A",
+          "text": "Write an HTML tag to:",
+          "parts": [
+            {
+              "label": "i",
+              "text": "Change the background color of a web page to blue;",
+              "marks": 2,
+              "answer": [
+                "<body bgcolor=\"blue\">"
+              ]
+            },
+            {
+              "label": "ii",
+              "text": "Insert the phrase \"we are learning HTML\" in the title bar of a web page.",
+              "marks": 2,
+              "answer": [
+                "<title>we are learning HTML</title>"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "B",
+          "text": "What does the following terminologies refer to in desktop publishing application?",
+          "parts": [
+            {
+              "label": "i",
+              "text": "Frame;",
+              "marks": 2,
+              "answer": [
+                "A box that holds and positions text or pictures on a page."
+              ]
+            },
+            {
+              "label": "ii",
+              "text": "Handles;",
+              "marks": 2,
+              "answer": [
+                "Small points around a selected object, dragged to resize or reshape it."
+              ]
+            },
+            {
+              "label": "iii",
+              "text": "Color fill.",
+              "marks": 2,
+              "answer": [
+                "The colour applied to the inside of a shape, frame or object."
+              ]
+            }
+          ]
+        }
+      ],
+      "year": 2024,
+      "series": "SC",
+      "type": "theory",
+      "instruction": "Answer three questions only. All questions carry equal marks.",
+      "id": "ict-theory-05",
+      "original_number": 5,
+      "paper": "WASSCE 2024 School Candidates (SC)",
+      "exam": "WASSCE, The Gambia"
+    },
+    {
+      "number": 6,
+      "parts": [
+        {
+          "label": "a",
+          "text": "Outline three reason why security is factored in the design of an information system",
+          "marks": 6,
+          "answer": [
+            "Protect data from unauthorised access",
+            "Keep data accurate and unaltered",
+            "Keep the system and data available",
+            "Prevent theft, fraud and malware damage",
+            "Protect privacy and meet legal requirements"
+          ]
+        },
+        {
+          "label": "b",
+          "text": "State one reason for the use of hexadecimal nembers in computer systems.",
+          "marks": 2,
+          "answer": [
+            "It is a short way of writing long binary numbers: one hex digit stands for four bits."
+          ]
+        },
+        {
+          "label": "c",
+          "text": "Evaluate 01010011₂ + 01110110₂ in binary",
+          "marks": 2,
+          "answer": [
+            "11001001₂"
+          ]
+        }
+      ],
+      "year": 2025,
+      "series": "PC1",
+      "type": "theory",
+      "instruction": "Answer three questions only. All questions carry equal marks.",
+      "id": "ict-theory-06",
+      "original_number": 1,
+      "paper": "WASSCE 2025 Private Candidates, First Series (PC1)",
+      "exam": "WASSCE, The Gambia"
+    },
+    {
+      "number": 7,
+      "parts": [
+        {
+          "label": "a",
+          "text": "Explain the term digital technology as used in computing",
+          "marks": 3,
+          "answer": [
+            "Technology that creates, stores, processes and sends information as discrete values, usually binary digits (0 and 1), using electronic devices."
+          ]
+        },
+        {
+          "label": "b",
+          "text": "Name one digital resource used for teaching and learning in the classrom?",
+          "marks": 1,
+          "answer": [
+            "E-book",
+            "Interactive whiteboard",
+            "Educational website",
+            "Educational video",
+            "Projector"
+          ]
+        },
+        {
+          "label": "c",
+          "text": "State three advantages of using multimedia in the classroom",
+          "marks": 6,
+          "answer": [
+            "Makes lessons more interesting",
+            "Improves understanding and memory",
+            "Supports different learning styles",
+            "Shows difficult ideas with animation or video",
+            "Allows self-paced learning"
+          ]
+        }
+      ],
+      "year": 2025,
+      "series": "PC1",
+      "type": "theory",
+      "instruction": "Answer three questions only. All questions carry equal marks.",
+      "id": "ict-theory-07",
+      "original_number": 2,
+      "paper": "WASSCE 2025 Private Candidates, First Series (PC1)",
+      "exam": "WASSCE, The Gambia"
+    },
+    {
+      "number": 8,
+      "parts": [
+        {
+          "label": "a",
+          "text": "Describe the operation of a laser printer",
+          "marks": 3,
+          "answer": [
+            "A drum is given an electric charge; a laser draws the page image on it, changing the charge there.",
+            "Toner sticks to the image on the drum and is transferred to paper.",
+            "Heated fuser rollers melt the toner onto the paper."
+          ]
+        },
+        {
+          "label": "b",
+          "text": "Explain intranet as used in computer networking.",
+          "marks": 3,
+          "answer": [
+            "A private network within an organisation that uses internet technologies and is accessible only to authorised members to share information."
+          ]
+        },
+        {
+          "label": "c",
+          "text": "State two features of a fibre optic cable.",
+          "marks": 4,
+          "answer": [
+            "Carries data as light",
+            "Very high speed and bandwidth",
+            "Immune to electromagnetic interference",
+            "Hard to tap",
+            "Low signal loss over long distances"
+          ]
+        }
+      ],
+      "year": 2025,
+      "series": "PC1",
+      "type": "theory",
+      "instruction": "Answer three questions only. All questions carry equal marks.",
+      "id": "ict-theory-08",
+      "original_number": 3,
+      "paper": "WASSCE 2025 Private Candidates, First Series (PC1)",
+      "exam": "WASSCE, The Gambia"
+    },
+    {
+      "number": 9,
+      "parts": [
+        {
+          "label": "a",
+          "text": "Describe the following functions of the operating system;",
+          "parts": [
+            {
+              "label": "i",
+              "text": "file management",
+              "marks": 3,
+              "answer": [
+                "Creates, names, saves, copies, moves and deletes files; organises them in folders and controls access."
+              ]
+            },
+            {
+              "label": "ii",
+              "text": "device management",
+              "marks": 3,
+              "answer": [
+                "Controls input and output devices through drivers, allocates them to programs and handles their requests."
+              ]
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "text": "Explain what the SUMIF() command will return in a spreadsheet application.",
+          "marks": 2,
+          "answer": [
+            "The total of the values in a range that meet a given condition."
+          ]
+        },
+        {
+          "label": "c",
+          "text": "Explain UNIQUE constraint as used in Structure Query Language constraints.",
+          "marks": 2,
+          "answer": [
+            "A rule that every value in a column (or set of columns) must be different, so no duplicates are stored."
+          ]
+        }
+      ],
+      "year": 2025,
+      "series": "PC1",
+      "type": "theory",
+      "instruction": "Answer three questions only. All questions carry equal marks.",
+      "id": "ict-theory-09",
+      "original_number": 4,
+      "paper": "WASSCE 2025 Private Candidates, First Series (PC1)",
+      "exam": "WASSCE, The Gambia"
+    },
+    {
+      "number": 10,
+      "parts": [
+        {
+          "label": "a",
+          "text": "State the type of file organization suitable for each of the following applications:",
+          "marks": 4,
+          "parts": [
+            {
+              "label": "i",
+              "text": "Payroll;",
+              "answer": [
+                "Sequential file organisation"
+              ]
+            },
+            {
+              "label": "ii",
+              "text": "Personnel;",
+              "answer": [
+                "Indexed sequential file organisation"
+              ]
+            },
+            {
+              "label": "iii",
+              "text": "Inventory;",
+              "answer": [
+                "Indexed sequential file organisation",
+                "Accept: direct (random)"
+              ]
+            },
+            {
+              "label": "iv",
+              "text": "Point-of-scale",
+              "answer": [
+                "Direct (random) file organisation"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "text": "Explain the following number system:",
+          "marks": 6,
+          "parts": [
+            {
+              "label": "i",
+              "text": "decimal;",
+              "answer": [
+                "Base 10 number system using the digits 0 to 9; place values are powers of 10."
+              ]
+            },
+            {
+              "label": "ii",
+              "text": "hexadecimal;",
+              "answer": [
+                "Base 16 number system using 0 to 9 and A to F (10 to 15); place values are powers of 16."
+              ]
+            }
+          ]
+        }
+      ],
+      "year": 2025,
+      "series": "SC",
+      "type": "theory",
+      "instruction": "Answer three questions only. All questions carry equal marks.",
+      "id": "ict-theory-10",
+      "original_number": 1,
+      "paper": "WASSCE 2025 School Candidates (SC)",
+      "exam": "WASSCE, The Gambia"
+    },
+    {
+      "number": 11,
+      "parts": [
+        {
+          "label": "a",
+          "text": "List three activities of digital culture:",
+          "marks": 3,
+          "answer": [
+            "Social networking",
+            "Online communication such as email and chat",
+            "Blogging",
+            "Online shopping",
+            "Sharing photos and videos",
+            "Online gaming"
+          ]
+        },
+        {
+          "label": "b",
+          "text": "What is e-learning?",
+          "marks": 3,
+          "answer": [
+            "Learning delivered through electronic media, especially the internet."
+          ]
+        },
+        {
+          "label": "c",
+          "text": "State two features of Computer Assisted Learning:",
+          "marks": 4,
+          "answer": [
+            "Self-paced learning",
+            "Immediate feedback",
+            "Interactive lessons",
+            "Uses multimedia",
+            "Keeps records of learner progress"
+          ]
+        }
+      ],
+      "year": 2025,
+      "series": "SC",
+      "type": "theory",
+      "instruction": "Answer three questions only. All questions carry equal marks.",
+      "id": "ict-theory-11",
+      "original_number": 2,
+      "paper": "WASSCE 2025 School Candidates (SC)",
+      "exam": "WASSCE, The Gambia"
+    },
+    {
+      "number": 12,
+      "parts": [
+        {
+          "label": "a",
+          "text": "What is computer port?",
+          "marks": 3,
+          "answer": [
+            "A connection point on a computer through which devices are attached so that data can pass between them and the computer."
+          ]
+        },
+        {
+          "label": "b",
+          "text": "List four types of computer ports",
+          "marks": 4,
+          "answer": [
+            "USB",
+            "HDMI",
+            "VGA",
+            "Ethernet",
+            "Serial",
+            "Parallel",
+            "Audio"
+          ]
+        },
+        {
+          "label": "c",
+          "text": "After a friend has sent an information to a colleague through a mobile phone, it took a long time for the information to get to the recipient. List three factors responsible for the delay in the transmission of the information",
+          "marks": 3,
+          "answer": [
+            "Network congestion",
+            "Weak signal or poor coverage",
+            "Low bandwidth",
+            "Large file size",
+            "Long distance or many relay points",
+            "Recipient's phone off or faulty"
+          ]
+        }
+      ],
+      "year": 2025,
+      "series": "SC",
+      "type": "theory",
+      "instruction": "Answer three questions only. All questions carry equal marks.",
+      "id": "ict-theory-12",
+      "original_number": 3,
+      "paper": "WASSCE 2025 School Candidates (SC)",
+      "exam": "WASSCE, The Gambia"
+    },
+    {
+      "number": 13,
+      "parts": [
+        {
+          "label": "a",
+          "text": "What is a;",
+          "parts": [
+            {
+              "label": "i",
+              "text": "Database object;",
+              "marks": 3,
+              "answer": [
+                "A structure in a database used to store, view, enter or report data, such as a table, query, form or report."
+              ]
+            },
+            {
+              "label": "ii",
+              "text": "System compatibility",
+              "marks": 3,
+              "answer": [
+                "The ability of hardware, software or systems to work together without problems."
+              ]
+            }
+          ]
+        },
+        {
+          "label": "b",
+          "text": "List four causes of data loss in computing:",
+          "marks": 4,
+          "answer": [
+            "Accidental deletion",
+            "Virus or malware",
+            "Hardware failure",
+            "Power failure",
+            "Theft",
+            "Software corruption",
+            "Fire or flood"
+          ]
+        }
+      ],
+      "year": 2025,
+      "series": "SC",
+      "type": "theory",
+      "instruction": "Answer three questions only. All questions carry equal marks.",
+      "id": "ict-theory-13",
+      "original_number": 4,
+      "paper": "WASSCE 2025 School Candidates (SC)",
+      "exam": "WASSCE, The Gambia"
+    },
+    {
+      "number": 14,
+      "parts": [
+        {
+          "label": "a",
+          "text": "Explain documentation in program development life cycle.",
+          "marks": 3,
+          "answer": [
+            "Writing down a description of the program: its purpose, design, code and how to use it, to help users and future maintenance."
+          ]
+        },
+        {
+          "label": "b",
+          "text": "List four characteristics of a good computer program.",
+          "marks": 4,
+          "answer": [
+            "Correct",
+            "Reliable",
+            "Efficient",
+            "Easy to maintain",
+            "Readable",
+            "Portable",
+            "User-friendly"
+          ]
+        },
+        {
+          "label": "c",
+          "text": "List three attributes of the <marquee> tag in HTML.",
+          "marks": 3,
+          "answer": [
+            "direction",
+            "behavior",
+            "scrollamount",
+            "scrolldelay",
+            "loop",
+            "bgcolor",
+            "width",
+            "height"
+          ]
+        }
+      ],
+      "year": 2025,
+      "series": "SC",
+      "type": "theory",
+      "instruction": "Answer three questions only. All questions carry equal marks.",
+      "id": "ict-theory-14",
+      "original_number": 5,
+      "paper": "WASSCE 2025 School Candidates (SC)",
+      "exam": "WASSCE, The Gambia"
+    }
+  ]
+}

@@ -57,8 +57,13 @@ const getAudioFile = (audioUrl) => {
 const getQuestionsFromPaper = (paper, mode) => {
   const sections =
     mode === "school" ? paper.test_sections || [] : paper.sections || [];
-  const rawQuestions = sections.flatMap((section, sectionIndex) =>
-    (section.questions || []).map((question, questionIndex) => {
+  const rawQuestions = sections.flatMap((section, sectionIndex) => {
+    const sectionInstruction =
+      section.instruction || section.instructions || section.description || "";
+    const sectionDescription = section.description || "";
+    const sectionExample = section.example || null;
+
+    return (section.questions || []).map((question, questionIndex) => {
       const questionId = `${paper.paper_id || mode}-${sectionIndex + 1}-${question.question_number || questionIndex + 1}`;
       const normalized = normalizeQuestionItems(
         [
@@ -71,8 +76,7 @@ const getQuestionsFromPaper = (paper, mode) => {
               question.prompt ||
               question.question ||
               question.context ||
-              section.instructions ||
-              section.description ||
+              sectionInstruction ||
               section.section_name ||
               "Oral question",
             answer: question.correct_answer ?? question.answer,
@@ -93,16 +97,16 @@ const getQuestionsFromPaper = (paper, mode) => {
           section.section_name ||
           section.section_title ||
           `Section ${sectionIndex + 1}`,
-        sectionInstructions: section.instructions || section.description || "",
+        sectionDescription,
+        sectionInstructions: sectionInstruction,
+        sectionExample,
         instruction:
           question.instruction ||
-          (questionIndex === 0
-            ? section.instructions || section.description || ""
-            : ""),
+          (questionIndex === 0 ? sectionInstruction : ""),
         questionNumber: question.question_number || questionIndex + 1,
       };
-    }),
-  );
+    });
+  });
 
   return rawQuestions;
 };

@@ -20,6 +20,13 @@ export default function AiAssistant() {
   
   const [isOpen, setIsOpen] = useState(false);
   const [isMinimized, setIsMinimized] = useState(false);
+  const [isDismissed, setIsDismissed] = useState(() => {
+    try {
+      return sessionStorage.getItem("esnex_ai_dismissed") === "1";
+    } catch {
+      return false;
+    }
+  });
   const [pageContext, setPageContext] = useState({});
   const [messages, setMessages] = useState(() => {
     const saved = localStorage.getItem("esnex_ai_messages");
@@ -38,6 +45,12 @@ export default function AiAssistant() {
   // External toggle event listener
   useEffect(() => {
     const handleToggle = () => {
+      setIsDismissed(false);
+      try {
+        sessionStorage.removeItem("esnex_ai_dismissed");
+      } catch {
+        // ignore storage errors
+      }
       setIsOpen(true);
       setIsMinimized(false);
     };
@@ -203,7 +216,18 @@ export default function AiAssistant() {
     { label: "Test Me", action: "Ask me 3 challenging questions one by one to test my understanding." },
   ];
 
-  if (!user) return null; // Don't show for non-logged-in users
+  const handleDismiss = () => {
+    setIsOpen(false);
+    setIsMinimized(false);
+    setIsDismissed(true);
+    try {
+      sessionStorage.setItem("esnex_ai_dismissed", "1");
+    } catch {
+      // ignore storage errors
+    }
+  };
+
+  if (!user || isDismissed) return null; // Don't show for non-logged-in or dismissed users
 
   return (
     <div className="fixed bottom-6 right-6 z-[9999] flex flex-col items-end">
@@ -349,31 +373,44 @@ export default function AiAssistant() {
       )}
 
       {/* Launcher Button */}
-      <div className="flex items-center gap-3">
+      <div className="flex flex-col items-end gap-1.5">
         {(!isOpen || isMinimized) && (
-           <div className="bg-slate-950 border border-white/10 px-4 py-3 rounded-2xl shadow-xl animate-in slide-in-from-right-4 duration-500">
-             <p className="text-[10px] font-black text-indigo-400 uppercase tracking-widest italic">Need study help?</p>
-           </div>
+          <button
+            type="button"
+            onClick={handleDismiss}
+            aria-label="Close AI Assistant"
+            title="Close AI Assistant"
+            className="w-6 h-6 rounded-full bg-slate-900 border border-white/15 text-slate-300 hover:text-white hover:bg-rose-600 hover:border-rose-500 shadow-md flex items-center justify-center transition-colors mr-1"
+          >
+            <X size={12} />
+          </button>
         )}
-        <button 
-          onClick={() => {
-            setIsOpen(true);
-            setIsMinimized(false);
-          }}
-          className={cn(
-            "w-16 h-16 rounded-[24px] flex items-center justify-center text-white shadow-2xl transition-all duration-300 hover:scale-110 active:scale-95",
-            isOpen && !isMinimized ? "bg-slate-900 border border-white/10" : "bg-indigo-600 shadow-indigo-600/30"
-          )}
-        >
-          {isOpen && !isMinimized ? (
-            <Bot size={32} />
-          ) : (
-            <div className="relative">
-              <MessageSquare size={32} />
-              <div className="absolute -top-1 -right-1 w-4 h-4 bg-rose-500 rounded-full border-2 border-slate-950 animate-bounce"></div>
+        <div className="flex items-center gap-3">
+          {(!isOpen || isMinimized) && (
+            <div className="bg-slate-950 border border-white/10 px-4 py-3 rounded-2xl shadow-xl animate-in slide-in-from-right-4 duration-500">
+              <p className="text-[10px] font-black text-indigo-400 uppercase tracking-widest italic">Need study help?</p>
             </div>
           )}
-        </button>
+          <button
+            onClick={() => {
+              setIsOpen(true);
+              setIsMinimized(false);
+            }}
+            className={cn(
+              "w-16 h-16 rounded-[24px] flex items-center justify-center text-white shadow-2xl transition-all duration-300 hover:scale-110 active:scale-95",
+              isOpen && !isMinimized ? "bg-slate-900 border border-white/10" : "bg-indigo-600 shadow-indigo-600/30"
+            )}
+          >
+            {isOpen && !isMinimized ? (
+              <Bot size={32} />
+            ) : (
+              <div className="relative">
+                <MessageSquare size={32} />
+                <div className="absolute -top-1 -right-1 w-4 h-4 bg-rose-500 rounded-full border-2 border-slate-950 animate-bounce"></div>
+              </div>
+            )}
+          </button>
+        </div>
       </div>
     </div>
   );

@@ -1,0 +1,906 @@
+{
+  "subject": "Geography",
+  "exam": "WAEC May/June",
+  "year": 2025,
+  "section": "objective",
+  "total": 50,
+  "questions": [
+    {
+      "id": "geo-2025-obj-01",
+      "number": 1,
+      "question": "The scale of the map below in statement form is",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "one centimetre on the map represents half kilometre on the ground.",
+        "B": "one centimetre on the map represents one kilometre on the ground.",
+        "C": "one centimetre on the map represents two kilometres on the ground.",
+        "D": "one centimetre on the map represents three kilometres on the ground."
+      },
+      "answer": "C",
+      "explanation": "The scale 1 : 200,000 means 1 cm represents 200,000 cm = 2 km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)"
+    },
+    {
+      "id": "geo-2025-obj-02",
+      "number": 2,
+      "question": "On the map below, what is the approximate bearing of Ebie from Oze?",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "32°",
+        "B": "58°",
+        "C": "302°",
+        "D": "350°"
+      },
+      "answer": "C",
+      "explanation": "Ebie lies west-northwest of Oze. Measuring clockwise from north at Oze gives roughly 290–300°, so the nearest option is 302°.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)"
+    },
+    {
+      "id": "geo-2025-obj-03",
+      "number": 3,
+      "question": "What will be the new scale of the map below in Representative Fraction if the map is enlarged to twice its original size?",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "1 : 100,000",
+        "B": "1 : 200,000",
+        "C": "1 : 300,000",
+        "D": "1 : 400,000"
+      },
+      "answer": "A",
+      "explanation": "Enlarging the map to twice its size halves the denominator: 1 : 200,000 becomes 1 : 100,000.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)"
+    },
+    {
+      "id": "geo-2025-obj-04",
+      "number": 4,
+      "question": "On the map below, how many tributaries has River Momi?",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "5",
+        "B": "4",
+        "C": "2",
+        "D": "1"
+      },
+      "answer": "C",
+      "explanation": "Two tributaries, River Eko and River Ose, join River Momi on the map.",
+      "topic": "Inter-Visibility And Drainage Characteristics"
+    },
+    {
+      "id": "geo-2025-obj-05",
+      "number": 5,
+      "question": "On the map below, what is the likely occupation of the people of IJAMO settlement?",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "Fishing",
+        "B": "Agriculture",
+        "C": "Mining",
+        "D": "Botany"
+      },
+      "answer": "B",
+      "explanation": "IJAMO is surrounded by scattered cultivation, so its people mainly practise agriculture.",
+      "topic": "Patterns Of Communication, Settlement And Land Use"
+    },
+    {
+      "id": "geo-2025-obj-06",
+      "number": 6,
+      "question": "The area of the map below is approximately",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "1101 km².",
+        "B": "832 km².",
+        "C": "823 km².",
+        "D": "332 km²."
+      },
+      "answer": "B",
+      "explanation": "Each grid square is 2 km × 2 km. The map is about 16 squares wide (32 km) and 13 squares long (26 km). Area ≈ 32 × 26 = 832 km².",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)"
+    },
+    {
+      "id": "geo-2025-obj-07",
+      "number": 7,
+      "question": "On the map below, the distance in kilometres as the crow flies from Ofia to Yot is approximately",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "7 kilometres.",
+        "B": "10 kilometres.",
+        "C": "15 kilometres.",
+        "D": "17 kilometres."
+      },
+      "answer": "B",
+      "explanation": "Ofia to Yot measures about 4.7 grid squares diagonally: 4.7 × 2 km ≈ 9.4 km, approximately 10 km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)"
+    },
+    {
+      "id": "geo-2025-obj-08",
+      "number": 8,
+      "question": "On the map below, the second largest settlement is",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "IJAMO.",
+        "B": "Oze.",
+        "C": "Fada.",
+        "D": "Asebe."
+      },
+      "answer": "B",
+      "explanation": "IJAMO has the most buildings. Oze, with about 7 buildings, is next, ahead of Asebe and Fada.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)"
+    },
+    {
+      "id": "geo-2025-obj-09",
+      "number": 9,
+      "question": "On the map below, Ebie settlement is located in the",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "northern part of the mapped area.",
+        "B": "western part of the mapped area.",
+        "C": "southern part of the mapped area.",
+        "D": "eastern part of the mapped area."
+      },
+      "answer": "A",
+      "explanation": "Ebie is at the top (north) edge of the map, so it is in the northern part.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)"
+    },
+    {
+      "id": "geo-2025-obj-10",
+      "number": 10,
+      "question": "On the map below, the symbol •845 in the northeastern part is known as",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "hachure.",
+        "B": "spot height.",
+        "C": "benchmark.",
+        "D": "valley."
+      },
+      "answer": "B",
+      "explanation": "A dot with a height value beside it, such as •845, is a spot height.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)"
+    },
+    {
+      "id": "geo-2025-obj-11",
+      "number": 11,
+      "question": "The table below shows the temperature and rainfall distribution of Station Q. Study and use it to answer the question below.\nStation Q\nWhat is the annual range of temperature for Station Q?",
+      "image": null,
+      "options": {
+        "A": "14 °C",
+        "B": "21 °C",
+        "C": "27 °C",
+        "D": "35 °C"
+      },
+      "answer": "A",
+      "explanation": "Annual range = 35 °C (December) − 21 °C (January) = 14 °C.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan.",
+          "Feb.",
+          "Mar.",
+          "April",
+          "May",
+          "June",
+          "July",
+          "Aug.",
+          "Sept.",
+          "Oct.",
+          "Nov.",
+          "Dec."
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            21,
+            24,
+            26,
+            32,
+            31,
+            29,
+            27,
+            25,
+            27,
+            27,
+            26,
+            35
+          ],
+          [
+            "Rainfall (mm)",
+            0,
+            0,
+            11,
+            13,
+            71,
+            121,
+            211,
+            302,
+            130,
+            12,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "geo-2025-obj-12",
+      "number": 12,
+      "question": "The table below shows the temperature and rainfall distribution of Station Q. Study and use it to answer the question below.\nStation Q\nHow many months of the year recorded no rainfall at the station?",
+      "image": null,
+      "options": {
+        "A": "10",
+        "B": "5",
+        "C": "4",
+        "D": "2"
+      },
+      "answer": "C",
+      "explanation": "January, February, November and December each recorded 0 mm, so 4 months had no rainfall.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan.",
+          "Feb.",
+          "Mar.",
+          "April",
+          "May",
+          "June",
+          "July",
+          "Aug.",
+          "Sept.",
+          "Oct.",
+          "Nov.",
+          "Dec."
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            21,
+            24,
+            26,
+            32,
+            31,
+            29,
+            27,
+            25,
+            27,
+            27,
+            26,
+            35
+          ],
+          [
+            "Rainfall (mm)",
+            0,
+            0,
+            11,
+            13,
+            71,
+            121,
+            211,
+            302,
+            130,
+            12,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "geo-2025-obj-13",
+      "number": 13,
+      "question": "The table below shows the temperature and rainfall distribution of Station Q. Study and use it to answer the question below.\nStation Q\nThe annual rainfall recorded at Station Q is",
+      "image": null,
+      "options": {
+        "A": "726 mm.",
+        "B": "871 mm.",
+        "C": "360 mm.",
+        "D": "148 mm."
+      },
+      "answer": "B",
+      "explanation": "Annual rainfall = 11 + 13 + 71 + 121 + 211 + 302 + 130 + 12 = 871 mm.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan.",
+          "Feb.",
+          "Mar.",
+          "April",
+          "May",
+          "June",
+          "July",
+          "Aug.",
+          "Sept.",
+          "Oct.",
+          "Nov.",
+          "Dec."
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            21,
+            24,
+            26,
+            32,
+            31,
+            29,
+            27,
+            25,
+            27,
+            27,
+            26,
+            35
+          ],
+          [
+            "Rainfall (mm)",
+            0,
+            0,
+            11,
+            13,
+            71,
+            121,
+            211,
+            302,
+            130,
+            12,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "geo-2025-obj-14",
+      "number": 14,
+      "question": "Which of the following types of rainfall occurs when air masses of different characteristics meet and their air mixes?",
+      "image": null,
+      "options": {
+        "A": "Convectional rainfall",
+        "B": "Relief rainfall",
+        "C": "Orographic rainfall",
+        "D": "Frontal rainfall"
+      },
+      "answer": "D",
+      "explanation": "Frontal rainfall occurs where warm and cold air masses meet; the warm air rises over the cold air, cools and forms rain.",
+      "topic": "Climate Elements (Rainfall, Temperature, Humidity, Wind, Air Pressure)"
+    },
+    {
+      "id": "geo-2025-obj-15",
+      "number": 15,
+      "question": "Which coastal feature has the following characteristics?\nI. Produced by wave erosion\nII. Enlarges through alternate compression and expansion of air\nIII. Connects the top of the cliff to the sea\nIV. Has narrow, chimney-like opening",
+      "image": null,
+      "options": {
+        "A": "Blow hole",
+        "B": "Tombolo",
+        "C": "Beach",
+        "D": "Spit"
+      },
+      "answer": "A",
+      "explanation": "A blow hole is formed by wave erosion as compressed air enlarges a joint in a cave roof until it opens on the cliff top as a chimney-like hole.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2025-obj-16",
+      "number": 16,
+      "question": "The grass in the Savanna regions has adapted to the climate by",
+      "image": null,
+      "options": {
+        "A": "growing very short and in layers.",
+        "B": "lying dormant during the long drought.",
+        "C": "having shallow roots which spread near the surface.",
+        "D": "having evergreen leaves."
+      },
+      "answer": "B",
+      "explanation": "Savanna grasses dry up and lie dormant during the long dry season, then sprout again when the rains return.",
+      "topic": "Major Types Of Vegetation (Tropical Rainforest, Savanna, Temperate)"
+    },
+    {
+      "id": "geo-2025-obj-17",
+      "number": 17,
+      "question": "A line drawn on maps joining places of equal atmospheric pressure is called",
+      "image": null,
+      "options": {
+        "A": "isohaline.",
+        "B": "isohyet.",
+        "C": "isobar.",
+        "D": "isoneph."
+      },
+      "answer": "C",
+      "explanation": "Isobars join places of equal atmospheric pressure.",
+      "topic": "Simple Weather Study And Weather Instruments"
+    },
+    {
+      "id": "geo-2025-obj-18",
+      "number": 18,
+      "question": "On the 22nd of December, the Sun is overhead at midday along the",
+      "image": null,
+      "options": {
+        "A": "Tropic of Cancer.",
+        "B": "Arctic Circle.",
+        "C": "Antarctic Circle.",
+        "D": "Tropic of Capricorn."
+      },
+      "answer": "D",
+      "explanation": "On 22 December the midday sun is overhead at the Tropic of Capricorn.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2025-obj-19",
+      "number": 19,
+      "question": "The temperature at the top of a mountain is 7 °C. What will be the temperature at the foot of the mountain, at sea level, if the mountain is 5000 metres high?",
+      "image": null,
+      "options": {
+        "A": "25.5 °C",
+        "B": "32.5 °C",
+        "C": "35.9 °C",
+        "D": "39.5 °C"
+      },
+      "answer": "D",
+      "explanation": "Temperature rises 6.5 °C per 1000 m descended: 5 × 6.5 = 32.5 °C, so the foot is 7 + 32.5 = 39.5 °C.",
+      "topic": "Factors Affecting Climatic Elements"
+    },
+    {
+      "id": "geo-2025-obj-20",
+      "number": 20,
+      "question": "On which of the following pairs of dates do solstices occur?",
+      "image": null,
+      "options": {
+        "A": "21st June and 22nd December",
+        "B": "21st March and 23rd December",
+        "C": "21st March and 21st June",
+        "D": "23rd September and 22nd December"
+      },
+      "answer": "A",
+      "explanation": "Solstices occur on 21 June and 22 December, when the sun is overhead at the tropics.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2025-obj-21",
+      "number": 21,
+      "question": "Which of the following is a process of chemical weathering?",
+      "image": null,
+      "options": {
+        "A": "Block disintegration",
+        "B": "Hydrolysis",
+        "C": "Exfoliation",
+        "D": "Salt wedging"
+      },
+      "answer": "B",
+      "explanation": "Hydrolysis is the chemical reaction of minerals with water. Block disintegration, exfoliation and salt wedging are physical processes.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)"
+    },
+    {
+      "id": "geo-2025-obj-22",
+      "number": 22,
+      "question": "Rift valleys are landforms associated with",
+      "image": null,
+      "options": {
+        "A": "folding.",
+        "B": "faulting.",
+        "C": "vulcanicity.",
+        "D": "residual mountain."
+      },
+      "answer": "B",
+      "explanation": "A rift valley forms when land sinks between two parallel faults, so it is associated with faulting.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)"
+    },
+    {
+      "id": "geo-2025-obj-23",
+      "number": 23,
+      "question": "Which of the following pairs of landforms are produced by wind erosion in hot deserts?\nI. Zeugen\nII. Seif\nIII. Yardang\nIV. Barchan",
+      "image": null,
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "III and IV only"
+      },
+      "answer": "B",
+      "explanation": "Zeugens and yardangs are produced by wind erosion. Seifs and barchans are dunes formed by wind deposition.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2025-obj-24",
+      "number": 24,
+      "question": "A lunar eclipse occurs when the",
+      "image": null,
+      "options": {
+        "A": "sun comes between the earth and the moon.",
+        "B": "moon comes between the sun and the stars.",
+        "C": "earth comes between the sun and the moon.",
+        "D": "sun misses its orbit."
+      },
+      "answer": "C",
+      "explanation": "A lunar eclipse occurs when the earth is between the sun and the moon, casting its shadow on the moon.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2025-obj-25",
+      "number": 25,
+      "question": "The most useful function of the ozone layer in the atmosphere is to",
+      "image": null,
+      "options": {
+        "A": "prevent evaporation of water from the earth's surface.",
+        "B": "absorb the carbon dioxide in the atmosphere.",
+        "C": "absorb ultraviolet radiation from the sun.",
+        "D": "absorb water vapour from the atmosphere."
+      },
+      "answer": "C",
+      "explanation": "The ozone layer absorbs harmful ultraviolet radiation from the sun.",
+      "topic": "Climate Elements (Rainfall, Temperature, Humidity, Wind, Air Pressure)"
+    },
+    {
+      "id": "geo-2025-obj-26",
+      "number": 26,
+      "question": "Which of the following is the correct sequence of the components of the internal structure of the earth?",
+      "image": null,
+      "options": {
+        "A": "Mantle, crust and core",
+        "B": "Crust, core and mantle",
+        "C": "Core, mantle and crust",
+        "D": "Mantle, core and crust"
+      },
+      "answer": "C",
+      "explanation": "From the centre outwards the earth is made up of the core, the mantle and the crust.",
+      "topic": "Structure Of The Earth (Internal And External)"
+    },
+    {
+      "id": "geo-2025-obj-27",
+      "number": 27,
+      "question": "The smallest and closest planet to the sun in the solar system is",
+      "image": null,
+      "options": {
+        "A": "Mars.",
+        "B": "Mercury.",
+        "C": "Venus.",
+        "D": "Earth."
+      },
+      "answer": "B",
+      "explanation": "Mercury is the smallest planet and the one closest to the sun.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2025-obj-28",
+      "number": 28,
+      "question": "If someone in Town A located on longitude 135°E telephones a friend in Town B located on longitude 120°W at 10.00 am, at what time will his friend in Town B receive the call?",
+      "image": null,
+      "options": {
+        "A": "5:00 a.m",
+        "B": "5:00 p.m",
+        "C": "4:00 p.m",
+        "D": "4:00 a.m"
+      },
+      "answer": "B",
+      "explanation": "Longitude difference = 135° + 120° = 255° × 4 min = 17 hours. Town B is west, so it is behind: 10.00 a.m. − 17 h = 5.00 p.m. (the previous day).",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2025-obj-29",
+      "number": 29,
+      "question": "A river's valley increases in length through the process of",
+      "image": null,
+      "options": {
+        "A": "sheet erosion.",
+        "B": "vertical erosion.",
+        "C": "lateral erosion.",
+        "D": "headward erosion."
+      },
+      "answer": "D",
+      "explanation": "Headward erosion cuts back the source of a river, so its valley grows longer.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)"
+    },
+    {
+      "id": "geo-2025-obj-30",
+      "number": 30,
+      "question": "Which of the following is an intrusive volcanic feature?",
+      "image": null,
+      "options": {
+        "A": "Lopolith",
+        "B": "Lava cone",
+        "C": "Crater",
+        "D": "Composite cone"
+      },
+      "answer": "A",
+      "explanation": "A lopolith is a saucer-shaped mass of magma that solidified inside the crust, so it is intrusive. Lava cones, craters and composite cones are extrusive.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)"
+    },
+    {
+      "id": "geo-2025-obj-31",
+      "number": 31,
+      "question": "A major characteristic of the Mediterranean climate is",
+      "image": null,
+      "options": {
+        "A": "annual range of temperature is more than 50°C.",
+        "B": "a concentration of rainfall in winter and a dry warm summer.",
+        "C": "temperature range from 28°C in summer to 17°C in winter.",
+        "D": "annual rainfall is less than 250 mm."
+      },
+      "answer": "B",
+      "explanation": "The Mediterranean climate has warm, dry summers and mild, wet winters, i.e. rain concentrated in winter.",
+      "topic": "Major Types Of Climate (Equatorial, Tropical, Desert, Temperate)"
+    },
+    {
+      "id": "geo-2025-obj-32",
+      "number": 32,
+      "question": "The diagram below shows the interior view of a limestone cave. Study and use it to answer the question below. The landform marked X is",
+      "image": "images/geography_2025_q32_cave.png",
+      "options": {
+        "A": "stalagmite.",
+        "B": "grike.",
+        "C": "clint.",
+        "D": "stalactite."
+      },
+      "answer": "D",
+      "explanation": "X hangs down from the roof of the limestone cave, so it is a stalactite.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2025-obj-33",
+      "number": 33,
+      "question": "Gabbro is an example of",
+      "image": null,
+      "options": {
+        "A": "metamorphic rock.",
+        "B": "igneous rock.",
+        "C": "sedimentary rock.",
+        "D": "fossilized rock."
+      },
+      "answer": "B",
+      "explanation": "Gabbro is a coarse-grained intrusive igneous rock.",
+      "topic": "Types, Characteristics And Formation Of Rocks"
+    },
+    {
+      "id": "geo-2025-obj-34",
+      "number": 34,
+      "question": "The process by which strong winds lower the surface of deserts by lifting and blowing away of loose sand particles is known as",
+      "image": null,
+      "options": {
+        "A": "abrasion.",
+        "B": "attrition.",
+        "C": "traction.",
+        "D": "deflation."
+      },
+      "answer": "D",
+      "explanation": "Deflation is the lifting and blowing away of loose sand and dust by wind, which lowers the desert surface.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2025-obj-35",
+      "number": 35,
+      "question": "The introduction of harmful substances into the environment is known as environmental",
+      "image": null,
+      "options": {
+        "A": "pollution.",
+        "B": "balance.",
+        "C": "interaction.",
+        "D": "intervention."
+      },
+      "answer": "A",
+      "explanation": "Environmental pollution is the introduction of harmful substances into the environment.",
+      "topic": "Environmental Pollution (Air, Water, Soil, Noise)"
+    },
+    {
+      "id": "geo-2025-obj-36",
+      "number": 36,
+      "question": "Which of the following is a function of urban settlements to rural settlements?",
+      "image": null,
+      "options": {
+        "A": "Unemployment",
+        "B": "Administration",
+        "C": "Food crop supply",
+        "D": "Trade deficit"
+      },
+      "answer": "B",
+      "explanation": "Urban centres provide administrative services to the surrounding rural areas.",
+      "topic": "Urban-Rural Interaction And Migration"
+    },
+    {
+      "id": "geo-2025-obj-37",
+      "number": 37,
+      "question": "A major reason for low volume of trade among West African countries is",
+      "image": null,
+      "options": {
+        "A": "colonial ties.",
+        "B": "differences in climate.",
+        "C": "similarity of products.",
+        "D": "political instability."
+      },
+      "answer": "C",
+      "explanation": "West African countries produce similar primary products, so they have little to exchange with each other.",
+      "topic": "National And International Trade"
+    },
+    {
+      "id": "geo-2025-obj-38",
+      "number": 38,
+      "question": "Which of the following classes of industry uses raw materials from agriculture, mining and fishing?",
+      "image": null,
+      "options": {
+        "A": "Service industry",
+        "B": "Primary industry",
+        "C": "Secondary industry",
+        "D": "Tertiary industry"
+      },
+      "answer": "C",
+      "explanation": "Secondary (manufacturing) industries process raw materials from agriculture, mining and fishing into finished goods.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)"
+    },
+    {
+      "id": "geo-2025-obj-39",
+      "number": 39,
+      "question": "One major reason for which air transportation is less patronized in Africa is due to the",
+      "image": null,
+      "options": {
+        "A": "limited number of airports in Africa.",
+        "B": "discomfort of travelling by air.",
+        "C": "high airline operation taxes.",
+        "D": "expensive nature of travelling by air."
+      },
+      "answer": "D",
+      "explanation": "Air travel is expensive, so many Africans cannot afford it.",
+      "topic": "Modes Of Transportation (Road, Rail, Water, Air, Pipeline)"
+    },
+    {
+      "id": "geo-2025-obj-40",
+      "number": 40,
+      "question": "One of the most effective ways of solving the problem of over-population in any country is by",
+      "image": null,
+      "options": {
+        "A": "educating couples on the need to give birth to fewer children.",
+        "B": "advising its citizens to emigrate to other countries and return to their home country a year later.",
+        "C": "sensitizing its citizens to engage in agriculture.",
+        "D": "discouraging rural-urban migration."
+      },
+      "answer": "A",
+      "explanation": "Educating couples to have fewer children reduces the birth rate and so tackles overpopulation.",
+      "topic": "Population Problems (Overpopulation, Underpopulation, Migration)"
+    },
+    {
+      "id": "geo-2025-obj-41",
+      "number": 41,
+      "question": "Farmsteads, hamlets, villages and towns are classification of settlements based on",
+      "image": null,
+      "options": {
+        "A": "function.",
+        "B": "location.",
+        "C": "size.",
+        "D": "shape."
+      },
+      "answer": "C",
+      "explanation": "Farmsteads, hamlets, villages and towns are graded by size.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)"
+    },
+    {
+      "id": "geo-2025-obj-42",
+      "number": 42,
+      "question": "Which of the following pairs are reasons for establishing industries in urban centres?\nI. Employment\nII. Revenue generation\nIII. Religious tolerance\nIV. Unemployment creation",
+      "image": null,
+      "options": {
+        "A": "I and II only",
+        "B": "II and IV only",
+        "C": "III and IV only",
+        "D": "I and IV only"
+      },
+      "answer": "A",
+      "explanation": "Industries in urban centres provide employment and generate revenue. Religious tolerance and unemployment creation are not reasons.",
+      "topic": "Factors Of Industrial Location"
+    },
+    {
+      "id": "geo-2025-obj-43",
+      "number": 43,
+      "question": "Which of the following type of goods is offered for sale at the global market by most developing countries?",
+      "image": null,
+      "options": {
+        "A": "Mining equipment",
+        "B": "Manufacturing goods",
+        "C": "Agricultural products",
+        "D": "Automobile"
+      },
+      "answer": "C",
+      "explanation": "Most developing countries export agricultural products such as cocoa, coffee and cotton.",
+      "topic": "National And International Trade"
+    },
+    {
+      "id": "geo-2025-obj-44",
+      "number": 44,
+      "question": "The term resort is usually associated with",
+      "image": null,
+      "options": {
+        "A": "tourism.",
+        "B": "commerce.",
+        "C": "banking.",
+        "D": "refugee."
+      },
+      "answer": "A",
+      "explanation": "A resort is a place people visit for holidays and recreation, so it is associated with tourism.",
+      "topic": "Tourism: Meaning, Importance, Problems And Solutions"
+    },
+    {
+      "id": "geo-2025-obj-45",
+      "number": 45,
+      "question": "At its establishment in 1975, the Economic Community of West African States (ECOWAS) consisted of",
+      "image": null,
+      "options": {
+        "A": "12 countries.",
+        "B": "13 countries.",
+        "C": "15 countries.",
+        "D": "16 countries."
+      },
+      "answer": "C",
+      "explanation": "ECOWAS was established on 28 May 1975 by the Treaty of Lagos with 15 founding member states.",
+      "topic": "Ecowas: Meaning, Members, Purposes And Benefits"
+    },
+    {
+      "id": "geo-2025-obj-46",
+      "number": 46,
+      "question": "Calculate the number of persons per square kilometre if a given country has a population of 100 million and a total land area of 500,000 km².",
+      "image": null,
+      "options": {
+        "A": "20 persons per square kilometre",
+        "B": "50 persons per square kilometre",
+        "C": "200 persons per square kilometre",
+        "D": "5,000 persons per square kilometre"
+      },
+      "answer": "C",
+      "explanation": "Density = 100,000,000 ÷ 500,000 = 200 persons per km².",
+      "topic": "World Population: Growth, Distribution And Movement"
+    },
+    {
+      "id": "geo-2025-obj-47",
+      "number": 47,
+      "question": "Which of the following is not a primary factor to be considered in the siting of industries in Tropical Africa?",
+      "image": null,
+      "options": {
+        "A": "Existence of tertiary education institutions",
+        "B": "Nearness to market",
+        "C": "Nearness to source of raw materials",
+        "D": "Government policy on industrialization"
+      },
+      "answer": "A",
+      "explanation": "Market, raw materials and government policy are primary location factors. Tertiary institutions are not.",
+      "topic": "Factors Of Industrial Location"
+    },
+    {
+      "id": "geo-2025-obj-48",
+      "number": 48,
+      "question": "Which of the following pairs are renewable source of energy?",
+      "image": null,
+      "options": {
+        "A": "Coal and nuclear",
+        "B": "Natural gas and diesel",
+        "C": "Hydro-power and solar",
+        "D": "Nuclear and natural gas"
+      },
+      "answer": "C",
+      "explanation": "Hydro-power and solar energy are renewable. Coal, natural gas, diesel and nuclear fuel are non-renewable.",
+      "topic": "Power Resources (Petroleum, Gas, Coal, Hep, Solar)"
+    },
+    {
+      "id": "geo-2025-obj-49",
+      "number": 49,
+      "question": "Which of the following is not a characteristic of subsistence farming?",
+      "image": null,
+      "options": {
+        "A": "The produce is mainly for home consumption",
+        "B": "It is capital intensive",
+        "C": "Simple farm tools and methods are used",
+        "D": "It is labour intensive"
+      },
+      "answer": "B",
+      "explanation": "Subsistence farming uses simple tools and family labour, so it is labour intensive, not capital intensive.",
+      "topic": "Agriculture In Nigeria (Types, Crops, Importance And Problems)"
+    },
+    {
+      "id": "geo-2025-obj-50",
+      "number": 50,
+      "question": "An example of heavy industry is",
+      "image": null,
+      "options": {
+        "A": "printing.",
+        "B": "food processing.",
+        "C": "household goods.",
+        "D": "ship building."
+      },
+      "answer": "D",
+      "explanation": "Shipbuilding uses heavy raw materials and large capital, so it is a heavy industry.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)"
+    }
+  ]
+}

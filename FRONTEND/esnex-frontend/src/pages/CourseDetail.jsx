@@ -31,6 +31,7 @@ import { AuthContext } from "../context/AuthContext";
 import { isLoggedIn } from "../utils/auth";
 import Footer from "../components/Footer";
 import { getSubjectMeta, resolveMediaUrl, formatDalasi } from "../utils/subjectAssets";
+import { formatTimeUntilExpiry } from "../utils/subscriptionHelper";
 import {
   applyPageSeo,
   buildBreadcrumbJsonLd,
@@ -1739,11 +1740,35 @@ export default function CourseDetail() {
                 <div className="text-3xl font-extrabold mt-2 tabular-nums">
                   {isCourseFree ? "Free" : formatDalasi(course.price)}
                 </div>
-                {progressData.enrolled && (
-                  <p className="text-xs text-[#08B7B0] font-semibold mt-1">
-                    {hasFullAccess ? "Full access active" : "Enrolled"}
-                  </p>
-                )}
+                {progressData.enrolled && (() => {
+                  const courseExpiry = formatTimeUntilExpiry(
+                    progressData.accessExpiresAt || progressData.validUntil,
+                    { includeMonths: true },
+                  );
+                  return (
+                    <div className="mt-1 space-y-0.5">
+                      <p className="text-xs text-[#08B7B0] font-semibold">
+                        {hasFullAccess
+                          ? "Full access active"
+                          : isExpired
+                          ? "Access expired"
+                          : "Enrolled"}
+                      </p>
+                      <p
+                        className={`text-xs font-medium flex items-center gap-1.5 tabular-nums ${
+                          courseExpiry.isExpired
+                            ? "text-rose-300"
+                            : courseExpiry.isExpiringSoon
+                            ? "text-[#F5B82E]"
+                            : "text-slate-200"
+                        }`}
+                      >
+                        <Clock className="w-3.5 h-3.5 shrink-0" />
+                        <span>{courseExpiry.label}</span>
+                      </p>
+                    </div>
+                  );
+                })()}
               </div>
 
               {hasFullAccess ? (

@@ -31,6 +31,7 @@ import { useTheme } from "../context/ThemeContext";
 const CertificateModal = lazy(() => import("../components/CertificateModal"));
 import ImageInput from "../components/ImageInput";
 import { getSubjectMeta, resolveMediaUrl } from "../utils/subjectAssets";
+import { formatTimeUntilExpiry } from "../utils/subscriptionHelper";
 
 const SIDEBAR_ITEMS = [
   { id: "home", label: "Dashboard", icon: LayoutDashboard },
@@ -568,6 +569,14 @@ export default function StudentDashboard() {
                             const pct = getCoursePercent(item);
                             const meta = getSubjectMeta(`${c.category || ""} ${c.title || ""}`);
                             const thumb = resolveMediaUrl(c.thumbnail || c.imageUrl, meta.image);
+                            const prog = courseProgressMap[cid];
+                            const courseExpiry = formatTimeUntilExpiry(
+                              item.accessExpiresAt ||
+                                item.validUntil ||
+                                prog?.accessExpiresAt ||
+                                prog?.validUntil,
+                              { includeMonths: true },
+                            );
 
                             return (
                               <div
@@ -586,6 +595,18 @@ export default function StudentDashboard() {
                                     </p>
                                     <p className="text-xs text-slate-500 dark:text-slate-400">
                                       {c.category || "Subject"}
+                                    </p>
+                                    <p
+                                      className={`text-xs font-medium flex items-center gap-1 mt-0.5 tabular-nums ${
+                                        courseExpiry.isExpired
+                                          ? "text-rose-600 dark:text-rose-400"
+                                          : courseExpiry.isExpiringSoon
+                                          ? "text-amber-600 dark:text-amber-400"
+                                          : "text-[#08B7B0]"
+                                      }`}
+                                    >
+                                      <Clock className="w-3.5 h-3.5 shrink-0" />
+                                      <span>{courseExpiry.label}</span>
                                     </p>
                                   </div>
                                   <div className="flex items-center gap-3">
@@ -641,32 +662,53 @@ export default function StudentDashboard() {
                         </div>
                       ) : (
                         <div className="space-y-3">
-                          {activeOrUpcomingAssessments.slice(0, 3).map((a) => (
-                            <div
-                              key={a._id}
-                              className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-[#F4F7FB] dark:bg-slate-950 flex items-center justify-between gap-3"
-                            >
-                              <div className="min-w-0">
-                                <p className="text-sm font-bold text-[#082B59] dark:text-white truncate">
-                                  {a.name || a.title}
-                                </p>
-                                <p className="text-xs text-slate-500 flex items-center gap-1.5 mt-0.5 tabular-nums">
-                                  <Clock className="w-3.5 h-3.5 text-[#08B7B0]" />
-                                  {a.duration || 60} mins
-                                </p>
-                              </div>
-                              <Link
-                                to={
-                                  a.subject
-                                    ? `/assessment/subject/${a.subject}`
-                                    : `/assessment/${a._id}`
-                                }
-                                className="btn-teal py-2 px-3 text-xs shrink-0"
+                          {activeOrUpcomingAssessments.slice(0, 3).map((a) => {
+                            const hasEnrollmentInfo =
+                              enrolledAssessments.length > 0 || Boolean(a.expiryDate);
+                            const assessExpiry = hasEnrollmentInfo
+                              ? formatTimeUntilExpiry(a.expiryDate, { includeMonths: false })
+                              : null;
+
+                            return (
+                              <div
+                                key={a._id}
+                                className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-[#F4F7FB] dark:bg-slate-950 flex items-center justify-between gap-3"
                               >
-                                Start
-                              </Link>
-                            </div>
-                          ))}
+                                <div className="min-w-0">
+                                  <p className="text-sm font-bold text-[#082B59] dark:text-white truncate">
+                                    {a.name || a.title}
+                                  </p>
+                                  <p className="text-xs text-slate-500 flex items-center gap-1.5 mt-0.5 tabular-nums">
+                                    <Clock className="w-3.5 h-3.5 text-[#08B7B0]" />
+                                    {a.duration || 60} mins
+                                  </p>
+                                  {assessExpiry && (
+                                    <p
+                                      className={`text-xs font-medium mt-0.5 tabular-nums ${
+                                        assessExpiry.isExpired
+                                          ? "text-rose-600 dark:text-rose-400"
+                                          : assessExpiry.isExpiringSoon
+                                          ? "text-amber-600 dark:text-amber-400"
+                                          : "text-[#08B7B0]"
+                                      }`}
+                                    >
+                                      {assessExpiry.label}
+                                    </p>
+                                  )}
+                                </div>
+                                <Link
+                                  to={
+                                    a.subject
+                                      ? `/assessment/subject/${a.subject}`
+                                      : `/assessment/${a._id}`
+                                  }
+                                  className="btn-teal py-2 px-3 text-xs shrink-0"
+                                >
+                                  Start
+                                </Link>
+                              </div>
+                            );
+                          })}
                         </div>
                       )}
 
@@ -739,6 +781,14 @@ export default function StudentDashboard() {
                         const pct = getCoursePercent(item);
                         const meta = getSubjectMeta(`${c.category || ""} ${c.title || ""}`);
                         const thumb = resolveMediaUrl(c.thumbnail || c.imageUrl, meta.image);
+                        const prog = courseProgressMap[cid];
+                        const courseExpiry = formatTimeUntilExpiry(
+                          item.accessExpiresAt ||
+                            item.validUntil ||
+                            prog?.accessExpiresAt ||
+                            prog?.validUntil,
+                          { includeMonths: true },
+                        );
 
                         return (
                           <div
@@ -760,6 +810,18 @@ export default function StudentDashboard() {
                                 <h3 className="text-lg font-bold text-[#082B59] dark:text-white mt-0.5 line-clamp-2">
                                   {c.title || "Course"}
                                 </h3>
+                                <p
+                                  className={`text-xs font-medium flex items-center gap-1.5 mt-1.5 tabular-nums ${
+                                    courseExpiry.isExpired
+                                      ? "text-rose-600 dark:text-rose-400"
+                                      : courseExpiry.isExpiringSoon
+                                      ? "text-amber-600 dark:text-amber-400"
+                                      : "text-[#08B7B0]"
+                                  }`}
+                                >
+                                  <Clock className="w-3.5 h-3.5 shrink-0" />
+                                  <span>{courseExpiry.label}</span>
+                                </p>
                               </div>
                               <div className="space-y-3">
                                 <div className="flex items-center justify-between text-xs font-semibold">
@@ -812,34 +874,56 @@ export default function StudentDashboard() {
 
                   {activeOrUpcomingAssessments.length > 0 && (
                     <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-                      {activeOrUpcomingAssessments.map((a) => (
-                        <div
-                          key={a._id}
-                          className="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm flex flex-col justify-between gap-4"
-                        >
-                          <div>
-                            <p className="text-xs font-semibold text-[#08B7B0]">
-                              {a.subject || "WASSCE Assessment"}
-                            </p>
-                            <h3 className="text-lg font-bold text-[#082B59] dark:text-white mt-1">
-                              {a.name || a.title}
-                            </h3>
-                            <p className="text-xs text-slate-500 mt-1 tabular-nums">
-                              Duration: {a.duration || 60} mins
-                            </p>
-                          </div>
-                          <Link
-                            to={
-                              a.subject
-                                ? `/assessment/subject/${a.subject}`
-                                : `/assessment/${a._id}`
-                            }
-                            className="btn-primary w-full py-2.5 text-xs"
+                      {activeOrUpcomingAssessments.map((a) => {
+                        const hasEnrollmentInfo =
+                          enrolledAssessments.length > 0 || Boolean(a.expiryDate);
+                        const assessExpiry = hasEnrollmentInfo
+                          ? formatTimeUntilExpiry(a.expiryDate, { includeMonths: false })
+                          : null;
+
+                        return (
+                          <div
+                            key={a._id}
+                            className="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm flex flex-col justify-between gap-4"
                           >
-                            Start Assessment
-                          </Link>
-                        </div>
-                      ))}
+                            <div>
+                              <p className="text-xs font-semibold text-[#08B7B0]">
+                                {a.subject || "WASSCE Assessment"}
+                              </p>
+                              <h3 className="text-lg font-bold text-[#082B59] dark:text-white mt-1">
+                                {a.name || a.title}
+                              </h3>
+                              <p className="text-xs text-slate-500 mt-1 tabular-nums">
+                                Duration: {a.duration || 60} mins
+                              </p>
+                              {assessExpiry && (
+                                <p
+                                  className={`text-xs font-medium flex items-center gap-1.5 mt-1.5 tabular-nums ${
+                                    assessExpiry.isExpired
+                                      ? "text-rose-600 dark:text-rose-400"
+                                      : assessExpiry.isExpiringSoon
+                                      ? "text-amber-600 dark:text-amber-400"
+                                      : "text-[#08B7B0]"
+                                  }`}
+                                >
+                                  <Clock className="w-3.5 h-3.5 shrink-0" />
+                                  <span>{assessExpiry.label}</span>
+                                </p>
+                              )}
+                            </div>
+                            <Link
+                              to={
+                                a.subject
+                                  ? `/assessment/subject/${a.subject}`
+                                  : `/assessment/${a._id}`
+                              }
+                              className="btn-primary w-full py-2.5 text-xs"
+                            >
+                              Start Assessment
+                            </Link>
+                          </div>
+                        );
+                      })}
                     </div>
                   )}
 

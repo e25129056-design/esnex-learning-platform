@@ -1,0 +1,2876 @@
+{
+  "subject": "ICT (Elective)",
+  "exam": "WASSCE, The Gambia",
+  "papers": [
+    {
+      "paper": "WASSCE 2024 Private Candidates, Second Series (PC2)",
+      "year": 2024,
+      "series": "PC2",
+      "paper_number": 1,
+      "type": "objective",
+      "questions": [
+        {
+          "number": 1,
+          "question": "Another name for information as used in computing environment is",
+          "options": {
+            "A": "data",
+            "B": "raw data",
+            "C": "output data",
+            "D": "meaningful data"
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "meaningful data"
+        },
+        {
+          "number": 2,
+          "question": "When exchange of goods and services takes place on the Internet, it is referred to as",
+          "options": {
+            "A": "e-commerce",
+            "B": "e-mailing.",
+            "C": "transactions",
+            "D": "internet exchange"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "e-commerce"
+        },
+        {
+          "number": 3,
+          "question": "A formatting attribute that enlarges the first character in a text box or paragraph in desktop publishing is called",
+          "options": {
+            "A": "cap",
+            "B": "drop cap",
+            "C": "subscript",
+            "D": "superscript"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "drop cap"
+        },
+        {
+          "number": 4,
+          "question": "Statistical computations and preparations of tables and graphs can be done using",
+          "options": {
+            "A": "Notepad.",
+            "B": "MS Excel.",
+            "C": "Adobe Photoshop.",
+            "D": "Adobe Pagemaker."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "MS Excel."
+        },
+        {
+          "number": 5,
+          "question": "The device used in computing that captures digital video and uploads to a network is called",
+          "options": {
+            "A": "joystick",
+            "B": "scanner.",
+            "C": "stylus",
+            "D": "webcam"
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "webcam"
+        },
+        {
+          "number": 6,
+          "question": "The computer's short-term memory is",
+          "options": {
+            "A": "control unit",
+            "B": "arthmetic logic unit",
+            "C": "read only memory",
+            "D": "random access memory"
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "random access memory"
+        },
+        {
+          "number": 7,
+          "question": "The frequency with which the computer processor executes instruction is known",
+          "options": {
+            "A": "disk cycle",
+            "B": "clock speed",
+            "C": "clock rate",
+            "D": "processor rate"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": true,
+          "review_note": "'Clock rate' (C) means the same as 'clock speed' (B).",
+          "answer": "clock speed"
+        },
+        {
+          "number": 8,
+          "question": "Which of the following storage is volatile?",
+          "options": {
+            "A": "CD-ROM",
+            "B": "Core memory",
+            "C": "Floppy disk",
+            "D": "Register"
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Register"
+        },
+        {
+          "number": 9,
+          "question": "The screen background where icons and windows are displayed is called",
+          "options": {
+            "A": "Desktop",
+            "B": "Home",
+            "C": "Taskbar",
+            "D": "Window"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Desktop"
+        },
+        {
+          "number": 10,
+          "question": "Settings that are automatically used by a program unless the user specifies otherwise is referred to as",
+          "options": {
+            "A": "user settings",
+            "B": "default settings",
+            "C": "automatic settings",
+            "D": "asynchronous settings."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "default settings"
+        },
+        {
+          "number": 11,
+          "question": "The part of system software that manages the hardware of the computer is",
+          "options": {
+            "A": "device driver",
+            "B": "executive programs",
+            "C": "operating system",
+            "D": "utility program"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "operating system"
+        },
+        {
+          "number": 12,
+          "question": "when a program instructions are being carried out by the computer, we say they are being.",
+          "options": {
+            "A": "analyzed",
+            "B": "coded",
+            "C": "executed",
+            "D": "tested"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "executed"
+        },
+        {
+          "number": 13,
+          "question": "Which of the following processes is not s function of a utility software?",
+          "options": {
+            "A": "Backup",
+            "B": "Blogging",
+            "C": "File copying",
+            "D": "File organization"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Blogging"
+        },
+        {
+          "number": 14,
+          "question": "A programming language that is used to write source codes that are independent of a particular type of a computer is called",
+          "options": {
+            "A": "assembly language",
+            "B": "high-level language",
+            "C": "low-level language",
+            "D": "machine language"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "high-level language"
+        },
+        {
+          "number": 15,
+          "question": "The programming language C++ was developed by",
+          "options": {
+            "A": "Bill Gate",
+            "B": "Bjarne Strusteup",
+            "C": "Charles Babbage",
+            "D": "David Filo"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Bjarne Strusteup"
+        },
+        {
+          "number": 16,
+          "question": "Preliminary requirements for computer program development are provided by the",
+          "options": {
+            "A": "client",
+            "B": "programmer",
+            "C": "testing officer",
+            "D": "deployment platform"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "client"
+        },
+        {
+          "number": 17,
+          "question": "In order to prevent damages caused by security breaches, use",
+          "options": {
+            "A": "firewall",
+            "B": "Рiraсу",
+            "C": "software",
+            "D": "cybercrime"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "firewall"
+        },
+        {
+          "number": 18,
+          "question": "The process used to establish communication path between two nodes, each using a modem is called",
+          "options": {
+            "A": "amplifier",
+            "B": "handshaking",
+            "C": "interacting",
+            "D": "repeater"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "handshaking"
+        },
+        {
+          "number": 19,
+          "question": "The number 10 in base ten correct to binary is",
+          "options": {
+            "A": "1101",
+            "B": "1001",
+            "C": "1010",
+            "D": "1100"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "1010"
+        },
+        {
+          "number": 20,
+          "question": "Four objects in MS Access are",
+          "options": {
+            "A": "assets, contacts, projects and tasks",
+            "B": "table, queries, forms and macros",
+            "C": "primary key, secondary key, foreign key and composite key",
+            "D": "data, database, management and system."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "table, queries, forms and macros"
+        },
+        {
+          "number": 21,
+          "question": "The three major functions of a computer are",
+          "options": {
+            "A": "process data, supply data and produce data.",
+            "B": "accept data, process data and display information",
+            "C": "accept data, produce data and produce information",
+            "D": "process data, produce data and display information"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "accept data, process data and display information"
+        },
+        {
+          "number": 22,
+          "question": "Which of the following examples represent transaction data?",
+          "options": {
+            "A": "Market conditions",
+            "B": "Management report",
+            "C": "Return to stakeholders",
+            "D": "Sales record"
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Sales record"
+        },
+        {
+          "number": 23,
+          "question": "Which of the following services is not available on an automated teller machine?",
+          "options": {
+            "A": "Cash deposit",
+            "B": "Cash withdrawal",
+            "C": "Cheque book collection",
+            "D": "Fund transfer"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Cheque book collection"
+        },
+        {
+          "number": 24,
+          "question": "Which of the following paper sizes is the largest to use under desktop publishing application?",
+          "options": {
+            "A": "A0",
+            "B": "A3",
+            "C": "A4",
+            "D": "A10"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "A0"
+        },
+        {
+          "number": 25,
+          "question": "The characteristics of the grid design system in desktop publishing application include\nI. consists of horizontal and vertical lines,\nII. defines relationships between space and columns,\nIII. defines relationships between columns and margins;\nIV. horizontal and vertical lines appear on the final document\nWhich of the following options is currect?",
+          "options": {
+            "A": "I, Il and III only",
+            "B": "I, II and IV only",
+            "C": "I, III and IV only",
+            "D": "I, II, III and IV"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "I, Il and III only"
+        },
+        {
+          "number": 26,
+          "question": "The tool that makes all content visible within a cell by displaying it on multiple lines in a spreadsheet application is called",
+          "options": {
+            "A": "Orientation",
+            "B": "Word Wrap",
+            "C": "Wrap Text",
+            "D": "Merge and Centre"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Wrap Text"
+        },
+        {
+          "number": 27,
+          "question": "The most important chip on the computer motherboard in terms of computation is the",
+          "options": {
+            "A": "graphics card.",
+            "B": "read only memory.",
+            "C": "random access memory.",
+            "D": "central processing unit."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "central processing unit."
+        },
+        {
+          "number": 28,
+          "question": "What happens when a user drags a folder from one storage medium to another storage medium? The folder is",
+          "options": {
+            "A": "moved with its contents to the second medium.",
+            "B": "copied with its contents to the second medium.",
+            "C": "deleted from both media.",
+            "D": "sent to the recycle bin."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "copied with its contents to the second medium."
+        },
+        {
+          "number": 29,
+          "question": "Figure 1 represents which of the following ports on a computer?\nFigure 1",
+          "options": {
+            "A": "Ethernet",
+            "B": "Sound",
+            "C": "HDMI",
+            "D": "USB"
+          },
+          "figure": "figures/pc2_2024_q29.png",
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Ethernet"
+        },
+        {
+          "number": 30,
+          "question": "The following arithmetic operators are carried out in QBASIC except",
+          "options": {
+            "A": "ʌ",
+            "B": "*",
+            "C": "+",
+            "D": "x"
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "x"
+        },
+        {
+          "number": 31,
+          "question": "Which of the following options is an example of a valid name of a string variable in QBASIC?",
+          "options": {
+            "A": "TEMP$",
+            "B": "$TEMP",
+            "C": "\"TEMP\"",
+            "D": "‘TEMP’"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "TEMP$"
+        },
+        {
+          "number": 32,
+          "question": "The purpose of a fire wall is to",
+          "options": {
+            "A": "protect a network against intrusion.",
+            "B": "provide secure off-site data for a network.",
+            "C": "provide a network with wireless access to the Internet.",
+            "D": "delete temporary Internet files and cookies from a network."
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "protect a network against intrusion."
+        },
+        {
+          "number": 33,
+          "question": "Which part of the IP address 172.168.4.16 represents the host name?",
+          "options": {
+            "A": "4.16",
+            "B": "168.4",
+            "C": "172.168",
+            "D": "168.4.16"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "4.16"
+        },
+        {
+          "number": 34,
+          "question": "One characteristic of a peer-to-peer network is that",
+          "options": {
+            "A": "there is a hierarchy among computers.",
+            "B": "computers are connected to a central server.",
+            "C": "each computer functions as both a client and a server",
+            "D": "the user at each computer cannot determine what data is shared on the network.6"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "each computer functions as both a client and a server"
+        },
+        {
+          "number": 35,
+          "question": "Figure 2 represents which type of topology?\nFigure 2",
+          "options": {
+            "A": "Bus topology",
+            "B": "Mesh topology",
+            "C": "Ring topology",
+            "D": "Star topology"
+          },
+          "figure": "figures/pc2_2024_q35.png",
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Bus topology"
+        },
+        {
+          "number": 36,
+          "question": "Which of the following methods of creating new table in MS Access would not need users to specify the field type and size?\nI. Creating table by using wizard\n11. Creating table by entering data\nIII. Creating table by using the design view",
+          "options": {
+            "A": "I only",
+            "B": "II only",
+            "C": "I and II only",
+            "D": "II and IV only"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "I and II only"
+        },
+        {
+          "number": 37,
+          "question": "An example of a database object in MS Access is",
+          "options": {
+            "A": "column",
+            "B": "field",
+            "C": "report",
+            "D": "row"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "report"
+        },
+        {
+          "number": 38,
+          "question": "The memo data type in MS Access is used to\nI. add table;\nII. store objects created in other programs\nIII. hold a place for picture\nWhhich of the following option is true?",
+          "options": {
+            "A": "Store long text such as comments or descriptions.",
+            "B": "I and III only",
+            "C": "II and III only",
+            "D": "1, II and III"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": true,
+          "review_note": "The paper had no correct option, so option A was rewritten. The printed wording is in original_option.",
+          "original_option": {
+            "A": "I and II only"
+          },
+          "answer": "Store long text such as comments or descriptions."
+        },
+        {
+          "number": 39,
+          "question": "Which of the following options creates a drop-down list of values in MS Access?",
+          "options": {
+            "A": "Масrо",
+            "B": "Hyperlink",
+            "C": "Memo",
+            "D": "Lookup Wizard"
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Lookup Wizard"
+        },
+        {
+          "number": 40,
+          "question": "Which of the following options is not a benefit for teachers using Information and Communications Technology?",
+          "options": {
+            "A": "Creating flexibility",
+            "B": "Sharing of resources",
+            "C": "Gains in technology literacy",
+            "D": "Increase knowledge of children learning"
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": true,
+          "review_note": "Wording is loose. D is chosen because it describes a benefit to pupils, not teachers.",
+          "answer": "Increase knowledge of children learning"
+        },
+        {
+          "number": 41,
+          "question": "ICT tools for education does not include",
+          "options": {
+            "A": "blogs",
+            "B": "group class",
+            "C": "WhatsApp group",
+            "D": "wikis"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "group class"
+        },
+        {
+          "number": 42,
+          "question": "The binary equivalent of the hexadecimal number B is",
+          "options": {
+            "A": "1001",
+            "B": "1011",
+            "C": "1100",
+            "D": "1101"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "1011"
+        },
+        {
+          "number": 43,
+          "question": "The result of the octal addition 327₈ + 245₈ is",
+          "options": {
+            "A": "554₈",
+            "B": "564₈",
+            "C": "574₈",
+            "D": "573₈"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "574₈"
+        },
+        {
+          "number": 44,
+          "question": "A formula in a spreadsheet application can start with which of the following special symbols?\nI. +\nII. =\nIII. &",
+          "options": {
+            "A": "I and II only",
+            "B": "I and III only",
+            "C": "II and III only",
+            "D": "I, II and III"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "I and II only"
+        },
+        {
+          "number": 45,
+          "question": "Pressing the control key and the alphabetic key A simultaneously on the keyboard in a spreadsheet application will",
+          "options": {
+            "A": "select the entire page.",
+            "B": "select the beginning of the page.",
+            "C": "take users to the beginning of the line.",
+            "D": "take users to the beginning of the document."
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "select the entire page."
+        },
+        {
+          "number": 46,
+          "question": "Which of the following commands separates two workbooks into individual panes?",
+          "options": {
+            "A": "Arrange",
+            "B": "Split",
+            "C": "Free Panes",
+            "D": "New Window"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": true,
+          "review_note": "'Arrange' is for two workbooks; 'Split' divides one window.",
+          "answer": "Arrange"
+        },
+        {
+          "number": 47,
+          "question": "Given the BASIC codes below\n10 LET BLUE $ = “WAEC\"\n20 LET BLUE $ = \"GHANA\"\n30 INPUT \"Input Colour\", C$\n40 PRINT C$; BLUE$\n50 END\nWhat will be displayed on line 40?",
+          "options": {
+            "A": "[Numeric] WAEC",
+            "B": "[String] WAEC",
+            "C": "[Numeric] GHANA",
+            "D": "[String] GHANA"
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "[String] GHANA"
+        },
+        {
+          "number": 48,
+          "question": "Which of the following options is an example of a valid string in QBASIC programming?",
+          "options": {
+            "A": "TEMP$",
+            "B": "$TEMP",
+            "C": "“TEMP”",
+            "D": "‘TEMP’"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "“TEMP”"
+        },
+        {
+          "number": 49,
+          "question": "The result of 5 + 3 x 4/2 - 3ʌ2 in QBASIC is",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "4",
+            "D": "7"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "2"
+        },
+        {
+          "number": 50,
+          "question": "One method of secure MS Access database to prevent accidental damage to data is to",
+          "options": {
+            "A": "sort the tables.",
+            "B": "filter the tables.",
+            "C": "use the pivot command.",
+            "D": "disable the full ribborn"
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "disable the full ribborn"
+        }
+      ]
+    },
+    {
+      "paper": "WASSCE 2024 School Candidates (SC)",
+      "year": 2024,
+      "series": "SC",
+      "paper_number": 1,
+      "type": "objective",
+      "questions": [
+        {
+          "number": 1,
+          "question": "Which of the following options represents the highest character in the hexadecimal data?",
+          "options": {
+            "A": "9",
+            "B": "6",
+            "C": "A",
+            "D": "F"
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "F"
+        },
+        {
+          "number": 2,
+          "question": "The binary representation of the hexadecimal number C3 is",
+          "options": {
+            "A": "1111.",
+            "B": "110011.",
+            "C": "1100011.",
+            "D": "11000011."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "11000011."
+        },
+        {
+          "number": 3,
+          "question": "The hexadecimal number ABC₁₆ and FBB₁₆ addition is",
+          "options": {
+            "A": "A117₁₆.",
+            "B": "1A77₁₆.",
+            "C": "71A7₁₆.",
+            "D": "771A₁₆."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "1A77₁₆."
+        },
+        {
+          "number": 4,
+          "question": "A report that shows out-of-the-ordinary data is called",
+          "options": {
+            "A": "Confidential report.",
+            "B": "Exceptional report.",
+            "C": "Formal report.",
+            "D": "Summary report."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Exceptional report."
+        },
+        {
+          "number": 5,
+          "question": "Information system include the following types except",
+          "options": {
+            "A": "Decision support system.",
+            "B": "Transaction processing system.",
+            "C": "Database management system.",
+            "D": "Management information system."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Database management system."
+        },
+        {
+          "number": 6,
+          "question": "Data by itself is not useful unless it is",
+          "options": {
+            "A": "Properly collected.",
+            "B": "Massively collected.",
+            "C": "Collected from diverse sources.",
+            "D": "Processed to obtain information."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Processed to obtain information."
+        },
+        {
+          "number": 7,
+          "question": "A mobile office created by interconnected computers and communication technologies is called",
+          "options": {
+            "A": "Electronic office.",
+            "B": "Extended office.",
+            "C": "Temporary office.",
+            "D": "Virtual office."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Virtual office."
+        },
+        {
+          "number": 8,
+          "question": "Multimedia data comprises of",
+          "options": {
+            "A": "Image and texts.",
+            "B": "Audio and graphics.",
+            "C": "Audio, text and video.",
+            "D": "Graphics, texts and bits."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Audio, text and video."
+        },
+        {
+          "number": 9,
+          "question": "The justification of elements on a desktop publishing application environment is called",
+          "options": {
+            "A": "Alignment.",
+            "B": "Balance.",
+            "C": "Contrast.",
+            "D": "Font."
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Alignment."
+        },
+        {
+          "number": 10,
+          "question": "An example of desktop application is",
+          "options": {
+            "A": "Compiler.",
+            "B": "Interpreter.",
+            "C": "Page Maker.",
+            "D": "Translator."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Page Maker."
+        },
+        {
+          "number": 11,
+          "question": "The range of papers used exclusively for envelopes in the printing industry is",
+          "options": {
+            "A": "SRA papers.",
+            "B": "A size papers.",
+            "C": "C size papers.",
+            "D": "Multipart papers."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "C size papers."
+        },
+        {
+          "number": 12,
+          "question": "An example of spreadsheet application default extension is",
+          "options": {
+            "A": ".doc.",
+            "B": ".ppt.",
+            "C": ".txt.",
+            "D": ".xls."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": ".xls."
+        },
+        {
+          "number": 13,
+          "question": "The shortcut keys to open the find dialogue box in a spreadsheet is",
+          "options": {
+            "A": "Alt+S.",
+            "B": "Ctrl+F.",
+            "C": "Shift+F.",
+            "D": "Ctrl+Shift+F."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Ctrl+F."
+        },
+        {
+          "number": 14,
+          "question": "The data in cell A3 to A6 and A8 are alphabetic because the data type in column A is",
+          "options": {
+            "A": "Boolean.",
+            "B": "Scientific.",
+            "C": "Special.",
+            "D": "Text."
+          },
+          "figure": "figures/sc_2024_q14_q15.png",
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Text."
+        },
+        {
+          "number": 15,
+          "question": "The content #REF! in cell F4 means that",
+          "options": {
+            "A": "The formula used is wrong.",
+            "B": "The width of the cell is small.",
+            "C": "The formula refers to a non-existing cell.",
+            "D": "There has been a division of zero in the formula."
+          },
+          "figure": "figures/sc_2024_q14_q15.png",
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "The formula refers to a non-existing cell."
+        },
+        {
+          "number": 16,
+          "question": "If 5 is in cell A1,10 is in cell C1, and 20 is in cell E1, the correct function to compute the product of the numbers is",
+          "options": {
+            "A": "=PRODUCT(A1.E1.C1).",
+            "B": "=PRODUCT(A1,E1,C1).",
+            "C": "=PRODUCT(A1:E1:C1).",
+            "D": "=PRIDUCT(A1xE1xC1)."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "=PRODUCT(A1,E1,C1)."
+        },
+        {
+          "number": 17,
+          "question": "The two major type of computer memory are",
+          "options": {
+            "A": "Volatile and primary memory.",
+            "B": "Primary and firmware memory.",
+            "C": "Primary and secondary memory.",
+            "D": "Non-votatile and secondary memory."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Primary and secondary memory."
+        },
+        {
+          "number": 18,
+          "question": "Which of the following component is not an on-board device on a computer motherboard?",
+          "options": {
+            "A": "BIOS chip.",
+            "B": "CMOS battery.",
+            "C": "Hard disk drive.",
+            "D": "Underlying circuitry."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Hard disk drive."
+        },
+        {
+          "number": 19,
+          "question": "Which of the following memory devices is programmed at the time of manufacturing?",
+          "options": {
+            "A": "EPROM",
+            "B": "PROM",
+            "C": "RAM",
+            "D": "ROM"
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "ROM"
+        },
+        {
+          "number": 20,
+          "question": "The following basic operations are found in machine cycle except",
+          "options": {
+            "A": "Comparing.",
+            "B": "Decoding.",
+            "C": "Extracting.",
+            "D": "Pipelining."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Pipelining."
+        },
+        {
+          "number": 21,
+          "question": "Non-impact printers used the following technologies except",
+          "options": {
+            "A": "Chemical.",
+            "B": "Electrostatic.",
+            "C": "Ribbon.",
+            "D": "Xerographic."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Ribbon."
+        },
+        {
+          "number": 22,
+          "question": "The function of the Arithmetic Logic Unit is to:\nI.  Store data;\nII. Perform comparison;\nIII. Perform arithmetic operations.\nWhich of the following options is correct?",
+          "options": {
+            "A": "I and II only",
+            "B": "I and III only",
+            "C": "II and III only",
+            "D": "I, II and III"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "II and III only"
+        },
+        {
+          "number": 23,
+          "question": "Which of the following ports on a computer system is appropriate for a modem connection?",
+          "options": {
+            "A": "Parallel spot",
+            "B": "Serial port",
+            "C": "SCSI port",
+            "D": "Video adapter port"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Serial port"
+        },
+        {
+          "number": 24,
+          "question": "The default page of the website is called",
+          "options": {
+            "A": "Google page.",
+            "B": "Home page.",
+            "C": "Mozilla page.",
+            "D": "Web page"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Home page."
+        },
+        {
+          "number": 25,
+          "question": "Which of the following software co-ordinates the interaction of computer devices?",
+          "options": {
+            "A": "Browse.",
+            "B": "Firmware.",
+            "C": "System software.",
+            "D": "Application software."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "System software."
+        },
+        {
+          "number": 26,
+          "question": "The translation of mnemonies to binary numbers is done by the use of",
+          "options": {
+            "A": "assembler",
+            "B": "compiler",
+            "C": "interpreter",
+            "D": "pseudocode"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "assembler"
+        },
+        {
+          "number": 27,
+          "question": "The operating system is responsible for the following activities on a computer except",
+          "options": {
+            "A": "running application",
+            "B": "Providing user interface",
+            "C": "running on application platform",
+            "D": "controlling and managing filesystem"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "running on application platform"
+        },
+        {
+          "number": 28,
+          "question": "Batch processing allows a",
+          "options": {
+            "A": "Program to be execute at a particular time.",
+            "B": "Single user at a time to use it in an interactive mode.",
+            "C": "Number of transactions to be execute at apparently the same time.",
+            "D": "Used to submit that specifications of a job in advance before processing begins."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Used to submit that specifications of a job in advance before processing begins."
+        },
+        {
+          "number": 29,
+          "question": "Flowchart are used for",
+          "options": {
+            "A": "Coding.",
+            "B": "Algorithm design.",
+            "C": "Problem analysis.",
+            "D": "Problem definition."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Algorithm design."
+        },
+        {
+          "number": 30,
+          "question": "The programming language C was developed by",
+          "options": {
+            "A": "Alan Kay.",
+            "B": "Alan Colemerauer.",
+            "C": "Dennis Ritche.",
+            "D": "Philippe Khan."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Dennis Ritche."
+        },
+        {
+          "number": 31,
+          "question": "Which of the following client’s input is required during the analysis of a computer program design?",
+          "options": {
+            "A": "Client absence",
+            "B": "Client continuous interactions",
+            "C": "Client direction at the end of design",
+            "D": "Client interaction during contractural stage"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Client continuous interactions"
+        },
+        {
+          "number": 32,
+          "question": "Computer programming error that cause the code generated not to produce the intended results is referred to as",
+          "options": {
+            "A": "Bug.",
+            "B": "Logic.",
+            "C": "Runtime.",
+            "D": "Syntax."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Logic."
+        },
+        {
+          "number": 33,
+          "question": "Which of the following statement is true for a computer program?",
+          "options": {
+            "A": "Dry running is performed on the computer.",
+            "B": "Syntax error are detected at the execution stage.",
+            "C": "Runtime error are detected at the compiler stage.",
+            "D": "Compiler reads the entire source code before converting to object code."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Compiler reads the entire source code before converting to object code."
+        },
+        {
+          "number": 34,
+          "question": "How many times will the statement line 100 and 120 be executed?",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+          },
+          "context": "20 LET K=2\n40 LET L=9\n60 LET SUM=0\n80 FOR J=K TO L STEP 2\n100 SUN=SUM+J^2\n120 PRINT\"ANSWER=\", SUM\n140 NEXT J\n160 END",
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "4"
+        },
+        {
+          "number": 35,
+          "question": "Which of the following options best represents the sequence of an output from the program?",
+          "options": {
+            "A": "2, 4",
+            "B": "4, 20, 36",
+            "C": "4, 16, 34, 64",
+            "D": "4, 20, 56, 120"
+          },
+          "context": "20 LET K=2\n40 LET L=9\n60 LET SUM=0\n80 FOR J=K TO L STEP 2\n100 SUN=SUM+J^2\n120 PRINT\"ANSWER=\", SUM\n140 NEXT J\n160 END",
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": true,
+          "review_note": "Line 100 is misprinted as SUN. D assumes it should be SUM. As printed, the program prints 0 each time.",
+          "answer": "4, 20, 56, 120"
+        },
+        {
+          "number": 36,
+          "question": "The line of code that illustrates an assignment statement is",
+          "options": {
+            "A": "60",
+            "B": "120",
+            "C": "140",
+            "D": "160"
+          },
+          "context": "20 LET K=2\n40 LET L=9\n60 LET SUM=0\n80 FOR J=K TO L STEP 2\n100 SUN=SUM+J^2\n120 PRINT\"ANSWER=\", SUM\n140 NEXT J\n160 END",
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "60"
+        },
+        {
+          "number": 37,
+          "question": "Why is VPN important in networking security?",
+          "options": {
+            "A": "It help filtering packets.",
+            "B": "It help to disrupt the target system and business.",
+            "C": "It prevent unauthorized people from eavesdropping on traffic.",
+            "D": "It provides formidable method for user or device authentication."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "It prevent unauthorized people from eavesdropping on traffic."
+        },
+        {
+          "number": 38,
+          "question": "The media access control address which is sometimes called a physical address uniquely identifies the",
+          "options": {
+            "A": "SIMM card.",
+            "B": "USB card.",
+            "C": "VGA card.",
+            "D": "Network adapter."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Network adapter."
+        },
+        {
+          "number": 39,
+          "question": "Computer network IP address structure has been divided into how many octets?",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "4"
+        },
+        {
+          "number": 40,
+          "question": "The prevention of computer crime includes the following except",
+          "options": {
+            "A": "Creating regular backups.",
+            "B": "Physical protecting the computer.",
+            "C": "Protecting your computer with security software.",
+            "D": "Choosing strong password and keeping them safe."
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": true,
+          "review_note": "A is chosen because backups limit damage rather than prevent crime.",
+          "answer": "Creating regular backups."
+        },
+        {
+          "number": 41,
+          "question": "If the sending host in figure 2 is using the IP address 192.168.17.10, and the receiving host is using 192.168.17.30, which of the following IP address is the correct subnet mask for the network created?",
+          "options": {
+            "A": "255.255.255.0",
+            "B": "255.255.255.250",
+            "C": "255.255.255.254",
+            "D": "255.255.255.255"
+          },
+          "figure": "figures/sc_2024_q41.png",
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "255.255.255.0"
+        },
+        {
+          "number": 42,
+          "question": "The appropriate data type that can be used to store customer’s telephone numbers is",
+          "options": {
+            "A": "DATE.",
+            "B": "MEMO.",
+            "C": "NUMBER.",
+            "D": "TEXT."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "TEXT."
+        },
+        {
+          "number": 43,
+          "question": "Figure 3 represents which of the following ports on a computer?",
+          "options": {
+            "A": "Ethernet",
+            "B": "HDMI",
+            "C": "Microphone",
+            "D": "USB"
+          },
+          "figure": "figures/sc_2024_q43.png",
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "USB"
+        },
+        {
+          "number": 44,
+          "question": "Which of the following database keys uniquely identifies a record?",
+          "options": {
+            "A": "Duplicate key",
+            "B": "Foreign key",
+            "C": "Indexing key",
+            "D": "Primary key"
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Primary key"
+        },
+        {
+          "number": 45,
+          "question": "Which of the following options is used to define field to display the symbol #### when entering data in MS Access?",
+          "options": {
+            "A": "IME Mode",
+            "B": "Input Mask",
+            "C": "Indexed",
+            "D": "Validation Rule"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Input Mask"
+        },
+        {
+          "number": 46,
+          "question": "Which of the following arrangements best describes the hierarchy?\nI.  File\nII. Field\nIII. Character\nIV. Record",
+          "options": {
+            "A": "III, I, IV, and II",
+            "B": "II, III, I and IV",
+            "C": "III, II, IV and I",
+            "D": "II, III, IV and I"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "III, II, IV and I"
+        },
+        {
+          "number": 47,
+          "question": "How can a user edit relationship already established between two tables in MS Access?\nI.  Double click the relationship line\nII. Click the relationship line and choose Edit\nIII. Righ click the relationship line and choose Edit Relationship",
+          "options": {
+            "A": "I and II only",
+            "B": "I and III only",
+            "C": "II and III only",
+            "D": "I, II, and III"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": true,
+          "review_note": "Statement II is vague, so D could be argued.",
+          "answer": "I and III only"
+        },
+        {
+          "number": 48,
+          "question": "Wide usages os ICT tools resulted in",
+          "options": {
+            "A": "Less advertising.",
+            "B": "Telecommuting.",
+            "C": "Decrease in processing speed.",
+            "D": "Slowing down of the country."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Telecommuting."
+        },
+        {
+          "number": 49,
+          "question": "The following terms are database object except",
+          "options": {
+            "A": "Query.",
+            "B": "Report.",
+            "C": "Relationship.",
+            "D": "Table."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Relationship."
+        },
+        {
+          "number": 50,
+          "question": "What happened when a user release the mouse pointer after dropping the primary key of a table into the foreign key of another table in MS Access?",
+          "options": {
+            "A": "A relationship is created.",
+            "B": "A connector symbol is created.",
+            "C": "A connecting line becomes visible.",
+            "D": "Edit relationship dialog box appears."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Edit relationship dialog box appears."
+        }
+      ]
+    },
+    {
+      "paper": "WASSCE 2025 Private Candidates, First Series (PC1)",
+      "year": 2025,
+      "series": "PC1",
+      "paper_number": 1,
+      "type": "objective",
+      "questions": [
+        {
+          "number": 1,
+          "question": "Which of the following processes shows the ascending order of data hierarchy?",
+          "options": {
+            "A": "Bit-byte-field-record-file-database.",
+            "B": "Bit-byte-database-field-record-file",
+            "C": "Bit-byte-record-field-database-file",
+            "D": "Bit-byte-file-field-record-database"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": true,
+          "review_note": "The paper had no correct option, so option A was rewritten. The printed wording is in original_option.",
+          "original_option": {
+            "A": "Bit-byte-field-record-database-file"
+          },
+          "answer": "Bit-byte-field-record-file-database."
+        },
+        {
+          "number": 2,
+          "question": "Reading through pages on the Internet is technically described as",
+          "options": {
+            "A": "chatting",
+            "B": "pinging",
+            "C": "surfing",
+            "D": "twitting."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "surfing"
+        },
+        {
+          "number": 3,
+          "question": "Decision makers who are concerned with short-term operational problems and decision making are referred to as",
+          "options": {
+            "A": "managers",
+            "B": "supervisors.",
+            "C": "middle managers.",
+            "D": "executive managers"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "supervisors."
+        },
+        {
+          "number": 4,
+          "question": "In Desktop publishing, a design plan is also called",
+          "options": {
+            "A": "row.",
+            "B": "grid.",
+            "C": "margin.",
+            "D": "balance."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "grid."
+        },
+        {
+          "number": 5,
+          "question": "The symbol that preceeds a number to make it a label in a Spreadsheet application is the",
+          "options": {
+            "A": "equal sign.",
+            "B": "quotation sign.",
+            "C": "apostrophe sign.",
+            "D": "underscore sign."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "apostrophe sign."
+        },
+        {
+          "number": 6,
+          "question": "Magnetic disk data is organised on the platter in a concentric sets called",
+          "options": {
+            "A": "block",
+            "B": "head.",
+            "C": "track",
+            "D": "sector."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "track"
+        },
+        {
+          "number": 7,
+          "question": "A computer program that combines two or mere applications into a single unified package is called",
+          "options": {
+            "A": "custom software",
+            "B": "integrated software",
+            "C": "specialised software",
+            "D": "off-the-shelf software."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "integrated software"
+        },
+        {
+          "number": 8,
+          "question": "The structure of statements in QBASIC programming is know",
+          "options": {
+            "A": "bugs",
+            "B": "syntax",
+            "C": "string",
+            "D": "variables."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "syntax"
+        },
+        {
+          "number": 9,
+          "question": "Which of the following HTML table tags allows a user to add a descriptive title that appears above the table by default?",
+          "options": {
+            "A": "<title>",
+            "B": "<name>",
+            "C": "<border>",
+            "D": "<caption>"
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "<caption>"
+        },
+        {
+          "number": 10,
+          "question": "The layer responsible for dialogue cumrud in the OSI model is the",
+          "options": {
+            "A": "session layer.",
+            "B": "network layer",
+            "C": "physical layer",
+            "D": "application layer"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "session layer."
+        },
+        {
+          "number": 11,
+          "question": "The object that stores commands to help retrieve data from a created database is called a",
+          "options": {
+            "A": "form",
+            "B": "table",
+            "C": "report",
+            "D": "query"
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "query"
+        },
+        {
+          "number": 12,
+          "question": "The binary number 101 0110, converts to decimal as",
+          "options": {
+            "A": "86",
+            "B": "1375",
+            "C": "5357",
+            "D": "5375"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": true,
+          "review_note": "The paper had no correct option, so option A was rewritten. The printed wording is in original_option.",
+          "original_option": {
+            "A": "1357"
+          },
+          "answer": "86"
+        },
+        {
+          "number": 13,
+          "question": "The octal fraction 0.65 converts to binary as",
+          "options": {
+            "A": "0.110011₂",
+            "B": "0.110101₂",
+            "C": "0.110110₂",
+            "D": "0.110100₂"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "0.110101₂"
+        },
+        {
+          "number": 14,
+          "question": "False information dissemination in the broadcast of information technology assignment must have come from",
+          "options": {
+            "A": "wrong input selection",
+            "B": "inadequate information.",
+            "C": "number of users of the system.",
+            "D": "virus infection of the computer system"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": true,
+          "review_note": "Opinion-style question; B or D could be argued.",
+          "answer": "wrong input selection"
+        },
+        {
+          "number": 15,
+          "question": "Which of the following statements is not a goal of a Transaction Processing System?",
+          "options": {
+            "A": "Capture, process and store transactions",
+            "B": "Produce standard reports used for management decision making",
+            "C": "Produce a variety of documents related to routine business activities",
+            "D": "Reduce manual effort asociated with processing business transactions"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Produce standard reports used for management decision making"
+        },
+        {
+          "number": 16,
+          "question": "A non-dedicated office making use of interconnected computers and communication technologies is called",
+          "options": {
+            "A": "virtual office.",
+            "B": "extended office.",
+            "C": "electronic office.",
+            "D": "temporary office."
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "virtual office."
+        },
+        {
+          "number": 17,
+          "question": "Desktop publishing rely on hardware support such as\nI. Low resolution monitors\nII. High resolution scanners\nIII. Low resolution scanners\nIV. High resolution monitors\nWhich of the following options will provide the best support?",
+          "options": {
+            "A": "I and II only",
+            "B": "II and III only",
+            "C": "II and IV only",
+            "D": "III and IV only"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "II and IV only"
+        },
+        {
+          "number": 18,
+          "question": "Which of the following formulae will display the current minutes past the hour of the clock in a Spreadsheet application?",
+          "options": {
+            "A": "=MINUTE()",
+            "B": "=MINUTE(NOW())",
+            "C": "=MINUTE(YEAR())",
+            "D": "=MINUTE (HOUR(NOW())"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "=MINUTE(NOW())"
+        },
+        {
+          "number": 19,
+          "question": "The following options are means of disk organization except",
+          "options": {
+            "A": "tracks.",
+            "B": "heads.",
+            "C": "sectors",
+            "D": "cylinders."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "heads."
+        },
+        {
+          "number": 20,
+          "question": "The bus that transfers actual binary data between components within a computer is called",
+          "options": {
+            "A": "cache",
+            "B": "register.",
+            "C": "data bus",
+            "D": "address bus"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "data bus"
+        },
+        {
+          "number": 21,
+          "question": "The copyrighted software that is available for use at no cost is called",
+          "options": {
+            "A": "liveware",
+            "B": "firmware.",
+            "C": "freeware.",
+            "D": "ransomeware."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "freeware."
+        },
+        {
+          "number": 22,
+          "question": "Computer software can be categorised into",
+          "options": {
+            "A": "software and utility.",
+            "B": "system and application.",
+            "C": "backup and application.",
+            "D": "backup and compression."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "system and application."
+        },
+        {
+          "number": 23,
+          "question": "The interpreter of a programming language is used to",
+          "options": {
+            "A": "perform dry run of codes on the computer,",
+            "B": "detect runtime errors at the compilation stage",
+            "C": "convert source codes into object code statement",
+            "D": "simulate the entire source code before converting into object code."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "convert source codes into object code statement"
+        },
+        {
+          "number": 24,
+          "question": "The term class as used in Object Oriented Programming refers to",
+          "options": {
+            "A": "a constant.",
+            "B": "a variable.",
+            "C": "a collection of objects.",
+            "D": "an instance of an object."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "a collection of objects."
+        },
+        {
+          "number": 25,
+          "question": "To prevent intruders from tapping into a communication network, the best cable to use is the",
+          "options": {
+            "A": "coaxial cable.",
+            "B": "optical fibre cable.",
+            "C": "shielded twisted pair cable.",
+            "D": "unshielded twisted pair cable."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "optical fibre cable."
+        },
+        {
+          "number": 26,
+          "question": "Which of the following protocols uploads files to the host device?",
+          "options": {
+            "A": "FTP",
+            "B": "POP",
+            "C": "TCP",
+            "D": "DNS"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "FTP"
+        },
+        {
+          "number": 27,
+          "question": "Which of the following field names is valid in a database application?",
+          "options": {
+            "A": "FirstName",
+            "B": "First/Name",
+            "C": "First&Name",
+            "D": "First%Name"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "FirstName"
+        },
+        {
+          "number": 28,
+          "question": "Which of the following fields has 8-bytes width?",
+          "options": {
+            "A": "Memo",
+            "B": "Number",
+            "C": "Date/Time",
+            "D": "Hyperlink"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Date/Time"
+        },
+        {
+          "number": 29,
+          "question": "A simultaneous two-way video and audio transmission over multiple locations is called",
+          "options": {
+            "A": "podcast",
+            "B": "live cast",
+            "C": "telecommuting.",
+            "D": "video conferencing."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "video conferencing."
+        },
+        {
+          "number": 30,
+          "question": "Which of the following commands is used to bring an object closer to the front so that it is hidden behind fewer objects when arranging objects in a Desktop publication?",
+          "options": {
+            "A": "Send to back",
+            "B": "Bring to front",
+            "C": "Bring forward",
+            "D": "Bring backward"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Bring forward"
+        },
+        {
+          "number": 31,
+          "question": "Which of the following computer keyboard shortcut keys will move the cursor to the previous worksheet?",
+          "options": {
+            "A": "Ctrl+Tab",
+            "B": "Shift+Tab",
+            "C": "Ctrl+PgDn",
+            "D": "Ctrl+PgUp"
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Ctrl+PgUp"
+        },
+        {
+          "number": 32,
+          "question": "If today's date is 20/01/2025, what will be the output when a user enters today()+1 into a Spreadsheet cell?",
+          "options": {
+            "A": "20/02/2025",
+            "B": "21/01/2025",
+            "C": "20/02/2026",
+            "D": "21/01/2026"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "21/01/2025"
+        },
+        {
+          "number": 33,
+          "question": "Concatenation of text in a Spreadsheet application can be done using the",
+          "options": {
+            "A": "hash",
+            "B": "apostrophe",
+            "C": "ampersand",
+            "D": "exclamation"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "ampersand"
+        },
+        {
+          "number": 34,
+          "question": "Data travels within the computer system from one location to another using",
+          "options": {
+            "A": "bus.",
+            "B": "path",
+            "C": "port",
+            "D": "cable"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "bus."
+        },
+        {
+          "number": 35,
+          "question": "Which of the following components is responsible for communication between executing of programs and external devices?",
+          "options": {
+            "A": "RAM",
+            "B": "ROM",
+            "C": "BIOS",
+            "D": "CMOS"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "BIOS"
+        },
+        {
+          "number": 36,
+          "question": "The most likely consequence of a sudden power outage to a computer in operation is",
+          "options": {
+            "A": "loss of data",
+            "B": "RAM damage.",
+            "C": "electrical shock",
+            "D": "monitor damage."
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "loss of data"
+        },
+        {
+          "number": 37,
+          "question": "Which of the following voltage levels are used respectively by digital circuits in the monitors and motherboard inside the system unit?",
+          "options": {
+            "A": "+5/-12",
+            "B": "+5/+12",
+            "C": "-5/-12",
+            "D": "-5/+12"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "+5/+12"
+        },
+        {
+          "number": 38,
+          "question": "The program used to optimize the amount of space that is used by a disk is called",
+          "options": {
+            "A": "backup",
+            "B": "compression.",
+            "C": "partitioning",
+            "D": "defragmentation."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": true,
+          "review_note": "Compression (B) saves space; defragmentation (D) is often called disk optimisation.",
+          "answer": "compression."
+        },
+        {
+          "number": 39,
+          "question": "A pop-up window that appears on the screen and displays information from a particular application to the umer is a",
+          "options": {
+            "A": "control box",
+            "B": "dialogat box",
+            "C": "drop-down mena",
+            "D": "fly-out menu"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "dialogat box"
+        },
+        {
+          "number": 40,
+          "question": "To print the 100^(th) item of the array K in a QBASIC program, use the command",
+          "options": {
+            "A": "PRINT 100.",
+            "B": "PRINT K * 100",
+            "C": "PRINT K(100).",
+            "D": "PRINT “K(100)”"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "PRINT K(100)."
+        },
+        {
+          "number": 41,
+          "question": "Intra-page links in HTML are identified with the symbol",
+          "options": {
+            "A": "!",
+            "B": "#",
+            "C": "$",
+            "D": "%"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "#"
+        },
+        {
+          "number": 42,
+          "question": "Which of the following operators selects a record when one condition is satisfied?",
+          "options": {
+            "A": "OR",
+            "B": "AND",
+            "C": "NOT",
+            "D": "XOR"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "OR"
+        },
+        {
+          "number": 43,
+          "question": "The QBASIC command DIM A(3, 12) means the array A is",
+          "options": {
+            "A": "assigned to hold 15 items of data.",
+            "B": "dimensioned to hold 36 items of data.",
+            "C": "dimensioned to hold 312 items of data",
+            "D": "assigned to hold a range of 3 to 12 items of data"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "dimensioned to hold 36 items of data."
+        },
+        {
+          "number": 44,
+          "question": "The command that is used to detect the presence of a computer on a network is called",
+          "options": {
+            "A": "ping",
+            "B": "netsh",
+            "C": "netstat",
+            "D": "ipconfig"
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "ping"
+        },
+        {
+          "number": 45,
+          "question": "One advantage of the bus tology even be stor apology is that, the bus topology",
+          "options": {
+            "A": "is stronger than the sat topology",
+            "B": "is more expensive than the star topology",
+            "C": "requires less cable lengh than the star topology",
+            "D": "requires special skills to disassemble than the star topologys"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "requires less cable lengh than the star topology"
+        },
+        {
+          "number": 46,
+          "question": "Movement of data from point A to point B in Figure 1 is by broadcasting\nFigure 1",
+          "options": {
+            "A": "to all networks.",
+            "B": "through a multicast.",
+            "C": "in the middle of the link.",
+            "D": "through point-to-point transmission."
+          },
+          "figure": "figures/pc1_2025_q46.png",
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "to all networks."
+        },
+        {
+          "number": 47,
+          "question": "A database language that informs the database management system about the whole data structure and schema is called",
+          "options": {
+            "A": "DCL",
+            "B": "DDL",
+            "C": "DLL",
+            "D": "DML."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "DDL"
+        },
+        {
+          "number": 48,
+          "question": "The logical operator used when selecting records in a database that always meets twe provided criteria is",
+          "options": {
+            "A": "OR",
+            "B": "AND.",
+            "C": "NOT.",
+            "D": "XOR."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "AND."
+        },
+        {
+          "number": 49,
+          "question": "The technique of checking input data against specified criteria is referred to as",
+          "options": {
+            "A": "data check.",
+            "B": "data control.",
+            "C": "data validation.",
+            "D": "data verification."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "data validation."
+        },
+        {
+          "number": 50,
+          "question": "A company introduced a new software that the IT staff are not conversant with. As the IT manager of the company, which of the following advice would you suggest to the company owner for optimal use of the software?",
+          "options": {
+            "A": "Employ more IT staff",
+            "B": "Sack the old IT staff and employ new staff",
+            "C": "Retrain the IT staff on the use of the new software",
+            "D": "Retrain the IT staff on the use of the existing software"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Retrain the IT staff on the use of the new software"
+        }
+      ]
+    },
+    {
+      "paper": "WASSCE 2025 School Candidates (SC)",
+      "year": 2025,
+      "series": "SC",
+      "paper_number": 1,
+      "type": "objective",
+      "questions": [
+        {
+          "number": 1,
+          "question": "Two elements of control in organizational management are authority and",
+          "options": {
+            "A": "Direction.",
+            "B": "Application.",
+            "C": "Information.",
+            "D": "Employment."
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Direction."
+        },
+        {
+          "number": 2,
+          "question": "The technology and the system that use computers and telecommunications to process information best describes",
+          "options": {
+            "A": "Telecom engineering.",
+            "B": "Computer technology.",
+            "C": "Computer engineering.",
+            "D": "Information technology."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Information technology."
+        },
+        {
+          "number": 3,
+          "question": "The visual perception of motion that is repetitive in Desktop publishing application is called",
+          "options": {
+            "A": "Rhythm.",
+            "B": "Contrast.",
+            "C": "Emphasis",
+            "D": "Movement."
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Rhythm."
+        },
+        {
+          "number": 4,
+          "question": "The spreadsheet program feature that quickly completes series of data in cells is called",
+          "options": {
+            "A": "Auto Fill.",
+            "B": "Auto Type.",
+            "C": "Auto Correct.",
+            "D": "Auto Complete."
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Auto Fill."
+        },
+        {
+          "number": 5,
+          "question": "The part of the computer microprocessor which contains high-speed storage locations that temporarily holds data and instructions is called",
+          "options": {
+            "A": "RAM.",
+            "B": "ROM.",
+            "C": "POST.",
+            "D": "REGISTER."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "REGISTER."
+        },
+        {
+          "number": 6,
+          "question": "The set of microinstructions and programs in the read only memory of the computer is called",
+          "options": {
+            "A": "Adware.",
+            "B": "Firmware.",
+            "C": "Liveware",
+            "D": "Malware."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Firmware."
+        },
+        {
+          "number": 7,
+          "question": "The computer programming language specifically developed for business solutions is",
+          "options": {
+            "A": "ADA.",
+            "B": "JAVA.",
+            "C": "BASIC.",
+            "D": "COBOL"
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "COBOL"
+        },
+        {
+          "number": 8,
+          "question": "The only symbol in a flowchart diagram that always has two execution flows from it is called",
+          "options": {
+            "A": "Delay.",
+            "B": "Process.",
+            "C": "Decision.",
+            "D": "Connector."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Decision."
+        },
+        {
+          "number": 9,
+          "question": "The wireless communication in which only one person can talk at a time is called",
+          "options": {
+            "A": "Duplex.",
+            "B": "Simplex.",
+            "C": "Full duplex.",
+            "D": "Half duplex."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Half duplex."
+        },
+        {
+          "number": 10,
+          "question": "A relational database consists of a collection of",
+          "options": {
+            "A": "Files.",
+            "B": "Fields.",
+            "C": "Tables.",
+            "D": "Records."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Tables."
+        },
+        {
+          "number": 11,
+          "question": "How many types of number systems are used in computers?",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "4"
+        },
+        {
+          "number": 12,
+          "question": "One of the duties of an information systems professional is to",
+          "options": {
+            "A": "Build systems alone.",
+            "B": "Use outsourcing intellectuals.",
+            "C": "Run from business to business.",
+            "D": "Understand a company’s operations."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Understand a company’s operations."
+        },
+        {
+          "number": 13,
+          "question": "The basic components of Decision Support System are:\nI.  Database;\nII. Model base;\nIII. DSS Software System\nWhich of the following options is correct?",
+          "options": {
+            "A": "I and II only",
+            "B": "I and III only",
+            "C": "II and III only",
+            "D": "I, II, and III"
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "I, II, and III"
+        },
+        {
+          "number": 14,
+          "question": "Which of the following options Have become more important due to the increased use of computers over the internet and the World Wide Web?",
+          "options": {
+            "A": "Natural disaster",
+            "B": "Malicious deletions",
+            "C": "Hardware malfunction",
+            "D": "Data integrity and security"
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Data integrity and security"
+        },
+        {
+          "number": 15,
+          "question": "The three basic shapes in Desktop publishing applications are",
+          "options": {
+            "A": "Square, circle, and triangle.",
+            "B": "Square, circle, and rectangle.",
+            "C": "Sphere, octagon, triangle.",
+            "D": "Sphere, octagon, and rectangle."
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": true,
+          "review_note": "Depends on the textbook; square, circle and rectangle (B) could be argued.",
+          "answer": "Square, circle, and triangle."
+        },
+        {
+          "number": 16,
+          "question": "The type of cell referencing in a spreadsheet formula that adjusts the cell references automatically when the formula is copied to another cell is called",
+          "options": {
+            "A": "Mixed cell referencing.",
+            "B": "Relative cell referencing.",
+            "C": "Absolute cell referencing.",
+            "D": "In-between cell referencing."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Relative cell referencing."
+        },
+        {
+          "number": 17,
+          "question": "To able to display images on the computer screen, the system unit must have a",
+          "options": {
+            "A": "PCL connector",
+            "B": "Network interface card",
+            "C": "Video display controller",
+            "D": "Graphical interface card"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Video display controller"
+        },
+        {
+          "number": 18,
+          "question": "The computer mouse is best used to perform the action of",
+          "options": {
+            "A": "Booting.",
+            "B": "Loading.",
+            "C": "Starting.",
+            "D": "Pointing."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Pointing."
+        },
+        {
+          "number": 19,
+          "question": "A collection of programs used to perform maintenance tasks on a computer system is",
+          "options": {
+            "A": "Utility.",
+            "B": "Systems.",
+            "C": "Software.",
+            "D": "Applications."
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Utility."
+        },
+        {
+          "number": 20,
+          "question": "Settings that are automatically used by programs unless the user specifies otherwise is called",
+          "options": {
+            "A": "User settings",
+            "B": "Default settings.",
+            "C": "Automatic settings.",
+            "D": "Asynchronous settings."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Default settings."
+        },
+        {
+          "number": 21,
+          "question": "Which of the following texts is an example of a valid string in QBASIC programming",
+          "options": {
+            "A": "‘TEMP’",
+            "B": "“TEMP”",
+            "C": "$TEMP",
+            "D": "TEMP$"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "“TEMP”"
+        },
+        {
+          "number": 22,
+          "question": "The HTML tag <td width = “20”> means that the horizontal width of the cell is 20",
+          "options": {
+            "A": "Pixels of the browser width.",
+            "B": "Percent of the browser width.",
+            "C": "Millimetres of the browser width.",
+            "D": "Centimetres of the browser width."
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Pixels of the browser width."
+        },
+        {
+          "number": 23,
+          "question": "A network component directing other computers and devices on a network regarding where to access resources needed is the",
+          "options": {
+            "A": "Hub.",
+            "B": "Server.",
+            "C": "Router.",
+            "D": "Switch."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": true,
+          "review_note": "A router (C) could be argued.",
+          "answer": "Server."
+        },
+        {
+          "number": 24,
+          "question": "The weakening of a signal strength as it travels along a transmission medium is referred to as",
+          "options": {
+            "A": "Crosstalk.",
+            "B": "Handshake.",
+            "C": "Attenuation.",
+            "D": "Interference."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Attenuation."
+        },
+        {
+          "number": 25,
+          "question": "Changing the data for some database applications can have undesirable consequences called",
+          "options": {
+            "A": "Data discrepancies.",
+            "B": "Transitive dependencies.",
+            "C": "Modification anomalies.",
+            "D": "Referential integrity constraints"
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Modification anomalies."
+        },
+        {
+          "number": 26,
+          "question": "The database command that allows a user to enter **** instead of the actual characters is the",
+          "options": {
+            "A": "Index.",
+            "B": "IME Mode.",
+            "C": "Input Mask.",
+            "D": "Validation Rule."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Input Mask."
+        },
+        {
+          "number": 27,
+          "question": "The best technologies for effective utilization of ICT in education is online",
+          "options": {
+            "A": "Betting.",
+            "B": "Forms.",
+            "C": "Games.",
+            "D": "Transactions."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": true,
+          "review_note": "The question is unclear. C is a best guess.",
+          "answer": "Games."
+        },
+        {
+          "number": 28,
+          "question": "The binary representation 100110₂ is numerically equivalent to the",
+          "options": {
+            "A": "Octal representation of 46.",
+            "B": "Denary representation of 46.",
+            "C": "Decimal representation of 46.",
+            "D": "Hexadecimal representation of 46."
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Octal representation of 46."
+        },
+        {
+          "number": 29,
+          "question": "The binary equivalent for the decimal number 93 is",
+          "options": {
+            "A": "1101110₂",
+            "B": "1011101₂",
+            "C": "1100101₂",
+            "D": "1010111₂"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "1011101₂"
+        },
+        {
+          "number": 30,
+          "question": "In Desktop publishing applications, the quality of the designs and products is typically measured in",
+          "options": {
+            "A": "GIG.",
+            "B": "GIF",
+            "C": "JPN.",
+            "D": "DPI."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "DPI."
+        },
+        {
+          "number": 31,
+          "question": "The number of cells involved in the spreadsheet worksheet range D2:F3 is",
+          "options": {
+            "A": "4.",
+            "B": "6.",
+            "C": "8.",
+            "D": "10."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "6."
+        },
+        {
+          "number": 32,
+          "question": "To move a worksheet from one location to another in a spreadsheet application;",
+          "options": {
+            "A": "Click on the sheet, the select the new location.",
+            "B": "Click on the sheet, hold and drag to the new location.",
+            "C": "Right-click on the sheet and click on the new location.",
+            "D": "Double-click on the sheet and click on the new location."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Click on the sheet, hold and drag to the new location."
+        },
+        {
+          "number": 33,
+          "question": "Which of the following statements will compute the bonus of staff members correctly, if all of them receive a bonus of GMD500.00 and a further 5% of their salary for each year of service?",
+          "options": {
+            "A": "BONUS = yearOFservice * salary + 500 * 0.05",
+            "B": "BONUS = 500 + yearOFservice * salary * 0.05",
+            "C": "BONUS = salary * 0.05 + yearOFservice + 500",
+            "D": "BONUS = (500 = yearOFservice) * salary * 0.05"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "BONUS = 500 + yearOFservice * salary * 0.05"
+        },
+        {
+          "number": 34,
+          "question": "The use of the heat sink on the computer motherboard is to",
+          "options": {
+            "A": "Warm the processor.",
+            "B": "Keep the processor cool.",
+            "C": "Help in the computation of data.",
+            "D": "Logically direct the operations of the computer."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Keep the processor cool."
+        },
+        {
+          "number": 35,
+          "question": "The amount of time required by a device to position its read/write head over the spot on the medium where the data is to be read/write is known as",
+          "options": {
+            "A": "Read time.",
+            "B": "Write time.",
+            "C": "Seak time.",
+            "D": "Process time."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Seak time."
+        },
+        {
+          "number": 36,
+          "question": "The best monitor that uses the vacuum tube technology in its operation is the",
+          "options": {
+            "A": "Flat panel display.",
+            "B": "Cathode ray tube.",
+            "C": "Gas plasma display.",
+            "D": "Liquid crystal display."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Cathode ray tube."
+        },
+        {
+          "number": 37,
+          "question": "The results of an arithmetic and logical operations in the CPU are stored in the",
+          "options": {
+            "A": "Accumulator.",
+            "B": "Cache memory.",
+            "C": "Read only memory.",
+            "D": "Instructions register."
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Accumulator."
+        },
+        {
+          "number": 38,
+          "question": "A software that allows users to create visual images for illustrations and information dissemination and mostly displays on hard copy format is termed",
+          "options": {
+            "A": "Web packages.",
+            "B": "Multimedia packages.",
+            "C": "Application packages.",
+            "D": "Presentation packages."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": true,
+          "review_note": "The options are vague. C is a best guess.",
+          "answer": "Application packages."
+        },
+        {
+          "number": 39,
+          "question": "The operating system’s major function during the operation of the computer is",
+          "options": {
+            "A": "Power allocation.",
+            "B": "Collection of files.",
+            "C": "Resource allocation.",
+            "D": "Arrangement of files."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Resource allocation."
+        },
+        {
+          "number": 40,
+          "question": "The texts that appears on-screen while a QBASIC program is executing must be within",
+          "options": {
+            "A": "Braces.",
+            "B": "Slashes.",
+            "C": "Brackets.",
+            "D": "Quotations."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Quotations."
+        },
+        {
+          "number": 41,
+          "question": "The HTML tag <p> ……… </p> is used to show",
+          "options": {
+            "A": "Paddings.",
+            "B": "Processes.",
+            "C": "Paragraphs.",
+            "D": "Percentages."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Paragraphs."
+        },
+        {
+          "number": 42,
+          "question": "To introduce a string in QBASIC programming the text for the variable should be in a",
+          "options": {
+            "A": "Dollar sign.",
+            "B": "Percentage sign.",
+            "C": "Single quotation sign.",
+            "D": "Double quotation sign."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Double quotation sign."
+        },
+        {
+          "number": 43,
+          "question": "The horizontal width of a table in HTML is specified in",
+          "options": {
+            "A": "Pixels and centimetres.",
+            "B": "Pixels and percentages.",
+            "C": "Percentages and millimetres.",
+            "D": "Percentages and centimetres."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Pixels and percentages."
+        },
+        {
+          "number": 44,
+          "question": "Which of the following IP addresses is the correct subnet mask for the network with the address 192.168.0.0?",
+          "options": {
+            "A": "255.255.0.0",
+            "B": "255.255.255.0",
+            "C": "255.255.255.254",
+            "D": "255.255.255.255"
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "255.255.255.0"
+        },
+        {
+          "number": 45,
+          "question": "A common set of standards that regulates the communication of computers and network devices to access the internet is",
+          "options": {
+            "A": "IEEE.",
+            "B": "IPV4",
+            "C": "IPV6",
+            "D": "TCP/IP."
+          },
+          "correct_answer": "D",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "TCP/IP."
+        },
+        {
+          "number": 46,
+          "question": "In order to decrypt data transmitted across computers, the user requires a",
+          "options": {
+            "A": "Key.",
+            "B": "Formula.",
+            "C": "Passcode.",
+            "D": "Pseudocode."
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Key."
+        },
+        {
+          "number": 47,
+          "question": "The most appropriate data type to be used to store customers telephone numbers in a database is",
+          "options": {
+            "A": "Text.",
+            "B": "Memo",
+            "C": "Value.",
+            "D": "Number."
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Text."
+        },
+        {
+          "number": 48,
+          "question": "The SQL statement that writes a new row of data into am existing table is",
+          "options": {
+            "A": "INSERT.",
+            "B": "CREATE.",
+            "C": "UPDATE.",
+            "D": "INCLUDE."
+          },
+          "correct_answer": "A",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "INSERT."
+        },
+        {
+          "number": 49,
+          "question": "The following tasks are usually performed to maximize disk operations for a database server except",
+          "options": {
+            "A": "Detecting and repairing disk errors on the server.",
+            "B": "Removing unused files and folders from the server.",
+            "C": "Recreating tracks and sectors on a disk of the server.",
+            "D": "Consolidating files and folders onto continuous storage area on the server."
+          },
+          "correct_answer": "C",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Recreating tracks and sectors on a disk of the server."
+        },
+        {
+          "number": 50,
+          "question": "To promote effective teaching and learning, the most appropriate pair of ICT tools need is",
+          "options": {
+            "A": "Televisions and books.",
+            "B": "Computers and internet.",
+            "C": "Radios and markerboards.",
+            "D": "Projectors and whiteboards."
+          },
+          "correct_answer": "B",
+          "auto_grade": true,
+          "needs_review": false,
+          "answer": "Computers and internet."
+        }
+      ]
+    }
+  ]
+}

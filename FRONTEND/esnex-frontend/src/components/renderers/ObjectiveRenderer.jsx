@@ -2,6 +2,8 @@ import React from "react";
 
 import { useTheme } from "../../context/ThemeContext";
 import QuestionImages from "../QuestionImages";
+import QuestionDetails from "../QuestionDetails";
+import FormattedExamText from "../FormattedExamText";
 
 export default function ObjectiveRenderer({
   questions = [],
@@ -32,13 +34,36 @@ export default function ObjectiveRenderer({
       {questions.map((q, idx) => {
         const qid = q.questionId || q.id || `q_${idx}`;
         const options = getQuestionOptions(q);
+        const passageText =
+          typeof q.passage === "string"
+            ? q.passage
+            : Array.isArray(q.passage?.paragraphs)
+              ? q.passage.paragraphs.join("\n")
+              : "";
+        const passageTitle =
+          q.passageTitle ||
+          (q.passage && typeof q.passage === "object" ? q.passage.title : "") ||
+          "Reading Passage";
         return (
           <div key={qid} className={`p-4 shadow rounded ${cardClass}`}>
+            {passageText && (
+              <div className="mb-3 p-3 rounded border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/60">
+                <div className="text-xs font-bold uppercase tracking-wider text-[#082B59] dark:text-[#08B7B0] mb-1">
+                  {passageTitle}
+                </div>
+                <div className="whitespace-pre-wrap font-serif text-sm leading-relaxed">
+                  <FormattedExamText text={passageText} />
+                </div>
+              </div>
+            )}
             {q.title && q.title !== (q.text || q.question || q.prompt) && (
               <div className="text-xs font-bold text-[#08B7B0] mb-1">{q.title}</div>
             )}
             <h3 className="font-bold mb-2 whitespace-pre-line">
-              {idx + 1}. {q.text || q.question || q.prompt || "No question text available"}
+              {idx + 1}.{" "}
+              <FormattedExamText
+                text={q.text || q.question || q.prompt || "No question text available"}
+              />
             </h3>
             {q.apparatus && (
               <div className="p-3 mb-2 rounded bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800 text-xs">
@@ -57,6 +82,7 @@ export default function ObjectiveRenderer({
               image={q.image}
               questionNumber={q.number || idx + 1}
             />
+            <QuestionDetails question={q} />
             <div className="space-y-2">
               {options.map((opt, oidx) => (
                 <label key={oidx} className={labelClass}>
@@ -66,7 +92,9 @@ export default function ObjectiveRenderer({
                     checked={answers[qid] === opt}
                     onChange={() => onAnswerChange(qid, opt)}
                   />
-                  <span className="ml-2">{opt}</span>
+                  <span className="ml-2">
+                    <FormattedExamText text={opt} />
+                  </span>
                 </label>
               ))}
               {options.length === 0 && (

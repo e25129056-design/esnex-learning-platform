@@ -62,6 +62,7 @@ const buildProgressResponse = async (enrollment, courseId) => {
     paymentStatus: enrollment.paymentStatus || "pending",
     accessType: enrollment.accessType,
     validUntil: enrollment.validUntil,
+    accessExpiresAt: enrollment.accessExpiresAt || enrollment.validUntil || null,
     progress: {
       completedLessons,
       percentage,

@@ -1,0 +1,5302 @@
+{
+  "subject": "Commerce",
+  "type": "objective",
+  "questions": [
+    {
+      "no": 1,
+      "id": "com-2011-obj-01",
+      "year": 2011,
+      "number": 1,
+      "question": "When government gives up ownership and control of a business to individuals, this is",
+      "options": {
+        "A": "nationalisation",
+        "B": "commercialisation",
+        "C": "privatisation",
+        "D": "indigenisation"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 2,
+      "id": "com-2011-obj-02",
+      "year": 2011,
+      "number": 2,
+      "question": "The reward received by a party in a contract agreement is",
+      "options": {
+        "A": "consideration",
+        "B": "acceptance",
+        "C": "offer",
+        "D": "warranty"
+      },
+      "answer": "A",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 3,
+      "id": "com-2011-obj-03",
+      "year": 2011,
+      "number": 3,
+      "question": "Payment to a ship owner for carrying one's cargo is",
+      "options": {
+        "A": "demurrage",
+        "B": "fare",
+        "C": "dock due",
+        "D": "freight"
+      },
+      "answer": "D",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 4,
+      "id": "com-2011-obj-04",
+      "year": 2011,
+      "number": 4,
+      "question": "Which is not a pre-sale service?",
+      "options": {
+        "A": "Repair and maintenance",
+        "B": "Providing information about goods",
+        "C": "Demonstrating use of products",
+        "D": "Setting up facilities for storing the product"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 5,
+      "id": "com-2011-obj-05",
+      "year": 2011,
+      "number": 5,
+      "question": "Which informs an addressee that he has a registered parcel for collection?",
+      "options": {
+        "A": "Counterfoil",
+        "B": "Express label",
+        "C": "Slip",
+        "D": "Telegram"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 6,
+      "id": "com-2011-obj-06",
+      "year": 2011,
+      "number": 6,
+      "question": "A cooperative that combines the functions of other types of cooperatives is a",
+      "options": {
+        "A": "consumer cooperative",
+        "B": "multipurpose cooperative",
+        "C": "producer cooperative",
+        "D": "thrift and credit cooperative"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 7,
+      "id": "com-2011-obj-07",
+      "year": 2011,
+      "number": 7,
+      "question": "The share capital the company has asked shareholders to pay for is",
+      "options": {
+        "A": "authorised capital",
+        "B": "paid-up capital",
+        "C": "issued capital",
+        "D": "called-up capital"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 8,
+      "id": "com-2011-obj-08",
+      "year": 2011,
+      "number": 8,
+      "question": "One advantage of air transport over other forms is",
+      "options": {
+        "A": "safety",
+        "B": "flexibility",
+        "C": "cost",
+        "D": "speed"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 9,
+      "id": "com-2011-obj-09",
+      "year": 2011,
+      "number": 9,
+      "question": "Which are elements of a valid contract?",
+      "options": {
+        "A": "Discharge and performance",
+        "B": "Offer and acceptance",
+        "C": "Age and maturity",
+        "D": "Promise and capacity"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 10,
+      "id": "com-2011-obj-10",
+      "year": 2011,
+      "number": 10,
+      "question": "The last link in the channel of distribution is the",
+      "options": {
+        "A": "retailer",
+        "B": "consumer",
+        "C": "wholesaler",
+        "D": "producer"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 11,
+      "id": "com-2011-obj-11",
+      "year": 2011,
+      "number": 11,
+      "question": "Taxes on imported foreign goods are also known as",
+      "options": {
+        "A": "excise duties",
+        "B": "tariffs",
+        "C": "ad valorem taxes",
+        "D": "dock dues"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 12,
+      "id": "com-2011-obj-12",
+      "year": 2011,
+      "number": 12,
+      "question": "If Karamo, in The Gambia, imports goods from Senegal and later sells them in Guinea Bissau, he is engaged in",
+      "options": {
+        "A": "multilateral trade",
+        "B": "counter trade",
+        "C": "barter trade",
+        "D": "entrepot trade"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 13,
+      "id": "com-2011-obj-13",
+      "year": 2011,
+      "number": 13,
+      "question": "Manufacturers may sell directly to consumers where goods are: I made to specification, II advertised by the manufacturer, III perishable, IV highly technical, V widely demanded",
+      "options": {
+        "A": "I, III and IV only",
+        "B": "I, II and III only",
+        "C": "III, IV and V only",
+        "D": "III and IV only"
+      },
+      "answer": "A",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 14,
+      "id": "com-2011-obj-14",
+      "year": 2011,
+      "number": 14,
+      "question": "Which is a means of payment?",
+      "options": {
+        "A": "I.O.U.",
+        "B": "Postal order",
+        "C": "Promissory note",
+        "D": "C.I.F."
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 15,
+      "id": "com-2011-obj-15",
+      "year": 2011,
+      "number": 15,
+      "question": "Shipping services rendered by Nigeria to The Gambia are classified by The Gambia as",
+      "options": {
+        "A": "invisible imports",
+        "B": "invisible exports",
+        "C": "visible imports",
+        "D": "visible exports"
+      },
+      "answer": "A",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 16,
+      "id": "com-2011-obj-16",
+      "year": 2011,
+      "number": 16,
+      "question": "The main divisions of production are",
+      "options": {
+        "A": "industry, direct and indirect services",
+        "B": "extraction, manufacturing and construction",
+        "C": "industry, commerce and direct services",
+        "D": "industry, commerce and trading"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 17,
+      "id": "com-2011-obj-17",
+      "year": 2011,
+      "number": 17,
+      "question": "Turnover D36,000; purchases D28,000; opening stock D2,000; closing stock D3,000. What is the cost of goods sold?",
+      "options": {
+        "A": "D28,000",
+        "B": "D27,000",
+        "C": "D8,000",
+        "D": "D5,000"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 18,
+      "id": "com-2011-obj-18",
+      "year": 2011,
+      "number": 18,
+      "question": "Opening stock D2,000; closing stock D3,000. The average stock is",
+      "options": {
+        "A": "D5,000",
+        "B": "D3,000",
+        "C": "D2,500",
+        "D": "D2,000"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 19,
+      "id": "com-2011-obj-19",
+      "year": 2011,
+      "number": 19,
+      "question": "Cost of goods sold D27,000; average stock D2,500. What is the rate of turnover?",
+      "options": {
+        "A": "13.5 times",
+        "B": "10.8 times",
+        "C": "9 times",
+        "D": "5.4 times"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 20,
+      "id": "com-2011-obj-20",
+      "year": 2011,
+      "number": 20,
+      "question": "When cargo is thrown into the sea to save a ship from sinking, the marine loss is a",
+      "options": {
+        "A": "particular average loss",
+        "B": "general average loss",
+        "C": "total average loss",
+        "D": "constructive average loss"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 21,
+      "id": "com-2011-obj-21",
+      "year": 2011,
+      "number": 21,
+      "question": "The turnover of trade is the",
+      "options": {
+        "A": "number of times stock is sold",
+        "B": "total sales during a period",
+        "C": "profit made during the period",
+        "D": "total purchases during the period"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 22,
+      "id": "com-2011-obj-22",
+      "year": 2011,
+      "number": 22,
+      "question": "The total assets of a business less its total liabilities is",
+      "options": {
+        "A": "capital owned",
+        "B": "share capital",
+        "C": "issued capital",
+        "D": "working capital"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 23,
+      "id": "com-2011-obj-23",
+      "year": 2011,
+      "number": 23,
+      "question": "A document issued to the public by a company to advertise its shares is a",
+      "options": {
+        "A": "prospectus",
+        "B": "tender",
+        "C": "share certificate",
+        "D": "trading certificate"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 24,
+      "id": "com-2011-obj-24",
+      "year": 2011,
+      "number": 24,
+      "question": "An overdraft is the",
+      "options": {
+        "A": "amount permitted to be withdrawn in excess of one's deposit",
+        "B": "excessive cash withdrawn from the central bank",
+        "C": "credit balance in a customer's name",
+        "D": "special deposit by commercial banks"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 25,
+      "id": "com-2011-obj-25",
+      "year": 2011,
+      "number": 25,
+      "question": "Which is not a principle of insurance?",
+      "options": {
+        "A": "Insurable interest",
+        "B": "Subrogation",
+        "C": "Surrender value",
+        "D": "Proximate cause"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 26,
+      "id": "com-2011-obj-26",
+      "year": 2011,
+      "number": 26,
+      "question": "The par value of a share is also known as its",
+      "options": {
+        "A": "premium price",
+        "B": "market price",
+        "C": "discount price",
+        "D": "nominal price"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 27,
+      "id": "com-2011-obj-27",
+      "year": 2011,
+      "number": 27,
+      "question": "A cheque dated 15 March 2012 will become stale on",
+      "options": {
+        "A": "16 June 2012",
+        "B": "16 July 2012",
+        "C": "16 August 2012",
+        "D": "16 September 2012"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 28,
+      "id": "com-2011-obj-28",
+      "year": 2011,
+      "number": 28,
+      "question": "Banks settle their indebtedness in the",
+      "options": {
+        "A": "discount house",
+        "B": "stock exchange market",
+        "C": "commercial bank",
+        "D": "clearing house"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 29,
+      "id": "com-2011-obj-29",
+      "year": 2011,
+      "number": 29,
+      "question": "Which distinguishes home trade from foreign trade?",
+      "options": {
+        "A": "Payments are easily arranged",
+        "B": "Taxes are levied",
+        "C": "Goods have to be warehoused",
+        "D": "Middlemen are not required"
+      },
+      "answer": "A",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 30,
+      "id": "com-2011-obj-30",
+      "year": 2011,
+      "number": 30,
+      "question": "Before legal tender and credit instruments, which was used as a medium of exchange?",
+      "options": {
+        "A": "Currency notes",
+        "B": "Cowries",
+        "C": "Cheques",
+        "D": "Bank drafts"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 31,
+      "id": "com-2011-obj-31",
+      "year": 2011,
+      "number": 31,
+      "question": "When C.I.F. is quoted on an invoice, the price includes",
+      "options": {
+        "A": "cost of goods only",
+        "B": "cost of insurance only",
+        "C": "cost of carriage only",
+        "D": "cost, insurance and carriage"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 32,
+      "id": "com-2011-obj-32",
+      "year": 2011,
+      "number": 32,
+      "question": "Encouraging high quality of members' products by circulating research information is a function of a",
+      "options": {
+        "A": "manufacturers' association",
+        "B": "trade union",
+        "C": "employers' association",
+        "D": "consumers' association"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 33,
+      "id": "com-2011-obj-34",
+      "year": 2011,
+      "number": 34,
+      "question": "A voluntary association of business executives within a locality is a",
+      "options": {
+        "A": "trade union",
+        "B": "consumers' association",
+        "C": "chamber of commerce",
+        "D": "trade association"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 34,
+      "id": "com-2011-obj-35",
+      "year": 2011,
+      "number": 35,
+      "question": "Which is not a function of the Ports Authority?",
+      "options": {
+        "A": "Providing loading and off-loading facilities",
+        "B": "Collecting dock dues",
+        "C": "Providing enough ships for the country",
+        "D": "Dredging harbours"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 35,
+      "id": "com-2011-obj-36",
+      "year": 2011,
+      "number": 36,
+      "question": "Trade as a division of commerce is usually classified into",
+      "options": {
+        "A": "retail and wholesale",
+        "B": "import and export",
+        "C": "home and foreign",
+        "D": "visible and invisible"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 36,
+      "id": "com-2011-obj-37",
+      "year": 2011,
+      "number": 37,
+      "question": "[Chart: Production splits into box X, Commerce and Direct Services] X stands for",
+      "options": {
+        "A": "indirect services",
+        "B": "industry",
+        "C": "occupation",
+        "D": "aids to trade"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 37,
+      "id": "com-2011-obj-38",
+      "year": 2011,
+      "number": 38,
+      "question": "[Chart: Commerce splits into Y and U; Y covers banking, insurance, advertising, transport, communication] Y stands for",
+      "options": {
+        "A": "wholesale",
+        "B": "indirect services",
+        "C": "aids to trade",
+        "D": "foreign trade"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 38,
+      "id": "com-2011-obj-39",
+      "year": 2011,
+      "number": 39,
+      "question": "[Chart: box Z is listed with banking, insurance, advertising, transport, communication] Z stands for",
+      "options": {
+        "A": "warehousing",
+        "B": "home trade",
+        "C": "foreign trade",
+        "D": "marketing"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 39,
+      "id": "com-2011-obj-40",
+      "year": 2011,
+      "number": 40,
+      "question": "Liquid capital means the",
+      "options": {
+        "A": "movable assets of the business",
+        "B": "authorised capital",
+        "C": "issued capital",
+        "D": "assets easily convertible to cash"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 40,
+      "id": "com-2011-obj-41",
+      "year": 2011,
+      "number": 41,
+      "question": "'The relationship between two or more persons carrying on a business with a view to profit' is a",
+      "options": {
+        "A": "cooperative society",
+        "B": "partnership",
+        "C": "public limited company",
+        "D": "credit union"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 41,
+      "id": "com-2011-obj-42",
+      "year": 2011,
+      "number": 42,
+      "question": "A rights issue is the",
+      "options": {
+        "A": "individual's right to be issued shares on subscription",
+        "B": "right of shareholders to vote on an issue",
+        "C": "preferential right to return on shares",
+        "D": "offer of shares to existing shareholders at a cheaper price"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 42,
+      "id": "com-2011-obj-43",
+      "year": 2011,
+      "number": 43,
+      "question": "In a limited partnership, the partners'",
+      "options": {
+        "A": "capital is limited",
+        "B": "liability is limited",
+        "C": "participation is unlimited",
+        "D": "ownership is unlimited"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 43,
+      "id": "com-2011-obj-44",
+      "year": 2011,
+      "number": 44,
+      "question": "Which would be found in a typical debit note?",
+      "options": {
+        "A": "Customer code",
+        "B": "Date of invoice",
+        "C": "Brief reason for the debit",
+        "D": "E and O.E."
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 44,
+      "id": "com-2011-obj-45",
+      "year": 2011,
+      "number": 45,
+      "question": "Completing production by grading and branding goods is a function of the",
+      "options": {
+        "A": "transporter",
+        "B": "wholesaler",
+        "C": "retailer",
+        "D": "consumer"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 45,
+      "id": "com-2011-obj-46",
+      "year": 2011,
+      "number": 46,
+      "question": "The development of commerce was encouraged by the desire to",
+      "options": {
+        "A": "get goods and services of others",
+        "B": "work with others",
+        "C": "create wealth for the nation",
+        "D": "satisfy all wants and needs"
+      },
+      "answer": "A",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 46,
+      "id": "com-2011-obj-47",
+      "year": 2011,
+      "number": 47,
+      "question": "Which is not a member of the Lake Chad Basin Commission?",
+      "options": {
+        "A": "Nigeria",
+        "B": "Chad",
+        "C": "Gabon",
+        "D": "Cameroon"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 47,
+      "id": "com-2011-obj-48",
+      "year": 2011,
+      "number": 48,
+      "question": "A false statement made to induce another party into a contract is",
+      "options": {
+        "A": "misrepresentation",
+        "B": "legal capacity",
+        "C": "consensus ad idem",
+        "D": "consideration"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 48,
+      "id": "com-2011-obj-49",
+      "year": 2011,
+      "number": 49,
+      "question": "The essence of the marketing concept is that goods have no value unless they are",
+      "options": {
+        "A": "desirable to customers",
+        "B": "company oriented",
+        "C": "beautifully packaged",
+        "D": "profit oriented"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 49,
+      "id": "com-2011-obj-50",
+      "year": 2011,
+      "number": 50,
+      "question": "Consumers' actions expressing dissatisfaction with quantity, price and quality of goods are termed",
+      "options": {
+        "A": "consumer behaviour",
+        "B": "consumerism",
+        "C": "consumer education",
+        "D": "consumer orientation"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 50,
+      "id": "com-2012-obj-01",
+      "year": 2012,
+      "number": 1,
+      "question": "The development of trade in West Africa was aided by the",
+      "options": {
+        "A": "emergence of traditional rulers",
+        "B": "arrival of the Portuguese",
+        "C": "introduction of tax payment",
+        "D": "introduction of money"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 51,
+      "id": "com-2012-obj-02",
+      "year": 2012,
+      "number": 2,
+      "question": "An issuing house is an outlet for",
+      "options": {
+        "A": "new shares and bonds",
+        "B": "non-listed companies' shares",
+        "C": "existing shares and bonds",
+        "D": "only gilt-edged securities"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 52,
+      "id": "com-2012-obj-03",
+      "year": 2012,
+      "number": 3,
+      "question": "Which is quoted when the buyer pays the cost of loading goods from the seller's warehouse to his own?",
+      "options": {
+        "A": "F.O.R.",
+        "B": "C.I.F.",
+        "C": "F.A.S.",
+        "D": "Loco"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 53,
+      "id": "com-2012-obj-04",
+      "year": 2012,
+      "number": 4,
+      "question": "The relationship between all imports and exports of a country is its",
+      "options": {
+        "A": "terms of trade",
+        "B": "balance of trade",
+        "C": "balance of payment",
+        "D": "terms of payment"
+      },
+      "answer": "C",
+      "book_answer": "A",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 54,
+      "id": "com-2012-obj-05",
+      "year": 2012,
+      "number": 5,
+      "question": "Which is an example of large-scale retailing?",
+      "options": {
+        "A": "Hawking",
+        "B": "Mobile shops",
+        "C": "Kiosks",
+        "D": "Department stores"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 55,
+      "id": "com-2012-obj-06",
+      "year": 2012,
+      "number": 6,
+      "question": "A cheque drawn by a bank on itself is a",
+      "options": {
+        "A": "direct debit",
+        "B": "bank draft",
+        "C": "bank transfer",
+        "D": "overdraft"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 56,
+      "id": "com-2012-obj-07",
+      "year": 2012,
+      "number": 7,
+      "question": "A voluntary body of people in the same line of business formed to protect their interest is a",
+      "options": {
+        "A": "trade association",
+        "B": "trade union",
+        "C": "chamber of commerce",
+        "D": "trading partnership"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 57,
+      "id": "com-2012-obj-08",
+      "year": 2012,
+      "number": 8,
+      "question": "Those engaged in the distribution of goods belong to",
+      "options": {
+        "A": "commercial occupation",
+        "B": "extractive industry",
+        "C": "manufacturing industry",
+        "D": "construction industry"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 58,
+      "id": "com-2012-obj-10",
+      "year": 2012,
+      "number": 10,
+      "question": "Buildings and machinery used in running a business are",
+      "options": {
+        "A": "current assets",
+        "B": "intangible assets",
+        "C": "liquid assets",
+        "D": "fixed assets"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 59,
+      "id": "com-2012-obj-11",
+      "year": 2012,
+      "number": 11,
+      "question": "Which is an invisible item in the balance of payment?",
+      "options": {
+        "A": "Import of goods",
+        "B": "Salaries of expatriates",
+        "C": "Export of groundnuts",
+        "D": "Sale of equipment"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 60,
+      "id": "com-2012-obj-12",
+      "year": 2012,
+      "number": 12,
+      "question": "Collecting information on consumer taste and demand for a product is",
+      "options": {
+        "A": "market research",
+        "B": "market segmentation",
+        "C": "marketing mix",
+        "D": "marketing concept"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 61,
+      "id": "com-2012-obj-13",
+      "year": 2012,
+      "number": 13,
+      "question": "Which is not an insurance of indemnity?",
+      "options": {
+        "A": "Life",
+        "B": "Marine",
+        "C": "Burglary",
+        "D": "Fire"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 62,
+      "id": "com-2012-obj-14",
+      "year": 2012,
+      "number": 14,
+      "question": "The entitlement of a debenture holder from a company's income is",
+      "options": {
+        "A": "commission",
+        "B": "interest",
+        "C": "lien",
+        "D": "dividend"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 63,
+      "id": "com-2012-obj-15",
+      "year": 2012,
+      "number": 15,
+      "question": "The collection of tariffs on imported goods is a function of the",
+      "options": {
+        "A": "Ports Authority",
+        "B": "Customs and Excise Authority",
+        "C": "Clearing and Forwarding Agents",
+        "D": "Export Promotion Council"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 64,
+      "id": "com-2012-obj-16",
+      "year": 2012,
+      "number": 16,
+      "question": "A licensed person authorised to sell to the highest bidder is a",
+      "options": {
+        "A": "principal",
+        "B": "factor",
+        "C": "broker",
+        "D": "auctioneer"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 65,
+      "id": "com-2012-obj-17",
+      "year": 2012,
+      "number": 17,
+      "question": "An efficient transport system enables a trader to",
+      "options": {
+        "A": "widen the market for his products",
+        "B": "avoid customs examination",
+        "C": "adopt a better price policy",
+        "D": "reduce cost of production"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 66,
+      "id": "com-2012-obj-18",
+      "year": 2012,
+      "number": 18,
+      "question": "The central bank instrument by which it buys and sells treasury bills is",
+      "options": {
+        "A": "open market operation",
+        "B": "bank rate",
+        "C": "cash reserve ratio",
+        "D": "special deposit"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 67,
+      "id": "com-2012-obj-19",
+      "year": 2012,
+      "number": 19,
+      "question": "Which acted as the central bank for West African countries before independence?",
+      "options": {
+        "A": "West African Clearing House",
+        "B": "British Bank for West Africa",
+        "C": "West African Currency Board",
+        "D": "African Development Bank"
+      },
+      "answer": "C",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 68,
+      "id": "com-2012-obj-20",
+      "year": 2012,
+      "number": 20,
+      "question": "Current account holders withdraw money by means of",
+      "options": {
+        "A": "credit card",
+        "B": "draft",
+        "C": "withdrawal form",
+        "D": "cheque"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 69,
+      "id": "com-2012-obj-21",
+      "year": 2012,
+      "number": 21,
+      "question": "Which is a feature of mail order business?",
+      "options": {
+        "A": "Employs many shop assistants",
+        "B": "Practises self-service",
+        "C": "Provides attractive shop front",
+        "D": "Rents large warehouse"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 70,
+      "id": "com-2012-obj-22",
+      "year": 2012,
+      "number": 22,
+      "question": "A bonded warehouse is a place where",
+      "options": {
+        "A": "duty free goods are kept",
+        "B": "perishable goods are kept",
+        "C": "home-made goods are kept",
+        "D": "dutiable goods are kept"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 71,
+      "id": "com-2012-obj-23",
+      "year": 2012,
+      "number": 23,
+      "question": "Which promotes the favourable image of an organisation?",
+      "options": {
+        "A": "Consumer sovereignty",
+        "B": "Public relations",
+        "C": "Marketing research",
+        "D": "Market segmentation"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 72,
+      "id": "com-2012-obj-24",
+      "year": 2012,
+      "number": 24,
+      "question": "The document permitting a public limited company to commence business is the",
+      "options": {
+        "A": "Memorandum of Association",
+        "B": "Certificate of Incorporation",
+        "C": "Articles of Association",
+        "D": "Trading Certificate"
+      },
+      "answer": "D",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 73,
+      "id": "com-2012-obj-25",
+      "year": 2012,
+      "number": 25,
+      "question": "Which is not an economic grouping?",
+      "options": {
+        "A": "Lake Chad Basin Commission",
+        "B": "ECOWAS",
+        "C": "European Union",
+        "D": "International Monetary Fund"
+      },
+      "answer": "D",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 74,
+      "id": "com-2012-obj-26",
+      "year": 2012,
+      "number": 26,
+      "question": "One of the principles of insurance is",
+      "options": {
+        "A": "consequential loss",
+        "B": "fidelity guarantee",
+        "C": "proximate cause",
+        "D": "surrender value"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 75,
+      "id": "com-2012-obj-27",
+      "year": 2012,
+      "number": 27,
+      "question": "A written instruction to a bank to debit an account at regular intervals is a",
+      "options": {
+        "A": "standing order",
+        "B": "money order",
+        "C": "bank draft",
+        "D": "overdraft"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 76,
+      "id": "com-2012-obj-28",
+      "year": 2012,
+      "number": 28,
+      "question": "A collective bundle of shares is called",
+      "options": {
+        "A": "debenture",
+        "B": "stock",
+        "C": "bond",
+        "D": "share"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 77,
+      "id": "com-2012-obj-29",
+      "year": 2012,
+      "number": 29,
+      "question": "Business assets available as cash or near cash are called",
+      "options": {
+        "A": "equity",
+        "B": "capital employed",
+        "C": "reserved capital",
+        "D": "liquid capital"
+      },
+      "answer": "D",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 78,
+      "id": "com-2012-obj-30",
+      "year": 2012,
+      "number": 30,
+      "question": "The bank on which a cheque is drawn is the",
+      "options": {
+        "A": "drawer",
+        "B": "drawee",
+        "C": "cashier",
+        "D": "payee"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 79,
+      "id": "com-2012-obj-31",
+      "year": 2012,
+      "number": 31,
+      "question": "A percentage reduction given to a buyer to encourage bulk purchase is",
+      "options": {
+        "A": "cash discount",
+        "B": "trade discount",
+        "C": "commission",
+        "D": "bonus"
+      },
+      "answer": "B",
+      "book_answer": "A",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 80,
+      "id": "com-2012-obj-32",
+      "year": 2012,
+      "number": 32,
+      "question": "The difference between the cost price and selling price of an article is",
+      "options": {
+        "A": "commission",
+        "B": "mark-up",
+        "C": "rebate",
+        "D": "discount"
+      },
+      "answer": "B",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 81,
+      "id": "com-2012-obj-33",
+      "year": 2012,
+      "number": 33,
+      "question": "A ceiling on the quantity of a commodity to be imported is a",
+      "options": {
+        "A": "ban",
+        "B": "tariff",
+        "C": "price limit",
+        "D": "quota"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 82,
+      "id": "com-2012-obj-34",
+      "year": 2012,
+      "number": 34,
+      "question": "In hire purchase, the buyer becomes legal owner after paying the",
+      "options": {
+        "A": "initial deposit",
+        "B": "last instalment",
+        "C": "half of the price",
+        "D": "two-thirds of the price"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 83,
+      "id": "com-2012-obj-35",
+      "year": 2012,
+      "number": 35,
+      "question": "The document used to ascertain the correct value of imports to assess customs duty is a",
+      "options": {
+        "A": "bill of lading",
+        "B": "consular invoice",
+        "C": "bill of sight",
+        "D": "ship's manifest"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 84,
+      "id": "com-2012-obj-36",
+      "year": 2012,
+      "number": 36,
+      "question": "The combination of product, price, promotion and distribution decisions is its",
+      "options": {
+        "A": "pricing policy",
+        "B": "marketing mix",
+        "C": "product mix",
+        "D": "marketing concept"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 85,
+      "id": "com-2012-obj-37",
+      "year": 2012,
+      "number": 37,
+      "question": "The document which specifies the manufacturer from whom goods are to be imported is a",
+      "options": {
+        "A": "closed indent",
+        "B": "open indent",
+        "C": "export invoice",
+        "D": "consignment note"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 86,
+      "id": "com-2012-obj-38",
+      "year": 2012,
+      "number": 38,
+      "question": "Who generally has no capacity to enter into a valid contract?",
+      "options": {
+        "A": "School principals",
+        "B": "Infants",
+        "C": "Agents",
+        "D": "Religious ministers"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 87,
+      "id": "com-2012-obj-39",
+      "year": 2012,
+      "number": 39,
+      "question": "Satisfaction of consumers in all business activities is emphasised by",
+      "options": {
+        "A": "market research",
+        "B": "marketing concept",
+        "C": "marketing mix",
+        "D": "product differentiation"
+      },
+      "answer": "B",
+      "book_answer": "A",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 88,
+      "id": "com-2012-obj-40",
+      "year": 2012,
+      "number": 40,
+      "question": "The document used when a country imposes ad valorem duties is a",
+      "options": {
+        "A": "bill of lading",
+        "B": "consular invoice",
+        "C": "certificate of origin",
+        "D": "open indent"
+      },
+      "answer": "B",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 89,
+      "id": "com-2012-obj-41",
+      "year": 2012,
+      "number": 41,
+      "question": "An activity involving buying, selling and distribution of goods and services is",
+      "options": {
+        "A": "trade",
+        "B": "marketing mix",
+        "C": "exchange",
+        "D": "commerce"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 90,
+      "id": "com-2012-obj-42",
+      "year": 2012,
+      "number": 42,
+      "question": "The correct sequence of retail documents (I Quotation, II Enquiry, III Order, IV Invoice) is",
+      "options": {
+        "A": "I, II, III, IV",
+        "B": "II, I, III, IV",
+        "C": "I, IV, III only",
+        "D": "I, III, IV only"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 91,
+      "id": "com-2012-obj-43",
+      "year": 2012,
+      "number": 43,
+      "question": "Mr. Lou, assured with XYZ Assurance, broke a leg in an accident and was paid. The money is",
+      "options": {
+        "A": "compensation",
+        "B": "commission",
+        "C": "premium",
+        "D": "indemnity"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 92,
+      "id": "com-2012-obj-44",
+      "year": 2012,
+      "number": 44,
+      "question": "The size of profit of a business is measured by the",
+      "options": {
+        "A": "closing stock",
+        "B": "opening stock",
+        "C": "total purchases",
+        "D": "rate of turnover"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 93,
+      "id": "com-2012-obj-45",
+      "year": 2012,
+      "number": 45,
+      "question": "Industrial occupation does not involve",
+      "options": {
+        "A": "growing and extraction of raw materials",
+        "B": "use of machinery",
+        "C": "construction and manufacturing",
+        "D": "movement of people and goods"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 94,
+      "id": "com-2012-obj-46",
+      "year": 2012,
+      "number": 46,
+      "question": "E. & O.E. on an invoice seeks to",
+      "options": {
+        "A": "draw the buyer's attention to its contents",
+        "B": "show there is no error in prices",
+        "C": "protect the seller against any error",
+        "D": "draw the seller's attention to its contents"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 95,
+      "id": "com-2012-obj-47",
+      "year": 2012,
+      "number": 47,
+      "question": "The functions of a credit and thrift society do not include",
+      "options": {
+        "A": "charging low interest on loans",
+        "B": "providing savings facilities",
+        "C": "encouraging cooperation of members",
+        "D": "providing security for members' property"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 96,
+      "id": "com-2012-obj-48",
+      "year": 2012,
+      "number": 48,
+      "question": "Throwing cargo overboard to save a ship from sinking is",
+      "options": {
+        "A": "jettison",
+        "B": "abandonment",
+        "C": "piracy",
+        "D": "flotsam"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 97,
+      "id": "com-2012-obj-49",
+      "year": 2012,
+      "number": 49,
+      "question": "The document giving full details of goods and the ship carrying them is a",
+      "options": {
+        "A": "bill of exchange",
+        "B": "bill of sight",
+        "C": "certificate of origin",
+        "D": "shipping advice note"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 98,
+      "id": "com-2012-obj-50",
+      "year": 2012,
+      "number": 50,
+      "question": "The exclusive right of an author over his book is a",
+      "options": {
+        "A": "trade mark",
+        "B": "brand name",
+        "C": "copyright",
+        "D": "patent right"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 99,
+      "id": "com-2013-obj-01",
+      "year": 2013,
+      "number": 1,
+      "question": "A document used as a polite way of refusing credit is",
+      "options": {
+        "A": "an advice note",
+        "B": "a quotation",
+        "C": "a proforma invoice",
+        "D": "an invoice"
+      },
+      "answer": "C",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 100,
+      "id": "com-2013-obj-02",
+      "year": 2013,
+      "number": 2,
+      "question": "'Carriage forward' on an invoice means carriage",
+      "options": {
+        "A": "will be paid next time",
+        "B": "will be paid by seller",
+        "C": "will be paid by buyer",
+        "D": "has been paid"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 101,
+      "id": "com-2013-obj-03",
+      "year": 2013,
+      "number": 3,
+      "question": "Which is not contained in a consignment note?",
+      "options": {
+        "A": "Name of buyer",
+        "B": "Name of seller",
+        "C": "Description of goods",
+        "D": "Cost of goods"
+      },
+      "answer": "D",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 102,
+      "id": "com-2013-obj-04",
+      "year": 2013,
+      "number": 4,
+      "question": "PW Company: sales Le100,000; profit Le5,000; capital employed Le20,000. The return on capital employed is",
+      "options": {
+        "A": "25%",
+        "B": "20%",
+        "C": "15%",
+        "D": "5%"
+      },
+      "answer": "A",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 103,
+      "id": "com-2013-obj-05",
+      "year": 2013,
+      "number": 5,
+      "question": "Which is suitable for hire purchase sale?",
+      "options": {
+        "A": "Shares",
+        "B": "Refrigerator",
+        "C": "Shoes",
+        "D": "Textile"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 104,
+      "id": "com-2013-obj-06",
+      "year": 2013,
+      "number": 6,
+      "question": "A person who earns extra commission for guaranteeing debts is a",
+      "options": {
+        "A": "factor",
+        "B": "broker",
+        "C": "commission agent",
+        "D": "del credere agent"
+      },
+      "answer": "D",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 105,
+      "id": "com-2013-obj-07",
+      "year": 2013,
+      "number": 7,
+      "question": "The principle preventing a person insuring what he would not lose financially is",
+      "options": {
+        "A": "indemnity",
+        "B": "insurable interest",
+        "C": "proximate cause",
+        "D": "subrogation"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 106,
+      "id": "com-2013-obj-08",
+      "year": 2013,
+      "number": 8,
+      "question": "A voyage policy is associated with",
+      "options": {
+        "A": "fire",
+        "B": "life",
+        "C": "marine",
+        "D": "burglary insurance"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 107,
+      "id": "com-2013-obj-09",
+      "year": 2013,
+      "number": 9,
+      "question": "If a share is quoted ex-div, the new buyer would",
+      "options": {
+        "A": "get the next dividend",
+        "B": "not get the next dividend",
+        "C": "get a fixed dividend",
+        "D": "never get any dividend"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 108,
+      "id": "com-2013-obj-10",
+      "year": 2013,
+      "number": 10,
+      "question": "Which is the function of commerce?",
+      "options": {
+        "A": "Converting raw materials into semi-finished products",
+        "B": "Converting semi-finished products into end products",
+        "C": "Provision of services to customers",
+        "D": "Exchange and distribution of goods and services"
+      },
+      "answer": "D",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 109,
+      "id": "com-2013-obj-11",
+      "year": 2013,
+      "number": 11,
+      "question": "Who does not render direct service?",
+      "options": {
+        "A": "Teacher",
+        "B": "Musician",
+        "C": "Doctor",
+        "D": "Retailer"
+      },
+      "answer": "D",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 110,
+      "id": "com-2013-obj-12",
+      "year": 2013,
+      "number": 12,
+      "question": "The last link in the production process is the",
+      "options": {
+        "A": "transporter",
+        "B": "wholesaler",
+        "C": "consumer",
+        "D": "retailer"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 111,
+      "id": "com-2013-obj-13",
+      "year": 2013,
+      "number": 13,
+      "question": "The board of a public corporation is appointed by the",
+      "options": {
+        "A": "government",
+        "B": "shareholders",
+        "C": "management",
+        "D": "employees"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 112,
+      "id": "com-2013-obj-14",
+      "year": 2013,
+      "number": 14,
+      "question": "The object clause of a limited company is stated in the",
+      "options": {
+        "A": "Memorandum of Association",
+        "B": "Articles of Association",
+        "C": "Certificate of Incorporation",
+        "D": "Trading Certificate"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 113,
+      "id": "com-2013-obj-15",
+      "year": 2013,
+      "number": 15,
+      "question": "The market for second-hand securities is the",
+      "options": {
+        "A": "Stock Exchange",
+        "B": "Building Society",
+        "C": "Shippers Council",
+        "D": "Cooperative Society"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 114,
+      "id": "com-2013-obj-16",
+      "year": 2013,
+      "number": 16,
+      "question": "To endorse a cheque means to",
+      "options": {
+        "A": "sign one's name at the back",
+        "B": "write 'pay cash' on it",
+        "C": "cross it",
+        "D": "stop its payment"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 115,
+      "id": "com-2013-obj-17",
+      "year": 2013,
+      "number": 17,
+      "question": "A policy covering only the body of a ship is",
+      "options": {
+        "A": "haulage insurance",
+        "B": "voyage insurance",
+        "C": "hull insurance",
+        "D": "cargo insurance"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 116,
+      "id": "com-2013-obj-18",
+      "year": 2013,
+      "number": 18,
+      "question": "Which protects consumers against poor quality goods?",
+      "options": {
+        "A": "Chambers of Commerce",
+        "B": "Standard Organisation",
+        "C": "Trade Association",
+        "D": "Manufacturers Association"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 117,
+      "id": "com-2013-obj-19",
+      "year": 2013,
+      "number": 19,
+      "question": "The surrender value of a life policy is the amount",
+      "options": {
+        "A": "paid to the assured if he discontinues the policy",
+        "B": "paid to beneficiaries at death",
+        "C": "paid annually by the assured",
+        "D": "paid plus interest"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 118,
+      "id": "com-2013-obj-20",
+      "year": 2013,
+      "number": 20,
+      "question": "A current account is convenient in business because",
+      "options": {
+        "A": "withdrawals can be made at any time",
+        "B": "deposits earn higher interest",
+        "C": "loans are always available",
+        "D": "notice is needed before withdrawal"
+      },
+      "answer": "A",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 119,
+      "id": "com-2013-obj-21",
+      "year": 2013,
+      "number": 21,
+      "question": "The cost of a telephone conversation is determined by the",
+      "options": {
+        "A": "number of words",
+        "B": "person sending the message",
+        "C": "duration of the conversation",
+        "D": "urgency of the message"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 120,
+      "id": "com-2013-obj-22",
+      "year": 2013,
+      "number": 22,
+      "question": "'Not negotiable' on a cheque means",
+      "options": {
+        "A": "ownership passes by mere delivery",
+        "B": "it can be paid over the counter on endorsement",
+        "C": "the holder has no better title than the transferor",
+        "D": "ownership rests with the drawer"
+      },
+      "answer": "C",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 121,
+      "id": "com-2013-obj-23",
+      "year": 2013,
+      "number": 23,
+      "question": "The type of transport a manufacturer uses is influenced by the",
+      "options": {
+        "A": "type of sales",
+        "B": "tax on the goods",
+        "C": "customer's age",
+        "D": "nature of goods"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 122,
+      "id": "com-2013-obj-24",
+      "year": 2013,
+      "number": 24,
+      "question": "A contract between a ship owner and a merchant for carriage of cargo is a",
+      "options": {
+        "A": "ship's manifest",
+        "B": "charter party",
+        "C": "freight forward",
+        "D": "cargo service"
+      },
+      "answer": "B",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 123,
+      "id": "com-2013-obj-25",
+      "year": 2013,
+      "number": 25,
+      "question": "Advertising geared towards a particular audience is",
+      "options": {
+        "A": "mass advertising",
+        "B": "direct advertising",
+        "C": "persuasive advertising",
+        "D": "indirect advertising"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 124,
+      "id": "com-2013-obj-26",
+      "year": 2013,
+      "number": 26,
+      "question": "Trade fairs and exhibitions are media of",
+      "options": {
+        "A": "sales promotion",
+        "B": "customer service",
+        "C": "market segmentation",
+        "D": "advertising"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 125,
+      "id": "com-2013-obj-27",
+      "year": 2013,
+      "number": 27,
+      "question": "The concept that production policy should centre on the ultimate user is",
+      "options": {
+        "A": "market segmentation",
+        "B": "consumer sovereignty",
+        "C": "marketing mix",
+        "D": "marketing research"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 126,
+      "id": "com-2013-obj-28",
+      "year": 2013,
+      "number": 28,
+      "question": "The rights attached to different classes of shares are stated in the",
+      "options": {
+        "A": "articles of association",
+        "B": "memorandum of association",
+        "C": "balance sheet",
+        "D": "prospectus"
+      },
+      "answer": "A",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 127,
+      "id": "com-2013-obj-29",
+      "year": 2013,
+      "number": 29,
+      "question": "Which is a feature of supermarkets?",
+      "options": {
+        "A": "Credit to reliable customers",
+        "B": "Specialising in one line",
+        "C": "Goods displayed with price tags",
+        "D": "No storage facilities"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 128,
+      "id": "com-2013-obj-30",
+      "year": 2013,
+      "number": 30,
+      "question": "Public enterprises are financed mainly by",
+      "options": {
+        "A": "shareholders",
+        "B": "commercial banks",
+        "C": "government grants",
+        "D": "mortgage banks"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 129,
+      "id": "com-2013-obj-31",
+      "year": 2013,
+      "number": 31,
+      "question": "A computer on sale in an office equipment shop is",
+      "options": {
+        "A": "stock",
+        "B": "a fixed asset",
+        "C": "a liability",
+        "D": "fixed capital"
+      },
+      "answer": "A",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 130,
+      "id": "com-2013-obj-32",
+      "year": 2013,
+      "number": 32,
+      "question": "Current assets less current liabilities is",
+      "options": {
+        "A": "issued capital",
+        "B": "capital employed",
+        "C": "working capital",
+        "D": "nominal capital"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 131,
+      "id": "com-2013-obj-33",
+      "year": 2013,
+      "number": 33,
+      "question": "A company issues 1,200,000 of its D5 shares. Its issued capital is",
+      "options": {
+        "A": "D10,000,000",
+        "B": "D6,000,000",
+        "C": "D4,000,000",
+        "D": "D2,000,000"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 132,
+      "id": "com-2013-obj-34",
+      "year": 2013,
+      "number": 34,
+      "question": "The money used in running day-to-day activities is",
+      "options": {
+        "A": "fixed capital",
+        "B": "capital employed",
+        "C": "paid-up capital",
+        "D": "working capital"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 133,
+      "id": "com-2013-obj-35",
+      "year": 2013,
+      "number": 35,
+      "question": "An advantage of a sole trader is",
+      "options": {
+        "A": "guaranteed profit",
+        "B": "quick decision making",
+        "C": "unlimited liability",
+        "D": "buying on credit"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 134,
+      "id": "com-2013-obj-36",
+      "year": 2013,
+      "number": 36,
+      "question": "A deliberate reduction in the value of a currency is",
+      "options": {
+        "A": "deregulation",
+        "B": "inflation",
+        "C": "devaluation",
+        "D": "revaluation"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 135,
+      "id": "com-2013-obj-37",
+      "year": 2013,
+      "number": 37,
+      "question": "Which is not a function of warehousing?",
+      "options": {
+        "A": "Creating scarcity of goods",
+        "B": "Stabilising prices",
+        "C": "Production ahead of demand",
+        "D": "Storage of goods"
+      },
+      "answer": "A",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 136,
+      "id": "com-2013-obj-38",
+      "year": 2013,
+      "number": 38,
+      "question": "Ad valorem duties are based on the",
+      "options": {
+        "A": "importance",
+        "B": "value",
+        "C": "weight",
+        "D": "nature of the goods"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 137,
+      "id": "com-2013-obj-39",
+      "year": 2013,
+      "number": 39,
+      "question": "A tariff refers to",
+      "options": {
+        "A": "fees on contraband",
+        "B": "fees on exports",
+        "C": "taxes on imported goods",
+        "D": "taxes on home-made goods"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 138,
+      "id": "com-2013-obj-40",
+      "year": 2013,
+      "number": 40,
+      "question": "Selling goods in small units is normally done by",
+      "options": {
+        "A": "chambers of commerce",
+        "B": "wholesalers",
+        "C": "distributors",
+        "D": "retailers"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 139,
+      "id": "com-2013-obj-41",
+      "year": 2013,
+      "number": 41,
+      "question": "Direct sales by manufacturers to consumers eliminate",
+      "options": {
+        "A": "wholesalers only",
+        "B": "retailers only",
+        "C": "middlemen",
+        "D": "agents"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 140,
+      "id": "com-2013-obj-42",
+      "year": 2013,
+      "number": 42,
+      "question": "A physical restriction on the quantity of imports is",
+      "options": {
+        "A": "a ban",
+        "B": "a quota",
+        "C": "an excise duty",
+        "D": "an import tax"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 141,
+      "id": "com-2013-obj-43",
+      "year": 2013,
+      "number": 43,
+      "question": "A trade surplus exists when",
+      "options": {
+        "A": "visible exports exceed visible imports",
+        "B": "invisible exports exceed invisible imports",
+        "C": "visible exports exceed invisible imports",
+        "D": "visible imports exceed visible exports"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 142,
+      "id": "com-2013-obj-44",
+      "year": 2013,
+      "number": 44,
+      "question": "Winding up a public company by court order is",
+      "options": {
+        "A": "termination",
+        "B": "dissolution",
+        "C": "voluntary liquidation",
+        "D": "compulsory liquidation"
+      },
+      "answer": "D",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 143,
+      "id": "com-2013-obj-45",
+      "year": 2013,
+      "number": 45,
+      "question": "A person who undertakes to form a new company is the",
+      "options": {
+        "A": "auditor",
+        "B": "solicitor",
+        "C": "registrar",
+        "D": "promoter"
+      },
+      "answer": "D",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 144,
+      "id": "com-2013-obj-46",
+      "year": 2013,
+      "number": 46,
+      "question": "The value of business connections built over the years is",
+      "options": {
+        "A": "patent",
+        "B": "copyright",
+        "C": "goodwill",
+        "D": "trade mark"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 145,
+      "id": "com-2013-obj-47",
+      "year": 2013,
+      "number": 47,
+      "question": "The aid to trade giving people information about goods is",
+      "options": {
+        "A": "insurance",
+        "B": "advertising",
+        "C": "warehousing",
+        "D": "banking"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 146,
+      "id": "com-2013-obj-48",
+      "year": 2013,
+      "number": 48,
+      "question": "Indemnity does not apply to",
+      "options": {
+        "A": "fire insurance",
+        "B": "life assurance",
+        "C": "burglary insurance",
+        "D": "marine insurance"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 147,
+      "id": "com-2013-obj-49",
+      "year": 2013,
+      "number": 49,
+      "question": "Which quotation requires the buyer to take delivery at the manufacturer's warehouse?",
+      "options": {
+        "A": "Ex-works",
+        "B": "F.O.R.",
+        "C": "F.O.B.",
+        "D": "F.A.S."
+      },
+      "answer": "A",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 148,
+      "id": "com-2013-obj-50",
+      "year": 2013,
+      "number": 50,
+      "question": "To take an insurance policy, an applicant first completes a",
+      "options": {
+        "A": "proposal form",
+        "B": "cover note",
+        "C": "certificate of insurance",
+        "D": "advice note"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 149,
+      "id": "com-2020-obj-01",
+      "year": 2020,
+      "number": 1,
+      "question": "Commerce is defined as",
+      "options": {
+        "A": "buying and selling of goods and services only",
+        "B": "all activities in the distribution and exchange of goods and services",
+        "C": "all activities in the production of goods and services",
+        "D": "transporting and warehousing of goods only"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 150,
+      "id": "com-2020-obj-02",
+      "year": 2020,
+      "number": 2,
+      "question": "The type of occupation that a broker belongs to is",
+      "options": {
+        "A": "commercial",
+        "B": "construction",
+        "C": "extraction",
+        "D": "manufacturing"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 151,
+      "id": "com-2020-obj-03",
+      "year": 2020,
+      "number": 3,
+      "question": "A form of money not used in the early days of trade is",
+      "options": {
+        "A": "tobacco",
+        "B": "metal bars",
+        "C": "cowries",
+        "D": "coins"
+      },
+      "answer": "D",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 152,
+      "id": "com-2020-obj-04",
+      "year": 2020,
+      "number": 4,
+      "question": "Which is not an example of the extractive industry?",
+      "options": {
+        "A": "Weaving",
+        "B": "Quarrying",
+        "C": "Hunting",
+        "D": "Fishing"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 153,
+      "id": "com-2020-obj-05",
+      "year": 2020,
+      "number": 5,
+      "question": "The factor of production which bears all the risks of business is",
+      "options": {
+        "A": "capital",
+        "B": "entrepreneurship",
+        "C": "labour",
+        "D": "land"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 154,
+      "id": "com-2020-obj-06",
+      "year": 2020,
+      "number": 6,
+      "question": "Production is completed when products reach the",
+      "options": {
+        "A": "warehouses",
+        "B": "users",
+        "C": "retailers",
+        "D": "shops"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 155,
+      "id": "com-2020-obj-07",
+      "year": 2020,
+      "number": 7,
+      "question": "A partner whose name boosts the business image but who contributes no capital is a",
+      "options": {
+        "A": "dormant partner",
+        "B": "general partner",
+        "C": "limited partner",
+        "D": "nominal partner"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 156,
+      "id": "com-2020-obj-08",
+      "year": 2020,
+      "number": 8,
+      "question": "One advantage of sole proprietorship is that",
+      "options": {
+        "A": "access to large capital is easy",
+        "B": "decisions are made promptly",
+        "C": "business risks are spread",
+        "D": "continuity is assured"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 157,
+      "id": "com-2020-obj-09",
+      "year": 2020,
+      "number": 9,
+      "question": "A business unit in which members' savings are lent to others is a",
+      "options": {
+        "A": "consumer cooperative society",
+        "B": "producer cooperative society",
+        "C": "credit and thrift society",
+        "D": "wholesale cooperative society"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 158,
+      "id": "com-2020-obj-10",
+      "year": 2020,
+      "number": 10,
+      "question": "The document allowing a public company to commence business is the",
+      "options": {
+        "A": "Articles of Association",
+        "B": "Certificate of Incorporation",
+        "C": "Memorandum of Association",
+        "D": "Certificate of Trading"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 159,
+      "id": "com-2020-obj-11",
+      "year": 2020,
+      "number": 11,
+      "question": "Which is not a function of a consumer association?",
+      "options": {
+        "A": "Ensuring consumers buy quality goods",
+        "B": "Educating consumers on their rights",
+        "C": "Penalising importers of fake goods",
+        "D": "Ensuring fair prices are charged"
+      },
+      "answer": "C",
+      "book_answer": "A",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 160,
+      "id": "com-2020-obj-12",
+      "year": 2020,
+      "number": 12,
+      "question": "An association formed by computer distributors to protect their interest is a",
+      "options": {
+        "A": "chamber of commerce",
+        "B": "cooperative society",
+        "C": "trade association",
+        "D": "trade union"
+      },
+      "answer": "C",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 161,
+      "id": "com-2020-obj-13",
+      "year": 2020,
+      "number": 13,
+      "question": "The issue of a prospectus is an invitation to the public to",
+      "options": {
+        "A": "subscribe to the company's shares",
+        "B": "buy the company's shares later",
+        "C": "buy the company's products",
+        "D": "attend the board meeting"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 162,
+      "id": "com-2020-obj-14",
+      "year": 2020,
+      "number": 14,
+      "question": "Examples of current assets are",
+      "options": {
+        "A": "cash and trade debtors",
+        "B": "cash and trade creditors",
+        "C": "trade debtors, trade creditors and cash",
+        "D": "trade creditors and trade debtors"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 163,
+      "id": "com-2020-obj-15",
+      "year": 2020,
+      "number": 15,
+      "question": "When cost of sales is divided by average stock, the result is",
+      "options": {
+        "A": "gross profit",
+        "B": "net profit",
+        "C": "rate of turnover",
+        "D": "working capital"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 164,
+      "id": "com-2020-obj-16",
+      "year": 2020,
+      "number": 16,
+      "question": "The part of issued capital the company has asked subscribers to pay is",
+      "options": {
+        "A": "authorised capital",
+        "B": "called-up capital",
+        "C": "nominal capital",
+        "D": "paid-up capital"
+      },
+      "answer": "B",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 165,
+      "id": "com-2020-obj-17",
+      "year": 2020,
+      "number": 17,
+      "question": "The last link in a channel of distribution is the",
+      "options": {
+        "A": "wholesaler",
+        "B": "retailer",
+        "C": "consumer",
+        "D": "agent"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 166,
+      "id": "com-2020-obj-18",
+      "year": 2020,
+      "number": 18,
+      "question": "The difference between a country's imports and exports of goods is",
+      "options": {
+        "A": "terms of trade",
+        "B": "terms of payment",
+        "C": "balance of payment",
+        "D": "balance of trade"
+      },
+      "answer": "D",
+      "book_answer": "A",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 167,
+      "id": "com-2020-obj-19",
+      "year": 2020,
+      "number": 19,
+      "question": "Goods brought into the country for sale are its",
+      "options": {
+        "A": "invisible imports",
+        "B": "invisible exports",
+        "C": "visible imports",
+        "D": "visible exports"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 168,
+      "id": "com-2020-obj-20",
+      "year": 2020,
+      "number": 20,
+      "question": "A feature distinguishing supermarkets from other large retail outlets is that items sold are",
+      "options": {
+        "A": "mainly household goods",
+        "B": "mainly industrial goods",
+        "C": "delivered by post",
+        "D": "one line of products"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 169,
+      "id": "com-2020-obj-21",
+      "year": 2020,
+      "number": 21,
+      "question": "One advantage of small scale retail outlets is",
+      "options": {
+        "A": "self-service facilities",
+        "B": "ability to buy in bulk",
+        "C": "easy access to large capital",
+        "D": "personal attention to customers"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 170,
+      "id": "com-2020-obj-22",
+      "year": 2020,
+      "number": 22,
+      "question": "A discount deducted from invoice price to enable the retailer make profit is",
+      "options": {
+        "A": "cash discount",
+        "B": "functional discount",
+        "C": "trade discount",
+        "D": "seasonal discount"
+      },
+      "answer": "C",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 171,
+      "id": "com-2020-obj-23",
+      "year": 2020,
+      "number": 23,
+      "question": "A document from the seller's courier signed by the customer to acknowledge receipt is",
+      "options": {
+        "A": "advice note",
+        "B": "consignment note",
+        "C": "delivery note",
+        "D": "freight note"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 172,
+      "id": "com-2020-obj-24",
+      "year": 2020,
+      "number": 24,
+      "question": "A request for goods from another country by an importer is made using",
+      "options": {
+        "A": "an invoice",
+        "B": "an indent",
+        "C": "an order",
+        "D": "a quotation"
+      },
+      "answer": "B",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 173,
+      "id": "com-2020-obj-25",
+      "year": 2020,
+      "number": 25,
+      "question": "The right to buy or sell stock within a stipulated period is",
+      "options": {
+        "A": "option",
+        "B": "contango",
+        "C": "backwardation",
+        "D": "brokerage"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 174,
+      "id": "com-2020-obj-26",
+      "year": 2020,
+      "number": 26,
+      "question": "The share value stated on a share certificate is",
+      "options": {
+        "A": "above par value",
+        "B": "below par value",
+        "C": "market value",
+        "D": "nominal value"
+      },
+      "answer": "D",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 175,
+      "id": "com-2020-obj-27",
+      "year": 2020,
+      "number": 27,
+      "question": "The lender of last resort is the",
+      "options": {
+        "A": "Central Bank",
+        "B": "Commercial Bank",
+        "C": "Merchant Bank",
+        "D": "Mortgage Bank"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 176,
+      "id": "com-2020-obj-28",
+      "year": 2020,
+      "number": 28,
+      "question": "A share issue allowing existing shareholders to buy at a preferential price is",
+      "options": {
+        "A": "bonus issue",
+        "B": "offer for sale",
+        "C": "public offer",
+        "D": "rights issue"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 177,
+      "id": "com-2020-obj-29",
+      "year": 2020,
+      "number": 29,
+      "question": "The market where existing shares and bonds are traded is the",
+      "options": {
+        "A": "forex market",
+        "B": "stock market",
+        "C": "money market",
+        "D": "commodity market"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 178,
+      "id": "com-2020-obj-30",
+      "year": 2020,
+      "number": 30,
+      "question": "A policy which is not a contract of indemnity is",
+      "options": {
+        "A": "burglary insurance",
+        "B": "fire insurance",
+        "C": "life assurance",
+        "D": "motor insurance"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 179,
+      "id": "com-2020-obj-31",
+      "year": 2020,
+      "number": 31,
+      "question": "A policy covering the lives of all employees collectively is",
+      "options": {
+        "A": "accident insurance",
+        "B": "fleet insurance",
+        "C": "fidelity guarantee insurance",
+        "D": "group insurance"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 180,
+      "id": "com-2020-obj-32",
+      "year": 2020,
+      "number": 32,
+      "question": "A cheque that could be cashed over the counter by the payee is a",
+      "options": {
+        "A": "certified cheque",
+        "B": "crossed cheque",
+        "C": "open cheque",
+        "D": "bank draft"
+      },
+      "answer": "C",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 181,
+      "id": "com-2020-obj-33",
+      "year": 2020,
+      "number": 33,
+      "question": "A specially designed mode of transport for conveying liquid and gas is a",
+      "options": {
+        "A": "coaster",
+        "B": "tanker",
+        "C": "liner",
+        "D": "ferry"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 182,
+      "id": "com-2020-obj-34",
+      "year": 2020,
+      "number": 34,
+      "question": "The safe keeping of goods until they are needed is",
+      "options": {
+        "A": "hoarding",
+        "B": "marking",
+        "C": "packaging",
+        "D": "warehousing"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 183,
+      "id": "com-2020-obj-35",
+      "year": 2020,
+      "number": 35,
+      "question": "One objective of the Niger Basin Commission is to",
+      "options": {
+        "A": "regulate movement of citizens across borders",
+        "B": "impose tariff and quota on non-members",
+        "C": "regulate movement of cargo along the river",
+        "D": "streamline construction of dams on the river"
+      },
+      "answer": "D",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 184,
+      "id": "com-2020-obj-36",
+      "year": 2020,
+      "number": 36,
+      "question": "A paid presentation about a product by an identifiable sponsor is",
+      "options": {
+        "A": "publicity",
+        "B": "personal selling",
+        "C": "sales promotion",
+        "D": "advertisement"
+      },
+      "answer": "D",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 185,
+      "id": "com-2020-obj-37",
+      "year": 2020,
+      "number": 37,
+      "question": "Face-to-face meeting of seller and buyer to make sales is",
+      "options": {
+        "A": "mass selling",
+        "B": "impulse buying",
+        "C": "personal selling",
+        "D": "sales promotion"
+      },
+      "answer": "C",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 186,
+      "id": "com-2020-obj-38",
+      "year": 2020,
+      "number": 38,
+      "question": "The activity which improves a product's appearance and protects it is",
+      "options": {
+        "A": "advertising",
+        "B": "grading",
+        "C": "labelling",
+        "D": "packaging"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 187,
+      "id": "com-2020-obj-39",
+      "year": 2020,
+      "number": 39,
+      "question": "Which is not a component of the marketing mix?",
+      "options": {
+        "A": "Product",
+        "B": "Production",
+        "C": "Promotion",
+        "D": "Place"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 188,
+      "id": "com-2020-obj-40",
+      "year": 2020,
+      "number": 40,
+      "question": "The term which regards the consumer as king is",
+      "options": {
+        "A": "market segmentation",
+        "B": "market research",
+        "C": "marketing concept",
+        "D": "marketing mix"
+      },
+      "answer": "C",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 189,
+      "id": "com-2020-obj-41",
+      "year": 2020,
+      "number": 41,
+      "question": "An agreement that is enforceable in law is",
+      "options": {
+        "A": "an offer",
+        "B": "a consideration",
+        "C": "a contract",
+        "D": "an acceptance"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 190,
+      "id": "com-2020-obj-42",
+      "year": 2020,
+      "number": 42,
+      "question": "A contract will not be discharged through",
+      "options": {
+        "A": "acceptance",
+        "B": "agreement",
+        "C": "breach",
+        "D": "performance"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 191,
+      "id": "com-2020-obj-43",
+      "year": 2020,
+      "number": 43,
+      "question": "A person who brings his principal and a third party into a contractual relation is",
+      "options": {
+        "A": "an arbiter",
+        "B": "an auctioneer",
+        "C": "an agent",
+        "D": "a middleman"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 192,
+      "id": "com-2020-obj-44",
+      "year": 2020,
+      "number": 44,
+      "question": "The additional commission paid to agents for guaranteeing payment is",
+      "options": {
+        "A": "brokerage",
+        "B": "del credere",
+        "C": "drawback",
+        "D": "demurrage"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 193,
+      "id": "com-2020-obj-45",
+      "year": 2020,
+      "number": 45,
+      "question": "Transfer of a business from government to the public is",
+      "options": {
+        "A": "commercialisation",
+        "B": "deregulation",
+        "C": "privatisation",
+        "D": "merger"
+      },
+      "answer": "C",
+      "book_answer": "A",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 194,
+      "id": "com-2020-obj-46",
+      "year": 2020,
+      "number": 46,
+      "question": "One disadvantage of privatisation is that it",
+      "options": {
+        "A": "promotes staff inefficiency",
+        "B": "brings economic decline",
+        "C": "reduces government revenue",
+        "D": "causes increase in prices"
+      },
+      "answer": "D",
+      "book_answer": "B",
+      "note": "More than one option can be argued.",
+      "needs_review": true
+    },
+    {
+      "no": 195,
+      "id": "com-2020-obj-47",
+      "year": 2020,
+      "number": 47,
+      "question": "The function of measuring outcomes and taking corrective action is",
+      "options": {
+        "A": "staffing",
+        "B": "organising",
+        "C": "directing",
+        "D": "controlling"
+      },
+      "answer": "D",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 196,
+      "id": "com-2020-obj-48",
+      "year": 2020,
+      "number": 48,
+      "question": "In delegation of authority, the subordinate officer is",
+      "options": {
+        "A": "accountable to his immediate superior",
+        "B": "responsible for his superior's actions",
+        "C": "only answerable to top management",
+        "D": "expected to replace his superior"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 197,
+      "id": "com-2020-obj-49",
+      "year": 2020,
+      "number": 49,
+      "question": "A medium for intra-departmental communication is",
+      "options": {
+        "A": "intercom",
+        "B": "notice board",
+        "C": "radiophone",
+        "D": "circular"
+      },
+      "answer": "A",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 198,
+      "id": "com-2020-obj-50",
+      "year": 2020,
+      "number": 50,
+      "question": "Which is not an objective of ECOWAS?",
+      "options": {
+        "A": "Promotion of a common language",
+        "B": "Improvement of infrastructure",
+        "C": "Free movement of people",
+        "D": "Trade among member countries"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 199,
+      "id": "com-2021-obj-01",
+      "year": 2021,
+      "number": 1,
+      "question": "Commerce started as a result of",
+      "options": {
+        "A": "competition",
+        "B": "distribution",
+        "C": "privatisation",
+        "D": "specialisation"
+      },
+      "answer": "D",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 200,
+      "id": "com-2021-obj-02",
+      "year": 2021,
+      "number": 2,
+      "question": "The process of changing raw materials into finished goods is",
+      "options": {
+        "A": "construction",
+        "B": "extraction",
+        "C": "manufacture",
+        "D": "marketing"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 201,
+      "id": "com-2021-obj-03",
+      "year": 2021,
+      "number": 3,
+      "question": "An example of a primary product is",
+      "options": {
+        "A": "textile",
+        "B": "palm oil",
+        "C": "flour",
+        "D": "cocoa"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 202,
+      "id": "com-2021-obj-04",
+      "year": 2021,
+      "number": 4,
+      "question": "All activities geared towards the distribution and exchange of goods and services is",
+      "options": {
+        "A": "commerce",
+        "B": "market survey",
+        "C": "personal selling",
+        "D": "trade"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 203,
+      "id": "com-2021-obj-05",
+      "year": 2021,
+      "number": 5,
+      "question": "The word 'limited' after a company's name means that",
+      "options": {
+        "A": "it has a democratic system of management",
+        "B": "members are liable to the extent of their shareholding only",
+        "C": "the company is a going concern",
+        "D": "profit is determined by management"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 204,
+      "id": "com-2021-obj-06",
+      "year": 2021,
+      "number": 6,
+      "question": "Which type of occupation is a carpenter engaged in?",
+      "options": {
+        "A": "Commercial",
+        "B": "Construction",
+        "C": "Extraction",
+        "D": "Manufacturing"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 205,
+      "id": "com-2021-obj-07",
+      "year": 2021,
+      "number": 7,
+      "question": "The reward for land as a factor of production is",
+      "options": {
+        "A": "wage",
+        "B": "rent",
+        "C": "profit",
+        "D": "interest"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 206,
+      "id": "com-2021-obj-08",
+      "year": 2021,
+      "number": 8,
+      "question": "Which business can raise capital through the stock exchange?",
+      "options": {
+        "A": "Sole proprietorship",
+        "B": "Private company",
+        "C": "Public company",
+        "D": "Cooperative society"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 207,
+      "id": "com-2021-obj-09",
+      "year": 2021,
+      "number": 9,
+      "question": "A group representing a cross-section of business interests in an area is a",
+      "options": {
+        "A": "chamber of commerce",
+        "B": "consumers' association",
+        "C": "employers' association",
+        "D": "manufacturers' association"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 208,
+      "id": "com-2021-obj-10",
+      "year": 2021,
+      "number": 10,
+      "question": "One disadvantage of selling on credit is",
+      "options": {
+        "A": "reduction in turnover",
+        "B": "reduction of profit",
+        "C": "increase in liquidity",
+        "D": "increase in bad debts"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 209,
+      "id": "com-2021-obj-11",
+      "year": 2021,
+      "number": 11,
+      "question": "A number of shops under one roof is a",
+      "options": {
+        "A": "chain store",
+        "B": "department store",
+        "C": "discount store",
+        "D": "unit store"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 210,
+      "id": "com-2021-obj-12",
+      "year": 2021,
+      "number": 12,
+      "question": "An organisation of producers which controls output to fix price is a",
+      "options": {
+        "A": "trust",
+        "B": "syndicate",
+        "C": "consortium",
+        "D": "cartel"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 211,
+      "id": "com-2021-obj-13",
+      "year": 2021,
+      "number": 13,
+      "question": "One of the functions of a trade association is to",
+      "options": {
+        "A": "provide infrastructure for members",
+        "B": "provide employment",
+        "C": "cater for members' welfare",
+        "D": "pay members' salaries"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 212,
+      "id": "com-2021-obj-14",
+      "year": 2021,
+      "number": 14,
+      "question": "Selling goods abroad at lower prices than in the exporting country is",
+      "options": {
+        "A": "speculation",
+        "B": "skimming",
+        "C": "hedging",
+        "D": "dumping"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 213,
+      "id": "com-2021-obj-15",
+      "year": 2021,
+      "number": 15,
+      "question": "A foreign order instructing an agent to buy from a particular supplier is",
+      "options": {
+        "A": "closed indent",
+        "B": "open indent",
+        "C": "letter of credit",
+        "D": "letter of enquiry"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 214,
+      "id": "com-2021-obj-16",
+      "year": 2021,
+      "number": 16,
+      "question": "Which is not a condition for dissolution of a partnership?",
+      "options": {
+        "A": "Continuous disagreement among partners",
+        "B": "Expiration of a business year",
+        "C": "Mutual consent of the partners",
+        "D": "Termination of the venture"
+      },
+      "answer": "B",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 215,
+      "id": "com-2021-obj-17",
+      "year": 2021,
+      "number": 17,
+      "question": "A balance of trade of -$20 million shows that the country's",
+      "options": {
+        "A": "imports are greater than exports",
+        "B": "imports and exports are equal",
+        "C": "exports are greater than imports",
+        "D": "exports are mainly primary products"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 216,
+      "id": "com-2021-obj-18",
+      "year": 2021,
+      "number": 18,
+      "question": "The collection of import duty is a function of the",
+      "options": {
+        "A": "ports authority",
+        "B": "marketing boards",
+        "C": "clearing and forwarding agents",
+        "D": "customs and excise authority"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 217,
+      "id": "com-2021-obj-19",
+      "year": 2021,
+      "number": 19,
+      "question": "An error on an invoice may be rectified by issuing",
+      "options": {
+        "A": "an advice note",
+        "B": "a consignment note",
+        "C": "a credit note",
+        "D": "a delivery note"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 218,
+      "id": "com-2021-obj-20",
+      "year": 2021,
+      "number": 20,
+      "question": "Opening stock 4,000; closing stock 12,000; purchases 17,000. What is the average stock?",
+      "options": {
+        "A": "N10,500",
+        "B": "N8,500",
+        "C": "N8,000",
+        "D": "N6,000"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 219,
+      "id": "com-2021-obj-21",
+      "year": 2021,
+      "number": 21,
+      "question": "Opening stock 4,000; closing stock 12,000; purchases 17,000. The cost of goods sold is",
+      "options": {
+        "A": "N4,000",
+        "B": "N9,000",
+        "C": "N16,000",
+        "D": "N21,000"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 220,
+      "id": "com-2021-obj-22",
+      "year": 2021,
+      "number": 22,
+      "question": "The expected response from the recipient of a quotation is to send",
+      "options": {
+        "A": "an advice note",
+        "B": "a cheque for payment",
+        "C": "an invoice",
+        "D": "an order"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 221,
+      "id": "com-2021-obj-23",
+      "year": 2021,
+      "number": 23,
+      "question": "The main function of a bureau de change is",
+      "options": {
+        "A": "buying and selling foreign currency",
+        "B": "buying and selling securities",
+        "C": "providing trade information",
+        "D": "selling goods and services"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 222,
+      "id": "com-2021-obj-24",
+      "year": 2021,
+      "number": 24,
+      "question": "A seller's right to make corrections on invoices is expressed by",
+      "options": {
+        "A": "errors and omissions excepted",
+        "B": "errors and omissions excluded",
+        "C": "errors and omissions exempted",
+        "D": "errors and omissions expected"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 223,
+      "id": "com-2021-obj-25",
+      "year": 2021,
+      "number": 25,
+      "question": "Speed is important in choosing means of transport where goods are",
+      "options": {
+        "A": "perishable",
+        "B": "inferior",
+        "C": "fragile",
+        "D": "bulky"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 224,
+      "id": "com-2021-obj-26",
+      "year": 2021,
+      "number": 26,
+      "question": "Insurance companies sharing risk with other insurance companies is",
+      "options": {
+        "A": "contribution",
+        "B": "re-insurance",
+        "C": "under insurance",
+        "D": "underwriting"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 225,
+      "id": "com-2021-obj-27",
+      "year": 2021,
+      "number": 27,
+      "question": "One of the functions of the ports authority is",
+      "options": {
+        "A": "checking smugglers",
+        "B": "collecting import duties",
+        "C": "enforcing law and order in harbours",
+        "D": "providing warehousing services"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 226,
+      "id": "com-2021-obj-28",
+      "year": 2021,
+      "number": 28,
+      "question": "Which means of payment requires acceptance by the debtor?",
+      "options": {
+        "A": "Bearer cheque",
+        "B": "Bill of exchange",
+        "C": "Postal order",
+        "D": "Promissory note"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 227,
+      "id": "com-2021-obj-29",
+      "year": 2021,
+      "number": 29,
+      "question": "The Central Bank sells securities in order to",
+      "options": {
+        "A": "reduce the interest rate",
+        "B": "reduce cash in the economy",
+        "C": "increase cash in the economy",
+        "D": "increase the interest rate"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 228,
+      "id": "com-2021-obj-30",
+      "year": 2021,
+      "number": 30,
+      "question": "The amount a current account holder may withdraw in excess of his balance is",
+      "options": {
+        "A": "standing order",
+        "B": "overdraft",
+        "C": "interest",
+        "D": "credit transfer"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 229,
+      "id": "com-2021-obj-31",
+      "year": 2021,
+      "number": 31,
+      "question": "Which business risk would an insurance firm not cover?",
+      "options": {
+        "A": "Theft",
+        "B": "Fire",
+        "C": "Loss of goods in transit",
+        "D": "Change in consumers' taste"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 230,
+      "id": "com-2021-obj-32",
+      "year": 2021,
+      "number": 32,
+      "question": "One of the qualities of tradable goods is",
+      "options": {
+        "A": "divisibility",
+        "B": "heterogeneity",
+        "C": "homogeneity",
+        "D": "perishability"
+      },
+      "answer": "C",
+      "book_answer": "A",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 231,
+      "id": "com-2021-obj-33",
+      "year": 2021,
+      "number": 33,
+      "question": "Which instrument of payment could be used in international trade?",
+      "options": {
+        "A": "Promissory note",
+        "B": "Postal order",
+        "C": "I.O.U.",
+        "D": "Bill of exchange"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 232,
+      "id": "com-2021-obj-34",
+      "year": 2021,
+      "number": 34,
+      "question": "Bonded warehouses are supervised by",
+      "options": {
+        "A": "clearing and forwarding agents",
+        "B": "customs and excise authorities",
+        "C": "immigration officers",
+        "D": "ports authorities"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 233,
+      "id": "com-2021-obj-35",
+      "year": 2021,
+      "number": 35,
+      "question": "A chicken seller's advertising designed to sell at the expense of a beef seller is",
+      "options": {
+        "A": "competitive",
+        "B": "direct",
+        "C": "informative",
+        "D": "persuasive"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 234,
+      "id": "com-2021-obj-36",
+      "year": 2021,
+      "number": 36,
+      "question": "The main idea of the marketing concept is that all plans and operations should be",
+      "options": {
+        "A": "product oriented",
+        "B": "price oriented",
+        "C": "consumer oriented",
+        "D": "company oriented"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 235,
+      "id": "com-2021-obj-37",
+      "year": 2021,
+      "number": 37,
+      "question": "A person employed to bring his principal into contract with third parties is",
+      "options": {
+        "A": "a merchant",
+        "B": "a consignee",
+        "C": "a consignor",
+        "D": "an agent"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 236,
+      "id": "com-2021-obj-38",
+      "year": 2021,
+      "number": 38,
+      "question": "The transfer of a government company to the public is",
+      "options": {
+        "A": "commercialisation",
+        "B": "localisation",
+        "C": "deregulation",
+        "D": "privatisation"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 237,
+      "id": "com-2021-obj-39",
+      "year": 2021,
+      "number": 39,
+      "question": "One of the roles of middle managers is",
+      "options": {
+        "A": "formulating objectives and strategies",
+        "B": "implementing organisational plans and objectives",
+        "C": "reviewing operational results",
+        "D": "reviewing master plans and budgets"
+      },
+      "answer": "B",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 238,
+      "id": "com-2021-obj-40",
+      "year": 2021,
+      "number": 40,
+      "question": "Which protects consumers against poor quality goods?",
+      "options": {
+        "A": "Industrial tribunals",
+        "B": "Manufacturers associations",
+        "C": "Standard organisations",
+        "D": "Trade associations"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 239,
+      "id": "com-2021-obj-41",
+      "year": 2021,
+      "number": 41,
+      "question": "'The consumer is always right' describes the doctrine of",
+      "options": {
+        "A": "caveat emptor",
+        "B": "consumer sovereignty",
+        "C": "consumer protection",
+        "D": "proximate cause"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 240,
+      "id": "com-2021-obj-42",
+      "year": 2021,
+      "number": 42,
+      "question": "A disadvantage of privatisation is that",
+      "options": {
+        "A": "quality of goods is reduced",
+        "B": "supply of goods is inefficient",
+        "C": "monopoly is high",
+        "D": "the profit motive outweighs public interest"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 241,
+      "id": "com-2021-obj-43",
+      "year": 2021,
+      "number": 43,
+      "question": "Placing goods in glass shields in front of shops to attract passers-by is",
+      "options": {
+        "A": "window display",
+        "B": "trade fair",
+        "C": "personal selling",
+        "D": "sales promotion"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 242,
+      "id": "com-2021-obj-44",
+      "year": 2021,
+      "number": 44,
+      "question": "Making a state firm more profit-oriented is",
+      "options": {
+        "A": "privatisation",
+        "B": "nationalisation",
+        "C": "deregulation",
+        "D": "commercialisation"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 243,
+      "id": "com-2021-obj-45",
+      "year": 2021,
+      "number": 45,
+      "question": "Trade fairs and exhibitions are media of",
+      "options": {
+        "A": "sales promotion",
+        "B": "market segmentation",
+        "C": "market research",
+        "D": "customer services"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 244,
+      "id": "com-2021-obj-46",
+      "year": 2021,
+      "number": 46,
+      "question": "Income from tourism forms part of a country's",
+      "options": {
+        "A": "visible imports",
+        "B": "visible exports",
+        "C": "invisible imports",
+        "D": "invisible exports"
+      },
+      "answer": "D",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 245,
+      "id": "com-2021-obj-47",
+      "year": 2021,
+      "number": 47,
+      "question": "An objective of the European Union is to",
+      "options": {
+        "A": "eliminate drug addiction",
+        "B": "eliminate tariffs and quotas among member countries",
+        "C": "encourage migrant workers",
+        "D": "fight child abuse in developing countries"
+      },
+      "answer": "B",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 246,
+      "id": "com-2021-obj-48",
+      "year": 2021,
+      "number": 48,
+      "question": "An inventor of a new canning machine can protect it by",
+      "options": {
+        "A": "obtaining a trade mark",
+        "B": "obtaining a patent",
+        "C": "labelling the product",
+        "D": "choosing a brand name"
+      },
+      "answer": "B",
+      "book_answer": "A",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 247,
+      "id": "com-2021-obj-49",
+      "year": 2021,
+      "number": 49,
+      "question": "Determining business objectives and how to achieve them is",
+      "options": {
+        "A": "directing",
+        "B": "motivating",
+        "C": "organising",
+        "D": "planning"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 248,
+      "id": "com-2021-obj-50",
+      "year": 2021,
+      "number": 50,
+      "question": "One of the aims of ECOWAS is to",
+      "options": {
+        "A": "provide a market for stocks and shares",
+        "B": "have a common political system",
+        "C": "foster exchange of goods and services",
+        "D": "create a common transport policy"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 249,
+      "id": "com-2022-obj-01",
+      "year": 2022,
+      "number": 1,
+      "question": "An article used as a means of exchange in the early days of trade in West Africa was",
+      "options": {
+        "A": "Cedi",
+        "B": "Cowrie",
+        "C": "Dalasi",
+        "D": "Naira"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 250,
+      "id": "com-2022-obj-02",
+      "year": 2022,
+      "number": 2,
+      "question": "The provision of services is classified under",
+      "options": {
+        "A": "batch production",
+        "B": "flow production",
+        "C": "secondary production",
+        "D": "tertiary production"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 251,
+      "id": "com-2022-obj-03",
+      "year": 2022,
+      "number": 3,
+      "question": "The growth of commerce is not enhanced by",
+      "options": {
+        "A": "development of modern forms of production",
+        "B": "government participation in business",
+        "C": "high population growth",
+        "D": "low per capita income"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 252,
+      "id": "com-2022-obj-04",
+      "year": 2022,
+      "number": 4,
+      "question": "One of the products of the construction industry is a",
+      "options": {
+        "A": "piece of cloth",
+        "B": "bag of cement",
+        "C": "television",
+        "D": "chair"
+      },
+      "answer": "D",
+      "book_answer": "D",
+      "needs_review": true,
+      "note": "None of the options is clearly a construction product."
+    },
+    {
+      "no": 253,
+      "id": "com-2022-obj-05",
+      "year": 2022,
+      "number": 5,
+      "question": "The service of a retailer is part of production because it",
+      "options": {
+        "A": "creates a link between consumers and producers",
+        "B": "enables finished goods to reach consumers",
+        "C": "increases consumers' standard of living",
+        "D": "is a commercial occupation"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 254,
+      "id": "com-2022-obj-06",
+      "year": 2022,
+      "number": 6,
+      "question": "The resources put together to create goods and services are",
+      "options": {
+        "A": "working capital",
+        "B": "producer goods",
+        "C": "factors of production",
+        "D": "consumer goods"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 255,
+      "id": "com-2022-obj-07",
+      "year": 2022,
+      "number": 7,
+      "question": "Which organisations provide essential goods and services at low cost to citizens?",
+      "options": {
+        "A": "Thrift societies",
+        "B": "Public enterprises",
+        "C": "Private companies",
+        "D": "Cooperative societies"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 256,
+      "id": "com-2022-obj-08",
+      "year": 2022,
+      "number": 8,
+      "question": "A group of sellers who pool resources to buy goods in large quantities and sell to members is a",
+      "options": {
+        "A": "wholesale cooperative society",
+        "B": "thrift and credit society",
+        "C": "consumer cooperative society",
+        "D": "chamber of commerce"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 257,
+      "id": "com-2022-obj-09",
+      "year": 2022,
+      "number": 9,
+      "question": "Average stock is derived by adding",
+      "options": {
+        "A": "closing stock to purchases divided by 2",
+        "B": "closing stock to opening stock",
+        "C": "opening stock to closing stock divided by 2",
+        "D": "opening stock to purchases"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 258,
+      "id": "com-2022-obj-10",
+      "year": 2022,
+      "number": 10,
+      "question": "A retail business that sells goods by post, using catalogues, is a",
+      "options": {
+        "A": "chain store",
+        "B": "department store",
+        "C": "mail order firm",
+        "D": "shopping mall"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 259,
+      "id": "com-2022-obj-11",
+      "year": 2022,
+      "number": 11,
+      "question": "Which document would a shareholder inspect to know his voting rights?",
+      "options": {
+        "A": "Articles of Association",
+        "B": "Certificate of Incorporation",
+        "C": "Certificate of Trading",
+        "D": "Memorandum of Association"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 260,
+      "id": "com-2022-obj-12",
+      "year": 2022,
+      "number": 12,
+      "question": "An internal source of finance to an entrepreneur is",
+      "options": {
+        "A": "trade credit",
+        "B": "retained earning",
+        "C": "overdraft",
+        "D": "debenture"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 261,
+      "id": "com-2022-obj-13",
+      "year": 2022,
+      "number": 13,
+      "question": "Sales 50,000; debtors 10,000; cash 5,000; opening stock 30,000; creditors 8,000; purchases 16,000; overdraft 12,000; closing stock 10,000. Calculate the working capital.",
+      "options": {
+        "A": "N35,000",
+        "B": "N20,000",
+        "C": "N15,000",
+        "D": "N14,000"
+      },
+      "answer": "A",
+      "book_answer": "A",
+      "needs_review": true,
+      "note": "Working capital works out to N5,000, which is not among the options."
+    },
+    {
+      "no": 262,
+      "id": "com-2022-obj-14",
+      "year": 2022,
+      "number": 14,
+      "question": "Sales 50,000; opening stock 30,000; purchases 16,000; closing stock 10,000. Calculate the gross profit.",
+      "options": {
+        "A": "N35,000",
+        "B": "N20,000",
+        "C": "N15,000",
+        "D": "N14,000"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 263,
+      "id": "com-2022-obj-15",
+      "year": 2022,
+      "number": 15,
+      "question": "A partner who contributes only his name to the formation of a partnership is a",
+      "options": {
+        "A": "nominal partner",
+        "B": "limited partner",
+        "C": "general partner",
+        "D": "active partner"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 264,
+      "id": "com-2022-obj-16",
+      "year": 2022,
+      "number": 16,
+      "question": "Which group would advocate for constant supply of electricity to households?",
+      "options": {
+        "A": "Consumers' association",
+        "B": "Credit union",
+        "C": "Employers' association",
+        "D": "Labour union"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 265,
+      "id": "com-2022-obj-17",
+      "year": 2022,
+      "number": 17,
+      "question": "A retail store that sells a single product from a particular manufacturer is a",
+      "options": {
+        "A": "tied shop",
+        "B": "shopping mall",
+        "C": "hypermarket",
+        "D": "chain store"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 266,
+      "id": "com-2022-obj-18",
+      "year": 2022,
+      "number": 18,
+      "question": "A country's visible balance of payment is made up of",
+      "options": {
+        "A": "interest on loans to foreign countries",
+        "B": "profit from investment abroad",
+        "C": "earnings from goods exported",
+        "D": "dividend earned from companies"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 267,
+      "id": "com-2022-obj-19",
+      "year": 2022,
+      "number": 19,
+      "question": "The quality of money which makes it possible to buy goods in small quantities is",
+      "options": {
+        "A": "portability",
+        "B": "homogeneity",
+        "C": "divisibility",
+        "D": "durability"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 268,
+      "id": "com-2022-obj-20",
+      "year": 2022,
+      "number": 20,
+      "question": "A function of commercial banks that cannot be performed by a central bank is",
+      "options": {
+        "A": "collection of old notes",
+        "B": "collection of deposits from the public",
+        "C": "issuance of treasury bills",
+        "D": "printing of bank notes"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 269,
+      "id": "com-2022-obj-21",
+      "year": 2022,
+      "number": 21,
+      "question": "A document that instructs an agent to buy goods from a named firm is",
+      "options": {
+        "A": "proforma invoice",
+        "B": "open indent",
+        "C": "consular invoice",
+        "D": "closed indent"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 270,
+      "id": "com-2022-obj-22",
+      "year": 2022,
+      "number": 22,
+      "question": "The incentive given to a buyer to encourage prompt payment is",
+      "options": {
+        "A": "cash discount",
+        "B": "seasonal discount",
+        "C": "quantity discount",
+        "D": "trade discount"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 271,
+      "id": "com-2022-obj-23",
+      "year": 2022,
+      "number": 23,
+      "question": "The principle which prevents an insured from claiming more than the loss when insured by more than one company is",
+      "options": {
+        "A": "indemnity",
+        "B": "contribution",
+        "C": "proximate cause",
+        "D": "uberrimae fidei"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 272,
+      "id": "com-2022-obj-24",
+      "year": 2022,
+      "number": 24,
+      "question": "Dealers in the stock exchange such as bulls, bears and stags are",
+      "options": {
+        "A": "actuaries",
+        "B": "promoters",
+        "C": "speculators",
+        "D": "underwriters"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 273,
+      "id": "com-2022-obj-25",
+      "year": 2022,
+      "number": 25,
+      "question": "Which is not a characteristic of a commercial bank?",
+      "options": {
+        "A": "Established as a limited liability company",
+        "B": "Established by individuals or organisations",
+        "C": "Established to issue bank notes",
+        "D": "Established with a view of making profit"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 274,
+      "id": "com-2022-obj-26",
+      "year": 2022,
+      "number": 26,
+      "question": "Central banks sell treasury bills to the public to",
+      "options": {
+        "A": "increase cash in the banking system",
+        "B": "raise revenue for commercial banks",
+        "C": "raise revenue for private investors",
+        "D": "reduce cash in circulation"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 275,
+      "id": "com-2022-obj-27",
+      "year": 2022,
+      "number": 27,
+      "question": "A document used to ensure correct payment of duty at the importing country is",
+      "options": {
+        "A": "documentary credit",
+        "B": "consular invoice",
+        "C": "certificate of origin",
+        "D": "bill of lading"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 276,
+      "id": "com-2022-obj-28",
+      "year": 2022,
+      "number": 28,
+      "question": "A cheque is specially crossed if",
+      "options": {
+        "A": "the account holder's name is written between two parallel lines",
+        "B": "it could be paid over the counter",
+        "C": "the name of the bank is written between two parallel lines",
+        "D": "only two parallel lines are drawn across it"
+      },
+      "answer": "C",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 277,
+      "id": "com-2022-obj-29",
+      "year": 2022,
+      "number": 29,
+      "question": "One of the functions of a trade association is to",
+      "options": {
+        "A": "pay members' salaries",
+        "B": "promote members' welfare",
+        "C": "provide loans to members",
+        "D": "provide employment for members"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 278,
+      "id": "com-2022-obj-30",
+      "year": 2022,
+      "number": 30,
+      "question": "When a share with a nominal value of N50 is quoted at N70, it is being sold",
+      "options": {
+        "A": "cum div",
+        "B": "ex-div",
+        "C": "at a discount",
+        "D": "at a premium"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 279,
+      "id": "com-2022-obj-31",
+      "year": 2022,
+      "number": 31,
+      "question": "Sea vessels that do not operate on regular times and routes are",
+      "options": {
+        "A": "tramps",
+        "B": "ocean liners",
+        "C": "container ships",
+        "D": "ferries"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 280,
+      "id": "com-2022-obj-32",
+      "year": 2022,
+      "number": 32,
+      "question": "Payment made to a carrier for transportation of goods is",
+      "options": {
+        "A": "freight",
+        "B": "fee",
+        "C": "fare",
+        "D": "duty"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 281,
+      "id": "com-2022-obj-33",
+      "year": 2022,
+      "number": 33,
+      "question": "An advantage of rail transport is that it",
+      "options": {
+        "A": "is less expensive to maintain",
+        "B": "is not prone to delays",
+        "C": "carries bulky and heavy goods",
+        "D": "enhances door-to-door delivery"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 282,
+      "id": "com-2022-obj-34",
+      "year": 2022,
+      "number": 34,
+      "question": "The commission on a postal order is",
+      "options": {
+        "A": "tariff",
+        "B": "poundage",
+        "C": "brokerage",
+        "D": "fee"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 283,
+      "id": "com-2022-obj-35",
+      "year": 2022,
+      "number": 35,
+      "question": "Consumers could be encouraged to purchase a company's products through",
+      "options": {
+        "A": "research",
+        "B": "planning",
+        "C": "distribution",
+        "D": "advertisement"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 284,
+      "id": "com-2022-obj-36",
+      "year": 2022,
+      "number": 36,
+      "question": "The marketing concept emphasises",
+      "options": {
+        "A": "sale of goods directly to customers",
+        "B": "use of promotional tools to stimulate sales",
+        "C": "mass production of goods",
+        "D": "consumers' satisfaction at a profit"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 285,
+      "id": "com-2022-obj-37",
+      "year": 2022,
+      "number": 37,
+      "question": "An undertaking to repair a customer's vehicle for a period after sale is",
+      "options": {
+        "A": "after-sales service",
+        "B": "marketing mix",
+        "C": "market segmentation",
+        "D": "sales promotion"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 286,
+      "id": "com-2022-obj-38",
+      "year": 2022,
+      "number": 38,
+      "question": "Which is not a right of a consumer?",
+      "options": {
+        "A": "Right to a fair hearing",
+        "B": "Right to buy on credit",
+        "C": "Right to obtain replacement",
+        "D": "Right to a safe product"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 287,
+      "id": "com-2022-obj-39",
+      "year": 2022,
+      "number": 39,
+      "question": "Advertisement geared towards a particular audience is",
+      "options": {
+        "A": "direct advertising",
+        "B": "indirect advertising",
+        "C": "mass advertising",
+        "D": "persuasive advertising"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 288,
+      "id": "com-2022-obj-40",
+      "year": 2022,
+      "number": 40,
+      "question": "The law by which a seller transfers the property in goods to a buyer at an agreed price is the",
+      "options": {
+        "A": "Weights and Measures Act",
+        "B": "Trade Description Act",
+        "C": "Sale of Goods Act",
+        "D": "Foods and Drugs Act"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 289,
+      "id": "com-2022-obj-41",
+      "year": 2022,
+      "number": 41,
+      "question": "Removing government laws and allowing market forces to determine prices is",
+      "options": {
+        "A": "commercialisation",
+        "B": "deregulation",
+        "C": "divestiture",
+        "D": "privatisation"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 290,
+      "id": "com-2022-obj-42",
+      "year": 2022,
+      "number": 42,
+      "question": "The purpose of commercialisation is to",
+      "options": {
+        "A": "make state-owned firms more efficient",
+        "B": "enable state-owned firms pay tax",
+        "C": "encourage the flow of foreign capital",
+        "D": "encourage greater private sector participation"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 291,
+      "id": "com-2022-obj-43",
+      "year": 2022,
+      "number": 43,
+      "question": "An agency in which the principal approves the action of his representative is agency by",
+      "options": {
+        "A": "ratification",
+        "B": "necessity",
+        "C": "implication",
+        "D": "estoppel"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 292,
+      "id": "com-2022-obj-44",
+      "year": 2022,
+      "number": 44,
+      "question": "For an offer to be valid, it should be",
+      "options": {
+        "A": "witnessed by a third party",
+        "B": "something of value",
+        "C": "made to one person only",
+        "D": "communicated to the offeree"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 293,
+      "id": "com-2022-obj-45",
+      "year": 2022,
+      "number": 45,
+      "question": "A disadvantage of privatisation is",
+      "options": {
+        "A": "higher motive for profit than public interest",
+        "B": "decline in the supply of goods",
+        "C": "less efficiency in production",
+        "D": "increase in government expenditure"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 294,
+      "id": "com-2022-obj-46",
+      "year": 2022,
+      "number": 46,
+      "question": "The number of subordinates a head of department supervises is",
+      "options": {
+        "A": "unity of command",
+        "B": "chain of command",
+        "C": "span of control",
+        "D": "unity of direction"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 295,
+      "id": "com-2022-obj-47",
+      "year": 2022,
+      "number": 47,
+      "question": "An organisational chart of a company shows the",
+      "options": {
+        "A": "arrangement of equipment",
+        "B": "financial status of employees",
+        "C": "geographical location of the company",
+        "D": "hierarchy of staff"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 296,
+      "id": "com-2022-obj-48",
+      "year": 2022,
+      "number": 48,
+      "question": "Which is not a function of management?",
+      "options": {
+        "A": "Controlling",
+        "B": "Delegating",
+        "C": "Directing",
+        "D": "Organising"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 297,
+      "id": "com-2022-obj-49",
+      "year": 2022,
+      "number": 49,
+      "question": "One of the aims of ECOWAS is to",
+      "options": {
+        "A": "promote commercialisation policies",
+        "B": "promote trade within the region",
+        "C": "discourage foreign investors",
+        "D": "ensure production of quality goods"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 298,
+      "id": "com-2022-obj-50",
+      "year": 2022,
+      "number": 50,
+      "question": "The agreement which led to the formation of the West African Clearing House was signed in",
+      "options": {
+        "A": "The Gambia",
+        "B": "Sierra Leone",
+        "C": "Nigeria",
+        "D": "Ghana"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 299,
+      "id": "com-2023-obj-01",
+      "year": 2023,
+      "number": 1,
+      "question": "Buying and selling products through a network of digital devices is",
+      "options": {
+        "A": "e-transfer",
+        "B": "e-payment",
+        "C": "e-mail",
+        "D": "e-Commerce"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 300,
+      "id": "com-2023-obj-02",
+      "year": 2023,
+      "number": 2,
+      "question": "Which of the following is not a 'factor of production'?",
+      "options": {
+        "A": "Staffing",
+        "B": "Land",
+        "C": "Labour",
+        "D": "Capital"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 301,
+      "id": "com-2023-obj-03",
+      "year": 2023,
+      "number": 3,
+      "question": "Industrial, commercial and service are types of",
+      "options": {
+        "A": "specialisation",
+        "B": "occupation",
+        "C": "manufacturing",
+        "D": "extraction"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 302,
+      "id": "com-2023-obj-04",
+      "year": 2023,
+      "number": 4,
+      "question": "The reward for capital is",
+      "options": {
+        "A": "rent",
+        "B": "profit",
+        "C": "interest",
+        "D": "dividend"
+      },
+      "answer": "C",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 303,
+      "id": "com-2023-obj-05",
+      "year": 2023,
+      "number": 5,
+      "question": "A document in which the internal regulations of a company are stated is",
+      "options": {
+        "A": "Partnership Deed",
+        "B": "Memorandum of Association",
+        "C": "Certificate of Incorporation",
+        "D": "Articles of Association"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 304,
+      "id": "com-2023-obj-06",
+      "year": 2023,
+      "number": 6,
+      "question": "A business that can obtain capital through the sale of shares is a",
+      "options": {
+        "A": "sole proprietorship",
+        "B": "public corporation",
+        "C": "public company",
+        "D": "cooperative society"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 305,
+      "id": "com-2023-obj-07",
+      "year": 2023,
+      "number": 7,
+      "question": "A problem associated with barter is",
+      "options": {
+        "A": "difficulty in collecting debt",
+        "B": "inability to measure what is to be exchanged",
+        "C": "inability to produce enough goods",
+        "D": "poor road network delaying transportation of goods"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 306,
+      "id": "com-2023-obj-08",
+      "year": 2023,
+      "number": 8,
+      "question": "Dissolution of a partnership could arise from",
+      "options": {
+        "A": "fall in output",
+        "B": "death of a member",
+        "C": "non-access to capital",
+        "D": "increase in market share"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 307,
+      "id": "com-2023-obj-09",
+      "year": 2023,
+      "number": 9,
+      "question": "A source of capital to a cooperative society is",
+      "options": {
+        "A": "contribution",
+        "B": "debenture",
+        "C": "ordinary share",
+        "D": "retained profit"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 308,
+      "id": "com-2023-obj-10",
+      "year": 2023,
+      "number": 10,
+      "question": "Which of the following activities does not belong to the extractive industry?",
+      "options": {
+        "A": "Barbing",
+        "B": "Drilling",
+        "C": "Farming",
+        "D": "Mining"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 309,
+      "id": "com-2023-obj-11",
+      "year": 2023,
+      "number": 11,
+      "question": "The excess value of total assets over total liabilities is",
+      "options": {
+        "A": "working capital",
+        "B": "paid-up capital",
+        "C": "capital owned",
+        "D": "borrowed capital"
+      },
+      "answer": "C",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 310,
+      "id": "com-2023-obj-12",
+      "year": 2023,
+      "number": 12,
+      "question": "A voluntary association of businessmen who are not in the same line of business is a",
+      "options": {
+        "A": "bureau de change",
+        "B": "trade union",
+        "C": "trade association",
+        "D": "chamber of commerce"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 311,
+      "id": "com-2023-obj-13",
+      "year": 2023,
+      "number": 13,
+      "question": "A similarity of a private and public company is that they",
+      "options": {
+        "A": "are required to publish their final accounts",
+        "B": "have equal number of members",
+        "C": "receive certificate of incorporation",
+        "D": "sell shares on the stock exchange"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 312,
+      "id": "com-2023-obj-14",
+      "year": 2023,
+      "number": 14,
+      "question": "Which of the following is not a type of security?",
+      "options": {
+        "A": "Debenture",
+        "B": "Overdraft",
+        "C": "Share",
+        "D": "Stock"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 313,
+      "id": "com-2023-obj-15",
+      "year": 2023,
+      "number": 15,
+      "question": "An organisation that could strive for improvement in electricity and telephone services to users is",
+      "options": {
+        "A": "a consumers' association",
+        "B": "an employers' association",
+        "C": "a manufacturers' association",
+        "D": "a trade association"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 314,
+      "id": "com-2023-obj-16",
+      "year": 2023,
+      "number": 16,
+      "question": "The business in which sale of goods involves use of [word missing in book] is a",
+      "options": {
+        "A": "chain store",
+        "B": "mobile shop",
+        "C": "shopping mall",
+        "D": "tied shop"
+      },
+      "answer": "A",
+      "book_answer": "A",
+      "needs_review": true,
+      "note": "A word is missing in the printed question. If it is 'vehicles', the answer is B."
+    },
+    {
+      "no": 315,
+      "id": "com-2023-obj-17",
+      "year": 2023,
+      "number": 17,
+      "question": "The arrangement for the conveyance of goods abroad is performed by the",
+      "options": {
+        "A": "ports authority",
+        "B": "customs and excise authority",
+        "C": "chamber of commerce",
+        "D": "clearing and forwarding agents"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 316,
+      "id": "com-2023-obj-18",
+      "year": 2023,
+      "number": 18,
+      "question": "One of the barriers to foreign trade is",
+      "options": {
+        "A": "trade liberalisation",
+        "B": "removal of tariff",
+        "C": "memorandum of understanding",
+        "D": "imposition of embargo"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 317,
+      "id": "com-2023-obj-19",
+      "year": 2023,
+      "number": 19,
+      "question": "The term 2%/15 net 30 represents a",
+      "options": {
+        "A": "cash discount",
+        "B": "quantity discount",
+        "C": "seasonal discount",
+        "D": "trade discount"
+      },
+      "answer": "A",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 318,
+      "id": "com-2023-obj-20",
+      "year": 2023,
+      "number": 20,
+      "question": "[Cheque: Mawoolu Bank, Banjul, dated 24-04-23, pay Kaslim Olatosu or order D200,000, two parallel lines across it] The instrument is a",
+      "options": {
+        "A": "warrant",
+        "B": "money order",
+        "C": "cheque",
+        "D": "deposit slip"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 319,
+      "id": "com-2023-obj-21",
+      "year": 2023,
+      "number": 21,
+      "question": "[Cheque dated 24-04-23 with two parallel lines across it] The two lines on the instrument show that it is",
+      "options": {
+        "A": "paid",
+        "B": "crossed",
+        "C": "cancelled",
+        "D": "altered"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 320,
+      "id": "com-2023-obj-22",
+      "year": 2023,
+      "number": 22,
+      "question": "[Cheque dated 24-04-23] The instrument will not be valid on",
+      "options": {
+        "A": "October 25, 2023",
+        "B": "September 25, 2023",
+        "C": "July 25, 2023",
+        "D": "June 25, 2023"
+      },
+      "answer": "A",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 321,
+      "id": "com-2023-obj-23",
+      "year": 2023,
+      "number": 23,
+      "question": "The rate at which a country's exports exchange for its imports is",
+      "options": {
+        "A": "terms of trade",
+        "B": "terms of payment",
+        "C": "balance of trade",
+        "D": "balance of payment"
+      },
+      "answer": "A",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 322,
+      "id": "com-2023-obj-24",
+      "year": 2023,
+      "number": 24,
+      "question": "When a seller wishes to be paid before supplying goods, he would send the buyer a",
+      "options": {
+        "A": "consular invoice",
+        "B": "consignment note",
+        "C": "credit note",
+        "D": "proforma invoice"
+      },
+      "answer": "D",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 323,
+      "id": "com-2023-obj-25",
+      "year": 2023,
+      "number": 25,
+      "question": "A bill of lading that is tagged clean means that the goods being delivered are",
+      "options": {
+        "A": "paid for",
+        "B": "on credit",
+        "C": "not damaged",
+        "D": "duty free"
+      },
+      "answer": "C",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 324,
+      "id": "com-2023-obj-26",
+      "year": 2023,
+      "number": 26,
+      "question": "If opening and closing inventories are D500 and D300 and cost of sales is D1,200, the rate of turnover will be",
+      "options": {
+        "A": "4.0 times",
+        "B": "3.0 times",
+        "C": "2.4 times",
+        "D": "1.5 times"
+      },
+      "answer": "B",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 325,
+      "id": "com-2023-obj-27",
+      "year": 2023,
+      "number": 27,
+      "question": "The function of money that makes it generally acceptable is",
+      "options": {
+        "A": "medium of exchange",
+        "B": "standard of deferred payment",
+        "C": "store of value",
+        "D": "unit of account"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 326,
+      "id": "com-2023-obj-28",
+      "year": 2023,
+      "number": 28,
+      "question": "A reduction in the value of a country's currency in relation to that of other countries is",
+      "options": {
+        "A": "inflation",
+        "B": "deflation",
+        "C": "devaluation",
+        "D": "revaluation"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 327,
+      "id": "com-2023-obj-29",
+      "year": 2023,
+      "number": 29,
+      "question": "The penalty paid for not off-loading goods at a port within the stipulated time is",
+      "options": {
+        "A": "charge",
+        "B": "demurrage",
+        "C": "dock due",
+        "D": "freight"
+      },
+      "answer": "B",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 328,
+      "id": "com-2023-obj-30",
+      "year": 2023,
+      "number": 30,
+      "question": "An advantage of road transport over other means of transport is that",
+      "options": {
+        "A": "canteen services are provided during the course of transportation",
+        "B": "packing and loading is easy as activities are handled by experts",
+        "C": "specific vehicles could be used to carry certain loads",
+        "D": "terminal handling is eliminated by door-to-door delivery"
+      },
+      "answer": "D",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 329,
+      "id": "com-2023-obj-31",
+      "year": 2023,
+      "number": 31,
+      "question": "A factor to be considered in selecting a means of transporting fish is the",
+      "options": {
+        "A": "supply of fish",
+        "B": "nature of the fish",
+        "C": "demand for fish",
+        "D": "cost of the fish"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 330,
+      "id": "com-2023-obj-32",
+      "year": 2023,
+      "number": 32,
+      "question": "The bank that conducts research on an economy, thereby identifying obstacles to growth, is the",
+      "options": {
+        "A": "central bank",
+        "B": "commercial bank",
+        "C": "development bank",
+        "D": "mortgage bank"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 331,
+      "id": "com-2023-obj-33",
+      "year": 2023,
+      "number": 33,
+      "question": "An advantage of advertising is that",
+      "options": {
+        "A": "awareness is created on the existence of products",
+        "B": "distribution channels for products are improved",
+        "C": "prices of products are reduced",
+        "D": "quality of products is improved"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 332,
+      "id": "com-2023-obj-34",
+      "year": 2023,
+      "number": 34,
+      "question": "The means by which a firm obtains information before introducing new products is",
+      "options": {
+        "A": "advertising",
+        "B": "market research",
+        "C": "market segmentation",
+        "D": "promotion"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 333,
+      "id": "com-2023-obj-35",
+      "year": 2023,
+      "number": 35,
+      "question": "A duty of the principal to his agent is to",
+      "options": {
+        "A": "stop the sale of goods in transit",
+        "B": "renegotiate agreements made by the agent",
+        "C": "pay the agent for services rendered",
+        "D": "disclose confidential information"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 334,
+      "id": "com-2023-obj-36",
+      "year": 2023,
+      "number": 36,
+      "question": "An element of a valid contract is",
+      "options": {
+        "A": "operation of law",
+        "B": "performance",
+        "C": "capacity to contract",
+        "D": "breach"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 335,
+      "id": "com-2023-obj-37",
+      "year": 2023,
+      "number": 37,
+      "question": "An example of after-sales service is",
+      "options": {
+        "A": "sorting and grading of goods",
+        "B": "provision of price list and terms",
+        "C": "granting of discount",
+        "D": "free replacement of parts"
+      },
+      "answer": "D",
+      "book_answer": "A",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 336,
+      "id": "com-2023-obj-38",
+      "year": 2023,
+      "number": 38,
+      "question": "Which of the following modes of transport could be used to convey both liquid and gas?",
+      "options": {
+        "A": "Tramp",
+        "B": "Tanker",
+        "C": "Ferry",
+        "D": "Aeroplane"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "no": 337,
+      "id": "com-2023-obj-39",
+      "year": 2023,
+      "number": 39,
+      "question": "Advertising designed to sell more of a company's products than other brands is",
+      "options": {
+        "A": "competitive",
+        "B": "indirect",
+        "C": "informative",
+        "D": "persuasive"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 338,
+      "id": "com-2023-obj-40",
+      "year": 2023,
+      "number": 40,
+      "question": "In a contract of sale, the amount deposited with the seller for a particular product by a buyer is",
+      "options": {
+        "A": "acceptance",
+        "B": "counter offer",
+        "C": "consideration",
+        "D": "warranty"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 339,
+      "id": "com-2023-obj-41",
+      "year": 2023,
+      "number": 41,
+      "question": "The use of brand names and trademarks is to",
+      "options": {
+        "A": "control the supply of goods",
+        "B": "make after-sales service possible",
+        "C": "prevent imitation by competitors",
+        "D": "stabilise the prices of goods"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 340,
+      "id": "com-2023-obj-42",
+      "year": 2023,
+      "number": 42,
+      "question": "A disadvantage of privatisation is that",
+      "options": {
+        "A": "there is decline in the supply of goods",
+        "B": "there is less efficiency in the production of goods",
+        "C": "public interest outweighs the profit motive",
+        "D": "income is unevenly distributed"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 341,
+      "id": "com-2023-obj-43",
+      "year": 2023,
+      "number": 43,
+      "question": "Operating a state-owned enterprise with the intention of making more profit is",
+      "options": {
+        "A": "commercialisation",
+        "B": "deregulation",
+        "C": "nationalisation",
+        "D": "privatisation"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 342,
+      "id": "com-2023-obj-44",
+      "year": 2023,
+      "number": 44,
+      "question": "The department that ensures that products are made available to consumers is",
+      "options": {
+        "A": "finance",
+        "B": "marketing",
+        "C": "production",
+        "D": "purchases"
+      },
+      "answer": "B",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 343,
+      "id": "com-2023-obj-45",
+      "year": 2023,
+      "number": 45,
+      "question": "Which of the following is not a form of sales promotion?",
+      "options": {
+        "A": "Free samples",
+        "B": "Demonstrations",
+        "C": "Cash on delivery",
+        "D": "Buy one get one free"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "no": 344,
+      "id": "com-2023-obj-46",
+      "year": 2023,
+      "number": 46,
+      "question": "Divesting government interest in a business to the public is",
+      "options": {
+        "A": "privatisation",
+        "B": "nationalisation",
+        "C": "deregulation",
+        "D": "commercialisation"
+      },
+      "answer": "A",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 345,
+      "id": "com-2023-obj-47",
+      "year": 2023,
+      "number": 47,
+      "question": "The management function concerned with coordinating business resources efficiently is",
+      "options": {
+        "A": "controlling",
+        "B": "motivation",
+        "C": "planning",
+        "D": "organising"
+      },
+      "answer": "D",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "no": 346,
+      "id": "com-2023-obj-48",
+      "year": 2023,
+      "number": 48,
+      "question": "An organisational chart is used to",
+      "options": {
+        "A": "determine the departmental objectives and targets",
+        "B": "implement policies on staff welfare",
+        "C": "measure variation in staff performance",
+        "D": "show the hierarchy of staff"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "no": 347,
+      "id": "com-2023-obj-49",
+      "year": 2023,
+      "number": 49,
+      "question": "Which of the following countries is not a member of the European Union?",
+      "options": {
+        "A": "Bolivia",
+        "B": "Denmark",
+        "C": "France",
+        "D": "Greece"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "no": 348,
+      "id": "com-2023-obj-50",
+      "year": 2023,
+      "number": 50,
+      "question": "One of the aims of ECOWAS is to",
+      "options": {
+        "A": "encourage foreign investments",
+        "B": "ensure production of quality goods",
+        "C": "improve transportation and communication",
+        "D": "promote privatisation policies"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    }
+  ]
+}

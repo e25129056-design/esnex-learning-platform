@@ -1,0 +1,906 @@
+{
+  "subject": "Geography",
+  "exam": "WAEC May/June",
+  "year": 2023,
+  "section": "objective",
+  "total": 50,
+  "questions": [
+    {
+      "id": "geo-2023-obj-01",
+      "number": 1,
+      "question": "Using the scale bar on the map below, what is the total distance represented by the scale to the right of zero?",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "2 km",
+        "B": "4 km",
+        "C": "8 km",
+        "D": "10 km"
+      },
+      "answer": "C",
+      "explanation": "The scale bar to the right of zero is marked 2, 4, 6 and 8 km, so it represents a total of 8 km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)"
+    },
+    {
+      "id": "geo-2023-obj-02",
+      "number": 2,
+      "question": "On the map below, what is the highest contour line?",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "600 metres",
+        "B": "450 metres",
+        "C": "400 metres",
+        "D": "300 metres"
+      },
+      "answer": "B",
+      "explanation": "The highest contour, near Umughara in the northwest, is labelled 450 m.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)"
+    },
+    {
+      "id": "geo-2023-obj-03",
+      "number": 3,
+      "question": "On the map below, stone crushing is an economic activity at",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "Agubia.",
+        "B": "Noyo.",
+        "C": "Umughara.",
+        "D": "Ameka."
+      },
+      "answer": "C",
+      "explanation": "The quarry symbol is beside Umughara, so stone crushing takes place there.",
+      "topic": "Cultural Features (Settlements, Communication Routes)"
+    },
+    {
+      "id": "geo-2023-obj-04",
+      "number": 4,
+      "question": "On the map below, which of the following towns is not intervisible from Agubia?",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "Ameka",
+        "B": "ABADA",
+        "C": "Ndifu Achara",
+        "D": "Nsuba"
+      },
+      "answer": "D",
+      "explanation": "The hill at P (above 300 m) lies between Agubia and Nsuba and blocks the line of sight, so Nsuba is not intervisible from Agubia.",
+      "topic": "Inter-Visibility And Drainage Characteristics"
+    },
+    {
+      "id": "geo-2023-obj-05",
+      "number": 5,
+      "question": "On the map below, the feature marked P can best be described as a",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "mountain.",
+        "B": "knoll.",
+        "C": "valley.",
+        "D": "ridge."
+      },
+      "answer": "B",
+      "explanation": "P is a small, isolated, rounded hill rising only to about 300 m above the surrounding land, so it is a knoll.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)"
+    },
+    {
+      "id": "geo-2023-obj-06",
+      "number": 6,
+      "question": "On the map below, the distance between Umughara and Ndifu Achara as the crow flies is approximately",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "8 km.",
+        "B": "11 km.",
+        "C": "18 km.",
+        "D": "23 km."
+      },
+      "answer": "C",
+      "explanation": "Measured with the scale bar, the straight-line distance from Umughara to Ndifu Achara is about 17–18 km, i.e. approximately 18 km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)"
+    },
+    {
+      "id": "geo-2023-obj-07",
+      "number": 7,
+      "question": "On the map below, the bearing of Ameka from Abba Omege road junction is approximately",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "22°",
+        "B": "40°",
+        "C": "90°",
+        "D": "220°"
+      },
+      "answer": "B",
+      "explanation": "Ameka lies to the north-northeast of the Abba Omege road junction. Measuring clockwise from north gives about 40°.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)"
+    },
+    {
+      "id": "geo-2023-obj-08",
+      "number": 8,
+      "question": "On the map below, the likely occupation of the people of Ndifu Achara settlement is",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "rice farming.",
+        "B": "trading.",
+        "C": "gold mining.",
+        "D": "lumbering."
+      },
+      "answer": "A",
+      "explanation": "Ndifu Achara is surrounded by rice farms beside River Aboye, so the people are likely rice farmers.",
+      "topic": "Patterns Of Communication, Settlement And Land Use"
+    },
+    {
+      "id": "geo-2023-obj-09",
+      "number": 9,
+      "question": "On the map below, at what stage is River Aboye?",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "Youthful stage",
+        "B": "Mature stage",
+        "C": "Old stage",
+        "D": "Initial stage"
+      },
+      "answer": "C",
+      "explanation": "River Aboye meanders across a wide flood plain in its lower course. Meanders and flood plains are features of the old stage.",
+      "topic": "Inter-Visibility And Drainage Characteristics"
+    },
+    {
+      "id": "geo-2023-obj-10",
+      "number": 10,
+      "question": "The area covered by the map below is approximately",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "525 km².",
+        "B": "1010 km².",
+        "C": "1400 km².",
+        "D": "1950 km²."
+      },
+      "answer": "A",
+      "explanation": "Using the scale bar, the map is about 21.5 km wide and 24.5 km long. Area ≈ 21.5 × 24.5 ≈ 525 km².",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)"
+    },
+    {
+      "id": "geo-2023-obj-11",
+      "number": 11,
+      "question": "The table below shows the temperature and rainfall distribution of Station Z. Study and use it to answer the question below.\nStation Z\nWhat is the annual range of temperature for Station Z?",
+      "image": null,
+      "options": {
+        "A": "10 °C",
+        "B": "22 °C",
+        "C": "32 °C",
+        "D": "54 °C"
+      },
+      "answer": "A",
+      "explanation": "Annual range = 32 °C (April) − 22 °C (January) = 10 °C.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan.",
+          "Feb.",
+          "Mar.",
+          "Apr.",
+          "May",
+          "Jun.",
+          "Jul.",
+          "Aug.",
+          "Sep.",
+          "Oct.",
+          "Nov.",
+          "Dec."
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            22,
+            25,
+            29,
+            32,
+            31,
+            28,
+            27,
+            26,
+            27,
+            27,
+            26,
+            23
+          ],
+          [
+            "Rainfall (mm)",
+            0,
+            3,
+            3,
+            13,
+            64,
+            122,
+            208,
+            307,
+            140,
+            13,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "geo-2023-obj-12",
+      "number": 12,
+      "question": "The table below shows the temperature and rainfall distribution of Station Z. Study and use it to answer the question below.\nStation Z\nWhich month of the year has the highest temperature?",
+      "image": null,
+      "options": {
+        "A": "May",
+        "B": "June",
+        "C": "August",
+        "D": "April"
+      },
+      "answer": "D",
+      "explanation": "April has the highest temperature, 32 °C.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan.",
+          "Feb.",
+          "Mar.",
+          "Apr.",
+          "May",
+          "Jun.",
+          "Jul.",
+          "Aug.",
+          "Sep.",
+          "Oct.",
+          "Nov.",
+          "Dec."
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            22,
+            25,
+            29,
+            32,
+            31,
+            28,
+            27,
+            26,
+            27,
+            27,
+            26,
+            23
+          ],
+          [
+            "Rainfall (mm)",
+            0,
+            3,
+            3,
+            13,
+            64,
+            122,
+            208,
+            307,
+            140,
+            13,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "geo-2023-obj-13",
+      "number": 13,
+      "question": "The table below shows the temperature and rainfall distribution of Station Z. Study and use it to answer the question below.\nStation Z\nThe wettest month of the year is",
+      "image": null,
+      "options": {
+        "A": "May.",
+        "B": "July.",
+        "C": "August.",
+        "D": "September."
+      },
+      "answer": "C",
+      "explanation": "August has the highest rainfall, 307 mm, so it is the wettest month.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan.",
+          "Feb.",
+          "Mar.",
+          "Apr.",
+          "May",
+          "Jun.",
+          "Jul.",
+          "Aug.",
+          "Sep.",
+          "Oct.",
+          "Nov.",
+          "Dec."
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            22,
+            25,
+            29,
+            32,
+            31,
+            28,
+            27,
+            26,
+            27,
+            27,
+            26,
+            23
+          ],
+          [
+            "Rainfall (mm)",
+            0,
+            3,
+            3,
+            13,
+            64,
+            122,
+            208,
+            307,
+            140,
+            13,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "geo-2023-obj-14",
+      "number": 14,
+      "question": "Which of the following distinguishes rotation from revolution?",
+      "image": null,
+      "options": {
+        "A": "The earth rotates on its axis while it revolves round the sun on an elliptical orbit.",
+        "B": "Revolution causes day and night while rotation causes season.",
+        "C": "A complete revolution takes 24 hours while rotation marks a year.",
+        "D": "Rotation causes variation in the lengths of day and night while revolution causes rising and falling of tides."
+      },
+      "answer": "A",
+      "explanation": "Rotation is the spinning of the earth on its axis, while revolution is its movement round the sun on an elliptical orbit.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2023-obj-15",
+      "number": 15,
+      "question": "The type of energy that is most environmentally friendly is",
+      "image": null,
+      "options": {
+        "A": "hydroelectric.",
+        "B": "solar.",
+        "C": "thermal.",
+        "D": "nuclear."
+      },
+      "answer": "B",
+      "explanation": "Solar energy is renewable and produces no pollution or waste, so it is the most environmentally friendly.",
+      "topic": "Power Resources (Petroleum, Gas, Coal, Hep, Solar)"
+    },
+    {
+      "id": "geo-2023-obj-16",
+      "number": 16,
+      "question": "Which of the following represents the correct sequence in which denudation occurs?",
+      "image": null,
+      "options": {
+        "A": "Weathering → Erosion → Deposition",
+        "B": "Deposition → Weathering → Erosion",
+        "C": "Erosion → Weathering → Deposition",
+        "D": "Weathering → Deposition → Erosion"
+      },
+      "answer": "A",
+      "explanation": "Rocks are first broken down by weathering, the debris is then removed by erosion and finally laid down by deposition.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)"
+    },
+    {
+      "id": "geo-2023-obj-17",
+      "number": 17,
+      "question": "Which of the following landforms is associated with parallel faulting?",
+      "image": null,
+      "options": {
+        "A": "Dyke",
+        "B": "Inselberg",
+        "C": "Gorge",
+        "D": "Rift valley"
+      },
+      "answer": "D",
+      "explanation": "A rift valley forms when the land between two parallel faults sinks.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)"
+    },
+    {
+      "id": "geo-2023-obj-18",
+      "number": 18,
+      "question": "The instrument used to measure relative humidity is called",
+      "image": null,
+      "options": {
+        "A": "hygrometer.",
+        "B": "barometer.",
+        "C": "anemometer.",
+        "D": "thermometer."
+      },
+      "answer": "A",
+      "explanation": "A hygrometer (wet and dry bulb thermometer) measures relative humidity.",
+      "topic": "Simple Weather Study And Weather Instruments"
+    },
+    {
+      "id": "geo-2023-obj-19",
+      "number": 19,
+      "question": "The sun is vertically overhead at the Tropic of Capricorn on",
+      "image": null,
+      "options": {
+        "A": "March 21st.",
+        "B": "September 23rd.",
+        "C": "December 22nd.",
+        "D": "June 21st."
+      },
+      "answer": "C",
+      "explanation": "The sun is vertically overhead at the Tropic of Capricorn on 22 December.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2023-obj-20",
+      "number": 20,
+      "question": "Which of the following pairs of landforms can be found in the desert areas?",
+      "image": null,
+      "options": {
+        "A": "Yardangs and batholiths",
+        "B": "Sandbars and tombolos",
+        "C": "Zeugens and rock pedestals",
+        "D": "Barchans and tombolos"
+      },
+      "answer": "C",
+      "explanation": "Zeugens and rock pedestals are formed by wind erosion in deserts. Batholiths are volcanic; sandbars and tombolos are coastal.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2023-obj-21",
+      "number": 21,
+      "question": "The part of the earth crust covered by water bodies is known as the",
+      "image": null,
+      "options": {
+        "A": "sial.",
+        "B": "stratosphere.",
+        "C": "hydrosphere.",
+        "D": "atmosphere."
+      },
+      "answer": "C",
+      "explanation": "The hydrosphere is the part of the earth covered by water: oceans, seas, lakes and rivers.",
+      "topic": "Hydrosphere (Ocean Basins, Salinity, Ocean Currents, Lakes)"
+    },
+    {
+      "id": "geo-2023-obj-22",
+      "number": 22,
+      "question": "The distance between town A located on latitude 30° S and town B located on latitude 30° N is",
+      "image": null,
+      "options": {
+        "A": "3330 km.",
+        "B": "6660 km.",
+        "C": "9000 km.",
+        "D": "9770 km."
+      },
+      "answer": "B",
+      "explanation": "Latitude difference = 30° + 30° = 60°. Distance = 60 × 111 km = 6660 km.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2023-obj-23",
+      "number": 23,
+      "question": "What is the temperature around an aeroplane flying at an altitude of 4000 metres if the temperature on the earth surface is 40 °C?",
+      "image": null,
+      "options": {
+        "A": "12 °C",
+        "B": "14 °C",
+        "C": "26 °C",
+        "D": "66 °C"
+      },
+      "answer": "B",
+      "explanation": "Temperature falls about 6.5 °C per 1000 m. Fall over 4000 m = 4 × 6.5 = 26 °C, so 40 − 26 = 14 °C.",
+      "topic": "Factors Affecting Climatic Elements"
+    },
+    {
+      "id": "geo-2023-obj-24",
+      "number": 24,
+      "question": "A block mountain is formed as a result of",
+      "image": null,
+      "options": {
+        "A": "differential erosion.",
+        "B": "vulcanicity.",
+        "C": "faulting.",
+        "D": "fissure."
+      },
+      "answer": "C",
+      "explanation": "A block mountain forms when a block of land is uplifted between faults (faulting).",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)"
+    },
+    {
+      "id": "geo-2023-obj-25",
+      "number": 25,
+      "question": "Volcanoes that have not erupted for a very long time but may erupt at a future time are termed as",
+      "image": null,
+      "options": {
+        "A": "dormant.",
+        "B": "active.",
+        "C": "extrusive.",
+        "D": "intrusive."
+      },
+      "answer": "A",
+      "explanation": "A dormant volcano has not erupted for a long time but may erupt again.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)"
+    },
+    {
+      "id": "geo-2023-obj-26",
+      "number": 26,
+      "question": "Barchan dunes move",
+      "image": null,
+      "options": {
+        "A": "in the same direction as the prevailing winds.",
+        "B": "against the prevailing winds.",
+        "C": "at right angle to the prevailing wind.",
+        "D": "in a circular direction."
+      },
+      "answer": "A",
+      "explanation": "Sand is blown up the gentle windward side and slips down the steep side, so barchans advance in the direction of the prevailing wind.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2023-obj-27",
+      "number": 27,
+      "question": "Which of the following rocks is produced by the solidification of magma within the earth crust?",
+      "image": null,
+      "options": {
+        "A": "Metamorphic rock",
+        "B": "Sedimentary rock",
+        "C": "Extrusive rock",
+        "D": "Plutonic rock"
+      },
+      "answer": "D",
+      "explanation": "Plutonic (intrusive) rocks form when magma cools and solidifies slowly deep inside the earth's crust.",
+      "topic": "Types, Characteristics And Formation Of Rocks"
+    },
+    {
+      "id": "geo-2023-obj-28",
+      "number": 28,
+      "question": "Town C is located on longitude 15°E while Town D is located on longitude 60°E. If the local time in Town C is 7.00 a.m., what will be the local time in Town D?",
+      "image": null,
+      "options": {
+        "A": "4.00 p.m.",
+        "B": "4.00 a.m.",
+        "C": "10.00 p.m.",
+        "D": "10.00 a.m."
+      },
+      "answer": "D",
+      "explanation": "Difference = 60° − 15° = 45° × 4 min = 3 hours. Town D is east, so it is ahead: 7.00 a.m. + 3 h = 10.00 a.m.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2023-obj-29",
+      "number": 29,
+      "question": "Under the Greek system of climate classification, the world is divided into",
+      "image": null,
+      "options": {
+        "A": "hot, temperate and dry zones.",
+        "B": "torrid, equatorial and tropical zones.",
+        "C": "temperate, frigid and hot zones.",
+        "D": "torrid, temperate and frigid zones."
+      },
+      "answer": "D",
+      "explanation": "The Greek system divides the world into torrid, temperate and frigid zones based on temperature.",
+      "topic": "Climate Classification (Greek And Koppen)"
+    },
+    {
+      "id": "geo-2023-obj-30",
+      "number": 30,
+      "question": "An isotherm is a line drawn on a map joining places of equal",
+      "image": null,
+      "options": {
+        "A": "cloud cover.",
+        "B": "pressure.",
+        "C": "rainfall.",
+        "D": "temperature."
+      },
+      "answer": "D",
+      "explanation": "Isotherms join places of equal temperature.",
+      "topic": "Simple Weather Study And Weather Instruments"
+    },
+    {
+      "id": "geo-2023-obj-31",
+      "number": 31,
+      "question": "Which of the following is a wind deposited landform?",
+      "image": null,
+      "options": {
+        "A": "Loess",
+        "B": "Rock pedestal",
+        "C": "Deflation hollow",
+        "D": "Yardang"
+      },
+      "answer": "A",
+      "explanation": "Loess is fine dust carried and deposited by wind. Rock pedestals, deflation hollows and yardangs are wind-eroded features.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2023-obj-32",
+      "number": 32,
+      "question": "When weathering occurs on hillslopes, rock debris usually pile up at the bottom of the hill slope to form",
+      "image": null,
+      "options": {
+        "A": "creep.",
+        "B": "pebbles.",
+        "C": "screes.",
+        "D": "levée."
+      },
+      "answer": "C",
+      "explanation": "Weathered rock fragments that collect at the foot of a slope form scree (talus).",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)"
+    },
+    {
+      "id": "geo-2023-obj-33",
+      "number": 33,
+      "question": "A smaller range of temperature is recorded along the coast than the continental interior on the same latitudes because of the",
+      "image": null,
+      "options": {
+        "A": "higher insolation inland.",
+        "B": "higher evaporation inland.",
+        "C": "moderating influence of the sea.",
+        "D": "thicker vegetation on the coast."
+      },
+      "answer": "C",
+      "explanation": "The sea heats and cools slowly, keeping coastal areas warmer in winter and cooler in summer, so their temperature range is smaller.",
+      "topic": "Factors Affecting Climatic Elements"
+    },
+    {
+      "id": "geo-2023-obj-34",
+      "number": 34,
+      "question": "Which of the following is an important line of longitude?",
+      "image": null,
+      "options": {
+        "A": "Tropic of Cancer",
+        "B": "Antarctic Circle",
+        "C": "Arctic Circle",
+        "D": "Prime Meridian"
+      },
+      "answer": "D",
+      "explanation": "The Prime (Greenwich) Meridian is longitude 0°. The tropics and polar circles are lines of latitude.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2023-obj-35",
+      "number": 35,
+      "question": "Which of the following features is associated with the upper course of a river?",
+      "image": null,
+      "options": {
+        "A": "Waterfall",
+        "B": "Meander",
+        "C": "Delta",
+        "D": "Levée"
+      },
+      "answer": "A",
+      "explanation": "Waterfalls occur in the upper (youthful) course of a river. Meanders, deltas and levees belong to the lower course.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)"
+    },
+    {
+      "id": "geo-2023-obj-36",
+      "number": 36,
+      "question": "Which of the following is not a process of chemical weathering?",
+      "image": null,
+      "options": {
+        "A": "Carbonation",
+        "B": "Hydrolysis",
+        "C": "Oxidation",
+        "D": "Frost action"
+      },
+      "answer": "D",
+      "explanation": "Frost action is a physical (mechanical) process. Carbonation, hydrolysis and oxidation are chemical.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)"
+    },
+    {
+      "id": "geo-2023-obj-37",
+      "number": 37,
+      "question": "Which of the following factors is a major boost to tourism?",
+      "image": null,
+      "options": {
+        "A": "Adequate publicity about natural scenery",
+        "B": "Higher dependency ratio of the population",
+        "C": "Specialization in labour force",
+        "D": "Variation in mode of transportation"
+      },
+      "answer": "A",
+      "explanation": "Good publicity about attractive natural scenery draws tourists and boosts tourism.",
+      "topic": "Tourism: Meaning, Importance, Problems And Solutions"
+    },
+    {
+      "id": "geo-2023-obj-38",
+      "number": 38,
+      "question": "Which of the following is not a plantation crop?",
+      "image": null,
+      "options": {
+        "A": "Rubber",
+        "B": "Oil palm",
+        "C": "Cocoa",
+        "D": "Rye"
+      },
+      "answer": "D",
+      "explanation": "Rye is a temperate cereal grown on ordinary farms. Rubber, oil palm and cocoa are plantation crops.",
+      "topic": "Agriculture In Nigeria (Types, Crops, Importance And Problems)"
+    },
+    {
+      "id": "geo-2023-obj-39",
+      "number": 39,
+      "question": "The sparse population in the middle belt of West Africa can be traced to all the following except",
+      "image": null,
+      "options": {
+        "A": "inter-ethnic war.",
+        "B": "Arab slave trade in the north.",
+        "C": "tsetse fly infestation.",
+        "D": "concentration of industries."
+      },
+      "answer": "D",
+      "explanation": "Wars, slave raids and tsetse fly all reduced population in the middle belt. A concentration of industries would attract population.",
+      "topic": "World Population: Growth, Distribution And Movement"
+    },
+    {
+      "id": "geo-2023-obj-40",
+      "number": 40,
+      "question": "The main reason for which most manufacturing industries in West Africa are concentrated in cities and towns along the coast is that they have",
+      "image": null,
+      "options": {
+        "A": "a large pool of unskilled labour.",
+        "B": "large urban market.",
+        "C": "numerous banks.",
+        "D": "a large number of warehouses."
+      },
+      "answer": "B",
+      "explanation": "Coastal cities have large urban populations that provide a big market for manufactured goods, which attracts industries.",
+      "topic": "Factors Of Industrial Location"
+    },
+    {
+      "id": "geo-2023-obj-41",
+      "number": 41,
+      "question": "The most common form of migration experienced in countries of Tropical Africa is",
+      "image": null,
+      "options": {
+        "A": "urban-urban migration.",
+        "B": "rural-rural migration.",
+        "C": "urban-rural migration.",
+        "D": "rural-urban migration."
+      },
+      "answer": "D",
+      "explanation": "Rural-urban migration is the most common form of migration in tropical Africa.",
+      "topic": "Urban-Rural Interaction And Migration"
+    },
+    {
+      "id": "geo-2023-obj-42",
+      "number": 42,
+      "question": "Great Britain and Germany are trading partners of West African countries from",
+      "image": null,
+      "options": {
+        "A": "Western Europe.",
+        "B": "North America.",
+        "C": "South America.",
+        "D": "The Far East."
+      },
+      "answer": "A",
+      "explanation": "Great Britain and Germany are in Western Europe.",
+      "topic": "National And International Trade"
+    },
+    {
+      "id": "geo-2023-obj-43",
+      "number": 43,
+      "question": "Which of the following is a feature of heavy industries?",
+      "image": null,
+      "options": {
+        "A": "Small scale plants",
+        "B": "Capital intensive",
+        "C": "Low turn-over",
+        "D": "Consumer goods production"
+      },
+      "answer": "B",
+      "explanation": "Heavy industries use large plants, expensive machinery and bulky raw materials, so they are capital intensive.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)"
+    },
+    {
+      "id": "geo-2023-obj-44",
+      "number": 44,
+      "question": "Which of the following criteria is used to classify settlements into rural or urban?",
+      "image": null,
+      "options": {
+        "A": "Age",
+        "B": "Site",
+        "C": "Function",
+        "D": "Location"
+      },
+      "answer": "C",
+      "explanation": "Settlements are classified as rural or urban mainly by function: rural ones are agricultural, urban ones are commercial, industrial and administrative.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)"
+    },
+    {
+      "id": "geo-2023-obj-45",
+      "number": 45,
+      "question": "What is the population density of a country with a total population of 140,000,000 and a total land area of 500,000 km²?",
+      "image": null,
+      "options": {
+        "A": "200 persons per km²",
+        "B": "280 persons per km²",
+        "C": "350 persons per km²",
+        "D": "500 persons per km²"
+      },
+      "answer": "B",
+      "explanation": "Population density = 140,000,000 ÷ 500,000 = 280 persons per km².",
+      "topic": "World Population: Growth, Distribution And Movement"
+    },
+    {
+      "id": "geo-2023-obj-46",
+      "number": 46,
+      "question": "Which of the following is not a problem facing transportation development in Tropical Africa?",
+      "image": null,
+      "options": {
+        "A": "Difficult terrain",
+        "B": "Inadequate capital",
+        "C": "Poor planning",
+        "D": "Climatic variation"
+      },
+      "answer": "D",
+      "explanation": "Difficult terrain, lack of capital and poor planning hinder transport development. Climatic variation is the option least regarded as a problem.",
+      "topic": "Transportation And Economic Development"
+    },
+    {
+      "id": "geo-2023-obj-47",
+      "number": 47,
+      "question": "Industries are broadly classified into",
+      "image": null,
+      "options": {
+        "A": "primary, secondary and tertiary.",
+        "B": "fishing, mining and food processing.",
+        "C": "primary, secondary and manufacturing.",
+        "D": "mining, furniture making and cocoa processing."
+      },
+      "answer": "A",
+      "explanation": "Industries are broadly classified as primary, secondary and tertiary.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)"
+    },
+    {
+      "id": "geo-2023-obj-48",
+      "number": 48,
+      "question": "More Hydroelectric Power projects should be constructed in Tropical Africa because",
+      "image": null,
+      "options": {
+        "A": "there are absence of waterfalls on rivers.",
+        "B": "skilled labour is scarce.",
+        "C": "there is scanty rainfall.",
+        "D": "there is an increasing demand for power."
+      },
+      "answer": "D",
+      "explanation": "Growing population and industrialization keep increasing the demand for electricity, so more HEP projects are needed.",
+      "topic": "Power Resources (Petroleum, Gas, Coal, Hep, Solar)"
+    },
+    {
+      "id": "geo-2023-obj-49",
+      "number": 49,
+      "question": "Buying and selling of goods and services within a country is termed as",
+      "image": null,
+      "options": {
+        "A": "international trade.",
+        "B": "internal trade.",
+        "C": "barter trade.",
+        "D": "foreign trade."
+      },
+      "answer": "B",
+      "explanation": "Internal (home) trade is buying and selling within a country's borders.",
+      "topic": "National And International Trade"
+    },
+    {
+      "id": "geo-2023-obj-50",
+      "number": 50,
+      "question": "A major function performed by rural settlement is",
+      "image": null,
+      "options": {
+        "A": "industrial.",
+        "B": "administrative.",
+        "C": "agricultural.",
+        "D": "commercial."
+      },
+      "answer": "C",
+      "explanation": "Most rural settlements are farming communities, so their major function is agricultural.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)"
+    }
+  ]
+}

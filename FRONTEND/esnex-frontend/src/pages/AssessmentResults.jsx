@@ -3,6 +3,8 @@ import { useParams, useNavigate } from "react-router-dom";
 import API from "../api/axios";
 import Navbar from "../components/Navbar";
 import QuestionImages from "../components/QuestionImages";
+import QuestionDetails from "../components/QuestionDetails";
+import FormattedExamText from "../components/FormattedExamText";
 import {
   formatDisplayText,
   extractWorkingAndFinal,
@@ -695,7 +697,7 @@ export default function AssessmentResults() {
                           </span>
                         </div>
                         <p className="text-base font-semibold text-[#082B59] dark:text-white leading-relaxed whitespace-pre-line">
-                          {formatDisplayText(q.question || q.prompt || q.text)}
+                          <FormattedExamText text={formatDisplayText(q.question || q.prompt || q.text)} />
                         </p>
                       </div>
                       <ChevronDown
@@ -714,6 +716,7 @@ export default function AssessmentResults() {
                             subject={subjectHint}
                           />
                         )}
+                        <QuestionDetails question={q} />
 
                         <div className={`grid gap-4 ${isEssay ? "md:grid-cols-1" : "md:grid-cols-2"}`}>
                           <div className="p-4 rounded-xl bg-[#F4F7FB] dark:bg-slate-800/60">
@@ -731,7 +734,9 @@ export default function AssessmentResults() {
                             >
                               {isUnanswered
                                 ? "Not Answered"
-                                : studentAnswerText || "No response recorded"}
+                                : studentAnswerText
+                                  ? <FormattedExamText text={studentAnswerText} />
+                                  : "No response recorded"}
                             </p>
                           </div>
 
@@ -741,12 +746,15 @@ export default function AssessmentResults() {
                                 Expected / Final Answer
                               </p>
                               <p className="text-sm font-bold text-emerald-700 dark:text-emerald-400 whitespace-pre-line">
-                                {expectedAnswerText ||
-                                  (working
-                                    ? "See step-by-step working below."
-                                    : answer?.aiReport
-                                    ? "See examiner feedback below."
-                                    : "No model answer is stored for this question yet.")}
+                                {expectedAnswerText ? (
+                                  <FormattedExamText text={expectedAnswerText} />
+                                ) : working ? (
+                                  "See step-by-step working below."
+                                ) : answer?.aiReport ? (
+                                  "See examiner feedback below."
+                                ) : (
+                                  "No model answer is stored for this question yet."
+                                )}
                               </p>
                             </div>
                           )}
@@ -810,7 +818,7 @@ export default function AssessmentResults() {
                                     <span className="font-bold mr-2">
                                       {String.fromCharCode(65 + optIdx)}.
                                     </span>
-                                    {optionText}
+                                    <FormattedExamText text={optionText} />
                                   </div>
                                 );
                               })}

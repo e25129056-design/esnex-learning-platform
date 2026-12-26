@@ -1,0 +1,5159 @@
+{
+  "subject": "Geography",
+  "type": "objective",
+  "total_questions": 250,
+  "exam": "WAEC May/June",
+  "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "questions": [
+    {
+      "id": "geo-obj-001",
+      "number": 1,
+      "question": "Using the scale bar on the map below, what distance is represented by one main division of the scale?",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "1 km",
+        "B": "2 km",
+        "C": "5 km",
+        "D": "10 km"
+      },
+      "answer": "B",
+      "explanation": "The scale bar is marked 2, 0, 2, 4, 6, 8, 10 km, so each main division represents 2 km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "original_number": 1,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-002",
+      "number": 2,
+      "question": "On the map below, what is the approximate distance between DAMBO and Hume by road?",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "10 km.",
+        "B": "15 km.",
+        "C": "20 km.",
+        "D": "30 km."
+      },
+      "answer": "C",
+      "explanation": "Following the road from DAMBO east to the bridge, on to Ilo and then south to Hume measures about 18–19 km on the scale bar, which is approximately 20 km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "original_number": 2,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-003",
+      "number": 3,
+      "question": "On the map below, line A–B can best be described as",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "convex slope.",
+        "B": "uniform slope.",
+        "C": "dip slope.",
+        "D": "concave slope."
+      },
+      "answer": "B",
+      "explanation": "Line A–B crosses the contours at roughly equal intervals. Evenly spaced contours show a slope of constant gradient, i.e. a uniform slope.",
+      "topic": "Measurement Of Gradients And Drawing Of Cross Profiles",
+      "original_number": 3,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-004",
+      "number": 4,
+      "question": "On the map below, the southeastern corner of the area is",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "poorly drained.",
+        "B": "a plantation.",
+        "C": "a lake.",
+        "D": "an ocean."
+      },
+      "answer": "A",
+      "explanation": "The southeastern corner is marked as an area liable to flooding, so it is poorly drained.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)",
+      "original_number": 4,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-005",
+      "number": 5,
+      "question": "On the map below, the highest point is found in the",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "southwest.",
+        "B": "southeast.",
+        "C": "northeast.",
+        "D": "northwest."
+      },
+      "answer": "D",
+      "explanation": "The highest contour (600 m) lies in the northwest, so the highest point of the mapped area is in the northwest.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)",
+      "original_number": 5,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-006",
+      "number": 6,
+      "question": "On the map below, the most popular means of transportation is",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "river.",
+        "B": "footpath.",
+        "C": "air.",
+        "D": "road."
+      },
+      "answer": "D",
+      "explanation": "Roads link all the major settlements (DAMBO, Ilo, Hume) and cross the rivers by bridges, so road is the most popular means of transport.",
+      "topic": "Cultural Features (Settlements, Communication Routes)",
+      "original_number": 6,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-007",
+      "number": 7,
+      "question": "On the map below, the distance between DAMBO and Ogoh as the crow flies is approximately",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "5.0 km.",
+        "B": "13.0 km.",
+        "C": "20.0 km.",
+        "D": "26.0 km."
+      },
+      "answer": "B",
+      "explanation": "On the scale bar the straight-line distance from DAMBO to Ogoh measures about 13 km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "original_number": 7,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-008",
+      "number": 8,
+      "question": "On the map below, the bearing of Ilo from Hume is about",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "330°.",
+        "B": "210°.",
+        "C": "145°.",
+        "D": "35°."
+      },
+      "answer": "A",
+      "explanation": "Ilo lies north-northwest of Hume. Measuring clockwise from north at Hume gives a bearing of about 330°.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "original_number": 8,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-009",
+      "number": 9,
+      "question": "All the following are man-made features shown on the map below except",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "dams.",
+        "B": "bridges.",
+        "C": "roads.",
+        "D": "settlements."
+      },
+      "answer": "A",
+      "explanation": "Bridges, roads and settlements are shown on the map, but there is no dam.",
+      "topic": "Cultural Features (Settlements, Communication Routes)",
+      "original_number": 9,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-010",
+      "number": 10,
+      "question": "On the map below, the direction of DAMBO from Hume is",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "northeast.",
+        "B": "southeast.",
+        "C": "southwest.",
+        "D": "northwest."
+      },
+      "answer": "D",
+      "explanation": "DAMBO lies to the west and slightly north of Hume, so its direction from Hume is northwest.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "original_number": 10,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-011",
+      "number": 11,
+      "question": "Use the climatic data of Station X below to answer the question.\nStation X\nWhich month in the station has the highest rainfall?",
+      "image": null,
+      "options": {
+        "A": "January",
+        "B": "October",
+        "C": "July",
+        "D": "September"
+      },
+      "answer": "B",
+      "explanation": "October has the highest rainfall, 230 mm, just above September (228 mm).",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            16,
+            20,
+            22,
+            23,
+            25,
+            28,
+            28,
+            30,
+            27,
+            26,
+            23,
+            21
+          ],
+          [
+            "Rainfall (mm)",
+            62,
+            50,
+            56,
+            89,
+            180,
+            189,
+            140,
+            163,
+            228,
+            230,
+            83,
+            41
+          ]
+        ]
+      },
+      "original_number": 11,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-012",
+      "number": 12,
+      "question": "Use the climatic data of Station X below to answer the question.\nStation X\nWhat is the annual rainfall for Station X?",
+      "image": null,
+      "options": {
+        "A": "1511 mm",
+        "B": "1504 mm",
+        "C": "1254 mm",
+        "D": "1160 mm"
+      },
+      "answer": "A",
+      "explanation": "Annual rainfall = 62 + 50 + 56 + 89 + 180 + 189 + 140 + 163 + 228 + 230 + 83 + 41 = 1511 mm.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            16,
+            20,
+            22,
+            23,
+            25,
+            28,
+            28,
+            30,
+            27,
+            26,
+            23,
+            21
+          ],
+          [
+            "Rainfall (mm)",
+            62,
+            50,
+            56,
+            89,
+            180,
+            189,
+            140,
+            163,
+            228,
+            230,
+            83,
+            41
+          ]
+        ]
+      },
+      "original_number": 12,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-013",
+      "number": 13,
+      "question": "Use the climatic data of Station X below to answer the question.\nStation X\nCalculate the range of temperature for the station.",
+      "image": null,
+      "options": {
+        "A": "2°C",
+        "B": "5°C",
+        "C": "12°C",
+        "D": "14°C"
+      },
+      "answer": "D",
+      "explanation": "Range = highest − lowest temperature = 30 °C (Aug) − 16 °C (Jan) = 14 °C.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            16,
+            20,
+            22,
+            23,
+            25,
+            28,
+            28,
+            30,
+            27,
+            26,
+            23,
+            21
+          ],
+          [
+            "Rainfall (mm)",
+            62,
+            50,
+            56,
+            89,
+            180,
+            189,
+            140,
+            163,
+            228,
+            230,
+            83,
+            41
+          ]
+        ]
+      },
+      "original_number": 13,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-014",
+      "number": 14,
+      "question": "Use the climatic data of Station X below to answer the question.\nStation X\nWhich of the following statements is true about rainfall in Station X?",
+      "image": null,
+      "options": {
+        "A": "The rainfall duration is six months",
+        "B": "The station has a double maxima rainfall",
+        "C": "Rain mainly falls in winter",
+        "D": "The rainfall in the station is uniformly distributed over the months"
+      },
+      "answer": "B",
+      "explanation": "Rainfall rises to a peak in June (189 mm), dips in July (140 mm) and rises to a second peak in September–October. The station has a double maxima rainfall.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            16,
+            20,
+            22,
+            23,
+            25,
+            28,
+            28,
+            30,
+            27,
+            26,
+            23,
+            21
+          ],
+          [
+            "Rainfall (mm)",
+            62,
+            50,
+            56,
+            89,
+            180,
+            189,
+            140,
+            163,
+            228,
+            230,
+            83,
+            41
+          ]
+        ]
+      },
+      "original_number": 14,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-015",
+      "number": 15,
+      "question": "The rock which has the capacity to retain underground water is",
+      "image": null,
+      "options": {
+        "A": "impermeable.",
+        "B": "crystalline.",
+        "C": "compact.",
+        "D": "permeable."
+      },
+      "answer": "D",
+      "explanation": "Permeable rocks have pores and joints that allow water to enter and be stored, so they can hold underground water.",
+      "topic": "Types, Characteristics And Formation Of Rocks",
+      "original_number": 15,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-016",
+      "number": 16,
+      "question": "The temperature reading at the peak of a volcano is 6 °C. What will be the temperature at the foot of the volcano if the peak is 3000 metres above the surrounding lowland?",
+      "image": null,
+      "options": {
+        "A": "5.5 °C",
+        "B": "13.5 °C",
+        "C": "25.5 °C",
+        "D": "35.5 °C"
+      },
+      "answer": "C",
+      "explanation": "Temperature falls by about 6.5 °C per 1000 m. Over 3000 m the difference is 3 × 6.5 = 19.5 °C, so the foot is 6 + 19.5 = 25.5 °C.",
+      "topic": "Factors Affecting Climatic Elements",
+      "original_number": 16,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-017",
+      "number": 17,
+      "question": "The sun is overhead at the Tropic of Capricorn on",
+      "image": null,
+      "options": {
+        "A": "March 21.",
+        "B": "December 22.",
+        "C": "September 23.",
+        "D": "June 21."
+      },
+      "answer": "B",
+      "explanation": "The sun is overhead at the Tropic of Capricorn (23½° S) at the December solstice, 22 December.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 17,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-018",
+      "number": 18,
+      "question": "Which of the following is a depositional feature of an arid region?",
+      "image": null,
+      "options": {
+        "A": "Barchan",
+        "B": "Zeugen",
+        "C": "Rock Pedestal",
+        "D": "Yardang"
+      },
+      "answer": "A",
+      "explanation": "A barchan is a crescent-shaped sand dune formed by wind deposition. Zeugen, rock pedestals and yardangs are features of wind erosion.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 18,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-019",
+      "number": 19,
+      "question": "Which drainage pattern is best established in the areas of alternate hard and soft rocks?",
+      "image": null,
+      "options": {
+        "A": "Trellis",
+        "B": "Centripetal",
+        "C": "Radial",
+        "D": "Annular"
+      },
+      "answer": "A",
+      "explanation": "Trellis drainage develops where bands of hard and soft rock alternate: tributaries erode the soft bands and join the main stream at right angles.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)",
+      "original_number": 19,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-020",
+      "number": 20,
+      "question": "The time at the Greenwich Meridian is 10:00 a.m. What would the time at 30° E be?",
+      "image": null,
+      "options": {
+        "A": "8.00 a.m.",
+        "B": "8.00 p.m.",
+        "C": "12.00 a.m.",
+        "D": "12.00 noon"
+      },
+      "answer": "D",
+      "explanation": "Time is 4 minutes per degree, so 30° E is 30 × 4 = 120 minutes = 2 hours ahead of Greenwich: 10:00 a.m. + 2 hours = 12.00 noon.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 20,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-021",
+      "number": 21,
+      "question": "Which of the following pairs of landforms are of desert origin?",
+      "image": null,
+      "options": {
+        "A": "Yardangs and batholiths",
+        "B": "Sandbars and tombolos",
+        "C": "Zeugens and inselbergs",
+        "D": "Barchans and tombolos"
+      },
+      "answer": "C",
+      "explanation": "Zeugens and inselbergs are both found in deserts. Batholiths are volcanic, while sandbars and tombolos are coastal features.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 21,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-022",
+      "number": 22,
+      "question": "On March 21 each year, all towns in the Southern hemisphere experience",
+      "image": null,
+      "options": {
+        "A": "complete daylight for 14 hours.",
+        "B": "partial darkness.",
+        "C": "equal lengths of day and night.",
+        "D": "longer period of twilight."
+      },
+      "answer": "C",
+      "explanation": "On 21 March (equinox) the sun is overhead at the equator, so every place on earth has equal lengths of day and night.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 22,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-023",
+      "number": 23,
+      "question": "Which of the following wave actions is a process of erosion?",
+      "image": null,
+      "options": {
+        "A": "Traction",
+        "B": "Hydraulic",
+        "C": "Saltation",
+        "D": "Suspension"
+      },
+      "answer": "B",
+      "explanation": "Hydraulic action is the force of waves compressing air and water into cracks, which breaks up rock. Traction, saltation and suspension are ways of transporting load.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 23,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-024",
+      "number": 24,
+      "question": "A feature produced by water in desert areas is",
+      "image": null,
+      "options": {
+        "A": "barchans.",
+        "B": "zeugens.",
+        "C": "yardangs.",
+        "D": "wadis."
+      },
+      "answer": "D",
+      "explanation": "A wadi is a dry, steep-sided valley cut by occasional flash floods in a desert. Barchans, zeugens and yardangs are produced by wind.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 24,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-025",
+      "number": 25,
+      "question": "The longitude which almost bisects Africa into two equal halves, east and west, is longitude",
+      "image": null,
+      "options": {
+        "A": "20° E.",
+        "B": "20° W.",
+        "C": "40° E.",
+        "D": "40° W."
+      },
+      "answer": "A",
+      "explanation": "Africa stretches from about 17° W to 51° E, so longitude 20° E roughly divides it into equal eastern and western halves.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 25,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-026",
+      "number": 26,
+      "question": "Which of the following elements of weather is matched with the wrong measuring instrument?",
+      "image": null,
+      "options": {
+        "A": "Humidity and barometer",
+        "B": "Rainfall and rain gauge",
+        "C": "Sunshine and sundial",
+        "D": "Wind speed and anemometer"
+      },
+      "answer": "A",
+      "explanation": "Humidity is measured with a hygrometer (wet and dry bulb thermometer); a barometer measures air pressure.",
+      "topic": "Simple Weather Study And Weather Instruments",
+      "original_number": 26,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-027",
+      "number": 27,
+      "question": "Marble is a metamorphosed",
+      "image": null,
+      "options": {
+        "A": "basalt.",
+        "B": "granite.",
+        "C": "gabbro.",
+        "D": "limestone."
+      },
+      "answer": "D",
+      "explanation": "Marble forms when limestone is changed by heat and pressure (metamorphism).",
+      "topic": "Types, Characteristics And Formation Of Rocks",
+      "original_number": 27,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-028",
+      "number": 28,
+      "question": "Which of the following pairs of minerals form the bulk of the inner core of the earth?",
+      "image": null,
+      "options": {
+        "A": "Aluminium and Iron",
+        "B": "Iron and Nickel",
+        "C": "Tin and Columbite",
+        "D": "Silicon and Copper"
+      },
+      "answer": "B",
+      "explanation": "The inner core is made mainly of iron (Fe) and nickel (Ni), hence the name NIFE.",
+      "topic": "Structure Of The Earth (Internal And External)",
+      "original_number": 28,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-029",
+      "number": 29,
+      "question": "Which of the following pairs of rock examples are sedimentary rocks?",
+      "image": null,
+      "options": {
+        "A": "Graphite and sandstone",
+        "B": "Gabbro and schist",
+        "C": "Limestone and chalk",
+        "D": "Gneiss and granite"
+      },
+      "answer": "C",
+      "explanation": "Limestone and chalk are both sedimentary rocks formed from calcium carbonate deposits.",
+      "topic": "Types, Characteristics And Formation Of Rocks",
+      "original_number": 29,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-030",
+      "number": 30,
+      "question": "In the Northern hemisphere, summer solstice is experienced on",
+      "image": null,
+      "options": {
+        "A": "September 22/23.",
+        "B": "June 21.",
+        "C": "December 22.",
+        "D": "March 21."
+      },
+      "answer": "B",
+      "explanation": "The summer solstice in the Northern hemisphere is on 21 June, when the sun is overhead at the Tropic of Cancer.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 30,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-031",
+      "number": 31,
+      "question": "What is the time in Accra at longitude 0° when the local time at longitude 45° W is 12 noon?",
+      "image": null,
+      "options": {
+        "A": "3 p.m.",
+        "B": "5 p.m.",
+        "C": "7 p.m.",
+        "D": "9 p.m."
+      },
+      "answer": "A",
+      "explanation": "45° × 4 minutes = 180 minutes = 3 hours. Accra (0°) is east of 45° W, so it is 3 hours ahead: 12 noon + 3 hours = 3 p.m.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 31,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-032",
+      "number": 32,
+      "question": "Which of the following are the possible causes of soil erosion?\nI. Bush burning\nII. Overgrazing\nIII. Reafforestation\nIV. Excavation",
+      "image": null,
+      "options": {
+        "A": "I and II only",
+        "B": "I, II and IV only",
+        "C": "I, II and III only",
+        "D": "II, III and IV only"
+      },
+      "answer": "B",
+      "explanation": "Bush burning, overgrazing and excavation expose the soil to erosion. Reafforestation protects the soil.",
+      "topic": "Soil Erosion And Conservation",
+      "original_number": 32,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-033",
+      "number": 33,
+      "question": "In Koppen's classification of climates, Af refers to",
+      "image": null,
+      "options": {
+        "A": "monsoon.",
+        "B": "equatorial.",
+        "C": "mediterranean.",
+        "D": "desert."
+      },
+      "answer": "B",
+      "explanation": "In Koppen's system, A is tropical rainy climate and f means rain in all months, so Af is the equatorial (tropical rainforest) climate.",
+      "topic": "Climate Classification (Greek And Koppen)",
+      "original_number": 33,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-034",
+      "number": 34,
+      "question": "Which mountain type is described as the lighthouse of Mediterranean?",
+      "image": null,
+      "options": {
+        "A": "Block",
+        "B": "Fold",
+        "C": "Residual",
+        "D": "Volcanic"
+      },
+      "answer": "D",
+      "explanation": "Stromboli, an active volcano in the Mediterranean, glows at night and guides sailors, so it is called the lighthouse of the Mediterranean.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)",
+      "original_number": 34,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-035",
+      "number": 35,
+      "question": "Which of the following are achievements of the ECOWAS?\nI. Common market\nII. Free movement of people\nIII. Military cooperation\nIV. Trade restriction",
+      "image": null,
+      "options": {
+        "A": "I, II and III only",
+        "B": "I, II and IV only",
+        "C": "II, III and IV only",
+        "D": "I, III and IV only"
+      },
+      "answer": "A",
+      "explanation": "ECOWAS has worked towards a common market, free movement of people and military cooperation through ECOMOG. Trade restriction is the opposite of its aims.",
+      "topic": "Ecowas: Meaning, Members, Purposes And Benefits",
+      "original_number": 35,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-036",
+      "number": 36,
+      "question": "The farming technique which can be adopted as a method of soil conservation is",
+      "image": null,
+      "options": {
+        "A": "bush fallowing.",
+        "B": "monoculture.",
+        "C": "shifting cultivation.",
+        "D": "cover-cropping."
+      },
+      "answer": "D",
+      "explanation": "Cover-cropping keeps the soil covered and protects it from rain splash and runoff, so it conserves soil.",
+      "topic": "Soil Erosion And Conservation",
+      "original_number": 36,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-037",
+      "number": 37,
+      "question": "Which of the following factors does not influence population distribution?",
+      "image": null,
+      "options": {
+        "A": "Climate",
+        "B": "Relief",
+        "C": "Soil",
+        "D": "Sex ratio"
+      },
+      "answer": "D",
+      "explanation": "Climate, relief and soil influence where people live. Sex ratio describes the population structure, not its distribution.",
+      "topic": "World Population: Growth, Distribution And Movement",
+      "original_number": 37,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-038",
+      "number": 38,
+      "question": "Low population densities of the Middle belt of West African countries can best be explained by",
+      "image": null,
+      "options": {
+        "A": "trans-saharan slave trade.",
+        "B": "rich fertile soil.",
+        "C": "concentration of industries.",
+        "D": "presence of mineral resources."
+      },
+      "answer": "A",
+      "explanation": "The middle belt was heavily raided during the slave trade, which depopulated the area, so densities remain low.",
+      "topic": "World Population: Growth, Distribution And Movement",
+      "original_number": 38,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-039",
+      "number": 39,
+      "question": "Which of the following towns has the best natural harbour in West Africa?",
+      "image": null,
+      "options": {
+        "A": "Port Harcourt",
+        "B": "Takoradi",
+        "C": "Freetown",
+        "D": "Monrovia"
+      },
+      "answer": "C",
+      "explanation": "Freetown has a deep, sheltered natural harbour formed by a drowned river estuary, the best in West Africa.",
+      "topic": "Modes Of Transportation (Road, Rail, Water, Air, Pipeline)",
+      "original_number": 39,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-040",
+      "number": 40,
+      "question": "An effect of rural-urban migration on the source region is",
+      "image": null,
+      "options": {
+        "A": "rural depopulation.",
+        "B": "urban depopulation.",
+        "C": "rural employment.",
+        "D": "rural unemployment."
+      },
+      "answer": "A",
+      "explanation": "Rural-urban migration takes many young people away from the villages, causing rural depopulation in the source region.",
+      "topic": "Urban-Rural Interaction And Migration",
+      "original_number": 40,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-041",
+      "number": 41,
+      "question": "Which of the following best describes the characteristics of a rural settlement?",
+      "image": null,
+      "options": {
+        "A": "Primary activities",
+        "B": "Secondary activities",
+        "C": "Tertiary activities",
+        "D": "Large area coverage"
+      },
+      "answer": "A",
+      "explanation": "Rural settlements are small and dominated by primary activities such as farming, fishing and lumbering.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)",
+      "original_number": 41,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-042",
+      "number": 42,
+      "question": "The most significant factor which accounts for the rapid growth in the population of the capital cities of West Africa is",
+      "image": null,
+      "options": {
+        "A": "political rallies.",
+        "B": "sporting events.",
+        "C": "rural-urban migration.",
+        "D": "religious tourism."
+      },
+      "answer": "C",
+      "explanation": "Capital cities grow rapidly mainly because large numbers of people move in from rural areas in search of jobs and amenities.",
+      "topic": "Urban-Rural Interaction And Migration",
+      "original_number": 42,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-043",
+      "number": 43,
+      "question": "An example of a fossil fuel is",
+      "image": null,
+      "options": {
+        "A": "granite.",
+        "B": "coal.",
+        "C": "clay.",
+        "D": "sandstone."
+      },
+      "answer": "B",
+      "explanation": "Coal is formed from the remains of plants buried millions of years ago, so it is a fossil fuel.",
+      "topic": "Power Resources (Petroleum, Gas, Coal, Hep, Solar)",
+      "original_number": 43,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-044",
+      "number": 44,
+      "question": "Which of the following are characteristics of most large cities? They\nI. have large plantations.\nII. are administrative centres.\nIII. are religious centres.\nIV. are commercial centres.",
+      "image": null,
+      "options": {
+        "A": "I and III only.",
+        "B": "I and IV only.",
+        "C": "II and III only.",
+        "D": "II and IV only."
+      },
+      "answer": "D",
+      "explanation": "Most large cities serve as administrative and commercial centres. Plantations are found in rural areas.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)",
+      "original_number": 44,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-045",
+      "number": 45,
+      "question": "The Industrial Belt of Japan produces",
+      "image": null,
+      "options": {
+        "A": "ships, electronics and motor vehicles.",
+        "B": "warships, ammunitions and building materials.",
+        "C": "fertilizers, pesticides and combined harvesters.",
+        "D": "leather goods, plastics and pharmaceutical products."
+      },
+      "answer": "A",
+      "explanation": "Japan's industrial belt is noted for shipbuilding, electronics and motor vehicles.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)",
+      "original_number": 45,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-046",
+      "number": 46,
+      "question": "Cities of high population densities develop on plains because they\nI. act as climatic barriers.\nII. have fertile soils.\nIII. lack heavy rainfall.\nIV. have terrain with ease of communication.",
+      "image": null,
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "I and IV only",
+        "D": "II and IV only"
+      },
+      "answer": "D",
+      "explanation": "Plains have fertile soils for farming and level terrain that makes communication easy, so dense settlements develop there.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)",
+      "original_number": 46,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-047",
+      "number": 47,
+      "question": "A notable problem of air transportation in tropical Africa is",
+      "image": null,
+      "options": {
+        "A": "slow speed.",
+        "B": "low freight charges.",
+        "C": "adequate space.",
+        "D": "low patronage."
+      },
+      "answer": "D",
+      "explanation": "Air transport is expensive, so few people in tropical Africa can afford it, giving low patronage.",
+      "topic": "Modes Of Transportation (Road, Rail, Water, Air, Pipeline)",
+      "original_number": 47,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-048",
+      "number": 48,
+      "question": "Which of the following is most affected by drought and flood?",
+      "image": null,
+      "options": {
+        "A": "Ocean transport",
+        "B": "Road transport",
+        "C": "Air transport",
+        "D": "River transport"
+      },
+      "answer": "D",
+      "explanation": "River transport depends on water level: drought makes rivers too shallow, while floods make them dangerous to navigate.",
+      "topic": "Modes Of Transportation (Road, Rail, Water, Air, Pipeline)",
+      "original_number": 48,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-049",
+      "number": 49,
+      "question": "The reason for siting industries in urban areas include\nI. employment.\nII. revenue generation.\nIII. religious tolerance.\nIV. unemployment provision.",
+      "image": null,
+      "options": {
+        "A": "I and II only.",
+        "B": "II and IV only.",
+        "C": "III and IV only.",
+        "D": "I and IV only."
+      },
+      "answer": "A",
+      "explanation": "Siting industries in urban areas provides employment and generates revenue. Religious tolerance and unemployment are not reasons.",
+      "topic": "Factors Of Industrial Location",
+      "original_number": 49,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-050",
+      "number": 50,
+      "question": "Which of the following factors explain the need for international trade?\nI. Variation in technology\nII. Uniformity in taste for goods\nIII. Language barrier\nIV. Differences in natural resources",
+      "image": null,
+      "options": {
+        "A": "I and II only",
+        "B": "II and III only",
+        "C": "II and IV only",
+        "D": "I and IV only"
+      },
+      "answer": "D",
+      "explanation": "Countries trade because they differ in natural resources and technology, so each exchanges what it has for what it lacks.",
+      "topic": "National And International Trade",
+      "original_number": 50,
+      "year": 2021,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-051",
+      "number": 51,
+      "question": "The scale of the map below in statement form is",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "1 centimetre on the map represents 5 kilometres on the ground.",
+        "B": "1 centimetre on the map represents 2 kilometres on the ground.",
+        "C": "1 centimetre on the map represents 1 kilometre on the ground.",
+        "D": "1 centimetre on the map represents ½ kilometre on the ground."
+      },
+      "answer": "D",
+      "explanation": "The scale 1 : 50 000 means 1 cm on the map represents 50 000 cm = 0.5 km, so 1 cm represents ½ km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "needs_image": true,
+      "original_number": 1,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-052",
+      "number": 52,
+      "question": "On the map below, what is the value of the highest contour line?",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "800 metres",
+        "B": "900 metres",
+        "C": "1000 metres",
+        "D": "1100 metres"
+      },
+      "answer": "D",
+      "explanation": "The innermost contour of the hill in the north-centre is labelled 1100 m, the highest contour on the map.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)",
+      "original_number": 2,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-053",
+      "number": 53,
+      "question": "On the map below, what is the direction of Datsu from Balu?",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "Northeast",
+        "B": "Northwest",
+        "C": "Southeast",
+        "D": "Southwest"
+      },
+      "answer": "A",
+      "explanation": "Datsu is in the northeast of the map and Balu in the southwest, so Datsu is northeast of Balu.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "needs_image": true,
+      "original_number": 3,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-054",
+      "number": 54,
+      "question": "On the map below, which of the following settlements is located at the junction of the two roads?",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "Bukola",
+        "B": "Balu",
+        "C": "NONSO",
+        "D": "Adaku"
+      },
+      "answer": "C",
+      "explanation": "The two roads cross at NONSO, so it is located at the road junction.",
+      "topic": "Cultural Features (Settlements, Communication Routes)",
+      "original_number": 4,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-055",
+      "number": 55,
+      "question": "On the map below, which of the following social amenities is not found in NONSO?",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "Court",
+        "B": "Market",
+        "C": "School",
+        "D": "Hospital"
+      },
+      "answer": "D",
+      "explanation": "NONSO has a court (Ct.), market (Mkt.) and school (Sch.), but no hospital is shown.",
+      "topic": "Cultural Features (Settlements, Communication Routes)",
+      "original_number": 5,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-056",
+      "number": 56,
+      "question": "On the map below, the dominant vegetation in the northwestern part is",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "forest.",
+        "B": "savanna.",
+        "C": "swamp.",
+        "D": "mangrove."
+      },
+      "answer": "B",
+      "explanation": "The northwestern part of the map is covered with savanna symbols.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)",
+      "original_number": 6,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-057",
+      "number": 57,
+      "question": "On the map below, the feature located where the road crosses the river near Bukola is a",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "dam.",
+        "B": "bridge.",
+        "C": "waterfall.",
+        "D": "ford."
+      },
+      "answer": "B",
+      "explanation": "The bridge symbol is shown where the road crosses the river near Bukola.",
+      "topic": "Cultural Features (Settlements, Communication Routes)",
+      "original_number": 7,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-058",
+      "number": 58,
+      "question": "On the map below, the most likely occupation of the people of Balu is",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "fishing.",
+        "B": "farming.",
+        "C": "mining.",
+        "D": "lumbering."
+      },
+      "answer": "B",
+      "explanation": "Balu is surrounded by scattered cultivation, so its people are most likely farmers.",
+      "topic": "Patterns Of Communication, Settlement And Land Use",
+      "needs_image": true,
+      "original_number": 8,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-059",
+      "number": 59,
+      "question": "What is the contour interval of the map below?",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "50 metres",
+        "B": "100 metres",
+        "C": "200 metres",
+        "D": "300 metres"
+      },
+      "answer": "B",
+      "explanation": "Consecutive contours are labelled 300, 400 and 500 m, and so on, so the contour interval is 100 m.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)",
+      "original_number": 9,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-060",
+      "number": 60,
+      "question": "On the map below, which of the following settlements is nucleated?",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "Bukola",
+        "B": "Datsu",
+        "C": "Adaku",
+        "D": "NONSO"
+      },
+      "answer": "D",
+      "explanation": "NONSO is a compact built-up settlement with its buildings clustered together around the road junction, so it is nucleated.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)",
+      "needs_image": true,
+      "original_number": 10,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-061",
+      "number": 61,
+      "question": "The dot map below shows the export of rice by four regions in Country XX in the year 2009. One dot represents 20,000 tonnes of exported rice. Use it to answer the question that follows.\nWhich region exported the highest tonnes of rice?",
+      "image": null,
+      "options": {
+        "A": "R",
+        "B": "U",
+        "C": "S",
+        "D": "T"
+      },
+      "answer": "A",
+      "explanation": "Region R has 10 dots, more than S (4), T (7) or U (3), so R exported the most rice.",
+      "topic": "Statistical Maps And Diagrams (Bar Graphs, Dot Maps, Isopleth Maps)",
+      "needs_image": true,
+      "original_number": 11,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-062",
+      "number": 62,
+      "question": "The dot map below shows the export of rice by four regions in Country XX in the year 2009. One dot represents 20,000 tonnes of exported rice. Use it to answer the question that follows.\nBy how many tonnes was the export of rice from region T higher than that from region U?",
+      "image": null,
+      "options": {
+        "A": "20,000",
+        "B": "40,000",
+        "C": "60,000",
+        "D": "80,000"
+      },
+      "answer": "D",
+      "explanation": "T has 7 dots and U has 3 dots. Difference = 4 dots × 20,000 = 80,000 tonnes.",
+      "topic": "Statistical Maps And Diagrams (Bar Graphs, Dot Maps, Isopleth Maps)",
+      "needs_image": true,
+      "original_number": 12,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-063",
+      "number": 63,
+      "question": "The dot map below shows the export of rice by four regions in Country XX in the year 2009. One dot represents 20,000 tonnes of exported rice. Use it to answer the question that follows.\nThe total export of rice for regions R and T is",
+      "image": null,
+      "options": {
+        "A": "180,000 tonnes.",
+        "B": "210,000 tonnes.",
+        "C": "260,000 tonnes.",
+        "D": "340,000 tonnes."
+      },
+      "answer": "D",
+      "explanation": "R has 10 dots and T has 7 dots: 17 × 20,000 = 340,000 tonnes.",
+      "topic": "Statistical Maps And Diagrams (Bar Graphs, Dot Maps, Isopleth Maps)",
+      "needs_image": true,
+      "original_number": 13,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-064",
+      "number": 64,
+      "question": "The sharp pillars hanging from the roof of a cavern in limestone regions are called",
+      "image": null,
+      "options": {
+        "A": "dolines.",
+        "B": "stalagmites.",
+        "C": "uvalas.",
+        "D": "stalactites."
+      },
+      "answer": "D",
+      "explanation": "Stalactites are pillars of calcium carbonate hanging from the roof of a limestone cave; stalagmites grow up from the floor.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 14,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-065",
+      "number": 65,
+      "question": "Two towns, P and Q, are on the International Date Line and in the same hemisphere. If the distance between the two towns is 444 km and town P is located on latitude 3° N, on what latitude is town Q located?",
+      "image": null,
+      "options": {
+        "A": "10° N",
+        "B": "7° N",
+        "C": "4° N",
+        "D": "1° N"
+      },
+      "answer": "B",
+      "explanation": "1° of latitude ≈ 111 km, so 444 km = 4°. Moving 4° from 3° N within the same hemisphere gives 7° N.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 15,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-066",
+      "number": 66,
+      "question": "In Koppen's classification of climates, Cs refers to",
+      "image": null,
+      "options": {
+        "A": "Steppe.",
+        "B": "Mediterranean.",
+        "C": "Tropical Monsoon.",
+        "D": "Tropical Continental."
+      },
+      "answer": "B",
+      "explanation": "In Koppen's system, C is warm temperate climate and s means dry summer, so Cs is the Mediterranean climate.",
+      "topic": "Climate Classification (Greek And Koppen)",
+      "original_number": 16,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-067",
+      "number": 67,
+      "question": "Lines drawn on maps joining places with equal amount of cloud cover are called",
+      "image": null,
+      "options": {
+        "A": "isohyets.",
+        "B": "isobars.",
+        "C": "isonephs.",
+        "D": "contours."
+      },
+      "answer": "C",
+      "explanation": "Isonephs join places with equal cloud cover. Isohyets join equal rainfall and isobars equal pressure.",
+      "topic": "Simple Weather Study And Weather Instruments",
+      "original_number": 17,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-068",
+      "number": 68,
+      "question": "Which of the following statements is accurate?",
+      "image": null,
+      "options": {
+        "A": "There is a distance of 111 km for every 1° of latitudinal difference",
+        "B": "A time difference of 4 minutes exists for every 15° of longitude",
+        "C": "Any two opposite lines of latitudes make a Great Circle",
+        "D": "The sun is overhead at noon at Tropic of Cancer on December 22"
+      },
+      "answer": "A",
+      "explanation": "One degree of latitude is about 111 km. The time difference is 4 minutes per 1°, not per 15°, and the sun is overhead at the Tropic of Capricorn on 22 December.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 18,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-069",
+      "number": 69,
+      "question": "Which of the following coastal features is not due to erosion?",
+      "image": null,
+      "options": {
+        "A": "Bay",
+        "B": "Cliff",
+        "C": "Beach",
+        "D": "Arch"
+      },
+      "answer": "C",
+      "explanation": "A beach is formed by wave deposition. Bays, cliffs and arches are formed by wave erosion.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 19,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-070",
+      "number": 70,
+      "question": "In its old stage, a river would\nI. be interrupted by waterfalls and rapids.\nII. flow sluggishly and develop pronounced meanders.\nIII. flow fast and have truncated spurs.\nIV. develop levees and have a flood plain.",
+      "image": null,
+      "options": {
+        "A": "II and IV only",
+        "B": "II and III only",
+        "C": "I and II only",
+        "D": "III and IV only"
+      },
+      "answer": "A",
+      "explanation": "In its old stage a river flows sluggishly with large meanders, levees and a wide flood plain. Waterfalls and truncated spurs belong to the youthful stage.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)",
+      "original_number": 20,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-071",
+      "number": 71,
+      "question": "The movement of the earth that causes variation in the lengths of the day and night is",
+      "image": null,
+      "options": {
+        "A": "traction.",
+        "B": "revolution.",
+        "C": "rotation.",
+        "D": "coriolis."
+      },
+      "answer": "B",
+      "explanation": "The revolution of the earth round the sun, with its tilted axis, causes the seasons and variation in the lengths of day and night.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 21,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-072",
+      "number": 72,
+      "question": "It is crescentic in shape and it is formed from wind deposition in arid region. The statement above describes",
+      "image": null,
+      "options": {
+        "A": "loess.",
+        "B": "barchan dune.",
+        "C": "alluvial soil.",
+        "D": "silty soil."
+      },
+      "answer": "B",
+      "explanation": "A barchan is a crescent-shaped sand dune formed by wind deposition in deserts.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 22,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-073",
+      "number": 73,
+      "question": "The type of cloud from which thunder storms and heavy rain are experienced in the Tropics is",
+      "image": null,
+      "options": {
+        "A": "altostratus.",
+        "B": "cirrus.",
+        "C": "cumulus.",
+        "D": "cumulo-nimbus."
+      },
+      "answer": "D",
+      "explanation": "Cumulonimbus clouds are tall, dense clouds that bring thunderstorms and heavy rain in the tropics.",
+      "topic": "Climate Elements (Rainfall, Temperature, Humidity, Wind, Air Pressure)",
+      "original_number": 23,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-074",
+      "number": 74,
+      "question": "Which type of mountain is also called the mountain of denudation?",
+      "image": null,
+      "options": {
+        "A": "Block mountain",
+        "B": "Volcanic mountain",
+        "C": "Residual mountain",
+        "D": "Fold mountain"
+      },
+      "answer": "C",
+      "explanation": "Residual mountains are the remains of former highlands worn down by denudation, so they are called mountains of denudation.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 24,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-075",
+      "number": 75,
+      "question": "Which of the following is a process of wind erosion?",
+      "image": null,
+      "options": {
+        "A": "Deflation",
+        "B": "Saltation",
+        "C": "Solution",
+        "D": "Traction"
+      },
+      "answer": "A",
+      "explanation": "Deflation is the removal of loose sand and dust by wind, a process of wind erosion. Saltation and traction are means of transport.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 25,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-076",
+      "number": 76,
+      "question": "The weathering process which is commonly found in limestone regions is",
+      "image": null,
+      "options": {
+        "A": "hydrolysis.",
+        "B": "exfoliation.",
+        "C": "oxidation.",
+        "D": "solution."
+      },
+      "answer": "D",
+      "explanation": "Rainwater containing carbon dioxide dissolves limestone, so solution (carbonation) is the main weathering process in limestone regions.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)",
+      "original_number": 26,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-077",
+      "number": 77,
+      "question": "Which of the following statements is not accurate about sea and land breeze?",
+      "image": null,
+      "options": {
+        "A": "Air blows from the sea to the land during the day",
+        "B": "Air blows from the land to the sea during the night",
+        "C": "Land warms up more slowly than the sea during the day",
+        "D": "Sea warms up more slowly than the land during the day"
+      },
+      "answer": "C",
+      "explanation": "During the day land heats up faster than the sea, not more slowly. That causes the sea breeze, so statement C is inaccurate.",
+      "topic": "Climate Elements (Rainfall, Temperature, Humidity, Wind, Air Pressure)",
+      "original_number": 27,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-078",
+      "number": 78,
+      "question": "The term pyroclastic best describes",
+      "image": null,
+      "options": {
+        "A": "sediments accumulated in deep sea.",
+        "B": "a wind-blown sand from desert regions.",
+        "C": "eroded materials deposited at the mouth of a river.",
+        "D": "fragmented materials ejected by volcanoes."
+      },
+      "answer": "D",
+      "explanation": "Pyroclastic materials are fragments of rock, ash and cinders thrown out by volcanic eruptions.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)",
+      "original_number": 28,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-079",
+      "number": 79,
+      "question": "It is composed of layers of ash and cinders alternating with lava. It has a broad base and steep concave slopes.\nThe above features are associated with a",
+      "image": null,
+      "options": {
+        "A": "batholith.",
+        "B": "laccolith.",
+        "C": "shield volcano.",
+        "D": "composite cone."
+      },
+      "answer": "D",
+      "explanation": "A composite cone is built of alternating layers of ash, cinders and lava, giving a broad base with steep concave slopes.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)",
+      "original_number": 29,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-080",
+      "number": 80,
+      "question": "Which of the following pairs are characteristics of igneous rocks? They\nI. are stratified.\nII. are metamorphosed rocks.\nIII. are crystalline.\nIV. originate from molten magma.",
+      "image": null,
+      "options": {
+        "A": "I and II only",
+        "B": "II and III only",
+        "C": "II and IV only",
+        "D": "III and IV only"
+      },
+      "answer": "D",
+      "explanation": "Igneous rocks form from cooling molten magma and are crystalline. Stratification is a feature of sedimentary rocks.",
+      "topic": "Types, Characteristics And Formation Of Rocks",
+      "original_number": 30,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-081",
+      "number": 81,
+      "question": "A small difference between the readings of the wet and dry bulb thermometers is an indication of",
+      "image": null,
+      "options": {
+        "A": "low relative humidity.",
+        "B": "condensed air.",
+        "C": "saturated air.",
+        "D": "high relative humidity."
+      },
+      "answer": "D",
+      "explanation": "A small difference between wet and dry bulb readings means little evaporation is taking place, which shows high relative humidity.",
+      "topic": "Simple Weather Study And Weather Instruments",
+      "original_number": 31,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-082",
+      "number": 82,
+      "question": "Which of the following climatic features describes the Equatorial climate?",
+      "image": null,
+      "options": {
+        "A": "Double maxima rainfall regime",
+        "B": "Winter rain, summer drought",
+        "C": "Hot and dry throughout the year",
+        "D": "Single maximum rainfall regime"
+      },
+      "answer": "A",
+      "explanation": "The equatorial climate has rain all year with two peaks around the equinoxes, giving a double maxima rainfall regime.",
+      "topic": "Major Types Of Climate (Equatorial, Tropical, Desert, Temperate)",
+      "original_number": 32,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-083",
+      "number": 83,
+      "question": "The formation of block mountains are best associated with",
+      "image": null,
+      "options": {
+        "A": "accumulation of materials ejected from within the earth crust.",
+        "B": "solidification of magma within the earth's crust.",
+        "C": "uplifting of crustal block within two parallel faults.",
+        "D": "vertical movement of sediments into geosynclines."
+      },
+      "answer": "C",
+      "explanation": "Block mountains (horsts) form when a block of land is uplifted between two parallel faults.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)",
+      "original_number": 33,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-084",
+      "number": 84,
+      "question": "Which of the following landforms is not associated with an advancing shoreline?",
+      "image": null,
+      "options": {
+        "A": "Spit",
+        "B": "Stack",
+        "C": "Beach",
+        "D": "Tombolo"
+      },
+      "answer": "B",
+      "explanation": "A stack forms by wave erosion of a headland, which happens on a retreating shoreline. Spits, beaches and tombolos are depositional, so they occur on an advancing shoreline.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 34,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-085",
+      "number": 85,
+      "question": "The term relative location of settlement refers to",
+      "image": null,
+      "options": {
+        "A": "imaginary point of the settlement.",
+        "B": "the nature of the buildings within the settlement.",
+        "C": "the position of buildings in relation to other buildings.",
+        "D": "the position of settlements in relation to others."
+      },
+      "answer": "D",
+      "explanation": "Relative location (situation) describes the position of a settlement in relation to other settlements and features.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)",
+      "original_number": 35,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-086",
+      "number": 86,
+      "question": "A major cause of rapid population growth rate in Tropical Africa is",
+      "image": null,
+      "options": {
+        "A": "improved transport facilities.",
+        "B": "much pressure on land.",
+        "C": "malnutrition and diseases.",
+        "D": "lack of family planning."
+      },
+      "answer": "D",
+      "explanation": "Little use of family planning keeps birth rates high, while death rates are falling, causing rapid population growth.",
+      "topic": "World Population: Growth, Distribution And Movement",
+      "original_number": 36,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-087",
+      "number": 87,
+      "question": "The most significant factor that led to the revolution in the Japanese industrial sector is the",
+      "image": null,
+      "options": {
+        "A": "presence of huge copper mines.",
+        "B": "existence of vast oil and gas fields.",
+        "C": "military strength of the countries that aided them.",
+        "D": "inputs of committed and skillful industrial workforce."
+      },
+      "answer": "D",
+      "explanation": "Japan has few natural resources; its industrial growth is due mainly to a skilled, committed and disciplined workforce.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)",
+      "original_number": 37,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-088",
+      "number": 88,
+      "question": "Which of the following reasons accounts for the low traffic on rivers in Africa?",
+      "image": null,
+      "options": {
+        "A": "Presence of rapids and waterfalls",
+        "B": "Only used for fishing",
+        "C": "Wide valleys",
+        "D": "Change of colour during rainy seasons"
+      },
+      "answer": "A",
+      "explanation": "Rapids and waterfalls interrupt navigation on most African rivers, so river traffic is low.",
+      "topic": "Modes Of Transportation (Road, Rail, Water, Air, Pipeline)",
+      "original_number": 38,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-089",
+      "number": 89,
+      "question": "The trade liberalization policy of ECOWAS is aimed at",
+      "image": null,
+      "options": {
+        "A": "fostering unity and peace among member states.",
+        "B": "taking a common stand on the world issues.",
+        "C": "promoting economic integration.",
+        "D": "ensuring cultural cooperation."
+      },
+      "answer": "C",
+      "explanation": "Trade liberalization removes trade barriers among members to promote economic integration.",
+      "topic": "Ecowas: Meaning, Members, Purposes And Benefits",
+      "original_number": 39,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-090",
+      "number": 90,
+      "question": "Which of the following is a factor of population growth?",
+      "image": null,
+      "options": {
+        "A": "Climate",
+        "B": "Relief",
+        "C": "Birth rate",
+        "D": "Soil fertility"
+      },
+      "answer": "C",
+      "explanation": "Population grows through births, so birth rate is a direct factor of population growth. Climate, relief and soil affect distribution.",
+      "topic": "World Population: Growth, Distribution And Movement",
+      "original_number": 40,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-091",
+      "number": 91,
+      "question": "The least important factor in the location of settlements is the availability of",
+      "image": null,
+      "options": {
+        "A": "surface water.",
+        "B": "mineral deposits.",
+        "C": "land for building.",
+        "D": "fertile soil."
+      },
+      "answer": "B",
+      "explanation": "Water, building land and fertile soil are basic needs of every settlement. Mineral deposits matter only for some settlements, so they are the least important factor.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)",
+      "original_number": 41,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-092",
+      "number": 92,
+      "question": "If the total population of a country is 75,000,000 and its total land area is 250,000 km², what is its population density?",
+      "image": null,
+      "options": {
+        "A": "30 persons per km²",
+        "B": "300 persons per km²",
+        "C": "350 persons per km²",
+        "D": "500 persons per km²"
+      },
+      "answer": "B",
+      "explanation": "Population density = 75,000,000 ÷ 250,000 = 300 persons per km².",
+      "topic": "World Population: Growth, Distribution And Movement",
+      "original_number": 42,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-093",
+      "number": 93,
+      "question": "A major hindrance to foreign investment in Tropical African countries is",
+      "image": null,
+      "options": {
+        "A": "low demand for manufactured goods.",
+        "B": "inadequate raw materials for industries.",
+        "C": "political instability in the countries.",
+        "D": "inadequate capital for investment."
+      },
+      "answer": "C",
+      "explanation": "Political instability makes investment risky, so it is a major hindrance to foreign investment.",
+      "topic": "Factors Of Industrial Location",
+      "original_number": 43,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-094",
+      "number": 94,
+      "question": "One of the major problems of manufacturing industries in Tropical Africa is",
+      "image": null,
+      "options": {
+        "A": "high quality of the industrial labour.",
+        "B": "high cost of labour.",
+        "C": "inadequate raw materials.",
+        "D": "overproduction of manufactured goods."
+      },
+      "answer": "C",
+      "explanation": "Many industries in tropical Africa lack a regular supply of raw materials. Labour is cheap and output is low.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)",
+      "original_number": 44,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-095",
+      "number": 95,
+      "question": "The transport system which is most affected by climatic factors is",
+      "image": null,
+      "options": {
+        "A": "water transport.",
+        "B": "rail transport.",
+        "C": "road transport.",
+        "D": "air transport."
+      },
+      "answer": "D",
+      "explanation": "Air transport is most affected by weather: fog, storms, harmattan haze and poor visibility delay or ground flights.",
+      "topic": "Modes Of Transportation (Road, Rail, Water, Air, Pipeline)",
+      "original_number": 45,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-096",
+      "number": 96,
+      "question": "The term overpopulation could best be described as a situation where",
+      "image": null,
+      "options": {
+        "A": "there is high population density.",
+        "B": "birth rate is equal to death rate.",
+        "C": "the population exceeds the available resources.",
+        "D": "there is an increasing birth rate and a decreasing infant mortality rate."
+      },
+      "answer": "C",
+      "explanation": "Overpopulation is when a population is too large for the available resources to support at a good standard of living.",
+      "topic": "Population Problems (Overpopulation, Underpopulation, Migration)",
+      "original_number": 46,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-097",
+      "number": 97,
+      "question": "The best way of solving transportation problems in a cosmopolitan city is",
+      "image": null,
+      "options": {
+        "A": "use of air transport system.",
+        "B": "construction of feeder roads.",
+        "C": "purchase of many speed boats and ships.",
+        "D": "integrated transport system involving all modes."
+      },
+      "answer": "D",
+      "explanation": "An integrated system that combines road, rail and water modes spreads traffic and best solves transport problems in a large city.",
+      "topic": "Transportation And Economic Development",
+      "original_number": 47,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-098",
+      "number": 98,
+      "question": "Transportation helps economic development through all the following except the",
+      "image": null,
+      "options": {
+        "A": "diffusion of ideas and technology.",
+        "B": "promotion of national and international trade.",
+        "C": "movement of people and commodities.",
+        "D": "distribution of population."
+      },
+      "answer": "D",
+      "explanation": "Transport spreads ideas, promotes trade and moves people and goods. Population distribution is not a way it promotes development.",
+      "topic": "Transportation And Economic Development",
+      "original_number": 48,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-099",
+      "number": 99,
+      "question": "Which of the following is the leading industrial zone in the West African sub region?",
+      "image": null,
+      "options": {
+        "A": "Western industrial zone of Nigeria",
+        "B": "Accra-Tema industrial zone of Ghana",
+        "C": "Freetown industrial zone of Sierra Leone",
+        "D": "Banjul industrial zone of The Gambia"
+      },
+      "answer": "A",
+      "explanation": "The Lagos–Ibadan (western) industrial zone of Nigeria is the largest and leading industrial zone in West Africa.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)",
+      "original_number": 49,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-100",
+      "number": 100,
+      "question": "Which of the following is a light industry?",
+      "image": null,
+      "options": {
+        "A": "Petroleum industry",
+        "B": "Metallurgical industry",
+        "C": "Textile industry",
+        "D": "Shipbuilding industry"
+      },
+      "answer": "C",
+      "explanation": "Textile manufacture uses light raw materials and produces consumer goods, so it is a light industry.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)",
+      "original_number": 50,
+      "year": 2022,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-101",
+      "number": 101,
+      "question": "Using the scale bar on the map below, what is the total distance represented by the scale to the right of zero?",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "2 km",
+        "B": "4 km",
+        "C": "8 km",
+        "D": "10 km"
+      },
+      "answer": "C",
+      "explanation": "The scale bar to the right of zero is marked 2, 4, 6 and 8 km, so it represents a total of 8 km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "original_number": 1,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-102",
+      "number": 102,
+      "question": "On the map below, what is the highest contour line?",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "600 metres",
+        "B": "450 metres",
+        "C": "400 metres",
+        "D": "300 metres"
+      },
+      "answer": "B",
+      "explanation": "The highest contour, near Umughara in the northwest, is labelled 450 m.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)",
+      "original_number": 2,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-103",
+      "number": 103,
+      "question": "On the map below, stone crushing is an economic activity at",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "Agubia.",
+        "B": "Noyo.",
+        "C": "Umughara.",
+        "D": "Ameka."
+      },
+      "answer": "C",
+      "explanation": "The quarry symbol is beside Umughara, so stone crushing takes place there.",
+      "topic": "Cultural Features (Settlements, Communication Routes)",
+      "original_number": 3,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-104",
+      "number": 104,
+      "question": "On the map below, which of the following towns is not intervisible from Agubia?",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "Ameka",
+        "B": "ABADA",
+        "C": "Ndifu Achara",
+        "D": "Nsuba"
+      },
+      "answer": "D",
+      "explanation": "The hill at P (above 300 m) lies between Agubia and Nsuba and blocks the line of sight, so Nsuba is not intervisible from Agubia.",
+      "topic": "Inter-Visibility And Drainage Characteristics",
+      "original_number": 4,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-105",
+      "number": 105,
+      "question": "On the map below, the feature marked P can best be described as a",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "mountain.",
+        "B": "knoll.",
+        "C": "valley.",
+        "D": "ridge."
+      },
+      "answer": "B",
+      "explanation": "P is a small, isolated, rounded hill rising only to about 300 m above the surrounding land, so it is a knoll.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)",
+      "original_number": 5,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-106",
+      "number": 106,
+      "question": "On the map below, the distance between Umughara and Ndifu Achara as the crow flies is approximately",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "8 km.",
+        "B": "11 km.",
+        "C": "18 km.",
+        "D": "23 km."
+      },
+      "answer": "C",
+      "explanation": "Measured with the scale bar, the straight-line distance from Umughara to Ndifu Achara is about 17–18 km, i.e. approximately 18 km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "original_number": 6,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-107",
+      "number": 107,
+      "question": "On the map below, the bearing of Ameka from Abba Omege road junction is approximately",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "22°",
+        "B": "40°",
+        "C": "90°",
+        "D": "220°"
+      },
+      "answer": "B",
+      "explanation": "Ameka lies to the north-northeast of the Abba Omege road junction. Measuring clockwise from north gives about 40°.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "original_number": 7,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-108",
+      "number": 108,
+      "question": "On the map below, the likely occupation of the people of Ndifu Achara settlement is",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "rice farming.",
+        "B": "trading.",
+        "C": "gold mining.",
+        "D": "lumbering."
+      },
+      "answer": "A",
+      "explanation": "Ndifu Achara is surrounded by rice farms beside River Aboye, so the people are likely rice farmers.",
+      "topic": "Patterns Of Communication, Settlement And Land Use",
+      "original_number": 8,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-109",
+      "number": 109,
+      "question": "On the map below, at what stage is River Aboye?",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "Youthful stage",
+        "B": "Mature stage",
+        "C": "Old stage",
+        "D": "Initial stage"
+      },
+      "answer": "C",
+      "explanation": "River Aboye meanders across a wide flood plain in its lower course. Meanders and flood plains are features of the old stage.",
+      "topic": "Inter-Visibility And Drainage Characteristics",
+      "original_number": 9,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-110",
+      "number": 110,
+      "question": "The area covered by the map below is approximately",
+      "image": "images/geography_2023_map.png",
+      "options": {
+        "A": "525 km².",
+        "B": "1010 km².",
+        "C": "1400 km².",
+        "D": "1950 km²."
+      },
+      "answer": "A",
+      "explanation": "Using the scale bar, the map is about 21.5 km wide and 24.5 km long. Area ≈ 21.5 × 24.5 ≈ 525 km².",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "original_number": 10,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-111",
+      "number": 111,
+      "question": "The table below shows the temperature and rainfall distribution of Station Z. Study and use it to answer the question below.\nStation Z\nWhat is the annual range of temperature for Station Z?",
+      "image": null,
+      "options": {
+        "A": "10 °C",
+        "B": "22 °C",
+        "C": "32 °C",
+        "D": "54 °C"
+      },
+      "answer": "A",
+      "explanation": "Annual range = 32 °C (April) − 22 °C (January) = 10 °C.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan.",
+          "Feb.",
+          "Mar.",
+          "Apr.",
+          "May",
+          "Jun.",
+          "Jul.",
+          "Aug.",
+          "Sep.",
+          "Oct.",
+          "Nov.",
+          "Dec."
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            22,
+            25,
+            29,
+            32,
+            31,
+            28,
+            27,
+            26,
+            27,
+            27,
+            26,
+            23
+          ],
+          [
+            "Rainfall (mm)",
+            0,
+            3,
+            3,
+            13,
+            64,
+            122,
+            208,
+            307,
+            140,
+            13,
+            0,
+            0
+          ]
+        ]
+      },
+      "original_number": 11,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-112",
+      "number": 112,
+      "question": "The table below shows the temperature and rainfall distribution of Station Z. Study and use it to answer the question below.\nStation Z\nWhich month of the year has the highest temperature?",
+      "image": null,
+      "options": {
+        "A": "May",
+        "B": "June",
+        "C": "August",
+        "D": "April"
+      },
+      "answer": "D",
+      "explanation": "April has the highest temperature, 32 °C.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan.",
+          "Feb.",
+          "Mar.",
+          "Apr.",
+          "May",
+          "Jun.",
+          "Jul.",
+          "Aug.",
+          "Sep.",
+          "Oct.",
+          "Nov.",
+          "Dec."
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            22,
+            25,
+            29,
+            32,
+            31,
+            28,
+            27,
+            26,
+            27,
+            27,
+            26,
+            23
+          ],
+          [
+            "Rainfall (mm)",
+            0,
+            3,
+            3,
+            13,
+            64,
+            122,
+            208,
+            307,
+            140,
+            13,
+            0,
+            0
+          ]
+        ]
+      },
+      "original_number": 12,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-113",
+      "number": 113,
+      "question": "The table below shows the temperature and rainfall distribution of Station Z. Study and use it to answer the question below.\nStation Z\nThe wettest month of the year is",
+      "image": null,
+      "options": {
+        "A": "May.",
+        "B": "July.",
+        "C": "August.",
+        "D": "September."
+      },
+      "answer": "C",
+      "explanation": "August has the highest rainfall, 307 mm, so it is the wettest month.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan.",
+          "Feb.",
+          "Mar.",
+          "Apr.",
+          "May",
+          "Jun.",
+          "Jul.",
+          "Aug.",
+          "Sep.",
+          "Oct.",
+          "Nov.",
+          "Dec."
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            22,
+            25,
+            29,
+            32,
+            31,
+            28,
+            27,
+            26,
+            27,
+            27,
+            26,
+            23
+          ],
+          [
+            "Rainfall (mm)",
+            0,
+            3,
+            3,
+            13,
+            64,
+            122,
+            208,
+            307,
+            140,
+            13,
+            0,
+            0
+          ]
+        ]
+      },
+      "original_number": 13,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-114",
+      "number": 114,
+      "question": "Which of the following distinguishes rotation from revolution?",
+      "image": null,
+      "options": {
+        "A": "The earth rotates on its axis while it revolves round the sun on an elliptical orbit.",
+        "B": "Revolution causes day and night while rotation causes season.",
+        "C": "A complete revolution takes 24 hours while rotation marks a year.",
+        "D": "Rotation causes variation in the lengths of day and night while revolution causes rising and falling of tides."
+      },
+      "answer": "A",
+      "explanation": "Rotation is the spinning of the earth on its axis, while revolution is its movement round the sun on an elliptical orbit.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 14,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-115",
+      "number": 115,
+      "question": "The type of energy that is most environmentally friendly is",
+      "image": null,
+      "options": {
+        "A": "hydroelectric.",
+        "B": "solar.",
+        "C": "thermal.",
+        "D": "nuclear."
+      },
+      "answer": "B",
+      "explanation": "Solar energy is renewable and produces no pollution or waste, so it is the most environmentally friendly.",
+      "topic": "Power Resources (Petroleum, Gas, Coal, Hep, Solar)",
+      "original_number": 15,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-116",
+      "number": 116,
+      "question": "Which of the following represents the correct sequence in which denudation occurs?",
+      "image": null,
+      "options": {
+        "A": "Weathering → Erosion → Deposition",
+        "B": "Deposition → Weathering → Erosion",
+        "C": "Erosion → Weathering → Deposition",
+        "D": "Weathering → Deposition → Erosion"
+      },
+      "answer": "A",
+      "explanation": "Rocks are first broken down by weathering, the debris is then removed by erosion and finally laid down by deposition.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)",
+      "original_number": 16,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-117",
+      "number": 117,
+      "question": "Which of the following landforms is associated with parallel faulting?",
+      "image": null,
+      "options": {
+        "A": "Dyke",
+        "B": "Inselberg",
+        "C": "Gorge",
+        "D": "Rift valley"
+      },
+      "answer": "D",
+      "explanation": "A rift valley forms when the land between two parallel faults sinks.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)",
+      "original_number": 17,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-118",
+      "number": 118,
+      "question": "The instrument used to measure relative humidity is called",
+      "image": null,
+      "options": {
+        "A": "hygrometer.",
+        "B": "barometer.",
+        "C": "anemometer.",
+        "D": "thermometer."
+      },
+      "answer": "A",
+      "explanation": "A hygrometer (wet and dry bulb thermometer) measures relative humidity.",
+      "topic": "Simple Weather Study And Weather Instruments",
+      "original_number": 18,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-119",
+      "number": 119,
+      "question": "The sun is vertically overhead at the Tropic of Capricorn on",
+      "image": null,
+      "options": {
+        "A": "March 21st.",
+        "B": "September 23rd.",
+        "C": "December 22nd.",
+        "D": "June 21st."
+      },
+      "answer": "C",
+      "explanation": "The sun is vertically overhead at the Tropic of Capricorn on 22 December.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 19,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-120",
+      "number": 120,
+      "question": "Which of the following pairs of landforms can be found in the desert areas?",
+      "image": null,
+      "options": {
+        "A": "Yardangs and batholiths",
+        "B": "Sandbars and tombolos",
+        "C": "Zeugens and rock pedestals",
+        "D": "Barchans and tombolos"
+      },
+      "answer": "C",
+      "explanation": "Zeugens and rock pedestals are formed by wind erosion in deserts. Batholiths are volcanic; sandbars and tombolos are coastal.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 20,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-121",
+      "number": 121,
+      "question": "The part of the earth crust covered by water bodies is known as the",
+      "image": null,
+      "options": {
+        "A": "sial.",
+        "B": "stratosphere.",
+        "C": "hydrosphere.",
+        "D": "atmosphere."
+      },
+      "answer": "C",
+      "explanation": "The hydrosphere is the part of the earth covered by water: oceans, seas, lakes and rivers.",
+      "topic": "Hydrosphere (Ocean Basins, Salinity, Ocean Currents, Lakes)",
+      "original_number": 21,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-122",
+      "number": 122,
+      "question": "The distance between town A located on latitude 30° S and town B located on latitude 30° N is",
+      "image": null,
+      "options": {
+        "A": "3330 km.",
+        "B": "6660 km.",
+        "C": "9000 km.",
+        "D": "9770 km."
+      },
+      "answer": "B",
+      "explanation": "Latitude difference = 30° + 30° = 60°. Distance = 60 × 111 km = 6660 km.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 22,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-123",
+      "number": 123,
+      "question": "What is the temperature around an aeroplane flying at an altitude of 4000 metres if the temperature on the earth surface is 40 °C?",
+      "image": null,
+      "options": {
+        "A": "12 °C",
+        "B": "14 °C",
+        "C": "26 °C",
+        "D": "66 °C"
+      },
+      "answer": "B",
+      "explanation": "Temperature falls about 6.5 °C per 1000 m. Fall over 4000 m = 4 × 6.5 = 26 °C, so 40 − 26 = 14 °C.",
+      "topic": "Factors Affecting Climatic Elements",
+      "original_number": 23,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-124",
+      "number": 124,
+      "question": "A block mountain is formed as a result of",
+      "image": null,
+      "options": {
+        "A": "differential erosion.",
+        "B": "vulcanicity.",
+        "C": "faulting.",
+        "D": "fissure."
+      },
+      "answer": "C",
+      "explanation": "A block mountain forms when a block of land is uplifted between faults (faulting).",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)",
+      "original_number": 24,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-125",
+      "number": 125,
+      "question": "Volcanoes that have not erupted for a very long time but may erupt at a future time are termed as",
+      "image": null,
+      "options": {
+        "A": "dormant.",
+        "B": "active.",
+        "C": "extrusive.",
+        "D": "intrusive."
+      },
+      "answer": "A",
+      "explanation": "A dormant volcano has not erupted for a long time but may erupt again.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)",
+      "original_number": 25,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-126",
+      "number": 126,
+      "question": "Barchan dunes move",
+      "image": null,
+      "options": {
+        "A": "in the same direction as the prevailing winds.",
+        "B": "against the prevailing winds.",
+        "C": "at right angle to the prevailing wind.",
+        "D": "in a circular direction."
+      },
+      "answer": "A",
+      "explanation": "Sand is blown up the gentle windward side and slips down the steep side, so barchans advance in the direction of the prevailing wind.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 26,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-127",
+      "number": 127,
+      "question": "Which of the following rocks is produced by the solidification of magma within the earth crust?",
+      "image": null,
+      "options": {
+        "A": "Metamorphic rock",
+        "B": "Sedimentary rock",
+        "C": "Extrusive rock",
+        "D": "Plutonic rock"
+      },
+      "answer": "D",
+      "explanation": "Plutonic (intrusive) rocks form when magma cools and solidifies slowly deep inside the earth's crust.",
+      "topic": "Types, Characteristics And Formation Of Rocks",
+      "original_number": 27,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-128",
+      "number": 128,
+      "question": "Town C is located on longitude 15°E while Town D is located on longitude 60°E. If the local time in Town C is 7.00 a.m., what will be the local time in Town D?",
+      "image": null,
+      "options": {
+        "A": "4.00 p.m.",
+        "B": "4.00 a.m.",
+        "C": "10.00 p.m.",
+        "D": "10.00 a.m."
+      },
+      "answer": "D",
+      "explanation": "Difference = 60° − 15° = 45° × 4 min = 3 hours. Town D is east, so it is ahead: 7.00 a.m. + 3 h = 10.00 a.m.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 28,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-129",
+      "number": 129,
+      "question": "Under the Greek system of climate classification, the world is divided into",
+      "image": null,
+      "options": {
+        "A": "hot, temperate and dry zones.",
+        "B": "torrid, equatorial and tropical zones.",
+        "C": "temperate, frigid and hot zones.",
+        "D": "torrid, temperate and frigid zones."
+      },
+      "answer": "D",
+      "explanation": "The Greek system divides the world into torrid, temperate and frigid zones based on temperature.",
+      "topic": "Climate Classification (Greek And Koppen)",
+      "original_number": 29,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-130",
+      "number": 130,
+      "question": "An isotherm is a line drawn on a map joining places of equal",
+      "image": null,
+      "options": {
+        "A": "cloud cover.",
+        "B": "pressure.",
+        "C": "rainfall.",
+        "D": "temperature."
+      },
+      "answer": "D",
+      "explanation": "Isotherms join places of equal temperature.",
+      "topic": "Simple Weather Study And Weather Instruments",
+      "original_number": 30,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-131",
+      "number": 131,
+      "question": "Which of the following is a wind deposited landform?",
+      "image": null,
+      "options": {
+        "A": "Loess",
+        "B": "Rock pedestal",
+        "C": "Deflation hollow",
+        "D": "Yardang"
+      },
+      "answer": "A",
+      "explanation": "Loess is fine dust carried and deposited by wind. Rock pedestals, deflation hollows and yardangs are wind-eroded features.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 31,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-132",
+      "number": 132,
+      "question": "When weathering occurs on hillslopes, rock debris usually pile up at the bottom of the hill slope to form",
+      "image": null,
+      "options": {
+        "A": "creep.",
+        "B": "pebbles.",
+        "C": "screes.",
+        "D": "levée."
+      },
+      "answer": "C",
+      "explanation": "Weathered rock fragments that collect at the foot of a slope form scree (talus).",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)",
+      "original_number": 32,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-133",
+      "number": 133,
+      "question": "A smaller range of temperature is recorded along the coast than the continental interior on the same latitudes because of the",
+      "image": null,
+      "options": {
+        "A": "higher insolation inland.",
+        "B": "higher evaporation inland.",
+        "C": "moderating influence of the sea.",
+        "D": "thicker vegetation on the coast."
+      },
+      "answer": "C",
+      "explanation": "The sea heats and cools slowly, keeping coastal areas warmer in winter and cooler in summer, so their temperature range is smaller.",
+      "topic": "Factors Affecting Climatic Elements",
+      "original_number": 33,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-134",
+      "number": 134,
+      "question": "Which of the following is an important line of longitude?",
+      "image": null,
+      "options": {
+        "A": "Tropic of Cancer",
+        "B": "Antarctic Circle",
+        "C": "Arctic Circle",
+        "D": "Prime Meridian"
+      },
+      "answer": "D",
+      "explanation": "The Prime (Greenwich) Meridian is longitude 0°. The tropics and polar circles are lines of latitude.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 34,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-135",
+      "number": 135,
+      "question": "Which of the following features is associated with the upper course of a river?",
+      "image": null,
+      "options": {
+        "A": "Waterfall",
+        "B": "Meander",
+        "C": "Delta",
+        "D": "Levée"
+      },
+      "answer": "A",
+      "explanation": "Waterfalls occur in the upper (youthful) course of a river. Meanders, deltas and levees belong to the lower course.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)",
+      "original_number": 35,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-136",
+      "number": 136,
+      "question": "Which of the following is not a process of chemical weathering?",
+      "image": null,
+      "options": {
+        "A": "Carbonation",
+        "B": "Hydrolysis",
+        "C": "Oxidation",
+        "D": "Frost action"
+      },
+      "answer": "D",
+      "explanation": "Frost action is a physical (mechanical) process. Carbonation, hydrolysis and oxidation are chemical.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)",
+      "original_number": 36,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-137",
+      "number": 137,
+      "question": "Which of the following factors is a major boost to tourism?",
+      "image": null,
+      "options": {
+        "A": "Adequate publicity about natural scenery",
+        "B": "Higher dependency ratio of the population",
+        "C": "Specialization in labour force",
+        "D": "Variation in mode of transportation"
+      },
+      "answer": "A",
+      "explanation": "Good publicity about attractive natural scenery draws tourists and boosts tourism.",
+      "topic": "Tourism: Meaning, Importance, Problems And Solutions",
+      "original_number": 37,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-138",
+      "number": 138,
+      "question": "Which of the following is not a plantation crop?",
+      "image": null,
+      "options": {
+        "A": "Rubber",
+        "B": "Oil palm",
+        "C": "Cocoa",
+        "D": "Rye"
+      },
+      "answer": "D",
+      "explanation": "Rye is a temperate cereal grown on ordinary farms. Rubber, oil palm and cocoa are plantation crops.",
+      "topic": "Agriculture In Nigeria (Types, Crops, Importance And Problems)",
+      "original_number": 38,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-139",
+      "number": 139,
+      "question": "The sparse population in the middle belt of West Africa can be traced to all the following except",
+      "image": null,
+      "options": {
+        "A": "inter-ethnic war.",
+        "B": "Arab slave trade in the north.",
+        "C": "tsetse fly infestation.",
+        "D": "concentration of industries."
+      },
+      "answer": "D",
+      "explanation": "Wars, slave raids and tsetse fly all reduced population in the middle belt. A concentration of industries would attract population.",
+      "topic": "World Population: Growth, Distribution And Movement",
+      "original_number": 39,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-140",
+      "number": 140,
+      "question": "The main reason for which most manufacturing industries in West Africa are concentrated in cities and towns along the coast is that they have",
+      "image": null,
+      "options": {
+        "A": "a large pool of unskilled labour.",
+        "B": "large urban market.",
+        "C": "numerous banks.",
+        "D": "a large number of warehouses."
+      },
+      "answer": "B",
+      "explanation": "Coastal cities have large urban populations that provide a big market for manufactured goods, which attracts industries.",
+      "topic": "Factors Of Industrial Location",
+      "original_number": 40,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-141",
+      "number": 141,
+      "question": "The most common form of migration experienced in countries of Tropical Africa is",
+      "image": null,
+      "options": {
+        "A": "urban-urban migration.",
+        "B": "rural-rural migration.",
+        "C": "urban-rural migration.",
+        "D": "rural-urban migration."
+      },
+      "answer": "D",
+      "explanation": "Rural-urban migration is the most common form of migration in tropical Africa.",
+      "topic": "Urban-Rural Interaction And Migration",
+      "original_number": 41,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-142",
+      "number": 142,
+      "question": "Great Britain and Germany are trading partners of West African countries from",
+      "image": null,
+      "options": {
+        "A": "Western Europe.",
+        "B": "North America.",
+        "C": "South America.",
+        "D": "The Far East."
+      },
+      "answer": "A",
+      "explanation": "Great Britain and Germany are in Western Europe.",
+      "topic": "National And International Trade",
+      "original_number": 42,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-143",
+      "number": 143,
+      "question": "Which of the following is a feature of heavy industries?",
+      "image": null,
+      "options": {
+        "A": "Small scale plants",
+        "B": "Capital intensive",
+        "C": "Low turn-over",
+        "D": "Consumer goods production"
+      },
+      "answer": "B",
+      "explanation": "Heavy industries use large plants, expensive machinery and bulky raw materials, so they are capital intensive.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)",
+      "original_number": 43,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-144",
+      "number": 144,
+      "question": "Which of the following criteria is used to classify settlements into rural or urban?",
+      "image": null,
+      "options": {
+        "A": "Age",
+        "B": "Site",
+        "C": "Function",
+        "D": "Location"
+      },
+      "answer": "C",
+      "explanation": "Settlements are classified as rural or urban mainly by function: rural ones are agricultural, urban ones are commercial, industrial and administrative.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)",
+      "original_number": 44,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-145",
+      "number": 145,
+      "question": "What is the population density of a country with a total population of 140,000,000 and a total land area of 500,000 km²?",
+      "image": null,
+      "options": {
+        "A": "200 persons per km²",
+        "B": "280 persons per km²",
+        "C": "350 persons per km²",
+        "D": "500 persons per km²"
+      },
+      "answer": "B",
+      "explanation": "Population density = 140,000,000 ÷ 500,000 = 280 persons per km².",
+      "topic": "World Population: Growth, Distribution And Movement",
+      "original_number": 45,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-146",
+      "number": 146,
+      "question": "Which of the following is not a problem facing transportation development in Tropical Africa?",
+      "image": null,
+      "options": {
+        "A": "Difficult terrain",
+        "B": "Inadequate capital",
+        "C": "Poor planning",
+        "D": "Climatic variation"
+      },
+      "answer": "D",
+      "explanation": "Difficult terrain, lack of capital and poor planning hinder transport development. Climatic variation is the option least regarded as a problem.",
+      "topic": "Transportation And Economic Development",
+      "original_number": 46,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-147",
+      "number": 147,
+      "question": "Industries are broadly classified into",
+      "image": null,
+      "options": {
+        "A": "primary, secondary and tertiary.",
+        "B": "fishing, mining and food processing.",
+        "C": "primary, secondary and manufacturing.",
+        "D": "mining, furniture making and cocoa processing."
+      },
+      "answer": "A",
+      "explanation": "Industries are broadly classified as primary, secondary and tertiary.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)",
+      "original_number": 47,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-148",
+      "number": 148,
+      "question": "More Hydroelectric Power projects should be constructed in Tropical Africa because",
+      "image": null,
+      "options": {
+        "A": "there are absence of waterfalls on rivers.",
+        "B": "skilled labour is scarce.",
+        "C": "there is scanty rainfall.",
+        "D": "there is an increasing demand for power."
+      },
+      "answer": "D",
+      "explanation": "Growing population and industrialization keep increasing the demand for electricity, so more HEP projects are needed.",
+      "topic": "Power Resources (Petroleum, Gas, Coal, Hep, Solar)",
+      "original_number": 48,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-149",
+      "number": 149,
+      "question": "Buying and selling of goods and services within a country is termed as",
+      "image": null,
+      "options": {
+        "A": "international trade.",
+        "B": "internal trade.",
+        "C": "barter trade.",
+        "D": "foreign trade."
+      },
+      "answer": "B",
+      "explanation": "Internal (home) trade is buying and selling within a country's borders.",
+      "topic": "National And International Trade",
+      "original_number": 49,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-150",
+      "number": 150,
+      "question": "A major function performed by rural settlement is",
+      "image": null,
+      "options": {
+        "A": "industrial.",
+        "B": "administrative.",
+        "C": "agricultural.",
+        "D": "commercial."
+      },
+      "answer": "C",
+      "explanation": "Most rural settlements are farming communities, so their major function is agricultural.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)",
+      "original_number": 50,
+      "year": 2023,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-151",
+      "number": 151,
+      "question": "Using the scale bar on the map below, what is the total distance represented by the scale?",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "5 km",
+        "B": "8 km",
+        "C": "10 km",
+        "D": "12 km"
+      },
+      "answer": "C",
+      "explanation": "The scale bar runs from 0 to 10 km, so the total distance represented is 10 km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "original_number": 1,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-152",
+      "number": 152,
+      "question": "The contour interval of the map below is",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "50 metres.",
+        "B": "100 metres.",
+        "C": "150 metres.",
+        "D": "200 metres."
+      },
+      "answer": "A",
+      "explanation": "Consecutive contours are labelled 50, 100 and 150 m, so the contour interval is 50 m.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)",
+      "original_number": 2,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-153",
+      "number": 153,
+      "question": "On the map below, the feature at the mouth of River Bala is likely to be a",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "waterfall.",
+        "B": "river capture.",
+        "C": "saddle.",
+        "D": "delta."
+      },
+      "answer": "D",
+      "explanation": "River Bala ends in a fan of deposited sediment where it enters the sea, so the feature at its mouth is a delta.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)",
+      "original_number": 3,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-154",
+      "number": 154,
+      "question": "On the map below, what is the direction of Sasa from Moma?",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "North east",
+        "B": "South west",
+        "C": "North west",
+        "D": "South east"
+      },
+      "answer": "B",
+      "explanation": "Sasa lies to the west and south of Moma, so its direction from Moma is southwest.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "original_number": 4,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-155",
+      "number": 155,
+      "question": "On the map below, the highest point is approximately",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "325 metres.",
+        "B": "375 metres.",
+        "C": "390 metres.",
+        "D": "395 metres."
+      },
+      "answer": "A",
+      "explanation": "The highest closed contour of the hills is 300 m, and the next would be 350 m. The highest point is between them, approximately 325 m.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)",
+      "original_number": 5,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-156",
+      "number": 156,
+      "question": "On the map below, the distance as the crow flies from Opom to Moma is approximately",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "4 kilometres.",
+        "B": "6 kilometres.",
+        "C": "12 kilometres.",
+        "D": "16 kilometres."
+      },
+      "answer": "C",
+      "explanation": "Measured with the scale bar, the straight-line distance from Opom to Moma is about 12–13 km, i.e. approximately 12 km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "original_number": 6,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-157",
+      "number": 157,
+      "question": "On the map below, in which part can coastal fishing be practised?",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "South western",
+        "B": "South eastern",
+        "C": "North eastern",
+        "D": "North western"
+      },
+      "answer": "C",
+      "explanation": "The sea is in the northeastern part of the map, so coastal fishing is practised there.",
+      "topic": "Patterns Of Communication, Settlement And Land Use",
+      "original_number": 7,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-158",
+      "number": 158,
+      "question": "On the map below, the feature marked Q can be described as",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "meander.",
+        "B": "levee.",
+        "C": "elbow of capture.",
+        "D": "ox-bow lake."
+      },
+      "answer": "D",
+      "explanation": "Q is a curved, cut-off loop of water beside the river, which is an ox-bow lake.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)",
+      "original_number": 8,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-159",
+      "number": 159,
+      "question": "On the map below, which of the following settlements is likely to engage in fish processing?",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "Lola",
+        "B": "Sasa",
+        "C": "Kako",
+        "D": "Opom"
+      },
+      "answer": "C",
+      "explanation": "Kako lies on the coast beside the sea, so its people are likely to process fish.",
+      "topic": "Patterns Of Communication, Settlement And Land Use",
+      "original_number": 9,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-160",
+      "number": 160,
+      "question": "On the map below, what is the approximate bearing of Lola from Sasa?",
+      "image": "images/geography_2024_map.png",
+      "options": {
+        "A": "63°",
+        "B": "154°",
+        "C": "206°",
+        "D": "334°"
+      },
+      "answer": "B",
+      "explanation": "Lola lies south-southeast of Sasa. Measuring clockwise from north gives about 154°.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "original_number": 10,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-161",
+      "number": 161,
+      "question": "The table below shows the temperature and rainfall distribution of Station F. Study and use it to answer the question below.\nStation F\nThe annual rainfall recorded at Station F is",
+      "image": null,
+      "options": {
+        "A": "831 mm.",
+        "B": "813 mm.",
+        "C": "381 mm.",
+        "D": "318 mm."
+      },
+      "answer": "A",
+      "explanation": "Annual rainfall = 10 + 108 + 133 + 187 + 201 + 187 + 5 = 831 mm (the other months have 0 mm).",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan.",
+          "Feb.",
+          "Mar.",
+          "Apr.",
+          "May",
+          "Jun.",
+          "Jul.",
+          "Aug.",
+          "Sep.",
+          "Oct.",
+          "Nov.",
+          "Dec."
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            23,
+            24,
+            29,
+            34,
+            36,
+            35,
+            33,
+            31,
+            33,
+            32,
+            28,
+            23
+          ],
+          [
+            "Rainfall (mm)",
+            0,
+            0,
+            0,
+            10,
+            108,
+            133,
+            187,
+            201,
+            187,
+            5,
+            0,
+            0
+          ]
+        ]
+      },
+      "original_number": 11,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-162",
+      "number": 162,
+      "question": "The table below shows the temperature and rainfall distribution of Station F. Study and use it to answer the question below.\nStation F\nWhich of the following months is the hottest?",
+      "image": null,
+      "options": {
+        "A": "January",
+        "B": "April",
+        "C": "May",
+        "D": "September"
+      },
+      "answer": "C",
+      "explanation": "May has the highest temperature, 36 °C, so it is the hottest month.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan.",
+          "Feb.",
+          "Mar.",
+          "Apr.",
+          "May",
+          "Jun.",
+          "Jul.",
+          "Aug.",
+          "Sep.",
+          "Oct.",
+          "Nov.",
+          "Dec."
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            23,
+            24,
+            29,
+            34,
+            36,
+            35,
+            33,
+            31,
+            33,
+            32,
+            28,
+            23
+          ],
+          [
+            "Rainfall (mm)",
+            0,
+            0,
+            0,
+            10,
+            108,
+            133,
+            187,
+            201,
+            187,
+            5,
+            0,
+            0
+          ]
+        ]
+      },
+      "original_number": 12,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-163",
+      "number": 163,
+      "question": "The table below shows the temperature and rainfall distribution of Station F. Study and use it to answer the question below.\nStation F\nWhat is the annual range of temperature for Station F?",
+      "image": null,
+      "options": {
+        "A": "36° C",
+        "B": "23° C",
+        "C": "13° C",
+        "D": "3° C"
+      },
+      "answer": "C",
+      "explanation": "Annual range = 36 °C (May) − 23 °C (January/December) = 13 °C.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan.",
+          "Feb.",
+          "Mar.",
+          "Apr.",
+          "May",
+          "Jun.",
+          "Jul.",
+          "Aug.",
+          "Sep.",
+          "Oct.",
+          "Nov.",
+          "Dec."
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            23,
+            24,
+            29,
+            34,
+            36,
+            35,
+            33,
+            31,
+            33,
+            32,
+            28,
+            23
+          ],
+          [
+            "Rainfall (mm)",
+            0,
+            0,
+            0,
+            10,
+            108,
+            133,
+            187,
+            201,
+            187,
+            5,
+            0,
+            0
+          ]
+        ]
+      },
+      "original_number": 13,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-164",
+      "number": 164,
+      "question": "Which of the following represents the correct sequence in which denudation occurs?",
+      "image": null,
+      "options": {
+        "A": "Weathering, erosion and deposition",
+        "B": "Erosion, weathering and deposition",
+        "C": "Weathering, deposition and erosion",
+        "D": "Deposition, erosion and weathering"
+      },
+      "answer": "A",
+      "explanation": "Denudation proceeds from weathering (breaking down rocks) to erosion (removal) to deposition (laying down).",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)",
+      "original_number": 14,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-165",
+      "number": 165,
+      "question": "Which drainage pattern is best formed in areas of alternate hard and soft rocks?",
+      "image": null,
+      "options": {
+        "A": "Trellised",
+        "B": "Dendritic",
+        "C": "Radial",
+        "D": "Annular"
+      },
+      "answer": "A",
+      "explanation": "Trellised drainage develops where alternate bands of hard and soft rock occur, with tributaries joining at right angles.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)",
+      "original_number": 15,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-166",
+      "number": 166,
+      "question": "Rocks formed through cementation of accumulated materials under water are",
+      "image": null,
+      "options": {
+        "A": "metamorphic.",
+        "B": "igneous.",
+        "C": "sedimentary.",
+        "D": "acidic."
+      },
+      "answer": "C",
+      "explanation": "Sedimentary rocks form from layers of sediment laid down under water and cemented together.",
+      "topic": "Types, Characteristics And Formation Of Rocks",
+      "original_number": 16,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-167",
+      "number": 167,
+      "question": "An intrusion of thick acid lava which forces overlying sedimentary rock layers to bulge into a dome may cool and solidify to form a",
+      "image": null,
+      "options": {
+        "A": "batholith.",
+        "B": "laccolith.",
+        "C": "dyke.",
+        "D": "lopolith."
+      },
+      "answer": "B",
+      "explanation": "Viscous acid magma forced between rock layers pushes the overlying beds up into a dome, forming a laccolith.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)",
+      "original_number": 17,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-168",
+      "number": 168,
+      "question": "The Greek system of classifying climate is based on",
+      "image": null,
+      "options": {
+        "A": "temperature.",
+        "B": "rainfall and temperature.",
+        "C": "rainfall and vegetation.",
+        "D": "humidity."
+      },
+      "answer": "A",
+      "explanation": "The Greek system divides the world into torrid, temperate and frigid zones on the basis of temperature.",
+      "topic": "Climate Classification (Greek And Koppen)",
+      "original_number": 18,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-169",
+      "number": 169,
+      "question": "What will be the time at Greenwich meridian when it is 12 noon at longitude 60°E?",
+      "image": null,
+      "options": {
+        "A": "4.00 a.m.",
+        "B": "4.00 p.m.",
+        "C": "8.00 a.m.",
+        "D": "8.00 p.m."
+      },
+      "answer": "C",
+      "explanation": "60° × 4 min = 240 min = 4 hours. Greenwich is west of 60° E, so it is 4 hours behind: 12 noon − 4 h = 8.00 a.m.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 19,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-170",
+      "number": 170,
+      "question": "The movement of the earth around the sun on its elliptical orbit is called",
+      "image": null,
+      "options": {
+        "A": "rotation.",
+        "B": "axis.",
+        "C": "revolution.",
+        "D": "gravitation."
+      },
+      "answer": "C",
+      "explanation": "The movement of the earth round the sun on its elliptical orbit is revolution.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 20,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-171",
+      "number": 171,
+      "question": "The Deccan plateau in India is a good example of",
+      "image": null,
+      "options": {
+        "A": "dissected plateau.",
+        "B": "volcanic plateau.",
+        "C": "tectonic plateau.",
+        "D": "intermontane plateau."
+      },
+      "answer": "B",
+      "explanation": "The Deccan plateau was built up by successive outpourings of basaltic lava, so it is a volcanic (lava) plateau.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 21,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-172",
+      "number": 172,
+      "question": "Horst is a feature associated with",
+      "image": null,
+      "options": {
+        "A": "volcanic mountain.",
+        "B": "residual mountain.",
+        "C": "block mountain.",
+        "D": "fold mountain."
+      },
+      "answer": "C",
+      "explanation": "A horst is a block uplifted between faults, i.e. a block mountain.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)",
+      "original_number": 22,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-173",
+      "number": 173,
+      "question": "Which of the following pair of landforms are surface features of a karst region?\nI. Clint\nII. Grikes\nIII. Stalagmite\nIV. Cavern",
+      "image": null,
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "III and IV only"
+      },
+      "answer": "A",
+      "explanation": "Clints (limestone blocks) and grikes (widened joints) form limestone pavements on the surface. Stalagmites and caverns are underground features.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 23,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-174",
+      "number": 174,
+      "question": "Two towns, A and B are on the International Dateline, what would be the distance between the two towns if town A is located on latitude 40°N and town B is located on latitude 10°N?",
+      "image": null,
+      "options": {
+        "A": "8880 kilometres",
+        "B": "5550 kilometres",
+        "C": "3330 kilometres",
+        "D": "2220 kilometres"
+      },
+      "answer": "C",
+      "explanation": "Both towns are on the same meridian. Latitude difference = 40° − 10° = 30°, so distance = 30 × 111 = 3330 km.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 24,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-175",
+      "number": 175,
+      "question": "Wind erosion results in the formation of the following landforms except",
+      "image": null,
+      "options": {
+        "A": "zeugen.",
+        "B": "yardang.",
+        "C": "ventifact.",
+        "D": "barchan."
+      },
+      "answer": "D",
+      "explanation": "A barchan is formed by wind deposition. Zeugen, yardangs and ventifacts are features of wind erosion.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 25,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-176",
+      "number": 176,
+      "question": "Which of the following best explains the breaking down of well jointed rocks into large rectangular shaped features by mechanical weathering?",
+      "image": null,
+      "options": {
+        "A": "Block disintegration",
+        "B": "Exfoliation dome",
+        "C": "Landslide",
+        "D": "Solifluction"
+      },
+      "answer": "A",
+      "explanation": "Block disintegration is the breaking of well-jointed rocks into rectangular blocks by repeated heating and cooling.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)",
+      "original_number": 26,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-177",
+      "number": 177,
+      "question": "Which of the following conditions can produce a waterfall?",
+      "image": null,
+      "options": {
+        "A": "A sharp break in the bed of a river",
+        "B": "Elbow of capture of young river",
+        "C": "Backward erosion",
+        "D": "Lateral erosion"
+      },
+      "answer": "A",
+      "explanation": "A waterfall forms where there is a sudden break (vertical drop) in the bed of a river.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)",
+      "original_number": 27,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-178",
+      "number": 178,
+      "question": "Which of the following sequence is correct in the formation of a stack?",
+      "image": null,
+      "options": {
+        "A": "Cave, arch, headland, stack",
+        "B": "Headland, cave, arch, stack",
+        "C": "Headland, arch, cave, stack",
+        "D": "Cave, headland, arch, stack"
+      },
+      "answer": "B",
+      "explanation": "Waves attack a headland, forming a cave; caves on both sides join into an arch; the arch collapses, leaving a stack.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 28,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-179",
+      "number": 179,
+      "question": "In which of the following regions is weathering by frost action most likely to occur?",
+      "image": null,
+      "options": {
+        "A": "Cool temperate",
+        "B": "Equatorial",
+        "C": "Monsoon",
+        "D": "Mediterranean"
+      },
+      "answer": "A",
+      "explanation": "Frost action needs temperatures that fall below freezing. Of the regions listed, only the cool temperate region has freezing temperatures, so frost action is most likely there.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)",
+      "original_number": 29,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-180",
+      "number": 180,
+      "question": "The normal lapse rate refers to the average rate at which",
+      "image": null,
+      "options": {
+        "A": "radiant energy is converted to heat.",
+        "B": "air pressure decreases with altitude.",
+        "C": "air pressure increases with altitude.",
+        "D": "temperature decreases with altitude."
+      },
+      "answer": "D",
+      "explanation": "The normal lapse rate is the average fall in temperature with height, about 6.5 °C per 1000 m.",
+      "topic": "Factors Affecting Climatic Elements",
+      "original_number": 30,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-181",
+      "number": 181,
+      "question": "Which of the following is a proof of the earth's spherical shape?",
+      "image": null,
+      "options": {
+        "A": "Circumnavigation",
+        "B": "Variations in the length of day and night",
+        "C": "Marking of a year",
+        "D": "Rise and fall of tides"
+      },
+      "answer": "A",
+      "explanation": "People can sail or fly round the earth in one direction and return to their starting point (circumnavigation), which proves it is spherical.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 31,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-182",
+      "number": 182,
+      "question": "Which of the following types of rocks contain fossils?",
+      "image": null,
+      "options": {
+        "A": "Igneous",
+        "B": "Sedimentary",
+        "C": "Metamorphic",
+        "D": "Volcanic"
+      },
+      "answer": "B",
+      "explanation": "Fossils are preserved in sedimentary rocks, which form from layers of sediment containing plant and animal remains.",
+      "topic": "Types, Characteristics And Formation Of Rocks",
+      "original_number": 32,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-183",
+      "number": 183,
+      "question": "The natural exchange of water between land, oceans and the atmosphere is known as the",
+      "image": null,
+      "options": {
+        "A": "energy cycle.",
+        "B": "hydrological cycle.",
+        "C": "nitrogen cycle.",
+        "D": "carbon cycle."
+      },
+      "answer": "B",
+      "explanation": "The continuous exchange of water between land, oceans and atmosphere is the hydrological (water) cycle.",
+      "topic": "Hydrosphere (Ocean Basins, Salinity, Ocean Currents, Lakes)",
+      "original_number": 33,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-184",
+      "number": 184,
+      "question": "Lines drawn on maps connecting places with equal duration of sunshine are called",
+      "image": null,
+      "options": {
+        "A": "isohels.",
+        "B": "isotherms.",
+        "C": "isonephs.",
+        "D": "isohyets."
+      },
+      "answer": "A",
+      "explanation": "Isohels join places with equal duration of sunshine.",
+      "topic": "Simple Weather Study And Weather Instruments",
+      "original_number": 34,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-185",
+      "number": 185,
+      "question": "Which of the following examples of rock is most likely to be weathered by the process of solution?",
+      "image": null,
+      "options": {
+        "A": "Slate",
+        "B": "Graphite",
+        "C": "Limestone",
+        "D": "Granite"
+      },
+      "answer": "C",
+      "explanation": "Limestone (calcium carbonate) is dissolved by rainwater containing carbon dioxide, so it is weathered by solution.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)",
+      "original_number": 35,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-186",
+      "number": 186,
+      "question": "Which of the following occurs when the sun is vertically overhead at the equator?",
+      "image": null,
+      "options": {
+        "A": "Equinox",
+        "B": "Solstice",
+        "C": "Deflection of winds and ocean currents",
+        "D": "Rise and fall of tides"
+      },
+      "answer": "A",
+      "explanation": "When the sun is overhead at the equator (21 March and 23 September), the equinox occurs, with equal day and night everywhere.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 36,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-187",
+      "number": 187,
+      "question": "Which of the following pair of ways can be used to solve the world's high population concentration problems?\nI. Family planning\nII. Sex education\nIII. Early marriage\nIV. Industrialization",
+      "image": null,
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "III and IV only"
+      },
+      "answer": "A",
+      "explanation": "Family planning and sex education reduce birth rates and so ease population concentration. Early marriage increases births.",
+      "topic": "Population Problems (Overpopulation, Underpopulation, Migration)",
+      "original_number": 37,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-188",
+      "number": 188,
+      "question": "Which of the following countries in West Africa is well known for the production of diamonds?",
+      "image": null,
+      "options": {
+        "A": "Togo",
+        "B": "Burkina Faso",
+        "C": "Sierra Leone",
+        "D": "Benin"
+      },
+      "answer": "C",
+      "explanation": "Sierra Leone is well known in West Africa for diamond production.",
+      "topic": "Types Of Environmental Resources (Vegetation, Water, Mineral)",
+      "original_number": 38,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-189",
+      "number": 189,
+      "question": "Which of the following is a leading industrial area in North America?",
+      "image": null,
+      "options": {
+        "A": "The North Eastern industrial area of USA",
+        "B": "Central Canada industrial area",
+        "C": "South Mexico industrial area",
+        "D": "The Guatemala industrial area"
+      },
+      "answer": "A",
+      "explanation": "The northeastern industrial belt of the USA is the leading industrial area of North America.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)",
+      "original_number": 39,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-190",
+      "number": 190,
+      "question": "'It is an intensive cultivation of fruits, vegetables or flowers, it is small scale farming, the yields are very high per hectare, produce sold to customers are usually fresh and commonly practised in urban communities'. The above statements are characteristics of",
+      "image": null,
+      "options": {
+        "A": "mixed farming.",
+        "B": "sericulture.",
+        "C": "market gardening.",
+        "D": "viniculture."
+      },
+      "answer": "C",
+      "explanation": "Market gardening is small-scale, intensive cultivation of vegetables, fruits and flowers near towns for sale fresh to urban customers.",
+      "topic": "Agriculture In Nigeria (Types, Crops, Importance And Problems)",
+      "original_number": 40,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-191",
+      "number": 191,
+      "question": "An advantage of large population is",
+      "image": null,
+      "options": {
+        "A": "increase in government expenditure.",
+        "B": "surplus employment opportunities.",
+        "C": "abundant labour force.",
+        "D": "small market for goods."
+      },
+      "answer": "C",
+      "explanation": "A large population provides an abundant labour force for development.",
+      "topic": "World Population: Growth, Distribution And Movement",
+      "original_number": 41,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-192",
+      "number": 192,
+      "question": "Which of the following best describes the relationship between rural and urban areas?",
+      "image": null,
+      "options": {
+        "A": "Urban areas are not as important as rural areas.",
+        "B": "Urban areas and rural areas depend on each other.",
+        "C": "Rural areas exist only to serve urban areas.",
+        "D": "Urban areas can exist without rural areas."
+      },
+      "answer": "B",
+      "explanation": "Rural areas supply food, raw materials and labour, while urban areas supply manufactured goods and services, so each depends on the other.",
+      "topic": "Urban-Rural Interaction And Migration",
+      "original_number": 42,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-193",
+      "number": 193,
+      "question": "Which of the following factors has the greatest influence on the location of cement industry?",
+      "image": null,
+      "options": {
+        "A": "Proximity to source of raw materials",
+        "B": "Nearness to market",
+        "C": "Source of capital",
+        "D": "Manpower development"
+      },
+      "answer": "A",
+      "explanation": "Cement uses bulky, heavy limestone that loses weight in processing, so cement plants are sited near the raw material.",
+      "topic": "Factors Of Industrial Location",
+      "original_number": 43,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-194",
+      "number": 194,
+      "question": "Which of the following best describes high population growth?",
+      "image": null,
+      "options": {
+        "A": "Number of births equals number of deaths.",
+        "B": "Birth rates are equal to death rates.",
+        "C": "Emigration is equal to immigration.",
+        "D": "Birth rates are higher than death rates."
+      },
+      "answer": "D",
+      "explanation": "Population grows rapidly when birth rates are much higher than death rates.",
+      "topic": "World Population: Growth, Distribution And Movement",
+      "original_number": 44,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-195",
+      "number": 195,
+      "question": "Which of the following pairs of activities can initiate deforestation?\nI. Lumbering\nII. Afforestation\nIII. Excavation\nIV. Grazing",
+      "image": null,
+      "options": {
+        "A": "I and IV only",
+        "B": "II and III only",
+        "C": "II and IV only",
+        "D": "I and II only"
+      },
+      "answer": "A",
+      "explanation": "Lumbering and grazing remove trees and stop regeneration, starting deforestation. Afforestation adds trees.",
+      "topic": "Vegetation As An Environmental Resource And Conservation",
+      "original_number": 45,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-196",
+      "number": 196,
+      "question": "Which of the following is a major disadvantage of plantation agriculture?",
+      "image": null,
+      "options": {
+        "A": "Control weeds with herbicides",
+        "B": "Encourages monoculture",
+        "C": "Foreign exchange earner",
+        "D": "Application of modern technology"
+      },
+      "answer": "B",
+      "explanation": "Plantations grow a single crop on large estates (monoculture), which exhausts the soil and spreads pests and diseases.",
+      "topic": "Agriculture In Nigeria (Types, Crops, Importance And Problems)",
+      "original_number": 46,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-197",
+      "number": 197,
+      "question": "Which of the following is arranged according to increasing size of settlement?",
+      "image": null,
+      "options": {
+        "A": "Town, conurbation, hamlet and village",
+        "B": "Hamlet, village, town and conurbation",
+        "C": "Village, town, conurbation and hamlet",
+        "D": "Conurbation, town, hamlet and village"
+      },
+      "answer": "B",
+      "explanation": "In order of increasing size: hamlet, village, town, conurbation.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)",
+      "original_number": 47,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-198",
+      "number": 198,
+      "question": "Wood carving, leatherwork and cloth weaving are examples of",
+      "image": null,
+      "options": {
+        "A": "chemical industry.",
+        "B": "power industry.",
+        "C": "heavy industry.",
+        "D": "local craft industry."
+      },
+      "answer": "D",
+      "explanation": "Wood carving, leatherwork and cloth weaving are traditional local craft industries.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)",
+      "original_number": 48,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-199",
+      "number": 199,
+      "question": "Population density is defined as the average",
+      "image": null,
+      "options": {
+        "A": "number of people in the capital towns.",
+        "B": "number of people living in a unit area.",
+        "C": "number of human resources.",
+        "D": "number of deaths and births in a unit area."
+      },
+      "answer": "B",
+      "explanation": "Population density is the average number of people living in a unit area, e.g. persons per km².",
+      "topic": "World Population: Growth, Distribution And Movement",
+      "original_number": 49,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-200",
+      "number": 200,
+      "question": "A settlement pattern with houses arranged along lines of transportation is described as",
+      "image": null,
+      "options": {
+        "A": "dispersed.",
+        "B": "linear.",
+        "C": "radial.",
+        "D": "nucleated."
+      },
+      "answer": "B",
+      "explanation": "A linear settlement has houses arranged along a road, railway, river or coastline.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)",
+      "original_number": 50,
+      "year": 2024,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-201",
+      "number": 201,
+      "question": "The scale of the map below in statement form is",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "one centimetre on the map represents half kilometre on the ground.",
+        "B": "one centimetre on the map represents one kilometre on the ground.",
+        "C": "one centimetre on the map represents two kilometres on the ground.",
+        "D": "one centimetre on the map represents three kilometres on the ground."
+      },
+      "answer": "C",
+      "explanation": "The scale 1 : 200,000 means 1 cm represents 200,000 cm = 2 km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "original_number": 1,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-202",
+      "number": 202,
+      "question": "On the map below, what is the approximate bearing of Ebie from Oze?",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "32°",
+        "B": "58°",
+        "C": "302°",
+        "D": "350°"
+      },
+      "answer": "C",
+      "explanation": "Ebie lies west-northwest of Oze. Measuring clockwise from north at Oze gives roughly 290–300°, so the nearest option is 302°.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "original_number": 2,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-203",
+      "number": 203,
+      "question": "What will be the new scale of the map below in Representative Fraction if the map is enlarged to twice its original size?",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "1 : 100,000",
+        "B": "1 : 200,000",
+        "C": "1 : 300,000",
+        "D": "1 : 400,000"
+      },
+      "answer": "A",
+      "explanation": "Enlarging the map to twice its size halves the denominator: 1 : 200,000 becomes 1 : 100,000.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "original_number": 3,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-204",
+      "number": 204,
+      "question": "On the map below, how many tributaries has River Momi?",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "5",
+        "B": "4",
+        "C": "2",
+        "D": "1"
+      },
+      "answer": "C",
+      "explanation": "Two tributaries, River Eko and River Ose, join River Momi on the map.",
+      "topic": "Inter-Visibility And Drainage Characteristics",
+      "original_number": 4,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-205",
+      "number": 205,
+      "question": "On the map below, what is the likely occupation of the people of IJAMO settlement?",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "Fishing",
+        "B": "Agriculture",
+        "C": "Mining",
+        "D": "Botany"
+      },
+      "answer": "B",
+      "explanation": "IJAMO is surrounded by scattered cultivation, so its people mainly practise agriculture.",
+      "topic": "Patterns Of Communication, Settlement And Land Use",
+      "original_number": 5,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-206",
+      "number": 206,
+      "question": "The area of the map below is approximately",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "1101 km².",
+        "B": "832 km².",
+        "C": "823 km².",
+        "D": "332 km²."
+      },
+      "answer": "B",
+      "explanation": "Each grid square is 2 km × 2 km. The map is about 16 squares wide (32 km) and 13 squares long (26 km). Area ≈ 32 × 26 = 832 km².",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "original_number": 6,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-207",
+      "number": 207,
+      "question": "On the map below, the distance in kilometres as the crow flies from Ofia to Yot is approximately",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "7 kilometres.",
+        "B": "10 kilometres.",
+        "C": "15 kilometres.",
+        "D": "17 kilometres."
+      },
+      "answer": "B",
+      "explanation": "Ofia to Yot measures about 4.7 grid squares diagonally: 4.7 × 2 km ≈ 9.4 km, approximately 10 km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "original_number": 7,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-208",
+      "number": 208,
+      "question": "On the map below, the second largest settlement is",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "IJAMO.",
+        "B": "Oze.",
+        "C": "Fada.",
+        "D": "Asebe."
+      },
+      "answer": "B",
+      "explanation": "IJAMO has the most buildings. Oze, with about 7 buildings, is next, ahead of Asebe and Fada.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)",
+      "original_number": 8,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-209",
+      "number": 209,
+      "question": "On the map below, Ebie settlement is located in the",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "northern part of the mapped area.",
+        "B": "western part of the mapped area.",
+        "C": "southern part of the mapped area.",
+        "D": "eastern part of the mapped area."
+      },
+      "answer": "A",
+      "explanation": "Ebie is at the top (north) edge of the map, so it is in the northern part.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "original_number": 9,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-210",
+      "number": 210,
+      "question": "On the map below, the symbol •845 in the northeastern part is known as",
+      "image": "images/geography_2025_map.png",
+      "options": {
+        "A": "hachure.",
+        "B": "spot height.",
+        "C": "benchmark.",
+        "D": "valley."
+      },
+      "answer": "B",
+      "explanation": "A dot with a height value beside it, such as •845, is a spot height.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)",
+      "original_number": 10,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-211",
+      "number": 211,
+      "question": "The table below shows the temperature and rainfall distribution of Station Q. Study and use it to answer the question below.\nStation Q\nWhat is the annual range of temperature for Station Q?",
+      "image": null,
+      "options": {
+        "A": "14 °C",
+        "B": "21 °C",
+        "C": "27 °C",
+        "D": "35 °C"
+      },
+      "answer": "A",
+      "explanation": "Annual range = 35 °C (December) − 21 °C (January) = 14 °C.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan.",
+          "Feb.",
+          "Mar.",
+          "April",
+          "May",
+          "June",
+          "July",
+          "Aug.",
+          "Sept.",
+          "Oct.",
+          "Nov.",
+          "Dec."
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            21,
+            24,
+            26,
+            32,
+            31,
+            29,
+            27,
+            25,
+            27,
+            27,
+            26,
+            35
+          ],
+          [
+            "Rainfall (mm)",
+            0,
+            0,
+            11,
+            13,
+            71,
+            121,
+            211,
+            302,
+            130,
+            12,
+            0,
+            0
+          ]
+        ]
+      },
+      "original_number": 11,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-212",
+      "number": 212,
+      "question": "The table below shows the temperature and rainfall distribution of Station Q. Study and use it to answer the question below.\nStation Q\nHow many months of the year recorded no rainfall at the station?",
+      "image": null,
+      "options": {
+        "A": "10",
+        "B": "5",
+        "C": "4",
+        "D": "2"
+      },
+      "answer": "C",
+      "explanation": "January, February, November and December each recorded 0 mm, so 4 months had no rainfall.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan.",
+          "Feb.",
+          "Mar.",
+          "April",
+          "May",
+          "June",
+          "July",
+          "Aug.",
+          "Sept.",
+          "Oct.",
+          "Nov.",
+          "Dec."
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            21,
+            24,
+            26,
+            32,
+            31,
+            29,
+            27,
+            25,
+            27,
+            27,
+            26,
+            35
+          ],
+          [
+            "Rainfall (mm)",
+            0,
+            0,
+            11,
+            13,
+            71,
+            121,
+            211,
+            302,
+            130,
+            12,
+            0,
+            0
+          ]
+        ]
+      },
+      "original_number": 12,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-213",
+      "number": 213,
+      "question": "The table below shows the temperature and rainfall distribution of Station Q. Study and use it to answer the question below.\nStation Q\nThe annual rainfall recorded at Station Q is",
+      "image": null,
+      "options": {
+        "A": "726 mm.",
+        "B": "871 mm.",
+        "C": "360 mm.",
+        "D": "148 mm."
+      },
+      "answer": "B",
+      "explanation": "Annual rainfall = 11 + 13 + 71 + 121 + 211 + 302 + 130 + 12 = 871 mm.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan.",
+          "Feb.",
+          "Mar.",
+          "April",
+          "May",
+          "June",
+          "July",
+          "Aug.",
+          "Sept.",
+          "Oct.",
+          "Nov.",
+          "Dec."
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            21,
+            24,
+            26,
+            32,
+            31,
+            29,
+            27,
+            25,
+            27,
+            27,
+            26,
+            35
+          ],
+          [
+            "Rainfall (mm)",
+            0,
+            0,
+            11,
+            13,
+            71,
+            121,
+            211,
+            302,
+            130,
+            12,
+            0,
+            0
+          ]
+        ]
+      },
+      "original_number": 13,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-214",
+      "number": 214,
+      "question": "Which of the following types of rainfall occurs when air masses of different characteristics meet and their air mixes?",
+      "image": null,
+      "options": {
+        "A": "Convectional rainfall",
+        "B": "Relief rainfall",
+        "C": "Orographic rainfall",
+        "D": "Frontal rainfall"
+      },
+      "answer": "D",
+      "explanation": "Frontal rainfall occurs where warm and cold air masses meet; the warm air rises over the cold air, cools and forms rain.",
+      "topic": "Climate Elements (Rainfall, Temperature, Humidity, Wind, Air Pressure)",
+      "original_number": 14,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-215",
+      "number": 215,
+      "question": "Which coastal feature has the following characteristics?\nI. Produced by wave erosion\nII. Enlarges through alternate compression and expansion of air\nIII. Connects the top of the cliff to the sea\nIV. Has narrow, chimney-like opening",
+      "image": null,
+      "options": {
+        "A": "Blow hole",
+        "B": "Tombolo",
+        "C": "Beach",
+        "D": "Spit"
+      },
+      "answer": "A",
+      "explanation": "A blow hole is formed by wave erosion as compressed air enlarges a joint in a cave roof until it opens on the cliff top as a chimney-like hole.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 15,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-216",
+      "number": 216,
+      "question": "The grass in the Savanna regions has adapted to the climate by",
+      "image": null,
+      "options": {
+        "A": "growing very short and in layers.",
+        "B": "lying dormant during the long drought.",
+        "C": "having shallow roots which spread near the surface.",
+        "D": "having evergreen leaves."
+      },
+      "answer": "B",
+      "explanation": "Savanna grasses dry up and lie dormant during the long dry season, then sprout again when the rains return.",
+      "topic": "Major Types Of Vegetation (Tropical Rainforest, Savanna, Temperate)",
+      "original_number": 16,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-217",
+      "number": 217,
+      "question": "A line drawn on maps joining places of equal atmospheric pressure is called",
+      "image": null,
+      "options": {
+        "A": "isohaline.",
+        "B": "isohyet.",
+        "C": "isobar.",
+        "D": "isoneph."
+      },
+      "answer": "C",
+      "explanation": "Isobars join places of equal atmospheric pressure.",
+      "topic": "Simple Weather Study And Weather Instruments",
+      "original_number": 17,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-218",
+      "number": 218,
+      "question": "On the 22nd of December, the Sun is overhead at midday along the",
+      "image": null,
+      "options": {
+        "A": "Tropic of Cancer.",
+        "B": "Arctic Circle.",
+        "C": "Antarctic Circle.",
+        "D": "Tropic of Capricorn."
+      },
+      "answer": "D",
+      "explanation": "On 22 December the midday sun is overhead at the Tropic of Capricorn.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 18,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-219",
+      "number": 219,
+      "question": "The temperature at the top of a mountain is 7 °C. What will be the temperature at the foot of the mountain, at sea level, if the mountain is 5000 metres high?",
+      "image": null,
+      "options": {
+        "A": "25.5 °C",
+        "B": "32.5 °C",
+        "C": "35.9 °C",
+        "D": "39.5 °C"
+      },
+      "answer": "D",
+      "explanation": "Temperature rises 6.5 °C per 1000 m descended: 5 × 6.5 = 32.5 °C, so the foot is 7 + 32.5 = 39.5 °C.",
+      "topic": "Factors Affecting Climatic Elements",
+      "original_number": 19,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-220",
+      "number": 220,
+      "question": "On which of the following pairs of dates do solstices occur?",
+      "image": null,
+      "options": {
+        "A": "21st June and 22nd December",
+        "B": "21st March and 23rd December",
+        "C": "21st March and 21st June",
+        "D": "23rd September and 22nd December"
+      },
+      "answer": "A",
+      "explanation": "Solstices occur on 21 June and 22 December, when the sun is overhead at the tropics.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 20,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-221",
+      "number": 221,
+      "question": "Which of the following is a process of chemical weathering?",
+      "image": null,
+      "options": {
+        "A": "Block disintegration",
+        "B": "Hydrolysis",
+        "C": "Exfoliation",
+        "D": "Salt wedging"
+      },
+      "answer": "B",
+      "explanation": "Hydrolysis is the chemical reaction of minerals with water. Block disintegration, exfoliation and salt wedging are physical processes.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)",
+      "original_number": 21,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-222",
+      "number": 222,
+      "question": "Rift valleys are landforms associated with",
+      "image": null,
+      "options": {
+        "A": "folding.",
+        "B": "faulting.",
+        "C": "vulcanicity.",
+        "D": "residual mountain."
+      },
+      "answer": "B",
+      "explanation": "A rift valley forms when land sinks between two parallel faults, so it is associated with faulting.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)",
+      "original_number": 22,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-223",
+      "number": 223,
+      "question": "Which of the following pairs of landforms are produced by wind erosion in hot deserts?\nI. Zeugen\nII. Seif\nIII. Yardang\nIV. Barchan",
+      "image": null,
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "II and III only",
+        "D": "III and IV only"
+      },
+      "answer": "B",
+      "explanation": "Zeugens and yardangs are produced by wind erosion. Seifs and barchans are dunes formed by wind deposition.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 23,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-224",
+      "number": 224,
+      "question": "A lunar eclipse occurs when the",
+      "image": null,
+      "options": {
+        "A": "sun comes between the earth and the moon.",
+        "B": "moon comes between the sun and the stars.",
+        "C": "earth comes between the sun and the moon.",
+        "D": "sun misses its orbit."
+      },
+      "answer": "C",
+      "explanation": "A lunar eclipse occurs when the earth is between the sun and the moon, casting its shadow on the moon.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 24,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-225",
+      "number": 225,
+      "question": "The most useful function of the ozone layer in the atmosphere is to",
+      "image": null,
+      "options": {
+        "A": "prevent evaporation of water from the earth's surface.",
+        "B": "absorb the carbon dioxide in the atmosphere.",
+        "C": "absorb ultraviolet radiation from the sun.",
+        "D": "absorb water vapour from the atmosphere."
+      },
+      "answer": "C",
+      "explanation": "The ozone layer absorbs harmful ultraviolet radiation from the sun.",
+      "topic": "Climate Elements (Rainfall, Temperature, Humidity, Wind, Air Pressure)",
+      "original_number": 25,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-226",
+      "number": 226,
+      "question": "Which of the following is the correct sequence of the components of the internal structure of the earth?",
+      "image": null,
+      "options": {
+        "A": "Mantle, crust and core",
+        "B": "Crust, core and mantle",
+        "C": "Core, mantle and crust",
+        "D": "Mantle, core and crust"
+      },
+      "answer": "C",
+      "explanation": "From the centre outwards the earth is made up of the core, the mantle and the crust.",
+      "topic": "Structure Of The Earth (Internal And External)",
+      "original_number": 26,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-227",
+      "number": 227,
+      "question": "The smallest and closest planet to the sun in the solar system is",
+      "image": null,
+      "options": {
+        "A": "Mars.",
+        "B": "Mercury.",
+        "C": "Venus.",
+        "D": "Earth."
+      },
+      "answer": "B",
+      "explanation": "Mercury is the smallest planet and the one closest to the sun.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 27,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-228",
+      "number": 228,
+      "question": "If someone in Town A located on longitude 135°E telephones a friend in Town B located on longitude 120°W at 10.00 am, at what time will his friend in Town B receive the call?",
+      "image": null,
+      "options": {
+        "A": "5:00 a.m",
+        "B": "5:00 p.m",
+        "C": "4:00 p.m",
+        "D": "4:00 a.m"
+      },
+      "answer": "B",
+      "explanation": "Longitude difference = 135° + 120° = 255° × 4 min = 17 hours. Town B is west, so it is behind: 10.00 a.m. − 17 h = 5.00 p.m. (the previous day).",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)",
+      "original_number": 28,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-229",
+      "number": 229,
+      "question": "A river's valley increases in length through the process of",
+      "image": null,
+      "options": {
+        "A": "sheet erosion.",
+        "B": "vertical erosion.",
+        "C": "lateral erosion.",
+        "D": "headward erosion."
+      },
+      "answer": "D",
+      "explanation": "Headward erosion cuts back the source of a river, so its valley grows longer.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)",
+      "original_number": 29,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-230",
+      "number": 230,
+      "question": "Which of the following is an intrusive volcanic feature?",
+      "image": null,
+      "options": {
+        "A": "Lopolith",
+        "B": "Lava cone",
+        "C": "Crater",
+        "D": "Composite cone"
+      },
+      "answer": "A",
+      "explanation": "A lopolith is a saucer-shaped mass of magma that solidified inside the crust, so it is intrusive. Lava cones, craters and composite cones are extrusive.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)",
+      "original_number": 30,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-231",
+      "number": 231,
+      "question": "A major characteristic of the Mediterranean climate is",
+      "image": null,
+      "options": {
+        "A": "annual range of temperature is more than 50°C.",
+        "B": "a concentration of rainfall in winter and a dry warm summer.",
+        "C": "temperature range from 28°C in summer to 17°C in winter.",
+        "D": "annual rainfall is less than 250 mm."
+      },
+      "answer": "B",
+      "explanation": "The Mediterranean climate has warm, dry summers and mild, wet winters, i.e. rain concentrated in winter.",
+      "topic": "Major Types Of Climate (Equatorial, Tropical, Desert, Temperate)",
+      "original_number": 31,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-232",
+      "number": 232,
+      "question": "The diagram below shows the interior view of a limestone cave. Study and use it to answer the question below. The landform marked X is",
+      "image": "images/geography_2025_q32_cave.png",
+      "options": {
+        "A": "stalagmite.",
+        "B": "grike.",
+        "C": "clint.",
+        "D": "stalactite."
+      },
+      "answer": "D",
+      "explanation": "X hangs down from the roof of the limestone cave, so it is a stalactite.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 32,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-233",
+      "number": 233,
+      "question": "Gabbro is an example of",
+      "image": null,
+      "options": {
+        "A": "metamorphic rock.",
+        "B": "igneous rock.",
+        "C": "sedimentary rock.",
+        "D": "fossilized rock."
+      },
+      "answer": "B",
+      "explanation": "Gabbro is a coarse-grained intrusive igneous rock.",
+      "topic": "Types, Characteristics And Formation Of Rocks",
+      "original_number": 33,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-234",
+      "number": 234,
+      "question": "The process by which strong winds lower the surface of deserts by lifting and blowing away of loose sand particles is known as",
+      "image": null,
+      "options": {
+        "A": "abrasion.",
+        "B": "attrition.",
+        "C": "traction.",
+        "D": "deflation."
+      },
+      "answer": "D",
+      "explanation": "Deflation is the lifting and blowing away of loose sand and dust by wind, which lowers the desert surface.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)",
+      "original_number": 34,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-235",
+      "number": 235,
+      "question": "The introduction of harmful substances into the environment is known as environmental",
+      "image": null,
+      "options": {
+        "A": "pollution.",
+        "B": "balance.",
+        "C": "interaction.",
+        "D": "intervention."
+      },
+      "answer": "A",
+      "explanation": "Environmental pollution is the introduction of harmful substances into the environment.",
+      "topic": "Environmental Pollution (Air, Water, Soil, Noise)",
+      "original_number": 35,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-236",
+      "number": 236,
+      "question": "Which of the following is a function of urban settlements to rural settlements?",
+      "image": null,
+      "options": {
+        "A": "Unemployment",
+        "B": "Administration",
+        "C": "Food crop supply",
+        "D": "Trade deficit"
+      },
+      "answer": "B",
+      "explanation": "Urban centres provide administrative services to the surrounding rural areas.",
+      "topic": "Urban-Rural Interaction And Migration",
+      "original_number": 36,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-237",
+      "number": 237,
+      "question": "A major reason for low volume of trade among West African countries is",
+      "image": null,
+      "options": {
+        "A": "colonial ties.",
+        "B": "differences in climate.",
+        "C": "similarity of products.",
+        "D": "political instability."
+      },
+      "answer": "C",
+      "explanation": "West African countries produce similar primary products, so they have little to exchange with each other.",
+      "topic": "National And International Trade",
+      "original_number": 37,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-238",
+      "number": 238,
+      "question": "Which of the following classes of industry uses raw materials from agriculture, mining and fishing?",
+      "image": null,
+      "options": {
+        "A": "Service industry",
+        "B": "Primary industry",
+        "C": "Secondary industry",
+        "D": "Tertiary industry"
+      },
+      "answer": "C",
+      "explanation": "Secondary (manufacturing) industries process raw materials from agriculture, mining and fishing into finished goods.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)",
+      "original_number": 38,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-239",
+      "number": 239,
+      "question": "One major reason for which air transportation is less patronized in Africa is due to the",
+      "image": null,
+      "options": {
+        "A": "limited number of airports in Africa.",
+        "B": "discomfort of travelling by air.",
+        "C": "high airline operation taxes.",
+        "D": "expensive nature of travelling by air."
+      },
+      "answer": "D",
+      "explanation": "Air travel is expensive, so many Africans cannot afford it.",
+      "topic": "Modes Of Transportation (Road, Rail, Water, Air, Pipeline)",
+      "original_number": 39,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-240",
+      "number": 240,
+      "question": "One of the most effective ways of solving the problem of over-population in any country is by",
+      "image": null,
+      "options": {
+        "A": "educating couples on the need to give birth to fewer children.",
+        "B": "advising its citizens to emigrate to other countries and return to their home country a year later.",
+        "C": "sensitizing its citizens to engage in agriculture.",
+        "D": "discouraging rural-urban migration."
+      },
+      "answer": "A",
+      "explanation": "Educating couples to have fewer children reduces the birth rate and so tackles overpopulation.",
+      "topic": "Population Problems (Overpopulation, Underpopulation, Migration)",
+      "original_number": 40,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-241",
+      "number": 241,
+      "question": "Farmsteads, hamlets, villages and towns are classification of settlements based on",
+      "image": null,
+      "options": {
+        "A": "function.",
+        "B": "location.",
+        "C": "size.",
+        "D": "shape."
+      },
+      "answer": "C",
+      "explanation": "Farmsteads, hamlets, villages and towns are graded by size.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)",
+      "original_number": 41,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-242",
+      "number": 242,
+      "question": "Which of the following pairs are reasons for establishing industries in urban centres?\nI. Employment\nII. Revenue generation\nIII. Religious tolerance\nIV. Unemployment creation",
+      "image": null,
+      "options": {
+        "A": "I and II only",
+        "B": "II and IV only",
+        "C": "III and IV only",
+        "D": "I and IV only"
+      },
+      "answer": "A",
+      "explanation": "Industries in urban centres provide employment and generate revenue. Religious tolerance and unemployment creation are not reasons.",
+      "topic": "Factors Of Industrial Location",
+      "original_number": 42,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-243",
+      "number": 243,
+      "question": "Which of the following type of goods is offered for sale at the global market by most developing countries?",
+      "image": null,
+      "options": {
+        "A": "Mining equipment",
+        "B": "Manufacturing goods",
+        "C": "Agricultural products",
+        "D": "Automobile"
+      },
+      "answer": "C",
+      "explanation": "Most developing countries export agricultural products such as cocoa, coffee and cotton.",
+      "topic": "National And International Trade",
+      "original_number": 43,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-244",
+      "number": 244,
+      "question": "The term resort is usually associated with",
+      "image": null,
+      "options": {
+        "A": "tourism.",
+        "B": "commerce.",
+        "C": "banking.",
+        "D": "refugee."
+      },
+      "answer": "A",
+      "explanation": "A resort is a place people visit for holidays and recreation, so it is associated with tourism.",
+      "topic": "Tourism: Meaning, Importance, Problems And Solutions",
+      "original_number": 44,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-245",
+      "number": 245,
+      "question": "At its establishment in 1975, the Economic Community of West African States (ECOWAS) consisted of",
+      "image": null,
+      "options": {
+        "A": "12 countries.",
+        "B": "13 countries.",
+        "C": "15 countries.",
+        "D": "16 countries."
+      },
+      "answer": "C",
+      "explanation": "ECOWAS was established on 28 May 1975 by the Treaty of Lagos with 15 founding member states.",
+      "topic": "Ecowas: Meaning, Members, Purposes And Benefits",
+      "original_number": 45,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-246",
+      "number": 246,
+      "question": "Calculate the number of persons per square kilometre if a given country has a population of 100 million and a total land area of 500,000 km².",
+      "image": null,
+      "options": {
+        "A": "20 persons per square kilometre",
+        "B": "50 persons per square kilometre",
+        "C": "200 persons per square kilometre",
+        "D": "5,000 persons per square kilometre"
+      },
+      "answer": "C",
+      "explanation": "Density = 100,000,000 ÷ 500,000 = 200 persons per km².",
+      "topic": "World Population: Growth, Distribution And Movement",
+      "original_number": 46,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-247",
+      "number": 247,
+      "question": "Which of the following is not a primary factor to be considered in the siting of industries in Tropical Africa?",
+      "image": null,
+      "options": {
+        "A": "Existence of tertiary education institutions",
+        "B": "Nearness to market",
+        "C": "Nearness to source of raw materials",
+        "D": "Government policy on industrialization"
+      },
+      "answer": "A",
+      "explanation": "Market, raw materials and government policy are primary location factors. Tertiary institutions are not.",
+      "topic": "Factors Of Industrial Location",
+      "original_number": 47,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-248",
+      "number": 248,
+      "question": "Which of the following pairs are renewable source of energy?",
+      "image": null,
+      "options": {
+        "A": "Coal and nuclear",
+        "B": "Natural gas and diesel",
+        "C": "Hydro-power and solar",
+        "D": "Nuclear and natural gas"
+      },
+      "answer": "C",
+      "explanation": "Hydro-power and solar energy are renewable. Coal, natural gas, diesel and nuclear fuel are non-renewable.",
+      "topic": "Power Resources (Petroleum, Gas, Coal, Hep, Solar)",
+      "original_number": 48,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-249",
+      "number": 249,
+      "question": "Which of the following is not a characteristic of subsistence farming?",
+      "image": null,
+      "options": {
+        "A": "The produce is mainly for home consumption",
+        "B": "It is capital intensive",
+        "C": "Simple farm tools and methods are used",
+        "D": "It is labour intensive"
+      },
+      "answer": "B",
+      "explanation": "Subsistence farming uses simple tools and family labour, so it is labour intensive, not capital intensive.",
+      "topic": "Agriculture In Nigeria (Types, Crops, Importance And Problems)",
+      "original_number": 49,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    },
+    {
+      "id": "geo-obj-250",
+      "number": 250,
+      "question": "An example of heavy industry is",
+      "image": null,
+      "options": {
+        "A": "printing.",
+        "B": "food processing.",
+        "C": "household goods.",
+        "D": "ship building."
+      },
+      "answer": "D",
+      "explanation": "Shipbuilding uses heavy raw materials and large capital, so it is a heavy industry.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)",
+      "original_number": 50,
+      "year": 2025,
+      "exam": "WAEC May/June"
+    }
+  ]
+}

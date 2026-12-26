@@ -3,6 +3,7 @@ import { useParams, useNavigate } from "react-router-dom";
 import API from "../api/axios";
 import Navbar from "../components/Navbar";
 import QuestionImages from "../components/QuestionImages";
+import FormattedExamText from "../components/FormattedExamText";
 import {
   formatDisplayText,
   extractWorkingAndFinal,
@@ -210,7 +211,7 @@ export default function ResultReview() {
                       </span>
                     </div>
                     <p className="text-base font-semibold text-[#082B59] dark:text-white whitespace-pre-line">
-                      {formatDisplayText(q.question || q.text)}
+                      <FormattedExamText text={formatDisplayText(q.question || q.text)} />
                     </p>
                   </div>
                   <ChevronDown

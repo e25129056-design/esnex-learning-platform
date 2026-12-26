@@ -22,6 +22,7 @@ import {
 } from "../utils/subjectAssets";
 import { applyPageSeo } from "../components/SeoManager";
 import { buildCatalogCategoryMeta } from "../utils/subjectSeo";
+import { formatTimeUntilExpiry } from "../utils/subscriptionHelper";
 
 export default function Courses() {
   const { user } = useContext(AuthContext);
@@ -401,9 +402,16 @@ export default function Courses() {
                       typeof course.instructor === "string"
                         ? course.instructor
                         : course.instructor?.name || "ESNEX Instructor";
-                    const isEnrolled = enrollments.some(
+                    const matchingEnrollment = enrollments.find(
                       (e) => String(e.course?._id || e.course) === String(course._id)
                     );
+                    const isEnrolled = Boolean(matchingEnrollment);
+                    const courseExpiry = isEnrolled
+                      ? formatTimeUntilExpiry(
+                          matchingEnrollment?.accessExpiresAt || matchingEnrollment?.validUntil,
+                          { includeMonths: true },
+                        )
+                      : null;
                     const isFreeCourse = Boolean(course.isFree) || Number(course.price || 0) === 0;
                     const priceText = isFreeCourse ? "Free" : formatDalasi(course.price);
 
@@ -453,6 +461,19 @@ export default function Courses() {
                                 </span>
                               )}
                             </div>
+                            {courseExpiry && (
+                              <p
+                                className={`text-xs font-medium tabular-nums ${
+                                  courseExpiry.isExpired
+                                    ? "text-rose-600 dark:text-rose-400"
+                                    : courseExpiry.isExpiringSoon
+                                    ? "text-amber-600 dark:text-amber-400"
+                                    : "text-[#08B7B0]"
+                                }`}
+                              >
+                                {courseExpiry.label}
+                              </p>
+                            )}
 
                             <div className="flex items-center justify-between gap-3">
                               <span className="text-lg font-extrabold text-[#082B59] dark:text-white tabular-nums">

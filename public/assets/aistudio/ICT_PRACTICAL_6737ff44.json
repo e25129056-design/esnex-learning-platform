@@ -1,0 +1,654 @@
+{
+  "subject": "ICT (Elective)",
+  "exam": "WASSCE, The Gambia",
+  "papers": [
+    {
+      "paper": "WASSCE 2024 School Candidates (SC)",
+      "year": 2024,
+      "series": "SC",
+      "paper_number": 3,
+      "type": "practical",
+      "total_marks": 45,
+      "instructions": "Answer all the questions. All questions carry equal marks.",
+      "questions": [
+        {
+          "number": 1,
+          "text": "As the Graphic Designer in InkSplash Publishers Co.Ltd, your line manager asked you to design a business card for the Chief Executive Officer of the company with the following details:",
+          "marks": 15,
+          "data": {
+            "Name": "Dr. Fred Kwablah Kumah Sitso",
+            "Job Position": "Chief Executive Officer",
+            "Organization": "InkSplash Publishers Co.Ltd.",
+            "Address": "P.O.Box OD 12254, 45. Local Link Street, Banjul",
+            "Telephone Number": "0288-098-765, 0599-098-765",
+            "Email Address": "drfredkks@inksplash.org",
+            "Website Address": "www.inksplah.org"
+          },
+          "parts": [
+            {
+              "label": "a",
+              "text": "Using a MS Publisher and the information provided above, generate the business card with appropriate design and text place holders."
+            },
+            {
+              "label": "b",
+              "text": "Insert a clipart for the company's logo."
+            },
+            {
+              "label": "c",
+              "text": "Use your full name as watermark in the document."
+            },
+            {
+              "label": "d",
+              "text": "Insert: (i) Date (long format) below the website address; (ii) Header with your full name; (iii) Footer with your date of birth."
+            },
+            {
+              "label": "e",
+              "text": "Save document as CALLCARD in the folder created on desktop."
+            }
+          ],
+          "answer": {
+            "steps": [
+              "Open Publisher and choose a Business Card template or set the card size.",
+              "Add text boxes with all the details given.",
+              "Insert > Online Pictures (clipart) for the logo.",
+              "Page Design > Watermark, or a light WordArt behind the text, with your full name.",
+              "Below the website: Insert > Date & Time, long format.",
+              "Insert > Header: full name. Insert > Footer: date of birth.",
+              "File > Save As > CALLCARD in the desktop folder."
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "marks": 15,
+          "table": {
+            "columns": [
+              "INDEX NUMBER",
+              "SURNAME",
+              "FIRST NAME",
+              "ENGLISH",
+              "MATHS",
+              "SCIENCE",
+              "TOTAL",
+              "GRADE"
+            ],
+            "rows": [
+              [
+                "WSG017",
+                "Adobaw",
+                "Benjamin",
+                75,
+                62,
+                58
+              ],
+              [
+                "WSG023",
+                "Appiah",
+                "Regina",
+                82,
+                47,
+                66
+              ],
+              [
+                "WSG001",
+                "Benyin",
+                "Mary",
+                60,
+                62,
+                49
+              ],
+              [
+                "WSG034",
+                "Clottey",
+                "Nii",
+                70,
+                72,
+                69
+              ],
+              [
+                "WSG008",
+                "Freeman",
+                "Irene",
+                20,
+                30,
+                20
+              ],
+              [
+                "WSG100",
+                "Mensah",
+                "Johnson",
+                90,
+                56,
+                40
+              ]
+            ]
+          },
+          "grading": [
+            "230 and above: A",
+            "Between 191 and 230: B",
+            "Between 149 and 192: C",
+            "Below 150: F"
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "text": "Use MS Excel application to produce the table below in sheet 1."
+            },
+            {
+              "label": "b",
+              "text": "Rename sheet 1 as GRADE"
+            },
+            {
+              "label": "c",
+              "text": "Save workbook as GRADING in folder created on desktop."
+            },
+            {
+              "label": "d",
+              "text": "All heading should be capitalized, bold and centered, with front size 14 points and font colour green."
+            },
+            {
+              "label": "e",
+              "text": "Use and appropriate formula/function to: i. Compute the total marks for each student; ii. Find the grades by using the criteria below."
+            },
+            {
+              "label": "f",
+              "text": "Insert a footer that shows your full name in sheet 2"
+            },
+            {
+              "label": "g",
+              "text": "Save the workbook as FINAL _GRADES in the folder created on the desktop."
+            }
+          ],
+          "answer": {
+            "steps": [
+              "Type the headings in row 1 and the data in rows 2 to 7.",
+              "Rename Sheet1 to GRADE and save as GRADING.",
+              "Format row 1: capitals, bold, centre, 14 pt, green.",
+              "Enter the formulas in row 2 and fill down to row 7.",
+              "On sheet 2: Insert > Header & Footer > footer with full name.",
+              "Save as FINAL _GRADES."
+            ],
+            "formulas": {
+              "G2": "=SUM(D2:F2)",
+              "H2": "=IF(G2>=230,\"A\",IF(G2>=191,\"B\",IF(G2>=150,\"C\",\"F\")))"
+            },
+            "expected": [
+              {
+                "index_number": "WSG017",
+                "total": 195,
+                "grade": "B"
+              },
+              {
+                "index_number": "WSG023",
+                "total": 195,
+                "grade": "B"
+              },
+              {
+                "index_number": "WSG001",
+                "total": 171,
+                "grade": "C"
+              },
+              {
+                "index_number": "WSG034",
+                "total": 211,
+                "grade": "B"
+              },
+              {
+                "index_number": "WSG008",
+                "total": 70,
+                "grade": "F"
+              },
+              {
+                "index_number": "WSG100",
+                "total": 186,
+                "grade": "C"
+              }
+            ],
+            "note": "The printed grade bands overlap; 230 and above is A, 191-229 B, 150-190 C."
+          }
+        },
+        {
+          "number": 3,
+          "text": "You are the databaseadministrator in ABOTERE Savings Collection Scheme. You have been asked by management to create an appication using MS Access that will keep tract of contributors savings and withdrawals.",
+          "marks": 15,
+          "parts": [
+            {
+              "label": "a",
+              "text": "Create a Schema of the database and save it with your index number and full name in the folder created on the desktop."
+            },
+            {
+              "label": "b",
+              "text": "create a table that acceps payments and withdrawals made by a contributor. (i) the table should have the following fields: Current Date, Contributor ID, Contributor Name, Savings, Withdrawals, Collector ID (ii) The Contributor ID should have the format xxxx xx. (iii) Save the table as TRANSACTIONS."
+            },
+            {
+              "label": "c",
+              "text": "(i) Create a table that will show the fields: Collector ID, Collector Name and Rank (ii) save the table as COLLECTOR."
+            },
+            {
+              "label": "d",
+              "text": "Create a relationship with the tables."
+            },
+            {
+              "label": "e",
+              "text": "Create a form to enter five records into: (i) Collector table; (ii) Transactions table."
+            },
+            {
+              "label": "f",
+              "text": "Generate a report from the tables. The title of the report should read ABOTERE SAVINGS COLLECTION SCHEME."
+            },
+            {
+              "label": "g",
+              "text": "Save the report as TRANSACTION REPORT."
+            }
+          ],
+          "answer": {
+            "steps": [
+              "Create a blank database named with your index number and full name.",
+              "TRANSACTIONS: CurrentDate (Date/Time), ContributorID (Short Text, input mask 0000\\ 00 if digits), ContributorName (Short Text), Savings (Currency), Withdrawals (Currency), CollectorID (Short Text).",
+              "COLLECTOR: CollectorID (Short Text, primary key), CollectorName (Short Text), Rank (Short Text).",
+              "Database Tools > Relationships: link COLLECTOR.CollectorID to TRANSACTIONS.CollectorID (one-to-many, enforce referential integrity).",
+              "Create a form for each table and enter five records, collectors first.",
+              "Report Wizard using fields from both tables; title it ABOTERE SAVINGS COLLECTION SCHEME.",
+              "Save the report as TRANSACTION REPORT."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "paper": "WASSCE 2025 Private Candidates, First Series (PC1)",
+      "year": 2025,
+      "series": "PC1",
+      "paper_number": 3,
+      "type": "practical",
+      "total_marks": 45,
+      "instructions": "Answer all the questions.",
+      "questions": [
+        {
+          "number": 1,
+          "text": "Using an appropriate database application:",
+          "table": {
+            "columns": [
+              "ID",
+              "Drinks",
+              "Price (Dalasi)",
+              "QtySold",
+              "Sales"
+            ],
+            "rows": [
+              [
+                "T001",
+                "Coke",
+                180,
+                23
+              ],
+              [
+                "T002",
+                "Fanta",
+                175,
+                63
+              ],
+              [
+                "T003",
+                "Pepsi",
+                185,
+                62
+              ],
+              [
+                "T004",
+                "Sprite",
+                190,
+                21
+              ]
+            ]
+          },
+          "figure": "figures/pc1_2025_practical_q1.png",
+          "parts": [
+            {
+              "label": "a",
+              "text": "create a database named SALES in the folder created on the desktop;"
+            },
+            {
+              "label": "b",
+              "text": "create a table named TBLSALES as shown in the structure below."
+            },
+            {
+              "label": "c",
+              "text": "format the drinks field to a lookup field where the various drinks could be displayed for selection"
+            },
+            {
+              "label": "d",
+              "text": "Use a query to compute the sales for each drink using Sales = Price * QtySold"
+            },
+            {
+              "label": "e",
+              "text": "Save the query as QRYSALES."
+            },
+            {
+              "label": "f",
+              "text": "Use the TBLSALES to create a form to showthe following (see figure):"
+            },
+            {
+              "label": "e",
+              "text": "Save the form as FRMSALES"
+            }
+          ],
+          "answer": {
+            "steps": [
+              "Create database SALES.",
+              "Create TBLSALES: ID (Short Text, primary key), Drinks (Short Text), Price (Currency or Number), QtySold (Number).",
+              "Drinks > Lookup Wizard > type the values Coke, Fanta, Pepsi, Sprite.",
+              "Query Design: add ID, Drinks, Price, QtySold and the calculated field below; save as QRYSALES.",
+              "Create a form from TBLSALES with Drinks and QtySold; save as FRMSALES."
+            ],
+            "query_field": "Sales: [Price]*[QtySold]",
+            "sql": "SELECT ID, Drinks, Price, QtySold, Price*QtySold AS Sales FROM TBLSALES;",
+            "expected": {
+              "Coke": 4140,
+              "Fanta": 11025,
+              "Pepsi": 11470,
+              "Sprite": 3990
+            }
+          }
+        },
+        {
+          "number": 2,
+          "text": "Write a OBASIC code that accepts temperature in Fahrenheit and converts it into Centigrade using the formula: 5*(F-32)/9. The program should accept decimal values, print the title as TEMPERATURE CONVERSION and display the results of the conversion onscreen. Insert in the code your index number and full name in that order as a comment. Save the code as CONVERSION in the folder created on the desktop.",
+          "answer": {
+            "steps": [
+              "Type the program, replace the comment with your own details and save as CONVERSION."
+            ],
+            "code": "REM IndexNumber, Full Name\nCLS\nPRINT \"TEMPERATURE CONVERSION\"\nINPUT \"Enter temperature in Fahrenheit: \", F#\nLET C# = 5 * (F# - 32) / 9\nPRINT \"Temperature in Centigrade is \"; C#\nEND"
+          }
+        },
+        {
+          "number": 3,
+          "text": "Figure 1 is a page of students registration portal of an institution. Using an appropriate text editor",
+          "figure": "figures/pc1_2025_practical_q3.png",
+          "parts": [
+            {
+              "label": "a",
+              "text": "write the HTML code to produce the page as shown in Figure 1;"
+            },
+            {
+              "label": "b",
+              "text": "title the page with your index number and full name in that order;"
+            },
+            {
+              "label": "c",
+              "text": "set the text \"Submit\" to bold;"
+            },
+            {
+              "label": "d",
+              "text": "save the page as REGFORM1.HTML in the folder created on the desktop."
+            }
+          ],
+          "answer": {
+            "steps": [
+              "Type the code and save as REGFORM1.HTML."
+            ],
+            "code": "<!DOCTYPE html>\n<html>\n<head><title>IndexNumber Full Name</title></head>\n<body>\n<form>\n<table border=\"1\" cellpadding=\"8\">\n<tr><td colspan=\"2\">&nbsp;</td></tr>\n<tr><td align=\"right\">Full Name</td><td><input type=\"text\" name=\"fullname\"></td></tr>\n<tr><td align=\"right\">Program of study</td><td><input type=\"text\" name=\"program\"></td></tr>\n<tr><td></td><td align=\"right\"><button type=\"submit\"><b>Submit</b></button></td></tr>\n</table>\n</form>\n</body>\n</html>"
+          }
+        }
+      ]
+    },
+    {
+      "paper": "WASSCE 2025 School Candidates (SC)",
+      "year": 2025,
+      "series": "SC",
+      "paper_number": 3,
+      "type": "practical",
+      "total_marks": 45,
+      "instructions": "Answer all the questions.",
+      "questions": [
+        {
+          "number": 1,
+          "text": "Using MS Publisher, design a poster as shown in Figure 1.",
+          "figure": "figures/sc_2025_practical_q1.png",
+          "parts": [
+            {
+              "label": "a",
+              "text": "Set the heading of the poster font to Arial Rounded, size to 36pts, colour to red, centered and yellow background."
+            },
+            {
+              "label": "b",
+              "text": "Use font Tahoma, 13.5pts for your full name and index number."
+            },
+            {
+              "label": "c",
+              "text": "Set the footer [your full name & index number] to your full name and index number."
+            },
+            {
+              "label": "d",
+              "text": "Use clipart to insert images of any four hardware components of a computer system and label them."
+            },
+            {
+              "label": "e",
+              "text": "Use Silver background 2 for the page background."
+            },
+            {
+              "label": "f",
+              "text": "Set all margins to 0.5\", paper size to A3, and orientation to landscape."
+            },
+            {
+              "label": "g",
+              "text": "Save the document as POSTER in both publisher and pdf formats in the folder created on the desktop."
+            }
+          ],
+          "answer": {
+            "steps": [
+              "Page Design: size A3, landscape, margins 0.5 inch.",
+              "Background: Silver background 2.",
+              "Heading COMPUTER SYSTEMS: Arial Rounded, 36 pt, red, centred, yellow fill.",
+              "Full name and index number in Tahoma 13.5 pt.",
+              "Insert four hardware clipart images (e.g. monitor, keyboard, mouse, printer) and label each.",
+              "Footer: full name and index number.",
+              "Save as POSTER (Publisher), then export as PDF."
+            ]
+          }
+        },
+        {
+          "number": 2,
+          "text": "Using an appropriate text editor.",
+          "figure": "figures/sc_2025_practical_q2.png",
+          "parts": [
+            {
+              "label": "a",
+              "text": "Write the HTML codes to produce the three web pages as shown in Figure 2."
+            },
+            {
+              "label": "b",
+              "text": "Set the title of the pages to your index number and full name."
+            },
+            {
+              "label": "c",
+              "text": "Set the names of the individual pages to hyperlink that will allow movement from: (i) page 1 to page 2; (ii) page 2 to page 3; (iii) page 3 to page 1"
+            },
+            {
+              "label": "d",
+              "text": "Save the page as LINKEDPAGES in the folder created on the desktop."
+            }
+          ],
+          "answer": {
+            "steps": [
+              "Create the three files below in a folder named LINKEDPAGES."
+            ],
+            "files": {
+              "page1.html": "<!DOCTYPE html>\n<html>\n<head><title>IndexNumber Full Name</title></head>\n<body>\n<h1>Page 1</h1>\n<a href=\"page2.html\">Page 2</a>\n</body>\n</html>",
+              "page2.html": "<!DOCTYPE html>\n<html>\n<head><title>IndexNumber Full Name</title></head>\n<body>\n<h1>Page 2</h1>\n<a href=\"page3.html\">Page 3</a>\n</body>\n</html>",
+              "page3.html": "<!DOCTYPE html>\n<html>\n<head><title>IndexNumber Full Name</title></head>\n<body>\n<h1>Page 3</h1>\n<a href=\"page1.html\">Page 1</a>\n</body>\n</html>"
+            }
+          }
+        },
+        {
+          "number": 3,
+          "text": "Using a spreadsheet application,",
+          "table": {
+            "start_row": 3,
+            "columns": [
+              "Name",
+              "Basic Salary",
+              "Allowances",
+              "Gross Salary",
+              "Tax",
+              "Net Salary"
+            ],
+            "rows": [
+              [
+                "Alieu Bah",
+                15791,
+                3137
+              ],
+              [
+                "Bai Fatty",
+                15537,
+                3061
+              ],
+              [
+                "Bala Jallow",
+                15506,
+                3051
+              ],
+              [
+                "Gereh Kah",
+                15417,
+                3025
+              ],
+              [
+                "Loli Njie",
+                15008,
+                2902
+              ],
+              [
+                "Awa Secka",
+                14969,
+                2890
+              ],
+              [
+                "Sira Taal",
+                14651,
+                2795
+              ]
+            ],
+            "last_row": "TOTALS"
+          },
+          "notes": [
+            "Gross Salary = Salary + Allowance",
+            "Net Salary = Gross Salary - Tax"
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "text": "Prepare a payroll template for HITECH SOLUTIONS and format it as shown in Table 1."
+            },
+            {
+              "label": "b",
+              "text": "Compute the: (i) Gross Salary of each employee. (ii) Tax deductions of 15% on the basic salary for each employee. (iii) Net Salary for each employee. (iv) Totals for each column."
+            },
+            {
+              "label": "c",
+              "text": "Change the Net Salary figures to currency format."
+            },
+            {
+              "label": "d",
+              "text": "Insert a header with your full name."
+            },
+            {
+              "label": "e",
+              "text": "Replace the name in cell A7 with your full name."
+            },
+            {
+              "label": "f",
+              "text": "Save the worksheet as PAYROLL in the folder created on the desktop"
+            }
+          ],
+          "answer": {
+            "steps": [
+              "Enter the title in row 1, headings in row 3 and data in rows 4 to 10.",
+              "Enter the row 4 formulas and fill down to row 10; total each column in row 11.",
+              "Format F4:F11 as currency.",
+              "Insert a header with your full name and replace the name in A7.",
+              "Save as PAYROLL."
+            ],
+            "formulas": {
+              "D4": "=B4+C4",
+              "E4": "=B4*15%",
+              "F4": "=D4-E4",
+              "B11": "=SUM(B4:B10)",
+              "C11": "=SUM(C4:C10)",
+              "D11": "=SUM(D4:D10)",
+              "E11": "=SUM(E4:E10)",
+              "F11": "=SUM(F4:F10)"
+            },
+            "expected": [
+              {
+                "name": "Alieu Bah",
+                "basic": 15791,
+                "allowances": 3137,
+                "gross": 18928,
+                "tax": 2368.65,
+                "net": 16559.35
+              },
+              {
+                "name": "Bai Fatty",
+                "basic": 15537,
+                "allowances": 3061,
+                "gross": 18598,
+                "tax": 2330.55,
+                "net": 16267.45
+              },
+              {
+                "name": "Bala Jallow",
+                "basic": 15506,
+                "allowances": 3051,
+                "gross": 18557,
+                "tax": 2325.9,
+                "net": 16231.1
+              },
+              {
+                "name": "Gereh Kah",
+                "basic": 15417,
+                "allowances": 3025,
+                "gross": 18442,
+                "tax": 2312.55,
+                "net": 16129.45
+              },
+              {
+                "name": "Loli Njie",
+                "basic": 15008,
+                "allowances": 2902,
+                "gross": 17910,
+                "tax": 2251.2,
+                "net": 15658.8
+              },
+              {
+                "name": "Awa Secka",
+                "basic": 14969,
+                "allowances": 2890,
+                "gross": 17859,
+                "tax": 2245.35,
+                "net": 15613.65
+              },
+              {
+                "name": "Sira Taal",
+                "basic": 14651,
+                "allowances": 2795,
+                "gross": 17446,
+                "tax": 2197.65,
+                "net": 15248.35
+              }
+            ],
+            "expected_totals": {
+              "basic": 106879,
+              "allowances": 20861,
+              "gross": 127740,
+              "tax": 16031.85,
+              "net": 111708.15
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "grading": "Marked by a teacher. answer shows one acceptable method; other correct methods should get credit."
+}

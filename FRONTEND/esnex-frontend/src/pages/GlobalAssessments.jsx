@@ -15,12 +15,14 @@ import API from "../api/axios";
 import Footer from "../components/Footer";
 import { getAssessmentPrice, isFreeAssessment } from "../utils/assessmentPricing";
 import { getSubjectMeta } from "../utils/subjectAssets";
+import { formatTimeUntilExpiry } from "../utils/subscriptionHelper";
 
 export default function GlobalAssessments() {
   const navigate = useNavigate();
   const { user } = useAuth();
   const [assessments, setAssessments] = useState([]);
   const [enrolledIds, setEnrolledIds] = useState(new Set());
+  const [enrolledMap, setEnrolledMap] = useState({});
   const [loading, setLoading] = useState(true);
   const [searchTerm, setSearchTerm] = useState("");
   const [filterTab, setFilterTab] = useState("all"); // all, free, enrolled
@@ -43,6 +45,11 @@ export default function GlobalAssessments() {
         if (enrolledRes.status === "fulfilled") {
           const list = enrolledRes.value?.data?.assessments || [];
           setEnrolledIds(new Set(list.map((a) => String(a._id))));
+          const map = {};
+          list.forEach((a) => {
+            map[String(a._id)] = a;
+          });
+          setEnrolledMap(map);
         }
       } catch (err) {
         console.error("Failed to fetch assessments", err);
@@ -193,6 +200,11 @@ export default function GlobalAssessments() {
               const isFree = isFreeAssessment(a);
               const price = getAssessmentPrice(a);
               const isEnrolled = enrolledIds.has(String(a._id));
+              const enrollmentInfo = isEnrolled ? enrolledMap[String(a._id)] : null;
+              const assessExpiry =
+                isEnrolled && !isFree
+                  ? formatTimeUntilExpiry(enrollmentInfo?.expiryDate, { includeMonths: false })
+                  : null;
               const isDraft = a.status === "draft" || !a.status;
               const isAdmin = user?.role === "admin" || user?.role === "super-admin";
 
@@ -217,7 +229,22 @@ export default function GlobalAssessments() {
                             Free Access
                           </span>
                         ) : isEnrolled ? (
-                          <span className="text-[#08B7B0] font-bold">Enrolled</span>
+                          <>
+                            <span className="block text-[#08B7B0] font-bold">Enrolled</span>
+                            {assessExpiry && (
+                              <span
+                                className={`block font-medium mt-0.5 ${
+                                  assessExpiry.isExpired
+                                    ? "text-rose-600 dark:text-rose-400"
+                                    : assessExpiry.isExpiringSoon
+                                    ? "text-amber-600 dark:text-amber-400"
+                                    : "text-slate-500 dark:text-slate-400"
+                                }`}
+                              >
+                                {assessExpiry.label}
+                              </span>
+                            )}
+                          </>
                         ) : (
                           <span className="text-[#082B59] dark:text-white font-bold">
                             D{price} /{" "}

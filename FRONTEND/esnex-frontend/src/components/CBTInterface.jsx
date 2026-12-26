@@ -18,6 +18,7 @@ import {
   Layout
 } from "lucide-react";
 import { useTheme } from "../context/ThemeContext";
+import FormattedExamText from "./FormattedExamText";
 
 /**
  * CBTInterface - A professional, modern examination interface
@@ -214,15 +215,23 @@ export default function CBTInterface({
                 {isComprehension && currentQuestion.passage && (
                   <div className={`p-8 rounded-3xl border mb-10 overflow-hidden relative ${isDark ? 'bg-slate-950/50 border-slate-800' : 'bg-slate-50 border-slate-200'}`}>
                     <div className="absolute top-0 left-0 w-1.5 h-full bg-indigo-600/50"></div>
-                    <h3 className="text-[10px] font-black uppercase tracking-[0.3em] text-indigo-500 mb-4 italic">Reference Passage</h3>
+                    <h3 className="text-[10px] font-black uppercase tracking-[0.3em] text-indigo-500 mb-4 italic">
+                      {currentQuestion.passageTitle || "Reference Passage"}
+                    </h3>
                     <div className="prose dark:prose-invert max-w-none text-base md:text-lg leading-relaxed italic opacity-90 whitespace-pre-wrap">
-                      {currentQuestion.passage}
+                      <FormattedExamText text={currentQuestion.passage} />
                     </div>
                   </div>
                 )}
 
                 <div className="text-xl md:text-3xl font-black tracking-tightest leading-tight">
-                  {currentQuestion.text || currentQuestion.prompt || currentQuestion.question}
+                  <FormattedExamText
+                    text={
+                      currentQuestion.text ||
+                      currentQuestion.prompt ||
+                      currentQuestion.question
+                    }
+                  />
                 </div>
 
                 {currentQuestion.image && (
@@ -259,7 +268,7 @@ export default function CBTInterface({
                               {letter}
                             </div>
                             <span className={`text-base font-bold transition-all ${isSelected ? 'translate-x-1' : 'group-hover:translate-x-1'}`}>
-                              {option}
+                              <FormattedExamText text={option} />
                             </span>
                           </button>
                         );

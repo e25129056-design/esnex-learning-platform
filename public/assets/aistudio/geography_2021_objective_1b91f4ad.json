@@ -1,0 +1,955 @@
+{
+  "subject": "Geography",
+  "exam": "WAEC May/June",
+  "year": 2021,
+  "section": "objective",
+  "total": 50,
+  "questions": [
+    {
+      "id": "geo-2021-obj-01",
+      "number": 1,
+      "question": "Using the scale bar on the map below, what distance is represented by one main division of the scale?",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "1 km",
+        "B": "2 km",
+        "C": "5 km",
+        "D": "10 km"
+      },
+      "answer": "B",
+      "explanation": "The scale bar is marked 2, 0, 2, 4, 6, 8, 10 km, so each main division represents 2 km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)"
+    },
+    {
+      "id": "geo-2021-obj-02",
+      "number": 2,
+      "question": "On the map below, what is the approximate distance between DAMBO and Hume by road?",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "10 km.",
+        "B": "15 km.",
+        "C": "20 km.",
+        "D": "30 km."
+      },
+      "answer": "C",
+      "explanation": "Following the road from DAMBO east to the bridge, on to Ilo and then south to Hume measures about 18–19 km on the scale bar, which is approximately 20 km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)"
+    },
+    {
+      "id": "geo-2021-obj-03",
+      "number": 3,
+      "question": "On the map below, line A–B can best be described as",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "convex slope.",
+        "B": "uniform slope.",
+        "C": "dip slope.",
+        "D": "concave slope."
+      },
+      "answer": "B",
+      "explanation": "Line A–B crosses the contours at roughly equal intervals. Evenly spaced contours show a slope of constant gradient, i.e. a uniform slope.",
+      "topic": "Measurement Of Gradients And Drawing Of Cross Profiles"
+    },
+    {
+      "id": "geo-2021-obj-04",
+      "number": 4,
+      "question": "On the map below, the southeastern corner of the area is",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "poorly drained.",
+        "B": "a plantation.",
+        "C": "a lake.",
+        "D": "an ocean."
+      },
+      "answer": "A",
+      "explanation": "The southeastern corner is marked as an area liable to flooding, so it is poorly drained.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)"
+    },
+    {
+      "id": "geo-2021-obj-05",
+      "number": 5,
+      "question": "On the map below, the highest point is found in the",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "southwest.",
+        "B": "southeast.",
+        "C": "northeast.",
+        "D": "northwest."
+      },
+      "answer": "D",
+      "explanation": "The highest contour (600 m) lies in the northwest, so the highest point of the mapped area is in the northwest.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)"
+    },
+    {
+      "id": "geo-2021-obj-06",
+      "number": 6,
+      "question": "On the map below, the most popular means of transportation is",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "river.",
+        "B": "footpath.",
+        "C": "air.",
+        "D": "road."
+      },
+      "answer": "D",
+      "explanation": "Roads link all the major settlements (DAMBO, Ilo, Hume) and cross the rivers by bridges, so road is the most popular means of transport.",
+      "topic": "Cultural Features (Settlements, Communication Routes)"
+    },
+    {
+      "id": "geo-2021-obj-07",
+      "number": 7,
+      "question": "On the map below, the distance between DAMBO and Ogoh as the crow flies is approximately",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "5.0 km.",
+        "B": "13.0 km.",
+        "C": "20.0 km.",
+        "D": "26.0 km."
+      },
+      "answer": "B",
+      "explanation": "On the scale bar the straight-line distance from DAMBO to Ogoh measures about 13 km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)"
+    },
+    {
+      "id": "geo-2021-obj-08",
+      "number": 8,
+      "question": "On the map below, the bearing of Ilo from Hume is about",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "330°.",
+        "B": "210°.",
+        "C": "145°.",
+        "D": "35°."
+      },
+      "answer": "A",
+      "explanation": "Ilo lies north-northwest of Hume. Measuring clockwise from north at Hume gives a bearing of about 330°.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)"
+    },
+    {
+      "id": "geo-2021-obj-09",
+      "number": 9,
+      "question": "All the following are man-made features shown on the map below except",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "dams.",
+        "B": "bridges.",
+        "C": "roads.",
+        "D": "settlements."
+      },
+      "answer": "A",
+      "explanation": "Bridges, roads and settlements are shown on the map, but there is no dam.",
+      "topic": "Cultural Features (Settlements, Communication Routes)"
+    },
+    {
+      "id": "geo-2021-obj-10",
+      "number": 10,
+      "question": "On the map below, the direction of DAMBO from Hume is",
+      "image": "images/geography_2021_map.png",
+      "options": {
+        "A": "northeast.",
+        "B": "southeast.",
+        "C": "southwest.",
+        "D": "northwest."
+      },
+      "answer": "D",
+      "explanation": "DAMBO lies to the west and slightly north of Hume, so its direction from Hume is northwest.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)"
+    },
+    {
+      "id": "geo-2021-obj-11",
+      "number": 11,
+      "question": "Use the climatic data of Station X below to answer the question.\nStation X\nWhich month in the station has the highest rainfall?",
+      "image": null,
+      "options": {
+        "A": "January",
+        "B": "October",
+        "C": "July",
+        "D": "September"
+      },
+      "answer": "B",
+      "explanation": "October has the highest rainfall, 230 mm, just above September (228 mm).",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            16,
+            20,
+            22,
+            23,
+            25,
+            28,
+            28,
+            30,
+            27,
+            26,
+            23,
+            21
+          ],
+          [
+            "Rainfall (mm)",
+            62,
+            50,
+            56,
+            89,
+            180,
+            189,
+            140,
+            163,
+            228,
+            230,
+            83,
+            41
+          ]
+        ]
+      }
+    },
+    {
+      "id": "geo-2021-obj-12",
+      "number": 12,
+      "question": "Use the climatic data of Station X below to answer the question.\nStation X\nWhat is the annual rainfall for Station X?",
+      "image": null,
+      "options": {
+        "A": "1511 mm",
+        "B": "1504 mm",
+        "C": "1254 mm",
+        "D": "1160 mm"
+      },
+      "answer": "A",
+      "explanation": "Annual rainfall = 62 + 50 + 56 + 89 + 180 + 189 + 140 + 163 + 228 + 230 + 83 + 41 = 1511 mm.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            16,
+            20,
+            22,
+            23,
+            25,
+            28,
+            28,
+            30,
+            27,
+            26,
+            23,
+            21
+          ],
+          [
+            "Rainfall (mm)",
+            62,
+            50,
+            56,
+            89,
+            180,
+            189,
+            140,
+            163,
+            228,
+            230,
+            83,
+            41
+          ]
+        ]
+      }
+    },
+    {
+      "id": "geo-2021-obj-13",
+      "number": 13,
+      "question": "Use the climatic data of Station X below to answer the question.\nStation X\nCalculate the range of temperature for the station.",
+      "image": null,
+      "options": {
+        "A": "2°C",
+        "B": "5°C",
+        "C": "12°C",
+        "D": "14°C"
+      },
+      "answer": "D",
+      "explanation": "Range = highest − lowest temperature = 30 °C (Aug) − 16 °C (Jan) = 14 °C.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            16,
+            20,
+            22,
+            23,
+            25,
+            28,
+            28,
+            30,
+            27,
+            26,
+            23,
+            21
+          ],
+          [
+            "Rainfall (mm)",
+            62,
+            50,
+            56,
+            89,
+            180,
+            189,
+            140,
+            163,
+            228,
+            230,
+            83,
+            41
+          ]
+        ]
+      }
+    },
+    {
+      "id": "geo-2021-obj-14",
+      "number": 14,
+      "question": "Use the climatic data of Station X below to answer the question.\nStation X\nWhich of the following statements is true about rainfall in Station X?",
+      "image": null,
+      "options": {
+        "A": "The rainfall duration is six months",
+        "B": "The station has a double maxima rainfall",
+        "C": "Rain mainly falls in winter",
+        "D": "The rainfall in the station is uniformly distributed over the months"
+      },
+      "answer": "B",
+      "explanation": "Rainfall rises to a peak in June (189 mm), dips in July (140 mm) and rises to a second peak in September–October. The station has a double maxima rainfall.",
+      "topic": "Interpretation Of Climatic Charts And Data",
+      "table": {
+        "columns": [
+          "Month",
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "rows": [
+          [
+            "Temperature (°C)",
+            16,
+            20,
+            22,
+            23,
+            25,
+            28,
+            28,
+            30,
+            27,
+            26,
+            23,
+            21
+          ],
+          [
+            "Rainfall (mm)",
+            62,
+            50,
+            56,
+            89,
+            180,
+            189,
+            140,
+            163,
+            228,
+            230,
+            83,
+            41
+          ]
+        ]
+      }
+    },
+    {
+      "id": "geo-2021-obj-15",
+      "number": 15,
+      "question": "The rock which has the capacity to retain underground water is",
+      "image": null,
+      "options": {
+        "A": "impermeable.",
+        "B": "crystalline.",
+        "C": "compact.",
+        "D": "permeable."
+      },
+      "answer": "D",
+      "explanation": "Permeable rocks have pores and joints that allow water to enter and be stored, so they can hold underground water.",
+      "topic": "Types, Characteristics And Formation Of Rocks"
+    },
+    {
+      "id": "geo-2021-obj-16",
+      "number": 16,
+      "question": "The temperature reading at the peak of a volcano is 6 °C. What will be the temperature at the foot of the volcano if the peak is 3000 metres above the surrounding lowland?",
+      "image": null,
+      "options": {
+        "A": "5.5 °C",
+        "B": "13.5 °C",
+        "C": "25.5 °C",
+        "D": "35.5 °C"
+      },
+      "answer": "C",
+      "explanation": "Temperature falls by about 6.5 °C per 1000 m. Over 3000 m the difference is 3 × 6.5 = 19.5 °C, so the foot is 6 + 19.5 = 25.5 °C.",
+      "topic": "Factors Affecting Climatic Elements"
+    },
+    {
+      "id": "geo-2021-obj-17",
+      "number": 17,
+      "question": "The sun is overhead at the Tropic of Capricorn on",
+      "image": null,
+      "options": {
+        "A": "March 21.",
+        "B": "December 22.",
+        "C": "September 23.",
+        "D": "June 21."
+      },
+      "answer": "B",
+      "explanation": "The sun is overhead at the Tropic of Capricorn (23½° S) at the December solstice, 22 December.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2021-obj-18",
+      "number": 18,
+      "question": "Which of the following is a depositional feature of an arid region?",
+      "image": null,
+      "options": {
+        "A": "Barchan",
+        "B": "Zeugen",
+        "C": "Rock Pedestal",
+        "D": "Yardang"
+      },
+      "answer": "A",
+      "explanation": "A barchan is a crescent-shaped sand dune formed by wind deposition. Zeugen, rock pedestals and yardangs are features of wind erosion.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2021-obj-19",
+      "number": 19,
+      "question": "Which drainage pattern is best established in the areas of alternate hard and soft rocks?",
+      "image": null,
+      "options": {
+        "A": "Trellis",
+        "B": "Centripetal",
+        "C": "Radial",
+        "D": "Annular"
+      },
+      "answer": "A",
+      "explanation": "Trellis drainage develops where bands of hard and soft rock alternate: tributaries erode the soft bands and join the main stream at right angles.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)"
+    },
+    {
+      "id": "geo-2021-obj-20",
+      "number": 20,
+      "question": "The time at the Greenwich Meridian is 10:00 a.m. What would the time at 30° E be?",
+      "image": null,
+      "options": {
+        "A": "8.00 a.m.",
+        "B": "8.00 p.m.",
+        "C": "12.00 a.m.",
+        "D": "12.00 noon"
+      },
+      "answer": "D",
+      "explanation": "Time is 4 minutes per degree, so 30° E is 30 × 4 = 120 minutes = 2 hours ahead of Greenwich: 10:00 a.m. + 2 hours = 12.00 noon.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2021-obj-21",
+      "number": 21,
+      "question": "Which of the following pairs of landforms are of desert origin?",
+      "image": null,
+      "options": {
+        "A": "Yardangs and batholiths",
+        "B": "Sandbars and tombolos",
+        "C": "Zeugens and inselbergs",
+        "D": "Barchans and tombolos"
+      },
+      "answer": "C",
+      "explanation": "Zeugens and inselbergs are both found in deserts. Batholiths are volcanic, while sandbars and tombolos are coastal features.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2021-obj-22",
+      "number": 22,
+      "question": "On March 21 each year, all towns in the Southern hemisphere experience",
+      "image": null,
+      "options": {
+        "A": "complete daylight for 14 hours.",
+        "B": "partial darkness.",
+        "C": "equal lengths of day and night.",
+        "D": "longer period of twilight."
+      },
+      "answer": "C",
+      "explanation": "On 21 March (equinox) the sun is overhead at the equator, so every place on earth has equal lengths of day and night.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2021-obj-23",
+      "number": 23,
+      "question": "Which of the following wave actions is a process of erosion?",
+      "image": null,
+      "options": {
+        "A": "Traction",
+        "B": "Hydraulic",
+        "C": "Saltation",
+        "D": "Suspension"
+      },
+      "answer": "B",
+      "explanation": "Hydraulic action is the force of waves compressing air and water into cracks, which breaks up rock. Traction, saltation and suspension are ways of transporting load.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2021-obj-24",
+      "number": 24,
+      "question": "A feature produced by water in desert areas is",
+      "image": null,
+      "options": {
+        "A": "barchans.",
+        "B": "zeugens.",
+        "C": "yardangs.",
+        "D": "wadis."
+      },
+      "answer": "D",
+      "explanation": "A wadi is a dry, steep-sided valley cut by occasional flash floods in a desert. Barchans, zeugens and yardangs are produced by wind.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2021-obj-25",
+      "number": 25,
+      "question": "The longitude which almost bisects Africa into two equal halves, east and west, is longitude",
+      "image": null,
+      "options": {
+        "A": "20° E.",
+        "B": "20° W.",
+        "C": "40° E.",
+        "D": "40° W."
+      },
+      "answer": "A",
+      "explanation": "Africa stretches from about 17° W to 51° E, so longitude 20° E roughly divides it into equal eastern and western halves.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2021-obj-26",
+      "number": 26,
+      "question": "Which of the following elements of weather is matched with the wrong measuring instrument?",
+      "image": null,
+      "options": {
+        "A": "Humidity and barometer",
+        "B": "Rainfall and rain gauge",
+        "C": "Sunshine and sundial",
+        "D": "Wind speed and anemometer"
+      },
+      "answer": "A",
+      "explanation": "Humidity is measured with a hygrometer (wet and dry bulb thermometer); a barometer measures air pressure.",
+      "topic": "Simple Weather Study And Weather Instruments"
+    },
+    {
+      "id": "geo-2021-obj-27",
+      "number": 27,
+      "question": "Marble is a metamorphosed",
+      "image": null,
+      "options": {
+        "A": "basalt.",
+        "B": "granite.",
+        "C": "gabbro.",
+        "D": "limestone."
+      },
+      "answer": "D",
+      "explanation": "Marble forms when limestone is changed by heat and pressure (metamorphism).",
+      "topic": "Types, Characteristics And Formation Of Rocks"
+    },
+    {
+      "id": "geo-2021-obj-28",
+      "number": 28,
+      "question": "Which of the following pairs of minerals form the bulk of the inner core of the earth?",
+      "image": null,
+      "options": {
+        "A": "Aluminium and Iron",
+        "B": "Iron and Nickel",
+        "C": "Tin and Columbite",
+        "D": "Silicon and Copper"
+      },
+      "answer": "B",
+      "explanation": "The inner core is made mainly of iron (Fe) and nickel (Ni), hence the name NIFE.",
+      "topic": "Structure Of The Earth (Internal And External)"
+    },
+    {
+      "id": "geo-2021-obj-29",
+      "number": 29,
+      "question": "Which of the following pairs of rock examples are sedimentary rocks?",
+      "image": null,
+      "options": {
+        "A": "Graphite and sandstone",
+        "B": "Gabbro and schist",
+        "C": "Limestone and chalk",
+        "D": "Gneiss and granite"
+      },
+      "answer": "C",
+      "explanation": "Limestone and chalk are both sedimentary rocks formed from calcium carbonate deposits.",
+      "topic": "Types, Characteristics And Formation Of Rocks"
+    },
+    {
+      "id": "geo-2021-obj-30",
+      "number": 30,
+      "question": "In the Northern hemisphere, summer solstice is experienced on",
+      "image": null,
+      "options": {
+        "A": "September 22/23.",
+        "B": "June 21.",
+        "C": "December 22.",
+        "D": "March 21."
+      },
+      "answer": "B",
+      "explanation": "The summer solstice in the Northern hemisphere is on 21 June, when the sun is overhead at the Tropic of Cancer.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2021-obj-31",
+      "number": 31,
+      "question": "What is the time in Accra at longitude 0° when the local time at longitude 45° W is 12 noon?",
+      "image": null,
+      "options": {
+        "A": "3 p.m.",
+        "B": "5 p.m.",
+        "C": "7 p.m.",
+        "D": "9 p.m."
+      },
+      "answer": "A",
+      "explanation": "45° × 4 minutes = 180 minutes = 3 hours. Accra (0°) is east of 45° W, so it is 3 hours ahead: 12 noon + 3 hours = 3 p.m.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2021-obj-32",
+      "number": 32,
+      "question": "Which of the following are the possible causes of soil erosion?\nI. Bush burning\nII. Overgrazing\nIII. Reafforestation\nIV. Excavation",
+      "image": null,
+      "options": {
+        "A": "I and II only",
+        "B": "I, II and IV only",
+        "C": "I, II and III only",
+        "D": "II, III and IV only"
+      },
+      "answer": "B",
+      "explanation": "Bush burning, overgrazing and excavation expose the soil to erosion. Reafforestation protects the soil.",
+      "topic": "Soil Erosion And Conservation"
+    },
+    {
+      "id": "geo-2021-obj-33",
+      "number": 33,
+      "question": "In Koppen's classification of climates, Af refers to",
+      "image": null,
+      "options": {
+        "A": "monsoon.",
+        "B": "equatorial.",
+        "C": "mediterranean.",
+        "D": "desert."
+      },
+      "answer": "B",
+      "explanation": "In Koppen's system, A is tropical rainy climate and f means rain in all months, so Af is the equatorial (tropical rainforest) climate.",
+      "topic": "Climate Classification (Greek And Koppen)"
+    },
+    {
+      "id": "geo-2021-obj-34",
+      "number": 34,
+      "question": "Which mountain type is described as the lighthouse of Mediterranean?",
+      "image": null,
+      "options": {
+        "A": "Block",
+        "B": "Fold",
+        "C": "Residual",
+        "D": "Volcanic"
+      },
+      "answer": "D",
+      "explanation": "Stromboli, an active volcano in the Mediterranean, glows at night and guides sailors, so it is called the lighthouse of the Mediterranean.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)"
+    },
+    {
+      "id": "geo-2021-obj-35",
+      "number": 35,
+      "question": "Which of the following are achievements of the ECOWAS?\nI. Common market\nII. Free movement of people\nIII. Military cooperation\nIV. Trade restriction",
+      "image": null,
+      "options": {
+        "A": "I, II and III only",
+        "B": "I, II and IV only",
+        "C": "II, III and IV only",
+        "D": "I, III and IV only"
+      },
+      "answer": "A",
+      "explanation": "ECOWAS has worked towards a common market, free movement of people and military cooperation through ECOMOG. Trade restriction is the opposite of its aims.",
+      "topic": "Ecowas: Meaning, Members, Purposes And Benefits"
+    },
+    {
+      "id": "geo-2021-obj-36",
+      "number": 36,
+      "question": "The farming technique which can be adopted as a method of soil conservation is",
+      "image": null,
+      "options": {
+        "A": "bush fallowing.",
+        "B": "monoculture.",
+        "C": "shifting cultivation.",
+        "D": "cover-cropping."
+      },
+      "answer": "D",
+      "explanation": "Cover-cropping keeps the soil covered and protects it from rain splash and runoff, so it conserves soil.",
+      "topic": "Soil Erosion And Conservation"
+    },
+    {
+      "id": "geo-2021-obj-37",
+      "number": 37,
+      "question": "Which of the following factors does not influence population distribution?",
+      "image": null,
+      "options": {
+        "A": "Climate",
+        "B": "Relief",
+        "C": "Soil",
+        "D": "Sex ratio"
+      },
+      "answer": "D",
+      "explanation": "Climate, relief and soil influence where people live. Sex ratio describes the population structure, not its distribution.",
+      "topic": "World Population: Growth, Distribution And Movement"
+    },
+    {
+      "id": "geo-2021-obj-38",
+      "number": 38,
+      "question": "Low population densities of the Middle belt of West African countries can best be explained by",
+      "image": null,
+      "options": {
+        "A": "trans-saharan slave trade.",
+        "B": "rich fertile soil.",
+        "C": "concentration of industries.",
+        "D": "presence of mineral resources."
+      },
+      "answer": "A",
+      "explanation": "The middle belt was heavily raided during the slave trade, which depopulated the area, so densities remain low.",
+      "topic": "World Population: Growth, Distribution And Movement"
+    },
+    {
+      "id": "geo-2021-obj-39",
+      "number": 39,
+      "question": "Which of the following towns has the best natural harbour in West Africa?",
+      "image": null,
+      "options": {
+        "A": "Port Harcourt",
+        "B": "Takoradi",
+        "C": "Freetown",
+        "D": "Monrovia"
+      },
+      "answer": "C",
+      "explanation": "Freetown has a deep, sheltered natural harbour formed by a drowned river estuary, the best in West Africa.",
+      "topic": "Modes Of Transportation (Road, Rail, Water, Air, Pipeline)"
+    },
+    {
+      "id": "geo-2021-obj-40",
+      "number": 40,
+      "question": "An effect of rural-urban migration on the source region is",
+      "image": null,
+      "options": {
+        "A": "rural depopulation.",
+        "B": "urban depopulation.",
+        "C": "rural employment.",
+        "D": "rural unemployment."
+      },
+      "answer": "A",
+      "explanation": "Rural-urban migration takes many young people away from the villages, causing rural depopulation in the source region.",
+      "topic": "Urban-Rural Interaction And Migration"
+    },
+    {
+      "id": "geo-2021-obj-41",
+      "number": 41,
+      "question": "Which of the following best describes the characteristics of a rural settlement?",
+      "image": null,
+      "options": {
+        "A": "Primary activities",
+        "B": "Secondary activities",
+        "C": "Tertiary activities",
+        "D": "Large area coverage"
+      },
+      "answer": "A",
+      "explanation": "Rural settlements are small and dominated by primary activities such as farming, fishing and lumbering.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)"
+    },
+    {
+      "id": "geo-2021-obj-42",
+      "number": 42,
+      "question": "The most significant factor which accounts for the rapid growth in the population of the capital cities of West Africa is",
+      "image": null,
+      "options": {
+        "A": "political rallies.",
+        "B": "sporting events.",
+        "C": "rural-urban migration.",
+        "D": "religious tourism."
+      },
+      "answer": "C",
+      "explanation": "Capital cities grow rapidly mainly because large numbers of people move in from rural areas in search of jobs and amenities.",
+      "topic": "Urban-Rural Interaction And Migration"
+    },
+    {
+      "id": "geo-2021-obj-43",
+      "number": 43,
+      "question": "An example of a fossil fuel is",
+      "image": null,
+      "options": {
+        "A": "granite.",
+        "B": "coal.",
+        "C": "clay.",
+        "D": "sandstone."
+      },
+      "answer": "B",
+      "explanation": "Coal is formed from the remains of plants buried millions of years ago, so it is a fossil fuel.",
+      "topic": "Power Resources (Petroleum, Gas, Coal, Hep, Solar)"
+    },
+    {
+      "id": "geo-2021-obj-44",
+      "number": 44,
+      "question": "Which of the following are characteristics of most large cities? They\nI. have large plantations.\nII. are administrative centres.\nIII. are religious centres.\nIV. are commercial centres.",
+      "image": null,
+      "options": {
+        "A": "I and III only.",
+        "B": "I and IV only.",
+        "C": "II and III only.",
+        "D": "II and IV only."
+      },
+      "answer": "D",
+      "explanation": "Most large cities serve as administrative and commercial centres. Plantations are found in rural areas.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)"
+    },
+    {
+      "id": "geo-2021-obj-45",
+      "number": 45,
+      "question": "The Industrial Belt of Japan produces",
+      "image": null,
+      "options": {
+        "A": "ships, electronics and motor vehicles.",
+        "B": "warships, ammunitions and building materials.",
+        "C": "fertilizers, pesticides and combined harvesters.",
+        "D": "leather goods, plastics and pharmaceutical products."
+      },
+      "answer": "A",
+      "explanation": "Japan's industrial belt is noted for shipbuilding, electronics and motor vehicles.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)"
+    },
+    {
+      "id": "geo-2021-obj-46",
+      "number": 46,
+      "question": "Cities of high population densities develop on plains because they\nI. act as climatic barriers.\nII. have fertile soils.\nIII. lack heavy rainfall.\nIV. have terrain with ease of communication.",
+      "image": null,
+      "options": {
+        "A": "I and II only",
+        "B": "I and III only",
+        "C": "I and IV only",
+        "D": "II and IV only"
+      },
+      "answer": "D",
+      "explanation": "Plains have fertile soils for farming and level terrain that makes communication easy, so dense settlements develop there.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)"
+    },
+    {
+      "id": "geo-2021-obj-47",
+      "number": 47,
+      "question": "A notable problem of air transportation in tropical Africa is",
+      "image": null,
+      "options": {
+        "A": "slow speed.",
+        "B": "low freight charges.",
+        "C": "adequate space.",
+        "D": "low patronage."
+      },
+      "answer": "D",
+      "explanation": "Air transport is expensive, so few people in tropical Africa can afford it, giving low patronage.",
+      "topic": "Modes Of Transportation (Road, Rail, Water, Air, Pipeline)"
+    },
+    {
+      "id": "geo-2021-obj-48",
+      "number": 48,
+      "question": "Which of the following is most affected by drought and flood?",
+      "image": null,
+      "options": {
+        "A": "Ocean transport",
+        "B": "Road transport",
+        "C": "Air transport",
+        "D": "River transport"
+      },
+      "answer": "D",
+      "explanation": "River transport depends on water level: drought makes rivers too shallow, while floods make them dangerous to navigate.",
+      "topic": "Modes Of Transportation (Road, Rail, Water, Air, Pipeline)"
+    },
+    {
+      "id": "geo-2021-obj-49",
+      "number": 49,
+      "question": "The reason for siting industries in urban areas include\nI. employment.\nII. revenue generation.\nIII. religious tolerance.\nIV. unemployment provision.",
+      "image": null,
+      "options": {
+        "A": "I and II only.",
+        "B": "II and IV only.",
+        "C": "III and IV only.",
+        "D": "I and IV only."
+      },
+      "answer": "A",
+      "explanation": "Siting industries in urban areas provides employment and generates revenue. Religious tolerance and unemployment are not reasons.",
+      "topic": "Factors Of Industrial Location"
+    },
+    {
+      "id": "geo-2021-obj-50",
+      "number": 50,
+      "question": "Which of the following factors explain the need for international trade?\nI. Variation in technology\nII. Uniformity in taste for goods\nIII. Language barrier\nIV. Differences in natural resources",
+      "image": null,
+      "options": {
+        "A": "I and II only",
+        "B": "II and III only",
+        "C": "II and IV only",
+        "D": "I and IV only"
+      },
+      "answer": "D",
+      "explanation": "Countries trade because they differ in natural resources and technology, so each exchanges what it has for what it lacks.",
+      "topic": "National And International Trade"
+    }
+  ]
+}

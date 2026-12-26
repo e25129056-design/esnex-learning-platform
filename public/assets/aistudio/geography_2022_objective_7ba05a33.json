@@ -1,0 +1,766 @@
+{
+  "subject": "Geography",
+  "exam": "WAEC May/June",
+  "year": 2022,
+  "section": "objective",
+  "total": 50,
+  "questions": [
+    {
+      "id": "geo-2022-obj-01",
+      "number": 1,
+      "question": "The scale of the map below in statement form is",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "1 centimetre on the map represents 5 kilometres on the ground.",
+        "B": "1 centimetre on the map represents 2 kilometres on the ground.",
+        "C": "1 centimetre on the map represents 1 kilometre on the ground.",
+        "D": "1 centimetre on the map represents ½ kilometre on the ground."
+      },
+      "answer": "D",
+      "explanation": "The scale 1 : 50 000 means 1 cm on the map represents 50 000 cm = 0.5 km, so 1 cm represents ½ km.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "needs_image": true
+    },
+    {
+      "id": "geo-2022-obj-02",
+      "number": 2,
+      "question": "On the map below, what is the value of the highest contour line?",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "800 metres",
+        "B": "900 metres",
+        "C": "1000 metres",
+        "D": "1100 metres"
+      },
+      "answer": "D",
+      "explanation": "The innermost contour of the hill in the north-centre is labelled 1100 m, the highest contour on the map.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)"
+    },
+    {
+      "id": "geo-2022-obj-03",
+      "number": 3,
+      "question": "On the map below, what is the direction of Datsu from Balu?",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "Northeast",
+        "B": "Northwest",
+        "C": "Southeast",
+        "D": "Southwest"
+      },
+      "answer": "A",
+      "explanation": "Datsu is in the northeast of the map and Balu in the southwest, so Datsu is northeast of Balu.",
+      "topic": "Map Reading And Interpretation (Scale, Distance, Direction And Bearing)",
+      "needs_image": true
+    },
+    {
+      "id": "geo-2022-obj-04",
+      "number": 4,
+      "question": "On the map below, which of the following settlements is located at the junction of the two roads?",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "Bukola",
+        "B": "Balu",
+        "C": "NONSO",
+        "D": "Adaku"
+      },
+      "answer": "C",
+      "explanation": "The two roads cross at NONSO, so it is located at the road junction.",
+      "topic": "Cultural Features (Settlements, Communication Routes)"
+    },
+    {
+      "id": "geo-2022-obj-05",
+      "number": 5,
+      "question": "On the map below, which of the following social amenities is not found in NONSO?",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "Court",
+        "B": "Market",
+        "C": "School",
+        "D": "Hospital"
+      },
+      "answer": "D",
+      "explanation": "NONSO has a court (Ct.), market (Mkt.) and school (Sch.), but no hospital is shown.",
+      "topic": "Cultural Features (Settlements, Communication Routes)"
+    },
+    {
+      "id": "geo-2022-obj-06",
+      "number": 6,
+      "question": "On the map below, the dominant vegetation in the northwestern part is",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "forest.",
+        "B": "savanna.",
+        "C": "swamp.",
+        "D": "mangrove."
+      },
+      "answer": "B",
+      "explanation": "The northwestern part of the map is covered with savanna symbols.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)"
+    },
+    {
+      "id": "geo-2022-obj-07",
+      "number": 7,
+      "question": "On the map below, the feature located where the road crosses the river near Bukola is a",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "dam.",
+        "B": "bridge.",
+        "C": "waterfall.",
+        "D": "ford."
+      },
+      "answer": "B",
+      "explanation": "The bridge symbol is shown where the road crosses the river near Bukola.",
+      "topic": "Cultural Features (Settlements, Communication Routes)"
+    },
+    {
+      "id": "geo-2022-obj-08",
+      "number": 8,
+      "question": "On the map below, the most likely occupation of the people of Balu is",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "fishing.",
+        "B": "farming.",
+        "C": "mining.",
+        "D": "lumbering."
+      },
+      "answer": "B",
+      "explanation": "Balu is surrounded by scattered cultivation, so its people are most likely farmers.",
+      "topic": "Patterns Of Communication, Settlement And Land Use",
+      "needs_image": true
+    },
+    {
+      "id": "geo-2022-obj-09",
+      "number": 9,
+      "question": "What is the contour interval of the map below?",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "50 metres",
+        "B": "100 metres",
+        "C": "200 metres",
+        "D": "300 metres"
+      },
+      "answer": "B",
+      "explanation": "Consecutive contours are labelled 300, 400 and 500 m, and so on, so the contour interval is 100 m.",
+      "topic": "Identification Of Physical Features (Spurs, Valleys, Ridges)"
+    },
+    {
+      "id": "geo-2022-obj-10",
+      "number": 10,
+      "question": "On the map below, which of the following settlements is nucleated?",
+      "image": "images/geography_2022_map.png",
+      "options": {
+        "A": "Bukola",
+        "B": "Datsu",
+        "C": "Adaku",
+        "D": "NONSO"
+      },
+      "answer": "D",
+      "explanation": "NONSO is a compact built-up settlement with its buildings clustered together around the road junction, so it is nucleated.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)",
+      "needs_image": true
+    },
+    {
+      "id": "geo-2022-obj-11",
+      "number": 11,
+      "question": "The dot map below shows the export of rice by four regions in Country XX in the year 2009. One dot represents 20,000 tonnes of exported rice. Use it to answer the question that follows.\nWhich region exported the highest tonnes of rice?",
+      "image": null,
+      "options": {
+        "A": "R",
+        "B": "U",
+        "C": "S",
+        "D": "T"
+      },
+      "answer": "A",
+      "explanation": "Region R has 10 dots, more than S (4), T (7) or U (3), so R exported the most rice.",
+      "topic": "Statistical Maps And Diagrams (Bar Graphs, Dot Maps, Isopleth Maps)",
+      "needs_image": true
+    },
+    {
+      "id": "geo-2022-obj-12",
+      "number": 12,
+      "question": "The dot map below shows the export of rice by four regions in Country XX in the year 2009. One dot represents 20,000 tonnes of exported rice. Use it to answer the question that follows.\nBy how many tonnes was the export of rice from region T higher than that from region U?",
+      "image": null,
+      "options": {
+        "A": "20,000",
+        "B": "40,000",
+        "C": "60,000",
+        "D": "80,000"
+      },
+      "answer": "D",
+      "explanation": "T has 7 dots and U has 3 dots. Difference = 4 dots × 20,000 = 80,000 tonnes.",
+      "topic": "Statistical Maps And Diagrams (Bar Graphs, Dot Maps, Isopleth Maps)",
+      "needs_image": true
+    },
+    {
+      "id": "geo-2022-obj-13",
+      "number": 13,
+      "question": "The dot map below shows the export of rice by four regions in Country XX in the year 2009. One dot represents 20,000 tonnes of exported rice. Use it to answer the question that follows.\nThe total export of rice for regions R and T is",
+      "image": null,
+      "options": {
+        "A": "180,000 tonnes.",
+        "B": "210,000 tonnes.",
+        "C": "260,000 tonnes.",
+        "D": "340,000 tonnes."
+      },
+      "answer": "D",
+      "explanation": "R has 10 dots and T has 7 dots: 17 × 20,000 = 340,000 tonnes.",
+      "topic": "Statistical Maps And Diagrams (Bar Graphs, Dot Maps, Isopleth Maps)",
+      "needs_image": true
+    },
+    {
+      "id": "geo-2022-obj-14",
+      "number": 14,
+      "question": "The sharp pillars hanging from the roof of a cavern in limestone regions are called",
+      "image": null,
+      "options": {
+        "A": "dolines.",
+        "B": "stalagmites.",
+        "C": "uvalas.",
+        "D": "stalactites."
+      },
+      "answer": "D",
+      "explanation": "Stalactites are pillars of calcium carbonate hanging from the roof of a limestone cave; stalagmites grow up from the floor.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2022-obj-15",
+      "number": 15,
+      "question": "Two towns, P and Q, are on the International Date Line and in the same hemisphere. If the distance between the two towns is 444 km and town P is located on latitude 3° N, on what latitude is town Q located?",
+      "image": null,
+      "options": {
+        "A": "10° N",
+        "B": "7° N",
+        "C": "4° N",
+        "D": "1° N"
+      },
+      "answer": "B",
+      "explanation": "1° of latitude ≈ 111 km, so 444 km = 4°. Moving 4° from 3° N within the same hemisphere gives 7° N.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2022-obj-16",
+      "number": 16,
+      "question": "In Koppen's classification of climates, Cs refers to",
+      "image": null,
+      "options": {
+        "A": "Steppe.",
+        "B": "Mediterranean.",
+        "C": "Tropical Monsoon.",
+        "D": "Tropical Continental."
+      },
+      "answer": "B",
+      "explanation": "In Koppen's system, C is warm temperate climate and s means dry summer, so Cs is the Mediterranean climate.",
+      "topic": "Climate Classification (Greek And Koppen)"
+    },
+    {
+      "id": "geo-2022-obj-17",
+      "number": 17,
+      "question": "Lines drawn on maps joining places with equal amount of cloud cover are called",
+      "image": null,
+      "options": {
+        "A": "isohyets.",
+        "B": "isobars.",
+        "C": "isonephs.",
+        "D": "contours."
+      },
+      "answer": "C",
+      "explanation": "Isonephs join places with equal cloud cover. Isohyets join equal rainfall and isobars equal pressure.",
+      "topic": "Simple Weather Study And Weather Instruments"
+    },
+    {
+      "id": "geo-2022-obj-18",
+      "number": 18,
+      "question": "Which of the following statements is accurate?",
+      "image": null,
+      "options": {
+        "A": "There is a distance of 111 km for every 1° of latitudinal difference",
+        "B": "A time difference of 4 minutes exists for every 15° of longitude",
+        "C": "Any two opposite lines of latitudes make a Great Circle",
+        "D": "The sun is overhead at noon at Tropic of Cancer on December 22"
+      },
+      "answer": "A",
+      "explanation": "One degree of latitude is about 111 km. The time difference is 4 minutes per 1°, not per 15°, and the sun is overhead at the Tropic of Capricorn on 22 December.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2022-obj-19",
+      "number": 19,
+      "question": "Which of the following coastal features is not due to erosion?",
+      "image": null,
+      "options": {
+        "A": "Bay",
+        "B": "Cliff",
+        "C": "Beach",
+        "D": "Arch"
+      },
+      "answer": "C",
+      "explanation": "A beach is formed by wave deposition. Bays, cliffs and arches are formed by wave erosion.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2022-obj-20",
+      "number": 20,
+      "question": "In its old stage, a river would\nI. be interrupted by waterfalls and rapids.\nII. flow sluggishly and develop pronounced meanders.\nIII. flow fast and have truncated spurs.\nIV. develop levees and have a flood plain.",
+      "image": null,
+      "options": {
+        "A": "II and IV only",
+        "B": "II and III only",
+        "C": "I and II only",
+        "D": "III and IV only"
+      },
+      "answer": "A",
+      "explanation": "In its old stage a river flows sluggishly with large meanders, levees and a wide flood plain. Waterfalls and truncated spurs belong to the youthful stage.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)"
+    },
+    {
+      "id": "geo-2022-obj-21",
+      "number": 21,
+      "question": "The movement of the earth that causes variation in the lengths of the day and night is",
+      "image": null,
+      "options": {
+        "A": "traction.",
+        "B": "revolution.",
+        "C": "rotation.",
+        "D": "coriolis."
+      },
+      "answer": "B",
+      "explanation": "The revolution of the earth round the sun, with its tilted axis, causes the seasons and variation in the lengths of day and night.",
+      "topic": "The Earth As A Planet (Latitude, Longitude, Rotation And Revolution)"
+    },
+    {
+      "id": "geo-2022-obj-22",
+      "number": 22,
+      "question": "It is crescentic in shape and it is formed from wind deposition in arid region. The statement above describes",
+      "image": null,
+      "options": {
+        "A": "loess.",
+        "B": "barchan dune.",
+        "C": "alluvial soil.",
+        "D": "silty soil."
+      },
+      "answer": "B",
+      "explanation": "A barchan is a crescent-shaped sand dune formed by wind deposition in deserts.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2022-obj-23",
+      "number": 23,
+      "question": "The type of cloud from which thunder storms and heavy rain are experienced in the Tropics is",
+      "image": null,
+      "options": {
+        "A": "altostratus.",
+        "B": "cirrus.",
+        "C": "cumulus.",
+        "D": "cumulo-nimbus."
+      },
+      "answer": "D",
+      "explanation": "Cumulonimbus clouds are tall, dense clouds that bring thunderstorms and heavy rain in the tropics.",
+      "topic": "Climate Elements (Rainfall, Temperature, Humidity, Wind, Air Pressure)"
+    },
+    {
+      "id": "geo-2022-obj-24",
+      "number": 24,
+      "question": "Which type of mountain is also called the mountain of denudation?",
+      "image": null,
+      "options": {
+        "A": "Block mountain",
+        "B": "Volcanic mountain",
+        "C": "Residual mountain",
+        "D": "Fold mountain"
+      },
+      "answer": "C",
+      "explanation": "Residual mountains are the remains of former highlands worn down by denudation, so they are called mountains of denudation.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2022-obj-25",
+      "number": 25,
+      "question": "Which of the following is a process of wind erosion?",
+      "image": null,
+      "options": {
+        "A": "Deflation",
+        "B": "Saltation",
+        "C": "Solution",
+        "D": "Traction"
+      },
+      "answer": "A",
+      "explanation": "Deflation is the removal of loose sand and dust by wind, a process of wind erosion. Saltation and traction are means of transport.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2022-obj-26",
+      "number": 26,
+      "question": "The weathering process which is commonly found in limestone regions is",
+      "image": null,
+      "options": {
+        "A": "hydrolysis.",
+        "B": "exfoliation.",
+        "C": "oxidation.",
+        "D": "solution."
+      },
+      "answer": "D",
+      "explanation": "Rainwater containing carbon dioxide dissolves limestone, so solution (carbonation) is the main weathering process in limestone regions.",
+      "topic": "Denudational Processes (Weathering, Mass Movement, Running Water)"
+    },
+    {
+      "id": "geo-2022-obj-27",
+      "number": 27,
+      "question": "Which of the following statements is not accurate about sea and land breeze?",
+      "image": null,
+      "options": {
+        "A": "Air blows from the sea to the land during the day",
+        "B": "Air blows from the land to the sea during the night",
+        "C": "Land warms up more slowly than the sea during the day",
+        "D": "Sea warms up more slowly than the land during the day"
+      },
+      "answer": "C",
+      "explanation": "During the day land heats up faster than the sea, not more slowly. That causes the sea breeze, so statement C is inaccurate.",
+      "topic": "Climate Elements (Rainfall, Temperature, Humidity, Wind, Air Pressure)"
+    },
+    {
+      "id": "geo-2022-obj-28",
+      "number": 28,
+      "question": "The term pyroclastic best describes",
+      "image": null,
+      "options": {
+        "A": "sediments accumulated in deep sea.",
+        "B": "a wind-blown sand from desert regions.",
+        "C": "eroded materials deposited at the mouth of a river.",
+        "D": "fragmented materials ejected by volcanoes."
+      },
+      "answer": "D",
+      "explanation": "Pyroclastic materials are fragments of rock, ash and cinders thrown out by volcanic eruptions.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)"
+    },
+    {
+      "id": "geo-2022-obj-29",
+      "number": 29,
+      "question": "It is composed of layers of ash and cinders alternating with lava. It has a broad base and steep concave slopes.\nThe above features are associated with a",
+      "image": null,
+      "options": {
+        "A": "batholith.",
+        "B": "laccolith.",
+        "C": "shield volcano.",
+        "D": "composite cone."
+      },
+      "answer": "D",
+      "explanation": "A composite cone is built of alternating layers of ash, cinders and lava, giving a broad base with steep concave slopes.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)"
+    },
+    {
+      "id": "geo-2022-obj-30",
+      "number": 30,
+      "question": "Which of the following pairs are characteristics of igneous rocks? They\nI. are stratified.\nII. are metamorphosed rocks.\nIII. are crystalline.\nIV. originate from molten magma.",
+      "image": null,
+      "options": {
+        "A": "I and II only",
+        "B": "II and III only",
+        "C": "II and IV only",
+        "D": "III and IV only"
+      },
+      "answer": "D",
+      "explanation": "Igneous rocks form from cooling molten magma and are crystalline. Stratification is a feature of sedimentary rocks.",
+      "topic": "Types, Characteristics And Formation Of Rocks"
+    },
+    {
+      "id": "geo-2022-obj-31",
+      "number": 31,
+      "question": "A small difference between the readings of the wet and dry bulb thermometers is an indication of",
+      "image": null,
+      "options": {
+        "A": "low relative humidity.",
+        "B": "condensed air.",
+        "C": "saturated air.",
+        "D": "high relative humidity."
+      },
+      "answer": "D",
+      "explanation": "A small difference between wet and dry bulb readings means little evaporation is taking place, which shows high relative humidity.",
+      "topic": "Simple Weather Study And Weather Instruments"
+    },
+    {
+      "id": "geo-2022-obj-32",
+      "number": 32,
+      "question": "Which of the following climatic features describes the Equatorial climate?",
+      "image": null,
+      "options": {
+        "A": "Double maxima rainfall regime",
+        "B": "Winter rain, summer drought",
+        "C": "Hot and dry throughout the year",
+        "D": "Single maximum rainfall regime"
+      },
+      "answer": "A",
+      "explanation": "The equatorial climate has rain all year with two peaks around the equinoxes, giving a double maxima rainfall regime.",
+      "topic": "Major Types Of Climate (Equatorial, Tropical, Desert, Temperate)"
+    },
+    {
+      "id": "geo-2022-obj-33",
+      "number": 33,
+      "question": "The formation of block mountains are best associated with",
+      "image": null,
+      "options": {
+        "A": "accumulation of materials ejected from within the earth crust.",
+        "B": "solidification of magma within the earth's crust.",
+        "C": "uplifting of crustal block within two parallel faults.",
+        "D": "vertical movement of sediments into geosynclines."
+      },
+      "answer": "C",
+      "explanation": "Block mountains (horsts) form when a block of land is uplifted between two parallel faults.",
+      "topic": "Tectonic Processes (Vulcanicity And Earthquakes)"
+    },
+    {
+      "id": "geo-2022-obj-34",
+      "number": 34,
+      "question": "Which of the following landforms is not associated with an advancing shoreline?",
+      "image": null,
+      "options": {
+        "A": "Spit",
+        "B": "Stack",
+        "C": "Beach",
+        "D": "Tombolo"
+      },
+      "answer": "B",
+      "explanation": "A stack forms by wave erosion of a headland, which happens on a retreating shoreline. Spits, beaches and tombolos are depositional, so they occur on an advancing shoreline.",
+      "topic": "Landforms (Mountains, Plains, Karsts And Coastal Landforms)"
+    },
+    {
+      "id": "geo-2022-obj-35",
+      "number": 35,
+      "question": "The term relative location of settlement refers to",
+      "image": null,
+      "options": {
+        "A": "imaginary point of the settlement.",
+        "B": "the nature of the buildings within the settlement.",
+        "C": "the position of buildings in relation to other buildings.",
+        "D": "the position of settlements in relation to others."
+      },
+      "answer": "D",
+      "explanation": "Relative location (situation) describes the position of a settlement in relation to other settlements and features.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)"
+    },
+    {
+      "id": "geo-2022-obj-36",
+      "number": 36,
+      "question": "A major cause of rapid population growth rate in Tropical Africa is",
+      "image": null,
+      "options": {
+        "A": "improved transport facilities.",
+        "B": "much pressure on land.",
+        "C": "malnutrition and diseases.",
+        "D": "lack of family planning."
+      },
+      "answer": "D",
+      "explanation": "Little use of family planning keeps birth rates high, while death rates are falling, causing rapid population growth.",
+      "topic": "World Population: Growth, Distribution And Movement"
+    },
+    {
+      "id": "geo-2022-obj-37",
+      "number": 37,
+      "question": "The most significant factor that led to the revolution in the Japanese industrial sector is the",
+      "image": null,
+      "options": {
+        "A": "presence of huge copper mines.",
+        "B": "existence of vast oil and gas fields.",
+        "C": "military strength of the countries that aided them.",
+        "D": "inputs of committed and skillful industrial workforce."
+      },
+      "answer": "D",
+      "explanation": "Japan has few natural resources; its industrial growth is due mainly to a skilled, committed and disciplined workforce.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)"
+    },
+    {
+      "id": "geo-2022-obj-38",
+      "number": 38,
+      "question": "Which of the following reasons accounts for the low traffic on rivers in Africa?",
+      "image": null,
+      "options": {
+        "A": "Presence of rapids and waterfalls",
+        "B": "Only used for fishing",
+        "C": "Wide valleys",
+        "D": "Change of colour during rainy seasons"
+      },
+      "answer": "A",
+      "explanation": "Rapids and waterfalls interrupt navigation on most African rivers, so river traffic is low.",
+      "topic": "Modes Of Transportation (Road, Rail, Water, Air, Pipeline)"
+    },
+    {
+      "id": "geo-2022-obj-39",
+      "number": 39,
+      "question": "The trade liberalization policy of ECOWAS is aimed at",
+      "image": null,
+      "options": {
+        "A": "fostering unity and peace among member states.",
+        "B": "taking a common stand on the world issues.",
+        "C": "promoting economic integration.",
+        "D": "ensuring cultural cooperation."
+      },
+      "answer": "C",
+      "explanation": "Trade liberalization removes trade barriers among members to promote economic integration.",
+      "topic": "Ecowas: Meaning, Members, Purposes And Benefits"
+    },
+    {
+      "id": "geo-2022-obj-40",
+      "number": 40,
+      "question": "Which of the following is a factor of population growth?",
+      "image": null,
+      "options": {
+        "A": "Climate",
+        "B": "Relief",
+        "C": "Birth rate",
+        "D": "Soil fertility"
+      },
+      "answer": "C",
+      "explanation": "Population grows through births, so birth rate is a direct factor of population growth. Climate, relief and soil affect distribution.",
+      "topic": "World Population: Growth, Distribution And Movement"
+    },
+    {
+      "id": "geo-2022-obj-41",
+      "number": 41,
+      "question": "The least important factor in the location of settlements is the availability of",
+      "image": null,
+      "options": {
+        "A": "surface water.",
+        "B": "mineral deposits.",
+        "C": "land for building.",
+        "D": "fertile soil."
+      },
+      "answer": "B",
+      "explanation": "Water, building land and fertile soil are basic needs of every settlement. Mineral deposits matter only for some settlements, so they are the least important factor.",
+      "topic": "Settlement: Types, Patterns And Functions (Rural And Urban)"
+    },
+    {
+      "id": "geo-2022-obj-42",
+      "number": 42,
+      "question": "If the total population of a country is 75,000,000 and its total land area is 250,000 km², what is its population density?",
+      "image": null,
+      "options": {
+        "A": "30 persons per km²",
+        "B": "300 persons per km²",
+        "C": "350 persons per km²",
+        "D": "500 persons per km²"
+      },
+      "answer": "B",
+      "explanation": "Population density = 75,000,000 ÷ 250,000 = 300 persons per km².",
+      "topic": "World Population: Growth, Distribution And Movement"
+    },
+    {
+      "id": "geo-2022-obj-43",
+      "number": 43,
+      "question": "A major hindrance to foreign investment in Tropical African countries is",
+      "image": null,
+      "options": {
+        "A": "low demand for manufactured goods.",
+        "B": "inadequate raw materials for industries.",
+        "C": "political instability in the countries.",
+        "D": "inadequate capital for investment."
+      },
+      "answer": "C",
+      "explanation": "Political instability makes investment risky, so it is a major hindrance to foreign investment.",
+      "topic": "Factors Of Industrial Location"
+    },
+    {
+      "id": "geo-2022-obj-44",
+      "number": 44,
+      "question": "One of the major problems of manufacturing industries in Tropical Africa is",
+      "image": null,
+      "options": {
+        "A": "high quality of the industrial labour.",
+        "B": "high cost of labour.",
+        "C": "inadequate raw materials.",
+        "D": "overproduction of manufactured goods."
+      },
+      "answer": "C",
+      "explanation": "Many industries in tropical Africa lack a regular supply of raw materials. Labour is cheap and output is low.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)"
+    },
+    {
+      "id": "geo-2022-obj-45",
+      "number": 45,
+      "question": "The transport system which is most affected by climatic factors is",
+      "image": null,
+      "options": {
+        "A": "water transport.",
+        "B": "rail transport.",
+        "C": "road transport.",
+        "D": "air transport."
+      },
+      "answer": "D",
+      "explanation": "Air transport is most affected by weather: fog, storms, harmattan haze and poor visibility delay or ground flights.",
+      "topic": "Modes Of Transportation (Road, Rail, Water, Air, Pipeline)"
+    },
+    {
+      "id": "geo-2022-obj-46",
+      "number": 46,
+      "question": "The term overpopulation could best be described as a situation where",
+      "image": null,
+      "options": {
+        "A": "there is high population density.",
+        "B": "birth rate is equal to death rate.",
+        "C": "the population exceeds the available resources.",
+        "D": "there is an increasing birth rate and a decreasing infant mortality rate."
+      },
+      "answer": "C",
+      "explanation": "Overpopulation is when a population is too large for the available resources to support at a good standard of living.",
+      "topic": "Population Problems (Overpopulation, Underpopulation, Migration)"
+    },
+    {
+      "id": "geo-2022-obj-47",
+      "number": 47,
+      "question": "The best way of solving transportation problems in a cosmopolitan city is",
+      "image": null,
+      "options": {
+        "A": "use of air transport system.",
+        "B": "construction of feeder roads.",
+        "C": "purchase of many speed boats and ships.",
+        "D": "integrated transport system involving all modes."
+      },
+      "answer": "D",
+      "explanation": "An integrated system that combines road, rail and water modes spreads traffic and best solves transport problems in a large city.",
+      "topic": "Transportation And Economic Development"
+    },
+    {
+      "id": "geo-2022-obj-48",
+      "number": 48,
+      "question": "Transportation helps economic development through all the following except the",
+      "image": null,
+      "options": {
+        "A": "diffusion of ideas and technology.",
+        "B": "promotion of national and international trade.",
+        "C": "movement of people and commodities.",
+        "D": "distribution of population."
+      },
+      "answer": "D",
+      "explanation": "Transport spreads ideas, promotes trade and moves people and goods. Population distribution is not a way it promotes development.",
+      "topic": "Transportation And Economic Development"
+    },
+    {
+      "id": "geo-2022-obj-49",
+      "number": 49,
+      "question": "Which of the following is the leading industrial zone in the West African sub region?",
+      "image": null,
+      "options": {
+        "A": "Western industrial zone of Nigeria",
+        "B": "Accra-Tema industrial zone of Ghana",
+        "C": "Freetown industrial zone of Sierra Leone",
+        "D": "Banjul industrial zone of The Gambia"
+      },
+      "answer": "A",
+      "explanation": "The Lagos–Ibadan (western) industrial zone of Nigeria is the largest and leading industrial zone in West Africa.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)"
+    },
+    {
+      "id": "geo-2022-obj-50",
+      "number": 50,
+      "question": "Which of the following is a light industry?",
+      "image": null,
+      "options": {
+        "A": "Petroleum industry",
+        "B": "Metallurgical industry",
+        "C": "Textile industry",
+        "D": "Shipbuilding industry"
+      },
+      "answer": "C",
+      "explanation": "Textile manufacture uses light raw materials and produces consumer goods, so it is a light industry.",
+      "topic": "Classification Of Industries (Primary, Secondary, Tertiary)"
+    }
+  ]
+}

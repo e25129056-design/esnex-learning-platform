@@ -89,13 +89,26 @@ const formatAnswerText = (value) => {
   }
   if (typeof value === "object") {
     if (Array.isArray(value.columns) && Array.isArray(value.rows)) {
+      const title =
+        typeof value.title === "string" && value.title.trim() ? value.title.trim() : "";
       const header = value.columns.join(" | ");
       const rows = value.rows
         .map((row) =>
           Array.isArray(row) ? row.join(" | ") : Object.values(row || {}).join(" | "),
         )
         .join("\n");
-      return [header, rows].filter(Boolean).join("\n");
+      return [title, header, rows].filter(Boolean).join("\n");
+    }
+    if (Array.isArray(value.points)) {
+      const partLabel =
+        typeof value.part === "string" && value.part.trim()
+          ? `(${value.part.trim()})`
+          : "";
+      const bulletLines = value.points
+        .map((pt) => formatAnswerText(pt))
+        .filter(Boolean)
+        .map((pt) => `- ${pt}`);
+      return [partLabel, ...bulletLines].filter(Boolean).join("\n");
     }
     const hasWorking = value.working !== undefined && value.working !== null;
     const hasFinal = value.final !== undefined && value.final !== null;
@@ -208,14 +221,17 @@ const normalizeQuestionItems = (questions = [], bankPath = "") => {
       question.sample_answer_summary ||
       question.modelAnswer ||
       question.model_answer ||
-      (isWrittenQuestion ? question.answer : "") ||
+      (Array.isArray(question.answer_points) && question.answer_points.length > 0
+        ? question.answer_points
+        : "") ||
+      (isWrittenQuestion ? question.answer || question.solution : "") ||
       "";
     const sampleAnswer = formatAnswerText(rawSampleCandidate);
     const modelAnswer = formatAnswerText(question.modelAnswer || question.model_answer) || sampleAnswer;
 
     let correctAnswer = isWrittenQuestion
       ? undefined
-      : (question.correctAnswer ?? question.answer);
+      : (question.correctAnswer ?? question.correct_answer ?? question.answer);
 
     if (options && !Array.isArray(options) && typeof options === "object") {
       const optionList = Object.values(options);
@@ -276,6 +292,10 @@ const normalizeQuestionItems = (questions = [], bankPath = "") => {
       if (!part || typeof part !== "object") return part;
       const partOut = { ...part };
       if (partOut.image) partOut.image = normalizeQuestionImage(partOut.image, bankPath);
+      if (partOut.figure) {
+        partOut.figure = normalizeQuestionImage(partOut.figure, bankPath);
+        if (!partOut.image) partOut.image = partOut.figure;
+      }
       if (partOut.question_images) {
         partOut.question_images = normalizeImageList(partOut.question_images, bankPath);
       }
@@ -309,7 +329,7 @@ const normalizeQuestionItems = (questions = [], bankPath = "") => {
       question.questionId || question.id || question._id || `${bankPath || "bank"}_${index}`,
     ).trim();
     const rawImage =
-      question.image || question.question_images || question.specimen_images;
+      question.image || question.figure || question.question_images || question.specimen_images;
     const rawAnswerImages = [
       ...normalizeImageList(question.answerImages, bankPath),
       ...normalizeImageList(question.answer_images, bankPath),
@@ -323,12 +343,51 @@ const normalizeQuestionItems = (questions = [], bankPath = "") => {
         question.sample_answer_summary ||
         question.modelAnswer ||
         question.model_answer ||
+        (Array.isArray(question.answer_points) && question.answer_points.length > 0
+          ? question.answer_points
+          : "") ||
         question.answer ||
+        question.solution ||
         "",
     );
+    let normalizedPassage = question.passage;
+    let passageTitle = question.passageTitle || "";
+    if (
+      normalizedPassage &&
+      typeof normalizedPassage === "object" &&
+      !Array.isArray(normalizedPassage)
+    ) {
+      if (!passageTitle && typeof normalizedPassage.title === "string") {
+        passageTitle = normalizedPassage.title.trim();
+      }
+      if (Array.isArray(normalizedPassage.paragraphs)) {
+        normalizedPassage = normalizedPassage.paragraphs
+          .map((p) => (typeof p === "string" ? p : p?.text || ""))
+          .filter((p) => p !== "")
+          .join("\n");
+      } else if (typeof normalizedPassage.paragraphs === "string") {
+        normalizedPassage = normalizedPassage.paragraphs;
+      } else if (typeof normalizedPassage.text === "string") {
+        normalizedPassage = normalizedPassage.text;
+      } else {
+        normalizedPassage = "";
+      }
+    }
+    if (
+      (normalizedPassage === undefined ||
+        normalizedPassage === null ||
+        (typeof normalizedPassage === "string" && !normalizedPassage.trim())) &&
+      typeof question.context === "string" &&
+      question.context.trim()
+    ) {
+      normalizedPassage = question.context.trim();
+    }
+
     const normalized = {
       ...question,
       questionId: id,
+      ...(normalizedPassage !== undefined ? { passage: normalizedPassage } : {}),
+      ...(passageTitle ? { passageTitle } : {}),
       ...(rawImage
         ? { image: normalizeQuestionImage(rawImage, bankPath) }
         : {}),
@@ -454,6 +513,13 @@ const removeQuestionAnswers = (questions = []) => {
       answer: _answer,
       answerKey: _answerKey,
       answer_key: _answer_key,
+      answer_points: _answer_points,
+      answerPoints: _answerPoints,
+      book_answer: _book_answer,
+      bookAnswer: _bookAnswer,
+      source_answer: _source_answer,
+      sourceAnswer: _sourceAnswer,
+      note: _note,
       answerImages: _answerImages,
       answer_images: _answer_images,
       sampleAnswer: _sampleAnswer,

@@ -227,6 +227,22 @@ app.use(
     index: false,
   }),
 );
+app.use(
+  "/questions/geography/images",
+  express.static(path.join(__dirname, "questions", "geography", "images"), {
+    maxAge: "1d",
+    etag: true,
+    index: false,
+  }),
+);
+app.use(
+  "/questions/ict/images",
+  express.static(path.join(__dirname, "questions", "ict", "images"), {
+    maxAge: "1d",
+    etag: true,
+    index: false,
+  }),
+);
 
 app.get("/health", (req, res) => {
   const db = require("./config/db");

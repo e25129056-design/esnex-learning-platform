@@ -8,29 +8,45 @@
       {
         "section_name": "Section 1",
         "description": "Vowel sounds",
+        "instruction": "From the words lettered A to D, choose the word that has the <b>same vowel sound</b> as the one represented by the letter(s) underlined.",
+        "example": {
+          "context": "b<u>ar</u>k",
+          "options": {
+            "A": "mass",
+            "B": "ant",
+            "C": "spa",
+            "D": "ward"
+          },
+          "answer": "C",
+          "explanation": "Only 'spa' contains the same vowel sound as the one underlined in bark."
+        },
+        "layout": "table",
         "questions": [
           {
             "question_number": 1,
+            "context": "canv<u>a</u>s",
             "options": {
               "A": "hurry",
               "B": "shrewish",
               "C": "abbey",
               "D": "abet"
             },
-            "correct_answer": "C"
+            "correct_answer": "D"
           },
           {
             "question_number": 2,
+            "context": "<u>a</u>lso",
             "options": {
               "A": "utter",
               "B": "maul",
               "C": "album",
               "D": "won't"
             },
-            "correct_answer": "D"
+            "correct_answer": "B"
           },
           {
             "question_number": 3,
+            "context": "l<u>ea</u>gue",
             "options": {
               "A": "pick",
               "B": "deed",
@@ -41,16 +57,18 @@
           },
           {
             "question_number": 4,
+            "context": "c<u>o</u>nsul",
             "options": {
               "A": "doll",
               "B": "woman",
               "C": "more",
               "D": "button"
             },
-            "correct_answer": "B"
+            "correct_answer": "A"
           },
           {
             "question_number": 5,
+            "context": "d<u>ai</u>ry",
             "options": {
               "A": "fear",
               "B": "dye",
@@ -61,6 +79,7 @@
           },
           {
             "question_number": 6,
+            "context": "d<u>ue</u>",
             "options": {
               "A": "coup",
               "B": "curve",
@@ -71,46 +90,51 @@
           },
           {
             "question_number": 7,
+            "context": "f<u>ei</u>nt",
             "options": {
               "A": "fatal",
               "B": "seize",
               "C": "sigh",
               "D": "mete"
             },
-            "correct_answer": "D"
+            "correct_answer": "A"
           },
           {
             "question_number": 8,
+            "context": "st<u>ea</u>d",
             "options": {
               "A": "dream",
               "B": "earth",
               "C": "bread",
               "D": "page"
             },
-            "correct_answer": "B"
+            "correct_answer": "C"
           },
           {
             "question_number": 9,
+            "context": "m<u>i</u>nor",
             "options": {
               "A": "guy",
               "B": "wink",
               "C": "way",
               "D": "minion"
             },
-            "correct_answer": "D"
+            "correct_answer": "A"
           },
           {
             "question_number": 10,
+            "context": "h<u>ere</u>",
             "options": {
               "A": "stare",
               "B": "steal",
               "C": "shear",
               "D": "still"
             },
-            "correct_answer": "A"
+            "correct_answer": "C"
           },
           {
             "question_number": 11,
+            "context": "rick<u>e</u>ts",
             "options": {
               "A": "cent",
               "B": "cheat",
@@ -121,62 +145,81 @@
           },
           {
             "question_number": 12,
+            "context": "gl<u>u</u>tton",
             "options": {
               "A": "onion",
               "B": "rocket",
               "C": "gluten",
               "D": "abuse"
             },
-            "correct_answer": "C"
+            "correct_answer": "A"
           },
           {
             "question_number": 13,
+            "context": "dw<u>ar</u>f",
             "options": {
               "A": "heart",
               "B": "back",
               "C": "cord",
               "D": "now"
             },
-            "correct_answer": "A"
+            "correct_answer": "C"
           },
           {
             "question_number": 14,
+            "context": "m<u>o</u>tor",
             "options": {
               "A": "shoulder",
               "B": "mutton",
               "C": "moor",
               "D": "fought"
             },
-            "correct_answer": "D"
+            "correct_answer": "A"
           },
           {
             "question_number": 15,
+            "context": "pl<u>oy</u>",
             "options": {
               "A": "voyage",
               "B": "core",
               "C": "honey",
               "D": "legion"
             },
-            "correct_answer": "B"
+            "correct_answer": "A"
           }
         ]
       },
       {
         "section_name": "Section 2",
         "description": "Consonant sounds",
+        "instruction": "From the words lettered A to D, choose the word that has the <b>same consonant sound</b> as the one represented by the letter(s) underlined.",
+        "example": {
+          "context": "<u>t</u>en",
+          "options": {
+            "A": "depot",
+            "B": "listen",
+            "C": "attack",
+            "D": "christen"
+          },
+          "answer": "C",
+          "explanation": "Only 'attack' contains the same consonant sound as the one underlined in ten."
+        },
+        "layout": "table",
         "questions": [
           {
             "question_number": 16,
+            "context": "ho<u>s</u>e",
             "options": {
               "A": "mass",
               "B": "poise",
               "C": "seizure",
               "D": "sugar"
             },
-            "correct_answer": "C"
+            "correct_answer": "B"
           },
           {
             "question_number": 17,
+            "context": "<u>c</u>edar",
             "options": {
               "A": "cat",
               "B": "cite",
@@ -187,96 +230,106 @@
           },
           {
             "question_number": 18,
+            "context": "po<u>lk</u>a",
             "options": {
               "A": "yolk",
               "B": "luck",
               "C": "bulk",
               "D": "tell"
             },
-            "correct_answer": "D"
+            "correct_answer": "C"
           },
           {
             "question_number": 19,
+            "context": "<u>qu</u>ail",
             "options": {
               "A": "queue",
               "B": "write",
               "C": "know",
               "D": "quite"
             },
-            "correct_answer": "B"
+            "correct_answer": "D"
           },
           {
             "question_number": 20,
+            "context": "gi<u>zz</u>ard",
             "options": {
               "A": "please",
               "B": "cease",
               "C": "mess",
               "D": "bristle"
             },
-            "correct_answer": "D"
+            "correct_answer": "A"
           },
           {
             "question_number": 21,
+            "context": "or<u>d</u>er",
             "options": {
               "A": "other",
               "B": "badge",
               "C": "booked",
               "D": "condense"
             },
-            "correct_answer": "A"
+            "correct_answer": "D"
           },
           {
             "question_number": 22,
+            "context": "<u>sp</u>ider",
             "options": {
               "A": "waspish",
               "B": "stop",
               "C": "support",
               "D": "puts"
             },
-            "correct_answer": "D"
+            "correct_answer": "A"
           },
           {
             "question_number": 23,
+            "context": "for<u>g</u>e",
             "options": {
               "A": "mirage",
               "B": "regal",
               "C": "cage",
               "D": "beige"
             },
-            "correct_answer": "B"
+            "correct_answer": "C"
           },
           {
             "question_number": 24,
+            "context": "tro<u>p</u>ic",
             "options": {
               "A": "receipt",
               "B": "pseudo",
               "C": "couple",
               "D": "coup"
             },
-            "correct_answer": "A"
+            "correct_answer": "C"
           },
           {
             "question_number": 25,
+            "context": "ton<u>s</u>ils",
             "options": {
               "A": "means",
               "B": "fence",
               "C": "piece",
               "D": "news"
             },
-            "correct_answer": "C"
+            "correct_answer": "B"
           },
           {
             "question_number": 26,
+            "context": "fla<u>x</u>",
             "options": {
               "A": "bask",
               "B": "marks",
               "C": "pass",
               "D": "buzz"
             },
-            "correct_answer": "D"
+            "correct_answer": "B"
           },
           {
             "question_number": 27,
+            "context": "rea<u>lm</u>",
             "options": {
               "A": "could",
               "B": "balm",
@@ -287,45 +340,63 @@
           },
           {
             "question_number": 28,
+            "context": "<u>ch</u>aos",
             "options": {
               "A": "choose",
               "B": "chin",
               "C": "chameleon",
               "D": "chamois"
             },
-            "correct_answer": "D"
+            "correct_answer": "C"
           },
           {
             "question_number": 29,
+            "context": "le<u>ng</u>th",
             "options": {
               "A": "gin",
               "B": "singe",
               "C": "lent",
               "D": "banker"
             },
-            "correct_answer": "C"
+            "correct_answer": "D",
+            "book_answer": "A"
           },
           {
             "question_number": 30,
+            "context": "rou<u>gh</u>er",
             "options": {
               "A": "rouge",
               "B": "hiccough",
               "C": "photo",
               "D": "girl"
             },
-            "correct_answer": "B"
+            "correct_answer": "C"
           }
         ]
       },
       {
         "section_name": "Section 3",
         "description": "Rhymes",
+        "instruction": "From the words lettered A to D, choose the word that <b>rhymes</b> with the given word.",
+        "example": {
+          "context": "sweet",
+          "options": {
+            "A": "suite",
+            "B": "quit",
+            "C": "sword",
+            "D": "white"
+          },
+          "answer": "A",
+          "explanation": "'Suite' rhymes with the word sweet."
+        },
+        "layout": "table",
         "questions": [
           {
             "question_number": 31,
+            "context": "chalk",
             "options": {
               "A": "hulk",
-              "B": "quit",
+              "B": "pluck",
               "C": "hall",
               "D": "hawk"
             },
@@ -333,82 +404,103 @@
           },
           {
             "question_number": 32,
+            "context": "wreath",
             "options": {
               "A": "death",
-              "B": "wraithe",
+              "B": "writhe",
               "C": "with",
               "D": "teeth"
             },
-            "correct_answer": "B"
+            "correct_answer": "D"
           },
           {
             "question_number": 33,
+            "context": "blurred",
             "options": {
               "A": "heard",
               "B": "marred",
               "C": "mired",
               "D": "cord"
             },
-            "correct_answer": "C"
+            "correct_answer": "A"
           },
           {
             "question_number": 34,
+            "context": "laird",
             "options": {
               "A": "lard",
               "B": "shared",
               "C": "stirred",
               "D": "wad"
             },
-            "correct_answer": "C"
+            "correct_answer": "B"
           },
           {
             "question_number": 35,
+            "context": "shallow",
             "options": {
               "A": "allow",
-              "B": "shallow",
-              "C": "colour",
-              "D": "holler"
+              "B": "colour",
+              "C": "holler",
+              "D": "hallo"
             },
             "correct_answer": "D"
           },
           {
             "question_number": 36,
+            "context": "swarm",
             "options": {
-              "A": "swarm",
-              "B": "swam",
-              "C": "storm",
-              "D": "come"
+              "A": "swam",
+              "B": "storm",
+              "C": "come",
+              "D": "from"
             },
-            "correct_answer": "C"
+            "correct_answer": "B"
           }
         ]
       },
       {
         "section_name": "Section 4",
         "description": "Word stress",
+        "instruction": "In each of the following questions, the <b>main/primary stress</b> is indicated by writing the syllable on which it occurs in capital letters. From the words lettered A to D, choose the one that has the <b>correct stress</b>.",
+        "example": {
+          "context": "exhibition",
+          "options": {
+            "A": "EX-hi-bi-tion",
+            "B": "ex-HI-bi-tion",
+            "C": "ex-hi-BI-tion",
+            "D": "ex-hi-bi-TION"
+          },
+          "answer": "C",
+          "explanation": "The main stress of the word is on the third syllable."
+        },
+        "layout": "list",
         "questions": [
           {
             "question_number": 37,
+            "context": "corporation",
             "options": {
               "A": "COR-po-ra-tion",
               "B": "cor-PO-ra-tion",
               "C": "cor-po-RA-tion",
               "D": "cor-po-ra-TION"
             },
-            "correct_answer": "B"
+            "correct_answer": "C"
           },
           {
             "question_number": 38,
+            "context": "experiment",
             "options": {
               "A": "EX-per-i-ment",
               "B": "ex-PER-i-ment",
-              "C": "ex-per-i-MENT",
-              "D": "ex-PER-i-MENT"
+              "C": "ex-per-I-ment",
+              "D": "ex-per-i-MENT"
             },
             "correct_answer": "B"
           },
           {
             "question_number": 39,
+            "context": "priority",
             "options": {
               "A": "PRI-ori-ty",
               "B": "pri-OR-i-ty",
@@ -419,6 +511,7 @@
           },
           {
             "question_number": 40,
+            "context": "phenomenon",
             "options": {
               "A": "PHE-no-me-non",
               "B": "phe-NO-me-non",
@@ -429,16 +522,18 @@
           },
           {
             "question_number": 41,
+            "context": "merchandising",
             "options": {
               "A": "MER-chan-dis-ing",
               "B": "mer-CHAN-dis-ing",
               "C": "mer-chan-DIS-ing",
               "D": "mer-chan-dis-ING"
             },
-            "correct_answer": "B"
+            "correct_answer": "A"
           },
           {
             "question_number": 42,
+            "context": "redundancy",
             "options": {
               "A": "RE-dun-dan-cy",
               "B": "re-DUN-dan-cy",
@@ -449,6 +544,7 @@
           },
           {
             "question_number": 43,
+            "context": "capitulate",
             "options": {
               "A": "CA-pit-u-late",
               "B": "ca-PIT-u-late",
@@ -459,6 +555,7 @@
           },
           {
             "question_number": 44,
+            "context": "oxymoron",
             "options": {
               "A": "OX-y-mo-ron",
               "B": "ox-Y-mo-ron",
@@ -471,7 +568,19 @@
       },
       {
         "section_name": "Section 5",
-        "description": "Emphatic stress / Odd stress pattern",
+        "description": "Odd stress pattern",
+        "instruction": "In the following options lettered A to D, all the words <b>except one</b> have the same stress pattern. Identify the one with the <b>different stress pattern</b>.",
+        "example": {
+          "options": {
+            "A": "dessert",
+            "B": "colour",
+            "C": "instinct",
+            "D": "risky"
+          },
+          "answer": "A",
+          "explanation": "B, C and D are stressed on the first syllable, while A is stressed on the second."
+        },
+        "layout": "table",
         "questions": [
           {
             "question_number": 45,
@@ -557,7 +666,20 @@
       },
       {
         "section_name": "Section 6",
-        "description": "Emphatic stress / Sentences",
+        "description": "Emphatic stress",
+        "instruction": "In each of the following sentences, the word that receives the <b>emphatic stress</b> is written in <b>capital letters</b>. From the questions lettered A to D, choose the one to which the given sentence is the appropriate answer.",
+        "example": {
+          "context": "Ngozi loves POUNDED yam.",
+          "options": {
+            "A": "Does Ngozi love boiled yam?",
+            "B": "Does Jane love pounded yam?",
+            "C": "Does Ngozi hate pounded yam?",
+            "D": "Does Ngozi love pounded plantain?"
+          },
+          "answer": "A",
+          "explanation": "\"Ngozi loves pounded yam\" answers the question, \"Does Ngozi love boiled yam?\""
+        },
+        "layout": "list",
         "questions": [
           {
             "question_number": 53,
@@ -579,7 +701,7 @@
               "C": "Was his last performance electrifying?",
               "D": "Was her last album electrifying?"
             },
-            "correct_answer": "A"
+            "correct_answer": "D"
           },
           {
             "question_number": 55,
@@ -660,418 +782,487 @@
       {
         "section_name": "Section 1",
         "description": "Vowel sounds",
+        "instruction": "From the words lettered A to D, choose the word that has the <b>same vowel sound</b> as the one represented by the letter(s) underlined.",
+        "example": {
+          "context": "s<u>ea</u>t",
+          "options": {
+            "A": "sit",
+            "B": "cite",
+            "C": "set",
+            "D": "key"
+          },
+          "answer": "D",
+          "explanation": "Only 'key' contains the same vowel sound as the one underlined in seat."
+        },
+        "layout": "table",
         "questions": [
           {
             "question_number": 1,
+            "context": "<u>a</u>bout",
             "options": {
-              "A": "about",
-              "B": "blank",
-              "C": "sack",
-              "D": "annoy",
-              "E": "crawl"
+              "A": "blank",
+              "B": "sack",
+              "C": "annoy",
+              "D": "crawl"
             },
             "correct_answer": "C"
           },
           {
             "question_number": 2,
+            "context": "b<u>u</u>ll",
             "options": {
-              "A": "bull",
-              "B": "book",
-              "C": "cult",
-              "D": "saw",
-              "E": "row"
+              "A": "book",
+              "B": "cult",
+              "C": "saw",
+              "D": "row"
             },
-            "correct_answer": "B"
+            "correct_answer": "A"
           },
           {
             "question_number": 3,
+            "context": "s<u>ou</u>p",
             "options": {
-              "A": "soup",
-              "B": "wood",
-              "C": "dough",
-              "D": "serve",
-              "E": "whose"
+              "A": "wood",
+              "B": "dough",
+              "C": "serve",
+              "D": "whose"
             },
-            "correct_answer": "B"
+            "correct_answer": "D"
           },
           {
             "question_number": 4,
+            "context": "c<u>au</u>ght",
             "options": {
-              "A": "caught",
-              "B": "taught",
-              "C": "drought",
-              "D": "fox",
-              "E": "craft"
+              "A": "taught",
+              "B": "drought",
+              "C": "fox",
+              "D": "craft"
             },
             "correct_answer": "A"
           },
           {
             "question_number": 5,
+            "context": "f<u>o</u>llow",
             "options": {
-              "A": "follow",
-              "B": "hello",
-              "C": "agog",
-              "D": "pillow",
-              "E": "fellow"
+              "A": "hello",
+              "B": "agog",
+              "C": "pillow",
+              "D": "fellow"
             },
-            "correct_answer": "D"
+            "correct_answer": "B"
           },
           {
             "question_number": 6,
+            "context": "b<u>or</u>n",
             "options": {
-              "A": "born",
-              "B": "call",
-              "C": "wan",
-              "D": "so",
-              "E": "mew"
+              "A": "call",
+              "B": "wan",
+              "C": "so",
+              "D": "mew"
             },
             "correct_answer": "A"
           },
           {
             "question_number": 7,
+            "context": "y<u>ou</u>ng",
             "options": {
-              "A": "young",
-              "B": "course",
-              "C": "rouse",
-              "D": "but",
-              "E": "curse"
+              "A": "course",
+              "B": "rouse",
+              "C": "but",
+              "D": "curse"
             },
             "correct_answer": "C"
           },
           {
             "question_number": 8,
+            "context": "h<u>ay</u>",
             "options": {
-              "A": "hay",
-              "B": "hue",
-              "C": "tyre",
-              "D": "weigh",
-              "E": "hear"
+              "A": "hue",
+              "B": "tyre",
+              "C": "weigh",
+              "D": "hear"
             },
             "correct_answer": "C"
           },
           {
             "question_number": 9,
+            "context": "<u>a</u>ngle",
             "options": {
-              "A": "angle",
-              "B": "marble",
-              "C": "natal",
-              "D": "apple",
-              "E": "bark"
+              "A": "marble",
+              "B": "natal",
+              "C": "apple",
+              "D": "bark"
             },
             "correct_answer": "C"
           },
           {
             "question_number": 10,
+            "context": "d<u>ow</u>n",
             "options": {
-              "A": "down",
-              "B": "fund",
-              "C": "sound",
-              "D": "role",
-              "E": "dock"
+              "A": "fund",
+              "B": "sound",
+              "C": "role",
+              "D": "dock"
             },
-            "correct_answer": "C"
+            "correct_answer": "B"
           },
           {
             "question_number": 11,
+            "context": "m<u>a</u>ny",
             "options": {
-              "A": "many",
-              "B": "paid",
-              "C": "says",
-              "D": "rays",
-              "E": "maid"
+              "A": "paid",
+              "B": "says",
+              "C": "rays",
+              "D": "maid"
             },
-            "correct_answer": "C"
+            "correct_answer": "B"
           },
           {
             "question_number": 12,
+            "context": "b<u>oy</u>",
             "options": {
-              "A": "boy",
-              "B": "born",
-              "C": "loin",
-              "D": "law",
-              "E": "call"
+              "A": "born",
+              "B": "loin",
+              "C": "law",
+              "D": "call"
             },
-            "correct_answer": "C"
+            "correct_answer": "B"
           },
           {
             "question_number": 13,
+            "context": "gr<u>ey</u>",
             "options": {
-              "A": "grey",
-              "B": "their",
-              "C": "then",
-              "D": "bay",
-              "E": "bird"
+              "A": "their",
+              "B": "then",
+              "C": "bay",
+              "D": "bird"
             },
             "correct_answer": "C"
           },
           {
             "question_number": 14,
+            "context": "br<u>igh</u>t",
             "options": {
-              "A": "bright",
-              "B": "buy",
-              "C": "sin",
-              "D": "writ",
-              "E": "dread"
+              "A": "buy",
+              "B": "sin",
+              "C": "writ",
+              "D": "dread"
             },
-            "correct_answer": "C"
+            "correct_answer": "A"
           },
           {
             "question_number": 15,
+            "context": "d<u>are</u>",
             "options": {
-              "A": "dare",
-              "B": "here",
-              "C": "cheer",
-              "D": "beer",
-              "E": "chair"
+              "A": "here",
+              "B": "cheer",
+              "C": "beer",
+              "D": "chair"
             },
-            "correct_answer": "B"
+            "correct_answer": "D"
           }
         ]
       },
       {
         "section_name": "Section 2",
         "description": "Consonant sounds",
+        "instruction": "From the words lettered A to D, choose the word that has the <b>same consonant sound(s)</b> as the one represented by the letter(s) underlined.",
+        "example": {
+          "context": "vi<u>c</u>e",
+          "options": {
+            "A": "cat",
+            "B": "dress",
+            "C": "show",
+            "D": "chalk"
+          },
+          "answer": "B",
+          "explanation": "Only 'dress' has the same consonant sound as the one underlined in vice."
+        },
+        "layout": "table",
         "questions": [
           {
             "question_number": 16,
+            "context": "pri<u>z</u>e",
             "options": {
-              "A": "prize",
-              "B": "cause",
-              "C": "pretzel",
+              "A": "cause",
+              "B": "pretzel",
+              "C": "loose",
               "D": "seek"
             },
-            "correct_answer": "B"
+            "correct_answer": "A"
           },
           {
             "question_number": 17,
+            "context": "<u>th</u>ink",
             "options": {
-              "A": "think",
-              "B": "these",
-              "C": "then",
+              "A": "these",
+              "B": "then",
+              "C": "tank",
               "D": "thought"
             },
-            "correct_answer": "B"
+            "correct_answer": "D"
           },
           {
             "question_number": 18,
+            "context": "bri<u>ng</u>",
             "options": {
-              "A": "bring",
-              "B": "sick",
-              "C": "bag",
+              "A": "sick",
+              "B": "bag",
+              "C": "ring",
               "D": "sigh"
             },
             "correct_answer": "C"
           },
           {
             "question_number": 19,
+            "context": "massa<u>g</u>e",
             "options": {
-              "A": "massage",
-              "B": "bag",
-              "C": "drainage",
+              "A": "bag",
+              "B": "drainage",
+              "C": "flag",
               "D": "drag"
             },
-            "correct_answer": "D"
+            "correct_answer": "B"
           },
           {
             "question_number": 20,
+            "context": "ba<u>th</u>e",
             "options": {
-              "A": "bathe",
-              "B": "south",
-              "C": "want",
+              "A": "south",
+              "B": "want",
+              "C": "draught",
               "D": "brother"
             },
             "correct_answer": "D"
           },
           {
             "question_number": 21,
+            "context": "<u>wr</u>ath",
             "options": {
-              "A": "wrath",
-              "B": "ward",
+              "A": "ward",
+              "B": "marry",
               "C": "mark",
               "D": "two"
             },
-            "correct_answer": "A"
+            "correct_answer": "B"
           },
           {
             "question_number": 22,
+            "context": "plea<u>s</u>e",
             "options": {
-              "A": "please",
-              "B": "mouse",
+              "A": "mouse",
+              "B": "resume",
               "C": "prince",
               "D": "pleasure"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 23,
+            "context": "ma<u>tch</u>",
+            "options": {
+              "A": "capture",
+              "B": "rector",
+              "C": "nocturnal",
+              "D": "marsh"
             },
             "correct_answer": "A"
           },
           {
-            "question_number": 23,
-            "options": {
-              "A": "match",
-              "B": "capture",
-              "C": "nocturnal",
-              "D": "marsh"
-            },
-            "correct_answer": "C"
-          },
-          {
             "question_number": 24,
+            "context": "<u>v</u>ex",
             "options": {
-              "A": "yex",
-              "B": "fury",
+              "A": "fury",
+              "B": "panic",
               "C": "vital",
-              "D": "wedge"
+              "D": "dread"
             },
             "correct_answer": "C"
           },
           {
             "question_number": 25,
+            "context": "<u>d</u>anger",
             "options": {
-              "A": "danger",
-              "B": "ridge",
+              "A": "ridge",
+              "B": "these",
               "C": "bread",
-              "D": "honour"
-            },
-            "correct_answer": "B"
-          },
-          {
-            "question_number": 26,
-            "options": {
-              "A": "hole",
-              "B": "high",
-              "C": "heir",
-              "D": "edge"
+              "D": "wedge"
             },
             "correct_answer": "C"
           },
           {
-            "question_number": 27,
+            "question_number": 26,
+            "context": "<u>h</u>ole",
             "options": {
-              "A": "guest",
-              "B": "ghost",
-              "C": "hour",
-              "D": "thyme"
+              "A": "high",
+              "B": "hour",
+              "C": "heir",
+              "D": "honour"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 27,
+            "context": "<u>g</u>uest",
+            "options": {
+              "A": "ghost",
+              "B": "energy",
+              "C": "sigh",
+              "D": "edge"
             },
             "correct_answer": "A"
           },
           {
             "question_number": 28,
+            "context": "<u>t</u>ight",
             "options": {
-              "A": "tight",
-              "B": "thime",
-              "C": "energy",
-              "D": "plight"
+              "A": "thime",
+              "B": "bagged",
+              "C": "fine",
+              "D": "thyme"
             },
-            "correct_answer": "C"
+            "correct_answer": "D"
           },
           {
             "question_number": 29,
+            "context": "<u>psy</u>che",
             "options": {
-              "A": "psyche",
-              "B": "cycle",
-              "C": "bagged",
-              "D": "phone"
+              "A": "cycle",
+              "B": "fees",
+              "C": "phone",
+              "D": "plight"
             },
-            "correct_answer": "B"
+            "correct_answer": "A"
           },
           {
             "question_number": 30,
+            "context": "ra<u>ps</u>",
             "options": {
-              "A": "raps",
-              "B": "rasp",
-              "C": "corps",
+              "A": "rasp",
+              "B": "corps",
+              "C": "cups",
               "D": "spots"
             },
-            "correct_answer": "D"
+            "correct_answer": "C"
           }
         ]
       },
       {
         "section_name": "Section 3",
         "description": "Rhymes",
+        "instruction": "From the words lettered A to D, choose the word that <b>rhymes</b> with the given word.",
+        "example": {
+          "context": "obtain",
+          "options": {
+            "A": "detain",
+            "B": "detail",
+            "C": "claim",
+            "D": "relay"
+          },
+          "answer": "A",
+          "explanation": "Only 'detain' rhymes with obtain."
+        },
+        "layout": "table",
         "questions": [
           {
             "question_number": 31,
+            "context": "match",
             "options": {
-              "A": "match",
-              "B": "blast",
-              "C": "wash",
-              "D": "thatch",
-              "E": "flash"
+              "A": "blast",
+              "B": "wash",
+              "C": "thatch",
+              "D": "flash"
             },
-            "correct_answer": "B"
+            "correct_answer": "C"
           },
           {
             "question_number": 32,
+            "context": "doom",
             "options": {
-              "A": "doom",
-              "B": "corn",
-              "C": "foam",
-              "D": "born",
-              "E": "womb"
-            },
-            "correct_answer": "B"
-          },
-          {
-            "question_number": 33,
-            "options": {
-              "A": "mourn",
-              "B": "horn",
-              "C": "grown",
-              "D": "journey",
-              "E": "fun"
+              "A": "corn",
+              "B": "foam",
+              "C": "born",
+              "D": "womb"
             },
             "correct_answer": "D"
           },
           {
-            "question_number": 34,
+            "question_number": 33,
+            "context": "mourn",
             "options": {
-              "A": "cite",
-              "B": "rice",
-              "C": "seize",
-              "D": "height",
-              "E": "side"
+              "A": "horn",
+              "B": "grown",
+              "C": "journey",
+              "D": "fun"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 34,
+            "context": "cite",
+            "options": {
+              "A": "rice",
+              "B": "seize",
+              "C": "height",
+              "D": "side"
             },
             "correct_answer": "C"
           },
           {
             "question_number": 35,
+            "context": "feign",
             "options": {
-              "A": "feign",
-              "B": "rain",
-              "C": "freight",
-              "D": "ruin",
-              "E": "weigh"
+              "A": "rain",
+              "B": "freight",
+              "C": "ruin",
+              "D": "weigh"
             },
-            "correct_answer": "D"
+            "correct_answer": "A"
           },
           {
             "question_number": 36,
+            "context": "candid",
             "options": {
-              "A": "candid",
-              "B": "wondered",
-              "C": "landed",
-              "D": "preferred",
-              "E": "catered"
+              "A": "wondered",
+              "B": "landed",
+              "C": "preferred",
+              "D": "catered"
             },
-            "correct_answer": "C"
+            "correct_answer": "B"
           }
         ]
       },
       {
         "section_name": "Section 4",
         "description": "Word stress",
+        "instruction": "In each of the following questions, the <b>main/primary stress</b> is indicated by writing the syllable on which it occurs in capital letters. From the words lettered A to D, choose the one that has the <b>correct stress</b>.",
+        "example": {
+          "context": "democratic",
+          "options": {
+            "A": "DEM-o-crat-ic",
+            "B": "dem-O-crat-ic",
+            "C": "dem-o-CRAT-ic",
+            "D": "dem-o-crat-IC"
+          },
+          "answer": "C",
+          "explanation": "The main stress of the word democratic is on the third syllable."
+        },
+        "layout": "list",
         "questions": [
           {
             "question_number": 37,
+            "context": "originate",
             "options": {
               "A": "O-rig-i-nate",
               "B": "o-RIG-i-nate",
               "C": "o-rig-I-nate",
               "D": "o-rig-i-NATE"
             },
-            "correct_answer": "C"
+            "correct_answer": "B"
           },
           {
             "question_number": 38,
+            "context": "environment",
             "options": {
               "A": "EN-vi-ron-ment",
               "B": "en-VI-ron-ment",
@@ -1082,6 +1273,7 @@
           },
           {
             "question_number": 39,
+            "context": "divisible",
             "options": {
               "A": "DI-vis-i-ble",
               "B": "di-VIS-i-ble",
@@ -1092,6 +1284,7 @@
           },
           {
             "question_number": 40,
+            "context": "motivation",
             "options": {
               "A": "MO-ti-va-tion",
               "B": "mo-TI-va-tion",
@@ -1102,16 +1295,18 @@
           },
           {
             "question_number": 41,
+            "context": "arbitrary",
             "options": {
               "A": "AR-bi-trar-y",
               "B": "ar-BI-trar-y",
               "C": "ar-bi-TRAR-y",
               "D": "ar-bi-trar-Y"
             },
-            "correct_answer": "B"
+            "correct_answer": "A"
           },
           {
             "question_number": 42,
+            "context": "scientific",
             "options": {
               "A": "SCI-en-tif-ic",
               "B": "sci-EN-tif-ic",
@@ -1122,16 +1317,18 @@
           },
           {
             "question_number": 43,
+            "context": "amicably",
             "options": {
               "A": "AM-i-ca-bly",
               "B": "am-I-ca-bly",
               "C": "am-i-CA-bly",
               "D": "am-i-ca-BLY"
             },
-            "correct_answer": "C"
+            "correct_answer": "A"
           },
           {
             "question_number": 44,
+            "context": "convalescent",
             "options": {
               "A": "CON-va-les-cent",
               "B": "con-VA-les-cent",
@@ -1144,7 +1341,19 @@
       },
       {
         "section_name": "Section 5",
-        "description": "Emphatic stress / Odd stress pattern",
+        "description": "Odd stress pattern",
+        "instruction": "In the following options lettered A to D, all the words <b>except one</b> have the same stress pattern. Identify the one with the <b>different stress pattern</b>.",
+        "example": {
+          "options": {
+            "A": "away",
+            "B": "apart",
+            "C": "behind",
+            "D": "river"
+          },
+          "answer": "D",
+          "explanation": "A, B and C are stressed on the second syllable, while D is stressed on the first."
+        },
+        "layout": "table",
         "questions": [
           {
             "question_number": 45,
@@ -1230,7 +1439,20 @@
       },
       {
         "section_name": "Section 6",
-        "description": "Emphatic stress / Sentences",
+        "description": "Emphatic stress",
+        "instruction": "In each of the following sentences, the word that receives the <b>emphatic stress</b> is written in <b>capital letters</b>. From the questions lettered A to D, choose the one to which the given sentence is the appropriate answer.",
+        "example": {
+          "context": "He would END the story differently.",
+          "options": {
+            "A": "Would he start the story differently?",
+            "B": "Would she end the story differently?",
+            "C": "Would he end the song differently?",
+            "D": "Would he end the story normally?"
+          },
+          "answer": "A",
+          "explanation": "\"He would END the story differently\" answers the question, \"Would he start the story differently?\""
+        },
+        "layout": "list",
         "questions": [
           {
             "question_number": 53,
@@ -1238,7 +1460,7 @@
             "options": {
               "A": "Does Uju enjoy going to the city for a holiday?",
               "B": "Does Nike enjoy going to the city to work?",
-              "C": "Does Nike enjoy going to the city to holiday?",
+              "C": "Does Nike enjoy going to the village for a holiday?",
               "D": "Does Nike hate going to the city for a holiday?"
             },
             "correct_answer": "A"
@@ -1252,7 +1474,7 @@
               "C": "Was Anne's lost necklace found under the bed?",
               "D": "Was Mary's lost blouse found under the bed?"
             },
-            "correct_answer": "C"
+            "correct_answer": "D"
           },
           {
             "question_number": 55,
@@ -1263,7 +1485,7 @@
               "C": "Do we always eat our supper late?",
               "D": "Do we always eat our lunch early?"
             },
-            "correct_answer": "C"
+            "correct_answer": "B"
           },
           {
             "question_number": 56,
@@ -1274,7 +1496,7 @@
               "C": "Was the manager of Hoax dismissed today?",
               "D": "Was the manager of Hoax promoted yesterday?"
             },
-            "correct_answer": "C"
+            "correct_answer": "D"
           },
           {
             "question_number": 57,
@@ -1296,7 +1518,7 @@
               "C": "Is the boat leaving for Liverpool tomorrow?",
               "D": "Is the boat leaving for Takoradi next week?"
             },
-            "correct_answer": "D"
+            "correct_answer": "B"
           },
           {
             "question_number": 59,
@@ -1304,10 +1526,10 @@
             "options": {
               "A": "Did the soldier order the motorist to park his car?",
               "B": "Did the policeman beg the motorist to park his car?",
-              "C": "Did the policeman order the cyclist to park his car?",
+              "C": "Did the policeman order the cyclist to park his cycle?",
               "D": "Did the policeman order the motorist to accelerate his car?"
             },
-            "correct_answer": "C"
+            "correct_answer": "B"
           },
           {
             "question_number": 60,
@@ -1318,7 +1540,7 @@
               "C": "Did our principal buy an old Datsun car last week?",
               "D": "Did our principal buy a new Mercedes car last week?"
             },
-            "correct_answer": "C"
+            "correct_answer": "B"
           }
         ]
       }
@@ -1333,473 +1555,561 @@
       {
         "section_name": "Section 1",
         "description": "Vowel sounds",
+        "instruction": "From the words lettered A to D, choose the word that has the <b>same vowel sound(s)</b> as the one represented by the letter(s) underlined.",
+        "example": {
+          "context": "s<u>ea</u>t",
+          "options": {
+            "A": "sit",
+            "B": "cite",
+            "C": "set",
+            "D": "key"
+          },
+          "answer": "D",
+          "explanation": "Only 'key' contains the same vowel sound as the one underlined in seat."
+        },
+        "layout": "table",
         "questions": [
           {
             "question_number": 1,
+            "context": "c<u>ou</u>p",
             "options": {
-              "A": "canvas",
-              "B": "hurry",
-              "C": "shrewish",
-              "D": "abbey",
-              "E": "abet"
+              "A": "put",
+              "B": "who",
+              "C": "cough",
+              "D": "curve"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 2,
+            "context": "b<u>oi</u>l",
+            "options": {
+              "A": "your",
+              "B": "lone",
+              "C": "corn",
+              "D": "coy"
             },
             "correct_answer": "D"
           },
           {
-            "question_number": 2,
-            "options": {
-              "A": "also",
-              "B": "utter",
-              "C": "maul",
-              "D": "album",
-              "E": "won't"
-            },
-            "correct_answer": "E"
-          },
-          {
             "question_number": 3,
+            "context": "m<u>e</u>t",
             "options": {
-              "A": "league",
-              "B": "pick",
-              "C": "deed",
-              "D": "learn",
-              "E": "met"
+              "A": "mate",
+              "B": "beg",
+              "C": "town",
+              "D": "toe"
             },
-            "correct_answer": "C"
+            "correct_answer": "B"
           },
           {
             "question_number": 4,
+            "context": "r<u>ou</u>nd",
             "options": {
-              "A": "consul",
-              "B": "doll",
-              "C": "woman",
-              "D": "more",
-              "E": "button"
+              "A": "high",
+              "B": "law",
+              "C": "town",
+              "D": "toe"
             },
             "correct_answer": "C"
           },
           {
             "question_number": 5,
+            "context": "f<u>ear</u>",
             "options": {
-              "A": "dairy",
-              "B": "fear",
-              "C": "dye",
-              "D": "swear",
-              "E": "pie"
+              "A": "fare",
+              "B": "sweat",
+              "C": "bee",
+              "D": "mere"
             },
             "correct_answer": "D"
           },
           {
             "question_number": 6,
+            "context": "b<u>ui</u>ld",
             "options": {
-              "A": "due",
-              "B": "coup",
-              "C": "curve",
-              "D": "good",
-              "E": "but"
+              "A": "chilled",
+              "B": "child",
+              "C": "heel",
+              "D": "lure"
             },
-            "correct_answer": "B"
+            "correct_answer": "A"
           },
           {
             "question_number": 7,
+            "context": "j<u>aw</u>",
             "options": {
-              "A": "feint",
-              "B": "fatal",
-              "C": "seize",
-              "D": "sigh",
-              "E": "mete"
+              "A": "trait",
+              "B": "shout",
+              "C": "trot",
+              "D": "short"
             },
-            "correct_answer": "E"
+            "correct_answer": "D"
           },
           {
             "question_number": 8,
+            "context": "b<u>uy</u>",
             "options": {
-              "A": "stead",
-              "B": "dream",
-              "C": "earth",
-              "D": "bread",
-              "E": "page"
+              "A": "bout",
+              "B": "buoy",
+              "C": "high",
+              "D": "way"
             },
             "correct_answer": "C"
           },
           {
             "question_number": 9,
+            "context": "sh<u>a</u>dow",
             "options": {
-              "A": "minor",
-              "B": "guy",
-              "C": "wink",
-              "D": "way",
-              "E": "minion"
+              "A": "hall",
+              "B": "shall",
+              "C": "shark",
+              "D": "shake"
             },
-            "correct_answer": "E"
+            "correct_answer": "B"
           },
           {
             "question_number": 10,
+            "context": "lab<u>ou</u>r",
             "options": {
-              "A": "here",
-              "B": "stare",
-              "C": "steal",
-              "D": "shear",
-              "E": "still"
+              "A": "touring",
+              "B": "avoid",
+              "C": "enjoy",
+              "D": "exact"
             },
-            "correct_answer": "A"
+            "correct_answer": "B",
+            "book_answer": "A"
           },
           {
             "question_number": 11,
+            "context": "d<u>ay</u>",
             "options": {
-              "A": "rickets",
-              "B": "cent",
-              "C": "cheat",
-              "D": "zipper",
-              "E": "doctor"
+              "A": "quay",
+              "B": "says",
+              "C": "gauge",
+              "D": "plait"
             },
-            "correct_answer": "D"
+            "correct_answer": "C"
           },
           {
             "question_number": 12,
+            "context": "f<u>ie</u>ld",
             "options": {
-              "A": "glutton",
-              "B": "onion",
-              "C": "rocket",
-              "D": "gluten",
-              "E": "abuse"
+              "A": "tied",
+              "B": "fist",
+              "C": "keen",
+              "D": "stead"
             },
-            "correct_answer": "D"
+            "correct_answer": "C"
           },
           {
             "question_number": 13,
+            "context": "h<u>u</u>t",
             "options": {
-              "A": "dwarf",
-              "B": "heart",
-              "C": "back",
-              "D": "cord",
-              "E": "now"
+              "A": "luck",
+              "B": "lack",
+              "C": "hot",
+              "D": "put"
             },
             "correct_answer": "A"
           },
           {
             "question_number": 14,
+            "context": "b<u>ur</u>n",
             "options": {
-              "A": "motor",
-              "B": "shoulder",
-              "C": "mutton",
-              "D": "moor",
-              "E": "fought"
+              "A": "bun",
+              "B": "sport",
+              "C": "beard",
+              "D": "word"
             },
             "correct_answer": "D"
           },
           {
             "question_number": 15,
+            "context": "c<u>are</u>",
             "options": {
-              "A": "ploy",
-              "B": "voyage",
-              "C": "core",
-              "D": "honey",
-              "E": "legion"
+              "A": "near",
+              "B": "cure",
+              "C": "herd",
+              "D": "bear"
             },
-            "correct_answer": "C"
+            "correct_answer": "D",
+            "book_answer": "C"
           }
         ]
       },
       {
         "section_name": "Section 2",
         "description": "Consonant sounds",
+        "instruction": "From the words lettered A to D, choose the word that has the <b>same consonant sound(s)</b> as the one represented by the letter(s) underlined.",
+        "example": {
+          "context": "vi<u>c</u>e",
+          "options": {
+            "A": "cat",
+            "B": "dress",
+            "C": "show",
+            "D": "chalk"
+          },
+          "answer": "B",
+          "explanation": "Only 'dress' has the same consonant sound as the one underlined in vice."
+        },
+        "layout": "table",
         "questions": [
           {
             "question_number": 16,
+            "context": "<u>g</u>erm",
             "options": {
-              "A": "hose",
-              "B": "mass",
-              "C": "poise",
-              "D": "seizure",
-              "E": "sugar"
+              "A": "game",
+              "B": "judge",
+              "C": "rough",
+              "D": "rogue"
             },
-            "correct_answer": "D"
+            "correct_answer": "B"
           },
           {
             "question_number": 17,
+            "context": "ten<u>t</u>",
             "options": {
-              "A": "cedar",
-              "B": "cat",
-              "C": "cite",
-              "D": "cheese",
-              "E": "chic"
+              "A": "depot",
+              "B": "hasten",
+              "C": "packet",
+              "D": "sachet"
             },
             "correct_answer": "C"
           },
           {
             "question_number": 18,
+            "context": "<u>ps</u>alm",
             "options": {
-              "A": "polka",
-              "B": "yolk",
-              "C": "luck",
-              "D": "bulk",
-              "E": "tell"
-            },
-            "correct_answer": "E"
-          },
-          {
-            "question_number": 19,
-            "options": {
-              "A": "quail",
-              "B": "queue",
-              "C": "write",
-              "D": "know",
-              "E": "quite"
-            },
-            "correct_answer": "C"
-          },
-          {
-            "question_number": 20,
-            "options": {
-              "A": "gizzard",
-              "B": "please",
-              "C": "cease",
-              "D": "mess",
-              "E": "bristle"
-            },
-            "correct_answer": "E"
-          },
-          {
-            "question_number": 21,
-            "options": {
-              "A": "order",
-              "B": "other",
-              "C": "badge",
-              "D": "booked",
-              "E": "condense"
-            },
-            "correct_answer": "A"
-          },
-          {
-            "question_number": 22,
-            "options": {
-              "A": "spider",
-              "B": "waspish",
-              "C": "stop",
-              "D": "support",
-              "E": "puts"
-            },
-            "correct_answer": "E"
-          },
-          {
-            "question_number": 23,
-            "options": {
-              "A": "forge",
-              "B": "mirage",
-              "C": "regal",
-              "D": "cage",
-              "E": "beige"
-            },
-            "correct_answer": "C"
-          },
-          {
-            "question_number": 24,
-            "options": {
-              "A": "tropic",
-              "B": "receipt",
-              "C": "pseudo",
-              "D": "couple",
-              "E": "coup"
+              "A": "lose",
+              "B": "advice",
+              "C": "shock",
+              "D": "design"
             },
             "correct_answer": "B"
           },
           {
-            "question_number": 25,
+            "question_number": 19,
+            "context": "<u>h</u>otel",
             "options": {
-              "A": "tonsils",
-              "B": "means",
-              "C": "fence",
-              "D": "piece",
-              "E": "news"
+              "A": "heir",
+              "B": "hour",
+              "C": "honesty",
+              "D": "hardship"
             },
             "correct_answer": "D"
+          },
+          {
+            "question_number": 20,
+            "context": "<u>ch</u>aracter",
+            "options": {
+              "A": "school",
+              "B": "charade",
+              "C": "brochure",
+              "D": "church"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 21,
+            "context": "<u>s</u>ee",
+            "options": {
+              "A": "houses",
+              "B": "excess",
+              "C": "sugar",
+              "D": "debris"
+            },
+            "correct_answer": "B"
+          },
+          {
+            "question_number": 22,
+            "context": "<u>th</u>ank",
+            "options": {
+              "A": "though",
+              "B": "soothe",
+              "C": "thought",
+              "D": "thyme"
+            },
+            "correct_answer": "C"
+          },
+          {
+            "question_number": 23,
+            "context": "key<u>s</u>",
+            "options": {
+              "A": "hiss",
+              "B": "hence",
+              "C": "cell",
+              "D": "his"
+            },
+            "correct_answer": "D"
+          },
+          {
+            "question_number": 24,
+            "context": "<u>s</u>ure",
+            "options": {
+              "A": "chalet",
+              "B": "chapter",
+              "C": "cheer",
+              "D": "cheap"
+            },
+            "correct_answer": "A"
+          },
+          {
+            "question_number": 25,
+            "context": "<u>p</u>en",
+            "options": {
+              "A": "corps",
+              "B": "copper",
+              "C": "receipt",
+              "D": "phone"
+            },
+            "correct_answer": "B"
           },
           {
             "question_number": 26,
+            "context": "la<u>dd</u>er",
             "options": {
-              "A": "flax",
-              "B": "bask",
-              "C": "marks",
-              "D": "pass",
-              "E": "buzz"
+              "A": "worked",
+              "B": "badge",
+              "C": "hummed",
+              "D": "marked"
             },
-            "correct_answer": "E"
+            "correct_answer": "C"
           },
           {
             "question_number": 27,
+            "context": "<u>w</u>orry",
             "options": {
-              "A": "realm",
-              "B": "could",
-              "C": "balm",
-              "D": "helmet",
-              "E": "lame"
+              "A": "whole",
+              "B": "sword",
+              "C": "one",
+              "D": "how"
             },
-            "correct_answer": "D"
+            "correct_answer": "C"
           },
           {
             "question_number": 28,
+            "context": "lo<u>ng</u>",
             "options": {
-              "A": "chaos",
-              "B": "choose",
-              "C": "chin",
-              "D": "chameleon",
-              "E": "chamois"
+              "A": "plunge",
+              "B": "chunk",
+              "C": "binge",
+              "D": "dawn"
             },
-            "correct_answer": "E"
+            "correct_answer": "B",
+            "book_answer": "D"
           },
           {
             "question_number": 29,
+            "context": "cre<u>st</u>",
             "options": {
-              "A": "length",
-              "B": "gin",
-              "C": "singe",
-              "D": "lent",
-              "E": "banker"
+              "A": "crisp",
+              "B": "axe",
+              "C": "messed",
+              "D": "bask"
             },
-            "correct_answer": "D"
+            "correct_answer": "C"
           },
           {
             "question_number": 30,
+            "context": "<u>z</u>inc",
             "options": {
-              "A": "rougher",
-              "B": "rouge",
-              "C": "hiccough",
-              "D": "photo",
-              "E": "girl"
+              "A": "hats",
+              "B": "bees",
+              "C": "loose",
+              "D": "cease"
             },
-            "correct_answer": "C"
+            "correct_answer": "B"
           }
         ]
       },
       {
         "section_name": "Section 3",
         "description": "Rhymes",
+        "instruction": "From the words lettered A to D, choose the word that <b>rhymes</b> with the given word.",
+        "example": {
+          "context": "obtain",
+          "options": {
+            "A": "detain",
+            "B": "detail",
+            "C": "claim",
+            "D": "relay"
+          },
+          "answer": "A",
+          "explanation": "Only 'detain' rhymes with obtain."
+        },
+        "layout": "table",
         "questions": [
           {
             "question_number": 31,
+            "context": "repeat",
             "options": {
-              "A": "chalk",
-              "B": "hulk",
-              "C": "hall",
-              "D": "teeth"
+              "A": "great",
+              "B": "depict",
+              "C": "defeat",
+              "D": "kissed"
             },
             "correct_answer": "C"
           },
           {
             "question_number": 32,
+            "context": "sail",
             "options": {
-              "A": "wreath",
-              "B": "death",
-              "C": "with"
+              "A": "shell",
+              "B": "say",
+              "C": "sake",
+              "D": "frail"
             },
-            "correct_answer": "B"
+            "correct_answer": "D"
           },
           {
             "question_number": 33,
+            "context": "home",
             "options": {
-              "A": "blurred",
-              "B": "heard",
-              "C": "mired"
+              "A": "roam",
+              "B": "tomb",
+              "C": "come",
+              "D": "boat"
             },
-            "correct_answer": "C"
+            "correct_answer": "A"
           },
           {
             "question_number": 34,
+            "context": "breast",
             "options": {
-              "A": "laird",
-              "B": "lard",
-              "C": "stirred"
+              "A": "priest",
+              "B": "dint",
+              "C": "dressed",
+              "D": "worst"
             },
             "correct_answer": "C"
           },
           {
             "question_number": 35,
+            "context": "board",
             "options": {
-              "A": "shallow",
-              "B": "allow",
-              "C": "swarm"
+              "A": "pod",
+              "B": "word",
+              "C": "bud",
+              "D": "poured"
             },
             "correct_answer": "D"
           },
           {
             "question_number": 36,
+            "context": "son",
             "options": {
-              "A": "swarm",
-              "B": "swam",
-              "C": "storm"
+              "A": "born",
+              "B": "tone",
+              "C": "sawn",
+              "D": "run"
             },
-            "correct_answer": "C"
+            "correct_answer": "D"
           }
         ]
       },
       {
         "section_name": "Section 4",
         "description": "Word stress",
+        "instruction": "In each of the following questions, the <b>main/primary stress</b> is indicated by writing the syllable on which it occurs in capital letters. From the words lettered A to D, choose the one that has the <b>correct stress</b>.",
+        "example": {
+          "context": "democratic",
+          "options": {
+            "A": "DEM-o-crat-ic",
+            "B": "dem-O-crat-ic",
+            "C": "dem-o-CRAT-ic",
+            "D": "dem-o-crat-IC"
+          },
+          "answer": "C",
+          "explanation": "The main stress of the word falls on \"CRAT\"."
+        },
+        "layout": "list",
         "questions": [
           {
             "question_number": 37,
+            "context": "industrial",
             "options": {
-              "A": "COR-po-ra-tion",
-              "B": "cor-PO-ra-tion",
-              "C": "cor-po-RA-tion"
+              "A": "IN-dus-tri-al",
+              "B": "in-DUS-tri-al",
+              "C": "in-dus-TRI-al",
+              "D": "in-dus-tri-AL"
             },
             "correct_answer": "B"
           },
           {
             "question_number": 38,
+            "context": "solidify",
             "options": {
-              "A": "EX-per-i-ment",
-              "B": "ex-PER-i-ment",
-              "C": "ex-per-i-MENT"
+              "A": "SO-lid-i-fy",
+              "B": "so-LID-i-fy",
+              "C": "so-lid-I-fy",
+              "D": "so-lid-i-FY"
             },
             "correct_answer": "B"
           },
           {
             "question_number": 39,
+            "context": "anticipate",
             "options": {
-              "A": "PRI-ori-ty",
-              "B": "pri-OR-i-ty"
+              "A": "AN-tic-i-pate",
+              "B": "an-TIC-i-pate",
+              "C": "an-tic-I-pate",
+              "D": "an-tic-i-PATE"
             },
             "correct_answer": "B"
           },
           {
             "question_number": 40,
+            "context": "criticism",
             "options": {
-              "A": "PHE-no-me-non",
-              "B": "phe-NO-me-non"
+              "A": "CRIT-i-ci-sm",
+              "B": "crit-I-ci-sm",
+              "C": "crit-i-CI-sm",
+              "D": "crit-i-ci-SM"
             },
-            "correct_answer": "B"
+            "correct_answer": "A"
           },
           {
             "question_number": 41,
+            "context": "panorama",
             "options": {
-              "A": "MER-chan-dis-ing",
-              "B": "mer-CHAN-dis-ing"
+              "A": "PAN-o-ra-ma",
+              "B": "pan-O-ra-ma",
+              "C": "pan-o-RA-ma",
+              "D": "pan-o-ra-MA"
             },
-            "correct_answer": "B"
+            "correct_answer": "C"
           },
           {
             "question_number": 42,
+            "context": "composition",
             "options": {
-              "A": "RE-dun-dan-cy",
-              "B": "re-DUN-dan-cy"
+              "A": "COM-po-si-tion",
+              "B": "com-PO-si-tion",
+              "C": "com-po-SI-tion",
+              "D": "com-po-si-TION"
             },
-            "correct_answer": "B"
+            "correct_answer": "C"
           },
           {
             "question_number": 43,
+            "context": "testimony",
             "options": {
-              "A": "CA-pit-u-late",
-              "B": "ca-PIT-u-late"
+              "A": "TES-ti-mo-ny",
+              "B": "tes-TI-mo-ny",
+              "C": "tes-ti-MO-ny",
+              "D": "tes-ti-mo-NY"
             },
-            "correct_answer": "B"
+            "correct_answer": "A"
           },
           {
             "question_number": 44,
+            "context": "necessitate",
             "options": {
-              "A": "OX-y-mo-ron",
-              "B": "ox-Y-mo-ron"
+              "A": "NE-ces-si-tate",
+              "B": "ne-CES-si-tate",
+              "C": "ne-ces-SI-tate",
+              "D": "ne-ces-si-TATE"
             },
             "correct_answer": "B"
           }
@@ -1807,165 +2117,206 @@
       },
       {
         "section_name": "Section 5",
-        "description": "Emphatic stress / Odd stress pattern",
+        "description": "Odd stress pattern",
+        "instruction": "In the following options lettered A to D, all the words <b>except one</b> have the same stress pattern. Identify the one with the <b>different stress pattern</b>.",
+        "example": {
+          "options": {
+            "A": "away",
+            "B": "apart",
+            "C": "behind",
+            "D": "river"
+          },
+          "answer": "D",
+          "explanation": "A, B and C are stressed on the second syllable, but D is stressed on the first."
+        },
+        "layout": "table",
         "questions": [
           {
             "question_number": 45,
             "options": {
-              "A": "purple",
-              "B": "cassette",
-              "C": "happy",
-              "D": "media"
-            },
-            "correct_answer": "B"
-          },
-          {
-            "question_number": 46,
-            "options": {
-              "A": "relation",
-              "B": "computer",
-              "C": "platonic",
-              "D": "litigant"
+              "A": "location",
+              "B": "palatial",
+              "C": "impartial",
+              "D": "friendliness"
             },
             "correct_answer": "D"
           },
           {
+            "question_number": 46,
+            "options": {
+              "A": "pacify",
+              "B": "ambition",
+              "C": "decision",
+              "D": "invasion"
+            },
+            "correct_answer": "A"
+          },
+          {
             "question_number": 47,
             "options": {
-              "A": "citadel",
-              "B": "comedian",
-              "C": "financial",
-              "D": "musician"
+              "A": "supply",
+              "B": "income",
+              "C": "method",
+              "D": "action"
             },
             "correct_answer": "A"
           },
           {
             "question_number": 48,
             "options": {
-              "A": "guarantee",
-              "B": "afternoon",
-              "C": "generous",
-              "D": "lemonade"
+              "A": "delay",
+              "B": "liver",
+              "C": "about",
+              "D": "resign"
             },
-            "correct_answer": "C"
+            "correct_answer": "B"
           },
           {
             "question_number": 49,
             "options": {
-              "A": "joyride",
-              "B": "gammon",
-              "C": "disturb",
-              "D": "convoy"
+              "A": "prefer",
+              "B": "withdraw",
+              "C": "prefect",
+              "D": "bazaar"
             },
             "correct_answer": "C"
           },
           {
             "question_number": 50,
             "options": {
-              "A": "gallon",
-              "B": "export",
-              "C": "refer",
-              "D": "embrace"
+              "A": "about",
+              "B": "surprise",
+              "C": "colleague",
+              "D": "despite"
             },
-            "correct_answer": "A"
+            "correct_answer": "C"
           },
           {
             "question_number": 51,
             "options": {
-              "A": "daily",
-              "B": "coolant",
-              "C": "danger",
-              "D": "express"
+              "A": "mistake",
+              "B": "response",
+              "C": "access",
+              "D": "success"
             },
-            "correct_answer": "D"
+            "correct_answer": "C"
           },
           {
             "question_number": 52,
             "options": {
-              "A": "cholera",
-              "B": "citation",
-              "C": "orderly",
-              "D": "manager"
+              "A": "extortion",
+              "B": "religion",
+              "C": "apprehend",
+              "D": "immediate"
             },
-            "correct_answer": "B"
+            "correct_answer": "C"
           }
         ]
       },
       {
         "section_name": "Section 6",
-        "description": "Emphatic stress / Sentences",
+        "description": "Emphatic stress",
+        "instruction": "In each of the following sentences, the word that receives the <b>emphatic stress</b> is written in <b>capital letters</b>. From the questions lettered A to D, choose the one to which the given sentence is the appropriate answer.",
+        "example": {
+          "context": "He would END the story differently.",
+          "options": {
+            "A": "Would he start the story differently?",
+            "B": "Would she end the story differently?",
+            "C": "Would he end the song differently?",
+            "D": "Would he end the story normally?"
+          },
+          "answer": "A",
+          "explanation": "\"He would END the story differently\" answers the question, \"Would he start the story differently?\""
+        },
+        "layout": "list",
         "questions": [
           {
             "question_number": 53,
-            "context": "The students submitted the project LATE.",
+            "context": "The last CONCERT was well attended.",
             "options": {
-              "A": "Did the students submit the project early?",
-              "B": "Did the workers submit the project late?"
+              "A": "Was the last concert well advertised?",
+              "B": "Was the first concert well attended?",
+              "C": "Was the last concert poorly attended?",
+              "D": "Was the last party well attended?"
             },
-            "correct_answer": "A"
+            "correct_answer": "D"
           },
           {
             "question_number": 54,
-            "context": "Her last PERFORMANCE was electrifying.",
+            "context": "Her MOTHER served rice for dinner.",
             "options": {
-              "A": "Was her last performance dull?",
-              "B": "Was her first performance electrifying?"
-            },
-            "correct_answer": "A"
-          },
-          {
-            "question_number": 55,
-            "context": "PAUL is a press-photographer.",
-            "options": {
-              "A": "Is Paul a museum-photographer?",
-              "B": "Is James a press-photographer?"
+              "A": "Did his mother serve rice for dinner?",
+              "B": "Did her sister serve rice for dinner?",
+              "C": "Did her mother serve yam for dinner?",
+              "D": "Did her mother serve rice for breakfast?"
             },
             "correct_answer": "B"
           },
           {
-            "question_number": 56,
-            "context": "The pianist received a WARM welcome from the fans.",
+            "question_number": 55,
+            "context": "Bisi loves WHITE dresses.",
             "options": {
-              "A": "Did the actor receive a warm welcome?",
-              "B": "Did the pianist receive a warm welcome from the press?"
+              "A": "Does Bola love white dresses?",
+              "B": "Does Bisi love white trousers?",
+              "C": "Does Bisi hate white dresses?",
+              "D": "Does Bisi love black dresses?"
+            },
+            "correct_answer": "D"
+          },
+          {
+            "question_number": 56,
+            "context": "He wrote the letter on Monday MORNING.",
+            "options": {
+              "A": "Did he post the letter on Monday morning?",
+              "B": "Did he write the letter on Monday evening?",
+              "C": "Did he write the letter on Sunday morning?",
+              "D": "Did she write the letter on Monday morning?"
             },
             "correct_answer": "B"
           },
           {
             "question_number": 57,
-            "context": "James was taken to hospital in a red AMBULANCE.",
+            "context": "Mother wants Aishat to be a DOCTOR.",
             "options": {
-              "A": "Was James taken to school?",
-              "B": "Was James taken to hospital in a red truck?"
+              "A": "Does mother want Zainab to be a doctor?",
+              "B": "Does father want Aishat to be a doctor?",
+              "C": "Does mother want Aishat to be a teacher?",
+              "D": "Did mother oppose Aishat becoming a doctor?"
             },
-            "correct_answer": "B"
+            "correct_answer": "C"
           },
           {
             "question_number": 58,
-            "context": "My SON writes to me every week.",
+            "context": "The teacher praised JOHN'S class for behaving well.",
             "options": {
-              "A": "Does my son write every day?",
-              "B": "Does her son write to me every week?"
+              "A": "Did the principal praise John's class for behaving well?",
+              "B": "Did the teacher praise John's class for behaving badly?",
+              "C": "Did the teacher praise Tom's class for behaving well?",
+              "D": "Did the teacher praise John's team for behaving well?"
             },
             "correct_answer": "C"
           },
           {
             "question_number": 59,
-            "context": "The children were eager to get to the ZOO.",
+            "context": "He loves Mr. Musa's SMILE.",
             "options": {
-              "A": "Were the children eager to get to the park?",
-              "B": "Were the students eager to get to the zoo?"
+              "A": "Does he love Mr. Musa's voice?",
+              "B": "Does she love Mr. Musa's smile?",
+              "C": "Does he love Mrs. Musa's smile?",
+              "D": "Does he dislike Mr. Musa's smile?"
             },
             "correct_answer": "A"
           },
           {
             "question_number": 60,
-            "context": "The principal COUNSELLED the erring students.",
+            "context": "Dupe walks to the mall DAILY.",
             "options": {
-              "A": "Did the teacher counsel the erring students?",
-              "B": "Did the principal punish the erring students?"
+              "A": "Does Dupe walk to work daily?",
+              "B": "Does Bisi walk to the mall daily?",
+              "C": "Does Dupe drive to the mall daily?",
+              "D": "Does Dupe walk to the mall weekly?"
             },
-            "correct_answer": "C"
+            "correct_answer": "D"
           }
         ]
       }

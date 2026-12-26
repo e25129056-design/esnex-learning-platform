@@ -1,0 +1,722 @@
+{
+  "subject": "Commerce",
+  "type": "objective",
+  "questions": [
+    {
+      "id": "com-2023-obj-01",
+      "year": 2023,
+      "number": 1,
+      "question": "Buying and selling products through a network of digital devices is",
+      "options": {
+        "A": "e-transfer",
+        "B": "e-payment",
+        "C": "e-mail",
+        "D": "e-Commerce"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "id": "com-2023-obj-02",
+      "year": 2023,
+      "number": 2,
+      "question": "Which of the following is not a 'factor of production'?",
+      "options": {
+        "A": "Staffing",
+        "B": "Land",
+        "C": "Labour",
+        "D": "Capital"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "id": "com-2023-obj-03",
+      "year": 2023,
+      "number": 3,
+      "question": "Industrial, commercial and service are types of",
+      "options": {
+        "A": "specialisation",
+        "B": "occupation",
+        "C": "manufacturing",
+        "D": "extraction"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "id": "com-2023-obj-04",
+      "year": 2023,
+      "number": 4,
+      "question": "The reward for capital is",
+      "options": {
+        "A": "rent",
+        "B": "profit",
+        "C": "interest",
+        "D": "dividend"
+      },
+      "answer": "C",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "id": "com-2023-obj-05",
+      "year": 2023,
+      "number": 5,
+      "question": "A document in which the internal regulations of a company are stated is",
+      "options": {
+        "A": "Partnership Deed",
+        "B": "Memorandum of Association",
+        "C": "Certificate of Incorporation",
+        "D": "Articles of Association"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "id": "com-2023-obj-06",
+      "year": 2023,
+      "number": 6,
+      "question": "A business that can obtain capital through the sale of shares is a",
+      "options": {
+        "A": "sole proprietorship",
+        "B": "public corporation",
+        "C": "public company",
+        "D": "cooperative society"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "id": "com-2023-obj-07",
+      "year": 2023,
+      "number": 7,
+      "question": "A problem associated with barter is",
+      "options": {
+        "A": "difficulty in collecting debt",
+        "B": "inability to measure what is to be exchanged",
+        "C": "inability to produce enough goods",
+        "D": "poor road network delaying transportation of goods"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "id": "com-2023-obj-08",
+      "year": 2023,
+      "number": 8,
+      "question": "Dissolution of a partnership could arise from",
+      "options": {
+        "A": "fall in output",
+        "B": "death of a member",
+        "C": "non-access to capital",
+        "D": "increase in market share"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "id": "com-2023-obj-09",
+      "year": 2023,
+      "number": 9,
+      "question": "A source of capital to a cooperative society is",
+      "options": {
+        "A": "contribution",
+        "B": "debenture",
+        "C": "ordinary share",
+        "D": "retained profit"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "id": "com-2023-obj-10",
+      "year": 2023,
+      "number": 10,
+      "question": "Which of the following activities does not belong to the extractive industry?",
+      "options": {
+        "A": "Barbing",
+        "B": "Drilling",
+        "C": "Farming",
+        "D": "Mining"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "id": "com-2023-obj-11",
+      "year": 2023,
+      "number": 11,
+      "question": "The excess value of total assets over total liabilities is",
+      "options": {
+        "A": "working capital",
+        "B": "paid-up capital",
+        "C": "capital owned",
+        "D": "borrowed capital"
+      },
+      "answer": "C",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "id": "com-2023-obj-12",
+      "year": 2023,
+      "number": 12,
+      "question": "A voluntary association of businessmen who are not in the same line of business is a",
+      "options": {
+        "A": "bureau de change",
+        "B": "trade union",
+        "C": "trade association",
+        "D": "chamber of commerce"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "id": "com-2023-obj-13",
+      "year": 2023,
+      "number": 13,
+      "question": "A similarity of a private and public company is that they",
+      "options": {
+        "A": "are required to publish their final accounts",
+        "B": "have equal number of members",
+        "C": "receive certificate of incorporation",
+        "D": "sell shares on the stock exchange"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "id": "com-2023-obj-14",
+      "year": 2023,
+      "number": 14,
+      "question": "Which of the following is not a type of security?",
+      "options": {
+        "A": "Debenture",
+        "B": "Overdraft",
+        "C": "Share",
+        "D": "Stock"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "id": "com-2023-obj-15",
+      "year": 2023,
+      "number": 15,
+      "question": "An organisation that could strive for improvement in electricity and telephone services to users is",
+      "options": {
+        "A": "a consumers' association",
+        "B": "an employers' association",
+        "C": "a manufacturers' association",
+        "D": "a trade association"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "id": "com-2023-obj-16",
+      "year": 2023,
+      "number": 16,
+      "question": "The business in which sale of goods involves use of [word missing in book] is a",
+      "options": {
+        "A": "chain store",
+        "B": "mobile shop",
+        "C": "shopping mall",
+        "D": "tied shop"
+      },
+      "answer": "A",
+      "book_answer": "A",
+      "needs_review": true,
+      "note": "A word is missing in the printed question. If it is 'vehicles', the answer is B."
+    },
+    {
+      "id": "com-2023-obj-17",
+      "year": 2023,
+      "number": 17,
+      "question": "The arrangement for the conveyance of goods abroad is performed by the",
+      "options": {
+        "A": "ports authority",
+        "B": "customs and excise authority",
+        "C": "chamber of commerce",
+        "D": "clearing and forwarding agents"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "id": "com-2023-obj-18",
+      "year": 2023,
+      "number": 18,
+      "question": "One of the barriers to foreign trade is",
+      "options": {
+        "A": "trade liberalisation",
+        "B": "removal of tariff",
+        "C": "memorandum of understanding",
+        "D": "imposition of embargo"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "id": "com-2023-obj-19",
+      "year": 2023,
+      "number": 19,
+      "question": "The term 2%/15 net 30 represents a",
+      "options": {
+        "A": "cash discount",
+        "B": "quantity discount",
+        "C": "seasonal discount",
+        "D": "trade discount"
+      },
+      "answer": "A",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "id": "com-2023-obj-20",
+      "year": 2023,
+      "number": 20,
+      "question": "[Cheque: Mawoolu Bank, Banjul, dated 24-04-23, pay Kaslim Olatosu or order D200,000, two parallel lines across it] The instrument is a",
+      "options": {
+        "A": "warrant",
+        "B": "money order",
+        "C": "cheque",
+        "D": "deposit slip"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "id": "com-2023-obj-21",
+      "year": 2023,
+      "number": 21,
+      "question": "[Cheque dated 24-04-23 with two parallel lines across it] The two lines on the instrument show that it is",
+      "options": {
+        "A": "paid",
+        "B": "crossed",
+        "C": "cancelled",
+        "D": "altered"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "id": "com-2023-obj-22",
+      "year": 2023,
+      "number": 22,
+      "question": "[Cheque dated 24-04-23] The instrument will not be valid on",
+      "options": {
+        "A": "October 25, 2023",
+        "B": "September 25, 2023",
+        "C": "July 25, 2023",
+        "D": "June 25, 2023"
+      },
+      "answer": "A",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "id": "com-2023-obj-23",
+      "year": 2023,
+      "number": 23,
+      "question": "The rate at which a country's exports exchange for its imports is",
+      "options": {
+        "A": "terms of trade",
+        "B": "terms of payment",
+        "C": "balance of trade",
+        "D": "balance of payment"
+      },
+      "answer": "A",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "id": "com-2023-obj-24",
+      "year": 2023,
+      "number": 24,
+      "question": "When a seller wishes to be paid before supplying goods, he would send the buyer a",
+      "options": {
+        "A": "consular invoice",
+        "B": "consignment note",
+        "C": "credit note",
+        "D": "proforma invoice"
+      },
+      "answer": "D",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "id": "com-2023-obj-25",
+      "year": 2023,
+      "number": 25,
+      "question": "A bill of lading that is tagged clean means that the goods being delivered are",
+      "options": {
+        "A": "paid for",
+        "B": "on credit",
+        "C": "not damaged",
+        "D": "duty free"
+      },
+      "answer": "C",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "id": "com-2023-obj-26",
+      "year": 2023,
+      "number": 26,
+      "question": "If opening and closing inventories are D500 and D300 and cost of sales is D1,200, the rate of turnover will be",
+      "options": {
+        "A": "4.0 times",
+        "B": "3.0 times",
+        "C": "2.4 times",
+        "D": "1.5 times"
+      },
+      "answer": "B",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "id": "com-2023-obj-27",
+      "year": 2023,
+      "number": 27,
+      "question": "The function of money that makes it generally acceptable is",
+      "options": {
+        "A": "medium of exchange",
+        "B": "standard of deferred payment",
+        "C": "store of value",
+        "D": "unit of account"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "id": "com-2023-obj-28",
+      "year": 2023,
+      "number": 28,
+      "question": "A reduction in the value of a country's currency in relation to that of other countries is",
+      "options": {
+        "A": "inflation",
+        "B": "deflation",
+        "C": "devaluation",
+        "D": "revaluation"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "id": "com-2023-obj-29",
+      "year": 2023,
+      "number": 29,
+      "question": "The penalty paid for not off-loading goods at a port within the stipulated time is",
+      "options": {
+        "A": "charge",
+        "B": "demurrage",
+        "C": "dock due",
+        "D": "freight"
+      },
+      "answer": "B",
+      "book_answer": "D",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "id": "com-2023-obj-30",
+      "year": 2023,
+      "number": 30,
+      "question": "An advantage of road transport over other means of transport is that",
+      "options": {
+        "A": "canteen services are provided during the course of transportation",
+        "B": "packing and loading is easy as activities are handled by experts",
+        "C": "specific vehicles could be used to carry certain loads",
+        "D": "terminal handling is eliminated by door-to-door delivery"
+      },
+      "answer": "D",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "id": "com-2023-obj-31",
+      "year": 2023,
+      "number": 31,
+      "question": "A factor to be considered in selecting a means of transporting fish is the",
+      "options": {
+        "A": "supply of fish",
+        "B": "nature of the fish",
+        "C": "demand for fish",
+        "D": "cost of the fish"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "id": "com-2023-obj-32",
+      "year": 2023,
+      "number": 32,
+      "question": "The bank that conducts research on an economy, thereby identifying obstacles to growth, is the",
+      "options": {
+        "A": "central bank",
+        "B": "commercial bank",
+        "C": "development bank",
+        "D": "mortgage bank"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "id": "com-2023-obj-33",
+      "year": 2023,
+      "number": 33,
+      "question": "An advantage of advertising is that",
+      "options": {
+        "A": "awareness is created on the existence of products",
+        "B": "distribution channels for products are improved",
+        "C": "prices of products are reduced",
+        "D": "quality of products is improved"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "id": "com-2023-obj-34",
+      "year": 2023,
+      "number": 34,
+      "question": "The means by which a firm obtains information before introducing new products is",
+      "options": {
+        "A": "advertising",
+        "B": "market research",
+        "C": "market segmentation",
+        "D": "promotion"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "id": "com-2023-obj-35",
+      "year": 2023,
+      "number": 35,
+      "question": "A duty of the principal to his agent is to",
+      "options": {
+        "A": "stop the sale of goods in transit",
+        "B": "renegotiate agreements made by the agent",
+        "C": "pay the agent for services rendered",
+        "D": "disclose confidential information"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "id": "com-2023-obj-36",
+      "year": 2023,
+      "number": 36,
+      "question": "An element of a valid contract is",
+      "options": {
+        "A": "operation of law",
+        "B": "performance",
+        "C": "capacity to contract",
+        "D": "breach"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "id": "com-2023-obj-37",
+      "year": 2023,
+      "number": 37,
+      "question": "An example of after-sales service is",
+      "options": {
+        "A": "sorting and grading of goods",
+        "B": "provision of price list and terms",
+        "C": "granting of discount",
+        "D": "free replacement of parts"
+      },
+      "answer": "D",
+      "book_answer": "A",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "id": "com-2023-obj-38",
+      "year": 2023,
+      "number": 38,
+      "question": "Which of the following modes of transport could be used to convey both liquid and gas?",
+      "options": {
+        "A": "Tramp",
+        "B": "Tanker",
+        "C": "Ferry",
+        "D": "Aeroplane"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "id": "com-2023-obj-39",
+      "year": 2023,
+      "number": 39,
+      "question": "Advertising designed to sell more of a company's products than other brands is",
+      "options": {
+        "A": "competitive",
+        "B": "indirect",
+        "C": "informative",
+        "D": "persuasive"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "id": "com-2023-obj-40",
+      "year": 2023,
+      "number": 40,
+      "question": "In a contract of sale, the amount deposited with the seller for a particular product by a buyer is",
+      "options": {
+        "A": "acceptance",
+        "B": "counter offer",
+        "C": "consideration",
+        "D": "warranty"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "id": "com-2023-obj-41",
+      "year": 2023,
+      "number": 41,
+      "question": "The use of brand names and trademarks is to",
+      "options": {
+        "A": "control the supply of goods",
+        "B": "make after-sales service possible",
+        "C": "prevent imitation by competitors",
+        "D": "stabilise the prices of goods"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "id": "com-2023-obj-42",
+      "year": 2023,
+      "number": 42,
+      "question": "A disadvantage of privatisation is that",
+      "options": {
+        "A": "there is decline in the supply of goods",
+        "B": "there is less efficiency in the production of goods",
+        "C": "public interest outweighs the profit motive",
+        "D": "income is unevenly distributed"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "id": "com-2023-obj-43",
+      "year": 2023,
+      "number": 43,
+      "question": "Operating a state-owned enterprise with the intention of making more profit is",
+      "options": {
+        "A": "commercialisation",
+        "B": "deregulation",
+        "C": "nationalisation",
+        "D": "privatisation"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "id": "com-2023-obj-44",
+      "year": 2023,
+      "number": 44,
+      "question": "The department that ensures that products are made available to consumers is",
+      "options": {
+        "A": "finance",
+        "B": "marketing",
+        "C": "production",
+        "D": "purchases"
+      },
+      "answer": "B",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "id": "com-2023-obj-45",
+      "year": 2023,
+      "number": 45,
+      "question": "Which of the following is not a form of sales promotion?",
+      "options": {
+        "A": "Free samples",
+        "B": "Demonstrations",
+        "C": "Cash on delivery",
+        "D": "Buy one get one free"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "id": "com-2023-obj-46",
+      "year": 2023,
+      "number": 46,
+      "question": "Divesting government interest in a business to the public is",
+      "options": {
+        "A": "privatisation",
+        "B": "nationalisation",
+        "C": "deregulation",
+        "D": "commercialisation"
+      },
+      "answer": "A",
+      "book_answer": "B",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "id": "com-2023-obj-47",
+      "year": 2023,
+      "number": 47,
+      "question": "The management function concerned with coordinating business resources efficiently is",
+      "options": {
+        "A": "controlling",
+        "B": "motivation",
+        "C": "planning",
+        "D": "organising"
+      },
+      "answer": "D",
+      "book_answer": "C",
+      "note": "Book's printed key looks wrong; corrected. Please confirm with your teacher."
+    },
+    {
+      "id": "com-2023-obj-48",
+      "year": 2023,
+      "number": 48,
+      "question": "An organisational chart is used to",
+      "options": {
+        "A": "determine the departmental objectives and targets",
+        "B": "implement policies on staff welfare",
+        "C": "measure variation in staff performance",
+        "D": "show the hierarchy of staff"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "id": "com-2023-obj-49",
+      "year": 2023,
+      "number": 49,
+      "question": "Which of the following countries is not a member of the European Union?",
+      "options": {
+        "A": "Bolivia",
+        "B": "Denmark",
+        "C": "France",
+        "D": "Greece"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "id": "com-2023-obj-50",
+      "year": 2023,
+      "number": 50,
+      "question": "One of the aims of ECOWAS is to",
+      "options": {
+        "A": "encourage foreign investments",
+        "B": "ensure production of quality goods",
+        "C": "improve transportation and communication",
+        "D": "promote privatisation policies"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    }
+  ]
+}
