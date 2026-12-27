@@ -46,7 +46,7 @@ export default function Navbar({ onUserClick }) {
 
   const navLinks = [
     { label: "Home", to: "/" },
-    { label: "Courses", to: "/courses" },
+    { label: "Subjects", to: "/courses" },
     { label: "Assessments", to: "/assessments" },
     { label: "About", to: "/about" },
     { label: "Contact", to: "/contact" },
