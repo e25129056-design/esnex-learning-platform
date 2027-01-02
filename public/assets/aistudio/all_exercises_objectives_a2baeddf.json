@@ -1,0 +1,1480 @@
+{
+ "subject": "Economics",
+ "source": "Topic exercise book with an answer annex (not past exam papers)",
+ "note": "Options are in order A, B, C, D. book_answer comes from the book's Annex. suggested_answer appears where the book's answer looks wrong. Exercise One Q42-50 and Exercise Five are not included yet (rotated or missing pages).",
+ "exercises": [
+  {
+   "exercise": "One",
+   "topic": "Nature and scope of economics (scarcity, choice, opportunity cost)",
+   "questions": [
+    {
+     "number": 1,
+     "question": "The study of Economics as a subject is concerned mainly with",
+     "options": [
+      "Arranging our wants in order of importance",
+      "Making a choice when faced with limited resources",
+      "Reducing prices to improve the standard of living of the people",
+      "Reducing the money in circulation in a country"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 2,
+     "question": "Which of the following defines Economics most comprehensively?",
+     "options": [
+      "The study of production and distribution of goods",
+      "The study of human behavior in the allocation of scarce resources",
+      "The study of people in a society",
+      "The study of how people in a society can live peacefully"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 3,
+     "question": "The most basic concerns of Economist is to",
+     "options": [
+      "Satisfy all human wants",
+      "Distribute money in a society",
+      "Create human wants",
+      "Allocate limited resources to satisfy human wants"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 4,
+     "question": "Economics studies man's",
+     "options": [
+      "Limited wants and abundant means",
+      "Unlimited wants and scarce means",
+      "Ability to develop the world",
+      "Scale of preference and choice"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 5,
+     "question": "Which of the following is the least appropriate as a meaning of Economics?",
+     "options": [
+      "A study of resource allocation to individuals",
+      "A study of resource allocation to firms",
+      "Scale of preference and choice",
+      "A study of resource allocation by the government"
+     ],
+     "book_answer": "D",
+     "suggested_answer": "C",
+     "reason": "Check the wording of the question in your book. Scale of preference is not itself a meaning of economics."
+    },
+    {
+     "number": 6,
+     "question": "The wants of society are basically",
+     "options": [
+      "Scarce",
+      "Satiable",
+      "Unlimited",
+      "Universal"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 7,
+     "question": "Which of the following described(s) the nature of human wants? (i) They are limited (ii) They are unlimited (iii) They can be graded in the order of importance",
+     "options": [
+      "i, ii, iii",
+      "ii, iii",
+      "i, ii",
+      "i, iii"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 8,
+     "question": "Which of the following do not describe the nature of economic resources? (i) They are limited in supply (ii) They have alternative uses (iii) They are unlimited in supply (iv) They can be put to only one use",
+     "options": [
+      "i and ii",
+      "i and iv",
+      "ii and iv",
+      "iii and iv"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 9,
+     "question": "Adam Smith defined Economics as an inquiry into the",
+     "options": [
+      "Nature and formation of the United Nations",
+      "Nature and causes of instability within nations",
+      "Causes of disunity among nations",
+      "Nature and causes of the wealth of nations"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 10,
+     "question": "Man cannot satisfy all his wants as a result of",
+     "options": [
+      "Choice of resources",
+      "Opportunity cost",
+      "Scarce resources",
+      "Unlimited resources"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 11,
+     "question": "The following are examples of economic goods except",
+     "options": [
+      "Bottled water",
+      "Air",
+      "Household utensils",
+      "Shelter"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 12,
+     "question": "Which of the following best explain the basic problem of society?",
+     "options": [
+      "Scarcity and choice",
+      "Overpopulation",
+      "Limited markets",
+      "Exchange control"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 13,
+     "question": "Most of the problems of economics arises as a result of",
+     "options": [
+      "Competing demand for scarce resources",
+      "Increase in the demand for more good and services",
+      "The desire of producers to supply more goods and services",
+      "The need to reduce the level of poverty"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 14,
+     "question": "Scarcity in Economics arises because",
+     "options": [
+      "The resources available are adequate",
+      "Resources are limited in supply",
+      "Human beings have limited wants",
+      "Individual wants are equal to the resources available"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 15,
+     "question": "\"Economic goods are scarce goods\". The meaning of the word \"scarce\" in this quotation is that",
+     "options": [
+      "There are very few of these goods",
+      "Resources are limited in supply",
+      "The goods are limited in supply",
+      "There are not enough of the goods to meet all wants to the point of satiety"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 16,
+     "question": "Scarcity in Economics generally refers to",
+     "options": [
+      "The shortage of commodity in the market",
+      "Hoarding of goods",
+      "Unlimited demands for goods",
+      "Limited resources"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 17,
+     "question": "The study of Economics enables individual to",
+     "options": [
+      "Change jobs",
+      "Evade taxes",
+      "Accumulate huge wealth",
+      "Make rational decisions"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 18,
+     "question": "Choice is necessitated by the fact that",
+     "options": [
+      "There are unlimited commodities to choose from",
+      "Wants are unlimited",
+      "Limited resources have alternative uses",
+      "There is a scale of preference"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 19,
+     "question": "The consumer has to make a choice because wants are",
+     "options": [
+      "Limited while means are unlimited",
+      "Unlimited and means are also unlimited",
+      "Unlimited while means are limited",
+      "Limited and means are also limited"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 20,
+     "question": "A list of unsatisfied wants of an individual arranged in order of priority is known as",
+     "options": [
+      "Opportunity cost",
+      "Scale of preference",
+      "Effective demand",
+      "Scarcity and choice"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 21,
+     "question": "Which of the following makes choice to be easy and effective?",
+     "options": [
+      "Unlimited wants",
+      "Limited resources",
+      "Opportunity cost",
+      "Scale of preference"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 22,
+     "question": "Which of the following concepts aids a wise selection from several wants?",
+     "options": [
+      "Choice",
+      "Opportunity cost",
+      "Scale of preference",
+      "Scarcity"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 23,
+     "question": "Opportunity cost can be defined as the",
+     "options": [
+      "Wants that are satisfied",
+      "Alternative forgone",
+      "Goods and services enjoyed by consumers",
+      "Money cost incurred for buying a commodity"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 24,
+     "question": "Opportunity cost is also known as",
+     "options": [
+      "Money cost",
+      "Real cost",
+      "The price paid for a commodity purchased",
+      "The cost of production"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 25,
+     "question": "Economist speak of real cost when a person has",
+     "options": [
+      "The opportunity to obtain a high degree of cost minimization",
+      "To forgo one thing in order to have another",
+      "To buy one thing in place of another",
+      "To forgo one thing in order to have money"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 26,
+     "question": "The real cost of commodity is",
+     "options": [
+      "The money cost of the alternative that has to be sacrificed for it",
+      "The alternative that has to be forgone in order to purchase it",
+      "Its price",
+      "The alternative cost involved when the opportunity of buying the commodity is missed"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 27,
+     "question": "The difference between the money cost and the real cost of any item is that",
+     "options": [
+      "Real cost is the alternative forgone while the money cost is the actual amount paid for buying the item",
+      "The real cost is the opportunity cost, while the money cost is the marginal cost",
+      "Money cost is the opportunity cost, while the real cost in monetary terms is the actual cost in monetary terms",
+      "Money cost is always greater than the real cost"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 28,
+     "question": "The 100 cedis which Efua would have used to purchase a textbook was used to buy a T-Shirt. This implies that",
+     "options": [
+      "Efua's real cost is 100 cedis",
+      "Efua's opportunity cost is the T-shirt she bought",
+      "Efua's opportunity cost is the textbook",
+      "Efua's money cost is also the real cost"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 29,
+     "question": "Efua told her sister Ama that the cost of buying her new dress was the shoe she could not buy. Efua's statement refers to",
+     "options": [
+      "Scale of preference",
+      "Opportunity cost",
+      "Scarcity and choice",
+      "Comparative cost"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 30,
+     "question": "Mr. John has D1000. He could buy a radio cassette recorder or a second hand fridge or a standing fan. He likes to buy all the three items. His preference for the items is as they are mentioned above in a descending order. In the situation above, the real cost to John of buying the radio is",
+     "options": [
+      "D100",
+      "The standing fan",
+      "The fridge he could not buy",
+      "The standing fan and fridge he could not buy"
+     ],
+     "book_answer": "C",
+     "note": "Option wording read from a rotated photo."
+    },
+    {
+     "number": 31,
+     "question": "The concept of opportunity cost is important because it",
+     "options": [
+      "Determines the prices of commodities",
+      "Increases the level of economic activities",
+      "Leads to maximum satisfaction of consumers",
+      "Guides in the allocation of scarce resources"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 32,
+     "question": "Economics as a field of study is a",
+     "options": [
+      "Pure science",
+      "Political science",
+      "Social science",
+      "Physical science"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 33,
+     "question": "Economic is a social science because it deals with",
+     "options": [
+      "Material problem of a society",
+      "How people are governed",
+      "A society"
+     ],
+     "book_answer": "A",
+     "note": "Option D was not readable in the photo."
+    },
+    {
+     "number": 34,
+     "question": "Economics is described as a science because it",
+     "options": [
+      "Adopts the use of laboratory experiments",
+      "Involves accurate prediction of human behaviour",
+      "Makes use of controlled experiments",
+      "Uses scientific methods to explain observed phenomena"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 35,
+     "question": "A curve which shows the combinations of commodities that can be produced is",
+     "options": [
+      "An indifference curve",
+      "A production curve",
+      "A production possibility curve",
+      "An equal produce curve"
+     ],
+     "book_answer": "C",
+     "note": "Question stem partly read from a rotated photo."
+    },
+    {
+     "number": 36,
+     "question": "The production possibility curve (PPC) indicates that as more of one good is produced",
+     "options": [
+      "Less of the other good is produced",
+      "The same quantity of other good is produced",
+      "More of the other good is produced",
+      "None of the other good is produced"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 37,
+     "question": "The transformation curve slope indicates the",
+     "options": [
+      "Opportunity cost of one commodity for another",
+      "Opportunity cost of producing two commodities at a time",
+      "Sale of the plant to other investors",
+      "Decrease in the cost of production"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 38,
+     "question": "Production possibility curve shows",
+     "options": [
+      "How goods and services are distributed",
+      "The quality of goods and services produced publicly",
+      "The extent to which demand is satisfied",
+      "The combination of goods that a country can produce"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 39,
+     "question": "For efficient utilization of economic resources, one must avoid",
+     "options": [
+      "Under development of factors production",
+      "Combining resources in the right proportion",
+      "Relating production to specific needs in society",
+      "The application of new techniques of production"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 40,
+     "question": "All the following are major areas of study in economics except",
+     "options": [
+      "Production",
+      "Consumption",
+      "Distribution",
+      "Competition"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 41,
+     "question": "A good has economic value when it",
+     "options": [
+      "Is cheaply produced",
+      "Is relatively scarce",
+      "Is stable in price",
+      "Is produced in abundance"
+     ],
+     "book_answer": "B"
+    }
+   ]
+  },
+  {
+   "exercise": "Two",
+   "topic": "Factors of production and types of production",
+   "questions": [
+    {
+     "number": 1,
+     "question": "The creation of utility can be referred to as",
+     "options": [
+      "Value added",
+      "Profit maximization",
+      "Production",
+      "Entrepreneurship"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 2,
+     "question": "Production can be defined as the",
+     "options": [
+      "Activities involving the extraction of raw materials",
+      "Activities involving the bringing goods to consumers",
+      "Creation of goods and provision of services",
+      "Manufacturing of commodities"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 3,
+     "question": "Which of the following activities is not part of the production process? When the",
+     "options": [
+      "Form of the product is changed",
+      "Product is transported from one place to another",
+      "Product is consumed",
+      "Product is packed"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 4,
+     "question": "The aim of production is to",
+     "options": [
+      "Satisfy the government",
+      "Satisfy human wants",
+      "Make maximum profit",
+      "Minimize cost"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 5,
+     "question": "Production is complete when goods",
+     "options": [
+      "Are manufactured by the firms",
+      "Are stored ready for sale",
+      "Are moved away from the original producers",
+      "And services reach the final consumer"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 6,
+     "question": "The three broad groups of production are",
+     "options": [
+      "Buying, selling and distribution",
+      "Primary, secondary and tertiary",
+      "Extraction, construction and manufacturing",
+      "Extraction, distribution and consumption"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 7,
+     "question": "Products are classified into",
+     "options": [
+      "Capital goods, luxury goods and consumer goods",
+      "Producer goods, capital goods and services",
+      "Durable goods, non-durable goods and consumer goods",
+      "Consumer goods, producer goods and services"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 8,
+     "question": "Economic goods are obtained from",
+     "options": [
+      "Scarce resources",
+      "The market",
+      "The manufacturing industries",
+      "The shops"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 9,
+     "question": "Which of the following is not a primary activity?",
+     "options": [
+      "Fishing",
+      "Farming",
+      "Manufacturing",
+      "Mining"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 10,
+     "question": "Which of the following is not a tertiary production?",
+     "options": [
+      "Banking",
+      "Teaching",
+      "Retailing",
+      "Mining"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 11,
+     "question": "Consumer goods are defined as",
+     "options": [
+      "The things we eat",
+      "The things that are wanted for the satisfaction they yield directly",
+      "All goods that are bought and sold",
+      "Those goods which help to make other goods"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 12,
+     "question": "Producer goods are",
+     "options": [
+      "the goods which producers consume themselves",
+      "the goods which have been made by machines",
+      "the goods which directly satisfy our wants",
+      "those goods which help in the production of other goods"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 13,
+     "question": "Another term for producer goods is",
+     "options": [
+      "Machinery",
+      "Capital goods",
+      "Durable goods",
+      "Plant and machinery"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 14,
+     "question": "The activities concerned with changing the form of one commodity into another belongs to",
+     "options": [
+      "Secondary production",
+      "Commercial activity",
+      "Primary production",
+      "Tertiary production"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 15,
+     "question": "The factors of production are",
+     "options": [
+      "raw materials only",
+      "natural resources and people",
+      "plant, machinery and raw materials",
+      "land, labour, capital and entrepreneurship"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 16,
+     "question": "As a factor of production, land can be defined as",
+     "options": [
+      "the area used for building purpose and farming",
+      "all natural resources",
+      "the earth and mineral in it",
+      "the land used for building factories"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 17,
+     "question": "Capital is defined as",
+     "options": [
+      "money",
+      "all man-made productive assets",
+      "plant and machinery",
+      "wealth"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 18,
+     "question": "The organising factor in production is",
+     "options": [
+      "Land",
+      "Capital",
+      "Labour",
+      "The entrepreneurship"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 19,
+     "question": "Which of the following is not a characteristic of land?",
+     "options": [
+      "Gift of nature",
+      "Geographical immobility",
+      "Receives rent",
+      "Is not subject to diminishing return"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 20,
+     "question": "The reward due to entrepreneurship is termed",
+     "options": [
+      "wage",
+      "profit",
+      "rent",
+      "interest"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 21,
+     "question": "The reward due to land is",
+     "options": [
+      "Interest",
+      "profit",
+      "rent",
+      "wage"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 22,
+     "question": "Which of these is the reward for labour?",
+     "options": [
+      "wage",
+      "Interest",
+      "rent",
+      "profit"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 23,
+     "question": "Which of these is attributable to capital?",
+     "options": [
+      "rent",
+      "profit",
+      "Interest",
+      "wage"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 24,
+     "question": "The supply of labour is influenced by the following factors except",
+     "options": [
+      "the size of the population",
+      "education and training",
+      "the working hours/week",
+      "the age composition of the population"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 25,
+     "question": "Which of the following factors does not affect efficiency of labour?",
+     "options": [
+      "motivation",
+      "the co-operative factors",
+      "number of holidays",
+      "education and training"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 26,
+     "question": "The act of increasing the stock of real capital in an economy is known as",
+     "options": [
+      "capital consumption",
+      "depreciation",
+      "capital formation",
+      "production"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 27,
+     "question": "Which of the following are forms of social capital?",
+     "options": [
+      "machinery and equipment",
+      "public schools and hospitals",
+      "cars and factories",
+      "cash and money at the bank"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 28,
+     "question": "Which of the following is not a function of the entrepreneur?",
+     "options": [
+      "To supply capital for production",
+      "To decide how the other factors should be combined",
+      "To take the risk of production",
+      "To supply the physical effort in production"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 29,
+     "question": "Which of the following does not describe the process of adding to the nation's capital stock?",
+     "options": [
+      "Accumulation",
+      "Investment",
+      "Capital Formation",
+      "Production"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 30,
+     "question": "Land, Labour and Capital are all",
+     "options": [
+      "examples of technology",
+      "natural resources",
+      "productive resources",
+      "locative resources"
+     ],
+     "book_answer": "C"
+    }
+   ]
+  },
+  {
+   "exercise": "Three",
+   "topic": "Economic systems",
+   "questions": [
+    {
+     "number": 1,
+     "question": "Which of the following is not a fundamental economic problem?",
+     "options": [
+      "What to produce",
+      "Method of production",
+      "For whom to produce",
+      "How to enjoy production"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 2,
+     "question": "The decision of what to produce, how to produce and for whom to produce is a basic problem in",
+     "options": [
+      "the command economy",
+      "the mixed economy",
+      "the capital economy",
+      "all economic systems"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 3,
+     "question": "In socialist economy, production and distribution of goods are controlled by the",
+     "options": [
+      "price system",
+      "firms",
+      "government",
+      "consumers"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 4,
+     "question": "An essential characteristic feature of a market economy is",
+     "options": [
+      "government control",
+      "producer control",
+      "government and private control",
+      "consumer sovereignty"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 5,
+     "question": "In a capitalist system, goods are produced for those who",
+     "options": [
+      "want them most but cannot pay for them",
+      "can pay for them but do not want them",
+      "want them and can also pay for them",
+      "are dependent on the labour force"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 6,
+     "question": "An economy which exhibits features of both private and state enterprises is known as a",
+     "options": [
+      "capital economy",
+      "mixed economy",
+      "communist economy",
+      "socialist economy"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 7,
+     "question": "An economic system in which all resources are allocated through the price mechanism is known as",
+     "options": [
+      "a command economy",
+      "market economy",
+      "a mixed economy",
+      "peasant economy"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 8,
+     "question": "The three principal economy units in any system are the",
+     "options": [
+      "traders, industrialists and bankers",
+      "workers, consumers and shareholders",
+      "household, firms and government",
+      "companies, industries and workers"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 9,
+     "question": "A major function of the price mechanism is that it determines the",
+     "options": [
+      "allocation of resources",
+      "amount of national savings",
+      "population of the country",
+      "number of goods to be taxed"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 10,
+     "question": "In a capitalist economy, resources are",
+     "options": [
+      "collectively owned",
+      "publicly owned",
+      "privately owned",
+      "communally owned"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 11,
+     "question": "In which of the following economic system do we have mostly private ownership of resources and individual decision making?",
+     "options": [
+      "Capitalist system",
+      "Socialist system",
+      "Mixed economy",
+      "Traditional system"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 12,
+     "question": "The allocation of resources in a free market economy is performed by",
+     "options": [
+      "the price system",
+      "the banking system",
+      "the central planning body",
+      "the government"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 13,
+     "question": "In a market economy, resources are allocated among competing ends through",
+     "options": [
+      "the government agencies",
+      "the price system",
+      "the central planning authorities",
+      "the banking system"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 14,
+     "question": "In a capitalist economy, wealth is likely to be",
+     "options": [
+      "concentrated in a few hands",
+      "owned by the government only",
+      "evenly distributed",
+      "owned by the traders only"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 15,
+     "question": "The economy of most west African states can best be described as",
+     "options": [
+      "Socialism",
+      "Capitalism",
+      "Mixed",
+      "Welfare"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 16,
+     "question": "One of the advantages of capitalism is that",
+     "options": [
+      "consumers are exploited",
+      "private initiative is discouraged",
+      "efficient allocation of resources is assured",
+      "job security is assured"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 17,
+     "question": "The three major agents of an economic system are the",
+     "options": [
+      "consumer, workers and producers",
+      "markets, offices and banks",
+      "schools, hospitals and universities",
+      "individuals, firms and government"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 18,
+     "question": "The economic system in which the state takes the economic decision through planning is",
+     "options": [
+      "capitalism",
+      "socialism",
+      "traditional economic system",
+      "mixed economic system"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 19,
+     "question": "A mixed economy combines the characteristics of both",
+     "options": [
+      "socialist and capitalist economies",
+      "subsistence and capitalist economies",
+      "exchange and subsistence economies",
+      "capitalism and planned economies"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 20,
+     "question": "Mixed economy refers to a system in which the means of production are controlled by",
+     "options": [
+      "private enterprise and the government",
+      "private individuals",
+      "the government only",
+      "the workers and employers"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 21,
+     "question": "Which of the following problems arise where there are more than one technically possible methods of production?",
+     "options": [
+      "where to produce",
+      "for whom to produce",
+      "how to produce",
+      "what to produce"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 22,
+     "question": "Which of the following results in greater unequal distribution of income?",
+     "options": [
+      "socialism",
+      "capitalism",
+      "mixed economy",
+      "feudalism"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 23,
+     "question": "In a free market economy",
+     "options": [
+      "tools of production are owned by the state",
+      "the level of output is centrally determined by the state",
+      "over production and economic fluctuation can be avoided",
+      "profit rather than need is the motive for production"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 24,
+     "question": "The basic force governing the allocation of resources in a market economy is",
+     "options": [
+      "money supply",
+      "social needs",
+      "consumer demands",
+      "factor prices"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 25,
+     "question": "In a market economy, the decision as to what is to be produced depends on the",
+     "options": [
+      "entrepreneurs",
+      "government",
+      "banks",
+      "consumers"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 26,
+     "question": "In a free market economy, an important function of price is to ensure that",
+     "options": [
+      "industries will be perfectly competitive in the activity",
+      "all goods are equitably distributed",
+      "all needs are satisfied",
+      "resources are used in the most efficient manner"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 27,
+     "question": "Which of the following serves as an incentive for hard work and efficient production in a market economy?",
+     "options": [
+      "Government directives and policies",
+      "Private ownership and government regulation",
+      "Equitable income distribution and profit motives",
+      "Profit motive and private property rights"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 28,
+     "question": "Consumer sovereignty can only be assured in a",
+     "options": [
+      "capitalist economy",
+      "socialist economy",
+      "communist economy",
+      "subsistent economy"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 29,
+     "question": "An institution arrangement established to solve economic problems is known as",
+     "options": [
+      "economic system",
+      "economic development",
+      "economic sanction",
+      "economic growth"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 30,
+     "question": "In a free enterprise economy, the allocation of scarce resources between alternative uses is largely determined",
+     "options": [
+      "by the level of technology",
+      "by the central planning committee",
+      "according to profitability in the product market"
+     ],
+     "book_answer": "C",
+     "note": "Option D was not readable in the photo."
+    },
+    {
+     "number": 31,
+     "question": "An essential characteristic of a market economy is",
+     "options": [
+      "producer surplus",
+      "consumer sovereignty",
+      "consumer surplus",
+      "producer sovereignty"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 32,
+     "question": "Which of the following statements describes a mixed economy?",
+     "options": [
+      "The government produces and distributes all goods and services",
+      "The price system solves all basic economic problems",
+      "The government and the private sector contribute to solve the basic economic problems",
+      "The government supervises the private sector in the production of goods and services"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 33,
+     "question": "The main function of price mechanism is to",
+     "options": [
+      "ensure consumer sovereignty",
+      "enable producers to make profit",
+      "limit consumer demand",
+      "allocate resources among competing wants"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 34,
+     "question": "The assertion that every economic system faces the fundamental problem of scarcity means",
+     "options": [
+      "low productivity",
+      "the opportunity cost of satisfying society's needs",
+      "too much consumption in an economy",
+      "insufficient resources exist to satisfy all the demand in any society"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 35,
+     "question": "An economy in which the government does not control economic activity is known as a",
+     "options": [
+      "socialist economy",
+      "communist economy",
+      "developing economy",
+      "free enterprise economy"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 36,
+     "question": "In which of the following economic systems is the consumer referred to as \"the king\"?",
+     "options": [
+      "planned economy",
+      "mixed economy",
+      "free market economy",
+      "socialist economist"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 37,
+     "question": "In any economy system, which of the following is not an economic problem?",
+     "options": [
+      "what goods and services to produce",
+      "for whom to produce goods and services",
+      "what techniques of production to be adopted",
+      "equal distribution of goods and services"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 38,
+     "question": "The price system refers to the system by which",
+     "options": [
+      "the governments control the prices in the economy",
+      "prices tends to rise to general level",
+      "price allocates resources among consumers and producers",
+      "government allocates resources to consumers and producers"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 39,
+     "question": "A major setback in any mixed economy is",
+     "options": [
+      "that it combines both the capitalism and socialist systems",
+      "the freedom of choice in the production and consumption of goods and services",
+      "that the absence of profit motives in the public sector may reduce incentives for hard work",
+      "the economic decisions are determined by market forces"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 40,
+     "question": "In a socialist economy, prices of commodities are determined by",
+     "options": [
+      "forces of demand and supply",
+      "producers of the commodities",
+      "the central planning authority",
+      "consumers who are sovereign"
+     ],
+     "book_answer": "C"
+    }
+   ]
+  },
+  {
+   "exercise": "Four",
+   "topic": "Basic tools of economic analysis (tables, charts, graphs, mean, median, mode)",
+   "questions": [
+    {
+     "number": 1,
+     "question": "Which of the following is not an advantage of tabular presentation of data? It",
+     "options": [
+      "Enables easy location of required figures",
+      "Makes for easy comparison of figures",
+      "Occupies more space than mathematical equation",
+      "Shows whether the figures are increasing or decreasing"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 2,
+     "has_diagram": true,
+     "question": "The pie chart represents the total population of a school of 1,200. The shaded area of 60° shows the population of the underage pupils. What is the population of the matured students?",
+     "options": [
+      "600",
+      "800",
+      "1,000",
+      "1,200"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 3,
+     "question": "The most frequent occurring value in a given data is the",
+     "options": [
+      "Mode",
+      "Median",
+      "Mean",
+      "Range"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 4,
+     "question": "Which of the following economic tools will best illustrate the relationship between price and quantity demanded of a commodity?",
+     "options": [
+      "Mean",
+      "Range",
+      "Graph",
+      "Pie-Chart"
+     ],
+     "book_answer": "C"
+    },
+    {
+     "number": 5,
+     "question": "The mode of frequency distribution is the",
+     "options": [
+      "Item with lowest frequency",
+      "Average of the distribution",
+      "Middle term of the distribution",
+      "Item with highest frequency"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 6,
+     "has_diagram": true,
+     "question": "The pie-chart represents the sale of a trader in four consecutive days in degrees (Tuesday 45°, Wednesday 115°, Thursday 110°). His sales on Monday is represented by",
+     "options": [
+      "90°",
+      "160°",
+      "235°",
+      "270°"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 7,
+     "question": "The average in a set of data is also the",
+     "options": [
+      "Mode",
+      "Highest",
+      "Range",
+      "Mean"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 8,
+     "question": "The representation of a set of data with a curve is known as",
+     "options": [
+      "Chart",
+      "Graph",
+      "Table",
+      "Schedule"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 9,
+     "question": "The quantities of oranges supplied at different periods are 55, 60, 80, 60, 55, 25, 40, 55, and 35. The median is",
+     "options": [
+      "35",
+      "55",
+      "60",
+      "80"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 10,
+     "question": "Which of the following tools of economic analysis is used when data contains more than one category?",
+     "options": [
+      "Bar charts",
+      "Component bar chart",
+      "Graphs",
+      "Symbolical statement"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 11,
+     "question": "Data presented in tables are usually arranged in",
+     "options": [
+      "Charts and tables",
+      "Rows and columns",
+      "Class intervals",
+      "Processed data"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 12,
+     "question": "A collection of data which have not been processed is known as",
+     "options": [
+      "Frequency",
+      "Raw data",
+      "Class intervals",
+      "Processed data"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 13,
+     "question": "The sum of items divided by the number of items is the",
+     "options": [
+      "Frequency",
+      "Mean",
+      "Median",
+      "Mode"
+     ],
+     "book_answer": "B"
+    },
+    {
+     "number": 14,
+     "question": "Find the median of the following set of scores: 8, 9, 6, 5, 10",
+     "options": [
+      "9",
+      "8",
+      "6",
+      "5"
+     ],
+     "book_answer": "C",
+     "suggested_answer": "B",
+     "reason": "In order 5, 6, 8, 9, 10 the middle score is 8."
+    },
+    {
+     "number": 15,
+     "question": "An arrangement of data in rows and columns is referred to as a",
+     "options": [
+      "Graph",
+      "Bar chart",
+      "Pie chart",
+      "Table"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 16,
+     "question": "Which of the following best describes the mode? The",
+     "options": [
+      "Observation with highest frequency",
+      "Average of two middle numbers",
+      "Item that occupies the middle position",
+      "Different of two extreme values"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 17,
+     "question": "Which of the following best explains the advantage for the use of graphs, tables and charts?",
+     "options": [
+      "They provide quantitative values and visual impression of the relationship between economic variables",
+      "Their use is necessary to make the study of economics scientific",
+      "They can be used to represent unlimited number of economic variables at a time",
+      "They are easy to draw and interpret by every economics student"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 18,
+     "question": "The mean is said to be the most representative of the averages because",
+     "options": [
+      "It is easy to calculate and understand",
+      "It cannot be determined from a frequency diagram",
+      "The mean value may not relate to any of the items in the data",
+      "All the values are used in its calculation"
+     ],
+     "book_answer": "D"
+    },
+    {
+     "number": 19,
+     "question": "The difference between the highest and the lowest in a set of data is the",
+     "options": [
+      "Range",
+      "Median",
+      "Variance",
+      "Mode"
+     ],
+     "book_answer": "A"
+    },
+    {
+     "number": 20,
+     "question": "Which of the following is a measure of central tendency?",
+     "options": [
+      "Percentage",
+      "Graph",
+      "Variance",
+      "Median"
+     ],
+     "book_answer": "D"
+    }
+   ]
+  }
+ ]
+}

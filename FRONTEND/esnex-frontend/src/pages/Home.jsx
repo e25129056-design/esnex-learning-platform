@@ -15,15 +15,19 @@ import {
   Sparkles,
   ChevronLeft,
   ChevronRight,
+  Quote,
+  TrendingUp,
 } from "lucide-react";
 import API from "../api/axios";
 import Footer from "../components/Footer";
+import { useAuth } from "../context/AuthContext";
 import {
   HERO_DEFAULT_IMAGE,
   getSubjectMeta,
   resolveMediaUrl,
   formatDalasi,
 } from "../utils/subjectAssets";
+import { getSocialLinks, SocialPlatformIcon } from "../utils/socialLinks";
 
 const DEFAULT_HERO = {
   badge: "Online Courses & WASSCE Preparation in The Gambia",
@@ -44,24 +48,28 @@ const HIGHLIGHTS = [
     subtitle: "Learn from experienced educators",
     icon: GraduationCap,
     color: "text-[#082B59] bg-[#082B59]/10 dark:text-[#08B7B0] dark:bg-[#08B7B0]/15",
+    getLink: () => "/courses",
   },
   {
     title: "WASSCE Assessments",
     subtitle: "Timed CBT, Essay & Oral prep",
     icon: ClipboardCheck,
     color: "text-[#08B7B0] bg-[#08B7B0]/10",
+    getLink: () => "/assessments",
   },
   {
     title: "Professional Certificates",
     subtitle: "Verified digital credentials & transcripts",
     icon: Award,
     color: "text-[#B45309] bg-[#F5B82E]/20 dark:text-[#F5B82E]",
+    getLink: (user) => (user ? "/progress" : "/about"),
   },
   {
     title: "24/7 Learning Access",
     subtitle: "Study smoothly on desktop or mobile",
     icon: Clock,
     color: "text-[#082B59] bg-[#082B59]/10 dark:text-[#08B7B0] dark:bg-[#08B7B0]/15",
+    getLink: (user) => (user ? "/dashboard" : "/register"),
   },
 ];
 
@@ -85,6 +93,12 @@ const WHY_CHOOSE = [
     icon: BarChart3,
   },
   {
+    title: "Progress Tracking",
+    description:
+      "Follow completed lessons, revision streaks, and quiz growth across every subject so nothing gets left behind.",
+    icon: TrendingUp,
+  },
+  {
     title: "Accessible Anywhere",
     description:
       "Resume lessons on mobile, tablet, or desktop with automatic progress synchronization.",
@@ -98,18 +112,42 @@ const HOW_IT_WORKS = [
     title: "Choose a Subject or Exam",
     description:
       "Browse courses across Sciences, Mathematics, English, Commerce, and Humanities or select a WASSCE mock paper.",
+    ctaLabel: "Browse subjects",
+    getLink: () => "/courses",
   },
   {
     step: "02",
     title: "Learn & Practice Under Exam Timing",
     description:
       "Watch structured video lessons, complete section mastery quizzes, and test readiness with timed CBT assessments.",
+    ctaLabel: "Try assessments",
+    getLink: () => "/assessments",
   },
   {
     step: "03",
     title: "Earn Verified Certificates",
     description:
       "Track your grades on your personal transcript and receive verifiable certificates upon course completion.",
+    ctaLabel: "View progress",
+    getLink: (user) => (user ? "/progress" : "/register"),
+  },
+];
+
+const DEFAULT_PORTAL_SUBJECTS = [
+  {
+    title: "English Language",
+    subject: "english",
+    subtitle: "Objective, Essay & Oral",
+  },
+  {
+    title: "Mathematics",
+    subject: "mathematics",
+    subtitle: "WASSCE Core Paper",
+  },
+  {
+    title: "Physics",
+    subject: "physics",
+    subtitle: "CBT, Theory & Practical",
   },
 ];
 
@@ -147,7 +185,7 @@ const DEFAULT_FALLBACK_COURSES = [
 const DEFAULT_TESTIMONIALS = [
   {
     quote:
-      "ESNex Learning helped me build real confidence before my WASSCE examinations. The timed practice tests feel just like the real hall.",
+      "ESNEX Learning helped me build real confidence before my WASSCE examinations. The timed practice tests feel just like the real hall.",
     name: "Fatou S.",
     role: "WASSCE Candidate",
   },
@@ -175,11 +213,13 @@ function formatPriceDisplay(rawPrice) {
 }
 
 export default function Home() {
+  const { user } = useAuth();
   const [homepage, setHomepage] = useState(null);
   const [liveCourses, setLiveCourses] = useState([]);
   const [liveAssessments, setLiveAssessments] = useState([]);
   const [currentSlideIdx, setCurrentSlideIdx] = useState(0);
   const [isHeroPaused, setIsHeroPaused] = useState(false);
+  const [activeStep, setActiveStep] = useState(0);
 
   useEffect(() => {
     let mounted = true;
@@ -325,14 +365,44 @@ export default function Home() {
       ? homepage.testimonials.slice(0, 3)
       : DEFAULT_TESTIMONIALS;
 
-  const featuresList =
-    Array.isArray(homepage?.features) && homepage.features.length
-      ? homepage.features.slice(0, 4).map((f, idx) => ({
-          title: f.title,
-          description: f.description,
-          icon: WHY_CHOOSE[idx % WHY_CHOOSE.length].icon,
-        }))
-      : WHY_CHOOSE;
+  const featuresList = (() => {
+    const cmsItems = Array.isArray(homepage?.features)
+      ? homepage.features.filter((f) => f && String(f.title || "").trim())
+      : [];
+    const seen = new Set();
+    const combined = [];
+
+    const hasSimilarTopic = (title) => {
+      const t = String(title || "").toLowerCase();
+      if (seen.has(t)) return true;
+      if ((t.includes("analytic") || t.includes("score")) && [...seen].some((s) => s.includes("analytic") || s.includes("score"))) {
+        return true;
+      }
+      if ((t.includes("exam-focused") || t.includes("exam focused") || t.includes("curriculum")) && [...seen].some((s) => s.includes("exam-focused") || s.includes("exam focused") || s.includes("curriculum"))) {
+        return true;
+      }
+      return false;
+    };
+
+    cmsItems.slice(0, 4).forEach((f, idx) => {
+      const key = String(f.title || "").trim().toLowerCase();
+      seen.add(key);
+      combined.push({
+        title: f.title,
+        description: f.description,
+        icon: WHY_CHOOSE[idx % WHY_CHOOSE.length].icon,
+      });
+    });
+
+    for (const fallback of WHY_CHOOSE) {
+      if (combined.length >= 4) break;
+      if (hasSimilarTopic(fallback.title)) continue;
+      seen.add(fallback.title.toLowerCase());
+      combined.push(fallback);
+    }
+
+    return combined.slice(0, 4);
+  })();
 
   return (
     <div className="min-h-screen flex flex-col bg-white dark:bg-slate-950">
@@ -483,30 +553,33 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 2. PLATFORM HIGHLIGHTS (4 Overlapping White Cards) */}
+      {/* 2. PLATFORM HIGHLIGHTS (4 Interactive Overlapping Cards) */}
       <section className="relative z-10 -mt-10 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-5">
           {HIGHLIGHTS.map((item) => {
             const Icon = item.icon;
             return (
-              <div
+              <Link
                 key={item.title}
-                className="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-5 shadow-md flex items-center gap-4"
+                to={item.getLink(user)}
+                className="group relative overflow-hidden bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-5 shadow-md flex items-center gap-4 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-[#08B7B0]/15 hover:border-[#08B7B0]/60 dark:hover:border-[#08B7B0]/60 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#08B7B0]"
               >
+                <span className="absolute bottom-0 left-0 h-0.5 w-full bg-gradient-to-r from-[#08B7B0] to-[#F5B82E] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300" />
                 <div
-                  className={`w-12 h-12 rounded-xl flex items-center justify-center shrink-0 ${item.color}`}
+                  className={`w-12 h-12 rounded-xl flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3 ${item.color}`}
                 >
                   <Icon className="w-6 h-6" />
                 </div>
-                <div className="min-w-0">
-                  <h2 className="text-sm font-bold text-[#082B59] dark:text-white">
+                <div className="min-w-0 flex-1">
+                  <h2 className="text-sm font-bold text-[#082B59] dark:text-white group-hover:text-[#08B7B0] transition-colors">
                     {item.title}
                   </h2>
                   <p className="text-xs text-slate-600 dark:text-slate-400 mt-0.5">
                     {item.subtitle}
                   </p>
                 </div>
-              </div>
+                <ArrowRight className="w-4 h-4 text-[#08B7B0] shrink-0 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" />
+              </Link>
             );
           })}
         </div>
@@ -610,12 +683,13 @@ export default function Home() {
                 return (
                   <div
                     key={feature.title}
-                    className="bg-white dark:bg-slate-950 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm"
+                    className="group relative overflow-hidden bg-white dark:bg-slate-950 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:shadow-[#08B7B0]/10 hover:border-[#08B7B0]/60 dark:hover:border-[#08B7B0]/60"
                   >
-                    <div className="w-11 h-11 rounded-xl bg-[#08B7B0]/10 text-[#08B7B0] flex items-center justify-center mb-4">
+                    <span className="absolute top-0 left-0 h-1 w-full bg-gradient-to-r from-[#08B7B0] to-[#F5B82E] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300" />
+                    <div className="w-11 h-11 rounded-xl bg-[#08B7B0]/10 text-[#08B7B0] flex items-center justify-center mb-4 transition-all duration-300 group-hover:bg-[#08B7B0] group-hover:text-white group-hover:scale-110 group-hover:rotate-3">
                       <Icon className="w-5 h-5" />
                     </div>
-                    <h3 className="text-base font-bold text-[#082B59] dark:text-white mb-1.5">
+                    <h3 className="text-base font-bold text-[#082B59] dark:text-white mb-1.5 group-hover:text-[#08B7B0] transition-colors">
                       {feature.title}
                     </h3>
                     <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
@@ -632,7 +706,7 @@ export default function Home() {
       {/* 5. HOW IT WORKS */}
       <section className="py-14 lg:py-18 bg-white dark:bg-slate-950">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto mb-10">
+          <div className="text-center max-w-2xl mx-auto mb-12">
             <p className="text-xs font-bold uppercase tracking-widest text-[#08B7B0] mb-1.5">
               How It Works
             </p>
@@ -641,23 +715,86 @@ export default function Home() {
             </h2>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-6">
-            {HOW_IT_WORKS.map((item) => (
+          <div className="relative">
+            {/* Animated step connector track (desktop) */}
+            <div className="hidden md:block absolute top-11 left-[16%] right-[16%] h-1 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden pointer-events-none">
               <div
-                key={item.step}
-                className="rounded-xl bg-[#F4F7FB] dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-7"
-              >
-                <span className="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-[#082B59] text-[#F5B82E] font-extrabold text-sm tabular-nums mb-4">
-                  {item.step}
-                </span>
-                <h3 className="text-lg font-bold text-[#082B59] dark:text-white mb-2">
-                  {item.title}
-                </h3>
-                <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                  {item.description}
-                </p>
-              </div>
-            ))}
+                className="h-full bg-gradient-to-r from-[#08B7B0] to-[#F5B82E] rounded-full transition-all duration-500 ease-out"
+                style={{ width: `${(activeStep / (HOW_IT_WORKS.length - 1)) * 100}%` }}
+              />
+            </div>
+
+            <div className="grid md:grid-cols-3 gap-6 relative z-10">
+              {HOW_IT_WORKS.map((item, idx) => {
+                const isActive = idx === activeStep;
+                const isReached = idx <= activeStep;
+                return (
+                  <Link
+                    key={item.step}
+                    to={item.getLink(user)}
+                    onMouseEnter={() => setActiveStep(idx)}
+                    onFocus={() => setActiveStep(idx)}
+                    className={`group relative rounded-xl border p-6 sm:p-7 flex flex-col justify-between transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#08B7B0] ${
+                      isActive
+                        ? "bg-white dark:bg-slate-900 border-[#08B7B0] -translate-y-2 shadow-xl shadow-[#08B7B0]/15"
+                        : "bg-[#F4F7FB] dark:bg-slate-900/80 border-slate-200 dark:border-slate-800 hover:-translate-y-1.5 hover:border-[#08B7B0]/60 hover:shadow-lg"
+                    }`}
+                  >
+                    <div>
+                      <div className="flex items-center justify-between mb-5">
+                        <span
+                          className={`inline-flex items-center justify-center w-11 h-11 rounded-xl font-extrabold text-sm tabular-nums transition-all duration-300 ${
+                            isActive
+                              ? "bg-[#08B7B0] text-white scale-110 shadow-lg shadow-[#08B7B0]/35 ring-4 ring-[#08B7B0]/20"
+                              : isReached
+                              ? "bg-[#082B59] text-[#F5B82E] ring-2 ring-[#08B7B0]/40"
+                              : "bg-[#082B59] text-[#F5B82E]"
+                          }`}
+                        >
+                          {item.step}
+                        </span>
+                        {idx < HOW_IT_WORKS.length - 1 && (
+                          <ChevronRight
+                            className={`hidden md:block w-5 h-5 transition-all duration-300 ${
+                              isActive
+                                ? "text-[#08B7B0] translate-x-1"
+                                : "text-slate-300 dark:text-slate-700"
+                            }`}
+                          />
+                        )}
+                      </div>
+                      <h3
+                        className={`text-lg font-bold mb-2 transition-colors ${
+                          isActive
+                            ? "text-[#08B7B0]"
+                            : "text-[#082B59] dark:text-white group-hover:text-[#08B7B0]"
+                        }`}
+                      >
+                        {item.title}
+                      </h3>
+                      <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                        {item.description}
+                      </p>
+                    </div>
+
+                    <div
+                      className={`mt-5 pt-4 border-t border-slate-200/80 dark:border-slate-800 inline-flex items-center gap-1.5 text-xs font-bold transition-colors ${
+                        isActive
+                          ? "text-[#08B7B0]"
+                          : "text-[#082B59] dark:text-slate-300 group-hover:text-[#08B7B0]"
+                      }`}
+                    >
+                      <span>{item.ctaLabel}</span>
+                      <ArrowRight
+                        className={`w-3.5 h-3.5 transition-transform duration-300 ${
+                          isActive ? "translate-x-1" : "group-hover:translate-x-1"
+                        }`}
+                      />
+                    </div>
+                  </Link>
+                );
+              })}
+            </div>
           </div>
         </div>
       </section>
@@ -694,24 +831,37 @@ export default function Home() {
             <div className="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3">
               {(liveAssessments.length > 0
                 ? liveAssessments.slice(0, 3)
-                : [
-                    { title: "English Language", subject: "Objective & Oral" },
-                    { title: "Mathematics", subject: "WASSCE Core Paper" },
-                    { title: "Science & Physics", subject: "CBT & Practical" },
-                  ]
-              ).map((item, idx) => (
-                <Link
-                  key={item._id || idx}
-                  to="/assessments"
-                  className="flex items-center justify-between p-4 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 transition-colors"
-                >
-                  <div>
-                    <p className="text-sm font-bold text-white">{item.title}</p>
-                    <p className="text-xs text-slate-300">{item.subject || "WASSCE Assessment"}</p>
-                  </div>
-                  <ArrowRight className="w-4 h-4 text-[#F5B82E] shrink-0" />
-                </Link>
-              ))}
+                : DEFAULT_PORTAL_SUBJECTS
+              ).map((item, idx) => {
+                const targetUrl = item.subject
+                  ? `/assessment/subject/${encodeURIComponent(item.subject)}`
+                  : item._id
+                  ? `/assessment/${item._id}`
+                  : "/assessments";
+                const displayTitle = item.name || item.title || item.subject || "WASSCE Assessment";
+                const normalizedTitle = String(displayTitle).trim().toLowerCase();
+                const normalizedSubject = String(item.subject || "").trim().toLowerCase();
+                const displaySub =
+                  item.subtitle ||
+                  (normalizedSubject && normalizedSubject !== normalizedTitle
+                    ? item.subject
+                    : "WASSCE Assessment");
+                return (
+                  <Link
+                    key={item._id || item.subject || idx}
+                    to={targetUrl}
+                    className="group flex items-center justify-between p-4 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 hover:border-[#F5B82E]/70 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/15"
+                  >
+                    <div className="min-w-0 pr-3">
+                      <p className="text-sm font-bold text-white group-hover:text-[#F5B82E] transition-colors truncate">
+                        {displayTitle}
+                      </p>
+                      <p className="text-xs text-slate-300 truncate">{displaySub}</p>
+                    </div>
+                    <ArrowRight className="w-4 h-4 text-[#F5B82E] shrink-0 transition-transform duration-300 group-hover:translate-x-1.5" />
+                  </Link>
+                );
+              })}
             </div>
           </div>
         </div>
@@ -746,27 +896,31 @@ export default function Home() {
                 return (
                   <article
                     key={idx}
-                    className="rounded-xl bg-[#F4F7FB] dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between gap-6"
+                    className="group relative overflow-hidden rounded-xl bg-[#F4F7FB] dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between gap-6 transition-all duration-300 hover:-translate-y-1.5 hover:bg-white dark:hover:bg-slate-800/80 hover:border-[#08B7B0]/60 dark:hover:border-[#08B7B0]/60 hover:shadow-xl hover:shadow-[#082B59]/10 dark:hover:shadow-[#08B7B0]/10"
                   >
-                    <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
-                      &ldquo;{item.quote}&rdquo;
-                    </p>
-                    <div className="flex items-center gap-3 pt-4 border-t border-slate-200 dark:border-slate-800">
+                    <span className="absolute bottom-0 left-0 h-1 w-full bg-gradient-to-r from-[#08B7B0] to-[#F5B82E] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300" />
+                    <div className="space-y-3">
+                      <Quote className="w-6 h-6 text-[#08B7B0]/40 group-hover:text-[#08B7B0] group-hover:scale-110 transition-all duration-300" />
+                      <p className="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                        &ldquo;{item.quote}&rdquo;
+                      </p>
+                    </div>
+                    <div className="flex items-center gap-3 pt-4 border-t border-slate-200 dark:border-slate-800 group-hover:border-[#08B7B0]/30 transition-colors">
                       {hasCustomAvatar ? (
                         <img
                           src={resolveMediaUrl(item.photoUrl, HERO_DEFAULT_IMAGE)}
                           alt={`${item.name}, ESNEX Learning student`}
                           loading="lazy"
                           decoding="async"
-                          className="w-10 h-10 rounded-full object-cover"
+                          className="w-10 h-10 rounded-full object-cover transition-all duration-300 group-hover:ring-2 group-hover:ring-[#08B7B0] group-hover:scale-105"
                         />
                       ) : (
-                        <div className="w-10 h-10 rounded-full bg-[#082B59] text-white flex items-center justify-center text-xs font-bold shrink-0">
+                        <div className="w-10 h-10 rounded-full bg-[#082B59] group-hover:bg-[#08B7B0] text-white flex items-center justify-center text-xs font-bold shrink-0 transition-all duration-300 group-hover:ring-2 group-hover:ring-[#08B7B0]/40 group-hover:scale-105">
                           {initials}
                         </div>
                       )}
                       <div>
-                        <p className="text-sm font-bold text-[#082B59] dark:text-white">
+                        <p className="text-sm font-bold text-[#082B59] dark:text-white group-hover:text-[#08B7B0] transition-colors">
                           {item.name}
                         </p>
                         <p className="text-xs text-slate-500 dark:text-slate-400">{item.role}</p>
@@ -804,6 +958,62 @@ export default function Home() {
                 Browse Courses
               </Link>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 8.5 FOLLOW ESNEX SOCIAL MEDIA SECTION */}
+      <section className="py-12 lg:py-16 bg-white dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-2xl mx-auto mb-10 space-y-2">
+            <p className="text-xs font-bold uppercase tracking-widest text-[#08B7B0]">
+              Stay Connected
+            </p>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#082B59] dark:text-white">
+              Follow ESNEX
+            </h2>
+            <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed">
+              Students, parents, and visitors — follow ESNEX Learning for free learning resources, platform announcements, WASSCE preparation tips, and new educational content.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {getSocialLinks(homepage).map((item) => (
+              <a
+                key={item.key}
+                href={item.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Follow ESNEX Learning on ${item.label}`}
+                className="group relative overflow-hidden rounded-xl bg-[#F4F7FB] dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between gap-5 transition-all duration-300 hover:-translate-y-1.5 hover:bg-white dark:hover:bg-slate-800/80 hover:border-[#08B7B0]/60 hover:shadow-xl hover:shadow-[#082B59]/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#08B7B0]"
+              >
+                <span className="absolute bottom-0 left-0 h-1 w-full bg-gradient-to-r from-[#08B7B0] to-[#F5B82E] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300" />
+                <div className="space-y-4">
+                  <div className="flex items-center justify-between gap-3">
+                    <div
+                      className={`w-12 h-12 rounded-xl flex items-center justify-center shadow-sm transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3 ${item.badgeClass}`}
+                    >
+                      <SocialPlatformIcon platform={item.key} className="w-6 h-6" />
+                    </div>
+                    <ArrowRight className="w-4 h-4 text-[#08B7B0] transition-transform duration-300 group-hover:translate-x-1" />
+                  </div>
+                  <div>
+                    <h3 className="text-lg font-extrabold text-[#082B59] dark:text-white group-hover:text-[#08B7B0] transition-colors">
+                      {item.label}
+                    </h3>
+                    <p className="text-xs font-semibold text-[#08B7B0] mt-0.5">
+                      {item.handle}
+                    </p>
+                    <p className="text-sm text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">
+                      {item.description}
+                    </p>
+                  </div>
+                </div>
+                <span className="text-xs font-bold text-[#082B59] dark:text-slate-200 group-hover:text-[#08B7B0] transition-colors">
+                  Visit {item.label} &rarr;
+                </span>
+              </a>
+            ))}
           </div>
         </div>
       </section>

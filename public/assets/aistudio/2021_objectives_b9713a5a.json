@@ -1,0 +1,573 @@
+{
+ "subject": "Economics",
+ "year": 2021,
+ "paper": "Paper 1 Objective Test",
+ "note": "Options are in order A, B, C, D. suggested_answer appears where the book's answer looks wrong.",
+ "questions": [
+  {
+   "number": 1,
+   "question": "The study of economics is important to every society because it",
+   "options": [
+    "enables individuals to satisfy all their wants",
+    "helps in the utilization of scarce resources",
+    "helps producers to know what to produce",
+    "restores equilibrium between producers and customers"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 2,
+   "question": "A customer with $10 needs a dress, a pair of shoes, a handbag and jewellery costing $20, $10, $7 and $3 respectively. The opportunity cost of buying the pair of shoes is the",
+   "options": [
+    "dress",
+    "jewellery",
+    "handbag and jewellery",
+    "dress and jewellery"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 3,
+   "question": "The distinguishing function of an entrepreneur is",
+   "options": [
+    "planning",
+    "control",
+    "risk-bearing",
+    "management"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 4,
+   "question": "When a commodity market operates without government interference, commodities are distributed through",
+   "options": [
+    "government distribution agencies",
+    "the operation of price mechanism",
+    "a central planning committee",
+    "retailers only"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 5,
+   "question": "One way of obtaining the median of a given data is to",
+   "options": [
+    "sum the value and divide by the number of items",
+    "arrange the data in ascending order and subtract each item from the mean",
+    "arrange the data in descending order and add each item to the least",
+    "arrange the data in either ascending or descending order and find what item divides the set in two equal parts"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 6,
+   "question": "An increase in rice harvest, all things being equal, may cause",
+   "options": [
+    "price to increase substantially",
+    "price to fall substantially",
+    "demand to fall substantially",
+    "farmer's incomes to be more than doubled"
+   ],
+   "book_answer": "D",
+   "suggested_answer": "B"
+  },
+  {
+   "number": 7,
+   "question": "The demand for wood and labour is an example of",
+   "options": [
+    "effective demand",
+    "complementary demand",
+    "derived demand",
+    "competitive demand"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 8,
+   "question": "What will be the reaction of consumers in a market if there is a fall in the price of the substitute of commodity X?",
+   "options": [
+    "Price of commodity X will increase",
+    "Demand for substitute of commodity X will decrease",
+    "Demand for commodity X will decrease",
+    "Supply of both commodity X and its substitute will increase"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 9,
+   "question": "An increase in market supply is caused by the following factors except",
+   "options": [
+    "an improvement in innovation and technology",
+    "an increase in the price of the commodity",
+    "a reduction in the cost of raw materials",
+    "a favourable weather condition"
+   ],
+   "book_answer": "D",
+   "suggested_answer": "B"
+  },
+  {
+   "number": 10,
+   "question": "The coefficient of price elasticity of supply of land is usually",
+   "options": [
+    "one",
+    "greater than one",
+    "zero",
+    "less than one"
+   ],
+   "book_answer": "D",
+   "suggested_answer": "C"
+  },
+  {
+   "number": 11,
+   "question": "The price of soap rose from $10 to $20, causing a trader to increase her supply from 50 to 120 boxes per week. This makes supply",
+   "options": [
+    "unitary elastic",
+    "perfectly inelastic",
+    "fairly elastic",
+    "inelastic"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 12,
+   "question": "A leftward shift in the supply curve for a commodity indicates",
+   "options": [
+    "an increase in quantity supplied",
+    "a decrease in supply",
+    "a reduction in quantity supplied",
+    "an increase in supply"
+   ],
+   "book_answer": "A",
+   "suggested_answer": "B"
+  },
+  {
+   "number": 13,
+   "question": "Market supply may increase if there is an increase in the",
+   "options": [
+    "price of the product",
+    "prices of factors of production",
+    "tax paid on raw materials",
+    "subsidies on raw materials"
+   ],
+   "book_answer": "A",
+   "suggested_answer": "D"
+  },
+  {
+   "number": 14,
+   "question": "Governments can increase farmers' incomes by",
+   "options": [
+    "fixing maximum prices",
+    "fixing minimum prices",
+    "encouraging them to produce surplus output",
+    "increasing taxes on inputs"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 15,
+   "question": "When market supply increases, the equilibrium price",
+   "options": [
+    "rises and quantity falls",
+    "falls and quantity rises",
+    "and quantity increase",
+    "and quantity fall"
+   ],
+   "book_answer": "A",
+   "suggested_answer": "B"
+  },
+  {
+   "number": 16,
+   "question": "The supply of mangoes is represented as P = 0.3Q, where P is the price ($) and Q is the quantity. What is P when Q is 50?",
+   "options": [
+    "$1.50",
+    "$15.00",
+    "$150.03",
+    "$166.67"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 17,
+   "question": "The output of an extra unit is referred to as",
+   "options": [
+    "output of the input",
+    "marginal product of the input",
+    "average product of the input",
+    "utility of the input employed"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 18,
+   "question": "The law of diminishing returns is applicable to the",
+   "options": [
+    "fixed inputs of production",
+    "variable factors of production",
+    "plants and machinery of the firm",
+    "equipment and other capital"
+   ],
+   "book_answer": "A",
+   "suggested_answer": "B"
+  },
+  {
+   "number": 19,
+   "context": "Output (bags of rice): 0, 10, 20, 30, 40, 50, 60. Total cost ($): 100, 200, 300, 380, 440, 520, 600. For questions 19 and 20.",
+   "question": "The fixed cost of production is",
+   "options": [
+    "$100",
+    "$200",
+    "$300",
+    "$600"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 20,
+   "question": "The average cost of producing 40 bags of rice is",
+   "options": [
+    "$10",
+    "$11",
+    "$60",
+    "$80"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 21,
+   "question": "The relationship between the marginal revenue (MR) and the average revenue (AR) of a monopolist is that the marginal revenue curve",
+   "options": [
+    "is above the average revenue curve",
+    "slopes down to the right and is below the AR curve",
+    "and the AR curve are downward sloping and are identical",
+    "is vertical while the average revenue curve is horizontal"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 22,
+   "question": "A major source of finance to the Railway Corporation in West African countries is",
+   "options": [
+    "sale of shares",
+    "government subvention",
+    "trade credit",
+    "surplus"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 23,
+   "question": "Separation of ownership of resources and their control is mostly found in a",
+   "options": [
+    "sole proprietorship",
+    "partnership",
+    "joint stock company",
+    "consumer co-operative"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 24,
+   "question": "By-passing the middlemen in the chain of distribution can lead to",
+   "options": [
+    "a problem of unemployment of labour",
+    "the creation of artificial scarcity",
+    "high prices of goods and services",
+    "an increase in government tax revenue"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 25,
+   "question": "Two factors which can improve the efficiency of labour are",
+   "options": [
+    "population size and age of retirement",
+    "school leaving age and number of disabled workers",
+    "work environment and health status of workers",
+    "school leaving age and number of part-time workers"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 26,
+   "context": "Age distribution: 0-15: 30%, 16-40: 45%, 41-60: 15%, over 60: 10%. For questions 26 and 27.",
+   "question": "What is the percentage of the working population?",
+   "options": [
+    "75%",
+    "60%",
+    "45%",
+    "15%"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 27,
+   "question": "What is the dependency ratio?",
+   "options": [
+    "2:3",
+    "3:2",
+    "1:2",
+    "6:1"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 28,
+   "question": "The supply of land for agricultural purpose can be increased through",
+   "options": [
+    "the introduction of mechanized farming",
+    "reclamation and irrigation",
+    "increase in prices of land",
+    "conversion of building sites to farmlands"
+   ],
+   "book_answer": "A",
+   "suggested_answer": "B"
+  },
+  {
+   "number": 29,
+   "question": "Non-economic factors that influence the location of firms include",
+   "options": [
+    "the existence of required materials for production",
+    "availability of population of buyers",
+    "adequate supply of power, good road and rail network",
+    "the activities of politicians in deciding location of firms"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 30,
+   "question": "Which of the following is not an argument for the policy of privatization in West Africa?",
+   "options": [
+    "To make businesses more profitable",
+    "Government is able to participate and control the operation of the privatized businesses",
+    "Members of the public are able to acquire shares",
+    "It encourages the inflow of capital and expertise from local and foreign sources"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 31,
+   "context": "GDP $2800, net factor income from abroad $250, depreciation $700, indirect taxes $120. For questions 31 and 32.",
+   "question": "What is the country's Gross National Product (GNP)?",
+   "options": [
+    "$3,050",
+    "$2,680",
+    "$2,350",
+    "$2,100"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 32,
+   "question": "What is the country's Net National Product (NNP) at factor cost?",
+   "options": [
+    "$3,050",
+    "$2,680",
+    "$2,230",
+    "$2,220"
+   ],
+   "book_answer": "C",
+   "note": "Option C is covered in the photo; its value is taken from the book's working."
+  },
+  {
+   "number": 33,
+   "question": "The standard of living in two countries can be compared using the",
+   "options": [
+    "number of industries in each country",
+    "size of their arms and ammunition",
+    "size of their national incomes only",
+    "gross national product per head"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 34,
+   "question": "Government can curb inflation by",
+   "options": [
+    "encouraging banks to lend for any purpose",
+    "increasing her own expenditure",
+    "buying treasury bills in the open market",
+    "selling securities in the open market"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 35,
+   "question": "Functions of money does not include",
+   "options": [
+    "store of value",
+    "medium of exchange",
+    "standard of deferred payment",
+    "general acceptability"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 36,
+   "question": "Demand-pull inflation can be as a result of",
+   "options": [
+    "increase in the cost of production",
+    "excessive supply of foodstuff",
+    "deficit financing by the government",
+    "increase in import duties"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 37,
+   "question": "An increase in cash ratio by the central bank will",
+   "options": [
+    "increase the supply of money",
+    "increase bank's lending",
+    "encourage borrowing",
+    "reduce the supply of money"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 38,
+   "question": "When a government cuts down her expenditure to reduce inflation, she has embarked on",
+   "options": [
+    "a restrictive fiscal policy",
+    "an expansionary monetary policy",
+    "physical policy",
+    "implementing budget deficit"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 39,
+   "question": "To enable the government of a country to increase its tax revenue, it will be advisable for it to increase taxes on",
+   "options": [
+    "textile materials with elastic demand",
+    "alcoholic beverages with inelastic demand",
+    "agricultural products with inelastic supply",
+    "luxury goods with elastic supply"
+   ],
+   "book_answer": "A",
+   "suggested_answer": "B"
+  },
+  {
+   "number": 40,
+   "question": "People who dispose of their assets are expected to pay",
+   "options": [
+    "value added tax",
+    "capital gains tax",
+    "expenditure tax",
+    "sales tax"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 41,
+   "question": "A floating exchange rate means that the exchange rate is fixed by the",
+   "options": [
+    "central bank of the country",
+    "forces of demand and supply",
+    "International Monetary Fund (IMF)",
+    "Ministry of Finance"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 42,
+   "question": "A measure that can be adopted to correct a country's balance of payments deficit is to",
+   "options": [
+    "allow the currency to appreciate to encourage imports",
+    "allow the currency to depreciate to encourage imports",
+    "adopt import substitution strategy",
+    "restrict trade with all countries"
+   ],
+   "book_answer": "A",
+   "suggested_answer": "C"
+  },
+  {
+   "number": 43,
+   "question": "Records of a country's invisible trade are recorded in her",
+   "options": [
+    "trade account",
+    "capital account",
+    "current account",
+    "financial account"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 44,
+   "question": "If a country's import bill is high, she can encourage exports by",
+   "options": [
+    "allowing her currency to depreciate",
+    "allowing her currency to appreciate",
+    "liberalizing importation",
+    "increasing taxes on all locally produced goods"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 45,
+   "question": "If a country imposes a barrier on trade, the resultant effect will be",
+   "options": [
+    "a halt in buying and selling",
+    "high quality goods from local industries",
+    "an increase in the demand for locally produced goods",
+    "shutdown of infant industries"
+   ],
+   "book_answer": "B",
+   "suggested_answer": "C"
+  },
+  {
+   "number": 46,
+   "question": "A country may be able to earn more from exports if she",
+   "options": [
+    "increases her export duty",
+    "devalues her currency",
+    "increases her import duty",
+    "allows her currency to appreciate"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 47,
+   "question": "A customs union is an economic grouping which has",
+   "options": [
+    "free movement of factors of production",
+    "common tariffs against non-members",
+    "common currency for trading",
+    "common military defence"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 48,
+   "question": "Balance of payments and trade problems that arose after the world wars were resolved by the",
+   "options": [
+    "International Bank for Reconstruction and Development",
+    "International Monetary Fund",
+    "African Development Bank",
+    "Organization of Petroleum Exporting Countries"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 49,
+   "question": "Examples of land that are non-renewable include",
+   "options": [
+    "marshy and water-logged land",
+    "farmlands already used for many years",
+    "some natural resources such as natural gas",
+    "oxygen and carbon dioxide in the atmosphere"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 50,
+   "question": "Abundant natural resources do not contribute to economic growth in developing countries because of",
+   "options": [
+    "high rate of inflation",
+    "urban congestion",
+    "over-reliance on multiple commodities",
+    "mismanagement and corruption"
+   ],
+   "book_answer": "D"
+  }
+ ]
+}

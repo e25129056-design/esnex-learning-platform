@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import API from "../api/axios";
-import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { Award, ClipboardCheck, ArrowRight, BookOpen } from "lucide-react";
 
@@ -41,8 +40,6 @@ export default function Result() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F4F7FB] dark:bg-slate-950">
-      <Navbar />
-
       <div className="bg-[#082B59] text-white py-10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>

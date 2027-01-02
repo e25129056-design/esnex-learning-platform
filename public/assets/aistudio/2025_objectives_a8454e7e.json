@@ -1,0 +1,569 @@
+{
+ "subject": "Economics",
+ "year": 2025,
+ "paper": "Paper 1 Objective Test",
+ "note": "Options are in order A, B, C, D. suggested_answer appears where the book's answer looks wrong.",
+ "questions": [
+  {
+   "number": 1,
+   "question": "One advantage of a free market economy is that it",
+   "options": [
+    "Gives incentives for innovation",
+    "Guarantees full employment of labour",
+    "Allocates resources to produce public goods",
+    "Guarantees income equality"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 2,
+   "question": "Goods X has a price elasticity of demand of 0.25. This means it",
+   "options": [
+    "Is a luxury goods",
+    "Has many close substitutes",
+    "Has few substitutes",
+    "Is not purchased out of habit"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 3,
+   "question": "The monopolist's price is always",
+   "options": [
+    "Lower than his production cost per unit",
+    "Lower than average revenue",
+    "Higher than marginal revenue",
+    "Higher than average revenue"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 4,
+   "question": "Which of the following items is not an asset to commercial banks?",
+   "options": [
+    "Physical buildings and equipment",
+    "Shareholders funds",
+    "Vehicle and office equipment",
+    "Loans granted to customers"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 5,
+   "question": "A long-term adverse balance of payments can be corrected by",
+   "options": [
+    "Revaluing the domestic currency",
+    "Reducing or removing export duties",
+    "Receiving gifts from other countries",
+    "Using up foreign currency reserves"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 6,
+   "question": "A factor that positively influences the precautionary motive for holding money is",
+   "options": [
+    "Convenient system of payment",
+    "High rate of interest",
+    "High degree of uncertainty",
+    "Short interval between paydays"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 7,
+   "question": "When a firm increases the quantities of its variable factor given a fixed factor, the",
+   "options": [
+    "Marginal product of the variable factor rises and later falls",
+    "Marginal product of the variable factor will decrease continuously",
+    "Average product will decline and later increase",
+    "Total product will rise continuously"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 8,
+   "question": "An industry whose products lose considerable weight after processing must be sited close to the",
+   "options": [
+    "Source of raw material",
+    "Market",
+    "Skilled labour",
+    "Source of power"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 9,
+   "question": "The national income figure is limited as a measure of standard of living because the",
+   "options": [
+    "Value of money is constant",
+    "Prices of commodities remain stable",
+    "Working conditions are uniform in all countries",
+    "Real composition of output is not fully known"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 10,
+   "question": "Other things being equal, a contraction in the amount of money in circulation will",
+   "options": [
+    "Lead to a fall in the value of money",
+    "Increase aggregate demand for commodities",
+    "Cause the value of money to rise",
+    "Result in an increase in price level"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 11,
+   "question": "A factor that may cause the national income to be overstated is the",
+   "options": [
+    "Inclusion of the output of subsistence producers",
+    "Inclusion of wages of house-keepers",
+    "Inclusion of pension payments to retirees",
+    "Use of value-added method for its calculation"
+   ],
+   "book_answer": "A",
+   "suggested_answer": "C",
+   "reason": "Pensions are transfer payments, so counting them overstates national income."
+  },
+  {
+   "number": 12,
+   "question": "If a typist is laid-off because he is not computer literate then he is facing",
+   "options": [
+    "Seasonal unemployment",
+    "Cyclical unemployment",
+    "Frictional unemployment",
+    "Structural unemployment"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 13,
+   "question": "In a deficit budget, the expected revenue would be",
+   "options": [
+    "Lower than proposed expenditure",
+    "Higher than proposed expenditure",
+    "Falling as consumer's incomes increases",
+    "Equal to proposed expenditure"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 14,
+   "question": "The demand curve for a necessary goods without any substitute is usually",
+   "options": [
+    "Negatively sloped",
+    "Vertically sloped",
+    "Positively sloped",
+    "Horizontally sloped"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 15,
+   "question": "If an individual refuses a lucrative job in another town because of ties to his family, this reason can be seen as an impediment to",
+   "options": [
+    "Occupational mobility of labour",
+    "Geographical mobility of labour",
+    "Horizontal mobility of labour",
+    "Vertical mobility of labour"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 16,
+   "question": "In a command economy, wages are determined by",
+   "options": [
+    "Trade unions",
+    "The employers",
+    "Forces of demand and supply",
+    "Central planning committee"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 17,
+   "context": "Tax paid at $100, $500, $1000. Q: 10%, 10%, 10%. T: 90%, 70%, 30%. S: 20%, 65%, 40%. R: 10%, 40%, 70%.",
+   "question": "Which tax system is progressive? Tax system",
+   "options": [
+    "T",
+    "Q",
+    "R",
+    "S"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 18,
+   "question": "A rightward shift of the supply curve of cocoa implies that",
+   "options": [
+    "Subsidy on farm equipment has increased",
+    "The price of cocoa has increased",
+    "The number of farmers has reduced",
+    "The weather condition has worsened"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 19,
+   "question": "Capital intensive production method is least adopted in",
+   "options": [
+    "Plantation agriculture",
+    "Peasant farming",
+    "Commercial farming",
+    "State farming"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 20,
+   "question": "A rational consumer of a normal goods, ceteris paribus, will do the following except",
+   "options": [
+    "Buying more as income rises",
+    "Ensuring marginal utility is equal to its price",
+    "Buying more at a higher price",
+    "Maximizing his satisfaction"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 21,
+   "question": "If the supply of a product with a perfectly elastic demand increases, there will be",
+   "options": [
+    "A fall in equilibrium price and an increase in equilibrium quantity",
+    "An increase in equilibrium price and quantity",
+    "An increase in equilibrium quantity while equilibrium price is fixed",
+    "A fall in equilibrium quantity while equilibrium price remains constant"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 22,
+   "question": "Diversification of the economies of developing countries will enable them to",
+   "options": [
+    "Offer more than one product from various sectors for export",
+    "Lay emphasis on export of one primary agricultural product",
+    "Reduce domination of the economies by foreigners",
+    "Export only industrial products"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 23,
+   "question": "At a point where marginal utility is negative, total utility",
+   "options": [
+    "Increases",
+    "Is zero",
+    "Decreases",
+    "Is constant"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 24,
+   "question": "If the production of 5 bags of rice are given up by a farmer in order to produce 1 bag of maize, this implies that, to the farmer,",
+   "options": [
+    "Maize has a higher opportunity cost of production than rice",
+    "Rice has a greater opportunity cost of production than maize",
+    "Rice and maize have equal opportunity costs of production",
+    "Both rice and maize have no opportunity costs of production"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 25,
+   "question": "Which of the following benefits is not applicable to economic integration?",
+   "options": [
+    "Free mobility of factors of production",
+    "Availability of a variety of commodities",
+    "Complete independence of each nation",
+    "Expansion of market size"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 26,
+   "question": "The Organization of Petroleum Exporting Countries (OPEC) prevents excess global supply of crude oil by",
+   "options": [
+    "Fixing production quotas for all member countries",
+    "Buying up the extra volume produced by members in the oil market",
+    "Taking legal actions against members at the world court",
+    "Expelling erring member countries from the organization"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 27,
+   "question": "In Economics, it is necessary that choice be made mainly because",
+   "options": [
+    "Goods have different prices",
+    "Goods are of various qualities",
+    "Consumer's wants differ",
+    "Resources are inadequate"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 28,
+   "question": "One of the distinguishing features of land is that it is fixed in supply. This means that",
+   "options": [
+    "It can be put to unlimited uses",
+    "Its quality is the same everywhere",
+    "Its total surface area cannot be changed",
+    "It is a free gift of nature"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 29,
+   "question": "Which of the following factors is not a determinant of price elasticity of supply?",
+   "options": [
+    "Cost of production",
+    "Availability of labour",
+    "Government policy",
+    "Consumer's income level"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 30,
+   "question": "An increase in the price of a factor of production in an industry may cause",
+   "options": [
+    "More firms to enter the market",
+    "Supply of goods to decrease",
+    "The quantity supplied of the factor input to decrease",
+    "The government to increase taxes"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 31,
+   "has_diagram": true,
+   "question": "What name is given to the diagram in Figure 1?",
+   "options": [
+    "Simple bar chart",
+    "Multiple bar graph",
+    "Three-column bar graph",
+    "Component bar chart"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 32,
+   "question": "In which section of a country's balance of payments account will the inflow of long-term investments be recorded?",
+   "options": [
+    "Current account section",
+    "Balance account section",
+    "Official financing section",
+    "Capital account section"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 33,
+   "question": "Commodities with negative income elasticities of demand are categorized as",
+   "options": [
+    "Normal goods",
+    "Inferior goods",
+    "Complementary goods",
+    "Substitute goods"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 34,
+   "question": "Which of the following is not a form of money?",
+   "options": [
+    "Current account deposits",
+    "Bank notes",
+    "Fiat coins",
+    "Promissory notes"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 35,
+   "question": "The demand for a box of matches by a rich consumer is most likely to be",
+   "options": [
+    "Perfectly price elastic",
+    "Price elastic",
+    "Income elastic",
+    "Price inelastic"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 36,
+   "question": "If the price of cassava is fixed above the equilibrium, this policy is meant to",
+   "options": [
+    "Favour consumers of cassava",
+    "Discourage cassava farmers",
+    "Reduce the quantity of cassava supplied",
+    "Encourage cassava farmers"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 37,
+   "question": "A firm can increase production in the short-run by",
+   "options": [
+    "Buying more raw materials",
+    "Increasing its fixed assets",
+    "Building a new factory",
+    "Employing skilled managers"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 38,
+   "has_diagram": true,
+   "question": "The curve labelled Z is",
+   "options": [
+    "Marginal cost curve",
+    "Average cost curve",
+    "Average fixed cost curve",
+    "Average variable cost curve"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 39,
+   "has_diagram": true,
+   "question": "The equilibrium output level is at output",
+   "options": [
+    "R",
+    "Q",
+    "T",
+    "S"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 40,
+   "has_diagram": true,
+   "question": "The interval between curves Y and Z represents",
+   "options": [
+    "Average fixed cost",
+    "Total fixed cost",
+    "Total cost",
+    "Average total cost"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 41,
+   "question": "By installing a larger and more efficient production plant, a firm enjoys",
+   "options": [
+    "Financial economies",
+    "Managerial economies",
+    "Marketing economies",
+    "Technical economies"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 42,
+   "question": "If governments in developing countries want to raise revenue, then the major source to rely on is",
+   "options": [
+    "Grants and loans",
+    "Royalties and rent",
+    "Indirect taxes",
+    "Sales of government assets"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 43,
+   "question": "Inflation will usually have a negative effect on",
+   "options": [
+    "Balance of payments",
+    "Borrowers",
+    "Sales revenue of firms",
+    "Shareholder's dividends"
+   ],
+   "book_answer": "C",
+   "suggested_answer": "A",
+   "reason": "Inflation makes exports dearer and imports relatively cheaper."
+  },
+  {
+   "number": 44,
+   "question": "A flat tax rate 10% levied per unit of a commodity is an example of",
+   "options": [
+    "Progressive tax",
+    "Specific tax",
+    "Ad valorem tax",
+    "Regressive tax"
+   ],
+   "book_answer": "B",
+   "suggested_answer": "C",
+   "reason": "A percentage rate is ad valorem; a specific tax is a fixed amount per unit."
+  },
+  {
+   "number": 45,
+   "question": "Tax avoidance best refers to attempts by a tax payer to",
+   "options": [
+    "Always seek for tax holidays during which he will not pay tax",
+    "Conceal income deliberately thereby paying no tax",
+    "Escape illegally from the tax net thereby paying no tax at all",
+    "Legally exploit the loopholes in tax laws to pay less tax"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 46,
+   "question": "Dumping of goods is not desirable since it leads to",
+   "options": [
+    "Unemployment in the importing country",
+    "An increase in the wage bill of the importing country",
+    "An increase in tax revenues from local industries",
+    "Production of more local goods"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 47,
+   "question": "If the price of a commodity is higher than its marginal utility, the consumer will",
+   "options": [
+    "Consume less to increase marginal utility",
+    "Consume more to increase total utility",
+    "Buy more to add to average utility",
+    "Buy more to minimise total utility"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 48,
+   "question": "Which of the following statements is true of a debenture?",
+   "options": [
+    "Its holders are creditors to the company",
+    "It is a type of share with variable rate of dividend",
+    "Its interest rate increases with profit",
+    "It is available to all business organizations"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 49,
+   "question": "If a firm's minimum average variable cost exceeds its average revenue, the firm must",
+   "options": [
+    "Increase its production capacity",
+    "Employ more labour",
+    "Pay new allowances to its workers",
+    "Shut down completely"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 50,
+   "question": "A business is a separate legal person if",
+   "options": [
+    "It has all the feature of a human being",
+    "The business shares its liabilities with the owners",
+    "It is recognized as a corporate entity",
+    "It is governed by a Deed of partnership"
+   ],
+   "book_answer": "C"
+  }
+ ]
+}

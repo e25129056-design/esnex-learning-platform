@@ -11,6 +11,7 @@ import costAccountingImg from "../assets/images/cost-accounting.webp";
 import financialImg from "../assets/images/financial.webp";
 import governmentImg from "../assets/images/government.webp";
 import historyImg from "../assets/images/history.webp";
+import ictImg from "../assets/images/ict_computer_lab_1798851081962.jpg";
 import { resolveApiBase } from "../api/apiBase";
 
 export const HERO_DEFAULT_IMAGE = heroImg;
@@ -89,7 +90,7 @@ const SUBJECT_META = [
     shortDesc: "Crop & Animal Husbandry",
   },
   {
-    match: ["financial", "accounting", "bookkeeping"],
+    match: ["financial", "accounting", "account", "bookkeeping"],
     image: financialImg,
     gradient: "from-[#082B59] to-[#0E4D92]",
     badgeBg: "bg-[#082B59]/10 text-[#082B59]",
@@ -129,7 +130,15 @@ const SUBJECT_META = [
     shortDesc: "West African & World History",
   },
   {
-    match: ["civic", "geography", "it", "computer"],
+    match: ["ict", "information", "computer", "data processing", "software", "programming", "it"],
+    image: ictImg,
+    gradient: "from-[#0E7490] to-[#082B59]",
+    badgeBg: "bg-[#08B7B0]/10 text-[#0F766E]",
+    accent: "#08B7B0",
+    shortDesc: "Computing, Networks & Software",
+  },
+  {
+    match: ["civic", "geography"],
     image: civicImg,
     gradient: "from-[#0369A1] to-[#082B59]",
     badgeBg: "bg-[#0369A1]/10 text-[#0369A1]",

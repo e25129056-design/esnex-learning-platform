@@ -2,7 +2,6 @@ import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import API from "../api/axios";
 import { QRCodeSVG } from "qrcode.react";
-import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import {
   CheckCircle2,
@@ -40,7 +39,6 @@ export default function VerifyCertificate() {
   if (loading) {
     return (
       <div className="min-h-screen flex flex-col bg-[#F4F7FB] dark:bg-slate-950">
-        <Navbar />
         <div className="flex-1 flex items-center justify-center">
           <div className="flex flex-col items-center gap-3">
             <div className="w-10 h-10 border-4 border-[#08B7B0] border-t-transparent rounded-full animate-spin" />
@@ -56,7 +54,6 @@ export default function VerifyCertificate() {
   if (error || !certificate) {
     return (
       <div className="min-h-screen flex flex-col bg-[#F4F7FB] dark:bg-slate-950">
-        <Navbar />
         <div className="flex-1 flex items-center justify-center px-4 py-16">
           <div className="max-w-md w-full card p-8 text-center space-y-5">
             <div className="w-16 h-16 bg-red-50 dark:bg-red-900/20 text-red-600 rounded-full flex items-center justify-center mx-auto">
@@ -86,8 +83,6 @@ export default function VerifyCertificate() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F4F7FB] dark:bg-slate-950">
-      <Navbar />
-
       <main className="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
         {/* Status Banner */}
         <div

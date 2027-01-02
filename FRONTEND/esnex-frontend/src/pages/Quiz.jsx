@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import API from "../api/axios";
-import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import AssessmentCard from "../components/AssessmentCard";
 import { Search, ChevronLeft, ChevronRight, ClipboardCheck } from "lucide-react";
@@ -72,8 +71,6 @@ export default function Quiz() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F4F7FB] dark:bg-slate-950">
-      <Navbar />
-
       <div className="bg-[#082B59] text-white py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div className="space-y-2 max-w-2xl">

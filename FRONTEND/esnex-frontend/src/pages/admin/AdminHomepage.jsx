@@ -5,6 +5,7 @@ import HeroCarousel from "../../components/HeroCarousel";
 import ImageInput from "../../components/ImageInput";
 import "../../styles/hero-carousel.css";
 import { HERO_DEFAULT_IMAGE } from "../../utils/subjectAssets";
+import { DEFAULT_SOCIAL_LINKS, isSafeExternalUrl } from "../../utils/socialLinks";
 
 const heroSampleImage = HERO_DEFAULT_IMAGE;
 
@@ -13,7 +14,7 @@ const DEFAULT_HERO_SLIDE = {
   title: "Learn. Assess. Succeed.",
   titleHighlight: "",
   titleEnd: "",
-  description: "ESNex Learning is an all-in-one learning and assessment platform designed to help learners and organizations achieve excellence through innovative technology.",
+  description: "ESNEX Learning is an all-in-one learning and assessment platform designed to help learners and organizations achieve excellence through innovative technology.",
   buttonText: "Get Started Free",
   imageUrl: heroSampleImage,
   videoUrl: "",
@@ -181,14 +182,14 @@ const DEFAULT_HOMEPAGE = {
     phone: "+220 872228142",
     address: "Latrikunda Sabiji, Kanifing, The Gambia",
     social: {
-      facebook: "",
+      facebook: DEFAULT_SOCIAL_LINKS.facebook,
       twitter: "",
-      tiktok: "",
+      tiktok: DEFAULT_SOCIAL_LINKS.tiktok,
       instagram: "",
-      youtube: "",
+      youtube: DEFAULT_SOCIAL_LINKS.youtube,
       linkedin: "",
     },
-    text: "© 2026 ESNex Learning. All rights reserved.",
+    text: `© ${new Date().getFullYear()} ESNEX Learning. All rights reserved.`,
     logoUrl: "",
   },
 };
@@ -730,6 +731,13 @@ export default function AdminHomepage() {
       footer: {
         ...DEFAULT_HOMEPAGE.footer,
         ...(payload.footer || {}),
+        social: {
+          ...DEFAULT_HOMEPAGE.footer.social,
+          ...(payload.footer?.social || {}),
+          tiktok: payload.footer?.social?.tiktok || payload.contact?.social?.tiktok || DEFAULT_SOCIAL_LINKS.tiktok,
+          facebook: payload.footer?.social?.facebook || payload.contact?.social?.facebook || DEFAULT_SOCIAL_LINKS.facebook,
+          youtube: payload.footer?.social?.youtube || payload.contact?.social?.youtube || DEFAULT_SOCIAL_LINKS.youtube,
+        },
       },
     };
   };
@@ -1516,6 +1524,55 @@ export default function AdminHomepage() {
                  <div className="space-y-2">
                     <label className="text-[9px] font-black text-text-muted uppercase tracking-widest ml-1">Base Location</label>
                     <input value={homepageForm.footer.address} onChange={(e) => updateFooterField("address", e.target.value)} className="w-full px-6 py-4 bg-foundation border border-border rounded-xl focus:border-primary outline-none transition-all font-black text-[10px] italic" />
+                 </div>
+              </div>
+
+              <div className="pt-6 border-t border-border space-y-5">
+                 <div>
+                    <h4 className="text-sm font-black uppercase tracking-wider text-text-primary">Official Social Media Links</h4>
+                    <p className="text-xs text-text-muted mt-1">
+                       Manage the TikTok, Facebook, and YouTube links shown in the website footer, Follow ESNEX homepage section, and Contact page.
+                    </p>
+                 </div>
+                 <div className="grid md:grid-cols-3 gap-6">
+                    {[
+                      { key: "tiktok", label: "TikTok URL", placeholder: DEFAULT_SOCIAL_LINKS.tiktok },
+                      { key: "facebook", label: "Facebook URL", placeholder: DEFAULT_SOCIAL_LINKS.facebook },
+                      { key: "youtube", label: "YouTube URL", placeholder: DEFAULT_SOCIAL_LINKS.youtube },
+                    ].map((field) => {
+                      const currentUrl = homepageForm.footer?.social?.[field.key] || "";
+                      const validLink = isSafeExternalUrl(currentUrl);
+                      return (
+                        <div key={field.key} className="space-y-2">
+                          <div className="flex items-center justify-between gap-2">
+                            <label
+                              htmlFor={`footer-social-${field.key}`}
+                              className="text-[10px] font-black text-text-muted uppercase tracking-widest ml-1"
+                            >
+                              {field.label}
+                            </label>
+                            {validLink && (
+                              <a
+                                href={currentUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="text-[10px] font-bold text-[#08B7B0] hover:underline"
+                              >
+                                Test link ↗
+                              </a>
+                            )}
+                          </div>
+                          <input
+                            id={`footer-social-${field.key}`}
+                            type="url"
+                            value={currentUrl}
+                            onChange={(e) => updateFooterSocialField(field.key, e.target.value)}
+                            placeholder={field.placeholder}
+                            className="w-full px-4 py-3 bg-foundation border border-border rounded-xl focus:border-primary outline-none transition-all text-xs font-medium"
+                          />
+                        </div>
+                      );
+                    })}
                  </div>
               </div>
            </div>

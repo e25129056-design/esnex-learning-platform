@@ -1,0 +1,564 @@
+{
+ "subject": "Economics",
+ "year": 2023,
+ "paper": "Paper 1 Objective Test",
+ "note": "Options are in order A, B, C, D. suggested_answer appears where the book's answer looks wrong.",
+ "questions": [
+  {
+   "number": 1,
+   "question": "The study of economics is mainly concerned with how to",
+   "options": [
+    "rank individuals' wants given the abundant resources",
+    "make choice when resources are inadequate",
+    "satisfy every member of all societies",
+    "produce all the goods needed by everyone"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 2,
+   "question": "Warehousing is an economic activity that falls under",
+   "options": [
+    "tertiary production",
+    "intermediate production",
+    "secondary production",
+    "primary production"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 3,
+   "question": "Which of the following items is not classified as working capital?",
+   "options": [
+    "Equipment",
+    "Fuel",
+    "Money to pay wages",
+    "Semi-finished goods"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 4,
+   "question": "An economic system is mainly concerned with",
+   "options": [
+    "handling situations of abundant resources",
+    "studying the relationship between ends and means",
+    "the establishment of economic laws",
+    "the allocation of scarce resources between alternative ends"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 5,
+   "question": "The marks obtained by 9 students in a class test are: 9, 8, 7, 5, 7, 6, 8, 9 and 7. What is the median mark?",
+   "options": [
+    "7",
+    "7.5",
+    "8",
+    "8.5"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 6,
+   "question": "The demand for a factor input as a result of the demand for its output is known as",
+   "options": [
+    "complementary demand",
+    "competitive demand",
+    "derived demand",
+    "market demand"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 7,
+   "question": "If the demand for a commodity remains constant as price increases, the commodity is said to be",
+   "options": [
+    "price elastic",
+    "unit price elastic",
+    "price inelastic",
+    "perfectly price inelastic"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 8,
+   "question": "When more of the tax on a product is borne by the buyer than the seller, the commodity involved has",
+   "options": [
+    "elastic demand",
+    "fairly inelastic demand",
+    "perfectly elastic demand",
+    "perfectly inelastic demand"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 9,
+   "question": "A fall in the price of a normal commodity which has elastic demand will result in",
+   "options": [
+    "a fall in quantity demanded",
+    "an increase in revenue",
+    "a fall in demand",
+    "a decrease in revenue"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 10,
+   "question": "The supply of light could be met using a candle, lantern and gas lamp. This is an example of a",
+   "options": [
+    "complementary supply",
+    "joint supply",
+    "composite supply",
+    "abnormal supply"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 11,
+   "question": "Petrol and kerosene are jointly obtained from crude oil. If the supply of petrol increases, the",
+   "options": [
+    "supply of kerosene will fall",
+    "cost of crude oil production has increased",
+    "supply of kerosene will rise",
+    "supply of kerosene will remain unchanged"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 12,
+   "question": "If the government stops subsidy on cocoa production, the supply curve of cocoa will",
+   "options": [
+    "shift to the right",
+    "become vertical",
+    "shift to the left",
+    "remain unchanged"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 13,
+   "question": "When the marginal utility from the consumption of commodity X (MUx) is greater than the price of commodity X (Px), a rational consumer should",
+   "options": [
+    "consume more of commodity X",
+    "reduce consumption of commodity X",
+    "consume the same quantity of commodity X",
+    "strive to remain in disequilibrium"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 14,
+   "question": "When the demand for a commodity increases while supply remains unchanged, the equilibrium price and quantity will",
+   "options": [
+    "remain constant",
+    "decrease",
+    "increase",
+    "turn negative"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 15,
+   "question": "The fixing of maximum prices by government is mainly on",
+   "options": [
+    "inferior goods",
+    "luxury goods",
+    "imported capital goods",
+    "selected essential goods"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 16,
+   "has_diagram": true,
+   "question": "At what point on the total product curve will marginal product be negative?",
+   "options": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 17,
+   "question": "A small scale firm located within an industrial estate will enjoy",
+   "options": [
+    "government protection and funding",
+    "technological economies of scale",
+    "external economies of scale",
+    "financial economies of scale"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 18,
+   "question": "The total fixed cost curve is",
+   "options": [
+    "vertical",
+    "horizontal",
+    "downward sloping",
+    "upward sloping"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 19,
+   "question": "If a firm retrenches some of its factory workers, its",
+   "options": [
+    "fixed cost is likely to increase",
+    "marginal cost may increase",
+    "average fixed cost may increase",
+    "variable cost will decline"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 20,
+   "question": "A monopolist may enjoy abnormal profit only if its",
+   "options": [
+    "marginal cost exceeds marginal revenue",
+    "demand curve is perfectly elastic",
+    "price exceeds average total cost",
+    "expenditure on advertisement increases"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 21,
+   "question": "The average revenue curve of a firm in a perfect market is the same as the",
+   "options": [
+    "supply curve of the firm",
+    "demand curve of the firm",
+    "total revenue curve of the firm",
+    "average cost curve of the firm"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 22,
+   "question": "Resources are pooled for the mutual benefit of its members mainly in a",
+   "options": [
+    "joint stock company",
+    "partnership",
+    "private company",
+    "cooperative society"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 23,
+   "question": "A joint stock company enjoys perpetual existence because",
+   "options": [
+    "it is formed by a minimum of seven members",
+    "it is a corporate entity",
+    "its shares are easily transferable",
+    "there is a higher degree of specialization"
+   ],
+   "book_answer": "C",
+   "suggested_answer": "B",
+   "reason": "A corporate entity continues to exist when its members change."
+  },
+  {
+   "number": 24,
+   "question": "Consumers have access to a variety of goods through the activities of the",
+   "options": [
+    "advertising agencies",
+    "wholesalers",
+    "retailers",
+    "mass media"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 25,
+   "question": "The rate of growth of population is",
+   "options": [
+    "the difference between birth rate and death rate",
+    "birth rate less death rate plus net migration",
+    "initial population plus number of births and net migration",
+    "the number of immigrants plus number of births"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 26,
+   "question": "The Malthusian theory of population is best illustrated when",
+   "options": [
+    "both population and food supply increase at the same rate",
+    "population increases much faster than food supply",
+    "the size of the population and available resources are equal",
+    "food supply increases much faster than population growth"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 27,
+   "question": "The dependency ratio of a country is the",
+   "options": [
+    "total active population who depend on government for survival",
+    "number of children who depend on their parents for survival",
+    "the children and aged who rely on the active population for support",
+    "people who are cared for by their extended families"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 28,
+   "question": "When job vacancies are publicized, the government is mainly trying to solve the problem of",
+   "options": [
+    "residual unemployment",
+    "frictional unemployment",
+    "technological unemployment",
+    "cyclical unemployment"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 29,
+   "question": "Many workers are employed in the agricultural sector of developing countries because",
+   "options": [
+    "they practice mechanized system of farming",
+    "labour intensive method is mostly adopted",
+    "wages in the sector is high",
+    "abnormal profits are made"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 30,
+   "question": "Industries are sometimes located in areas which are not profitable so as to",
+   "options": [
+    "encourage rural-urban migration",
+    "be able to reap internal economies of scale",
+    "be able to even-out development",
+    "bring about external economies of scale"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 31,
+   "question": "One factor that may not promote industrial development is",
+   "options": [
+    "granting old firms tax exemptions",
+    "local firms entering into partnerships with foreign firms",
+    "setting up industrial estates with modern amenities",
+    "granting capital to firms at reasonable interest rates"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 32,
+   "question": "National income is calculated mainly to",
+   "options": [
+    "determine how income is to be shared",
+    "help firms generate more funds",
+    "determine the level of sectoral performance",
+    "determine aid to be received from other nations"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 33,
+   "question": "To overcome the problem of double counting under the expenditure approach,",
+   "options": [
+    "value added method is used",
+    "only spending on final goods are considered",
+    "proper accounting standards must be used",
+    "spending on intermediate goods and inputs are considered"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 34,
+   "question": "The Net National Product (NNP) of a country is $50m while the depreciation allowance is $10m. The Gross National Product (GNP) is",
+   "options": [
+    "$30m",
+    "$40m",
+    "$60m",
+    "$500m"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 35,
+   "question": "The price level and the value of money are",
+   "options": [
+    "inversely related",
+    "directly related",
+    "not related",
+    "positively related"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 36,
+   "question": "Money is able to function more as a medium of exchange when",
+   "options": [
+    "more people engage in subsistence production",
+    "there is a fall in production",
+    "there is specialization of labour",
+    "individuals and nations are self-sufficient"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 37,
+   "question": "An indication that there is inflation in a country is that",
+   "options": [
+    "there is a decrease in the demand for goods and services",
+    "there are too many goods in circulation",
+    "the same amount of money buys lower quantity of goods",
+    "people prefer to lend than to borrow"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 38,
+   "question": "The most liquid asset among the following is",
+   "options": [
+    "shares",
+    "bonds",
+    "cash",
+    "cheque"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 39,
+   "question": "Commercial banks help in economic development mainly by",
+   "options": [
+    "acting as intermediaries between lenders and borrowers",
+    "giving financial advice to the government",
+    "acting as trustees and executors of wills",
+    "serving as custodians of valuables"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 40,
+   "question": "Taxes levied on goods and services by governments are called",
+   "options": [
+    "direct taxes",
+    "corporate taxes",
+    "indirect taxes",
+    "poll taxes"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 41,
+   "has_diagram": true,
+   "question": "The curve labelled W shows the",
+   "options": [
+    "proportional tax",
+    "progressive tax",
+    "specific tax",
+    "regressive tax"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 42,
+   "question": "An example of government's recurrent expenditure is",
+   "options": [
+    "the cost of building a school",
+    "paying salaries of workers",
+    "purchase of new vehicles",
+    "electrification projects in rural areas"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 43,
+   "question": "A country is described as developing if",
+   "options": [
+    "the population is decreasing",
+    "there is low labour supply",
+    "the contribution of tertiary sector to national income is high",
+    "the income per head is low"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 44,
+   "question": "Tariffs, quotas and embargoes are examples of",
+   "options": [
+    "foreign exchange policies",
+    "trade restriction policies",
+    "fiscal policies",
+    "monetary policies"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 45,
+   "question": "Trade protection will assist economic growth in developing countries if it can",
+   "options": [
+    "eliminate importation of all commodities",
+    "generate enough revenue through export duties",
+    "effectively safeguard newly established firms",
+    "allow the importation of cheaper goods people want"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 46,
+   "question": "A government may cause a favourable change in her invisible trade account by",
+   "options": [
+    "increasing the export of her primary products",
+    "imposing high tariff on exports",
+    "developing tourism and other services",
+    "encouraging people to go for medical treatment abroad"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 47,
+   "question": "Country M enjoys absolute advantage over country N in the production of commodities X and Y, if country M",
+   "options": [
+    "can produce only commodity Y cheaper than country N",
+    "is more efficient than country N in producing both commodities X and Y",
+    "is inefficient in the production of both commodities X and Y",
+    "and country N are efficient in the production of both goods"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 48,
+   "question": "Which of the following is not a problem facing the Economic Community of West African States (ECOWAS)?",
+   "options": [
+    "Language barriers",
+    "Production of the same commodities",
+    "Poor transportation and communication",
+    "Inadequate supply of labour"
+   ],
+   "book_answer": "B",
+   "suggested_answer": "D",
+   "reason": "Producing the same commodities is a known ECOWAS problem; labour is not scarce."
+  },
+  {
+   "number": 49,
+   "question": "Assisting members to solve temporary balance of payments problems is the reason for the establishment of the",
+   "options": [
+    "World Bank",
+    "International Monetary Fund",
+    "African Development Bank",
+    "Economic Commission for Africa"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 50,
+   "question": "Which of the following is a non-renewable natural resource?",
+   "options": [
+    "Cocoa",
+    "Oil palm",
+    "Coal",
+    "Rubber"
+   ],
+   "book_answer": "C"
+  }
+ ]
+}

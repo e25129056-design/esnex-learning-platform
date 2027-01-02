@@ -105,15 +105,17 @@ const DEFAULT_ABOUT = {
 export default function About() {
   const [homepage, setHomepage] = useState(null);
   const [liveCounts, setLiveCounts] = useState({ courses: null, assessments: null });
+  const [lecturers, setLecturers] = useState([]);
 
   useEffect(() => {
     let active = true;
     const loadData = async () => {
       try {
-        const [hpRes, coursesRes, assessRes] = await Promise.allSettled([
+        const [hpRes, coursesRes, assessRes, lectRes] = await Promise.allSettled([
           API.get("/homepage", { params: { _t: Date.now() }, headers: { "Cache-Control": "no-cache" } }),
           API.get("/courses"),
           API.get("/assessments/public"),
+          API.get("/lecturers"),
         ]);
         if (!active) return;
         if (hpRes.status === "fulfilled") {
@@ -127,10 +129,17 @@ export default function About() {
           assessRes.status === "fulfilled"
             ? assessRes.value.data?.assessments || assessRes.value.data || []
             : [];
+        const lectList =
+          lectRes.status === "fulfilled"
+            ? lectRes.value.data?.lecturers || lectRes.value.data || []
+            : [];
         setLiveCounts({
           courses: Array.isArray(courseList) ? courseList.length : null,
           assessments: Array.isArray(assessList) ? assessList.length : null,
         });
+        if (Array.isArray(lectList)) {
+          setLecturers(lectList);
+        }
       } catch (err) {
         console.error("Failed to load about content", err);
       }
@@ -329,6 +338,72 @@ export default function About() {
           </div>
         </div>
       </section>
+
+      {/* Educators & Lecturers */}
+      {lecturers.length > 0 && (
+        <section className="py-14 lg:py-18 bg-white dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="max-w-2xl mb-10">
+              <p className="text-xs font-bold uppercase tracking-widest text-[#08B7B0] mb-2">
+                Our Educators
+              </p>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#082B59] dark:text-white">
+                Meet the lecturers supporting your learning
+              </h2>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              {lecturers.map((lecturer) => {
+                const avatar = resolveMediaUrl(lecturer.photoUrl, "");
+                const initials = String(lecturer.name || "E")
+                  .split(" ")
+                  .filter(Boolean)
+                  .slice(0, 2)
+                  .map((p) => p[0])
+                  .join("")
+                  .toUpperCase();
+                return (
+                  <article
+                    key={lecturer._id || lecturer.name}
+                    className="rounded-xl bg-[#F4F7FB] dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 flex flex-col gap-4 shadow-sm hover:shadow-md transition-shadow"
+                  >
+                    <div className="flex items-center gap-4">
+                      {avatar ? (
+                        <img
+                          src={avatar}
+                          alt={`${lecturer.name}, ESNEX Learning lecturer`}
+                          loading="lazy"
+                          decoding="async"
+                          referrerPolicy="no-referrer"
+                          className="w-16 h-16 rounded-full object-cover border-2 border-[#08B7B0]/40 shrink-0"
+                        />
+                      ) : (
+                        <div className="w-16 h-16 rounded-full bg-[#082B59] text-white flex items-center justify-center text-lg font-extrabold shrink-0">
+                          {initials}
+                        </div>
+                      )}
+                      <div className="min-w-0">
+                        <h3 className="text-base font-bold text-[#082B59] dark:text-white truncate">
+                          {lecturer.name}
+                        </h3>
+                        {lecturer.qualification && (
+                          <p className="text-xs font-semibold text-[#08B7B0] mt-0.5">
+                            {lecturer.qualification}
+                          </p>
+                        )}
+                      </div>
+                    </div>
+                    {lecturer.bio && (
+                      <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                        {lecturer.bio}
+                      </p>
+                    )}
+                  </article>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Call to Action */}
       <section className="py-14 lg:py-18 bg-white dark:bg-slate-950">

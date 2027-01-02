@@ -369,7 +369,35 @@ app.get("/api/user/courses", protect, getMyCourses);
 app.post("/api/progress", protect, updateLessonProgress);
 app.get("/api/progress/:courseId", protect, getCourseProgress);
 
-app.use(express.static(frontendDistDir));
+const NO_CACHE_BASENAMES = new Set([
+  "index.html",
+  "sw.js",
+  "registerSW.js",
+  "manifest.webmanifest",
+]);
+
+function setNoStoreHeaders(res) {
+  res.setHeader(
+    "Cache-Control",
+    "no-store, no-cache, must-revalidate, proxy-revalidate",
+  );
+  res.setHeader("Pragma", "no-cache");
+  res.setHeader("Expires", "0");
+}
+
+app.use(
+  express.static(frontendDistDir, {
+    setHeaders: (res, filePath) => {
+      const normalized = String(filePath || "").replace(/\\/g, "/");
+      const baseName = path.basename(normalized);
+      if (NO_CACHE_BASENAMES.has(baseName)) {
+        setNoStoreHeaders(res);
+      } else if (normalized.includes("/assets/")) {
+        res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
+      }
+    },
+  }),
+);
 
 const PRIVATE_SPA_PREFIXES = [
   "/admin",
@@ -405,6 +433,7 @@ app.get(
       res.setHeader("X-Robots-Tag", "noindex, nofollow");
     }
     if (hasFrontendBuild()) {
+      setNoStoreHeaders(res);
       return res.sendFile(frontendIndexHtml);
     }
     return next();

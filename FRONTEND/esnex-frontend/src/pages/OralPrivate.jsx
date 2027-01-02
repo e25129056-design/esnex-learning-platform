@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import Navbar from "../components/Navbar";
 import API from "../api/axios";
 import { ArrowLeft, ArrowRight, FileText } from "lucide-react";
 
@@ -52,8 +51,6 @@ export default function OralPrivate() {
 
   return (
     <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex flex-col">
-      <Navbar />
-
       <div className="flex-1 max-w-3xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="card p-8 space-y-6">
           <div className="flex items-center gap-3">

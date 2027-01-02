@@ -12,7 +12,6 @@ import {
   Layers,
 } from "lucide-react";
 import API from "../api/axios";
-import Navbar from "../components/Navbar";
 
 export default function NewAssessmentFlow() {
   const { subject } = useParams();
@@ -134,8 +133,6 @@ export default function NewAssessmentFlow() {
 
   return (
     <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex flex-col">
-      <Navbar />
-
       <div className="max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-10">
         <div className="flex items-center justify-between">
           <button

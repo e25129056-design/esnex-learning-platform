@@ -1,19 +1,31 @@
 export const AUTH_UNAUTHORIZED_EVENT = "esnex:unauthorized";
 
-export const isTokenExpired = (token) => {
-  if (!token || typeof token !== "string") return true;
+export const getTokenRemainingMs = (token) => {
+  if (!token || typeof token !== "string") return 0;
   const parts = token.split(".");
-  if (parts.length !== 3) return false;
+  if (parts.length !== 3) return Number.POSITIVE_INFINITY;
   try {
     const base64 = parts[1].replace(/-/g, "+").replace(/_/g, "/");
     const padded = base64.padEnd(base64.length + ((4 - (base64.length % 4)) % 4), "=");
     const payload = JSON.parse(atob(padded));
     if (typeof payload?.exp === "number") {
-      return payload.exp * 1000 <= Date.now();
+      return Math.max(0, payload.exp * 1000 - Date.now());
     }
-    return false;
+    return Number.POSITIVE_INFINITY;
   } catch {
-    return true;
+    return 0;
+  }
+};
+
+export const isTokenExpired = (token) => getTokenRemainingMs(token) <= 0;
+
+export const updateStoredToken = (newToken) => {
+  if (!newToken || typeof newToken !== "string") return;
+  try {
+    sessionStorage.setItem("token", newToken);
+    localStorage.setItem("token", newToken);
+  } catch {
+    // ignore storage exceptions
   }
 };
 

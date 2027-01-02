@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import API from "../api/axios";
-import Navbar from "../components/Navbar";
 import QuestionImages from "../components/QuestionImages";
 import FormattedExamText from "../components/FormattedExamText";
 import {
@@ -63,7 +62,6 @@ export default function ResultReview() {
   if (error || !attempt) {
     return (
       <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex flex-col">
-        <Navbar />
         <div className="flex-1 flex items-center justify-center p-6 text-center">
           <div className="card p-10 max-w-md w-full space-y-4">
             <h2 className="text-2xl font-bold text-red-600">Attempt Unavailable</h2>
@@ -96,8 +94,6 @@ export default function ResultReview() {
 
   return (
     <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950">
-      <Navbar />
-
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
         <div className="flex items-center justify-between">
           <button

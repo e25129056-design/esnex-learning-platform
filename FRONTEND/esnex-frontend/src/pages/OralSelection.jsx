@@ -1,6 +1,5 @@
 import React from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import Navbar from "../components/Navbar";
 import { Volume2, FileText, ArrowLeft, ArrowRight } from "lucide-react";
 
 export default function OralSelection() {
@@ -9,8 +8,6 @@ export default function OralSelection() {
 
   return (
     <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex flex-col">
-      <Navbar />
-
       <div className="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <button
           onClick={() => navigate(-1)}

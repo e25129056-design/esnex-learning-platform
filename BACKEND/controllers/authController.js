@@ -21,6 +21,22 @@ const getJwtSecret = () => {
   return process.env.JWT_SECRET;
 };
 
+const ACCESS_TOKEN_TTL = "60m";
+const ACCESS_TOKEN_TTL_SECONDS = 60 * 60;
+const MAX_SESSION_AGE_MS = 24 * 60 * 60 * 1000;
+
+const signSessionToken = ({ id, role, tokenVersion, sessionStartedAt }) =>
+  jwt.sign(
+    {
+      id,
+      role,
+      tokenVersion: Number(tokenVersion ?? 0),
+      sessionStartedAt: Number(sessionStartedAt || Date.now()),
+    },
+    getJwtSecret(),
+    { expiresIn: ACCESS_TOKEN_TTL },
+  );
+
 const sendResetPINEmail = async (email, pin) => {
   const result = await sendResetPinViaService(email, pin);
   if (!result?.delivered) {
@@ -360,19 +376,17 @@ exports.login = async (req, res) => {
       }
     }
 
-    const token = jwt.sign(
-      {
-        id: user._id,
-        role: roleString,
-        tokenVersion: Number(user.tokenVersion ?? 0),
-      },
-      getJwtSecret(),
-      { expiresIn: "30m" },
-    );
+    const token = signSessionToken({
+      id: user._id,
+      role: roleString,
+      tokenVersion: Number(user.tokenVersion ?? 0),
+      sessionStartedAt: Date.now(),
+    });
 
     res.status(200).json({
       message: "Login successful",
       token,
+      expiresIn: ACCESS_TOKEN_TTL_SECONDS,
       role: roleString,
       name: user.name,
       email: user.email,
@@ -506,19 +520,17 @@ exports.googleLogin = async (req, res) => {
     }
 
     // 6. Generate application JWT
-    const token = jwt.sign(
-      {
-        id: user._id,
-        role: roleString,
-        tokenVersion: Number(user.tokenVersion ?? 0),
-      },
-      getJwtSecret(),
-      { expiresIn: "30m" },
-    );
+    const token = signSessionToken({
+      id: user._id,
+      role: roleString,
+      tokenVersion: Number(user.tokenVersion ?? 0),
+      sessionStartedAt: Date.now(),
+    });
 
     res.status(200).json({
       message: "Google login successful",
       token,
+      expiresIn: ACCESS_TOKEN_TTL_SECONDS,
       role: roleString,
       name: user.name,
       email: user.email,
@@ -529,6 +541,46 @@ exports.googleLogin = async (req, res) => {
   } catch (err) {
     console.error("Google login error:", err);
     res.status(500).json({ message: "Server error during Google login" });
+  }
+};
+
+/* =========================
+   REFRESH ACTIVE SESSION JWT
+ ========================= */
+exports.refreshToken = async (req, res) => {
+  try {
+    const rawUser = req.user;
+    if (!rawUser?.id) {
+      return res.status(401).json({ message: "Unauthorized" });
+    }
+
+    const sessionStartedAt = Number(
+      rawUser.sessionStartedAt || (rawUser.iat ? rawUser.iat * 1000 : Date.now()),
+    );
+
+    if (Date.now() - sessionStartedAt > MAX_SESSION_AGE_MS) {
+      return res.status(401).json({
+        message: "Your session has reached its maximum duration. Please sign in again.",
+        expired: true,
+      });
+    }
+
+    const roleString = String(rawUser.roleString || rawUser.role || "student");
+    const token = signSessionToken({
+      id: rawUser._id || rawUser.id,
+      role: roleString,
+      tokenVersion: Number(rawUser.tokenVersion ?? 0),
+      sessionStartedAt,
+    });
+
+    return res.status(200).json({
+      token,
+      expiresIn: ACCESS_TOKEN_TTL_SECONDS,
+      role: roleString,
+    });
+  } catch (err) {
+    console.error("Token refresh error:", err);
+    return res.status(500).json({ message: "Unable to refresh session" });
   }
 };
 

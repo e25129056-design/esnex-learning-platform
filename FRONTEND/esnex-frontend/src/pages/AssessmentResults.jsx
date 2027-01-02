@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import API from "../api/axios";
-import Navbar from "../components/Navbar";
 import QuestionImages from "../components/QuestionImages";
 import QuestionDetails from "../components/QuestionDetails";
 import FormattedExamText from "../components/FormattedExamText";
@@ -251,7 +250,6 @@ export default function AssessmentResults() {
   if (error || !attempt) {
     return (
       <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex flex-col">
-        <Navbar />
         <div className="flex-1 flex items-center justify-center p-6">
           <div className="card p-10 max-w-md w-full text-center space-y-4">
             <h2 className="text-2xl font-bold text-red-600">Unable to Load Results</h2>
@@ -272,8 +270,6 @@ export default function AssessmentResults() {
 
   return (
     <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950">
-      <Navbar />
-
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
         {/* Top Bar */}
         <div className="flex items-center justify-between">

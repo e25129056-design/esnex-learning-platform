@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import API from "../api/axios";
 import Footer from "../components/Footer";
+import { getSocialLinks, SocialPlatformIcon } from "../utils/socialLinks";
 
 const DEFAULT_CONTACT = {
   heroTitle: "Get in Touch",
@@ -204,13 +205,34 @@ export default function Contact() {
                 <a
                   href={`https://wa.me/${whatsappClean}`}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="btn-outline w-full py-2.5 text-sm"
                 >
                   <MessageSquare className="w-4 h-4 text-[#08B7B0]" />
                   Chat on WhatsApp
                 </a>
               )}
+
+              <div className="pt-4 border-t border-slate-200 dark:border-slate-800 space-y-2.5">
+                <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+                  Follow ESNEX
+                </p>
+                <div className="flex flex-wrap items-center gap-2.5">
+                  {getSocialLinks(homepage).map((item) => (
+                    <a
+                      key={item.key}
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Follow ESNEX Learning on ${item.label}`}
+                      className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs font-bold border border-slate-200 dark:border-slate-700 bg-[#F4F7FB] dark:bg-slate-800 text-[#082B59] dark:text-white transition-all ${item.accent}`}
+                    >
+                      <SocialPlatformIcon platform={item.key} className="w-4 h-4" />
+                      <span>{item.label}</span>
+                    </a>
+                  ))}
+                </div>
+              </div>
             </div>
 
             {/* Map Embed */}

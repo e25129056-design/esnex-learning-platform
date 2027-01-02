@@ -1,11 +1,53 @@
-import { createContext, useContext, useState, useEffect } from "react";
-import { AUTH_UNAUTHORIZED_EVENT, getToken } from "../utils/auth";
+import { createContext, useContext, useState, useEffect, useRef, useCallback } from "react";
+import API from "../api/axios";
+import {
+  AUTH_UNAUTHORIZED_EVENT,
+  getToken,
+  getTokenRemainingMs,
+  logout as clearStoredAuth,
+  updateStoredToken,
+} from "../utils/auth";
 
 export const AuthContext = createContext();
+
+const LAST_ACTIVITY_KEY = "esnex:lastActivityAt";
+const IDLE_TIMEOUT_MS = 15 * 60 * 1000; // 15 minutes idle timeout on regular pages
+const EXAM_IDLE_TIMEOUT_MS = 30 * 60 * 1000; // 30 minutes idle buffer during active assessments/quizzes
+const REFRESH_THRESHOLD_MS = 20 * 60 * 1000; // Refresh JWT when under 20 minutes remain
+const ACTIVITY_THROTTLE_MS = 5 * 1000;
+const CHECK_INTERVAL_MS = 60 * 1000;
+
+function isExamRoute() {
+  if (typeof window === "undefined") return false;
+  const p = String(window.location.pathname || "").toLowerCase();
+  return p.startsWith("/assessment") || p.startsWith("/quiz");
+}
+
+function readStoredActivity(fallback) {
+  try {
+    const val = Number(localStorage.getItem(LAST_ACTIVITY_KEY));
+    return Number.isFinite(val) && val > 0 ? val : fallback;
+  } catch {
+    return fallback;
+  }
+}
 
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
+  const lastActivityRef = useRef(Date.now());
+  const refreshingRef = useRef(false);
+
+  const recordActivity = useCallback((force = false) => {
+    const now = Date.now();
+    if (!force && now - lastActivityRef.current < ACTIVITY_THROTTLE_MS) return;
+    lastActivityRef.current = now;
+    try {
+      localStorage.setItem(LAST_ACTIVITY_KEY, String(now));
+    } catch {
+      // ignore storage exceptions
+    }
+  }, []);
 
   const loadAuthFromStorage = () => {
     try {
@@ -19,6 +61,7 @@ export function AuthProvider({ children }) {
       const authProviders = authProvidersStr ? JSON.parse(authProvidersStr) : [];
 
       if (token && role) {
+        lastActivityRef.current = readStoredActivity(Date.now());
         setUser({
           token,
           role,
@@ -48,7 +91,115 @@ export function AuthProvider({ children }) {
     return () => window.removeEventListener(AUTH_UNAUTHORIZED_EVENT, handleUnauthorized);
   }, []);
 
+  const logout = useCallback(() => {
+    setUser(null);
+    clearStoredAuth();
+    try {
+      localStorage.removeItem(LAST_ACTIVITY_KEY);
+    } catch {
+      // ignore storage exceptions
+    }
+  }, []);
+
+  // Track user activity and keep JWT renewed seamlessly while active
+  useEffect(() => {
+    if (!user?.token) return;
+
+    const activityEvents = ["pointerdown", "keydown", "scroll", "touchstart", "mousemove"];
+    const onActivity = () => recordActivity(false);
+    const onStorage = (e) => {
+      if (e.key === LAST_ACTIVITY_KEY && e.newValue) {
+        const ts = Number(e.newValue);
+        if (Number.isFinite(ts) && ts > lastActivityRef.current) {
+          lastActivityRef.current = ts;
+        }
+      }
+    };
+
+    const evaluateSession = async () => {
+      const currentToken = getToken();
+      if (!currentToken) {
+        logout();
+        return;
+      }
+
+      const now = Date.now();
+      const latestActivity = Math.max(
+        lastActivityRef.current,
+        readStoredActivity(lastActivityRef.current),
+      );
+      lastActivityRef.current = latestActivity;
+
+      const idleLimit = isExamRoute() ? EXAM_IDLE_TIMEOUT_MS : IDLE_TIMEOUT_MS;
+      const idleMs = now - latestActivity;
+
+      if (idleMs >= idleLimit) {
+        logout();
+        return;
+      }
+
+      const remainingMs = getTokenRemainingMs(currentToken);
+      if (remainingMs <= 0) {
+        logout();
+        return;
+      }
+
+      if (remainingMs < REFRESH_THRESHOLD_MS && !refreshingRef.current) {
+        refreshingRef.current = true;
+        try {
+          const res = await API.post(
+            "/auth/refresh",
+            {},
+            { suppressNetworkLog: true },
+          );
+          const nextToken = res.data?.token;
+          if (nextToken) {
+            updateStoredToken(nextToken);
+            setUser((prev) =>
+              prev
+                ? {
+                    ...prev,
+                    token: nextToken,
+                    role: res.data?.role || prev.role,
+                  }
+                : prev,
+            );
+          }
+        } catch {
+          // If the token is still valid and this was only a transient network glitch,
+          // keep the session alive; real 401 responses are handled by axios interceptor.
+        } finally {
+          refreshingRef.current = false;
+        }
+      }
+    };
+
+    const onVisibilityOrFocus = () => {
+      if (document.visibilityState === "hidden") return;
+      evaluateSession();
+    };
+
+    activityEvents.forEach((evt) =>
+      window.addEventListener(evt, onActivity, { passive: true }),
+    );
+    window.addEventListener("storage", onStorage);
+    window.addEventListener("focus", onVisibilityOrFocus);
+    document.addEventListener("visibilitychange", onVisibilityOrFocus);
+
+    const intervalId = window.setInterval(evaluateSession, CHECK_INTERVAL_MS);
+    evaluateSession();
+
+    return () => {
+      activityEvents.forEach((evt) => window.removeEventListener(evt, onActivity));
+      window.removeEventListener("storage", onStorage);
+      window.removeEventListener("focus", onVisibilityOrFocus);
+      document.removeEventListener("visibilitychange", onVisibilityOrFocus);
+      window.clearInterval(intervalId);
+    };
+  }, [user?.token, recordActivity, logout]);
+
   const login = (data) => {
+    recordActivity(true);
     setUser(data);
     const save = (storage) => {
       try {
@@ -68,7 +219,7 @@ export function AuthProvider({ children }) {
   };
 
   const updateUser = (data) => {
-    setUser(prev => ({ ...prev, ...data }));
+    setUser((prev) => ({ ...prev, ...data }));
     const update = (storage) => {
       try {
         if (data.name) storage.setItem("name", data.name);
@@ -81,21 +232,6 @@ export function AuthProvider({ children }) {
     };
     update(sessionStorage);
     update(localStorage);
-  };
-
-  const logout = () => {
-    setUser(null);
-    const clear = (storage) => {
-      try {
-        ['token', 'role', 'name', 'email', 'userId', 'profileImage', 'authProviders', 'user'].forEach(k => {
-          storage.removeItem(k);
-        });
-      } catch (err) {
-        console.warn("Failed to clear storage:", err);
-      }
-    };
-    clear(sessionStorage);
-    clear(localStorage);
   };
 
   return (

@@ -1,0 +1,449 @@
+{
+ "subject": "Economics",
+ "source": "Topic exercise book with an answer annex (not past exam papers)",
+ "note": "Options are in order A, B, C, D. book_answer comes from the book's Annex. suggested_answer appears where the book's answer looks wrong. Exercise One Q42-50 and Exercise Five are not included yet (rotated or missing pages).",
+ "exercise": "Three",
+ "topic": "Economic systems",
+ "questions": [
+  {
+   "number": 1,
+   "question": "Which of the following is not a fundamental economic problem?",
+   "options": [
+    "What to produce",
+    "Method of production",
+    "For whom to produce",
+    "How to enjoy production"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 2,
+   "question": "The decision of what to produce, how to produce and for whom to produce is a basic problem in",
+   "options": [
+    "the command economy",
+    "the mixed economy",
+    "the capital economy",
+    "all economic systems"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 3,
+   "question": "In socialist economy, production and distribution of goods are controlled by the",
+   "options": [
+    "price system",
+    "firms",
+    "government",
+    "consumers"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 4,
+   "question": "An essential characteristic feature of a market economy is",
+   "options": [
+    "government control",
+    "producer control",
+    "government and private control",
+    "consumer sovereignty"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 5,
+   "question": "In a capitalist system, goods are produced for those who",
+   "options": [
+    "want them most but cannot pay for them",
+    "can pay for them but do not want them",
+    "want them and can also pay for them",
+    "are dependent on the labour force"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 6,
+   "question": "An economy which exhibits features of both private and state enterprises is known as a",
+   "options": [
+    "capital economy",
+    "mixed economy",
+    "communist economy",
+    "socialist economy"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 7,
+   "question": "An economic system in which all resources are allocated through the price mechanism is known as",
+   "options": [
+    "a command economy",
+    "market economy",
+    "a mixed economy",
+    "peasant economy"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 8,
+   "question": "The three principal economy units in any system are the",
+   "options": [
+    "traders, industrialists and bankers",
+    "workers, consumers and shareholders",
+    "household, firms and government",
+    "companies, industries and workers"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 9,
+   "question": "A major function of the price mechanism is that it determines the",
+   "options": [
+    "allocation of resources",
+    "amount of national savings",
+    "population of the country",
+    "number of goods to be taxed"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 10,
+   "question": "In a capitalist economy, resources are",
+   "options": [
+    "collectively owned",
+    "publicly owned",
+    "privately owned",
+    "communally owned"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 11,
+   "question": "In which of the following economic system do we have mostly private ownership of resources and individual decision making?",
+   "options": [
+    "Capitalist system",
+    "Socialist system",
+    "Mixed economy",
+    "Traditional system"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 12,
+   "question": "The allocation of resources in a free market economy is performed by",
+   "options": [
+    "the price system",
+    "the banking system",
+    "the central planning body",
+    "the government"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 13,
+   "question": "In a market economy, resources are allocated among competing ends through",
+   "options": [
+    "the government agencies",
+    "the price system",
+    "the central planning authorities",
+    "the banking system"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 14,
+   "question": "In a capitalist economy, wealth is likely to be",
+   "options": [
+    "concentrated in a few hands",
+    "owned by the government only",
+    "evenly distributed",
+    "owned by the traders only"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 15,
+   "question": "The economy of most west African states can best be described as",
+   "options": [
+    "Socialism",
+    "Capitalism",
+    "Mixed",
+    "Welfare"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 16,
+   "question": "One of the advantages of capitalism is that",
+   "options": [
+    "consumers are exploited",
+    "private initiative is discouraged",
+    "efficient allocation of resources is assured",
+    "job security is assured"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 17,
+   "question": "The three major agents of an economic system are the",
+   "options": [
+    "consumer, workers and producers",
+    "markets, offices and banks",
+    "schools, hospitals and universities",
+    "individuals, firms and government"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 18,
+   "question": "The economic system in which the state takes the economic decision through planning is",
+   "options": [
+    "capitalism",
+    "socialism",
+    "traditional economic system",
+    "mixed economic system"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 19,
+   "question": "A mixed economy combines the characteristics of both",
+   "options": [
+    "socialist and capitalist economies",
+    "subsistence and capitalist economies",
+    "exchange and subsistence economies",
+    "capitalism and planned economies"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 20,
+   "question": "Mixed economy refers to a system in which the means of production are controlled by",
+   "options": [
+    "private enterprise and the government",
+    "private individuals",
+    "the government only",
+    "the workers and employers"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 21,
+   "question": "Which of the following problems arise where there are more than one technically possible methods of production?",
+   "options": [
+    "where to produce",
+    "for whom to produce",
+    "how to produce",
+    "what to produce"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 22,
+   "question": "Which of the following results in greater unequal distribution of income?",
+   "options": [
+    "socialism",
+    "capitalism",
+    "mixed economy",
+    "feudalism"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 23,
+   "question": "In a free market economy",
+   "options": [
+    "tools of production are owned by the state",
+    "the level of output is centrally determined by the state",
+    "over production and economic fluctuation can be avoided",
+    "profit rather than need is the motive for production"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 24,
+   "question": "The basic force governing the allocation of resources in a market economy is",
+   "options": [
+    "money supply",
+    "social needs",
+    "consumer demands",
+    "factor prices"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 25,
+   "question": "In a market economy, the decision as to what is to be produced depends on the",
+   "options": [
+    "entrepreneurs",
+    "government",
+    "banks",
+    "consumers"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 26,
+   "question": "In a free market economy, an important function of price is to ensure that",
+   "options": [
+    "industries will be perfectly competitive in the activity",
+    "all goods are equitably distributed",
+    "all needs are satisfied",
+    "resources are used in the most efficient manner"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 27,
+   "question": "Which of the following serves as an incentive for hard work and efficient production in a market economy?",
+   "options": [
+    "Government directives and policies",
+    "Private ownership and government regulation",
+    "Equitable income distribution and profit motives",
+    "Profit motive and private property rights"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 28,
+   "question": "Consumer sovereignty can only be assured in a",
+   "options": [
+    "capitalist economy",
+    "socialist economy",
+    "communist economy",
+    "subsistent economy"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 29,
+   "question": "An institution arrangement established to solve economic problems is known as",
+   "options": [
+    "economic system",
+    "economic development",
+    "economic sanction",
+    "economic growth"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 30,
+   "question": "In a free enterprise economy, the allocation of scarce resources between alternative uses is largely determined",
+   "options": [
+    "by the level of technology",
+    "by the central planning committee",
+    "according to profitability in the product market"
+   ],
+   "book_answer": "C",
+   "note": "Option D was not readable in the photo."
+  },
+  {
+   "number": 31,
+   "question": "An essential characteristic of a market economy is",
+   "options": [
+    "producer surplus",
+    "consumer sovereignty",
+    "consumer surplus",
+    "producer sovereignty"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 32,
+   "question": "Which of the following statements describes a mixed economy?",
+   "options": [
+    "The government produces and distributes all goods and services",
+    "The price system solves all basic economic problems",
+    "The government and the private sector contribute to solve the basic economic problems",
+    "The government supervises the private sector in the production of goods and services"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 33,
+   "question": "The main function of price mechanism is to",
+   "options": [
+    "ensure consumer sovereignty",
+    "enable producers to make profit",
+    "limit consumer demand",
+    "allocate resources among competing wants"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 34,
+   "question": "The assertion that every economic system faces the fundamental problem of scarcity means",
+   "options": [
+    "low productivity",
+    "the opportunity cost of satisfying society's needs",
+    "too much consumption in an economy",
+    "insufficient resources exist to satisfy all the demand in any society"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 35,
+   "question": "An economy in which the government does not control economic activity is known as a",
+   "options": [
+    "socialist economy",
+    "communist economy",
+    "developing economy",
+    "free enterprise economy"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 36,
+   "question": "In which of the following economic systems is the consumer referred to as \"the king\"?",
+   "options": [
+    "planned economy",
+    "mixed economy",
+    "free market economy",
+    "socialist economist"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 37,
+   "question": "In any economy system, which of the following is not an economic problem?",
+   "options": [
+    "what goods and services to produce",
+    "for whom to produce goods and services",
+    "what techniques of production to be adopted",
+    "equal distribution of goods and services"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 38,
+   "question": "The price system refers to the system by which",
+   "options": [
+    "the governments control the prices in the economy",
+    "prices tends to rise to general level",
+    "price allocates resources among consumers and producers",
+    "government allocates resources to consumers and producers"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 39,
+   "question": "A major setback in any mixed economy is",
+   "options": [
+    "that it combines both the capitalism and socialist systems",
+    "the freedom of choice in the production and consumption of goods and services",
+    "that the absence of profit motives in the public sector may reduce incentives for hard work",
+    "the economic decisions are determined by market forces"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 40,
+   "question": "In a socialist economy, prices of commodities are determined by",
+   "options": [
+    "forces of demand and supply",
+    "producers of the commodities",
+    "the central planning authority",
+    "consumers who are sovereign"
+   ],
+   "book_answer": "C"
+  }
+ ]
+}

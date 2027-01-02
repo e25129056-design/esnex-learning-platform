@@ -22,6 +22,7 @@ API.interceptors.request.use((req) => {
 
   if (token) {
     req.headers.Authorization = `Bearer ${token}`;
+    req._authToken = token;
   }
 
   if (isDev) {
@@ -73,10 +74,15 @@ API.interceptors.response.use(
       }
     }
     const url = error.config?.url || "";
-    if (error?.response?.status === 401 && !url.includes("/auth/login")) {
-      logout();
-      if (typeof window !== "undefined") {
-        window.dispatchEvent(new Event(AUTH_UNAUTHORIZED_EVENT));
+    const isAuthEntry = url.includes("/auth/login") || url.includes("/auth/register");
+    if (error?.response?.status === 401 && !isAuthEntry) {
+      const sentToken = error.config?._authToken;
+      const currentToken = getToken();
+      if (!sentToken || !currentToken || sentToken === currentToken) {
+        logout();
+        if (typeof window !== "undefined") {
+          window.dispatchEvent(new Event(AUTH_UNAUTHORIZED_EVENT));
+        }
       }
     }
     return Promise.reject(error);

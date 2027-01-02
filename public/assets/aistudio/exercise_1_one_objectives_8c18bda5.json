@@ -1,0 +1,464 @@
+{
+ "subject": "Economics",
+ "source": "Topic exercise book with an answer annex (not past exam papers)",
+ "note": "Options are in order A, B, C, D. book_answer comes from the book's Annex. suggested_answer appears where the book's answer looks wrong. Exercise One Q42-50 and Exercise Five are not included yet (rotated or missing pages).",
+ "exercise": "One",
+ "topic": "Nature and scope of economics (scarcity, choice, opportunity cost)",
+ "questions": [
+  {
+   "number": 1,
+   "question": "The study of Economics as a subject is concerned mainly with",
+   "options": [
+    "Arranging our wants in order of importance",
+    "Making a choice when faced with limited resources",
+    "Reducing prices to improve the standard of living of the people",
+    "Reducing the money in circulation in a country"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 2,
+   "question": "Which of the following defines Economics most comprehensively?",
+   "options": [
+    "The study of production and distribution of goods",
+    "The study of human behavior in the allocation of scarce resources",
+    "The study of people in a society",
+    "The study of how people in a society can live peacefully"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 3,
+   "question": "The most basic concerns of Economist is to",
+   "options": [
+    "Satisfy all human wants",
+    "Distribute money in a society",
+    "Create human wants",
+    "Allocate limited resources to satisfy human wants"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 4,
+   "question": "Economics studies man's",
+   "options": [
+    "Limited wants and abundant means",
+    "Unlimited wants and scarce means",
+    "Ability to develop the world",
+    "Scale of preference and choice"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 5,
+   "question": "Which of the following is the least appropriate as a meaning of Economics?",
+   "options": [
+    "A study of resource allocation to individuals",
+    "A study of resource allocation to firms",
+    "Scale of preference and choice",
+    "A study of resource allocation by the government"
+   ],
+   "book_answer": "D",
+   "suggested_answer": "C",
+   "reason": "Check the wording of the question in your book. Scale of preference is not itself a meaning of economics."
+  },
+  {
+   "number": 6,
+   "question": "The wants of society are basically",
+   "options": [
+    "Scarce",
+    "Satiable",
+    "Unlimited",
+    "Universal"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 7,
+   "question": "Which of the following described(s) the nature of human wants? (i) They are limited (ii) They are unlimited (iii) They can be graded in the order of importance",
+   "options": [
+    "i, ii, iii",
+    "ii, iii",
+    "i, ii",
+    "i, iii"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 8,
+   "question": "Which of the following do not describe the nature of economic resources? (i) They are limited in supply (ii) They have alternative uses (iii) They are unlimited in supply (iv) They can be put to only one use",
+   "options": [
+    "i and ii",
+    "i and iv",
+    "ii and iv",
+    "iii and iv"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 9,
+   "question": "Adam Smith defined Economics as an inquiry into the",
+   "options": [
+    "Nature and formation of the United Nations",
+    "Nature and causes of instability within nations",
+    "Causes of disunity among nations",
+    "Nature and causes of the wealth of nations"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 10,
+   "question": "Man cannot satisfy all his wants as a result of",
+   "options": [
+    "Choice of resources",
+    "Opportunity cost",
+    "Scarce resources",
+    "Unlimited resources"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 11,
+   "question": "The following are examples of economic goods except",
+   "options": [
+    "Bottled water",
+    "Air",
+    "Household utensils",
+    "Shelter"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 12,
+   "question": "Which of the following best explain the basic problem of society?",
+   "options": [
+    "Scarcity and choice",
+    "Overpopulation",
+    "Limited markets",
+    "Exchange control"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 13,
+   "question": "Most of the problems of economics arises as a result of",
+   "options": [
+    "Competing demand for scarce resources",
+    "Increase in the demand for more good and services",
+    "The desire of producers to supply more goods and services",
+    "The need to reduce the level of poverty"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 14,
+   "question": "Scarcity in Economics arises because",
+   "options": [
+    "The resources available are adequate",
+    "Resources are limited in supply",
+    "Human beings have limited wants",
+    "Individual wants are equal to the resources available"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 15,
+   "question": "\"Economic goods are scarce goods\". The meaning of the word \"scarce\" in this quotation is that",
+   "options": [
+    "There are very few of these goods",
+    "Resources are limited in supply",
+    "The goods are limited in supply",
+    "There are not enough of the goods to meet all wants to the point of satiety"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 16,
+   "question": "Scarcity in Economics generally refers to",
+   "options": [
+    "The shortage of commodity in the market",
+    "Hoarding of goods",
+    "Unlimited demands for goods",
+    "Limited resources"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 17,
+   "question": "The study of Economics enables individual to",
+   "options": [
+    "Change jobs",
+    "Evade taxes",
+    "Accumulate huge wealth",
+    "Make rational decisions"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 18,
+   "question": "Choice is necessitated by the fact that",
+   "options": [
+    "There are unlimited commodities to choose from",
+    "Wants are unlimited",
+    "Limited resources have alternative uses",
+    "There is a scale of preference"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 19,
+   "question": "The consumer has to make a choice because wants are",
+   "options": [
+    "Limited while means are unlimited",
+    "Unlimited and means are also unlimited",
+    "Unlimited while means are limited",
+    "Limited and means are also limited"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 20,
+   "question": "A list of unsatisfied wants of an individual arranged in order of priority is known as",
+   "options": [
+    "Opportunity cost",
+    "Scale of preference",
+    "Effective demand",
+    "Scarcity and choice"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 21,
+   "question": "Which of the following makes choice to be easy and effective?",
+   "options": [
+    "Unlimited wants",
+    "Limited resources",
+    "Opportunity cost",
+    "Scale of preference"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 22,
+   "question": "Which of the following concepts aids a wise selection from several wants?",
+   "options": [
+    "Choice",
+    "Opportunity cost",
+    "Scale of preference",
+    "Scarcity"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 23,
+   "question": "Opportunity cost can be defined as the",
+   "options": [
+    "Wants that are satisfied",
+    "Alternative forgone",
+    "Goods and services enjoyed by consumers",
+    "Money cost incurred for buying a commodity"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 24,
+   "question": "Opportunity cost is also known as",
+   "options": [
+    "Money cost",
+    "Real cost",
+    "The price paid for a commodity purchased",
+    "The cost of production"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 25,
+   "question": "Economist speak of real cost when a person has",
+   "options": [
+    "The opportunity to obtain a high degree of cost minimization",
+    "To forgo one thing in order to have another",
+    "To buy one thing in place of another",
+    "To forgo one thing in order to have money"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 26,
+   "question": "The real cost of commodity is",
+   "options": [
+    "The money cost of the alternative that has to be sacrificed for it",
+    "The alternative that has to be forgone in order to purchase it",
+    "Its price",
+    "The alternative cost involved when the opportunity of buying the commodity is missed"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 27,
+   "question": "The difference between the money cost and the real cost of any item is that",
+   "options": [
+    "Real cost is the alternative forgone while the money cost is the actual amount paid for buying the item",
+    "The real cost is the opportunity cost, while the money cost is the marginal cost",
+    "Money cost is the opportunity cost, while the real cost in monetary terms is the actual cost in monetary terms",
+    "Money cost is always greater than the real cost"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 28,
+   "question": "The 100 cedis which Efua would have used to purchase a textbook was used to buy a T-Shirt. This implies that",
+   "options": [
+    "Efua's real cost is 100 cedis",
+    "Efua's opportunity cost is the T-shirt she bought",
+    "Efua's opportunity cost is the textbook",
+    "Efua's money cost is also the real cost"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 29,
+   "question": "Efua told her sister Ama that the cost of buying her new dress was the shoe she could not buy. Efua's statement refers to",
+   "options": [
+    "Scale of preference",
+    "Opportunity cost",
+    "Scarcity and choice",
+    "Comparative cost"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 30,
+   "question": "Mr. John has D1000. He could buy a radio cassette recorder or a second hand fridge or a standing fan. He likes to buy all the three items. His preference for the items is as they are mentioned above in a descending order. In the situation above, the real cost to John of buying the radio is",
+   "options": [
+    "D100",
+    "The standing fan",
+    "The fridge he could not buy",
+    "The standing fan and fridge he could not buy"
+   ],
+   "book_answer": "C",
+   "note": "Option wording read from a rotated photo."
+  },
+  {
+   "number": 31,
+   "question": "The concept of opportunity cost is important because it",
+   "options": [
+    "Determines the prices of commodities",
+    "Increases the level of economic activities",
+    "Leads to maximum satisfaction of consumers",
+    "Guides in the allocation of scarce resources"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 32,
+   "question": "Economics as a field of study is a",
+   "options": [
+    "Pure science",
+    "Political science",
+    "Social science",
+    "Physical science"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 33,
+   "question": "Economic is a social science because it deals with",
+   "options": [
+    "Material problem of a society",
+    "How people are governed",
+    "A society"
+   ],
+   "book_answer": "A",
+   "note": "Option D was not readable in the photo."
+  },
+  {
+   "number": 34,
+   "question": "Economics is described as a science because it",
+   "options": [
+    "Adopts the use of laboratory experiments",
+    "Involves accurate prediction of human behaviour",
+    "Makes use of controlled experiments",
+    "Uses scientific methods to explain observed phenomena"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 35,
+   "question": "A curve which shows the combinations of commodities that can be produced is",
+   "options": [
+    "An indifference curve",
+    "A production curve",
+    "A production possibility curve",
+    "An equal produce curve"
+   ],
+   "book_answer": "C",
+   "note": "Question stem partly read from a rotated photo."
+  },
+  {
+   "number": 36,
+   "question": "The production possibility curve (PPC) indicates that as more of one good is produced",
+   "options": [
+    "Less of the other good is produced",
+    "The same quantity of other good is produced",
+    "More of the other good is produced",
+    "None of the other good is produced"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 37,
+   "question": "The transformation curve slope indicates the",
+   "options": [
+    "Opportunity cost of one commodity for another",
+    "Opportunity cost of producing two commodities at a time",
+    "Sale of the plant to other investors",
+    "Decrease in the cost of production"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 38,
+   "question": "Production possibility curve shows",
+   "options": [
+    "How goods and services are distributed",
+    "The quality of goods and services produced publicly",
+    "The extent to which demand is satisfied",
+    "The combination of goods that a country can produce"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 39,
+   "question": "For efficient utilization of economic resources, one must avoid",
+   "options": [
+    "Under development of factors production",
+    "Combining resources in the right proportion",
+    "Relating production to specific needs in society",
+    "The application of new techniques of production"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 40,
+   "question": "All the following are major areas of study in economics except",
+   "options": [
+    "Production",
+    "Consumption",
+    "Distribution",
+    "Competition"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 41,
+   "question": "A good has economic value when it",
+   "options": [
+    "Is cheaply produced",
+    "Is relatively scarce",
+    "Is stable in price",
+    "Is produced in abundance"
+   ],
+   "book_answer": "B"
+  }
+ ]
+}

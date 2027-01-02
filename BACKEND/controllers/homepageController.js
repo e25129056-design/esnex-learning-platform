@@ -6,6 +6,41 @@ const connectDB = require("../config/db");
 const getHomepageModel = () => getModel("HomepageSettings");
 const HOMEPAGE_BACKUP_FILE = path.join(__dirname, "..", "collections", "homepage.json");
 
+const DEFAULT_SOCIAL_LINKS = {
+  tiktok: "https://www.tiktok.com/@esnextechnologies",
+  facebook: "https://www.facebook.com/profile.php?id=61589329276676",
+  youtube: "https://www.youtube.com/@esnexlearning",
+};
+
+const isSafeHttpUrl = (value) => {
+  const raw = String(value || "").trim();
+  if (!raw) return true;
+  try {
+    const parsed = new URL(raw);
+    return parsed.protocol === "https:" || parsed.protocol === "http:";
+  } catch {
+    return false;
+  }
+};
+
+const resolveSocialDefaults = (socialObj = {}, fallbackSocialObj = {}) => {
+  const base = isPlainObject(socialObj) ? socialObj : {};
+  const fb = isPlainObject(fallbackSocialObj) ? fallbackSocialObj : {};
+  const pick = (key) => {
+    const primary = String(base[key] || "").trim();
+    if (primary && isSafeHttpUrl(primary)) return primary;
+    const secondary = String(fb[key] || "").trim();
+    if (secondary && isSafeHttpUrl(secondary)) return secondary;
+    return DEFAULT_SOCIAL_LINKS[key] || "";
+  };
+  return {
+    ...base,
+    tiktok: pick("tiktok"),
+    facebook: pick("facebook"),
+    youtube: pick("youtube"),
+  };
+};
+
 const isPlainObject = (value) => Boolean(value && typeof value === "object" && !Array.isArray(value) && !(value instanceof Date));
 
 // Merge partial CMS updates with the canonical saved document. Arrays are
@@ -240,15 +275,15 @@ const getHomepage = async (req, res) => {
             { question: "Can I access quizzes on mobile?", answer: "Absolutely. Our platform is responsive and works across desktop, tablet, and mobile devices.", visible: true },
             { question: "How do I get help if I have an issue?", answer: "Reach out using email, phone, WhatsApp, or the contact form. Our support team is available during support hours.", visible: true },
           ],
-          social: { facebook: "", twitter: "", linkedin: "" },
+          social: { ...DEFAULT_SOCIAL_LINKS, twitter: "", linkedin: "" },
         },
         footer: {
           contactInfo: "Support Center",
           email: "esnexhelpdesk@gmail.com",
           phone: "+220 872228142",
           address: "Latrikunda Sabiji, Kanifing, The Gambia",
-          social: { facebook: "", twitter: "", linkedin: "" },
-          text: "© 2026 ESNex Learning. All rights reserved.",
+          social: { ...DEFAULT_SOCIAL_LINKS, twitter: "", linkedin: "" },
+          text: `© ${new Date().getFullYear()} ESNEX Learning. All rights reserved.`,
           logoUrl: "",
         },
       });
@@ -319,7 +354,7 @@ const getHomepage = async (req, res) => {
           { question: "Can I access quizzes on mobile?", answer: "Absolutely. Our platform is responsive and works across desktop, tablet, and mobile devices.", visible: true },
           { question: "How do I get help if I have an issue?", answer: "Reach out using email, phone, WhatsApp, or the contact form. Our support team is available during support hours.", visible: true },
         ],
-        social: { facebook: "", twitter: "", linkedin: "" },
+        social: { ...DEFAULT_SOCIAL_LINKS, twitter: "", linkedin: "" },
       };
     }
 
@@ -340,6 +375,11 @@ const getHomepage = async (req, res) => {
       homepageData.footer = {
         ...homepageData.footer,
         email: upgradeLegacyEmailText(homepageData.footer.email || "esnexhelpdesk@gmail.com"),
+        social: resolveSocialDefaults(homepageData.footer.social, homepageData.contact?.social),
+      };
+    } else {
+      homepageData.footer = {
+        social: { ...DEFAULT_SOCIAL_LINKS },
       };
     }
 
@@ -415,6 +455,7 @@ const getHomepage = async (req, res) => {
         whatsapp: resolvedWhatsapp,
         location: resolvedLocation,
         cards: syncedCards,
+        social: resolveSocialDefaults(homepageData.contact.social, homepageData.footer?.social),
       };
 
       if (homepageData.footer && typeof homepageData.footer === "object") {
@@ -535,7 +576,40 @@ const updateHomepage = async (req, res) => {
       homepagePayload?.hero &&
       Object.prototype.hasOwnProperty.call(homepagePayload.hero, "imageUrl");
 
+    // Validate social media URLs before merging/saving
+    for (const sectionName of ["footer", "contact"]) {
+      const socialInput = homepagePayload?.[sectionName]?.social;
+      if (isPlainObject(socialInput)) {
+        for (const key of ["tiktok", "facebook", "youtube"]) {
+          if (Object.prototype.hasOwnProperty.call(socialInput, key)) {
+            const candidate = String(socialInput[key] ?? "").trim();
+            if (candidate && !isSafeHttpUrl(candidate)) {
+              return res.status(400).json({
+                message: `Invalid ${key} URL. Please enter a full http:// or https:// link.`,
+              });
+            }
+          }
+        }
+      }
+    }
+
     const mergedData = mergeHomepageData(existingData, homepagePayload || {});
+    if (isPlainObject(homepagePayload?.footer?.social)) {
+      const normalizedSocial = {};
+      for (const key of ["tiktok", "facebook", "youtube"]) {
+        if (Object.prototype.hasOwnProperty.call(homepagePayload.footer.social, key)) {
+          normalizedSocial[key] = String(homepagePayload.footer.social[key] ?? "").trim();
+        }
+      }
+      mergedData.footer = {
+        ...(mergedData.footer || {}),
+        social: { ...(mergedData.footer?.social || {}), ...normalizedSocial },
+      };
+      mergedData.contact = {
+        ...(mergedData.contact || {}),
+        social: { ...(mergedData.contact?.social || {}), ...normalizedSocial },
+      };
+    }
     mergedData.hero = {
       ...(mergedData.hero || {}),
       ...(uploadedHeroImage ? { imageUrl: uploadedHeroImage } : {}),

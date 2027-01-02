@@ -1,0 +1,339 @@
+{
+ "subject": "Economics",
+ "source": "Topic exercise book with an answer annex (not past exam papers)",
+ "note": "Options are in order A, B, C, D. book_answer comes from the book's Annex. suggested_answer appears where the book's answer looks wrong. Exercise One Q42-50 and Exercise Five are not included yet (rotated or missing pages).",
+ "exercise": "Two",
+ "topic": "Factors of production and types of production",
+ "questions": [
+  {
+   "number": 1,
+   "question": "The creation of utility can be referred to as",
+   "options": [
+    "Value added",
+    "Profit maximization",
+    "Production",
+    "Entrepreneurship"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 2,
+   "question": "Production can be defined as the",
+   "options": [
+    "Activities involving the extraction of raw materials",
+    "Activities involving the bringing goods to consumers",
+    "Creation of goods and provision of services",
+    "Manufacturing of commodities"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 3,
+   "question": "Which of the following activities is not part of the production process? When the",
+   "options": [
+    "Form of the product is changed",
+    "Product is transported from one place to another",
+    "Product is consumed",
+    "Product is packed"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 4,
+   "question": "The aim of production is to",
+   "options": [
+    "Satisfy the government",
+    "Satisfy human wants",
+    "Make maximum profit",
+    "Minimize cost"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 5,
+   "question": "Production is complete when goods",
+   "options": [
+    "Are manufactured by the firms",
+    "Are stored ready for sale",
+    "Are moved away from the original producers",
+    "And services reach the final consumer"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 6,
+   "question": "The three broad groups of production are",
+   "options": [
+    "Buying, selling and distribution",
+    "Primary, secondary and tertiary",
+    "Extraction, construction and manufacturing",
+    "Extraction, distribution and consumption"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 7,
+   "question": "Products are classified into",
+   "options": [
+    "Capital goods, luxury goods and consumer goods",
+    "Producer goods, capital goods and services",
+    "Durable goods, non-durable goods and consumer goods",
+    "Consumer goods, producer goods and services"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 8,
+   "question": "Economic goods are obtained from",
+   "options": [
+    "Scarce resources",
+    "The market",
+    "The manufacturing industries",
+    "The shops"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 9,
+   "question": "Which of the following is not a primary activity?",
+   "options": [
+    "Fishing",
+    "Farming",
+    "Manufacturing",
+    "Mining"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 10,
+   "question": "Which of the following is not a tertiary production?",
+   "options": [
+    "Banking",
+    "Teaching",
+    "Retailing",
+    "Mining"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 11,
+   "question": "Consumer goods are defined as",
+   "options": [
+    "The things we eat",
+    "The things that are wanted for the satisfaction they yield directly",
+    "All goods that are bought and sold",
+    "Those goods which help to make other goods"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 12,
+   "question": "Producer goods are",
+   "options": [
+    "the goods which producers consume themselves",
+    "the goods which have been made by machines",
+    "the goods which directly satisfy our wants",
+    "those goods which help in the production of other goods"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 13,
+   "question": "Another term for producer goods is",
+   "options": [
+    "Machinery",
+    "Capital goods",
+    "Durable goods",
+    "Plant and machinery"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 14,
+   "question": "The activities concerned with changing the form of one commodity into another belongs to",
+   "options": [
+    "Secondary production",
+    "Commercial activity",
+    "Primary production",
+    "Tertiary production"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 15,
+   "question": "The factors of production are",
+   "options": [
+    "raw materials only",
+    "natural resources and people",
+    "plant, machinery and raw materials",
+    "land, labour, capital and entrepreneurship"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 16,
+   "question": "As a factor of production, land can be defined as",
+   "options": [
+    "the area used for building purpose and farming",
+    "all natural resources",
+    "the earth and mineral in it",
+    "the land used for building factories"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 17,
+   "question": "Capital is defined as",
+   "options": [
+    "money",
+    "all man-made productive assets",
+    "plant and machinery",
+    "wealth"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 18,
+   "question": "The organising factor in production is",
+   "options": [
+    "Land",
+    "Capital",
+    "Labour",
+    "The entrepreneurship"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 19,
+   "question": "Which of the following is not a characteristic of land?",
+   "options": [
+    "Gift of nature",
+    "Geographical immobility",
+    "Receives rent",
+    "Is not subject to diminishing return"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 20,
+   "question": "The reward due to entrepreneurship is termed",
+   "options": [
+    "wage",
+    "profit",
+    "rent",
+    "interest"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 21,
+   "question": "The reward due to land is",
+   "options": [
+    "Interest",
+    "profit",
+    "rent",
+    "wage"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 22,
+   "question": "Which of these is the reward for labour?",
+   "options": [
+    "wage",
+    "Interest",
+    "rent",
+    "profit"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 23,
+   "question": "Which of these is attributable to capital?",
+   "options": [
+    "rent",
+    "profit",
+    "Interest",
+    "wage"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 24,
+   "question": "The supply of labour is influenced by the following factors except",
+   "options": [
+    "the size of the population",
+    "education and training",
+    "the working hours/week",
+    "the age composition of the population"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 25,
+   "question": "Which of the following factors does not affect efficiency of labour?",
+   "options": [
+    "motivation",
+    "the co-operative factors",
+    "number of holidays",
+    "education and training"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 26,
+   "question": "The act of increasing the stock of real capital in an economy is known as",
+   "options": [
+    "capital consumption",
+    "depreciation",
+    "capital formation",
+    "production"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 27,
+   "question": "Which of the following are forms of social capital?",
+   "options": [
+    "machinery and equipment",
+    "public schools and hospitals",
+    "cars and factories",
+    "cash and money at the bank"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 28,
+   "question": "Which of the following is not a function of the entrepreneur?",
+   "options": [
+    "To supply capital for production",
+    "To decide how the other factors should be combined",
+    "To take the risk of production",
+    "To supply the physical effort in production"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 29,
+   "question": "Which of the following does not describe the process of adding to the nation's capital stock?",
+   "options": [
+    "Accumulation",
+    "Investment",
+    "Capital Formation",
+    "Production"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 30,
+   "question": "Land, Labour and Capital are all",
+   "options": [
+    "examples of technology",
+    "natural resources",
+    "productive resources",
+    "locative resources"
+   ],
+   "book_answer": "C"
+  }
+ ]
+}

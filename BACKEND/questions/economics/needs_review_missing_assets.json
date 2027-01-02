@@ -1,0 +1,169 @@
+{
+  "subject": "Economics",
+  "note": "Preserved items excluded from the live objective bank until missing diagram images or unreadable options are supplied.",
+  "total_items": 10,
+  "items": [
+    {
+      "id": "eco-2016-obj-37",
+      "review_reason": "Incomplete options (A, B)",
+      "source": "WASSCE Past Paper",
+      "year": 2016,
+      "number": 37,
+      "question": "Cost push inflation is likely to arise when",
+      "options": {
+        "A": "there is an increase in bank lending",
+        "B": "there is an increase in subsidies"
+      },
+      "answer": "C",
+      "book_answer": "C",
+      "note": "Options C and D were not readable in the photo."
+    },
+    {
+      "id": "eco-2023-obj-16",
+      "review_reason": "Missing required diagram image",
+      "source": "WASSCE Past Paper",
+      "year": 2023,
+      "number": 16,
+      "question": "At what point on the total product curve will marginal product be negative?",
+      "options": {
+        "A": "P",
+        "B": "Q",
+        "C": "R",
+        "D": "S"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "id": "eco-2023-obj-41",
+      "review_reason": "Missing required diagram image",
+      "source": "WASSCE Past Paper",
+      "year": 2023,
+      "number": 41,
+      "question": "The curve labelled W shows the",
+      "options": {
+        "A": "proportional tax",
+        "B": "progressive tax",
+        "C": "specific tax",
+        "D": "regressive tax"
+      },
+      "answer": "B",
+      "book_answer": "B"
+    },
+    {
+      "id": "eco-2024-obj-11",
+      "review_reason": "Missing required diagram image",
+      "source": "WASSCE Past Paper",
+      "year": 2024,
+      "number": 11,
+      "context": "Diagram of the demand for milk, used for questions 11 and 12",
+      "question": "The movement from points X to Z might have been caused by",
+      "options": {
+        "A": "A change in taste in favour of milk",
+        "B": "A decrease in price of milk",
+        "C": "An increase in income of consumers",
+        "D": "A favourable weather condition"
+      },
+      "answer": "C",
+      "book_answer": "C"
+    },
+    {
+      "id": "eco-2025-obj-31",
+      "review_reason": "Missing required diagram image",
+      "source": "WASSCE Past Paper",
+      "year": 2025,
+      "number": 31,
+      "question": "What name is given to the diagram in Figure 1?",
+      "options": {
+        "A": "Simple bar chart",
+        "B": "Multiple bar graph",
+        "C": "Three-column bar graph",
+        "D": "Component bar chart"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "id": "eco-2025-obj-38",
+      "review_reason": "Missing required diagram image",
+      "source": "WASSCE Past Paper",
+      "year": 2025,
+      "number": 38,
+      "question": "The curve labelled Z is",
+      "options": {
+        "A": "Marginal cost curve",
+        "B": "Average cost curve",
+        "C": "Average fixed cost curve",
+        "D": "Average variable cost curve"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "id": "eco-2025-obj-39",
+      "review_reason": "Missing required diagram image",
+      "source": "WASSCE Past Paper",
+      "year": 2025,
+      "number": 39,
+      "question": "The equilibrium output level is at output",
+      "options": {
+        "A": "R",
+        "B": "Q",
+        "C": "T",
+        "D": "S"
+      },
+      "answer": "D",
+      "book_answer": "D"
+    },
+    {
+      "id": "eco-2025-obj-40",
+      "review_reason": "Missing required diagram image",
+      "source": "WASSCE Past Paper",
+      "year": 2025,
+      "number": 40,
+      "question": "The interval between curves Y and Z represents",
+      "options": {
+        "A": "Average fixed cost",
+        "B": "Total fixed cost",
+        "C": "Total cost",
+        "D": "Average total cost"
+      },
+      "answer": "A",
+      "book_answer": "A"
+    },
+    {
+      "id": "eco-ex1-obj-33",
+      "review_reason": "Incomplete options (A, B, C)",
+      "source": "Topic Exercise",
+      "exercise": "One",
+      "topic": "Nature and scope of economics (scarcity, choice, opportunity cost)",
+      "number": 33,
+      "question": "Economic is a social science because it deals with",
+      "options": {
+        "A": "Material problem of a society",
+        "B": "How people are governed",
+        "C": "A society"
+      },
+      "answer": "A",
+      "book_answer": "A",
+      "note": "Option D was not readable in the photo."
+    },
+    {
+      "id": "eco-ex3-obj-30",
+      "review_reason": "Incomplete options (A, B, C)",
+      "source": "Topic Exercise",
+      "exercise": "Three",
+      "topic": "Economic systems",
+      "number": 30,
+      "question": "In a free enterprise economy, the allocation of scarce resources between alternative uses is largely determined",
+      "options": {
+        "A": "by the level of technology",
+        "B": "by the central planning committee",
+        "C": "according to profitability in the product market"
+      },
+      "answer": "C",
+      "book_answer": "C",
+      "note": "Option D was not readable in the photo."
+    }
+  ]
+}

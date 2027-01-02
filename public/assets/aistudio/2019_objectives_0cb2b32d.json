@@ -1,0 +1,555 @@
+{
+ "subject": "Economics",
+ "year": 2019,
+ "paper": "Paper 1 Objective Test",
+ "note": "Options are in order A, B, C, D. suggested_answer appears where the book's answer looks wrong. Question 38 was not in the photos.",
+ "questions": [
+  {
+   "number": 1,
+   "question": "The fundamental economic problem in every society is",
+   "options": [
+    "the large number of the unemployed",
+    "inadequate supply of money",
+    "corruption and mismanagement",
+    "limited supply of productive resources"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 2,
+   "question": "A point X inside a production possibility curve indicates that",
+   "options": [
+    "resources are fully utilized",
+    "the country is poor",
+    "some resources are idle",
+    "resources are not available"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 3,
+   "question": "The major employer of labour in developing countries is the",
+   "options": [
+    "tertiary sector",
+    "secondary sector",
+    "primary sector",
+    "industrial sector"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 4,
+   "question": "The desire for profit is a major feature of",
+   "options": [
+    "traditional economy",
+    "mixed economy",
+    "market economy",
+    "command economy"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 5,
+   "question": "The wages of a group of workers in dollars are: 40, 30, 70, 20, 60, 10, 10, 80, 30 and 10. What is the mean wage?",
+   "options": [
+    "$35",
+    "$36",
+    "$37",
+    "$38"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 6,
+   "question": "If the coefficient of price elasticity of demand of a product is zero, then its demand curve will be",
+   "options": [
+    "parallel to the quantity axis",
+    "parallel to the price axis",
+    "negatively sloped",
+    "positively sloped"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 7,
+   "question": "If the demand function is Qd = -0.5p + 20, calculate the quantity demanded when price is $15.00.",
+   "options": [
+    "-$27.50",
+    "-$12.50",
+    "$12.50",
+    "$27.50"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 8,
+   "question": "If less of a good is bought as one's income increases, such a good is",
+   "options": [
+    "a normal good",
+    "a luxury",
+    "a necessity",
+    "an inferior good"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 9,
+   "question": "The demand for coffee and tea is",
+   "options": [
+    "joint",
+    "competitive",
+    "composite",
+    "derived"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 10,
+   "question": "What effect will an increase in the supply of fish have on the meat market?",
+   "options": [
+    "A fall in equilibrium price and quantity",
+    "An increase in equilibrium price and quantity",
+    "An increase in equilibrium price and a fall in quantity",
+    "Both equilibrium price and quantity remain unchanged"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 11,
+   "question": "Which of the following factors is not a condition for a change in supply of a commodity?",
+   "options": [
+    "Improved technology",
+    "Cost of production",
+    "The price of the commodity",
+    "Government tax policies"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 12,
+   "question": "Supply of agricultural products is likely to be elastic in the",
+   "options": [
+    "intermediate period",
+    "long-run",
+    "market period",
+    "short-run"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 13,
+   "question": "Two commodities X and Y are in joint supply when",
+   "options": [
+    "X is a by-product of Y",
+    "X and Y are produced by the same firm",
+    "increase in quantity of X leads to decrease in Y",
+    "X and Y cannot be produced in the same process"
+   ],
+   "book_answer": "B",
+   "suggested_answer": "A"
+  },
+  {
+   "number": 14,
+   "context": "Table I (units, total utility, marginal utility): 1, 10, 10; 2, 15, 5; 3, 17, 2; 4, 18, 1; 5, 18, 0.",
+   "question": "Table I illustrates the law of",
+   "options": [
+    "diminishing returns",
+    "diminishing marginal productivity",
+    "diminishing marginal utility",
+    "variable proportion"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 15,
+   "question": "When the price of a good is above the equilibrium, there will be",
+   "options": [
+    "a shortage",
+    "a surplus",
+    "unemployment",
+    "inflation"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 16,
+   "question": "What happens when a minimum price is imposed in a market?",
+   "options": [
+    "Shortage occurs",
+    "Surplus occurs",
+    "The market maintains its equilibrium",
+    "Many firms will close down"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 17,
+   "question": "When an increase in inputs leads to a more than proportionate increase in output, there is",
+   "options": [
+    "decreasing returns to scale",
+    "increase in marginal product",
+    "increasing returns to scale",
+    "constant returns to scale"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 18,
+   "question": "The short-run in production is the time period when",
+   "options": [
+    "techniques of production can easily be changed",
+    "all factors of production are variable",
+    "at least a factor is fixed while others are variable",
+    "variable factors cannot be changed"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 19,
+   "context": "Table II (quantity, fixed cost, variable cost, total cost): 1, $750, $200, $950; 2, $750, $560, $1310; 3, $750, $900, P. Marginal cost at 3 is Q.",
+   "question": "Calculate the value of Q.",
+   "options": [
+    "$350",
+    "$340",
+    "$360",
+    "$370"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 20,
+   "question": "A cost of production that is positively related to output is the",
+   "options": [
+    "total fixed cost",
+    "average fixed cost",
+    "variable cost",
+    "social cost"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 21,
+   "question": "In perfect competition, the average revenue curve of a firm is",
+   "options": [
+    "below the marginal revenue curve",
+    "downward sloping",
+    "the marginal revenue curve",
+    "convex to the origin"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 22,
+   "question": "Which of the following means of funding a business is very reliable and cheap?",
+   "options": [
+    "Bank loans",
+    "Loans from friends",
+    "Plough back profits",
+    "Debentures"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 23,
+   "question": "Government in most cases influences location of firms to",
+   "options": [
+    "discourage private investors",
+    "ensure equitable distribution",
+    "reduce cost of production",
+    "make the firms enjoy economies of scale"
+   ],
+   "book_answer": "C",
+   "suggested_answer": "B"
+  },
+  {
+   "number": 24,
+   "question": "Middlemen are made up of",
+   "options": [
+    "manufacturers, wholesalers and consumer",
+    "manufacturers, wholesalers and retailers",
+    "wholesalers, retailers and hawkers",
+    "wholesalers, retailers and consumers"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 25,
+   "question": "The Malthusian theory of population was proved wrong because",
+   "options": [
+    "the practice of subsistence farming was encouraged",
+    "developing countries adopted birth control method",
+    "new lands and new methods of production were discovered",
+    "Malthus' view was seen as an exaggeration"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 26,
+   "question": "Human development can be improved if",
+   "options": [
+    "banks give more loans to businessmen",
+    "large family sizes are encouraged",
+    "general education and training is encouraged",
+    "it is handled by the private sector only"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 27,
+   "question": "The use of interest rates to control money supply is a",
+   "options": [
+    "control policy",
+    "monetary policy",
+    "developmental policy",
+    "fiscal policy"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 28,
+   "question": "Agricultural productivity may be increased if",
+   "options": [
+    "educational institutions are established in rural areas",
+    "commercial banks are established in rural areas",
+    "more infrastructural facilities are provided in rural areas",
+    "labour intensive method of agriculture is encouraged"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 29,
+   "question": "A country is described as industrialized if",
+   "options": [
+    "the contributions of industries to national income is high",
+    "traditional and modern sectors coexist",
+    "the country adopts import promotion strategy",
+    "primary industries dominate the economy"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 30,
+   "question": "Which of the following is a major advantage of establishing a tomato-processing factory in a country?",
+   "options": [
+    "Local consumption will decrease",
+    "More unskilled labour will be employed",
+    "Foreign exchange will be conserved",
+    "It will attract more tourists"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 31,
+   "question": "The total value of goods and services produced within the borders of a country is",
+   "options": [
+    "net national product",
+    "net domestic product",
+    "gross domestic product",
+    "gross national product"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 32,
+   "question": "Which of the following items is not considered as a transfer payment?",
+   "options": [
+    "Pension Pay",
+    "Government subsidy",
+    "Students' grant",
+    "Doctor's salary"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 33,
+   "question": "Which of the following factors will not underestimate the national income?",
+   "options": [
+    "Rapid decrease in prices",
+    "Increased subsistence production",
+    "Practice of specialization of labour",
+    "Increase in value of services not paid for"
+   ],
+   "book_answer": "B",
+   "suggested_answer": "C"
+  },
+  {
+   "number": 34,
+   "question": "Which of the following is true of the value of money? It",
+   "options": [
+    "is positively related to the price level",
+    "depends on the value people attach to it",
+    "is determined by the government",
+    "is inversely related to the price level"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 35,
+   "question": "The motive for holding money to meet unforeseen events is termed",
+   "options": [
+    "precautionary demand",
+    "transactions demand",
+    "liquidity demand",
+    "speculative demand"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 36,
+   "question": "An increase in the prices of factor inputs may result in",
+   "options": [
+    "demand-pull inflation",
+    "stagflation",
+    "open inflation",
+    "cost-push inflation"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 37,
+   "question": "Insurance companies are similar to commercial banks in that they",
+   "options": [
+    "compensate their customers for losses",
+    "act as lenders of last resort",
+    "help in maintaining monetary stability in a nation",
+    "help in mobilizing savings for investment"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 39,
+   "question": "Citizens are protected from government's arbitrariness in taxation by the canon of",
+   "options": [
+    "elasticity",
+    "flexibility",
+    "economy",
+    "certainty"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 40,
+   "question": "In period of unemployment and falling prices, government should adopt a",
+   "options": [
+    "zero-based budget",
+    "budget deficit",
+    "balanced budget",
+    "surplus budget"
+   ],
+   "book_answer": "D",
+   "suggested_answer": "B"
+  },
+  {
+   "number": 41,
+   "question": "In most developing countries, a large percentage of the labour force is engaged in",
+   "options": [
+    "trading",
+    "mining",
+    "agriculture",
+    "manufacturing"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 42,
+   "question": "In most underdeveloped countries, development plans do not achieve their objectives due to",
+   "options": [
+    "poor coordination between local and national governments",
+    "exportation of more primary products",
+    "lack of educational institutions in those countries",
+    "urban-rural migration of citizens"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 43,
+   "question": "Balance of trade involves exchange of",
+   "options": [
+    "goods only",
+    "services only",
+    "goods and services",
+    "goods and capital"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 44,
+   "question": "An improvement in a country's terms of trade means that the",
+   "options": [
+    "nation can export more services",
+    "nation's receipts on export is equal to payments on imports",
+    "value of her imports is lower than her exports",
+    "visible exports is less than visible imports"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 45,
+   "question": "Devaluation of currency may not correct a balance of payments deficit if the demand for export is",
+   "options": [
+    "perfectly inelastic",
+    "perfectly elastic",
+    "fairly elastic",
+    "unitary elastic"
+   ],
+   "book_answer": "B",
+   "suggested_answer": "A"
+  },
+  {
+   "number": 46,
+   "question": "One measure for financing a country's balance of payments deficit is through",
+   "options": [
+    "export diversification",
+    "import substitution",
+    "short-term borrowing from IMF",
+    "internal borrowing from commercial banks"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 47,
+   "question": "The major achievement of the Economic Community of West African States (ECOWAS) is that it has",
+   "options": [
+    "made capital more mobile",
+    "made possible the use of common currency",
+    "increased members allegiance to former colonial masters",
+    "widened the market for goods produced"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 48,
+   "question": "Which of the following institutions is concerned with expanding developing countries' commodity trade?",
+   "options": [
+    "World Trade Organization (WTO)",
+    "United Nations Conference on Trade and Development (UNCTAD)",
+    "Economic Commission for Africa (ECA)",
+    "African Development Bank (AFDB)"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 49,
+   "question": "Exploitation of forest resources becomes a major problem when",
+   "options": [
+    "communities fight over ownership",
+    "they are not renewed",
+    "they are neglected",
+    "the supply is fixed in the long-run"
+   ],
+   "book_answer": "A",
+   "suggested_answer": "B"
+  },
+  {
+   "number": 50,
+   "question": "Natural resources that are renewable are found in the",
+   "options": [
+    "mining sector",
+    "traditional sector",
+    "agricultural sector",
+    "secondary sector"
+   ],
+   "book_answer": "C"
+  }
+ ]
+}

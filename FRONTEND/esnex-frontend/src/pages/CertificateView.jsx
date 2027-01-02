@@ -2,7 +2,6 @@ import { useEffect, useState, useRef } from "react";
 import { useParams, Link } from "react-router-dom";
 import API from "../api/axios";
 import CourseCertificate from "../components/CourseCertificate";
-import Navbar from "../components/Navbar";
 import { getToken } from "../utils/auth";
 import toast from "react-hot-toast";
 import { ArrowLeft, Download, Printer, FileText, Award } from "lucide-react";
@@ -85,7 +84,6 @@ export default function CertificateView() {
   if (error || !certificate) {
     return (
       <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex flex-col">
-        <Navbar />
         <div className="flex-1 flex items-center justify-center px-4">
           <div className="max-w-md w-full card p-8 text-center space-y-5">
             <div className="w-16 h-16 bg-red-50 dark:bg-red-900/20 text-red-600 rounded-full flex items-center justify-center mx-auto">
@@ -117,10 +115,6 @@ export default function CertificateView() {
 
   return (
     <div className="min-h-screen bg-[#F4F7FB] dark:bg-slate-950 flex flex-col print:bg-white">
-      <div className="print:hidden">
-        <Navbar />
-      </div>
-
       {/* Header Action Strip */}
       <div className="bg-[#082B59] text-white print:hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-wrap items-center justify-between gap-4">

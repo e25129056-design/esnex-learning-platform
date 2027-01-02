@@ -33,6 +33,14 @@ const resetLimiter = rateLimit({
   message: { message: "Too many password reset requests. Please try again later." },
 });
 
+const refreshLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  max: process.env.NODE_ENV === "test" ? 300 : 60,
+  standardHeaders: true,
+  legacyHeaders: false,
+  message: { message: "Too many session refresh requests. Please try again shortly." },
+});
+
 const {
   register,
   createUser,
@@ -47,6 +55,7 @@ const {
   updateUserByAdmin,
   deleteUser,
   enrollUser,
+  refreshToken,
 } = require("../controllers/authController");
 const { protect, adminOnly } = require("../middleware/authMiddleware");
 
@@ -57,6 +66,7 @@ router.post("/create-user", protect, adminOnly, createUser);
 // LOGIN
 router.post("/login", authLimiter, login);
 router.post("/google", authLimiter, googleLogin);
+router.post("/refresh", refreshLimiter, protect, refreshToken);
 
 // PASSWORD RESET FLOW
 router.post("/forgot-password", resetLimiter, forgotPassword);

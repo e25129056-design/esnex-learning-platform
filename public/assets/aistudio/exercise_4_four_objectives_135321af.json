@@ -1,0 +1,233 @@
+{
+ "subject": "Economics",
+ "source": "Topic exercise book with an answer annex (not past exam papers)",
+ "note": "Options are in order A, B, C, D. book_answer comes from the book's Annex. suggested_answer appears where the book's answer looks wrong. Exercise One Q42-50 and Exercise Five are not included yet (rotated or missing pages).",
+ "exercise": "Four",
+ "topic": "Basic tools of economic analysis (tables, charts, graphs, mean, median, mode)",
+ "questions": [
+  {
+   "number": 1,
+   "question": "Which of the following is not an advantage of tabular presentation of data? It",
+   "options": [
+    "Enables easy location of required figures",
+    "Makes for easy comparison of figures",
+    "Occupies more space than mathematical equation",
+    "Shows whether the figures are increasing or decreasing"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 2,
+   "has_diagram": true,
+   "question": "The pie chart represents the total population of a school of 1,200. The shaded area of 60° shows the population of the underage pupils. What is the population of the matured students?",
+   "options": [
+    "600",
+    "800",
+    "1,000",
+    "1,200"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 3,
+   "question": "The most frequent occurring value in a given data is the",
+   "options": [
+    "Mode",
+    "Median",
+    "Mean",
+    "Range"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 4,
+   "question": "Which of the following economic tools will best illustrate the relationship between price and quantity demanded of a commodity?",
+   "options": [
+    "Mean",
+    "Range",
+    "Graph",
+    "Pie-Chart"
+   ],
+   "book_answer": "C"
+  },
+  {
+   "number": 5,
+   "question": "The mode of frequency distribution is the",
+   "options": [
+    "Item with lowest frequency",
+    "Average of the distribution",
+    "Middle term of the distribution",
+    "Item with highest frequency"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 6,
+   "has_diagram": true,
+   "question": "The pie-chart represents the sale of a trader in four consecutive days in degrees (Tuesday 45°, Wednesday 115°, Thursday 110°). His sales on Monday is represented by",
+   "options": [
+    "90°",
+    "160°",
+    "235°",
+    "270°"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 7,
+   "question": "The average in a set of data is also the",
+   "options": [
+    "Mode",
+    "Highest",
+    "Range",
+    "Mean"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 8,
+   "question": "The representation of a set of data with a curve is known as",
+   "options": [
+    "Chart",
+    "Graph",
+    "Table",
+    "Schedule"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 9,
+   "question": "The quantities of oranges supplied at different periods are 55, 60, 80, 60, 55, 25, 40, 55, and 35. The median is",
+   "options": [
+    "35",
+    "55",
+    "60",
+    "80"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 10,
+   "question": "Which of the following tools of economic analysis is used when data contains more than one category?",
+   "options": [
+    "Bar charts",
+    "Component bar chart",
+    "Graphs",
+    "Symbolical statement"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 11,
+   "question": "Data presented in tables are usually arranged in",
+   "options": [
+    "Charts and tables",
+    "Rows and columns",
+    "Class intervals",
+    "Processed data"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 12,
+   "question": "A collection of data which have not been processed is known as",
+   "options": [
+    "Frequency",
+    "Raw data",
+    "Class intervals",
+    "Processed data"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 13,
+   "question": "The sum of items divided by the number of items is the",
+   "options": [
+    "Frequency",
+    "Mean",
+    "Median",
+    "Mode"
+   ],
+   "book_answer": "B"
+  },
+  {
+   "number": 14,
+   "question": "Find the median of the following set of scores: 8, 9, 6, 5, 10",
+   "options": [
+    "9",
+    "8",
+    "6",
+    "5"
+   ],
+   "book_answer": "C",
+   "suggested_answer": "B",
+   "reason": "In order 5, 6, 8, 9, 10 the middle score is 8."
+  },
+  {
+   "number": 15,
+   "question": "An arrangement of data in rows and columns is referred to as a",
+   "options": [
+    "Graph",
+    "Bar chart",
+    "Pie chart",
+    "Table"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 16,
+   "question": "Which of the following best describes the mode? The",
+   "options": [
+    "Observation with highest frequency",
+    "Average of two middle numbers",
+    "Item that occupies the middle position",
+    "Different of two extreme values"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 17,
+   "question": "Which of the following best explains the advantage for the use of graphs, tables and charts?",
+   "options": [
+    "They provide quantitative values and visual impression of the relationship between economic variables",
+    "Their use is necessary to make the study of economics scientific",
+    "They can be used to represent unlimited number of economic variables at a time",
+    "They are easy to draw and interpret by every economics student"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 18,
+   "question": "The mean is said to be the most representative of the averages because",
+   "options": [
+    "It is easy to calculate and understand",
+    "It cannot be determined from a frequency diagram",
+    "The mean value may not relate to any of the items in the data",
+    "All the values are used in its calculation"
+   ],
+   "book_answer": "D"
+  },
+  {
+   "number": 19,
+   "question": "The difference between the highest and the lowest in a set of data is the",
+   "options": [
+    "Range",
+    "Median",
+    "Variance",
+    "Mode"
+   ],
+   "book_answer": "A"
+  },
+  {
+   "number": 20,
+   "question": "Which of the following is a measure of central tendency?",
+   "options": [
+    "Percentage",
+    "Graph",
+    "Variance",
+    "Median"
+   ],
+   "book_answer": "D"
+  }
+ ]
+}

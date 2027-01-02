@@ -14,7 +14,7 @@ import { useAuth } from "../context/AuthContext";
 import API from "../api/axios";
 import Footer from "../components/Footer";
 import { getAssessmentPrice, isFreeAssessment } from "../utils/assessmentPricing";
-import { getSubjectMeta } from "../utils/subjectAssets";
+import { getSubjectMeta, resolveMediaUrl } from "../utils/subjectAssets";
 import { formatTimeUntilExpiry } from "../utils/subscriptionHelper";
 
 export default function GlobalAssessments() {
@@ -140,16 +140,21 @@ export default function GlobalAssessments() {
               <p className="text-sm sm:text-base text-slate-100">
                 Prepare for your exams with authentic WASSCE-style questions, realistic countdown timing, and instant performance analytics.
               </p>
-              {assessments.length > 0 && (
-                <button
-                  type="button"
-                  onClick={() => openAssessment(assessments[0])}
-                  className="btn-gold px-5 py-2.5 text-sm mt-1"
-                >
-                  Start Assessment
-                  <ArrowRight className="w-4 h-4" />
-                </button>
-              )}
+              <button
+                type="button"
+                onClick={() => {
+                  const catalogEl = document.getElementById("assessment-catalog");
+                  catalogEl?.scrollIntoView({ behavior: "smooth", block: "start" });
+                  const searchEl = document.getElementById("assessment-search");
+                  if (searchEl) {
+                    window.setTimeout(() => searchEl.focus({ preventScroll: true }), 400);
+                  }
+                }}
+                className="btn-gold px-5 py-2.5 text-sm mt-1"
+              >
+                Choose a Subject
+                <ArrowRight className="w-4 h-4" />
+              </button>
             </div>
 
             <div className="hidden sm:flex w-28 h-28 rounded-2xl bg-white/15 border border-white/20 items-center justify-center shrink-0">
@@ -161,6 +166,7 @@ export default function GlobalAssessments() {
           <div className="relative">
             <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
             <input
+              id="assessment-search"
               type="text"
               placeholder="Search assessments by subject (English, Mathematics, Biology, Physics...)"
               value={searchTerm}
@@ -172,7 +178,10 @@ export default function GlobalAssessments() {
       </section>
 
       {/* Assessment Cards Grid */}
-      <section className="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-10 flex-1">
+      <section
+        id="assessment-catalog"
+        className="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-10 flex-1 scroll-mt-20"
+      >
         {loading ? (
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {Array.from({ length: 6 }).map((_, i) => (
@@ -196,6 +205,7 @@ export default function GlobalAssessments() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {filteredAssessments.map((a) => {
               const meta = getSubjectMeta(`${a.subject || ""} ${a.name || ""}`);
+              const bgImage = resolveMediaUrl(a.thumbnail || a.imageUrl || a.coverImage, meta.image);
               const partsCount = (a.parts || []).length;
               const isFree = isFreeAssessment(a);
               const price = getAssessmentPrice(a);
@@ -211,92 +221,115 @@ export default function GlobalAssessments() {
               return (
                 <article
                   key={a._id}
-                  className="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between gap-5"
+                  className="group relative overflow-hidden rounded-2xl border border-slate-200/80 dark:border-white/10 shadow-md hover:shadow-2xl hover:shadow-[#08B7B0]/15 hover:border-[#08B7B0]/70 transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between min-h-[260px] bg-[#082B59]"
                 >
-                  <div className="space-y-3">
-                    <div className="flex items-start justify-between gap-3">
-                      <div
-                        className={`w-11 h-11 rounded-xl bg-gradient-to-br ${meta.gradient} text-white flex items-center justify-center shrink-0`}
+                  {/* Subject Background Image */}
+                  <img
+                    src={bgImage}
+                    alt={`${a.name || a.subject || "WASSCE"} assessment background`}
+                    loading="lazy"
+                    decoding="async"
+                    className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
+                  />
+                  {/* Readability Gradient Overlay */}
+                  <div
+                    className="absolute inset-0 bg-gradient-to-t from-[#04142B]/95 via-[#071E3D]/82 to-[#082B59]/58 group-hover:via-[#071E3D]/74 group-hover:to-[#082B59]/45 transition-all duration-300"
+                    aria-hidden="true"
+                  />
+                  {/* Subtle Brand Accent Top Bar */}
+                  <span
+                    className="absolute top-0 left-0 h-1 w-full bg-gradient-to-r from-[#08B7B0] to-[#F5B82E] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300 z-10"
+                    aria-hidden="true"
+                  />
+
+                  <div className="relative z-10 p-6 flex flex-col justify-between flex-1 gap-5 text-white">
+                    <div className="space-y-3">
+                      <div className="flex items-start justify-between gap-3">
+                        <div
+                          className={`w-11 h-11 rounded-xl bg-gradient-to-br ${meta.gradient} text-white border border-white/25 shadow-md flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3`}
+                        >
+                          <Award className="w-5 h-5" />
+                        </div>
+                        <div className="text-right text-xs font-semibold tabular-nums">
+                          {isDraft && isAdmin && (
+                            <span className="block text-[#F5B82E]">Draft</span>
+                          )}
+                          {isFree ? (
+                            <span className="text-emerald-300 font-bold drop-shadow-sm">
+                              Free Access
+                            </span>
+                          ) : isEnrolled ? (
+                            <>
+                              <span className="block text-[#5EEAD4] font-bold">Enrolled</span>
+                              {assessExpiry && (
+                                <span
+                                  className={`block font-medium mt-0.5 ${
+                                    assessExpiry.isExpired
+                                      ? "text-rose-300"
+                                      : assessExpiry.isExpiringSoon
+                                      ? "text-amber-300"
+                                      : "text-slate-200"
+                                  }`}
+                                >
+                                  {assessExpiry.label}
+                                </span>
+                              )}
+                            </>
+                          ) : (
+                            <span className="text-white font-bold drop-shadow-sm">
+                              D{price} /{" "}
+                              {a.subscription === "lifetime"
+                                ? "Lifetime"
+                                : a.subscription === "yearly"
+                                ? "year"
+                                : a.subscription === "quarterly"
+                                ? "quarter"
+                                : "30 days"}
+                            </span>
+                          )}
+                        </div>
+                      </div>
+
+                      <div>
+                        <p className="text-xs font-bold uppercase tracking-wider text-[#5EEAD4]">
+                          {a.subject || "WASSCE Subject"}
+                          {a.isEligibilityExam ? " · Qualifying Exam" : ""}
+                        </p>
+                        <h3 className="text-lg font-extrabold text-white mt-0.5 leading-snug drop-shadow-sm">
+                          {a.name}
+                        </h3>
+                        <p className="text-sm text-slate-200 mt-1.5 line-clamp-2">
+                          {a.description ||
+                            `Timed WASSCE practice and evaluation for ${a.subject || "core curriculum"}.`}
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="space-y-4 pt-3 border-t border-white/15">
+                      <div className="flex items-center justify-between text-xs font-medium text-slate-200 tabular-nums">
+                        <span className="inline-flex items-center gap-1.5">
+                          <Layers className="w-3.5 h-3.5 text-[#5EEAD4]" />
+                          {partsCount || 1} {partsCount === 1 ? "Part" : "Parts"}
+                        </span>
+                        <span className="inline-flex items-center gap-1.5">
+                          <Clock className="w-3.5 h-3.5 text-[#5EEAD4]" />
+                          {a.duration || 60} mins
+                        </span>
+                      </div>
+
+                      <button
+                        type="button"
+                        onClick={() => openAssessment(a)}
+                        className={`w-full py-2.5 px-4 rounded-xl text-xs font-bold inline-flex items-center justify-center gap-2 transition-all duration-200 active:scale-[0.98] shadow-md ${
+                          isFree || isEnrolled
+                            ? "bg-[#08B7B0] hover:bg-[#069E98] text-white"
+                            : "bg-white/15 hover:bg-[#08B7B0] text-white border border-white/25 hover:border-[#08B7B0] backdrop-blur-sm"
+                        }`}
                       >
-                        <Award className="w-5 h-5" />
-                      </div>
-                      <div className="text-right text-xs font-semibold tabular-nums">
-                        {isDraft && isAdmin && (
-                          <span className="block text-amber-600">Draft</span>
-                        )}
-                        {isFree ? (
-                          <span className="text-emerald-600 dark:text-emerald-400 font-bold">
-                            Free Access
-                          </span>
-                        ) : isEnrolled ? (
-                          <>
-                            <span className="block text-[#08B7B0] font-bold">Enrolled</span>
-                            {assessExpiry && (
-                              <span
-                                className={`block font-medium mt-0.5 ${
-                                  assessExpiry.isExpired
-                                    ? "text-rose-600 dark:text-rose-400"
-                                    : assessExpiry.isExpiringSoon
-                                    ? "text-amber-600 dark:text-amber-400"
-                                    : "text-slate-500 dark:text-slate-400"
-                                }`}
-                              >
-                                {assessExpiry.label}
-                              </span>
-                            )}
-                          </>
-                        ) : (
-                          <span className="text-[#082B59] dark:text-white font-bold">
-                            D{price} /{" "}
-                            {a.subscription === "lifetime"
-                              ? "Lifetime"
-                              : a.subscription === "yearly"
-                              ? "year"
-                              : a.subscription === "quarterly"
-                              ? "quarter"
-                              : "30 days"}
-                          </span>
-                        )}
-                      </div>
+                        {isFree || isEnrolled ? "Start Assessment" : `Enroll for Assessment (D${price})`}
+                        <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+                      </button>
                     </div>
-
-                    <div>
-                      <p className="text-xs font-semibold text-[#08B7B0]">
-                        {a.subject || "WASSCE Subject"}
-                        {a.isEligibilityExam ? " · Qualifying Exam" : ""}
-                      </p>
-                      <h3 className="text-lg font-bold text-[#082B59] dark:text-white mt-0.5">
-                        {a.name}
-                      </h3>
-                      <p className="text-sm text-slate-600 dark:text-slate-400 mt-1.5 line-clamp-2">
-                        {a.description ||
-                          `Timed WASSCE practice and evaluation for ${a.subject || "core curriculum"}.`}
-                      </p>
-                    </div>
-                  </div>
-
-                  <div className="space-y-4 pt-3 border-t border-slate-100 dark:border-slate-800">
-                    <div className="flex items-center justify-between text-xs font-medium text-slate-600 dark:text-slate-400 tabular-nums">
-                      <span className="inline-flex items-center gap-1.5">
-                        <Layers className="w-3.5 h-3.5 text-[#08B7B0]" />
-                        {partsCount || 1} {partsCount === 1 ? "Part" : "Parts"}
-                      </span>
-                      <span className="inline-flex items-center gap-1.5">
-                        <Clock className="w-3.5 h-3.5 text-[#08B7B0]" />
-                        {a.duration || 60} mins
-                      </span>
-                    </div>
-
-                    <button
-                      type="button"
-                      onClick={() => openAssessment(a)}
-                      className={`w-full py-2.5 text-xs ${
-                        isFree || isEnrolled ? "btn-teal" : "btn-primary"
-                      }`}
-                    >
-                      {isFree || isEnrolled ? "Start Assessment" : `Enroll for Assessment (D${price})`}
-                      <ArrowRight className="w-4 h-4" />
-                    </button>
                   </div>
                 </article>
               );

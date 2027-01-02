@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { GraduationCap, Mail, Phone, MapPin, Facebook, Twitter, Linkedin } from "lucide-react";
+import { GraduationCap, Mail, Phone, MapPin } from "lucide-react";
 import API from "../api/axios";
+import { getSocialLinks, SocialPlatformIcon } from "../utils/socialLinks";
 
 const LEGACY_PHONES = new Set(["+220 123 4567", "+2201234567", "+232 76 123 456", "+23276123456"]);
 const LEGACY_ADDRESSES = new Set([
@@ -78,7 +79,7 @@ export default function Footer({ homepage: homepageProp }) {
     addressCandidates[0] ||
     "Latrikunda Sabiji, Kanifing, The Gambia";
 
-  const social = footerData.social || contactData.social || {};
+  const socialLinks = getSocialLinks(homepage);
 
   return (
     <footer className="bg-[#082B59] text-white border-t border-white/10 mt-auto">
@@ -100,40 +101,20 @@ export default function Footer({ homepage: homepageProp }) {
             <p className="text-sm text-slate-300 leading-relaxed">
               An all-in-one online learning and WASSCE assessment platform empowering learners and institutions across The Gambia and West Africa.
             </p>
-            <div className="flex items-center gap-3 pt-1">
-              {social.facebook && (
+            <div className="flex items-center gap-3 pt-1" aria-label="ESNEX Learning social media">
+              {socialLinks.map((item) => (
                 <a
-                  href={social.facebook}
+                  key={item.key}
+                  href={item.url}
                   target="_blank"
-                  rel="noreferrer"
-                  aria-label="Facebook"
-                  className="w-9 h-9 rounded-lg bg-white/10 hover:bg-[#08B7B0] flex items-center justify-center transition-colors"
+                  rel="noopener noreferrer"
+                  aria-label={`Follow ESNEX Learning on ${item.label}`}
+                  title={`Follow us on ${item.label}`}
+                  className={`w-9 h-9 rounded-lg bg-white/10 border border-white/10 flex items-center justify-center text-white transition-all duration-200 hover:-translate-y-0.5 ${item.accent}`}
                 >
-                  <Facebook className="w-4 h-4" />
+                  <SocialPlatformIcon platform={item.key} className="w-4 h-4" />
                 </a>
-              )}
-              {social.twitter && (
-                <a
-                  href={social.twitter}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="Twitter"
-                  className="w-9 h-9 rounded-lg bg-white/10 hover:bg-[#08B7B0] flex items-center justify-center transition-colors"
-                >
-                  <Twitter className="w-4 h-4" />
-                </a>
-              )}
-              {social.linkedin && (
-                <a
-                  href={social.linkedin}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="LinkedIn"
-                  className="w-9 h-9 rounded-lg bg-white/10 hover:bg-[#08B7B0] flex items-center justify-center transition-colors"
-                >
-                  <Linkedin className="w-4 h-4" />
-                </a>
-              )}
+              ))}
             </div>
           </div>
 
@@ -192,7 +173,16 @@ export default function Footer({ homepage: homepageProp }) {
         </div>
 
         <div className="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-300">
-          <p>{footerData.text || "© 2026 ESNEX Technologies Learning Platform. All rights reserved."}</p>
+          <p>
+            {(() => {
+              const currentYear = new Date().getFullYear();
+              const rawText = footerData.text;
+              if (!rawText) {
+                return `© ${currentYear} ESNEX Technologies Learning Platform. All rights reserved.`;
+              }
+              return rawText.replace(/(©\s*)\d{4}\b(?!\s*[-–—])/g, `$1${currentYear}`);
+            })()}
+          </p>
           <div className="flex items-center gap-5">
             <Link to="/about" className="hover:text-white transition-colors">Mission &amp; Quality</Link>
             <Link to="/contact" className="hover:text-white transition-colors">Help Center</Link>
