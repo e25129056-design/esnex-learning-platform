@@ -1,37 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://esnexlearning.netlify.app/</loc>
+    <loc>https://esnexlearning.com/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://esnexlearning.netlify.app/courses</loc>
+    <loc>https://esnexlearning.com/courses</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://esnexlearning.netlify.app/assessments</loc>
+    <loc>https://esnexlearning.com/assessments</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://esnexlearning.netlify.app/about</loc>
+    <loc>https://esnexlearning.com/about</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://esnexlearning.netlify.app/contact</loc>
+    <loc>https://esnexlearning.com/contact</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://esnexlearning.netlify.app/courses/6b21b6c1d9747628360520eb</loc>
+    <loc>https://esnexlearning.com/courses/6b21b6c1d9747628360520eb</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

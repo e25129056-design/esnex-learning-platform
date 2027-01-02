@@ -3,7 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const SITE_ORIGIN = "https://esnexlearning.netlify.app";
+const SITE_ORIGIN = "https://esnexlearning.com";
 const API_BASE = String(
   process.env.SITEMAP_API_URL ||
     process.env.VITE_API_URL ||

@@ -2,7 +2,7 @@
 
 The application consists of a React/Vite frontend and an Express/Node backend. The repository does not contain a Netlify Functions wrapper for the Express app, so the recommended split deployment is:
 
-- Frontend: Netlify (`https://esnexlearning.netlify.app`)
+- Frontend: Netlify (`https://esnexlearning.com`)
 - Backend: Render (`https://esnex-learning-platform.onrender.com`)
 - Database: MongoDB Atlas or another persistent MongoDB provider
 
@@ -22,11 +22,11 @@ Set these variables in the Render service's environment settings:
 - `PORT` is supplied by Render; do not hardcode a production port
 - `MONGO_URI` or `MONGODB_URI` with the production MongoDB connection string
 - `JWT_SECRET` as a strong random secret
-- `FRONTEND_URL=https://esnexlearning.netlify.app`
-- `CORS_ORIGINS=https://esnexlearning.netlify.app` (comma-separated for additional exact origins)
+- `FRONTEND_URL=https://esnexlearning.com`
+- `CORS_ORIGINS=https://esnexlearning.com` (comma-separated for additional exact origins, e.g. `https://www.esnexlearning.com`)
 - `GOOGLE_CLIENT_ID` if Google Sign-In is enabled; use the same Web Client ID as `VITE_GOOGLE_CLIENT_ID` in Netlify
 
-The backend allows the exact Netlify origin by default and also reads `FRONTEND_URL` and `CORS_ORIGINS`. It accepts bearer-token requests without cookies, so credentialed CORS is disabled. Localhost origins are accepted only outside production.
+The backend allows the exact production origin (`https://esnexlearning.com`) by default and also reads `FRONTEND_URL` and `CORS_ORIGINS`. It accepts bearer-token requests without cookies, so credentialed CORS is disabled. Localhost origins are accepted only outside production.
 
 Do not enable `USE_MOCK_DB` in production. The service intentionally fails to start if persistent MongoDB is unavailable.
 
@@ -59,7 +59,7 @@ Vite embeds `VITE_*` variables during the build. After changing either frontend 
 
 In Google Cloud Console, create or use an OAuth 2.0 Client ID of type **Web application**:
 
-- Authorized JavaScript origin: `https://esnexlearning.netlify.app`
+- Authorized JavaScript origin: `https://esnexlearning.com`
 - For local development, also add `http://localhost:3000` if needed.
 - Authorized redirect URI: none is used by the current flow. Google Identity Services renders its button and returns an ID credential through its JavaScript callback; the frontend posts that credential to `https://esnex-learning-platform.onrender.com/api/auth/google`. That backend API endpoint is not an OAuth redirect URI.
 
@@ -67,7 +67,7 @@ Set the public Web Client ID in both Netlify (`VITE_GOOGLE_CLIENT_ID`) and Rende
 
 ## Authentication and database behavior
 
-The frontend stores the ESNEX JWT and profile in browser storage and sends the token in an `Authorization: Bearer` header. The backend verifies the JWT using `JWT_SECRET`; the current login tokens expire after 30 minutes. A refresh reloads the stored session while the token remains valid; there is no separate refresh-token endpoint in the current flow. Logout clears browser-stored auth data. Password authentication hashes passwords on the backend, while Google login verifies Google's signed ID credential before issuing the ESNEX JWT.
+The frontend stores the ESNEX JWT and profile in browser storage and sends the token in an `Authorization: Bearer` header. The backend verifies the JWT using `JWT_SECRET`; access tokens expire after 60 minutes and active sessions silently renew via `POST /api/auth/refresh` (capped at 24 hours). Logout clears browser-stored auth data. Password authentication hashes passwords on the backend, while Google login verifies Google's signed ID credential before issuing the ESNEX JWT.
 
 Production mode requires MongoDB persistence. Verify Render's `/health` response reports `databaseMode: "mongo"` before using production data.
 

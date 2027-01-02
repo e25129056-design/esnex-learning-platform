@@ -172,8 +172,8 @@ function loadControllerWithEnv(envOverrides, modemSdkFactory) {
       MODEM_PAY_API_KEY: "sk_live_placeholder_value_1234",
       MODEM_PAY_API_URL: "https://api.modempay.com",
       MODEM_PAY_WEBHOOK_SECRET: "whsec_live_test_secret_1234",
-      MODEM_PAY_RETURN_URL: "https://esnexlearning.netlify.app/payment/return",
-      MODEM_PAY_CANCEL_URL: "https://esnexlearning.netlify.app/payment/return",
+      MODEM_PAY_RETURN_URL: "https://esnexlearning.com/payment/return",
+      MODEM_PAY_CANCEL_URL: "https://esnexlearning.com/payment/return",
       MODEM_PAY_WEBHOOK_URL: "https://esnex-learning-platform.onrender.com/api/payments/webhook",
     });
     const res = resMock();
@@ -197,8 +197,8 @@ function loadControllerWithEnv(envOverrides, modemSdkFactory) {
       MODEM_PAY_API_KEY: "sk_test_wrong_environment_key",
       MODEM_PAY_API_URL: "https://api.modempay.com",
       MODEM_PAY_WEBHOOK_SECRET: "whsec_live_test_secret_1234",
-      MODEM_PAY_RETURN_URL: "https://esnexlearning.netlify.app/payment/return",
-      MODEM_PAY_CANCEL_URL: "https://esnexlearning.netlify.app/payment/return",
+      MODEM_PAY_RETURN_URL: "https://esnexlearning.com/payment/return",
+      MODEM_PAY_CANCEL_URL: "https://esnexlearning.com/payment/return",
       MODEM_PAY_WEBHOOK_URL: "https://esnex-learning-platform.onrender.com/api/payments/webhook",
     });
     const res = resMock();
@@ -222,8 +222,8 @@ function loadControllerWithEnv(envOverrides, modemSdkFactory) {
       MODEM_PAY_API_KEY: "sk_live_valid_format_only_1234",
       MODEM_PAY_API_URL: "http://localhost:9090",
       MODEM_PAY_WEBHOOK_SECRET: "whsec_live_test_secret_1234",
-      MODEM_PAY_RETURN_URL: "https://esnexlearning.netlify.app/payment/return",
-      MODEM_PAY_CANCEL_URL: "https://esnexlearning.netlify.app/payment/return",
+      MODEM_PAY_RETURN_URL: "https://esnexlearning.com/payment/return",
+      MODEM_PAY_CANCEL_URL: "https://esnexlearning.com/payment/return",
       MODEM_PAY_WEBHOOK_URL: "https://esnex-learning-platform.onrender.com/api/payments/webhook",
     });
     const res = resMock();
@@ -294,8 +294,8 @@ function loadControllerWithEnv(envOverrides, modemSdkFactory) {
       MODEM_PAY_API_KEY: "sk_live_mocked_key_for_unit_test",
       MODEM_PAY_API_URL: "https://api.modempay.com",
       MODEM_PAY_WEBHOOK_SECRET: LIVE_WEBHOOK_SECRET,
-      MODEM_PAY_RETURN_URL: "https://esnexlearning.netlify.app/payment/return",
-      MODEM_PAY_CANCEL_URL: "https://esnexlearning.netlify.app/payment/return",
+      MODEM_PAY_RETURN_URL: "https://esnexlearning.com/payment/return",
+      MODEM_PAY_CANCEL_URL: "https://esnexlearning.com/payment/return",
       MODEM_PAY_WEBHOOK_URL: "https://esnex-learning-platform.onrender.com/api/payments/webhook",
     },
     () => FakeModemPay,

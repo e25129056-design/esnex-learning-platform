@@ -45,6 +45,7 @@ assert.equal(isPublicHttpsUrl("https://api.example.com/hook"), true);
 assert.equal(isPublicHttpsUrl("http://api.example.com/hook"), false);
 assert.equal(isSandboxLocalUrl("http://127.0.0.1:3000/payment/return", true), true);
 assert.equal(isSandboxLocalUrl("http://127.0.0.1:3000/payment/return", false), false);
+assert.equal(localSandbox.returnUrl.includes("esnexlearning.com"), false);
 assert.equal(localSandbox.returnUrl.includes("esnexlearning.netlify.app"), false);
 
 const hostedPreviewSandbox = buildModemPayUrls({

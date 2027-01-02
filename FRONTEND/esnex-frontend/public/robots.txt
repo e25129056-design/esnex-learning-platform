@@ -35,4 +35,4 @@ Disallow: /api/
 Disallow: /questions/
 Disallow: /audio/
 
-Sitemap: https://esnexlearning.netlify.app/sitemap.xml
+Sitemap: https://esnexlearning.com/sitemap.xml

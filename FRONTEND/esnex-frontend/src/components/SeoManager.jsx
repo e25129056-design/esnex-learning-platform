@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-const SITE_ORIGIN = "https://esnexlearning.netlify.app";
+export const SITE_ORIGIN = "https://esnexlearning.com";
 const DEFAULT_TITLE =
   "ESNEX Learning | Online Courses and WASSCE Preparation in The Gambia";
 const DEFAULT_DESCRIPTION =

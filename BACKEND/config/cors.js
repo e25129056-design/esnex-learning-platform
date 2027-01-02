@@ -2,7 +2,7 @@
 
 const cors = require("cors");
 
-const PRODUCTION_FRONTEND_ORIGIN = "https://esnexlearning.netlify.app";
+const PRODUCTION_FRONTEND_ORIGIN = "https://esnexlearning.com";
 
 const CORS_ALLOWED_METHODS = [
   "GET",

@@ -37,6 +37,7 @@ import {
   buildBreadcrumbJsonLd,
   clearDynamicJsonLd,
   setDynamicJsonLd,
+  SITE_ORIGIN,
 } from "../components/SeoManager";
 import { buildCourseSeoMeta } from "../utils/subjectSeo";
 import OfflineWatermark from "../components/OfflineWatermark";
@@ -359,7 +360,7 @@ export default function CourseDetail() {
         ? course.thumbnail
         : undefined;
     const canonicalPath = `/courses/${courseId}`;
-    const courseUrl = `https://esnexlearning.netlify.app${canonicalPath}`;
+    const courseUrl = `${SITE_ORIGIN}${canonicalPath}`;
     const isFreeCourseMeta = Boolean(course.isFree) || !course.price || Number(course.price) === 0;
     const priceValue = isFreeCourseMeta ? "0" : String(Number(course.price));
 
@@ -389,7 +390,7 @@ export default function CourseDetail() {
       provider: {
         "@type": "EducationalOrganization",
         name: "ESNEX Learning",
-        url: "https://esnexlearning.netlify.app/",
+        url: `${SITE_ORIGIN}/`,
         parentOrganization: {
           "@type": "Organization",
           name: "ESNEX Technologies",
